@@ -1,0 +1,50 @@
+{
+  "$schema": "https://raw.githubusercontent.com/electron-userland/electron-builder/master/packages/app-builder-lib/scheme.json",
+  "appId": "com.nostalgiarealm.barbiepaardrijclub",
+  "productName": "Barbie Paardrijclub",
+  "directories": {
+    "output": "native-builds/${version}",
+    "buildResources": "desktop"
+  },
+  "artifactName": "Barbie-Paardrijclub-${version}-${os}-${arch}.${ext}",
+  "asar": true,
+  "npmRebuild": false,
+  "afterPack": "tools/native/after-pack.mjs",
+  "files": ["electron/**/*", "desktop/icons/icon.png", "package.json", "!node_modules/**"],
+  "extraResources": [
+    { "from": "release-skip/runtime", "to": "game/barbiepaardrijclub", "filter": ["**/*"] }
+  ],
+  "linux": {
+    "target": ["AppImage", "tar.gz"],
+    "executableName": "barbiepaardrijclub",
+    "extraFiles": [{ "from": "tools/native/AppRun", "to": "AppRun" }],
+    "icon": "desktop/icons/linux",
+    "category": "Game",
+    "desktop": { "entry": { "Categories": "Game;AdventureGame;", "StartupWMClass": "barbiepaardrijclub" } }
+  },
+  "win": {
+    "target": ["nsis", "zip"],
+    "executableName": "barbiepaardrijclub",
+    "signExecutable": false,
+    "icon": "desktop/icons/windows.ico"
+  },
+  "nsis": {
+    "oneClick": false,
+    "perMachine": false,
+    "allowToChangeInstallationDirectory": true,
+    "createDesktopShortcut": true,
+    "createStartMenuShortcut": true,
+    "shortcutName": "Barbie Paardrijclub"
+  },
+  "appImage": {
+    "executableArgs": []
+  },
+  "mac": {
+    "target": ["zip"],
+    "icon": "desktop/icons/macos.icns",
+    "category": "public.app-category.games",
+    "identity": null,
+    "notarize": false,
+    "hardenedRuntime": true
+  }
+}

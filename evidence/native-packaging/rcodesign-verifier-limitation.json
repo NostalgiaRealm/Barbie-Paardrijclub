@@ -1,0 +1,14 @@
+{
+  "tool": "rcodesign 0.29.0",
+  "diagnostic": "CMS error: missing further values (at position 0)",
+  "cause": "Ad-hoc signing writes an empty CMS blob and sets ADHOC; the verify subcommand attempts BER parsing on the present but empty CMS without an ADHOC/empty guard.",
+  "primarySources": [
+    "https://raw.githubusercontent.com/indygreg/apple-platform-rs/apple-codesign/0.29.0/apple-codesign/src/macho_signing.rs",
+    "https://raw.githubusercontent.com/indygreg/apple-platform-rs/apple-codesign/0.29.0/apple-codesign/src/verify.rs",
+    "https://raw.githubusercontent.com/apple-oss-distributions/xnu/main/osfmk/kern/cs_blobs.h",
+    "https://developer.apple.com/library/archive/technotes/tn2206/_index.html"
+  ],
+  "acceptanceGate": "Independent CodeDirectory code-page, special-slot, nested code-reference, entitlement and sealed resource hash checks on Linux.",
+  "appleTrustValidationPerformed": false,
+  "macOsExecutionPerformed": false
+}

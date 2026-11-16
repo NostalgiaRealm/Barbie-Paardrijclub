@@ -1,0 +1,28 @@
+{
+  "validatedAt": "2026-11-13T21:23:42.531Z",
+  "electron": "45.3.2",
+  "platform": "linux",
+  "mainState": {
+    "url": "barbie://game/barbiepaardrijclub/",
+    "isolated": true,
+    "sharedArrayBuffer": "function",
+    "nodeRequire": "undefined",
+    "gameCOEP": "require-corp",
+    "manualCOEP": null
+  },
+  "manualFrames": [
+    "barbie://game/barbiepaardrijclub/game/Handleiding.pdf",
+    "chrome-extension://mhjfbmdgcfjbbpaeojofohoefgiehjai/index.html",
+    "barbie://game/barbiepaardrijclub/game/Handleiding.pdf"
+  ],
+  "failedRequests": [],
+  "visualObservation": "All five manual pages rendered with thumbnails, PDF toolbar, download and print controls.",
+  "screenshot": "evidence/native/linux/manual-dev-coep-fix.png",
+  "screenshotSha256": "d3e698f02ced111effce477c9a827c808eb572cc44cc38b4d81b12609fedfd5e",
+  "originalFailure": {
+    "url": "chrome-extension://mhjfbmdgcfjbbpaeojofohoefgiehjai/index.html",
+    "error": "net::ERR_BLOCKED_BY_RESPONSE",
+    "didFailLoadCode": -27
+  },
+  "fix": "Omit COEP only for successful game/Handleiding.pdf responses; all game/worker/audio responses retain COEP require-corp."
+}

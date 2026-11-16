@@ -1,0 +1,165 @@
+{
+  "status": "passed",
+  "scope": "Synthetic temporary-directory release transactions only. No SSH, remote server, game build, original media, or real dist access.",
+  "createdUtc": "2026-11-13T19:17:35.737957+00:00",
+  "durationSeconds": 0.07846097399306018,
+  "tests": 35,
+  "failures": 0,
+  "errors": 0,
+  "toolBindings": [
+    {
+      "path": "tools/deploy/release_common.py",
+      "sha256": "370ab52fc5f7a0ec60c0d88c4c637588e4d4efb1f2b57e7155cd143037f9a96b"
+    },
+    {
+      "path": "tools/deploy/remote-release.py",
+      "sha256": "3bffd29e215c3cb701097961baa5f5aa127a604c17a132b81b35fdce05267d1c"
+    },
+    {
+      "path": "tools/tests/release-transactions.py",
+      "sha256": "a36c8c49fe82807c419726cc75460a2aa9fab888e04e59245e0dc70e0bafaac4"
+    }
+  ],
+  "cases": [
+    {
+      "case": "test_changed_current_cannot_become_previous",
+      "status": "pass"
+    },
+    {
+      "case": "test_changed_previous_payload_rejects_rollback",
+      "status": "pass"
+    },
+    {
+      "case": "test_changed_runtime_bytes_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_corrupted_current_payload_can_roll_back_to_valid_previous",
+      "status": "pass"
+    },
+    {
+      "case": "test_corrupted_first_payload_can_return_to_unserved_state",
+      "status": "pass"
+    },
+    {
+      "case": "test_dangling_release_symlink_is_an_occupied_id",
+      "status": "pass"
+    },
+    {
+      "case": "test_duplicate_complete_release_id_rejected",
+      "status": "pass"
+    },
+    {
+      "case": "test_duplicate_staging_id_rejected",
+      "status": "pass"
+    },
+    {
+      "case": "test_extra_empty_directory_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_extra_private_file_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_extra_runtime_file_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_first_publish_rollback_returns_to_unserved_state",
+      "status": "pass"
+    },
+    {
+      "case": "test_gate_binding_to_other_manifest_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_incomplete_audio_gate_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_incomplete_final_gate_rejects_promote",
+      "status": "pass"
+    },
+    {
+      "case": "test_incomplete_performance_gate_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_incomplete_previous_gate_rejects_rollback",
+      "status": "pass"
+    },
+    {
+      "case": "test_lock_contention_does_not_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_lock_symlink_rejects_without_touching_destination",
+      "status": "pass"
+    },
+    {
+      "case": "test_missing_gate_evidence_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_outside_current_link_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_outside_previous_link_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_preexisting_current_temp_link_does_not_change_history",
+      "status": "pass"
+    },
+    {
+      "case": "test_prepare_is_unserved_and_promote_keeps_runtime_bytes",
+      "status": "pass"
+    },
+    {
+      "case": "test_private_manifest_symlink_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_publish_retains_previous_and_rollback_preserves_releases",
+      "status": "pass"
+    },
+    {
+      "case": "test_republish_same_release_keeps_previous",
+      "status": "pass"
+    },
+    {
+      "case": "test_runtime_directory_symlink_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_runtime_file_symlink_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_runtime_root_symlink_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_stale_rollback_cannot_undo_newer_publication",
+      "status": "pass"
+    },
+    {
+      "case": "test_unsafe_release_id_rejects_without_mutation",
+      "status": "pass"
+    },
+    {
+      "case": "test_wrong_expected_manifest_hash_rejects_promote",
+      "status": "pass"
+    },
+    {
+      "case": "test_wrong_expected_manifest_hash_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_wrong_failed_manifest_hash_still_rejects_rollback",
+      "status": "pass"
+    }
+  ]
+}

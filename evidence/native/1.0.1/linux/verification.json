@@ -1,0 +1,1181 @@
+{
+  "driverPid": 796565,
+  "status": "passed",
+  "scope": "Actual Linux1.0.1 AppImage, sandbox enabled, fresh isolated profile, three startup logos and Intro skipping plus ordinary preferences/name input; no additional gameplay activity.",
+  "artifact": {
+    "path": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/native-builds/1.0.1/Barbie-Paardrijclub-1.0.1-linux-x86_64.AppImage",
+    "sha256": "9a6419d1bfb229c31377189218a715e6b745073e0ba690ca65adb76e458dd0ff"
+  },
+  "chromiumSandbox": true,
+  "profile": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/evidence/native/1.0.1/linux/profile-smoke",
+  "xvfb": {
+    "pid": 794475,
+    "pgid": 794475,
+    "display": ":2",
+    "command": [
+      "Xvfb",
+      "-displayfd",
+      "<owned-pipe>",
+      "-screen",
+      "0",
+      "1280x900x24",
+      "-nolisten",
+      "tcp",
+      "-noreset"
+    ],
+    "start_new_session": true,
+    "startedAt": 1794614308.3777854
+  },
+  "logos": [
+    {
+      "before": {
+        "running": true,
+        "paused": false,
+        "cutscene": {
+          "token": 1,
+          "active": true,
+          "progress": 0,
+          "elapsedMs": 0,
+          "blocked": false,
+          "latched": false,
+          "held": [],
+          "owned": [],
+          "scene": {
+            "token": 1,
+            "kind": "cutscene",
+            "name": "Mattel",
+            "label": "Mattel"
+          },
+          "controller": false,
+          "destroyed": false
+        },
+        "lastSkipResult": null,
+        "frame": 119,
+        "audio": {
+          "submits": 0,
+          "seconds": 0,
+          "resets": 0,
+          "context": "running",
+          "time": 2.026666666666667,
+          "devices": [
+            {
+              "handle": 49152,
+              "sources": 0,
+              "queuedSeconds": 0
+            },
+            {
+              "handle": 49153,
+              "sources": 0,
+              "queuedSeconds": 0
+            }
+          ],
+          "directSound": []
+        }
+      },
+      "during": {
+        "running": true,
+        "paused": false,
+        "cutscene": {
+          "token": 1,
+          "active": true,
+          "progress": 0.4932650000017882,
+          "elapsedMs": 986.5300000035763,
+          "blocked": false,
+          "latched": false,
+          "held": [
+            "keyboard"
+          ],
+          "owned": [
+            "keyboard"
+          ],
+          "scene": {
+            "token": 1,
+            "kind": "cutscene",
+            "name": "Mattel",
+            "label": "Mattel"
+          },
+          "controller": false,
+          "destroyed": false
+        },
+        "lastSkipResult": null,
+        "frame": 119,
+        "audio": {
+          "submits": 0,
+          "seconds": 0,
+          "resets": 0,
+          "context": "running",
+          "time": 3.04,
+          "devices": [
+            {
+              "handle": 49152,
+              "sources": 0,
+              "queuedSeconds": 0
+            },
+            {
+              "handle": 49153,
+              "sources": 0,
+              "queuedSeconds": 0
+            }
+          ],
+          "directSound": []
+        }
+      },
+      "after": {
+        "running": true,
+        "paused": false,
+        "cutscene": {
+          "token": null,
+          "active": false,
+          "progress": 0,
+          "elapsedMs": 0,
+          "blocked": true,
+          "latched": true,
+          "held": [
+            "keyboard"
+          ],
+          "owned": [
+            "keyboard"
+          ],
+          "scene": null,
+          "controller": false,
+          "destroyed": false
+        },
+        "lastSkipResult": {
+          "token": 1,
+          "accepted": true
+        },
+        "frame": 122,
+        "audio": {
+          "submits": 0,
+          "seconds": 0,
+          "resets": 0,
+          "context": "running",
+          "time": 4.053333333333334,
+          "devices": [
+            {
+              "handle": 49152,
+              "sources": 0,
+              "queuedSeconds": 0
+            },
+            {
+              "handle": 49153,
+              "sources": 0,
+              "queuedSeconds": 0
+            }
+          ],
+          "directSound": []
+        }
+      }
+    },
+    {
+      "before": {
+        "running": true,
+        "paused": false,
+        "cutscene": {
+          "token": 2,
+          "active": true,
+          "progress": 0,
+          "elapsedMs": 0,
+          "blocked": false,
+          "latched": false,
+          "held": [],
+          "owned": [],
+          "scene": {
+            "token": 2,
+            "kind": "cutscene",
+            "name": "Human Code",
+            "label": "Human Code"
+          },
+          "controller": false,
+          "destroyed": false
+        },
+        "lastSkipResult": {
+          "token": 1,
+          "accepted": true
+        },
+        "frame": 329,
+        "audio": {
+          "submits": 0,
+          "seconds": 0,
+          "resets": 0,
+          "context": "running",
+          "time": 5.386666666666667,
+          "devices": [
+            {
+              "handle": 49152,
+              "sources": 0,
+              "queuedSeconds": 0
+            },
+            {
+              "handle": 49153,
+              "sources": 0,
+              "queuedSeconds": 0
+            }
+          ],
+          "directSound": [
+            {
+              "handle": 49154,
+              "format": {
+                "tag": 1,
+                "channels": 2,
+                "rate": 22050,
+                "align": 2,
+                "bits": 8
+              },
+              "status": 3,
+              "cursor": 235,
+              "renderedFrames": 512,
+              "snapshotRetries": 0,
+              "ends": 0,
+              "error": 0
+            }
+          ]
+        }
+      },
+      "during": {
+        "running": true,
+        "paused": false,
+        "cutscene": {
+          "token": 2,
+          "active": true,
+          "progress": 0.4970375000020863,
+          "elapsedMs": 994.0750000041726,
+          "blocked": false,
+          "latched": false,
+          "held": [
+            "keyboard"
+          ],
+          "owned": [
+            "keyboard"
+          ],
+          "scene": {
+            "token": 2,
+            "kind": "cutscene",
+            "name": "Human Code",
+            "label": "Human Code"
+          },
+          "controller": false,
+          "destroyed": false
+        },
+        "lastSkipResult": {
+          "token": 1,
+          "accepted": true
+        },
+        "frame": 1069,
+        "audio": {
+          "submits": 0,
+          "seconds": 0,
+          "resets": 0,
+          "context": "running",
+          "time": 6.389333333333333,
+          "devices": [
+            {
+              "handle": 49152,
+              "sources": 0,
+              "queuedSeconds": 0
+            },
+            {
+              "handle": 49153,
+              "sources": 0,
+              "queuedSeconds": 0
+            }
+          ],
+          "directSound": [
+            {
+              "handle": 49154,
+              "format": {
+                "tag": 1,
+                "channels": 2,
+                "rate": 22050,
+                "align": 2,
+                "bits": 8
+              },
+              "status": 3,
+              "cursor": 5960,
+              "renderedFrames": 48640,
+              "snapshotRetries": 0,
+              "ends": 0,
+              "error": 0
+            }
+          ]
+        }
+      },
+      "after": {
+        "running": true,
+        "paused": false,
+        "cutscene": {
+          "token": null,
+          "active": false,
+          "progress": 0,
+          "elapsedMs": 0,
+          "blocked": true,
+          "latched": true,
+          "held": [
+            "keyboard"
+          ],
+          "owned": [
+            "keyboard"
+          ],
+          "scene": null,
+          "controller": false,
+          "destroyed": false
+        },
+        "lastSkipResult": {
+          "token": 2,
+          "accepted": true
+        },
+        "frame": 1862,
+        "audio": {
+          "submits": 0,
+          "seconds": 0,
+          "resets": 0,
+          "context": "running",
+          "time": 7.424,
+          "devices": [
+            {
+              "handle": 49152,
+              "sources": 0,
+              "queuedSeconds": 0
+            },
+            {
+              "handle": 49153,
+              "sources": 0,
+              "queuedSeconds": 0
+            }
+          ],
+          "directSound": [
+            {
+              "handle": 49154,
+              "format": {
+                "tag": 1,
+                "channels": 2,
+                "rate": 22050,
+                "align": 2,
+                "bits": 8
+              },
+              "status": 3,
+              "cursor": 12390,
+              "renderedFrames": 98304,
+              "snapshotRetries": 0,
+              "ends": 0,
+              "error": 0
+            }
+          ]
+        }
+      }
+    },
+    {
+      "before": {
+        "running": true,
+        "paused": false,
+        "cutscene": {
+          "token": 3,
+          "active": true,
+          "progress": 0,
+          "elapsedMs": 0,
+          "blocked": false,
+          "latched": false,
+          "held": [],
+          "owned": [],
+          "scene": {
+            "token": 3,
+            "kind": "cutscene",
+            "name": "Barbie Software",
+            "label": "Barbie Software"
+          },
+          "controller": false,
+          "destroyed": false
+        },
+        "lastSkipResult": {
+          "token": 2,
+          "accepted": true
+        },
+        "frame": 2069,
+        "audio": {
+          "submits": 0,
+          "seconds": 0,
+          "resets": 0,
+          "context": "running",
+          "time": 8.736,
+          "devices": [
+            {
+              "handle": 49152,
+              "sources": 0,
+              "queuedSeconds": 0
+            },
+            {
+              "handle": 49153,
+              "sources": 0,
+              "queuedSeconds": 0
+            }
+          ],
+          "directSound": [
+            {
+              "handle": 49154,
+              "format": {
+                "tag": 1,
+                "channels": 2,
+                "rate": 22050,
+                "align": 2,
+                "bits": 8
+              },
+              "status": 0,
+              "cursor": 9648,
+              "renderedFrames": 128000,
+              "snapshotRetries": 0,
+              "ends": 0,
+              "error": 0
+            }
+          ]
+        }
+      },
+      "during": {
+        "running": true,
+        "paused": false,
+        "cutscene": {
+          "token": 3,
+          "active": true,
+          "progress": 0.49850750000357585,
+          "elapsedMs": 997.0150000071517,
+          "blocked": false,
+          "latched": false,
+          "held": [
+            "keyboard"
+          ],
+          "owned": [
+            "keyboard"
+          ],
+          "scene": {
+            "token": 3,
+            "kind": "cutscene",
+            "name": "Barbie Software",
+            "label": "Barbie Software"
+          },
+          "controller": false,
+          "destroyed": false
+        },
+        "lastSkipResult": {
+          "token": 2,
+          "accepted": true
+        },
+        "frame": 2069,
+        "audio": {
+          "submits": 0,
+          "seconds": 0,
+          "resets": 0,
+          "context": "running",
+          "time": 9.738666666666667,
+          "devices": [
+            {
+              "handle": 49152,
+              "sources": 0,
+              "queuedSeconds": 0
+            },
+            {
+              "handle": 49153,
+              "sources": 0,
+              "queuedSeconds": 0
+            }
+          ],
+          "directSound": [
+            {
+              "handle": 49154,
+              "format": {
+                "tag": 1,
+                "channels": 2,
+                "rate": 22050,
+                "align": 2,
+                "bits": 8
+              },
+              "status": 0,
+              "cursor": 9648,
+              "renderedFrames": 128000,
+              "snapshotRetries": 0,
+              "ends": 0,
+              "error": 0
+            }
+          ]
+        }
+      },
+      "after": {
+        "running": true,
+        "paused": false,
+        "cutscene": {
+          "token": null,
+          "active": false,
+          "progress": 0,
+          "elapsedMs": 0,
+          "blocked": true,
+          "latched": true,
+          "held": [
+            "keyboard"
+          ],
+          "owned": [
+            "keyboard"
+          ],
+          "scene": null,
+          "controller": false,
+          "destroyed": false
+        },
+        "lastSkipResult": {
+          "token": 3,
+          "accepted": true
+        },
+        "frame": 2072,
+        "audio": {
+          "submits": 0,
+          "seconds": 0,
+          "resets": 0,
+          "context": "running",
+          "time": 10.773333333333333,
+          "devices": [
+            {
+              "handle": 49152,
+              "sources": 0,
+              "queuedSeconds": 0
+            },
+            {
+              "handle": 49153,
+              "sources": 0,
+              "queuedSeconds": 0
+            }
+          ],
+          "directSound": [
+            {
+              "handle": 49154,
+              "format": {
+                "tag": 1,
+                "channels": 2,
+                "rate": 22050,
+                "align": 2,
+                "bits": 8
+              },
+              "status": 0,
+              "cursor": 9648,
+              "renderedFrames": 128000,
+              "snapshotRetries": 0,
+              "ends": 0,
+              "error": 0
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "errors": [],
+  "events": [
+    {
+      "op": "click",
+      "x": 184,
+      "y": 432,
+      "name": "prefs-desktop-no",
+      "wait": 400
+    },
+    {
+      "op": "click",
+      "x": 528,
+      "y": 367,
+      "name": "signin",
+      "wait": 2000
+    },
+    {
+      "op": "click",
+      "x": 310,
+      "y": 220,
+      "name": "signin-selected",
+      "wait": 200
+    },
+    {
+      "op": "type",
+      "text": "Skipnative",
+      "name": "name-entered"
+    },
+    {
+      "op": "key",
+      "key": "Enter",
+      "name": "name-confirmed",
+      "wait": 2000
+    },
+    {
+      "op": "click",
+      "x": 438,
+      "y": 450,
+      "name": "house-clicked",
+      "wait": 400
+    },
+    {
+      "op": "hold",
+      "name": "Introductie"
+    },
+    {
+      "op": "wait",
+      "ms": 1500,
+      "name": "after-intro"
+    }
+  ],
+  "electronPid": 796581,
+  "main": {
+    "version": "1.0.1",
+    "packaged": true,
+    "appPath": "/tmp/.mount_BarbieXuYADn/resources/app.asar",
+    "argv": [
+      "/tmp/.mount_BarbieXuYADn/barbiepaardrijclub",
+      "--inspect=0",
+      "--remote-debugging-port=0",
+      "--appimage-extract-and-run",
+      "--game-debug",
+      "--ozone-platform=x11"
+    ],
+    "pid": 796581,
+    "rendererPid": 796757,
+    "preferences": {
+      "allowRunningInsecureContent": false,
+      "contextIsolation": true,
+      "disableDialogs": false,
+      "disablePopups": false,
+      "disableWakeLocks": false,
+      "enableBlinkFeatures": "",
+      "experimentalFeatures": false,
+      "javascript": true,
+      "nodeIntegration": false,
+      "nodeIntegrationInSubFrames": false,
+      "nodeIntegrationInWorker": false,
+      "safeDialogs": false,
+      "safeDialogsMessage": "",
+      "sandbox": true,
+      "webSecurity": true,
+      "webviewTag": false
+    },
+    "icon": {
+      "path": "/tmp/.mount_BarbieXuYADn/resources/app.asar/desktop/icons/icon.png",
+      "sha256": "f298e67128ad580fd405f73c643e0628c421b4959f6d2085d9c277126f109329"
+    },
+    "profile": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/evidence/native/1.0.1/linux/profile-smoke"
+  },
+  "rendererSecurity": [
+    "Name:\tbarbiepaardrijc",
+    "Pid:\t796757",
+    "PPid:\t796600",
+    "NSpid:\t796757\t14\t1",
+    "NoNewPrivs:\t1",
+    "Seccomp:\t2",
+    "Seccomp_filters:\t1"
+  ],
+  "web": {
+    "url": "barbie://game/barbiepaardrijclub/?debug&log",
+    "crossOriginIsolated": true,
+    "sharedArrayBuffer": "function",
+    "require": "undefined",
+    "process": "undefined"
+  },
+  "intro": {
+    "before": {
+      "running": true,
+      "paused": false,
+      "cutscene": {
+        "token": 4,
+        "active": true,
+        "progress": 0,
+        "elapsedMs": 0,
+        "blocked": false,
+        "latched": false,
+        "held": [],
+        "owned": [],
+        "scene": {
+          "token": 4,
+          "kind": "video",
+          "name": "Introductie",
+          "label": "Introductie"
+        },
+        "controller": false,
+        "destroyed": false
+      },
+      "lastSkipResult": {
+        "token": 3,
+        "accepted": true
+      },
+      "frame": 2818,
+      "audio": {
+        "submits": 0,
+        "seconds": 0,
+        "resets": 0,
+        "context": "running",
+        "time": 126.09066666666666,
+        "devices": [
+          {
+            "handle": 49152,
+            "sources": 0,
+            "queuedSeconds": 0
+          },
+          {
+            "handle": 49153,
+            "sources": 0,
+            "queuedSeconds": 0
+          }
+        ],
+        "directSound": [
+          {
+            "handle": 49161,
+            "format": {
+              "tag": 1,
+              "channels": 2,
+              "rate": 22050,
+              "align": 2,
+              "bits": 8
+            },
+            "status": 0,
+            "cursor": 6356,
+            "renderedFrames": 1904128,
+            "snapshotRetries": 0,
+            "ends": 0,
+            "error": 0
+          },
+          {
+            "handle": 49163,
+            "format": {
+              "tag": 1,
+              "channels": 1,
+              "rate": 22050,
+              "align": 1,
+              "bits": 8
+            },
+            "status": 0,
+            "cursor": 13171,
+            "renderedFrames": 28672,
+            "snapshotRetries": 0,
+            "ends": 0,
+            "error": 0
+          },
+          {
+            "handle": 49164,
+            "format": {
+              "tag": 1,
+              "channels": 1,
+              "rate": 22050,
+              "align": 1,
+              "bits": 8
+            },
+            "status": 0,
+            "cursor": 20161,
+            "renderedFrames": 329216,
+            "snapshotRetries": 0,
+            "ends": 0,
+            "error": 0
+          },
+          {
+            "handle": 49165,
+            "format": {
+              "tag": 1,
+              "channels": 2,
+              "rate": 22050,
+              "align": 2,
+              "bits": 8
+            },
+            "status": 0,
+            "cursor": 0,
+            "renderedFrames": 0,
+            "snapshotRetries": 0,
+            "ends": 0,
+            "error": 0
+          }
+        ]
+      }
+    },
+    "during": {
+      "running": true,
+      "paused": false,
+      "cutscene": {
+        "token": 4,
+        "active": true,
+        "progress": 0.49819499999910477,
+        "elapsedMs": 996.3899999982095,
+        "blocked": false,
+        "latched": false,
+        "held": [
+          "keyboard"
+        ],
+        "owned": [
+          "keyboard"
+        ],
+        "scene": {
+          "token": 4,
+          "kind": "video",
+          "name": "Introductie",
+          "label": "Introductie"
+        },
+        "controller": false,
+        "destroyed": false
+      },
+      "lastSkipResult": {
+        "token": 3,
+        "accepted": true
+      },
+      "frame": 2828,
+      "audio": {
+        "submits": 0,
+        "seconds": 0,
+        "resets": 0,
+        "context": "running",
+        "time": 127.09333333333333,
+        "devices": [
+          {
+            "handle": 49152,
+            "sources": 0,
+            "queuedSeconds": 0
+          },
+          {
+            "handle": 49153,
+            "sources": 0,
+            "queuedSeconds": 0
+          }
+        ],
+        "directSound": [
+          {
+            "handle": 49161,
+            "format": {
+              "tag": 1,
+              "channels": 2,
+              "rate": 22050,
+              "align": 2,
+              "bits": 8
+            },
+            "status": 0,
+            "cursor": 6356,
+            "renderedFrames": 1904128,
+            "snapshotRetries": 0,
+            "ends": 0,
+            "error": 0
+          },
+          {
+            "handle": 49163,
+            "format": {
+              "tag": 1,
+              "channels": 1,
+              "rate": 22050,
+              "align": 1,
+              "bits": 8
+            },
+            "status": 0,
+            "cursor": 13171,
+            "renderedFrames": 28672,
+            "snapshotRetries": 0,
+            "ends": 0,
+            "error": 0
+          },
+          {
+            "handle": 49164,
+            "format": {
+              "tag": 1,
+              "channels": 1,
+              "rate": 22050,
+              "align": 1,
+              "bits": 8
+            },
+            "status": 0,
+            "cursor": 20161,
+            "renderedFrames": 329216,
+            "snapshotRetries": 0,
+            "ends": 0,
+            "error": 0
+          },
+          {
+            "handle": 49165,
+            "format": {
+              "tag": 1,
+              "channels": 2,
+              "rate": 22050,
+              "align": 2,
+              "bits": 8
+            },
+            "status": 3,
+            "cursor": 9820,
+            "renderedFrames": 48128,
+            "snapshotRetries": 0,
+            "ends": 0,
+            "error": 0
+          }
+        ]
+      }
+    },
+    "after": {
+      "running": true,
+      "paused": false,
+      "cutscene": {
+        "token": null,
+        "active": false,
+        "progress": 0,
+        "elapsedMs": 0,
+        "blocked": true,
+        "latched": true,
+        "held": [
+          "keyboard"
+        ],
+        "owned": [
+          "keyboard"
+        ],
+        "scene": null,
+        "controller": false,
+        "destroyed": false
+      },
+      "lastSkipResult": {
+        "token": 4,
+        "accepted": true
+      },
+      "frame": 2841,
+      "audio": {
+        "submits": 0,
+        "seconds": 0,
+        "resets": 0,
+        "context": "running",
+        "time": 128.128,
+        "devices": [
+          {
+            "handle": 49152,
+            "sources": 0,
+            "queuedSeconds": 0
+          },
+          {
+            "handle": 49153,
+            "sources": 0,
+            "queuedSeconds": 0
+          }
+        ],
+        "directSound": [
+          {
+            "handle": 49161,
+            "format": {
+              "tag": 1,
+              "channels": 2,
+              "rate": 22050,
+              "align": 2,
+              "bits": 8
+            },
+            "status": 0,
+            "cursor": 6356,
+            "renderedFrames": 1904128,
+            "snapshotRetries": 0,
+            "ends": 0,
+            "error": 0
+          },
+          {
+            "handle": 49163,
+            "format": {
+              "tag": 1,
+              "channels": 1,
+              "rate": 22050,
+              "align": 1,
+              "bits": 8
+            },
+            "status": 0,
+            "cursor": 13171,
+            "renderedFrames": 28672,
+            "snapshotRetries": 0,
+            "ends": 0,
+            "error": 0
+          },
+          {
+            "handle": 49164,
+            "format": {
+              "tag": 1,
+              "channels": 1,
+              "rate": 22050,
+              "align": 1,
+              "bits": 8
+            },
+            "status": 0,
+            "cursor": 20161,
+            "renderedFrames": 329216,
+            "snapshotRetries": 0,
+            "ends": 0,
+            "error": 0
+          },
+          {
+            "handle": 49165,
+            "format": {
+              "tag": 1,
+              "channels": 2,
+              "rate": 22050,
+              "align": 2,
+              "bits": 8
+            },
+            "status": 3,
+            "cursor": 8059,
+            "renderedFrames": 97792,
+            "snapshotRetries": 0,
+            "ends": 0,
+            "error": 0
+          }
+        ]
+      }
+    }
+  },
+  "final": {
+    "running": true,
+    "paused": false,
+    "cutscene": {
+      "token": 5,
+      "active": true,
+      "progress": 0,
+      "elapsedMs": 0,
+      "blocked": false,
+      "latched": false,
+      "held": [],
+      "owned": [],
+      "scene": {
+        "token": 5,
+        "kind": "cutscene",
+        "name": "Introductie op de binnenplaats",
+        "label": "Introductie op de binnenplaats"
+      },
+      "controller": false,
+      "destroyed": false
+    },
+    "lastSkipResult": {
+      "token": 4,
+      "accepted": true
+    },
+    "frame": 5520,
+    "audio": {
+      "submits": 0,
+      "seconds": 0,
+      "resets": 0,
+      "context": "running",
+      "time": 148.11733333333333,
+      "devices": [
+        {
+          "handle": 49152,
+          "sources": 0,
+          "queuedSeconds": 0
+        },
+        {
+          "handle": 49153,
+          "sources": 0,
+          "queuedSeconds": 0
+        }
+      ],
+      "directSound": [
+        {
+          "handle": 49166,
+          "format": {
+            "tag": 1,
+            "channels": 2,
+            "rate": 22050,
+            "align": 2,
+            "bits": 8
+          },
+          "status": 3,
+          "cursor": 16347,
+          "renderedFrames": 927232,
+          "snapshotRetries": 0,
+          "ends": 0,
+          "error": 0
+        },
+        {
+          "handle": 49167,
+          "format": {
+            "tag": 1,
+            "channels": 2,
+            "rate": 22050,
+            "align": 2,
+            "bits": 8
+          },
+          "status": 3,
+          "cursor": 15171,
+          "renderedFrames": 924672,
+          "snapshotRetries": 0,
+          "ends": 0,
+          "error": 0
+        },
+        {
+          "handle": 49171,
+          "format": {
+            "tag": 1,
+            "channels": 1,
+            "rate": 22050,
+            "align": 1,
+            "bits": 8
+          },
+          "status": 3,
+          "cursor": 5993,
+          "renderedFrames": 797696,
+          "snapshotRetries": 0,
+          "ends": 0,
+          "error": 0
+        },
+        {
+          "handle": 49173,
+          "format": {
+            "tag": 1,
+            "channels": 1,
+            "rate": 22050,
+            "align": 1,
+            "bits": 8
+          },
+          "status": 0,
+          "cursor": 16934,
+          "renderedFrames": 36864,
+          "snapshotRetries": 0,
+          "ends": 0,
+          "error": 0
+        }
+      ]
+    }
+  },
+  "finalLog": [
+    "GetProcAddress KERNEL32.DLL!IsTNT -> not available",
+    "GetProcAddress KERNEL32.DLL!GetProcessAffinityMask -> not available",
+    "GetProcAddress KERNEL32.DLL!IsTNT -> not available",
+    "GetProcAddress KERNEL32.DLL!IsProcessorFeaturePresent -> not available",
+    "Unable to read \"Use HC Palette Driver\" registry key: 2\n",
+    "Unable to read \"BackPageSysMem\" registry key: 2\n",
+    "Unable to read \"Sound\" registry key: 2\n",
+    "Unable to read \"Use Debug Paths\" registry key: 2\n",
+    "BarbieCamera::BarbieCamera() - unable to create saved game directory",
+    "\n",
+    "\n",
+    "Godiva::CreateNewNode( MattelLogoNode )",
+    "\n",
+    "Unable to read \"Debug Display\" registry key: 2\n",
+    "Node \"MattelLogoNode\" created in 6 milliseconds.\n",
+    "\n",
+    "Godiva::CreateNewNode( HCLogoNode )",
+    "\n",
+    "Unable to read \"Debug Display\" registry key: 2\n",
+    "ScriptStarted - music\n",
+    "Node \"HCLogoNode\" created in 9 milliseconds.\n",
+    "\n",
+    "Godiva::CreateNewNode( BarbieSoftLogoNode )",
+    "\n",
+    "Unable to read \"Debug Display\" registry key: 2\n",
+    "Node \"BarbieSoftLogoNode\" created in 1 milliseconds.\n",
+    "\n",
+    "Godiva::CreateNewNode( Preferences )",
+    "\n",
+    "Unable to read \"Debug Display\" registry key: 2\n",
+    "Node \"preferences\" created in 51 milliseconds.\n",
+    "\n",
+    "Godiva::CreateNewNode( SignIn )",
+    "\n",
+    "Unable to read \"Debug Display\" registry key: 2\n",
+    "Node \"signin\" created in 33 milliseconds.\n",
+    "\n",
+    "Godiva::CreateNewNode( IntroMove )",
+    "\n",
+    "Unable to read \"Debug Display\" registry key: 2\n",
+    "Node \"intromovie\" created in 1 milliseconds.\n",
+    "Unable to read \"LowEndFlag_SoundFramesToDrop\" registry key: 2\n",
+    "Unable to read \"LowEndFlag_PercentDecompression\" registry key: 2\n",
+    "Message--IntroMovie.cpp, Line:   150 -- Performance Summary - \n\tDecompression percent = 0.003389\n\tDrawing percent = 0.000000\n\tReading percent = 0.000000\n\tRead Speed = 668672000.000000\n\tSound Skips = 0.000000\n\n",
+    "Performance Summary - \n\tDecompression percent = 0.003389\n\tDrawing percent = 0.000000\n\tReading percent = 0.000000\n\tRead Speed = 668672000.000000\n\tSound Skips = 0.000000\n",
+    "Message--IntroMovie.cpp, Line:   165 -- LowEnd Machine - \n\n0\n",
+    "LowEnd Machine - \n\n0",
+    "\n",
+    "Godiva::CreateNewNode( yard )",
+    "\n",
+    "Unable to read \"Debug Display\" registry key: 2\n",
+    "ScriptStarted - Intro\n",
+    "Node \"yard\" created in 43 milliseconds.\n"
+  ],
+  "finishedAt": "2026-11-14T00:02:35.204Z",
+  "closed": true
+}

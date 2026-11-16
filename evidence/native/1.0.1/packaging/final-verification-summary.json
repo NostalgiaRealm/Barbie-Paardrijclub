@@ -1,0 +1,248 @@
+{
+  "status": "passed",
+  "applicationVersion": "1.0.1",
+  "artifacts": [
+    {
+      "file": "Barbie-Paardrijclub-1.0.1-linux-x64.tar.gz",
+      "bytes": 667268186,
+      "sha256": "fc1dd3f6f5428e729ebb15d48738fad9bfbf0ebb97af8a2f28ccac3e77b609a7"
+    },
+    {
+      "file": "Barbie-Paardrijclub-1.0.1-linux-x86_64.AppImage",
+      "bytes": 665564269,
+      "sha256": "9a6419d1bfb229c31377189218a715e6b745073e0ba690ca65adb76e458dd0ff"
+    },
+    {
+      "file": "Barbie-Paardrijclub-1.0.1-mac-arm64.zip",
+      "bytes": 664278533,
+      "sha256": "89f04f614307232ced1b0cc78222d3115431e99e5cffcf2ef1170efea212a03f"
+    },
+    {
+      "file": "Barbie-Paardrijclub-1.0.1-mac-x64.zip",
+      "bytes": 670214853,
+      "sha256": "b1d14306de8941674604279cbba042414add83c8a097c719db00e88272a8e052"
+    },
+    {
+      "file": "Barbie-Paardrijclub-1.0.1-win-x64.exe",
+      "bytes": 633602386,
+      "sha256": "eac48333e08ec940bfde8593e71a7c484d320216851b530ec0c7f3835aa87670"
+    },
+    {
+      "file": "Barbie-Paardrijclub-1.0.1-win-x64.zip",
+      "bytes": 700601384,
+      "sha256": "20aa9963b25007ce13243d2fc66a069adb4b1c94b8d28cae88482d56e70e02f6"
+    }
+  ],
+  "runtime": {
+    "files": 416,
+    "bytes": 645468475,
+    "treeSha256": "0288bc23132abdab76b865774355ef897d988b19c3ae6f5101d0b27c88340748",
+    "releaseId": "20261113T235712Z",
+    "manifestSha256": "0cf0ecd2e7f58fbfe695d4c6405a45a5e4d8ba0144e98776dc2bd1c9320e935f"
+  },
+  "asarSha256": "824dc243ca3c3e1590bb0cc244131358d78914f2a0abef7f5754e5c51164db04",
+  "checks": {
+    "archivePayloads": [
+      {
+        "file": "Barbie-Paardrijclub-1.0.1-linux-x64.tar.gz",
+        "platform": "linux",
+        "arch": "x64",
+        "filesChecked": 488,
+        "runtimeFiles": 416,
+        "symlinksChecked": 0,
+        "asarSha256": "824dc243ca3c3e1590bb0cc244131358d78914f2a0abef7f5754e5c51164db04",
+        "status": "passed",
+        "signedBinariesChecked": 0
+      },
+      {
+        "file": "Barbie-Paardrijclub-1.0.1-mac-arm64.zip",
+        "platform": "darwin",
+        "arch": "arm64",
+        "filesChecked": 684,
+        "runtimeFiles": 416,
+        "symlinksChecked": 14,
+        "asarSha256": "824dc243ca3c3e1590bb0cc244131358d78914f2a0abef7f5754e5c51164db04",
+        "originalIconVerified": true,
+        "status": "passed",
+        "signedBinariesChecked": 14,
+        "macMetadata": {
+          "CFBundleIdentifier": "com.nostalgiarealm.barbiepaardrijclub",
+          "CFBundleShortVersionString": "1.0.1",
+          "CFBundleVersion": "1.0.1",
+          "LSMinimumSystemVersion": "13.0",
+          "CFBundleIconFile": "icon.icns"
+        }
+      },
+      {
+        "file": "Barbie-Paardrijclub-1.0.1-mac-x64.zip",
+        "platform": "darwin",
+        "arch": "x64",
+        "filesChecked": 684,
+        "runtimeFiles": 416,
+        "symlinksChecked": 14,
+        "asarSha256": "824dc243ca3c3e1590bb0cc244131358d78914f2a0abef7f5754e5c51164db04",
+        "originalIconVerified": true,
+        "status": "passed",
+        "signedBinariesChecked": 14,
+        "macMetadata": {
+          "CFBundleIdentifier": "com.nostalgiarealm.barbiepaardrijclub",
+          "CFBundleShortVersionString": "1.0.1",
+          "CFBundleVersion": "1.0.1",
+          "LSMinimumSystemVersion": "13.0",
+          "CFBundleIconFile": "icon.icns"
+        }
+      },
+      {
+        "file": "Barbie-Paardrijclub-1.0.1-win-x64.zip",
+        "platform": "win32",
+        "arch": "x64",
+        "filesChecked": 488,
+        "runtimeFiles": 416,
+        "symlinksChecked": 0,
+        "asarSha256": "824dc243ca3c3e1590bb0cc244131358d78914f2a0abef7f5754e5c51164db04",
+        "status": "passed",
+        "signedBinariesChecked": 0
+      }
+    ],
+    "appImage": {
+      "extraction": "passed",
+      "runtimeAndAsar": "passed",
+      "strictLauncher": "passed",
+      "originalIcons": "passed",
+      "actualSandboxedSkipSmoke": "passed"
+    },
+    "windowsInstaller": {
+      "nsisCrc": "passed",
+      "embeddedArchiveExtraction": "passed",
+      "runtimeAndAsar": "passed",
+      "versionAndOriginalIconResources": "passed"
+    }
+  },
+  "macSigning": {
+    "kind": "ad-hoc",
+    "signer": "rcodesign 0.29.0",
+    "developerId": false,
+    "notarized": false,
+    "verification": "Independent Mach-O CodeDirectory code-page/special-slot hashes, nested code links, JIT entitlements and sealed resource hashes verified on Linux.",
+    "verificationLimitation": "Static integrity only. Apple codesign/Gatekeeper validation and macOS execution have not been performed.",
+    "rcodesignVerifyLimitation": "The rcodesign 0.29.0 verify command incorrectly parses the intentionally empty ad-hoc CMS; independent signature checks are the acceptance gate.",
+    "architectures": [
+      {
+        "arch": "arm64",
+        "status": "passed",
+        "codePages": 55538,
+        "specialSlots": 42,
+        "nestedCodeLinks": 10,
+        "sealedResourceHashes": 654,
+        "signedBinaries": 14
+      },
+      {
+        "arch": "x64",
+        "status": "passed",
+        "codePages": 56968,
+        "specialSlots": 42,
+        "nestedCodeLinks": 10,
+        "sealedResourceHashes": 654,
+        "signedBinaries": 14
+      }
+    ]
+  },
+  "previousReleasePreserved": true,
+  "linuxExecution": {
+    "evidence": "evidence/native/1.0.1/linux/summary.json",
+    "artifactSha256": "9a6419d1bfb229c31377189218a715e6b745073e0ba690ca65adb76e458dd0ff",
+    "scope": "Actual sandboxed AppImage; two-second keyboard holds skipped three logos and Intro, ordinary preferences/name input, original icon, version, isolated origin/SAB and Intro audio-device removal.",
+    "limits": [
+      "Focused smoke only: startup logos, preferences, name entry and Intro movie skip. No additional race or full campaign.",
+      "Keyboard E exercised in this native smoke. Pointer/gamepad methods and other cutscenes were not exercised in this run; consult separate browser and focused native evidence.",
+      "Audio stream lifecycle observed; sound was not listened to on a physical output device.",
+      "Test window was destroyed after smoke; this run does not validate in-game exit.",
+      "An initial harness import issue was corrected before the passing fresh-profile run; retained in harness-startup-error.json."
+    ]
+  },
+  "archiveCompression": {
+    "level": 6,
+    "appImage": "Retained final AppImage from initial build; only unfinished level9 tar compression was stopped. All other final archives use supported level6 override.",
+    "cpuAffinity": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ]
+  },
+  "limits": [
+    "Windows and macOS package validation is static; no new Windows/Wine or macOS execution.",
+    "Windows installer was not executed. Mac ad-hoc signing does not establish Apple Gatekeeper acceptance or notarization.",
+    "Native1.0.1 smoke did not repeat Race, manual, save transfer/persistence or normal in-game quit; those broader1.0.0 results remain historical."
+  ],
+  "evidence": [
+    {
+      "path": "desktop/release.json",
+      "sha256": "bce67074bb47a311ec0244ba824f988967a51e1d46e6339be73af1846eb34bc2"
+    },
+    {
+      "path": "native-builds/1.0.1/release-manifest.json",
+      "sha256": "e90d91ff746633d9370ef575fd4bd45265f83d9ad64fa3a08025684d1cdd9d4c"
+    },
+    {
+      "path": "native-builds/1.0.1/SHA256SUMS.txt",
+      "sha256": "c3c0b96215778ec1ce1802d9d565167ec36970ce0e58fb288b6327e0daecbeca"
+    },
+    {
+      "path": "native-builds/1.0.1/README.txt",
+      "sha256": "10961e1d27ac9266378f3d3d096065c6db4b735735ebf39b299d7634bb8174cf"
+    },
+    {
+      "path": "docs/native-builds.md",
+      "sha256": "190b6842d6cb7c4a19d423d9cb1c18641ef46f59c870c01681a8faa218c7b9e1"
+    },
+    {
+      "path": "evidence/native/1.0.1/linux/summary.json",
+      "sha256": "73a9636176cda53d3d0524fc9115e7cf0d3b0bbcf3ef13254c71bdc8d1fc3ed8"
+    },
+    {
+      "path": "evidence/native/1.0.1/linux/verification.json",
+      "sha256": "23504cc9346f1343ada8e405c9a95f7d98873b260a6fd0a2ca3c6216cca87b19"
+    },
+    {
+      "path": "evidence/native/1.0.1/windows/metadata.json",
+      "sha256": "8c0bb7afa3f3c59962bd8c329140f6615cebd83ed7948e041d116455777cbd5d"
+    },
+    {
+      "path": "evidence/native/1.0.1/windows/installer-metadata.json",
+      "sha256": "33c9d9abb09254d87e7a9f454b48320222b64f0748387a8931f59efa52465c80"
+    },
+    {
+      "path": "evidence/native/1.0.1/packaging/archive-payload-checks.json",
+      "sha256": "3d527ee68f39478cb72e5d15de0a4816aea421ebbddb1cd6b3a274b31e5e9aa3"
+    },
+    {
+      "path": "evidence/native/1.0.1/packaging/appimage-payload-check.json",
+      "sha256": "3aed5698e470cee20ab3068e655e9c4fb53bc0159948985ac3120dbd6cdb7405"
+    },
+    {
+      "path": "evidence/native/1.0.1/packaging/appimage-launcher-check.json",
+      "sha256": "7b6f30be2c9bc9d152f871fa0dc9bc6ce0108fd4ea6a8876e7e542b572e275e4"
+    },
+    {
+      "path": "evidence/native/1.0.1/packaging/windows-installer-payload-check.json",
+      "sha256": "3aed5698e470cee20ab3068e655e9c4fb53bc0159948985ac3120dbd6cdb7405"
+    },
+    {
+      "path": "evidence/native/1.0.1/packaging/preserved-1.0.0-check.json",
+      "sha256": "8fc6e501dc56b97ed0d3aec54bda1540fc9107e056f9e76243f37773ae8646f3"
+    },
+    {
+      "path": "evidence/native/1.0.1/packaging/build-all.log",
+      "sha256": "8c17f9d5c2a2992a5b99ba894286218b6920adbbcaee2488bcd42f801e21a7af"
+    },
+    {
+      "path": "evidence/native/1.0.1/packaging/build-initial-level9.log",
+      "sha256": "dc4e43ea71fcc6a7ba8a012519ce3feaedb78fdb26f2f5c6910a3215f43c3eaf"
+    }
+  ]
+}

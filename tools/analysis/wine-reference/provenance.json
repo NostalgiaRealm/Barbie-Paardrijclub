@@ -1,0 +1,16 @@
+{
+  "references": [
+    {
+      "source": "https://raw.githubusercontent.com/wine-mirror/wine/c7803b885b2c837984e7b05b1d736e530c0c8a22/dlls/dplayx/dplayx.idl",
+      "revision": "c7803b885b2c837984e7b05b1d736e530c0c8a22",
+      "sha256": "792affa7c12834dec6fc699b9592995510a5b8d32cd64e1323251c79743fc5a5",
+      "purpose": "Read-only ABI cross-check; actual shipped call instructions authoritative"
+    },
+    {
+      "source": "https://raw.githubusercontent.com/wine-mirror/wine/f3c34daaeb1515728a9d059805e51b80194f61d9/include/wine/dplaysp.h",
+      "revision": "f3c34daaeb1515728a9d059805e51b80194f61d9",
+      "sha256": "c8fba59553f4fdd38b5287f65f760169811b8b923a325e11cb45147741b1b915",
+      "purpose": "Exact IDirectPlaySP vtable ABI cross-check"
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+{
+  "scope": "Bounded Windows package startup under Wine, not native Windows compatibility certification.",
+  "wineVersion": "wine-11.20 (Staging)",
+  "prefix": "temp_work/native-test-wine-prefix",
+  "userDataWindows": "C:\\barbie-native-test-user-data",
+  "security": "Production sandbox remains enabled; no --no-sandbox or renderer-sandbox disabling flag. Wine menu/desktop export is disabled for this test process.",
+  "prepareOnly": false,
+  "packageMetadata": {
+    "status": "passed",
+    "executable": "native-builds/1.0.0/win-unpacked/barbiepaardrijclub.exe",
+    "sha256": "65978ea3f7ca69a30c2eeafab6a90f1192ca41517793381bba6890f7e5d68a83",
+    "machine": "AMD64",
+    "guiSubsystem": true,
+    "fileVersion": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "productVersion": [
+      1,
+      0,
+      0,
+      0
+    ],
+    "versionStrings": {
+      "CompanyName": "NostalgiaRealm",
+      "FileDescription": "Barbie Paardrijclub",
+      "FileVersion": "1.0.0",
+      "InternalName": "barbiepaardrijclub",
+      "LegalCopyright": "Copyright \u00a9 2026 NostalgiaRealm",
+      "OriginalFilename": "",
+      "ProductName": "Barbie Paardrijclub",
+      "ProductVersion": "1.0.0.0",
+      "SquirrelAwareVersion": "1"
+    },
+    "iconGroups": [
+      {
+        "resourceId": 1,
+        "language": 1033,
+        "images": [
+          {
+            "width": 16,
+            "height": 16,
+            "bytes": 343,
+            "sha256": "0612113b120e8b9a0c2f8f5f57cbe8a92758d686589b84d7321a6429b71ee7ec"
+          },
+          {
+            "width": 32,
+            "height": 32,
+            "bytes": 973,
+            "sha256": "d74701ae38be20872c14a02be51aa905f468db1e996a8c4194ce51620ce47d61"
+          },
+          {
+            "width": 48,
+            "height": 48,
+            "bytes": 1096,
+            "sha256": "d7b2d90640e711fa5754e68efebb48010b28ba30c74926a11ecef61bc02e92b4"
+          },
+          {
+            "width": 64,
+            "height": 64,
+            "bytes": 1106,
+            "sha256": "d90399a8eb64848930744d23c88105749b31c914c3ff01af3dca927d85329cc2"
+          },
+          {
+            "width": 128,
+            "height": 128,
+            "bytes": 1373,
+            "sha256": "e04d41096270966e66e856de7959db515e7c0c847b27f70cb8fc497b7e7b657c"
+          },
+          {
+            "width": 256,
+            "height": 256,
+            "bytes": 1876,
+            "sha256": "eb19c78ee858a34ab33e09b8314390e0dfb577cf38a4fccbf0f78387d6788226"
+          }
+        ],
+        "matchesDerivedOriginal": true
+      }
+    ],
+    "derivedIcon": {
+      "path": "desktop/icons/windows.ico",
+      "sha256": "e54fb0da7eced65b3b88996c87320b8b21a6ae78bf0981fc0e8ade39318c10b3"
+    },
+    "scope": "PE architecture, version/product metadata and embedded original-art icon payloads; independent of Wine execution."
+  },
+  "ownedDisplay": ":3",
+  "launchArguments": [
+    "wine",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/native-builds/1.0.0/win-unpacked/barbiepaardrijclub.exe",
+    "--game-debug",
+    "--remote-debugging-address=127.0.0.1",
+    "--remote-debugging-port=0",
+    "--enable-logging=stderr"
+  ],
+  "endpointReadyAfterSeconds": 2.204,
+  "launcherExitCodeAtObservation": null,
+  "cdpEndpoint": "ws://127.0.0.1:45137/devtools/browser/4383ad96-1b9f-4709-80a3-053651215529",
+  "rendererDriverExitCode": 1,
+  "renderer": {
+    "scope": "Windows packaged Electron application under Wine: secure origin, worker/native startup, original options and captured startup audio only. This does not certify real Windows execution or physical speaker output.",
+    "status": "failed",
+    "error": "browserType.connectOverCDP: Timeout 15000ms exceeded.\nCall log:\n\u001b[2m  - <ws connecting> ws://127.0.0.1:45137/devtools/browser/4383ad96-1b9f-4709-80a3-053651215529\u001b[22m\n\u001b[2m  - <ws connected> ws://127.0.0.1:45137/devtools/browser/4383ad96-1b9f-4709-80a3-053651215529\u001b[22m\n\n    at /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/native/check-windows-renderer.mjs:19:25",
+    "errors": [],
+    "console": [],
+    "responses": []
+  },
+  "status": "wine-runtime-not-validated",
+  "screenshotExitCode": 0,
+  "elapsedSeconds": 17.578,
+  "runtimeLogSha256": "9282bff9b0da5fa4101f7c307b24403aa63909b785525565f206b83271c69fd8",
+  "runtimeLogTail": [
+    "0388:warn:threadname:NtSetInformationThread Thread renamed to L\"GpuWatchdog\"",
+    "0380:warn:module:find_builtin_dll cannot find builtin library for L\"\\\\??\\\\Z:\\\\home\\\\rick\\\\Documents\\\\Rebuilds\\\\Barbie Paardrijclub\\\\native-builds\\\\1.0.0\\\\win-unpacked\\\\dxcompiler.dll\"",
+    "0380:warn:module:LdrGetProcedureAddress \"FlsGetValue2\" (ordinal 0) not found in L\"C:\\\\windows\\\\system32\\\\kernelbase.dll\"",
+    "0380:warn:ntdll:EtwEventRegister ({5c65fe8c-9f96-4bfd-9a87-9f8ebd45da64}, 00006FFFF62E1C90, 00006FFFF7AC1EE0, 00006FFFF7AC1EE0) stub.",
+    "038c:warn:winediag:loader_init wine-staging 11.20 is a testing version containing experimental patches.",
+    "0390:warn:winediag:loader_init wine-staging 11.20 is a testing version containing experimental patches.",
+    "038c:warn:threadname:NtSetInformationThread Thread renamed to L\"ThreadPoolServiceThread\"",
+    "0394:warn:winediag:loader_init wine-staging 11.20 is a testing version containing experimental patches.",
+    "0390:warn:threadname:NtSetInformationThread Thread renamed to L\"ThreadPoolForegroundWorker\"",
+    "0398:warn:winediag:loader_init wine-staging 11.20 is a testing version containing experimental patches.",
+    "0394:warn:threadname:NtSetInformationThread Thread renamed to L\"ThreadPoolPresentationWorker\"",
+    "039c:warn:winediag:loader_init wine-staging 11.20 is a testing version containing experimental patches.",
+    "0398:warn:threadname:NtSetInformationThread Thread renamed to L\"ThreadPoolAudioWorker\"",
+    "03a0:warn:winediag:loader_init wine-staging 11.20 is a testing version containing experimental patches.",
+    "039c:warn:threadname:NtSetInformationThread Thread renamed to L\"ThreadPoolBackgroundWorker\"",
+    "03a0:warn:threadname:NtSetInformationThread Thread renamed to L\"Chrome_ChildIOThread\"",
+    "03a4:warn:winediag:loader_init wine-staging 11.20 is a testing version containing experimental patches.",
+    "03a4:warn:threadname:NtSetInformationThread Thread renamed to L\"VizCompositorThread\"",
+    "0024:warn:debugstr:OutputDebugStringA \"[32:1113/223057.250:WARNING:content\\\\browser\\\\gpu\\\\gpu_process_host.cc:1066] Reinitialized the GPU process after a crash. The reported initialization time was 0 ms\\n\"",
+    "0024:warn:seh:dispatch_exception \"[32:1113/223057.250:WARNING:content\\\\browser\\\\gpu\\\\gpu_process_host.cc:1066] Reinitialized the GPU process after a crash. The reported initialization time was 0 ms\\n\"",
+    "[32:1113/223057.250:WARNING:content\\browser\\gpu\\gpu_process_host.cc:1066] Reinitialized the GPU process after a crash. The reported initialization time was 0 ms",
+    "03a4:warn:dwmapi:get_display_frequency Failed to query display frequency, returning a fallback value.",
+    "03a4:warn:dwmapi:get_display_frequency Failed to query display frequency, returning a fallback value.",
+    "03a4:warn:dwmapi:get_display_frequency Failed to query display frequency, returning a fallback value.",
+    "03a4:warn:dwmapi:get_display_frequency Failed to query display frequency, returning a fallback value.",
+    "03a4:warn:dwmapi:get_display_frequency Failed to query display frequency, returning a fallback value.",
+    "03a4:warn:dwmapi:get_display_frequency Failed to query display frequency, returning a fallback value.",
+    "03a4:warn:dwmapi:get_display_frequency Failed to query display frequency, returning a fallback value.",
+    "03a4:warn:dwmapi:get_display_frequency Failed to query display frequency, returning a fallback value.",
+    "03a4:warn:dwmapi:get_display_frequency Failed to query display frequency, returning a fallback value.",
+    "03a4:warn:dwmapi:get_display_frequency Failed to query display frequency, returning a fallback value.",
+    "03a4:warn:dwmapi:get_display_frequency Failed to query display frequency, returning a fallback value.",
+    "013c:warn:ntdll:NtPowerInformation Unimplemented NtPowerInformation action: 12",
+    "013c:warn:ntdll:NtPowerInformation Unimplemented NtPowerInformation action: 12",
+    "013c:warn:ntdll:NtPowerInformation Unimplemented NtPowerInformation action: 12",
+    "03a4:warn:dwmapi:get_display_frequency Failed to query display frequency, returning a fallback value.",
+    "013c:warn:ntdll:NtPowerInformation Unimplemented NtPowerInformation action: 12",
+    "013c:warn:ntdll:NtPowerInformation Unimplemented NtPowerInformation action: 12",
+    "013c:warn:ntdll:NtPowerInformation Unimplemented NtPowerInformation action: 12",
+    "013c:warn:ntdll:NtPowerInformation Unimplemented NtPowerInformation action: 12",
+    "013c:warn:ntdll:NtPowerInformation Unimplemented NtPowerInformation action: 12",
+    "013c:warn:file:NtQueryAttributesFile L\"\\\\??\\\\C:\\\\barbie-native-test-user-data\\\\Local State\" not found (c0000034)",
+    "013c:warn:file:NtQueryAttributesFile L\"\\\\??\\\\C:\\\\barbie-native-test-user-data\\\\f95ca090-f2a9-4828-a6de-baadeadc4f2e.tmp\" not found (c0000034)",
+    "013c:warn:file:NtQueryAttributesFile L\"\\\\??\\\\C:\\\\barbie-native-test-user-data\\\\Preferences\" not found (c0000034)",
+    "013c:warn:file:NtQueryAttributesFile L\"\\\\??\\\\C:\\\\barbie-native-test-user-data\\\\d2362c9f-bd22-443c-bebe-c40fedc5b649.tmp\" not found (c0000034)",
+    "0218:warn:file:NtQueryAttributesFile L\"\\\\??\\\\C:\\\\barbie-native-test-user-data\\\\Network\\\\Network Persistent State\" not found (c0000034)",
+    "0218:warn:file:NtQueryAttributesFile L\"\\\\??\\\\C:\\\\barbie-native-test-user-data\\\\Network\\\\37d317ce-3900-49e1-a6c5-b8484f791e9b.tmp\" not found (c0000034)",
+    "013c:warn:ntdll:NtPowerInformation Unimplemented NtPowerInformation action: 12",
+    "013c:warn:ntdll:NtPowerInformation Unimplemented NtPowerInformation action: 12",
+    "013c:warn:ntdll:NtPowerInformation Unimplemented NtPowerInformation action: 12",
+    "013c:warn:ntdll:NtPowerInformation Unimplemented NtPowerInformation action: 12",
+    "013c:warn:ntdll:NtPowerInformation Unimplemented NtPowerInformation action: 12",
+    "013c:warn:ntdll:NtPowerInformation Unimplemented NtPowerInformation action: 12",
+    "03a4:warn:dwmapi:get_display_frequency Failed to query display frequency, returning a fallback value.",
+    "03a4:warn:dwmapi:get_display_frequency Failed to query display frequency, returning a fallback value."
+  ],
+  "isolatedWineServerStopExitCode": 0,
+  "launcherFinalExitCode": 0,
+  "ownedDisplayClosed": true,
+  "protectedPrefixRegistryBefore": {
+    "original-game-prefix/system.reg": "63fbd3a28f7d606ed2c38a8f399d8b138976fdf42e1570b743282b38e3bb39a9",
+    "original-game-prefix/user.reg": "eee607d2429b6209430fd2053948ddc0d79d02b1615aed00de9138c91e2b6b3f",
+    "original-game-prefix/userdef.reg": "9a2245e50fce09ea9d73725bed8c40cab9bf317a04fad2535f83965096e03594",
+    "default-user-prefix/system.reg": "74068c885cfdc20551db7b563f8e31ead7538325f4e4543ce3bacebc2263d8e8",
+    "default-user-prefix/user.reg": "c7ada7d4d859e0e4577ec802658b74fafaaf777bf1c92340298b04fc34330143",
+    "default-user-prefix/userdef.reg": "70b3c3e8ff19c01b2fc64a1da1ee6ecb07ab7445cae05e679a99eb8ab6f6b352"
+  },
+  "protectedPrefixRegistryAfter": {
+    "original-game-prefix/system.reg": "63fbd3a28f7d606ed2c38a8f399d8b138976fdf42e1570b743282b38e3bb39a9",
+    "original-game-prefix/user.reg": "eee607d2429b6209430fd2053948ddc0d79d02b1615aed00de9138c91e2b6b3f",
+    "original-game-prefix/userdef.reg": "9a2245e50fce09ea9d73725bed8c40cab9bf317a04fad2535f83965096e03594",
+    "default-user-prefix/system.reg": "74068c885cfdc20551db7b563f8e31ead7538325f4e4543ce3bacebc2263d8e8",
+    "default-user-prefix/user.reg": "c7ada7d4d859e0e4577ec802658b74fafaaf777bf1c92340298b04fc34330143",
+    "default-user-prefix/userdef.reg": "70b3c3e8ff19c01b2fc64a1da1ee6ecb07ab7445cae05e679a99eb8ab6f6b352"
+  },
+  "protectedPrefixRegistryUnchanged": true
+}

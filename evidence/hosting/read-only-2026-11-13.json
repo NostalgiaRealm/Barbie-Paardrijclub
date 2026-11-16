@@ -1,0 +1,127 @@
+{
+  "scope": "Read-only SSH and HTTPS hosting preparation; no server files/configuration were changed",
+  "checked_utc": "2026-11-13T18:10:45Z",
+  "ssh": {
+    "alias": "Debian",
+    "account": "rick",
+    "uid": 1000,
+    "agent_socket": "/run/user/1000/gcr/ssh",
+    "batch_authentication": "passed",
+    "sudo_noninteractive": "unavailable: password required"
+  },
+  "nginx": {
+    "version": "1.26.3",
+    "binary": "/usr/sbin/nginx",
+    "worker_user": "www-data",
+    "site": "/etc/nginx/sites-available/games.nostalgiarealm.com",
+    "site_sha256": "33e54e49f7405d65a7628f507083810b79881bf5e81d79d9e53c0098fda1e8bb",
+    "enabled_symlink": "/etc/nginx/sites-enabled/games.nostalgiarealm.com",
+    "barbie_location_present": false,
+    "fallback": "location / returns404",
+    "cache_control": "no-cache always",
+    "keepalive_requests": 10000,
+    "http_redirect": "301 https://$host$request_uri",
+    "tls_protocols": [
+      "TLSv1.2",
+      "TLSv1.3"
+    ],
+    "isolation": "Maisy location only; no global COOP/COEP",
+    "symlink_restriction_in_read_configs": false
+  },
+  "paths": [
+    {
+      "path": "/var/www/games.nostalgiarealm.com",
+      "owner": "root:root",
+      "mode": "0755",
+      "rick_writable": false
+    },
+    {
+      "path": "/var/www/games.nostalgiarealm.com/barbiepaardrijclub",
+      "exists": false
+    },
+    {
+      "path": "/var/www/games.nostalgiarealm.com/a2racer4",
+      "owner": "rick:www-data",
+      "mode": "0755",
+      "type": "directory"
+    },
+    {
+      "path": "/var/www/games.nostalgiarealm.com/maisysplayhouse",
+      "owner": "rick:www-data",
+      "mode": "0755",
+      "type": "directory"
+    },
+    {
+      "path": "/home/rick/maisy-upload",
+      "exists": true,
+      "rick_writable": true
+    },
+    {
+      "path": "/home/rick/barbiepaardrijclub-upload",
+      "exists": false
+    }
+  ],
+  "filesystem": {
+    "device": 2066,
+    "total_bytes": 1966309933056,
+    "used_bytes": 205553958912,
+    "available_bytes": 1660797374464,
+    "free_inodes": 120800766,
+    "total_inodes": 122003456
+  },
+  "remote_tools": [
+    "/usr/bin/rsync",
+    "/usr/bin/sha256sum",
+    "/usr/bin/python3",
+    "/usr/sbin/nginx",
+    "/usr/bin/flock"
+  ],
+  "mime": {
+    "js": "application/javascript",
+    "json": "application/json",
+    "wasm": "application/wasm",
+    "wav": "audio/wav (site addition)",
+    "ttf": "font/ttf (site addition)",
+    "mp3": "audio/mpeg",
+    "ogg": "audio/ogg",
+    "mp4": "video/mp4"
+  },
+  "public_head_checks": [
+    {
+      "url": "https://games.nostalgiarealm.com/barbiepaardrijclub",
+      "curl_exit": 0,
+      "http": 404,
+      "content_type": "text/html",
+      "cache_control": "no-cache"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/barbiepaardrijclub/",
+      "curl_exit": 0,
+      "http": 404,
+      "content_type": "text/html",
+      "cache_control": "no-cache"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/maisysplayhouse/",
+      "curl_exit": 0,
+      "http": 200,
+      "cache_control": "no-cache",
+      "coop": "same-origin",
+      "coep": "require-corp",
+      "corp": "same-origin",
+      "accept_ranges": "bytes"
+    },
+    {
+      "url": "https://games.nostalgiarealm.com/a2racer4/",
+      "curl_exit": 0,
+      "http": 200,
+      "cache_control": "no-cache",
+      "accept_ranges": "bytes"
+    }
+  ],
+  "credential_handling": "No private key, password, certificate private material, or other credentials read or saved",
+  "tool_versions": {
+    "rsync": "3.5.0 protocol32",
+    "GNU coreutils": "9.7"
+  }
+}

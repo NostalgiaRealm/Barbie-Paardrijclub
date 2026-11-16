@@ -1,0 +1,225 @@
+{
+  "status": "complete-required-focused-audio-checks",
+  "scope": "Supplied original indexed native/authored audio paths, complete assets, controlled cue contracts, measured browser audio boundary and bounded video sync. General gameplay remains race-only; no full campaign or physical-speaker timing claim. Public delivery is a separate deployment gate.",
+  "summary": {
+    "wave_assets": 995,
+    "video_audio_assets": 14,
+    "native_call_records": 699,
+    "native_dispatch_calls": 215,
+    "native_load_preload_calls": 97,
+    "script_sound_calls": 49,
+    "animation_frame_cues": 11,
+    "selector_groups": 35,
+    "symbolic_call_sites": 47,
+    "scene_classes": 27,
+    "controlled_selector_cases": 1198,
+    "shared_native_playback_contracts": 5,
+    "distinct_native_names_conservative": 680,
+    "native_lookup_names": 908,
+    "missing_original_names_preserved": 30,
+    "differing_duplicate_pcm_groups_checked": 21,
+    "wave_preload_only": 5,
+    "wave_nonaudio_raw_references": 9,
+    "wave_targeted_residual_not_selected": 255,
+    "selected_audio_video_paths": 7,
+    "audio_video_paths_not_selected": 7,
+    "complete_native_wave_playbacks": 995,
+    "complete_native_video_playbacks": 14,
+    "native_video_sync_checks": 14,
+    "actual_browser_intro_sync_checks": 1,
+    "actual_browser_output_cases": 12,
+    "required_mapping_gaps": 0,
+    "legacy_waveout_browser_output_cases": 10,
+    "native_output_driver": "same-independent-shared-ring-renderer-as-browser",
+    "shared_ring_controlled_kernel_cases": 20,
+    "shared_ring_original_pcm_frames": 56579553
+  },
+  "cue_map": {
+    "path": "docs/audio-cue-map.json",
+    "sha256": "77f54b854c3c0add5a7686fcc25cfcf062d00a6a5cc6c436897b9ce22b8a9c7a"
+  },
+  "checks": {
+    "native_assets": {
+      "path": "evidence/audio-host/native-assets-ring/report.json",
+      "sha256": "dbd5d7218146cbf310eda761e26c3650a99481cf50d7a628434dddb0b25dd5e3"
+    },
+    "native_cues": {
+      "path": "evidence/audio-host/native-cues-ring/report.json",
+      "sha256": "81b731c0b6387fd7112abc6582da3648a12544b652059a24278b31b4064ded39"
+    },
+    "selector_join": {
+      "path": "original-game-decompiled/authored-content/native-evidence/expanded-selector-validation.json",
+      "sha256": "0407e94d70c8ffdeacc9ab8d55e3cabd78413499f349a7b79b729ea5c1cdf46f"
+    },
+    "residual_namespace": {
+      "path": "original-game-decompiled/authored-content/native-evidence/residual-proof/closure.json",
+      "sha256": "a54bfeac826684cafb266a59a10532a6041a65da0a240321dd68f02b7590fa19"
+    },
+    "exact_video_paths": {
+      "path": "original-game-decompiled/authored-content/native-evidence/residual-proof/video-paths.json",
+      "sha256": "a49a3b32cce7d6e09395be38f687c9d29b864d1da879b044c5bbfcef48115270"
+    },
+    "legacy_waveout_browser_output": {
+      "path": "evidence/audio-host/browser-output/measurements.json",
+      "sha256": "583727976b7745d48ba6ff8b1786f7aa2b40025b6f1fec2f09a0658a24c47cc3"
+    },
+    "browser_focus_pause_resume": {
+      "path": "evidence/browser/focus-pause-resume-ring.json",
+      "sha256": "d8da413ba00a1b4c2357214cb4b95a046025cd7d2bbf2d22550c9843135efde2",
+      "result": "passed-native-frame-and-hardware-cursors-held-and-resumed"
+    },
+    "video_audio_sync": {
+      "path": "evidence/audio-host/av-measurements.json",
+      "sha256": "858a0066523b9d0a45d40143d6b2801a8340577934b32e7bbc208310bc60ac8a"
+    },
+    "shared_ring_driver": {
+      "kernel": {
+        "path": "evidence/audio-host/directsound-worklet/kernel.json",
+        "sha256": "f93d4a5ed1a6b4feec26bd73c162f6fbfa048b854daf4c2ed80764f962581b78"
+      },
+      "browser": {
+        "path": "evidence/audio-host/directsound-worklet/browser/measurements.json",
+        "sha256": "3ad5141743cf327a20656f928eef5ae44e346c88b29698fdd5850684d6dbab5b"
+      },
+      "capture": {
+        "path": "evidence/audio-host/directsound-worklet/browser/captures.json",
+        "sha256": "84f24b53d171ec237ea374ee3e228d0b86013ccddacd473cb893f52bf50803ae"
+      },
+      "native_commit": {
+        "path": "evidence/audio-host/native-dsound-ring-ring/runtime-locks.json",
+        "sha256": "81a5b94395833ebcc35d3a51ed1bb4ab1488db4f8a8a52599523502676674f86"
+      },
+      "native_contract": {
+        "path": "evidence/audio-host/native-dsound-ring/static-evidence.json",
+        "sha256": "0c9578f4bd443ce5564f128bbecc9ae87a6e2b6629991d1d6d2789395acf8044"
+      },
+      "actual_race": {
+        "path": "evidence/performance/race-ring-verification.json",
+        "sha256": "09bfc7d1b328e563d596a7dcac78119acb6c03016da68d02850a62505ef03c76"
+      }
+    }
+  },
+  "binding": {
+    "wasm": {
+      "path": "public/game/barbie.wasm",
+      "sha256": "f54b7bc2fc87faf8df4a81574ed228bb7803a5f475b33f9837bb7c99f41241c8"
+    },
+    "inputs": [
+      {
+        "path": "original-game-decompiled/authored-content/native-evidence/expanded-asset-ledger.json",
+        "sha256": "489cc2abead58d731df9986247ab727125d8e196f15d48890f2b0532851b8c23"
+      },
+      {
+        "path": "original-game-decompiled/authored-content/native-evidence/expanded-native-calls.json",
+        "sha256": "7efa6d2aa4b9f0747f6eb831f74a3d3e6325a4aa605d06e00d52f566b29ec615"
+      },
+      {
+        "path": "original-game-decompiled/authored-content/native-evidence/expanded-scene-associations.json",
+        "sha256": "b4f4c6846c0507739afc22de84ef73340632b9fe400e8b25b51b3826969eaa67"
+      },
+      {
+        "path": "original-game-decompiled/authored-content/native-evidence/expanded-cue-selections.json",
+        "sha256": "2fe10340a4530263f457408b63cc8d9434587aa9ea01ac872d0679da1cff3ab4"
+      },
+      {
+        "path": "original-game-decompiled/authored-content/native-evidence/expanded-selector-validation.json",
+        "sha256": "0407e94d70c8ffdeacc9ab8d55e3cabd78413499f349a7b79b729ea5c1cdf46f"
+      },
+      {
+        "path": "original-game-decompiled/authored-content/native-evidence/expanded-unreferenced-evidence.json",
+        "sha256": "0e59aaab7f56c2cc09affa6708a7021318602bf5fa3f0bf62b6e0e2ad9b8e46f"
+      },
+      {
+        "path": "original-game-decompiled/authored-content/native-evidence/residual-proof/namespace-audit.json",
+        "sha256": "6fb8331c0bdf37517fa37c87713ec9da0092eaf430e6190f947aab381e1190f3"
+      },
+      {
+        "path": "original-game-decompiled/authored-content/native-evidence/residual-proof/closure.json",
+        "sha256": "a54bfeac826684cafb266a59a10532a6041a65da0a240321dd68f02b7590fa19"
+      },
+      {
+        "path": "original-game-decompiled/authored-content/native-evidence/residual-proof/video-paths.json",
+        "sha256": "a49a3b32cce7d6e09395be38f687c9d29b864d1da879b044c5bbfcef48115270"
+      },
+      {
+        "path": "original-game-decompiled/authored-content/native-evidence/native-cue-semantics.json",
+        "sha256": "1ae34b3be7b7b1fa43caa4a0689d24a56c12b65b8110452500f674c29171806e"
+      },
+      {
+        "path": "original-game-decompiled/authored-content/hc-script-audio-cues.json",
+        "sha256": "64ffab2ccf26c577ac4bea53bfcf5da73cc6dc0d0e0a9d35cb094e2fe6186711"
+      },
+      {
+        "path": "original-game-decompiled/authored-content/hc-animation-audio-cues.json",
+        "sha256": "222a36dd661b4722c62e215d31f4edc2b2cb801c0ba59449f0c16957cf973221"
+      },
+      {
+        "path": "evidence/audio-host/native-assets-ring/report.json",
+        "sha256": "dbd5d7218146cbf310eda761e26c3650a99481cf50d7a628434dddb0b25dd5e3"
+      },
+      {
+        "path": "evidence/audio-host/native-cues-ring/report.json",
+        "sha256": "81b731c0b6387fd7112abc6582da3648a12544b652059a24278b31b4064ded39"
+      },
+      {
+        "path": "evidence/audio-host/browser-output/measurements.json",
+        "sha256": "583727976b7745d48ba6ff8b1786f7aa2b40025b6f1fec2f09a0658a24c47cc3"
+      },
+      {
+        "path": "evidence/audio-host/browser-output/captures.json",
+        "sha256": "8f1cf68b9882d4e725a5cd66cbb6221a038fd4380545b777da842d47222255e1"
+      },
+      {
+        "path": "evidence/browser/focus-pause-resume-ring.json",
+        "sha256": "d8da413ba00a1b4c2357214cb4b95a046025cd7d2bbf2d22550c9843135efde2"
+      },
+      {
+        "path": "evidence/audio-host/av-measurements.json",
+        "sha256": "858a0066523b9d0a45d40143d6b2801a8340577934b32e7bbc208310bc60ac8a"
+      },
+      {
+        "path": "evidence/audio-host/native-av-ring/capture.json",
+        "sha256": "0eccdec96eb505ed9a6b2156f73002ef974dc3098768299b05ddfd25687aeec8"
+      },
+      {
+        "path": "evidence/audio-host/browser-av-ring/capture.json",
+        "sha256": "264eb7894da3b00616a8f871a9bab696fe317f98619cae342167c10d141ace9b"
+      },
+      {
+        "path": "evidence/audio-host/directsound-worklet/kernel.json",
+        "sha256": "f93d4a5ed1a6b4feec26bd73c162f6fbfa048b854daf4c2ed80764f962581b78"
+      },
+      {
+        "path": "evidence/audio-host/directsound-worklet/browser/measurements.json",
+        "sha256": "3ad5141743cf327a20656f928eef5ae44e346c88b29698fdd5850684d6dbab5b"
+      },
+      {
+        "path": "evidence/audio-host/directsound-worklet/browser/captures.json",
+        "sha256": "84f24b53d171ec237ea374ee3e228d0b86013ccddacd473cb893f52bf50803ae"
+      },
+      {
+        "path": "evidence/audio-host/native-dsound-ring-ring/runtime-locks.json",
+        "sha256": "81a5b94395833ebcc35d3a51ed1bb4ab1488db4f8a8a52599523502676674f86"
+      },
+      {
+        "path": "evidence/audio-host/native-dsound-ring/static-evidence.json",
+        "sha256": "0c9578f4bd443ce5564f128bbecc9ae87a6e2b6629991d1d6d2789395acf8044"
+      },
+      {
+        "path": "evidence/performance/race-ring-verification.json",
+        "sha256": "09bfc7d1b328e563d596a7dcac78119acb6c03016da68d02850a62505ef03c76"
+      }
+    ],
+    "generator": {
+      "path": "tools/analysis/build_audio_map.py",
+      "sha256": "2c3e62bc4f8ad7b98c9ef477683bee7151ad944c70608bdaeb0558093c6b2a5a"
+    }
+  },
+  "verification_limits": [
+    "Original native branches and finite generators are preserved; controlled state tests do not claim every branch reached through normal navigation.",
+    "The255 targeted unused-WAVE proof and seven external movie unused classifications are restricted to valid shipped indexed paths. All assets remain included.",
+    "Individual Dutch speech was not transcribed or inferred from filenames; original scene/object/event association is authoritative.",
+    "Browser graph recordings measure actual encoded output and scheduling, not physical speakers. Exact video tolerances are retained per source.",
+    "Deployment URL, headers/ranges and public content hashes remain the release/deployment validation scope."
+  ]
+}

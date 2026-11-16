@@ -1,0 +1,66 @@
+{
+  "scope": "Only representative race; same original referentie profile, white Angel, Teresa. No other activity.",
+  "renderer": "Original supported GDI fallback; Wine on isolated Xvfb640x480x24",
+  "video": {
+    "file": "race-active-reference.mkv",
+    "sha256": "ead924f193ddbe3befca13224a7750277ed774781e2de06ea295400f8935cabd",
+    "probe": {
+      "programs": [],
+      "stream_groups": [],
+      "streams": [
+        {
+          "codec_name": "ffv1",
+          "width": 640,
+          "height": 480,
+          "pix_fmt": "bgr0",
+          "r_frame_rate": "30/1",
+          "nb_read_frames": "2100"
+        }
+      ],
+      "format": {
+        "start_time": "0.000000",
+        "duration": "70.000000",
+        "size": "1262654785"
+      }
+    },
+    "decode_verification": "ffmpeg -v error -i race-active-reference.mkv -f null -:exit0,no diagnostics",
+    "audio_track": false,
+    "comparison_input_start_approx_video_seconds": 28.35,
+    "timing_alignment_note": "Input start28.35s is approximate from file creation time; event-relative timing is exact monotonic record. Capture begins before flag/countdown; do not use pre-start frames as active race evidence."
+  },
+  "inputs": {
+    "file": "input.json",
+    "sha256": "353131d3fd4cda4d4ae1f2093bee198fd5017e4c05c1d4625602e92ecc81da35",
+    "max_scheduling_delay_seconds": 0.00014982299762777984,
+    "duration_seconds": 24.048814883004525,
+    "post_comparison_inputs": "Up held and Enter taps continued only to finish the same race and enable ordinary stable return; see exit-race-input.json and15-18 screenshots."
+  },
+  "active_evidence": [
+    "12-countdown.png",
+    "13-active-before-input.png",
+    "input-01.png",
+    "input-14.png",
+    "input-24.png"
+  ],
+  "normal_return": [
+    "16-finished-race.png",
+    "17-returning-stable.png",
+    "18-quit-prompt.png",
+    "19-normal-quit.png"
+  ],
+  "restoration": {
+    "installed_hd_path_restored": true,
+    "DirectDraw": 1,
+    "reference_process_exit": 0
+  },
+  "original_reference_exe": {
+    "sha256": "8ee045a381892bb0d9777b55aacd5e5894ef8110fad609204d6450d70e604782",
+    "matches_inventoried_original": true
+  },
+  "limitations": [
+    "Video has no recorded audio track. This does not establish audio audibility.",
+    "30fps is capture cadence, not measured original game render throughput.",
+    "Observed original under Wine/GDI, not original DirectDraw hardware.",
+    "Earlier race-reference-short.mkv remained pre-race and must not be relabeled active."
+  ]
+}

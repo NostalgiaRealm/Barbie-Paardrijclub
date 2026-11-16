@@ -1,0 +1,1840 @@
+{
+  "status": "passed",
+  "driver": "independent-shared-ring",
+  "method": "Independent ffmpeg decoded source PCM correlated against native/browser output in nine audible windows; identical centered7tap moving average at22050Hz is used only for the timing estimator, retaining raw waveform correlations separately. This suppresses interpolation/high-frequency phase differences, including quiet MH4/MH6 windows; it does not claim bit-identical FFmpeg and original Smacker output. Per-frame timing compared with original10fps file cadence. Native audio tolerance is one source frame plus20ms; browser adds40ms for MediaRecorder and rendering boundary. These tolerances are explicit bounds, not physical audiovisual latency measurements.",
+  "inputs": [
+    {
+      "path": "evidence/audio-host/native-av-ring/capture.json",
+      "sha256": "0eccdec96eb505ed9a6b2156f73002ef974dc3098768299b05ddfd25687aeec8"
+    },
+    {
+      "path": "evidence/audio-host/browser-av-ring/capture.json",
+      "sha256": "264eb7894da3b00616a8f871a9bab696fe317f98619cae342167c10d141ace9b"
+    },
+    {
+      "path": "tools/audio/measure-av.py",
+      "sha256": "69abccf445013c46a6290309168086bd26ac23d60bb36fe9bd6305b3b0accae3"
+    }
+  ],
+  "native": [
+    {
+      "source": "original-game-decompiled/original/disc/Resources/SMK/ApplePickAnim.smk",
+      "sourceSha256": "6e4e4fc6048b968aba2da3291124c6d63459b05f3d309ade39f5c6944cbb84d0",
+      "frames": 76,
+      "frameMs": 100.0,
+      "frameMaxAbsoluteDeadlineErrorMs": 11.138000006200855,
+      "audibleWindowCount": 9,
+      "driftSpanMs": 6124.444444444444,
+      "minCorrelation": 0.9235036655508271,
+      "minAudioLagMs": 7.595047619047612,
+      "maxAudioLagMs": 7.640399092970984,
+      "audioDriftRangeMs": 0.0453514739233718,
+      "windows": [
+        {
+          "sourceTimeMs": 624.9433106575964,
+          "outputTimeMs": 632.562358276644,
+          "lagMs": 7.595047619047612,
+          "correlation": 0.963614963534592
+        },
+        {
+          "sourceTimeMs": 874.9206349206348,
+          "outputTimeMs": 882.5396825396825,
+          "lagMs": 7.595047619047612,
+          "correlation": 0.9550726310438594
+        },
+        {
+          "sourceTimeMs": 2499.7732426303855,
+          "outputTimeMs": 2507.3922902494332,
+          "lagMs": 7.5950476190480565,
+          "correlation": 0.9235036655508271
+        },
+        {
+          "sourceTimeMs": 3249.7052154195007,
+          "outputTimeMs": 3257.369614512472,
+          "lagMs": 7.640399092970984,
+          "correlation": 0.9490437692664979
+        },
+        {
+          "sourceTimeMs": 3874.6485260770974,
+          "outputTimeMs": 3882.312925170068,
+          "lagMs": 7.64039909297054,
+          "correlation": 0.9839471624491587
+        },
+        {
+          "sourceTimeMs": 4124.625850340136,
+          "outputTimeMs": 4132.2902494331065,
+          "lagMs": 7.64039909297054,
+          "correlation": 0.9873505450550591
+        },
+        {
+          "sourceTimeMs": 4874.557823129252,
+          "outputTimeMs": 4882.1768707483,
+          "lagMs": 7.595047619047612,
+          "correlation": 0.9611673222810548
+        },
+        {
+          "sourceTimeMs": 6124.444444444444,
+          "outputTimeMs": 6132.063492063492,
+          "lagMs": 7.595047619047612,
+          "correlation": 0.9649099561911965
+        },
+        {
+          "sourceTimeMs": 6749.3877551020405,
+          "outputTimeMs": 6757.006802721088,
+          "lagMs": 7.595047619047612,
+          "correlation": 0.963614785481212
+        }
+      ],
+      "rawWaveform": {
+        "metrics": {
+          "audibleWindowCount": 9,
+          "driftSpanMs": 6124.444444444443,
+          "minCorrelation": 0.6802777012699507,
+          "minAudioLagMs": 7.595047619047612,
+          "maxAudioLagMs": 7.640399092971428,
+          "audioDriftRangeMs": 0.04535147392381589
+        },
+        "windows": [
+          {
+            "sourceTimeMs": 374.96598639455783,
+            "outputTimeMs": 382.6303854875284,
+            "lagMs": 7.64039909297054,
+            "correlation": 0.8611858439450328
+          },
+          {
+            "sourceTimeMs": 874.9206349206348,
+            "outputTimeMs": 882.5850340136054,
+            "lagMs": 7.64039909297054,
+            "correlation": 0.8570150924505925
+          },
+          {
+            "sourceTimeMs": 2499.7732426303855,
+            "outputTimeMs": 2507.3922902494332,
+            "lagMs": 7.5950476190480565,
+            "correlation": 0.6802777012699507
+          },
+          {
+            "sourceTimeMs": 3249.7052154195007,
+            "outputTimeMs": 3257.369614512472,
+            "lagMs": 7.640399092970984,
+            "correlation": 0.7150612462466983
+          },
+          {
+            "sourceTimeMs": 3874.6485260770974,
+            "outputTimeMs": 3882.267573696145,
+            "lagMs": 7.595047619047612,
+            "correlation": 0.7756109190074757
+          },
+          {
+            "sourceTimeMs": 4124.625850340136,
+            "outputTimeMs": 4132.2902494331065,
+            "lagMs": 7.64039909297054,
+            "correlation": 0.8012020445883171
+          },
+          {
+            "sourceTimeMs": 4874.557823129252,
+            "outputTimeMs": 4882.1768707483,
+            "lagMs": 7.595047619047612,
+            "correlation": 0.7119790754066412
+          },
+          {
+            "sourceTimeMs": 6124.444444444444,
+            "outputTimeMs": 6132.108843537415,
+            "lagMs": 7.64039909297054,
+            "correlation": 0.8262993600432245
+          },
+          {
+            "sourceTimeMs": 6499.4104308390015,
+            "outputTimeMs": 6507.074829931973,
+            "lagMs": 7.640399092971428,
+            "correlation": 0.8615005994478709
+          }
+        ]
+      },
+      "tolerances": {
+        "audioAbsoluteLagMs": 120.0,
+        "audioDriftRangeMs": 20,
+        "frameDeadlineErrorMs": 20,
+        "minimumCorrelation": 0.9
+      },
+      "passed": true
+    },
+    {
+      "source": "original-game-decompiled/original/disc/Resources/SMK/BellMH1.smk",
+      "sourceSha256": "f3f1ddf18f958a5de8215865e04dd46467959a585e2ee39f7e41215c59308118",
+      "frames": 333,
+      "frameMs": 100.0,
+      "frameMaxAbsoluteDeadlineErrorMs": 12.588000054718577,
+      "audibleWindowCount": 9,
+      "driftSpanMs": 26497.596371882086,
+      "minCorrelation": 0.9630836016932782,
+      "minAudioLagMs": 9.000943310653042,
+      "maxAudioLagMs": 9.04629478457597,
+      "audioDriftRangeMs": 0.04535147392292771,
+      "windows": [
+        {
+          "sourceTimeMs": 2749.750566893424,
+          "outputTimeMs": 2758.8208616780043,
+          "lagMs": 9.04629478457597,
+          "correlation": 0.9965372248272618
+        },
+        {
+          "sourceTimeMs": 3749.659863945578,
+          "outputTimeMs": 3758.6848072562357,
+          "lagMs": 9.000943310653042,
+          "correlation": 0.9829928588272053
+        },
+        {
+          "sourceTimeMs": 10999.002267573696,
+          "outputTimeMs": 11008.027210884355,
+          "lagMs": 9.000943310653042,
+          "correlation": 0.9630836016932782
+        },
+        {
+          "sourceTimeMs": 11248.979591836734,
+          "outputTimeMs": 11258.004535147393,
+          "lagMs": 9.000943310653042,
+          "correlation": 0.9643714208925523
+        },
+        {
+          "sourceTimeMs": 15373.605442176871,
+          "outputTimeMs": 15382.675736961452,
+          "lagMs": 9.046294784575082,
+          "correlation": 0.9837510490226001
+        },
+        {
+          "sourceTimeMs": 21248.072562358277,
+          "outputTimeMs": 21257.097505668935,
+          "lagMs": 9.000943310653042,
+          "correlation": 0.9969530811490698
+        },
+        {
+          "sourceTimeMs": 24997.732426303854,
+          "outputTimeMs": 25006.757369614512,
+          "lagMs": 9.000943310653042,
+          "correlation": 0.9925650390370191
+        },
+        {
+          "sourceTimeMs": 28372.426303854878,
+          "outputTimeMs": 28381.451247165533,
+          "lagMs": 9.000943310653042,
+          "correlation": 0.9941176050232869
+        },
+        {
+          "sourceTimeMs": 29247.34693877551,
+          "outputTimeMs": 29256.37188208617,
+          "lagMs": 9.000943310653042,
+          "correlation": 0.9961569334505836
+        }
+      ],
+      "rawWaveform": {
+        "metrics": {
+          "audibleWindowCount": 9,
+          "driftSpanMs": 26497.596371882086,
+          "minCorrelation": 0.702836457629675,
+          "minAudioLagMs": 9.000943310653042,
+          "maxAudioLagMs": 9.046294784578635,
+          "audioDriftRangeMs": 0.045351473925592245
+        },
+        "windows": [
+          {
+            "sourceTimeMs": 2749.750566893424,
+            "outputTimeMs": 2758.8208616780043,
+            "lagMs": 9.04629478457597,
+            "correlation": 0.9711115683952917
+          },
+          {
+            "sourceTimeMs": 3749.659863945578,
+            "outputTimeMs": 3758.6848072562357,
+            "lagMs": 9.000943310653042,
+            "correlation": 0.9679009725471718
+          },
+          {
+            "sourceTimeMs": 10999.002267573696,
+            "outputTimeMs": 11008.027210884355,
+            "lagMs": 9.000943310653042,
+            "correlation": 0.8437071621165276
+          },
+          {
+            "sourceTimeMs": 14623.673469387755,
+            "outputTimeMs": 14632.743764172335,
+            "lagMs": 9.046294784575082,
+            "correlation": 0.702836457629675
+          },
+          {
+            "sourceTimeMs": 15373.605442176871,
+            "outputTimeMs": 15382.63038548753,
+            "lagMs": 9.000943310653042,
+            "correlation": 0.7753573946795732
+          },
+          {
+            "sourceTimeMs": 21248.072562358277,
+            "outputTimeMs": 21257.097505668935,
+            "lagMs": 9.000943310653042,
+            "correlation": 0.9724520202604897
+          },
+          {
+            "sourceTimeMs": 24997.732426303854,
+            "outputTimeMs": 25006.757369614512,
+            "lagMs": 9.000943310653042,
+            "correlation": 0.9859124985553124
+          },
+          {
+            "sourceTimeMs": 28247.437641723354,
+            "outputTimeMs": 28256.507936507936,
+            "lagMs": 9.046294784578635,
+            "correlation": 0.9715501662033442
+          },
+          {
+            "sourceTimeMs": 29247.34693877551,
+            "outputTimeMs": 29256.37188208617,
+            "lagMs": 9.000943310653042,
+            "correlation": 0.8807749449743183
+          }
+        ]
+      },
+      "tolerances": {
+        "audioAbsoluteLagMs": 120.0,
+        "audioDriftRangeMs": 20,
+        "frameDeadlineErrorMs": 20,
+        "minimumCorrelation": 0.9
+      },
+      "passed": true
+    },
+    {
+      "source": "original-game-decompiled/original/disc/Resources/SMK/BellMH2.smk",
+      "sourceSha256": "ce2dec57a4acd3ca3b815bbd9ec02f8d0d0b979890195c6bac1e9926df0790e9",
+      "frames": 271,
+      "frameMs": 100.0,
+      "frameMaxAbsoluteDeadlineErrorMs": 11.23599943597219,
+      "audibleWindowCount": 8,
+      "driftSpanMs": 21748.027210884353,
+      "minCorrelation": 0.9992848175843169,
+      "minAudioLagMs": 7.6403990930522525,
+      "maxAudioLagMs": 7.640399093053141,
+      "audioDriftRangeMs": 8.881784197001252e-13,
+      "windows": [
+        {
+          "sourceTimeMs": 2749.750566893424,
+          "outputTimeMs": 2757.4149659863947,
+          "lagMs": 7.640399093053141,
+          "correlation": 0.9999660849584326
+        },
+        {
+          "sourceTimeMs": 2999.7278911564626,
+          "outputTimeMs": 3007.3922902494332,
+          "lagMs": 7.640399093053141,
+          "correlation": 0.9999703236396584
+        },
+        {
+          "sourceTimeMs": 11623.945578231293,
+          "outputTimeMs": 11631.609977324264,
+          "lagMs": 7.6403990930522525,
+          "correlation": 0.9993954868141189
+        },
+        {
+          "sourceTimeMs": 13998.730158730157,
+          "outputTimeMs": 14006.394557823129,
+          "lagMs": 7.6403990930522525,
+          "correlation": 0.9999832498118577
+        },
+        {
+          "sourceTimeMs": 15373.605442176871,
+          "outputTimeMs": 15381.269841269841,
+          "lagMs": 7.6403990930522525,
+          "correlation": 0.9999888925848219
+        },
+        {
+          "sourceTimeMs": 17998.367346938776,
+          "outputTimeMs": 18006.031746031746,
+          "lagMs": 7.6403990930522525,
+          "correlation": 0.9999940533685224
+        },
+        {
+          "sourceTimeMs": 22122.993197278913,
+          "outputTimeMs": 22130.657596371882,
+          "lagMs": 7.6403990930522525,
+          "correlation": 0.9999587134012586
+        },
+        {
+          "sourceTimeMs": 24497.777777777777,
+          "outputTimeMs": 24505.442176870747,
+          "lagMs": 7.6403990930522525,
+          "correlation": 0.9992848175843169
+        }
+      ],
+      "rawWaveform": {
+        "metrics": {
+          "audibleWindowCount": 8,
+          "driftSpanMs": 20998.095238095237,
+          "minCorrelation": 0.9784846370792121,
+          "minAudioLagMs": 7.6403990930522525,
+          "maxAudioLagMs": 7.640399093055805,
+          "audioDriftRangeMs": 3.552713678800501e-12
+        },
+        "windows": [
+          {
+            "sourceTimeMs": 2749.750566893424,
+            "outputTimeMs": 2757.4149659863947,
+            "lagMs": 7.640399093053141,
+            "correlation": 0.9993447827123997
+          },
+          {
+            "sourceTimeMs": 2999.7278911564626,
+            "outputTimeMs": 3007.3922902494332,
+            "lagMs": 7.640399093053141,
+            "correlation": 0.9993059765099084
+          },
+          {
+            "sourceTimeMs": 11623.945578231293,
+            "outputTimeMs": 11631.609977324264,
+            "lagMs": 7.6403990930522525,
+            "correlation": 0.9916834188416477
+          },
+          {
+            "sourceTimeMs": 13998.730158730157,
+            "outputTimeMs": 14006.394557823129,
+            "lagMs": 7.6403990930522525,
+            "correlation": 0.9998214240324748
+          },
+          {
+            "sourceTimeMs": 15373.605442176871,
+            "outputTimeMs": 15381.269841269841,
+            "lagMs": 7.6403990930522525,
+            "correlation": 0.999912023260614
+          },
+          {
+            "sourceTimeMs": 17998.367346938776,
+            "outputTimeMs": 18006.031746031746,
+            "lagMs": 7.6403990930522525,
+            "correlation": 0.9998639510034725
+          },
+          {
+            "sourceTimeMs": 21873.015873015873,
+            "outputTimeMs": 21880.680272108842,
+            "lagMs": 7.6403990930522525,
+            "correlation": 0.9991985452053623
+          },
+          {
+            "sourceTimeMs": 23747.84580498866,
+            "outputTimeMs": 23755.510204081635,
+            "lagMs": 7.640399093055805,
+            "correlation": 0.9784846370792121
+          }
+        ]
+      },
+      "tolerances": {
+        "audioAbsoluteLagMs": 120.0,
+        "audioDriftRangeMs": 20,
+        "frameDeadlineErrorMs": 20,
+        "minimumCorrelation": 0.9
+      },
+      "passed": true
+    },
+    {
+      "source": "original-game-decompiled/original/disc/Resources/SMK/BellMh3.smk",
+      "sourceSha256": "3997c780ec7dd494c1ecae47b666c4ef2149030e44c0527711811b81f807af8e",
+      "frames": 178,
+      "frameMs": 100.0,
+      "frameMaxAbsoluteDeadlineErrorMs": 13.21900029281096,
+      "audibleWindowCount": 6,
+      "driftSpanMs": 14623.673469387755,
+      "minCorrelation": 0.9882169531947789,
+      "minAudioLagMs": 9.726566893331956,
+      "maxAudioLagMs": 9.771918367254884,
+      "audioDriftRangeMs": 0.04535147392292771,
+      "windows": [
+        {
+          "sourceTimeMs": 999.9092970521541,
+          "outputTimeMs": 1009.6598639455783,
+          "lagMs": 9.726566893331956,
+          "correlation": 0.9975992107200545
+        },
+        {
+          "sourceTimeMs": 2749.750566893424,
+          "outputTimeMs": 2759.546485260771,
+          "lagMs": 9.771918367254884,
+          "correlation": 0.9965369031150003
+        },
+        {
+          "sourceTimeMs": 10874.013605442176,
+          "outputTimeMs": 10883.809523809523,
+          "lagMs": 9.771918367254884,
+          "correlation": 0.9940010325745599
+        },
+        {
+          "sourceTimeMs": 12248.888888888889,
+          "outputTimeMs": 12258.684807256235,
+          "lagMs": 9.771918367254884,
+          "correlation": 0.9953436354465481
+        },
+        {
+          "sourceTimeMs": 14748.662131519275,
+          "outputTimeMs": 14758.458049886622,
+          "lagMs": 9.771918367254884,
+          "correlation": 0.9882169531947789
+        },
+        {
+          "sourceTimeMs": 15623.58276643991,
+          "outputTimeMs": 15633.378684807256,
+          "lagMs": 9.771918367254884,
+          "correlation": 0.9932025003129649
+        }
+      ],
+      "rawWaveform": {
+        "metrics": {
+          "audibleWindowCount": 6,
+          "driftSpanMs": 14123.718820861677,
+          "minCorrelation": 0.5493105954181668,
+          "minAudioLagMs": 9.726566893332844,
+          "maxAudioLagMs": 9.86262131510074,
+          "audioDriftRangeMs": 0.13605442176789495
+        },
+        "windows": [
+          {
+            "sourceTimeMs": 1374.875283446712,
+            "outputTimeMs": 1384.7619047619048,
+            "lagMs": 9.86262131510074,
+            "correlation": 0.8398316681259542
+          },
+          {
+            "sourceTimeMs": 2749.750566893424,
+            "outputTimeMs": 2759.546485260771,
+            "lagMs": 9.771918367254884,
+            "correlation": 0.9711113466728982
+          },
+          {
+            "sourceTimeMs": 10874.013605442176,
+            "outputTimeMs": 10883.809523809523,
+            "lagMs": 9.771918367254884,
+            "correlation": 0.9901957053419769
+          },
+          {
+            "sourceTimeMs": 12248.888888888889,
+            "outputTimeMs": 12258.639455782313,
+            "lagMs": 9.726566893332844,
+            "correlation": 0.9519508261157306
+          },
+          {
+            "sourceTimeMs": 13998.730158730157,
+            "outputTimeMs": 14008.480725623584,
+            "lagMs": 9.726566893332844,
+            "correlation": 0.5493105954181668
+          },
+          {
+            "sourceTimeMs": 15498.59410430839,
+            "outputTimeMs": 15508.390022675738,
+            "lagMs": 9.771918367254884,
+            "correlation": 0.7329221320979388
+          }
+        ]
+      },
+      "tolerances": {
+        "audioAbsoluteLagMs": 120.0,
+        "audioDriftRangeMs": 20,
+        "frameDeadlineErrorMs": 20,
+        "minimumCorrelation": 0.9
+      },
+      "passed": true
+    },
+    {
+      "source": "original-game-decompiled/original/disc/Resources/SMK/Intro.smk",
+      "sourceSha256": "791f57ff68c0ed11f934cba3d919fd3af029ed747976f70eef16547684e45d82",
+      "frames": 420,
+      "frameMs": 100.0,
+      "frameMaxAbsoluteDeadlineErrorMs": 12.100002259307075,
+      "audibleWindowCount": 9,
+      "driftSpanMs": 33496.961451247174,
+      "minCorrelation": 0.9999404583618529,
+      "minAudioLagMs": 8.502077097404026,
+      "maxAudioLagMs": 8.502077097414684,
+      "audioDriftRangeMs": 1.0658141036401503e-11,
+      "windows": [
+        {
+          "sourceTimeMs": 4124.625850340136,
+          "outputTimeMs": 4133.151927437642,
+          "lagMs": 8.502077097413796,
+          "correlation": 0.9999970595446467
+        },
+        {
+          "sourceTimeMs": 8624.21768707483,
+          "outputTimeMs": 8632.743764172335,
+          "lagMs": 8.502077097412908,
+          "correlation": 0.9999888317016947
+        },
+        {
+          "sourceTimeMs": 11123.990929705215,
+          "outputTimeMs": 11132.517006802722,
+          "lagMs": 8.502077097414684,
+          "correlation": 0.9999893222094182
+        },
+        {
+          "sourceTimeMs": 16123.537414965987,
+          "outputTimeMs": 16132.063492063491,
+          "lagMs": 8.502077097411131,
+          "correlation": 0.9999404583618529
+        },
+        {
+          "sourceTimeMs": 18498.321995464852,
+          "outputTimeMs": 18506.84807256236,
+          "lagMs": 8.502077097414684,
+          "correlation": 0.9999670413125858
+        },
+        {
+          "sourceTimeMs": 26247.619047619046,
+          "outputTimeMs": 26256.145124716553,
+          "lagMs": 8.502077097414684,
+          "correlation": 0.9999975560534228
+        },
+        {
+          "sourceTimeMs": 28247.437641723354,
+          "outputTimeMs": 28255.96371882086,
+          "lagMs": 8.502077097414684,
+          "correlation": 0.9999823457929914
+        },
+        {
+          "sourceTimeMs": 36371.70068027211,
+          "outputTimeMs": 36380.226757369615,
+          "lagMs": 8.502077097411131,
+          "correlation": 0.9999666783999863
+        },
+        {
+          "sourceTimeMs": 37621.58730158731,
+          "outputTimeMs": 37630.11337868481,
+          "lagMs": 8.502077097404026,
+          "correlation": 0.999989168331016
+        }
+      ],
+      "rawWaveform": {
+        "metrics": {
+          "audibleWindowCount": 9,
+          "driftSpanMs": 33496.961451247174,
+          "minCorrelation": 0.9995669885691623,
+          "minAudioLagMs": 8.502077097404026,
+          "maxAudioLagMs": 8.502077097414684,
+          "audioDriftRangeMs": 1.0658141036401503e-11
+        },
+        "windows": [
+          {
+            "sourceTimeMs": 4124.625850340136,
+            "outputTimeMs": 4133.151927437642,
+            "lagMs": 8.502077097413796,
+            "correlation": 0.9999634621559131
+          },
+          {
+            "sourceTimeMs": 8624.21768707483,
+            "outputTimeMs": 8632.743764172335,
+            "lagMs": 8.502077097412908,
+            "correlation": 0.9999541916790051
+          },
+          {
+            "sourceTimeMs": 10999.002267573696,
+            "outputTimeMs": 11007.528344671202,
+            "lagMs": 8.502077097414684,
+            "correlation": 0.9999625895062642
+          },
+          {
+            "sourceTimeMs": 16123.537414965987,
+            "outputTimeMs": 16132.063492063491,
+            "lagMs": 8.502077097411131,
+            "correlation": 0.9996220100935854
+          },
+          {
+            "sourceTimeMs": 18498.321995464852,
+            "outputTimeMs": 18506.84807256236,
+            "lagMs": 8.502077097414684,
+            "correlation": 0.999828492354942
+          },
+          {
+            "sourceTimeMs": 26247.619047619046,
+            "outputTimeMs": 26256.145124716553,
+            "lagMs": 8.502077097414684,
+            "correlation": 0.9999502667728362
+          },
+          {
+            "sourceTimeMs": 28247.437641723354,
+            "outputTimeMs": 28255.96371882086,
+            "lagMs": 8.502077097414684,
+            "correlation": 0.9998554719135234
+          },
+          {
+            "sourceTimeMs": 36621.67800453515,
+            "outputTimeMs": 36630.204081632655,
+            "lagMs": 8.502077097411131,
+            "correlation": 0.9995669885691623
+          },
+          {
+            "sourceTimeMs": 37621.58730158731,
+            "outputTimeMs": 37630.11337868481,
+            "lagMs": 8.502077097404026,
+            "correlation": 0.999910854426996
+          }
+        ]
+      },
+      "tolerances": {
+        "audioAbsoluteLagMs": 120.0,
+        "audioDriftRangeMs": 20,
+        "frameDeadlineErrorMs": 20,
+        "minimumCorrelation": 0.9
+      },
+      "passed": true
+    },
+    {
+      "source": "original-game-decompiled/original/disc/Resources/SMK/MH1.smk",
+      "sourceSha256": "bb84db0d0f508a04f6a06078c99690d6a90200ff7bb50c23f05d901aa06fd185",
+      "frames": 90,
+      "frameMs": 100.0,
+      "frameMaxAbsoluteDeadlineErrorMs": 12.199999066680903,
+      "audibleWindowCount": 4,
+      "driftSpanMs": 2374.7845804988665,
+      "minCorrelation": 0.9963907374370403,
+      "minAudioLagMs": 8.59278004525943,
+      "maxAudioLagMs": 8.638131519182245,
+      "audioDriftRangeMs": 0.0453514739228158,
+      "windows": [
+        {
+          "sourceTimeMs": 624.9433106575964,
+          "outputTimeMs": 633.6054421768707,
+          "lagMs": 8.638131519182245,
+          "correlation": 0.9969461580528859
+        },
+        {
+          "sourceTimeMs": 999.9092970521541,
+          "outputTimeMs": 1008.5260770975058,
+          "lagMs": 8.59278004525943,
+          "correlation": 0.9975985157664439
+        },
+        {
+          "sourceTimeMs": 2749.750566893424,
+          "outputTimeMs": 2758.4126984126983,
+          "lagMs": 8.638131519182135,
+          "correlation": 0.9965373459099447
+        },
+        {
+          "sourceTimeMs": 2999.7278911564626,
+          "outputTimeMs": 3008.390022675737,
+          "lagMs": 8.638131519182135,
+          "correlation": 0.9963907374370403
+        }
+      ],
+      "rawWaveform": {
+        "metrics": {
+          "audibleWindowCount": 4,
+          "driftSpanMs": 2124.807256235828,
+          "minCorrelation": 0.8366062036498123,
+          "minAudioLagMs": 8.502077097413574,
+          "maxAudioLagMs": 8.72883446702799,
+          "audioDriftRangeMs": 0.2267573696144165
+        },
+        "windows": [
+          {
+            "sourceTimeMs": 874.9206349206348,
+            "outputTimeMs": 883.4467120181406,
+            "lagMs": 8.502077097413574,
+            "correlation": 0.8366062036498123
+          },
+          {
+            "sourceTimeMs": 1374.875283446712,
+            "outputTimeMs": 1383.628117913832,
+            "lagMs": 8.72883446702799,
+            "correlation": 0.8398308737283535
+          },
+          {
+            "sourceTimeMs": 2749.750566893424,
+            "outputTimeMs": 2758.4126984126983,
+            "lagMs": 8.638131519182135,
+            "correlation": 0.971111646871626
+          },
+          {
+            "sourceTimeMs": 2999.7278911564626,
+            "outputTimeMs": 3008.390022675737,
+            "lagMs": 8.638131519182135,
+            "correlation": 0.9676582206938502
+          }
+        ]
+      },
+      "tolerances": {
+        "audioAbsoluteLagMs": 120.0,
+        "audioDriftRangeMs": 20,
+        "frameDeadlineErrorMs": 20,
+        "minimumCorrelation": 0.9
+      },
+      "passed": true
+    },
+    {
+      "source": "original-game-decompiled/original/disc/Resources/SMK/MH2.smk",
+      "sourceSha256": "efef6e3c32c7eb9688f40b7635f6d9760176205c716202be87f3a4b92d6d7d83",
+      "frames": 88,
+      "frameMs": 100.0,
+      "frameMaxAbsoluteDeadlineErrorMs": 10.304999579035211,
+      "audibleWindowCount": 8,
+      "driftSpanMs": 5624.489795918367,
+      "minCorrelation": 0.9928061053830305,
+      "minAudioLagMs": 6.91477551046038,
+      "maxAudioLagMs": 6.9147755104614905,
+      "audioDriftRangeMs": 1.1102230246251565e-12,
+      "windows": [
+        {
+          "sourceTimeMs": 1874.829931972789,
+          "outputTimeMs": 1881.7687074829932,
+          "lagMs": 6.9147755104612685,
+          "correlation": 0.9999928778969502
+        },
+        {
+          "sourceTimeMs": 1999.8185941043082,
+          "outputTimeMs": 2006.7573696145128,
+          "lagMs": 6.9147755104614905,
+          "correlation": 0.9999934304272822
+        },
+        {
+          "sourceTimeMs": 3249.7052154195007,
+          "outputTimeMs": 3256.6439909297055,
+          "lagMs": 6.9147755104612685,
+          "correlation": 0.9998515952158051
+        },
+        {
+          "sourceTimeMs": 4749.569160997733,
+          "outputTimeMs": 4756.507936507936,
+          "lagMs": 6.91477551046038,
+          "correlation": 0.9982846502419073
+        },
+        {
+          "sourceTimeMs": 5624.489795918367,
+          "outputTimeMs": 5631.428571428572,
+          "lagMs": 6.9147755104612685,
+          "correlation": 0.9991314797038163
+        },
+        {
+          "sourceTimeMs": 5749.478458049887,
+          "outputTimeMs": 5756.417233560091,
+          "lagMs": 6.91477551046038,
+          "correlation": 0.9992057089198497
+        },
+        {
+          "sourceTimeMs": 6624.399092970521,
+          "outputTimeMs": 6631.337868480726,
+          "lagMs": 6.9147755104612685,
+          "correlation": 0.9995614660956791
+        },
+        {
+          "sourceTimeMs": 7499.319727891156,
+          "outputTimeMs": 7506.25850340136,
+          "lagMs": 6.9147755104612685,
+          "correlation": 0.9928061053830305
+        }
+      ],
+      "rawWaveform": {
+        "metrics": {
+          "audibleWindowCount": 8,
+          "driftSpanMs": 5624.489795918367,
+          "minCorrelation": 0.9780291509952111,
+          "minAudioLagMs": 6.91477551046038,
+          "maxAudioLagMs": 6.9147755104614905,
+          "audioDriftRangeMs": 1.1102230246251565e-12
+        },
+        "windows": [
+          {
+            "sourceTimeMs": 1874.829931972789,
+            "outputTimeMs": 1881.7687074829932,
+            "lagMs": 6.9147755104612685,
+            "correlation": 0.9999290548499046
+          },
+          {
+            "sourceTimeMs": 1999.8185941043082,
+            "outputTimeMs": 2006.7573696145128,
+            "lagMs": 6.9147755104614905,
+            "correlation": 0.9999246558465337
+          },
+          {
+            "sourceTimeMs": 3249.7052154195007,
+            "outputTimeMs": 3256.6439909297055,
+            "lagMs": 6.9147755104612685,
+            "correlation": 0.9960103340373581
+          },
+          {
+            "sourceTimeMs": 4749.569160997733,
+            "outputTimeMs": 4756.507936507936,
+            "lagMs": 6.91477551046038,
+            "correlation": 0.9780291509952111
+          },
+          {
+            "sourceTimeMs": 4999.546485260771,
+            "outputTimeMs": 5006.485260770975,
+            "lagMs": 6.9147755104612685,
+            "correlation": 0.9785455349352279
+          },
+          {
+            "sourceTimeMs": 5749.478458049887,
+            "outputTimeMs": 5756.417233560091,
+            "lagMs": 6.91477551046038,
+            "correlation": 0.9786659040410595
+          },
+          {
+            "sourceTimeMs": 6624.399092970521,
+            "outputTimeMs": 6631.337868480726,
+            "lagMs": 6.9147755104612685,
+            "correlation": 0.9807773510832326
+          },
+          {
+            "sourceTimeMs": 7499.319727891156,
+            "outputTimeMs": 7506.25850340136,
+            "lagMs": 6.9147755104612685,
+            "correlation": 0.9785478496235074
+          }
+        ]
+      },
+      "tolerances": {
+        "audioAbsoluteLagMs": 120.0,
+        "audioDriftRangeMs": 20,
+        "frameDeadlineErrorMs": 20,
+        "minimumCorrelation": 0.9
+      },
+      "passed": true
+    },
+    {
+      "source": "original-game-decompiled/original/disc/Resources/SMK/MH3.smk",
+      "sourceSha256": "ab09573f8cc229ad40c6831e0250bc6639f4bb8b89bcad143837fb2f8791aa24",
+      "frames": 116,
+      "frameMs": 100.0,
+      "frameMaxAbsoluteDeadlineErrorMs": 11.787998427869752,
+      "audibleWindowCount": 7,
+      "driftSpanMs": 6374.4217687074815,
+      "minCorrelation": 0.9993954889958788,
+      "minAudioLagMs": 8.320671202070251,
+      "maxAudioLagMs": 8.320671202072916,
+      "audioDriftRangeMs": 2.6645352591003757e-12,
+      "windows": [
+        {
+          "sourceTimeMs": 2374.7845804988665,
+          "outputTimeMs": 2383.12925170068,
+          "lagMs": 8.320671202070695,
+          "correlation": 0.9994138426794886
+        },
+        {
+          "sourceTimeMs": 2624.761904761905,
+          "outputTimeMs": 2633.1065759637186,
+          "lagMs": 8.320671202070695,
+          "correlation": 0.9993954889958788
+        },
+        {
+          "sourceTimeMs": 4874.557823129252,
+          "outputTimeMs": 4882.902494331065,
+          "lagMs": 8.320671202070251,
+          "correlation": 0.9999701002360775
+        },
+        {
+          "sourceTimeMs": 4999.546485260771,
+          "outputTimeMs": 5007.891156462585,
+          "lagMs": 8.32067120207114,
+          "correlation": 0.9999833982033923
+        },
+        {
+          "sourceTimeMs": 6374.421768707483,
+          "outputTimeMs": 6382.766439909296,
+          "lagMs": 8.320671202070251,
+          "correlation": 0.9999884744001343
+        },
+        {
+          "sourceTimeMs": 8624.21768707483,
+          "outputTimeMs": 8632.562358276644,
+          "lagMs": 8.32067120207114,
+          "correlation": 0.9999664758991471
+        },
+        {
+          "sourceTimeMs": 8749.206349206348,
+          "outputTimeMs": 8757.551020408164,
+          "lagMs": 8.320671202072916,
+          "correlation": 0.999932788990474
+        }
+      ],
+      "rawWaveform": {
+        "metrics": {
+          "audibleWindowCount": 7,
+          "driftSpanMs": 6374.4217687074815,
+          "minCorrelation": 0.99168341873032,
+          "minAudioLagMs": 8.320671202070251,
+          "maxAudioLagMs": 8.320671202072916,
+          "audioDriftRangeMs": 2.6645352591003757e-12
+        },
+        "windows": [
+          {
+            "sourceTimeMs": 2374.7845804988665,
+            "outputTimeMs": 2383.12925170068,
+            "lagMs": 8.320671202070695,
+            "correlation": 0.9918096267863037
+          },
+          {
+            "sourceTimeMs": 2624.761904761905,
+            "outputTimeMs": 2633.1065759637186,
+            "lagMs": 8.320671202070695,
+            "correlation": 0.99168341873032
+          },
+          {
+            "sourceTimeMs": 4874.557823129252,
+            "outputTimeMs": 4882.902494331065,
+            "lagMs": 8.320671202070251,
+            "correlation": 0.9997799461564046
+          },
+          {
+            "sourceTimeMs": 4999.546485260771,
+            "outputTimeMs": 5007.891156462585,
+            "lagMs": 8.32067120207114,
+            "correlation": 0.9998212530911769
+          },
+          {
+            "sourceTimeMs": 6374.421768707483,
+            "outputTimeMs": 6382.766439909296,
+            "lagMs": 8.320671202070251,
+            "correlation": 0.9999117477217971
+          },
+          {
+            "sourceTimeMs": 8624.21768707483,
+            "outputTimeMs": 8632.562358276644,
+            "lagMs": 8.32067120207114,
+            "correlation": 0.9998981362259557
+          },
+          {
+            "sourceTimeMs": 8749.206349206348,
+            "outputTimeMs": 8757.551020408164,
+            "lagMs": 8.320671202072916,
+            "correlation": 0.9998651071320371
+          }
+        ]
+      },
+      "tolerances": {
+        "audioAbsoluteLagMs": 120.0,
+        "audioDriftRangeMs": 20,
+        "frameDeadlineErrorMs": 20,
+        "minimumCorrelation": 0.9
+      },
+      "passed": true
+    },
+    {
+      "source": "original-game-decompiled/original/disc/Resources/SMK/MH4.smk",
+      "sourceSha256": "bee364c39569ff1c81286f1fde81c63ed375d52f5b77828568d885cbcecaf39a",
+      "frames": 25,
+      "frameMs": 100.0,
+      "frameMaxAbsoluteDeadlineErrorMs": 11.298999857564922,
+      "audibleWindowCount": 2,
+      "driftSpanMs": 124.98866213151928,
+      "minCorrelation": 0.999400060395212,
+      "minAudioLagMs": 8.366022675994067,
+      "maxAudioLagMs": 8.366022675994289,
+      "audioDriftRangeMs": 2.220446049250313e-13,
+      "windows": [
+        {
+          "sourceTimeMs": 1874.829931972789,
+          "outputTimeMs": 1883.219954648526,
+          "lagMs": 8.366022675994067,
+          "correlation": 0.9994120534742607
+        },
+        {
+          "sourceTimeMs": 1999.8185941043082,
+          "outputTimeMs": 2008.2086167800455,
+          "lagMs": 8.366022675994289,
+          "correlation": 0.999400060395212
+        }
+      ],
+      "rawWaveform": {
+        "metrics": {
+          "audibleWindowCount": 2,
+          "driftSpanMs": 124.98866213151928,
+          "minCorrelation": 0.9916914713956271,
+          "minAudioLagMs": 8.366022675994067,
+          "maxAudioLagMs": 8.366022675994289,
+          "audioDriftRangeMs": 2.220446049250313e-13
+        },
+        "windows": [
+          {
+            "sourceTimeMs": 1874.829931972789,
+            "outputTimeMs": 1883.219954648526,
+            "lagMs": 8.366022675994067,
+            "correlation": 0.9917462124090919
+          },
+          {
+            "sourceTimeMs": 1999.8185941043082,
+            "outputTimeMs": 2008.2086167800455,
+            "lagMs": 8.366022675994289,
+            "correlation": 0.9916914713956271
+          }
+        ]
+      },
+      "tolerances": {
+        "audioAbsoluteLagMs": 120.0,
+        "audioDriftRangeMs": 20,
+        "frameDeadlineErrorMs": 20,
+        "minimumCorrelation": 0.9
+      },
+      "passed": true
+    },
+    {
+      "source": "original-game-decompiled/original/disc/Resources/SMK/MH5.smk",
+      "sourceSha256": "0af53a9738f7a9a7b9c1cd4d573d749e81c1d9ce10616ca6806349059f5842f8",
+      "frames": 77,
+      "frameMs": 100.0,
+      "frameMaxAbsoluteDeadlineErrorMs": 13.18899889482418,
+      "audibleWindowCount": 8,
+      "driftSpanMs": 4874.557823129251,
+      "minCorrelation": 0.9888865002504948,
+      "minAudioLagMs": 9.5451609979893,
+      "maxAudioLagMs": 9.545160997989521,
+      "audioDriftRangeMs": 2.220446049250313e-13,
+      "windows": [
+        {
+          "sourceTimeMs": 1624.8526077097504,
+          "outputTimeMs": 1634.421768707483,
+          "lagMs": 9.545160997989521,
+          "correlation": 0.9888865002504948
+        },
+        {
+          "sourceTimeMs": 2249.795918367347,
+          "outputTimeMs": 2259.365079365079,
+          "lagMs": 9.5451609979893,
+          "correlation": 0.9987557100621042
+        },
+        {
+          "sourceTimeMs": 3374.6938775510203,
+          "outputTimeMs": 3384.263038548753,
+          "lagMs": 9.5451609979893,
+          "correlation": 0.9999725906661562
+        },
+        {
+          "sourceTimeMs": 3499.6825396825393,
+          "outputTimeMs": 3509.251700680272,
+          "lagMs": 9.5451609979893,
+          "correlation": 0.9999613649225377
+        },
+        {
+          "sourceTimeMs": 4249.614512471656,
+          "outputTimeMs": 4259.183673469388,
+          "lagMs": 9.5451609979893,
+          "correlation": 0.9998806891966723
+        },
+        {
+          "sourceTimeMs": 5624.489795918367,
+          "outputTimeMs": 5634.058956916099,
+          "lagMs": 9.5451609979893,
+          "correlation": 0.9998987076800248
+        },
+        {
+          "sourceTimeMs": 5999.455782312925,
+          "outputTimeMs": 6009.024943310657,
+          "lagMs": 9.5451609979893,
+          "correlation": 0.9999779693795057
+        },
+        {
+          "sourceTimeMs": 6499.4104308390015,
+          "outputTimeMs": 6508.9795918367345,
+          "lagMs": 9.5451609979893,
+          "correlation": 0.9999511547266045
+        }
+      ],
+      "rawWaveform": {
+        "metrics": {
+          "audibleWindowCount": 8,
+          "driftSpanMs": 4874.557823129251,
+          "minCorrelation": 0.9931912349233033,
+          "minAudioLagMs": 9.5451609979893,
+          "maxAudioLagMs": 9.545160997989521,
+          "audioDriftRangeMs": 2.220446049250313e-13
+        },
+        "windows": [
+          {
+            "sourceTimeMs": 1624.8526077097504,
+            "outputTimeMs": 1634.421768707483,
+            "lagMs": 9.545160997989521,
+            "correlation": 0.9931912349233033
+          },
+          {
+            "sourceTimeMs": 2124.807256235828,
+            "outputTimeMs": 2134.37641723356,
+            "lagMs": 9.5451609979893,
+            "correlation": 0.9980506380296416
+          },
+          {
+            "sourceTimeMs": 3374.6938775510203,
+            "outputTimeMs": 3384.263038548753,
+            "lagMs": 9.5451609979893,
+            "correlation": 0.9981347845982215
+          },
+          {
+            "sourceTimeMs": 3499.6825396825393,
+            "outputTimeMs": 3509.251700680272,
+            "lagMs": 9.5451609979893,
+            "correlation": 0.9980514944710537
+          },
+          {
+            "sourceTimeMs": 4249.614512471656,
+            "outputTimeMs": 4259.183673469388,
+            "lagMs": 9.5451609979893,
+            "correlation": 0.9982201918640349
+          },
+          {
+            "sourceTimeMs": 5624.489795918367,
+            "outputTimeMs": 5634.058956916099,
+            "lagMs": 9.5451609979893,
+            "correlation": 0.9998297710850574
+          },
+          {
+            "sourceTimeMs": 5999.455782312925,
+            "outputTimeMs": 6009.024943310657,
+            "lagMs": 9.5451609979893,
+            "correlation": 0.9998706718933562
+          },
+          {
+            "sourceTimeMs": 6499.4104308390015,
+            "outputTimeMs": 6508.9795918367345,
+            "lagMs": 9.5451609979893,
+            "correlation": 0.9977849013424418
+          }
+        ]
+      },
+      "tolerances": {
+        "audioAbsoluteLagMs": 120.0,
+        "audioDriftRangeMs": 20,
+        "frameDeadlineErrorMs": 20,
+        "minimumCorrelation": 0.9
+      },
+      "passed": true
+    },
+    {
+      "source": "original-game-decompiled/original/disc/Resources/SMK/MH6.smk",
+      "sourceSha256": "07d48710f46e0d5bfe2b13879dc6b88d4c2cf6a6a0659671c126ac3a94268cae",
+      "frames": 65,
+      "frameMs": 100.0,
+      "frameMaxAbsoluteDeadlineErrorMs": 13.030998950067442,
+      "audibleWindowCount": 9,
+      "driftSpanMs": 4874.557823129252,
+      "minCorrelation": 0.9823890356996499,
+      "minAudioLagMs": 9.409106576220516,
+      "maxAudioLagMs": 9.454458050143444,
+      "audioDriftRangeMs": 0.04535147392292771,
+      "windows": [
+        {
+          "sourceTimeMs": 624.9433106575964,
+          "outputTimeMs": 634.3764172335601,
+          "lagMs": 9.409106576220738,
+          "correlation": 0.9833198549206079
+        },
+        {
+          "sourceTimeMs": 1374.875283446712,
+          "outputTimeMs": 1384.308390022676,
+          "lagMs": 9.40910657622096,
+          "correlation": 0.9910258925047948
+        },
+        {
+          "sourceTimeMs": 1499.8639455782313,
+          "outputTimeMs": 1509.2970521541952,
+          "lagMs": 9.40910657622096,
+          "correlation": 0.9930749352016216
+        },
+        {
+          "sourceTimeMs": 2249.795918367347,
+          "outputTimeMs": 2259.2290249433104,
+          "lagMs": 9.409106576220516,
+          "correlation": 0.996025077500214
+        },
+        {
+          "sourceTimeMs": 3499.6825396825393,
+          "outputTimeMs": 3509.1156462585036,
+          "lagMs": 9.40910657622096,
+          "correlation": 0.9823890356996499
+        },
+        {
+          "sourceTimeMs": 3874.6485260770974,
+          "outputTimeMs": 3884.081632653061,
+          "lagMs": 9.409106576220516,
+          "correlation": 0.988609467358712
+        },
+        {
+          "sourceTimeMs": 4249.614512471656,
+          "outputTimeMs": 4259.047619047619,
+          "lagMs": 9.409106576220516,
+          "correlation": 0.9841397656431712
+        },
+        {
+          "sourceTimeMs": 4999.546485260771,
+          "outputTimeMs": 5009.024943310657,
+          "lagMs": 9.454458050143444,
+          "correlation": 0.9968433525623531
+        },
+        {
+          "sourceTimeMs": 5499.501133786848,
+          "outputTimeMs": 5508.9795918367345,
+          "lagMs": 9.454458050143444,
+          "correlation": 0.987547498545112
+        }
+      ],
+      "rawWaveform": {
+        "metrics": {
+          "audibleWindowCount": 9,
+          "driftSpanMs": 4874.557823129252,
+          "minCorrelation": 0.5522246680088388,
+          "minAudioLagMs": 9.409106576220516,
+          "maxAudioLagMs": 9.454458050143888,
+          "audioDriftRangeMs": 0.0453514739233718
+        },
+        "windows": [
+          {
+            "sourceTimeMs": 624.9433106575964,
+            "outputTimeMs": 634.421768707483,
+            "lagMs": 9.454458050143666,
+            "correlation": 0.9452691450985
+          },
+          {
+            "sourceTimeMs": 1249.8866213151928,
+            "outputTimeMs": 1259.3197278911566,
+            "lagMs": 9.40910657622096,
+            "correlation": 0.9611746020973448
+          },
+          {
+            "sourceTimeMs": 1499.8639455782313,
+            "outputTimeMs": 1509.342403628118,
+            "lagMs": 9.454458050143888,
+            "correlation": 0.9723893037381462
+          },
+          {
+            "sourceTimeMs": 2249.795918367347,
+            "outputTimeMs": 2259.2743764172333,
+            "lagMs": 9.454458050143444,
+            "correlation": 0.9657438299464002
+          },
+          {
+            "sourceTimeMs": 3124.7165532879817,
+            "outputTimeMs": 3134.1496598639455,
+            "lagMs": 9.409106576220516,
+            "correlation": 0.5522246680088388
+          },
+          {
+            "sourceTimeMs": 3749.659863945578,
+            "outputTimeMs": 3759.138321995465,
+            "lagMs": 9.454458050143888,
+            "correlation": 0.6786809689531512
+          },
+          {
+            "sourceTimeMs": 4249.614512471656,
+            "outputTimeMs": 4259.092970521542,
+            "lagMs": 9.454458050143444,
+            "correlation": 0.6457935939272524
+          },
+          {
+            "sourceTimeMs": 4874.557823129252,
+            "outputTimeMs": 4884.036281179138,
+            "lagMs": 9.454458050143444,
+            "correlation": 0.7764403817404602
+          },
+          {
+            "sourceTimeMs": 5499.501133786848,
+            "outputTimeMs": 5508.9795918367345,
+            "lagMs": 9.454458050143444,
+            "correlation": 0.7629596729860852
+          }
+        ]
+      },
+      "tolerances": {
+        "audioAbsoluteLagMs": 120.0,
+        "audioDriftRangeMs": 20,
+        "frameDeadlineErrorMs": 20,
+        "minimumCorrelation": 0.9
+      },
+      "passed": true
+    },
+    {
+      "source": "original-game-decompiled/original/disc/Resources/SMK/MH7.smk",
+      "sourceSha256": "1b62108a77a4e2a5293b43afabd313df4d56cca5879c41b0dbecf8230987927b",
+      "frames": 113,
+      "frameMs": 100.0,
+      "frameMaxAbsoluteDeadlineErrorMs": 13.615999875590205,
+      "audibleWindowCount": 8,
+      "driftSpanMs": 7624.308390022675,
+      "minCorrelation": 0.9697445595099283,
+      "minAudioLagMs": 10.044027211140616,
+      "maxAudioLagMs": 10.089378685066208,
+      "audioDriftRangeMs": 0.045351473925592245,
+      "windows": [
+        {
+          "sourceTimeMs": 1124.8979591836735,
+          "outputTimeMs": 1134.9659863945578,
+          "lagMs": 10.044027211141504,
+          "correlation": 0.9976976742221851
+        },
+        {
+          "sourceTimeMs": 1249.8866213151928,
+          "outputTimeMs": 1259.954648526077,
+          "lagMs": 10.044027211141504,
+          "correlation": 0.9969461398176629
+        },
+        {
+          "sourceTimeMs": 2499.7732426303855,
+          "outputTimeMs": 2509.8866213151928,
+          "lagMs": 10.089378685064432,
+          "correlation": 0.9899337896237325
+        },
+        {
+          "sourceTimeMs": 4874.557823129252,
+          "outputTimeMs": 4884.625850340136,
+          "lagMs": 10.044027211140616,
+          "correlation": 0.9697445595099283
+        },
+        {
+          "sourceTimeMs": 5124.53514739229,
+          "outputTimeMs": 5134.603174603175,
+          "lagMs": 10.044027211141504,
+          "correlation": 0.9712570499768779
+        },
+        {
+          "sourceTimeMs": 6249.433106575963,
+          "outputTimeMs": 6259.546485260771,
+          "lagMs": 10.089378685064432,
+          "correlation": 0.9903989732035723
+        },
+        {
+          "sourceTimeMs": 8499.229024943312,
+          "outputTimeMs": 8509.297052154196,
+          "lagMs": 10.044027211142392,
+          "correlation": 0.9980427163807938
+        },
+        {
+          "sourceTimeMs": 8749.206349206348,
+          "outputTimeMs": 8759.319727891158,
+          "lagMs": 10.089378685066208,
+          "correlation": 0.9975145747484884
+        }
+      ],
+      "rawWaveform": {
+        "metrics": {
+          "audibleWindowCount": 8,
+          "driftSpanMs": 7624.308390022675,
+          "minCorrelation": 0.914135634720463,
+          "minAudioLagMs": 10.044027211140616,
+          "maxAudioLagMs": 10.089378685066208,
+          "audioDriftRangeMs": 0.045351473925592245
+        },
+        "windows": [
+          {
+            "sourceTimeMs": 1124.8979591836735,
+            "outputTimeMs": 1135.0113378684807,
+            "lagMs": 10.089378685064432,
+            "correlation": 0.949855208088799
+          },
+          {
+            "sourceTimeMs": 1249.8866213151928,
+            "outputTimeMs": 1259.954648526077,
+            "lagMs": 10.044027211141504,
+            "correlation": 0.9170193609676733
+          },
+          {
+            "sourceTimeMs": 2499.7732426303855,
+            "outputTimeMs": 2509.8866213151928,
+            "lagMs": 10.089378685064432,
+            "correlation": 0.9689171243502595
+          },
+          {
+            "sourceTimeMs": 4874.557823129252,
+            "outputTimeMs": 4884.625850340136,
+            "lagMs": 10.044027211140616,
+            "correlation": 0.9589524082416906
+          },
+          {
+            "sourceTimeMs": 5124.53514739229,
+            "outputTimeMs": 5134.603174603175,
+            "lagMs": 10.044027211141504,
+            "correlation": 0.9599173649767967
+          },
+          {
+            "sourceTimeMs": 6249.433106575963,
+            "outputTimeMs": 6259.546485260771,
+            "lagMs": 10.089378685064432,
+            "correlation": 0.9716498801473068
+          },
+          {
+            "sourceTimeMs": 8499.229024943312,
+            "outputTimeMs": 8509.342403628118,
+            "lagMs": 10.089378685064432,
+            "correlation": 0.955053239474678
+          },
+          {
+            "sourceTimeMs": 8749.206349206348,
+            "outputTimeMs": 8759.319727891158,
+            "lagMs": 10.089378685066208,
+            "correlation": 0.914135634720463
+          }
+        ]
+      },
+      "tolerances": {
+        "audioAbsoluteLagMs": 120.0,
+        "audioDriftRangeMs": 20,
+        "frameDeadlineErrorMs": 20,
+        "minimumCorrelation": 0.9
+      },
+      "passed": true
+    },
+    {
+      "source": "original-game-decompiled/original/disc/Resources/SMK/MHP.smk",
+      "sourceSha256": "9e22d7afecba77646b1816e2a1d4d37f1bd99464e45b4c5e694bc26ec4c7adab",
+      "frames": 757,
+      "frameMs": 100.0,
+      "frameMaxAbsoluteDeadlineErrorMs": 13.447993686888367,
+      "audibleWindowCount": 9,
+      "driftSpanMs": 65244.08163265306,
+      "minCorrelation": 0.9956923824728668,
+      "minAudioLagMs": 9.771918367603938,
+      "maxAudioLagMs": 9.817269841526866,
+      "audioDriftRangeMs": 0.04535147392292771,
+      "windows": [
+        {
+          "sourceTimeMs": 5124.53514739229,
+          "outputTimeMs": 5134.331065759638,
+          "lagMs": 9.771918367603938,
+          "correlation": 0.9974476460698185
+        },
+        {
+          "sourceTimeMs": 9499.138321995466,
+          "outputTimeMs": 9508.934240362812,
+          "lagMs": 9.771918367604826,
+          "correlation": 0.9963912436110118
+        },
+        {
+          "sourceTimeMs": 16873.4693877551,
+          "outputTimeMs": 16883.26530612245,
+          "lagMs": 9.771918367604826,
+          "correlation": 0.9976082810546606
+        },
+        {
+          "sourceTimeMs": 33371.97278911564,
+          "outputTimeMs": 33381.814058956916,
+          "lagMs": 9.817269841526866,
+          "correlation": 0.9983168459109931
+        },
+        {
+          "sourceTimeMs": 37496.598639455784,
+          "outputTimeMs": 37506.39455782313,
+          "lagMs": 9.771918367604826,
+          "correlation": 0.9956923824728668
+        },
+        {
+          "sourceTimeMs": 45620.861678004534,
+          "outputTimeMs": 45630.657596371886,
+          "lagMs": 9.771918367604826,
+          "correlation": 0.9958953578487788
+        },
+        {
+          "sourceTimeMs": 57119.81859410431,
+          "outputTimeMs": 57129.65986394558,
+          "lagMs": 9.817269841526866,
+          "correlation": 0.9987291416658711
+        },
+        {
+          "sourceTimeMs": 60869.47845804988,
+          "outputTimeMs": 60879.274376417234,
+          "lagMs": 9.771918367611931,
+          "correlation": 0.9980459538083088
+        },
+        {
+          "sourceTimeMs": 70368.61678004535,
+          "outputTimeMs": 70378.4126984127,
+          "lagMs": 9.771918367604826,
+          "correlation": 0.9989411599688822
+        }
+      ],
+      "rawWaveform": {
+        "metrics": {
+          "audibleWindowCount": 9,
+          "driftSpanMs": 65244.08163265306,
+          "minCorrelation": 0.9840771813845904,
+          "minAudioLagMs": 9.771918367603938,
+          "maxAudioLagMs": 9.817269841533971,
+          "audioDriftRangeMs": 0.04535147393003314
+        },
+        "windows": [
+          {
+            "sourceTimeMs": 5124.53514739229,
+            "outputTimeMs": 5134.331065759638,
+            "lagMs": 9.771918367603938,
+            "correlation": 0.9936726639729815
+          },
+          {
+            "sourceTimeMs": 9499.138321995466,
+            "outputTimeMs": 9508.934240362812,
+            "lagMs": 9.771918367604826,
+            "correlation": 0.988896390794991
+          },
+          {
+            "sourceTimeMs": 16873.4693877551,
+            "outputTimeMs": 16883.26530612245,
+            "lagMs": 9.771918367604826,
+            "correlation": 0.9910189976565151
+          },
+          {
+            "sourceTimeMs": 33371.97278911564,
+            "outputTimeMs": 33381.76870748299,
+            "lagMs": 9.771918367604826,
+            "correlation": 0.9953713615482143
+          },
+          {
+            "sourceTimeMs": 37496.598639455784,
+            "outputTimeMs": 37506.43990929705,
+            "lagMs": 9.817269841526866,
+            "correlation": 0.9896926384764733
+          },
+          {
+            "sourceTimeMs": 44870.929705215414,
+            "outputTimeMs": 44880.725623582766,
+            "lagMs": 9.771918367611931,
+            "correlation": 0.9840771813845904
+          },
+          {
+            "sourceTimeMs": 57119.81859410431,
+            "outputTimeMs": 57129.65986394558,
+            "lagMs": 9.817269841526866,
+            "correlation": 0.9959563706307938
+          },
+          {
+            "sourceTimeMs": 60869.47845804988,
+            "outputTimeMs": 60879.31972789116,
+            "lagMs": 9.817269841533971,
+            "correlation": 0.9946276266814169
+          },
+          {
+            "sourceTimeMs": 70368.61678004535,
+            "outputTimeMs": 70378.4126984127,
+            "lagMs": 9.771918367604826,
+            "correlation": 0.9974818360233064
+          }
+        ]
+      },
+      "tolerances": {
+        "audioAbsoluteLagMs": 120.0,
+        "audioDriftRangeMs": 20,
+        "frameDeadlineErrorMs": 20,
+        "minimumCorrelation": 0.9
+      },
+      "passed": true
+    },
+    {
+      "source": "original-game-decompiled/original/disc/Resources/SMK/OpenDoor.smk",
+      "sourceSha256": "63584a4442011a93df07d18b7fd60124aadb2982fb7181a1e8188fdae2274508",
+      "frames": 67,
+      "frameMs": 100.0,
+      "frameMaxAbsoluteDeadlineErrorMs": 11.427999513456598,
+      "audibleWindowCount": 4,
+      "driftSpanMs": 1624.8526077097506,
+      "minCorrelation": 0.9626441246014467,
+      "minAudioLagMs": 8.048562358533573,
+      "maxAudioLagMs": 8.0939138324565,
+      "audioDriftRangeMs": 0.04535147392292771,
+      "windows": [
+        {
+          "sourceTimeMs": 1374.875283446712,
+          "outputTimeMs": 1382.9478458049887,
+          "lagMs": 8.048562358533795,
+          "correlation": 0.9937361874946856
+        },
+        {
+          "sourceTimeMs": 2124.807256235828,
+          "outputTimeMs": 2132.8798185941046,
+          "lagMs": 8.048562358533573,
+          "correlation": 0.9886695677740698
+        },
+        {
+          "sourceTimeMs": 2249.795918367347,
+          "outputTimeMs": 2257.8684807256236,
+          "lagMs": 8.048562358533573,
+          "correlation": 0.9886725779268555
+        },
+        {
+          "sourceTimeMs": 2999.7278911564626,
+          "outputTimeMs": 3007.845804988662,
+          "lagMs": 8.0939138324565,
+          "correlation": 0.9626441246014467
+        }
+      ],
+      "rawWaveform": {
+        "metrics": {
+          "audibleWindowCount": 4,
+          "driftSpanMs": 1624.8526077097506,
+          "minCorrelation": 0.9142345477886387,
+          "minAudioLagMs": 8.048562358533573,
+          "maxAudioLagMs": 8.456725623839922,
+          "audioDriftRangeMs": 0.4081632653063494
+        },
+        "windows": [
+          {
+            "sourceTimeMs": 1374.875283446712,
+            "outputTimeMs": 1382.9478458049887,
+            "lagMs": 8.048562358533795,
+            "correlation": 0.9486212674411668
+          },
+          {
+            "sourceTimeMs": 2124.807256235828,
+            "outputTimeMs": 2132.9251700680275,
+            "lagMs": 8.0939138324565,
+            "correlation": 0.9770273302247349
+          },
+          {
+            "sourceTimeMs": 2249.795918367347,
+            "outputTimeMs": 2257.8684807256236,
+            "lagMs": 8.048562358533573,
+            "correlation": 0.9762604319886767
+          },
+          {
+            "sourceTimeMs": 2999.7278911564626,
+            "outputTimeMs": 3008.2086167800453,
+            "lagMs": 8.456725623839922,
+            "correlation": 0.9142345477886387
+          }
+        ]
+      },
+      "tolerances": {
+        "audioAbsoluteLagMs": 120.0,
+        "audioDriftRangeMs": 20,
+        "frameDeadlineErrorMs": 20,
+        "minimumCorrelation": 0.9
+      },
+      "passed": true
+    }
+  ],
+  "browser": {
+    "browser": "157.0.8103.38",
+    "frames": 420,
+    "originInRecordedAudioMs": 128.0,
+    "audibleWindowCount": 9,
+    "driftSpanMs": 33496.961451247174,
+    "minCorrelation": 0.9964673856543135,
+    "minAudioLagMs": 6.51247165532709,
+    "maxAudioLagMs": 6.5124716553341955,
+    "audioDriftRangeMs": 7.105427357601002e-12,
+    "frameMaxAbsoluteDeadlineErrorMs": 11.175048828125,
+    "maxWorkerToCanvasMs": 2.5849609375,
+    "windows": [
+      {
+        "sourceTimeMs": 4124.625850340136,
+        "outputTimeMs": 4259.138321995465,
+        "lagMs": 6.512471655328866,
+        "correlation": 0.9992640449711824
+      },
+      {
+        "sourceTimeMs": 8624.21768707483,
+        "outputTimeMs": 8758.730158730159,
+        "lagMs": 6.512471655328866,
+        "correlation": 0.9992008751057379
+      },
+      {
+        "sourceTimeMs": 11123.990929705215,
+        "outputTimeMs": 11258.503401360544,
+        "lagMs": 6.512471655328866,
+        "correlation": 0.9990383729085351
+      },
+      {
+        "sourceTimeMs": 16123.537414965987,
+        "outputTimeMs": 16258.049886621315,
+        "lagMs": 6.51247165532709,
+        "correlation": 0.9991566766101225
+      },
+      {
+        "sourceTimeMs": 18498.321995464852,
+        "outputTimeMs": 18632.83446712018,
+        "lagMs": 6.51247165532709,
+        "correlation": 0.9979932164973248
+      },
+      {
+        "sourceTimeMs": 26247.619047619046,
+        "outputTimeMs": 26382.13151927438,
+        "lagMs": 6.512471655330643,
+        "correlation": 0.9969082966688462
+      },
+      {
+        "sourceTimeMs": 28247.437641723354,
+        "outputTimeMs": 28381.950113378687,
+        "lagMs": 6.512471655330643,
+        "correlation": 0.9970383752734565
+      },
+      {
+        "sourceTimeMs": 36371.70068027211,
+        "outputTimeMs": 36506.21315192744,
+        "lagMs": 6.5124716553341955,
+        "correlation": 0.9964673856543135
+      },
+      {
+        "sourceTimeMs": 37621.58730158731,
+        "outputTimeMs": 37756.09977324263,
+        "lagMs": 6.51247165532709,
+        "correlation": 0.9982509126808154
+      }
+    ],
+    "rawWaveform": {
+      "metrics": {
+        "audibleWindowCount": 9,
+        "driftSpanMs": 33496.961451247174,
+        "minCorrelation": 0.9929387833216631,
+        "minAudioLagMs": 6.51247165532709,
+        "maxAudioLagMs": 6.512471655330643,
+        "audioDriftRangeMs": 3.552713678800501e-12
+      },
+      "windows": [
+        {
+          "sourceTimeMs": 4124.625850340136,
+          "outputTimeMs": 4259.138321995465,
+          "lagMs": 6.512471655328866,
+          "correlation": 0.998695615323774
+        },
+        {
+          "sourceTimeMs": 8624.21768707483,
+          "outputTimeMs": 8758.730158730159,
+          "lagMs": 6.512471655328866,
+          "correlation": 0.998536144867945
+        },
+        {
+          "sourceTimeMs": 10999.002267573696,
+          "outputTimeMs": 11133.514739229024,
+          "lagMs": 6.512471655328866,
+          "correlation": 0.9981598258285498
+        },
+        {
+          "sourceTimeMs": 16123.537414965987,
+          "outputTimeMs": 16258.049886621315,
+          "lagMs": 6.51247165532709,
+          "correlation": 0.9959258499742067
+        },
+        {
+          "sourceTimeMs": 18498.321995464852,
+          "outputTimeMs": 18632.83446712018,
+          "lagMs": 6.51247165532709,
+          "correlation": 0.9965126618910003
+        },
+        {
+          "sourceTimeMs": 26247.619047619046,
+          "outputTimeMs": 26382.13151927438,
+          "lagMs": 6.512471655330643,
+          "correlation": 0.9961884960766968
+        },
+        {
+          "sourceTimeMs": 28247.437641723354,
+          "outputTimeMs": 28381.950113378687,
+          "lagMs": 6.512471655330643,
+          "correlation": 0.9938678098388251
+        },
+        {
+          "sourceTimeMs": 36621.67800453515,
+          "outputTimeMs": 36756.19047619047,
+          "lagMs": 6.51247165532709,
+          "correlation": 0.9929387833216631
+        },
+        {
+          "sourceTimeMs": 37621.58730158731,
+          "outputTimeMs": 37756.09977324263,
+          "lagMs": 6.51247165532709,
+          "correlation": 0.9976089777774136
+        }
+      ]
+    },
+    "tolerances": {
+      "audioAbsoluteLagMs": 160,
+      "audioDriftRangeMs": 50,
+      "frameDeadlineErrorMs": 100,
+      "minimumCorrelation": 0.9
+    },
+    "scope": "Graph capture and canvas presentation timestamps in an isolated original Intro native playback worker, including actual frontend output; no physical-speaker latency claim.",
+    "passed": true
+  }
+}

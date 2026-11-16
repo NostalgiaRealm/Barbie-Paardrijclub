@@ -1,0 +1,389 @@
+{
+  "schema": 1,
+  "pass": true,
+  "scope": "Decoded output from the actual maintained browser audio graph. Controlled PCM; no additional game activity. MediaRecorder Opus tolerances: frequency1.5Hz, duration50ms, gainratio0.025; kernel source comparisons are lossless and separate.",
+  "capture_manifest_sha256": "84f24b53d171ec237ea374ee3e228d0b86013ccddacd473cb893f52bf50803ae",
+  "measurement_script_sha256": "5ded50707ccf2e5b4f570e20ae051ea91fefc8a3352af8e228abb97ee94b17b9",
+  "browser": "157.0.8103.38",
+  "checks": [
+    "stereo channel order/separation",
+    "mono duplication",
+    "unsigned8/signed16 at native source rates",
+    "requested frequency conversion",
+    "per-buffer gain/pan",
+    "global independent L/R gain",
+    "browser volume/mute",
+    "nonloop tail/completion duration",
+    "loop continuity under100ms page stall",
+    "Stop silence and independent seek/reset",
+    "Unlock mirror publication including busy writer retaining preceding PCM"
+  ],
+  "gain_ratios": [
+    {
+      "name": "buffer-gain-pan",
+      "actual": [
+        0.4993301633456764,
+        0.2499542590394881
+      ],
+      "expected": [
+        0.5000345349769785,
+        0.25003453616964316
+      ]
+    },
+    {
+      "name": "global-left-right",
+      "actual": [
+        0.25071974770848254,
+        0.7491450532608521
+      ],
+      "expected": [
+        0.25,
+        0.75
+      ]
+    },
+    {
+      "name": "master-quarter",
+      "actual": [
+        0.250113926213724,
+        0.24995156212566635
+      ],
+      "expected": [
+        0.25,
+        0.25
+      ]
+    }
+  ],
+  "results": [
+    {
+      "name": "stereo16-nonloop",
+      "recorded_rate": 48000,
+      "recorded_seconds": 0.96,
+      "rms": 0.13873528574666885,
+      "audible_seconds": 0.61,
+      "expected_seconds": 0.6,
+      "segments": [
+        [
+          {
+            "channel": 0,
+            "frequency": 399.9999814698486,
+            "expected_frequency": 400.0,
+            "rms": 0.17592421533608932,
+            "other_channel_tone_ratio": 6.973132405020098e-05
+          },
+          {
+            "channel": 1,
+            "frequency": 600.0000456069146,
+            "expected_frequency": 600.0,
+            "rms": 0.174960122613404,
+            "other_channel_tone_ratio": 0.005681072175119879
+          }
+        ]
+      ]
+    },
+    {
+      "name": "mono8-nonloop",
+      "recorded_rate": 48000,
+      "recorded_seconds": 0.96,
+      "rms": 0.13978834473050603,
+      "audible_seconds": 0.605,
+      "expected_seconds": 0.6,
+      "segments": [
+        [
+          {
+            "channel": 0,
+            "frequency": 500.00005724509066,
+            "expected_frequency": 500.0,
+            "rms": 0.17676404151806818
+          },
+          {
+            "channel": 1,
+            "frequency": 500.00005724509066,
+            "expected_frequency": 500.0,
+            "rms": 0.17676404151806818
+          }
+        ]
+      ]
+    },
+    {
+      "name": "stereo8-nonloop",
+      "recorded_rate": 48000,
+      "recorded_seconds": 0.96,
+      "rms": 0.1396792710766905,
+      "audible_seconds": 0.615,
+      "expected_seconds": 0.6,
+      "segments": [
+        [
+          {
+            "channel": 0,
+            "frequency": 400.0002403611232,
+            "expected_frequency": 400.0,
+            "rms": 0.17680131994944065,
+            "other_channel_tone_ratio": 0.0005260697564605188
+          },
+          {
+            "channel": 1,
+            "frequency": 600.0000371103569,
+            "expected_frequency": 600.0,
+            "rms": 0.17662643183469426,
+            "other_channel_tone_ratio": 0.005230664861438184
+          }
+        ]
+      ]
+    },
+    {
+      "name": "mono16-nonloop",
+      "recorded_rate": 48000,
+      "recorded_seconds": 0.96,
+      "rms": 0.13906577052449456,
+      "audible_seconds": 0.605,
+      "expected_seconds": 0.6,
+      "segments": [
+        [
+          {
+            "channel": 0,
+            "frequency": 700.0000433634078,
+            "expected_frequency": 700.0,
+            "rms": 0.17582899443075858
+          },
+          {
+            "channel": 1,
+            "frequency": 700.0000433634078,
+            "expected_frequency": 700.0,
+            "rms": 0.17582899443075858
+          }
+        ]
+      ]
+    },
+    {
+      "name": "frequency-double",
+      "recorded_rate": 48000,
+      "recorded_seconds": 0.9,
+      "rms": 0.15618904556539384,
+      "audible_seconds": 0.71,
+      "expected_seconds": 0.7040000000000006,
+      "segments": [
+        [
+          {
+            "channel": 0,
+            "frequency": 600.0001267730383,
+            "expected_frequency": 600.0,
+            "rms": 0.17673684932544684,
+            "other_channel_tone_ratio": 1.1070827954004806e-05
+          },
+          {
+            "channel": 1,
+            "frequency": 899.9998998632667,
+            "expected_frequency": 900.0,
+            "rms": 0.1764412913552756,
+            "other_channel_tone_ratio": 0.002583688637114571
+          }
+        ]
+      ]
+    },
+    {
+      "name": "buffer-gain-pan",
+      "recorded_rate": 48000,
+      "recorded_seconds": 0.9,
+      "rms": 0.06136568138256555,
+      "audible_seconds": 0.71,
+      "expected_seconds": 0.7039999999999997,
+      "segments": [
+        [
+          {
+            "channel": 0,
+            "frequency": 399.99999348086936,
+            "expected_frequency": 400.0,
+            "rms": 0.08784426718022943,
+            "other_channel_tone_ratio": 5.842032403067889e-05
+          },
+          {
+            "channel": 1,
+            "frequency": 600.0000954080642,
+            "expected_frequency": 600.0,
+            "rms": 0.04373202780929138,
+            "other_channel_tone_ratio": 0.007825758953193719
+          }
+        ]
+      ]
+    },
+    {
+      "name": "global-left-right",
+      "recorded_rate": 48000,
+      "recorded_seconds": 0.9,
+      "rms": 0.08585425638329368,
+      "audible_seconds": 0.7,
+      "expected_seconds": 0.6933333333333334,
+      "segments": [
+        [
+          {
+            "channel": 0,
+            "frequency": 400.0000739538397,
+            "expected_frequency": 400.0,
+            "rms": 0.04410767488487707,
+            "other_channel_tone_ratio": 7.720547121322604e-05
+          },
+          {
+            "channel": 1,
+            "frequency": 600.0001033500865,
+            "expected_frequency": 600.0,
+            "rms": 0.13107051037374376,
+            "other_channel_tone_ratio": 0.006033485227670358
+          }
+        ]
+      ]
+    },
+    {
+      "name": "master-quarter",
+      "recorded_rate": 48000,
+      "recorded_seconds": 0.9,
+      "rms": 0.03879465835910628,
+      "audible_seconds": 0.71,
+      "expected_seconds": 0.7039999999999988,
+      "segments": [
+        [
+          {
+            "channel": 0,
+            "frequency": 400.0000645595009,
+            "expected_frequency": 400.0,
+            "rms": 0.04400109621377794,
+            "other_channel_tone_ratio": 3.094519372105492e-05
+          },
+          {
+            "channel": 1,
+            "frequency": 600.000094867032,
+            "expected_frequency": 600.0,
+            "rms": 0.04373155595691845,
+            "other_channel_tone_ratio": 0.007833598227960337
+          }
+        ]
+      ]
+    },
+    {
+      "name": "master-mute",
+      "recorded_rate": 48000,
+      "recorded_seconds": 0.9,
+      "rms": 0.0,
+      "mute_silent_while_cursor_advanced": true
+    },
+    {
+      "name": "loop-page-stall",
+      "recorded_rate": 48000,
+      "recorded_seconds": 1.2,
+      "rms": 0.16139257814129504,
+      "audible_seconds": 1.01,
+      "expected_seconds": 1.0026666666666681,
+      "segments": [
+        [
+          {
+            "channel": 0,
+            "frequency": 400.00002298556086,
+            "expected_frequency": 400.0,
+            "rms": 0.1767094115683553,
+            "other_channel_tone_ratio": 0.00010099268328830469
+          },
+          {
+            "channel": 1,
+            "frequency": 600.0000281610321,
+            "expected_frequency": 600.0,
+            "rms": 0.1763605606800645,
+            "other_channel_tone_ratio": 0.008815385252394609
+          }
+        ]
+      ],
+      "minimum_5ms_rms": 0.17629189719773244,
+      "maximum_5ms_rms": 0.17698332809148598,
+      "blocked_page_audio_rms": 0.17638624942588138,
+      "page_block_ms": 100.02500000596046,
+      "hardware_frames_during_page_block": 5120
+    },
+    {
+      "name": "stop-seek-reset-resume",
+      "recorded_rate": 48000,
+      "recorded_seconds": 1.14,
+      "rms": 0.13345083200467722,
+      "audible_seconds": 0.88,
+      "stopped_gap_rms": 0.0002439809299210934,
+      "segments": [
+        [
+          {
+            "channel": 0,
+            "frequency": 399.9996487270223,
+            "expected_frequency": 400,
+            "rms": 0.17694853822519124
+          },
+          {
+            "channel": 1,
+            "frequency": 399.9996487270223,
+            "expected_frequency": 400,
+            "rms": 0.17694853822519124
+          }
+        ],
+        [
+          {
+            "channel": 0,
+            "frequency": 800.000112303274,
+            "expected_frequency": 800,
+            "rms": 0.17641835873961453
+          },
+          {
+            "channel": 1,
+            "frequency": 800.000112303274,
+            "expected_frequency": 800,
+            "rms": 0.17641835873961453
+          }
+        ]
+      ]
+    },
+    {
+      "name": "unlock-mirror-busy-writer",
+      "recorded_rate": 48000,
+      "recorded_seconds": 1.02,
+      "rms": 0.15841061959042665,
+      "audible_seconds": 0.825,
+      "segments": [
+        [
+          {
+            "channel": 0,
+            "frequency": 399.9996487270223,
+            "expected_frequency": 400,
+            "rms": 0.17694853822519124
+          },
+          {
+            "channel": 1,
+            "frequency": 399.9996487270223,
+            "expected_frequency": 400,
+            "rms": 0.17694853822519124
+          }
+        ],
+        [
+          {
+            "channel": 0,
+            "frequency": 399.99172881622275,
+            "expected_frequency": 400,
+            "rms": 0.17698713960275464
+          },
+          {
+            "channel": 1,
+            "frequency": 399.99172881622275,
+            "expected_frequency": 400,
+            "rms": 0.17698713960275464
+          }
+        ],
+        [
+          {
+            "channel": 0,
+            "frequency": 800.0000344929529,
+            "expected_frequency": 800,
+            "rms": 0.17614967197448766
+          },
+          {
+            "channel": 1,
+            "frequency": 800.0000344929529,
+            "expected_frequency": 800,
+            "rms": 0.17614967197448766
+          }
+        ]
+      ]
+    }
+  ]
+}

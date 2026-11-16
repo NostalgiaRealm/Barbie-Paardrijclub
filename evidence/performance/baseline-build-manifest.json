@@ -1,0 +1,33 @@
+{
+  "wasm_expected": "f54b7bc2fc87faf8df4a81574ed228bb7803a5f475b33f9837bb7c99f41241c8",
+  "files": [
+    {
+      "path": "public/game/barbie.wasm",
+      "sha256": "f54b7bc2fc87faf8df4a81574ed228bb7803a5f475b33f9837bb7c99f41241c8"
+    },
+    {
+      "path": "evidence/performance/main-before-queue-fix.js",
+      "sha256": "a3c574aa29c4055ebe1a5f25d39f543f8cfe3c3a6bcedd3bea05c31a95db9dba"
+    },
+    {
+      "path": "tools/performance/race-sequence.mjs",
+      "sha256": "36674285bc1a7c4a690eff41698323ed15084500759633aa72c1fee7a029f733"
+    },
+    {
+      "path": "tools/performance/worker-throttle.mjs",
+      "sha256": "37e50a5659af139687f2bce12b619042811b59031f69494d6fe2f5258b6fd2fa"
+    },
+    {
+      "path": "tools/performance/thread-throttle.c",
+      "sha256": "9335ebd6f6f50565963d06b740249c8be5a33d4f9e91ac2026384ae1704a076b"
+    },
+    {
+      "path": "evidence/performance/worker-throttle/calibration-adaptive-500.json",
+      "sha256": "ef12cc08acb9a020789fdd57db56991a10f05136cb79e541db97e2ebb5cbfbd4"
+    }
+  ],
+  "capture_names": [
+    "race-baseline-complete",
+    "race-worker8-complete"
+  ]
+}

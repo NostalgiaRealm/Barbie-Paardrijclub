@@ -1,0 +1,152 @@
+[
+  {
+    "before": {
+      "token": 1,
+      "active": true,
+      "progress": 0,
+      "elapsedMs": 0,
+      "blocked": false,
+      "latched": false,
+      "held": [],
+      "owned": [],
+      "scene": {
+        "token": 1,
+        "kind": "cutscene",
+        "name": "Mattel",
+        "label": "Mattel"
+      },
+      "controller": false,
+      "destroyed": false
+    },
+    "after": {
+      "skip": {
+        "token": null,
+        "active": false,
+        "progress": 0,
+        "elapsedMs": 0,
+        "blocked": true,
+        "latched": true,
+        "held": [
+          "keyboard"
+        ],
+        "owned": [
+          "keyboard"
+        ],
+        "scene": null,
+        "controller": false,
+        "destroyed": false
+      },
+      "result": {
+        "token": 1,
+        "accepted": true
+      },
+      "tail": [
+        "\n",
+        "Godiva::CreateNewNode( MattelLogoNode )",
+        "\n",
+        "Unable to read \"Debug Display\" registry key: 2\n",
+        "Node \"MattelLogoNode\" created in 5 milliseconds.\n"
+      ]
+    }
+  },
+  {
+    "before": {
+      "token": 2,
+      "active": true,
+      "progress": 0,
+      "elapsedMs": 0,
+      "blocked": false,
+      "latched": false,
+      "held": [],
+      "owned": [],
+      "scene": {
+        "token": 2,
+        "kind": "cutscene",
+        "name": "Human Code",
+        "label": "Human Code"
+      },
+      "controller": false,
+      "destroyed": false
+    },
+    "after": {
+      "skip": {
+        "token": null,
+        "active": false,
+        "progress": 0,
+        "elapsedMs": 0,
+        "blocked": true,
+        "latched": true,
+        "held": [
+          "keyboard"
+        ],
+        "owned": [
+          "keyboard"
+        ],
+        "scene": null,
+        "controller": false,
+        "destroyed": false
+      },
+      "result": {
+        "token": 2,
+        "accepted": true
+      },
+      "tail": [
+        "Godiva::CreateNewNode( HCLogoNode )",
+        "\n",
+        "Unable to read \"Debug Display\" registry key: 2\n",
+        "ScriptStarted - music\n",
+        "Node \"HCLogoNode\" created in 4 milliseconds.\n"
+      ]
+    }
+  },
+  {
+    "before": {
+      "token": 3,
+      "active": true,
+      "progress": 0,
+      "elapsedMs": 0,
+      "blocked": false,
+      "latched": false,
+      "held": [],
+      "owned": [],
+      "scene": {
+        "token": 3,
+        "kind": "cutscene",
+        "name": "Barbie Software",
+        "label": "Barbie Software"
+      },
+      "controller": false,
+      "destroyed": false
+    },
+    "after": {
+      "skip": {
+        "token": null,
+        "active": false,
+        "progress": 0,
+        "elapsedMs": 0,
+        "blocked": true,
+        "latched": true,
+        "held": [
+          "keyboard"
+        ],
+        "owned": [
+          "keyboard"
+        ],
+        "scene": null,
+        "controller": false,
+        "destroyed": false
+      },
+      "result": {
+        "token": 3,
+        "accepted": true
+      },
+      "tail": [
+        "\n",
+        "Godiva::CreateNewNode( BarbieSoftLogoNode )",
+        "\n",
+        "Unable to read \"Debug Display\" registry key: 2\n",
+        "Node \"BarbieSoftLogoNode\" created in 1 milliseconds.\n"
+      ]
+    }
+  }
+]

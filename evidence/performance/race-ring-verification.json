@@ -1,0 +1,325 @@
+{
+  "schema": 1,
+  "status": "passed",
+  "scope": "Final local selected-Race performance, mixed output continuity, independent device corroboration, focus and normal exit; no additional gameplay activity.",
+  "bindings": {
+    "main": "e48d7a052d05e4577be83e635ef318b7690425f91b1f2cccd2d25d819ea8e897",
+    "src/web/directsound-worklet.js": "a0d9a75c3df2b05c6012c16c4e3c23d00a2ef70fc476950dc3416cd0a323d3f1",
+    "src/host/audio-ring.js": "4982e16f7bc9dc6e3c158851f9818c66f5b1a3a94caeb7322d11f74c384c0e26",
+    "src/host/audio.js": "70126c7aed739a3c1fda5800d5f58b421ac05125942d3ed353fce96ee07d0b57",
+    "src/web/worker.js": "a27fbb345f10f1a20cccb32a7e4ef9eaf129b1e79f362089f94b235480fa299c",
+    "public/game/barbie.wasm": "f54b7bc2fc87faf8df4a81574ed228bb7803a5f475b33f9837bb7c99f41241c8"
+  },
+  "checks": [
+    {
+      "name": "actual loaded main equals current maintained main",
+      "passed": true
+    },
+    {
+      "name": "served source matches maintained src/web/directsound-worklet.js",
+      "passed": true
+    },
+    {
+      "name": "served source matches maintained src/host/audio-ring.js",
+      "passed": true
+    },
+    {
+      "name": "served source matches maintained src/host/audio.js",
+      "passed": true
+    },
+    {
+      "name": "served source matches maintained src/web/worker.js",
+      "passed": true
+    },
+    {
+      "name": "race-ring-baseline full buffer before",
+      "passed": true
+    },
+    {
+      "name": "race-ring-baseline full buffer after",
+      "passed": true
+    },
+    {
+      "name": "race-ring-baseline sustained >=30 actual canvas compositions",
+      "passed": true
+    },
+    {
+      "name": "race-ring-baseline native publications within observed original cadence",
+      "passed": true
+    },
+    {
+      "name": "race-ring-baseline full finite nonzero recording",
+      "passed": true
+    },
+    {
+      "name": "race-ring-baseline no interior mixed-output near-silence >=2ms",
+      "passed": true
+    },
+    {
+      "name": "race-ring-baseline no reported hardware errors",
+      "passed": true
+    },
+    {
+      "name": "race-ring-baseline persistent hardware voices advance at output clock",
+      "passed": true
+    },
+    {
+      "name": "race-ring-baseline no captured page errors/crash/close",
+      "passed": true
+    },
+    {
+      "name": "race-ring-worker8 full buffer before",
+      "passed": true
+    },
+    {
+      "name": "race-ring-worker8 full buffer after",
+      "passed": true
+    },
+    {
+      "name": "race-ring-worker8 sustained >=30 actual canvas compositions",
+      "passed": true
+    },
+    {
+      "name": "race-ring-worker8 native publications within observed original cadence",
+      "passed": true
+    },
+    {
+      "name": "race-ring-worker8 full finite nonzero recording",
+      "passed": true
+    },
+    {
+      "name": "race-ring-worker8 no interior mixed-output near-silence >=2ms",
+      "passed": true
+    },
+    {
+      "name": "race-ring-worker8 no reported hardware errors",
+      "passed": true
+    },
+    {
+      "name": "race-ring-worker8 persistent hardware voices advance at output clock",
+      "passed": true
+    },
+    {
+      "name": "race-ring-worker8 no captured page errors/crash/close",
+      "passed": true
+    },
+    {
+      "name": "focus freezes/resumes native and hardware without duplicate devices",
+      "passed": true
+    },
+    {
+      "name": "normal original exit releases devices",
+      "passed": true
+    },
+    {
+      "name": "throttle.json safely detached",
+      "passed": true
+    },
+    {
+      "name": "picture-throttle.json safely detached",
+      "passed": true
+    },
+    {
+      "name": "independent browser device/output tests passed",
+      "passed": true
+    },
+    {
+      "name": "native Lock/Unlock mirror proof passed on current driver",
+      "passed": true
+    }
+  ],
+  "results": {
+    "race-ring-baseline": {
+      "draws": {
+        "count": 1441,
+        "perSecond": 60.04116632364379,
+        "intervalsMs": {
+          "p50": 16.66499999165535,
+          "p95": 17.08499999344349,
+          "p99": 17.24499998986721,
+          "maximum": 18.45499999821186
+        },
+        "completeOneSecondBins": [
+          61,
+          60,
+          60,
+          60,
+          60,
+          60,
+          60,
+          60,
+          60,
+          60,
+          60,
+          60,
+          60,
+          60,
+          60,
+          60,
+          60,
+          60,
+          60,
+          60,
+          60,
+          60,
+          60
+        ],
+        "minimumOneSecondCount": 60
+      },
+      "nativeUpdates": {
+        "count": 278,
+        "perSecond": 11.5832368063657,
+        "intervalsMs": {
+          "p50": 83.32500000298023,
+          "p95": 133.31999999284744,
+          "p99": 133.40000000596046,
+          "maximum": 183.32499998807907
+        },
+        "completeOneSecondBins": [
+          9,
+          8,
+          8,
+          8,
+          10,
+          10,
+          13,
+          15,
+          11,
+          14,
+          14,
+          11,
+          14,
+          14,
+          12,
+          12,
+          12,
+          12,
+          13,
+          12,
+          12,
+          12,
+          12
+        ],
+        "minimumOneSecondCount": 8
+      },
+      "audioQuality": "evidence/performance/race-ring-baseline/audio-quality.json"
+    },
+    "race-ring-worker8": {
+      "draws": {
+        "count": 1440,
+        "perSecond": 59.993725656215624,
+        "intervalsMs": {
+          "p50": 16.66500000655651,
+          "p95": 18.510000005364418,
+          "p99": 19.390000000596046,
+          "maximum": 25.625
+        },
+        "completeOneSecondBins": [
+          61,
+          60,
+          60,
+          59,
+          61,
+          59,
+          60,
+          60,
+          61,
+          60,
+          60,
+          60,
+          60,
+          59,
+          61,
+          59,
+          60,
+          61,
+          60,
+          60,
+          59,
+          61,
+          60
+        ],
+        "minimumOneSecondCount": 59
+      },
+      "nativeUpdates": {
+        "count": 277,
+        "perSecond": 11.540459726924812,
+        "intervalsMs": {
+          "p50": 83.29500000178814,
+          "p95": 133.08000001311302,
+          "p99": 166.6850000023842,
+          "maximum": 201.40000000596046
+        },
+        "completeOneSecondBins": [
+          10,
+          8,
+          8,
+          8,
+          10,
+          10,
+          14,
+          15,
+          10,
+          13,
+          15,
+          9,
+          14,
+          14,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        "minimumOneSecondCount": 8
+      },
+      "audioQuality": "evidence/performance/race-ring-worker8/audio-quality.json"
+    }
+  },
+  "evidenceSha256": {
+    "evidence/performance/race-ring-baseline/measurement.json": "2fd92866d9c51d424df293aa7aa95d8d1b86a04fce7fc3224d59d36ca7a5af9e",
+    "evidence/performance/race-ring-baseline/audio.webm": "2b061a1a73fe17d39ead4a9c7f7c9d8e1c47ad30729387c18339908f021599ed",
+    "evidence/performance/race-ring-baseline/audio-events.json": "d6e08b940b6d249c790321b86f4787a5c37e2177efce69df178880ecf5164518",
+    "evidence/performance/race-ring-baseline/audio-quality.json": "7ad4ededfc0332fd80d5f5754f69961cb5ca3e7b163ce23e501f79cc4c93d67a",
+    "evidence/performance/race-ring-baseline/hardware-timeline.json": "9fcb99cea782464886f6d93f149291b92dd0f648a20b6396875820616aa02521",
+    "evidence/performance/race-ring-baseline/live-input-trace.json": "4657d8e08a71f1838dfe1f8c0e81a5baac64fb51bb100405eaa37f8b67c2b9cd",
+    "evidence/performance/race-ring-baseline/before.png": "bcd23f07d017871079c9283235a212bd33bd3feca8911acb006c3b144b145457",
+    "evidence/performance/race-ring-baseline/after.png": "4351358ee3cf65bb6b532dcd726a85a1d5d76f79e72098d7ca038410754e44df",
+    "evidence/performance/race-ring-worker8/measurement.json": "4d169793b8dccf73d49c807f1061ff8b5fae6d78994d00ac894910e3d112cfee",
+    "evidence/performance/race-ring-worker8/audio.webm": "6d9d55d650f550ff447add84b8742ae0da980a61ee27abf522f8223618799fa3",
+    "evidence/performance/race-ring-worker8/audio-events.json": "d84df44092e6a3147c03f1f8d0d6affbdda3f1148e5447bf236c51134707fab3",
+    "evidence/performance/race-ring-worker8/audio-quality.json": "ff6ab9236bdc62a434878f830d835bcd760a32ce41489fa666e54c94399aa4ac",
+    "evidence/performance/race-ring-worker8/hardware-timeline.json": "e6acec7c2ef201311b50b6972d1d7b73b61580ae41faed4ffc283f1f7379c9bc",
+    "evidence/performance/race-ring-worker8/live-input-trace.json": "bcf284e80394cf5749446fbe0de7b9acc5eb373d4ddcb35a3d8e74df626bc0bc",
+    "evidence/performance/race-ring-worker8/before.png": "b9298cd36bd4c8e2bea679ff487cc9bff9f1592c8608ab44f702fe6373983172",
+    "evidence/performance/race-ring-worker8/after.png": "0f0e2f545e78c523635149e4c408517e3fea514716180064f089e70aecc6e2f4",
+    "evidence/browser/focus-pause-resume-ring.json": "d8da413ba00a1b4c2357214cb4b95a046025cd7d2bbf2d22550c9843135efde2",
+    "evidence/performance/race-ring-worker8/normal-exit.json": "fd2204e903112a88c85477d8513033118d82bd2edf33807071679e7325c14922",
+    "evidence/performance/race-ring-worker8/picture-cadence.json": "3990d9b7179877e3261465493179f5435523954a16a36629e9b3b9ac1c2b22ee",
+    "evidence/performance/race-ring-worker8/throttle.json": "7aee63c64a40bc2d4cdfd51f663249a9a8b30f0627723e2065cf8dbb2cbdbf16",
+    "evidence/performance/race-ring-worker8/picture-throttle.json": "ddd591c5ebaec51a66032650321f4838eb661c8060c5bcc4163299c1ab52622c",
+    "evidence/performance/worker-throttle/calibration-adaptive-500.json": "ef12cc08acb9a020789fdd57db56991a10f05136cb79e541db97e2ebb5cbfbd4",
+    "evidence/performance/worklet-cost/report.json": "22c97c5306b17d35ef8eb50ca3859d1283e2f5f69aa4dff1738e4252828e3790",
+    "evidence/performance/worklet-cost/summary.json": "971667a0a3c442e0dbfef8139da0428a3f724d99635a20a1a3a36f5e3144269c",
+    "evidence/audio-host/directsound-worklet/browser/measurements.json": "3ad5141743cf327a20656f928eef5ae44e346c88b29698fdd5850684d6dbab5b",
+    "evidence/audio-host/native-dsound-ring-ring/runtime-locks.json": "81a5b94395833ebcc35d3a51ed1bb4ab1488db4f8a8a52599523502676674f86",
+    "tools/performance/race-sequence.mjs": "537c2a4e73ea4ee8282e5c480c7593fea1f592144452c2e66acf309c7d71c57b",
+    "tools/performance/verify-race-ring.py": "80e2b8f252924b4d9ed30da248bd45f9932e3b04fb20d259ed8d70200020c47e"
+  },
+  "limitations": [
+    "This is the actual mixed browser graph recorded through Opus, not a bit-exact lossless device capture.",
+    "A missing or repeated individual voice can be masked by other voices. No global silence is not proof of every voice sample.",
+    "Near-silence is classified by both channels simultaneously; a recording-edge fade is separate from an interior dropout.",
+    "No silence is automatically called a defect: native intentional rests and transitions require source/scene context.",
+    "One-second shared-counter observations establish hardware progress, not sample-by-sample producer freshness.",
+    "AudioWorklet was not throttled; calibrated slowdown applies to the page and native game worker. Independent kernel headroom is reported separately.",
+    "60 canvas compositions are not 60 new native pictures. Original active reference averages10.96 changed pictures/s; final slowed supplemental pixel hashes average10.36/s.",
+    "This is calibrated headless desktop Chromium with SwiftShader, not a physical mobile result.",
+    "The earlier PCM-message bridge had116 real underruns and remains retained as failed historical audio evidence; this report is for the independent shared-ring device.",
+    "Pass describes the explicit bounded checks above. It is not a full-game visual playthrough or a universal real-time guarantee."
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "status": "complete",
+  "version": "1.0.1",
+  "releaseId": "20261113T235712Z",
+  "url": "https://games.nostalgiarealm.com/barbiepaardrijclub/",
+  "controls": "Hold E, standard controller button2 (X/square), or the touch Overslaan button for2seconds. Earlyrelease cancels; releasebeforethenextscene.",
+  "publicRuntimeFiles": 416,
+  "liveNativeSkips": [
+    "Mattel",
+    "Human Code",
+    "Barbie Software",
+    "Intro video",
+    "YardIntro",
+    "TackTour"
+  ],
+  "gameplayScope": "Same representative Race; completed, returned to stable and normal Stoppen. No other general gameplay activity tested.",
+  "audio": "Actual57second browser output captured and fully decoded; no DirectSound or page errors. Prior all-game mapping/decode evidence retained for unchanged assets/engine.",
+  "performanceLimit": "No new calibrated8x measurement or unique gameplay FPS claim. Original animation/game clock unchanged.",
+  "nativePackages": "Separate1.0.1 build and actual Linux smoke tracked in evidence/native/1.0.1/.",
+  "evidence": [
+    {
+      "path": "release-skip/manifest.json",
+      "sha256": "0cf0ecd2e7f58fbfe695d4c6405a45a5e4d8ba0144e98776dc2bd1c9320e935f"
+    },
+    {
+      "path": "evidence/hosting/skip-update/final-gates.json",
+      "sha256": "9c838fe1443eadb5330c48ebd43f780c99f213bb6400f341cbe86ccaf1596649"
+    },
+    {
+      "path": "evidence/hosting/skip-update/publish.json",
+      "sha256": "d3f1a78f94642adf414325b8ea14a32419f8064ed0d7902b47114984b2d20d34"
+    },
+    {
+      "path": "evidence/hosting/skip-update/public-integrity.json",
+      "sha256": "d860122f8f87499619336ca61965275245ee27a88cdf643db0994c0bb64815b0"
+    },
+    {
+      "path": "evidence/hosting/skip-update/browser.json",
+      "sha256": "d340b29c7a5bb6de4018bb0b581d1db8f652c4a2868a6a51cba579dc0977ed7d"
+    },
+    {
+      "path": "evidence/hosting/skip-update/audio-decode.log",
+      "sha256": "4c851c91d885a828f03b2a2dfff1925027fb9a6e38658780d427b805b0c80a78"
+    },
+    {
+      "path": "evidence/skip/runtime-delta.json",
+      "sha256": "e2e731be215a50ebe820c699c68c83c6b3911ec7f72866718b97bd17045fdc73"
+    }
+  ]
+}

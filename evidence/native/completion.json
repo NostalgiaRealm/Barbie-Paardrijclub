@@ -1,0 +1,124 @@
+{
+  "status": "complete",
+  "scope": "Create offline desktop builds for Windows, Linux and macOS, version 1.0.0, with the original icon.",
+  "completedAt": "2026-11-13T21:40:53.666273+00:00",
+  "version": "1.0.0",
+  "artifacts": [
+    {
+      "file": "Barbie-Paardrijclub-1.0.0-linux-x64.tar.gz",
+      "bytes": 664051610,
+      "sha256": "e815af04655a7c9d327c4b8bec4d79e4711fe9e90006a7f295734ea3ed41c852"
+    },
+    {
+      "file": "Barbie-Paardrijclub-1.0.0-linux-x86_64.AppImage",
+      "bytes": 665556100,
+      "sha256": "be50bdd1dc700615f8963ebb6e4145c50566d8340b653a48a5f6d970f19c0652"
+    },
+    {
+      "file": "Barbie-Paardrijclub-1.0.0-mac-arm64.zip",
+      "bytes": 662244893,
+      "sha256": "d9a25a2bae9a8346448389dd69dece6f836003e514f4511e9b25990f35e7845c"
+    },
+    {
+      "file": "Barbie-Paardrijclub-1.0.0-mac-x64.zip",
+      "bytes": 668181868,
+      "sha256": "63923c2873f4a7ef8a4c176deb6b89c4130b6e00222186b34b8ec321832b926f"
+    },
+    {
+      "file": "Barbie-Paardrijclub-1.0.0-win-x64.exe",
+      "bytes": 632945878,
+      "sha256": "6ab3671aa56939117365f330d9b4fb92b088f46bda5df67efd4265441dd0c595"
+    },
+    {
+      "file": "Barbie-Paardrijclub-1.0.0-win-x64.zip",
+      "bytes": 698314324,
+      "sha256": "d7463f3a90caa73b8438a47d1358aaef4540f9dd8e6d985584704ebbf6450d7f"
+    }
+  ],
+  "packaging": "Electron 45.3.2 bundles the unchanged frozen browser/Wasm game. No gameplay timing or original media changes.",
+  "runtime": {
+    "files": 413,
+    "bytes": 645438369,
+    "treeSha256": "0902666fbc89f83dba2a76ee1d18a1d2bada2d02d283bc5954b670b747f7a45f",
+    "releaseId": "20261113T210724Z",
+    "manifestSha256": "c532a4dd5644350fcdace008955134594f120ca8518a58b8e96a02d5fba763c0"
+  },
+  "validation": {
+    "packagePayloads": "passed for all six artifacts",
+    "linux": "Final AppImage: selected race, audio, manual, native close, save export/import and reopen passed with sandbox enabled.",
+    "windows": "Version and original icon verified in game and installer; all payload checks passed. Wine reached launcher; actual Windows gameplay not tested.",
+    "macOS": "Intel and Apple Silicon archives, icon, version, code-page signatures and sealed resources passed static checks on Linux. Actual macOS and Apple trust validation not tested."
+  },
+  "signing": {
+    "windows": {
+      "kind": "unsigned"
+    },
+    "macOS": {
+      "kind": "ad-hoc",
+      "signer": "rcodesign 0.29.0",
+      "developerId": false,
+      "notarized": false,
+      "verification": "Independent Mach-O CodeDirectory code-page/special-slot hashes, nested code links, JIT entitlements and sealed resource hashes verified on Linux.",
+      "verificationLimitation": "Static integrity only. Apple codesign/Gatekeeper validation and macOS execution have not been performed.",
+      "rcodesignVerifyLimitation": "The rcodesign 0.29.0 verify command incorrectly parses the intentionally empty ad-hoc CMS; independent signature checks are the acceptance gate.",
+      "architectures": [
+        {
+          "arch": "arm64",
+          "status": "passed",
+          "codePages": 55538,
+          "specialSlots": 42,
+          "nestedCodeLinks": 10,
+          "sealedResourceHashes": 651,
+          "signedBinaries": 14
+        },
+        {
+          "arch": "x64",
+          "status": "passed",
+          "codePages": 56968,
+          "specialSlots": 42,
+          "nestedCodeLinks": 10,
+          "sealedResourceHashes": 651,
+          "signedBinaries": 14
+        }
+      ]
+    }
+  },
+  "reports": [
+    {
+      "file": "native-builds/1.0.0/release-manifest.json",
+      "bytes": 3676,
+      "sha256": "2a9a02e71e823aa667612c09925db7ba1a707fe6795c8dc26186c6b00f9d5a7b"
+    },
+    {
+      "file": "native-builds/1.0.0/SHA256SUMS.txt",
+      "bytes": 641,
+      "sha256": "193de58d4dcc6372476291a8208c198270401877d49ab21a50ff1c1aae17033c"
+    },
+    {
+      "file": "evidence/native-packaging/final-verification-summary.json",
+      "bytes": 5065,
+      "sha256": "11711077b0feedb2086358721c76a9d53067092ac86ba9f2b7932f75947a71de"
+    },
+    {
+      "file": "evidence/native/linux/verification.json",
+      "bytes": 8146,
+      "sha256": "21013c3f4d55b38bedb669bf1dec9175f096a5a814e722acc9a3c62ed9030b59"
+    },
+    {
+      "file": "evidence/native/windows/assessment.json",
+      "bytes": 1331,
+      "sha256": "3f6592deb7b6f7db10d8b0fb5ced872102d0a7fa395ee653bfa14b48afd42444"
+    },
+    {
+      "file": "desktop/icons/manifest.json",
+      "bytes": 13752,
+      "sha256": "cd46f998ce2fc566f803926ad107bb987e044f14c350bb1304c95fc2670085e6"
+    }
+  ],
+  "publication": "Local artifacts only. The existing public web release is unchanged.",
+  "cleanup": {
+    "applicationTestProcessesClosed": true,
+    "ownedXvfbStopped": 657913,
+    "originalAndDefaultWinePrefixesUnchanged": true
+  }
+}

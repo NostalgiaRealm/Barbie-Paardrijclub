@@ -1,0 +1,11 @@
+# Independent audio kernel cost
+
+The final exact renderer hash is `a0d9a75c3df2b05c6012c16c4e3c23d00a2ef70fc476950dc3416cd0a323d3f1`; protocol hash is recorded in `report.json`. `tools/performance/worklet-cost.mjs` creates and closes its own private Chrome, leaving the game browser untouched. It imports the maintained `DirectSoundRenderer`, not a substitute mixer. The browser worker controller is safely detached at the end. All tested source hashes remained unchanged.
+
+The fixture runs native-format 8/16-bit, mono/stereo buffers at 22,050/44,100 Hz into 48,000 Hz stereo, 128 frames per quantum (2.667 ms budget). It tests 4, 16 and 32 simultaneously playing buffers. An intentionally heavier case commits all 32,768 bytes of every voice on every quantum, charging both writer commit and renderer snapshot copy. Native normal ring refill is substantially less frequent.
+
+The busy-compute calibration observed 7.988× slowdown with controller parameter6.5. Individual kernel wall-time ratios differ (about4.76–7.45×); they are reported explicitly rather than calling every operation exactly8×. `summary.json` uses the larger of the measured slowed cost and eight times the larger before/final ordinary reference. This conservative mean estimate for16voices with full commits is below0.47ms per2.667ms quantum;32voices with full commits is below0.88ms. The actual slow measurements are0.377ms and0.750ms respectively. These are mean compute headroom, not worst-case real-time guarantees.
+
+A separate five-second actual AudioWorklet run renders16voices. The owned `Realtime AudioW` thread's `/proc/.../schedstat` CPU delta gives a mean0.03526ms of CPU per128-frame quantum; an arithmetic eightfold estimate is0.2821ms (10.58% of budget). The audio thread itself remains unthrottled. The output-device thread is reported separately. All16device counters advance together and error counters remain zero.
+
+This final cost run overlapped the first, subsequently archived diagnostic Intro capture. That concurrent load is disclosed. The later quiet Intro and final representative race remain separate audio-output checks; these kernel results do not establish their audible quality. The required game profile must be described as page and game worker at calibrated8×, with independent audio-kernel headroom reported separately.

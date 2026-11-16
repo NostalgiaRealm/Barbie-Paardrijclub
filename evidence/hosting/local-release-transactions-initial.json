@@ -1,0 +1,158 @@
+{
+  "status": "failed",
+  "scope": "Synthetic temporary-directory release transactions only. No SSH, remote server, game build, original media, or real dist access.",
+  "createdUtc": "2026-11-13T19:16:35.671452+00:00",
+  "durationSeconds": 0.06575369198981207,
+  "tests": 32,
+  "failures": 5,
+  "errors": 0,
+  "toolBindings": [
+    {
+      "path": "tools/deploy/release_common.py",
+      "sha256": "370ab52fc5f7a0ec60c0d88c4c637588e4d4efb1f2b57e7155cd143037f9a96b"
+    },
+    {
+      "path": "tools/deploy/remote-release.py",
+      "sha256": "062e656d62c58b0a3106d47ab67dba6e850b02af50a9b229b5697bd50fdfd878"
+    },
+    {
+      "path": "tools/tests/release-transactions.py",
+      "sha256": "fd2ccd09f1ede7b58d057d70cec9495d3d7c650203b396e74de350f866ec66eb"
+    }
+  ],
+  "cases": [
+    {
+      "case": "test_changed_current_cannot_become_previous",
+      "status": "fail",
+      "detail": "Traceback (most recent call last):\n  File \"/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/tests/release-transactions.py\", line 225, in test_changed_current_cannot_become_previous\n    self.rejected_unchanged('publish',IDS[1],'Runtime bytes differ')\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/tests/release-transactions.py\", line 96, in rejected_unchanged\n    with self.assertRaisesRegex(ValueError, text): self.action(action,identity,manifest_hash)\n         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^\nAssertionError: ValueError not raised\n"
+    },
+    {
+      "case": "test_changed_previous_payload_rejects_rollback",
+      "status": "fail",
+      "detail": "Traceback (most recent call last):\n  File \"/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/tests/release-transactions.py\", line 216, in test_changed_previous_payload_rejects_rollback\n    self.rejected_unchanged('rollback',IDS[1],'Runtime bytes differ')\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/tests/release-transactions.py\", line 96, in rejected_unchanged\n    with self.assertRaisesRegex(ValueError, text): self.action(action,identity,manifest_hash)\n         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^\nAssertionError: ValueError not raised\n"
+    },
+    {
+      "case": "test_changed_runtime_bytes_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_dangling_release_symlink_is_an_occupied_id",
+      "status": "fail",
+      "detail": "Traceback (most recent call last):\n  File \"/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/tests/release-transactions.py\", line 142, in test_dangling_release_symlink_is_an_occupied_id\n    self.rejected_unchanged('prepare',IDS[0],'already exists')\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/tests/release-transactions.py\", line 96, in rejected_unchanged\n    with self.assertRaisesRegex(ValueError, text): self.action(action,identity,manifest_hash)\n         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^\nAssertionError: ValueError not raised\n"
+    },
+    {
+      "case": "test_duplicate_complete_release_id_rejected",
+      "status": "pass"
+    },
+    {
+      "case": "test_duplicate_staging_id_rejected",
+      "status": "pass"
+    },
+    {
+      "case": "test_extra_empty_directory_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_extra_private_file_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_extra_runtime_file_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_first_publish_rollback_returns_to_unserved_state",
+      "status": "pass"
+    },
+    {
+      "case": "test_gate_binding_to_other_manifest_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_incomplete_audio_gate_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_incomplete_final_gate_rejects_promote",
+      "status": "pass"
+    },
+    {
+      "case": "test_incomplete_performance_gate_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_incomplete_previous_gate_rejects_rollback",
+      "status": "fail",
+      "detail": "Traceback (most recent call last):\n  File \"/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/tests/release-transactions.py\", line 220, in test_incomplete_previous_gate_rejects_rollback\n    self.rejected_unchanged('rollback',IDS[1],'not complete')\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/tests/release-transactions.py\", line 96, in rejected_unchanged\n    with self.assertRaisesRegex(ValueError, text): self.action(action,identity,manifest_hash)\n         ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^\nAssertionError: ValueError not raised\n"
+    },
+    {
+      "case": "test_lock_contention_does_not_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_lock_symlink_rejects_without_touching_destination",
+      "status": "pass"
+    },
+    {
+      "case": "test_missing_gate_evidence_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_outside_current_link_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_outside_previous_link_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_preexisting_current_temp_link_does_not_change_history",
+      "status": "fail",
+      "detail": "Traceback (most recent call last):\n  File \"/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/tests/release-transactions.py\", line 230, in test_preexisting_current_temp_link_does_not_change_history\n    self.rejected_unchanged('publish',IDS[2],'Temporary link already exists')\n    ~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/tests/release-transactions.py\", line 97, in rejected_unchanged\n    self.assertEqual(self.state(),before,'Rejected operation changed serving/history links')\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nAssertionError: {'cur[13 chars]ses/20261113T120001Z', 'previous': 'releases/20261113T120001Z'} != {'cur[13 chars]ses/20261113T120001Z', 'previous': 'releases/20261113T120000Z'}\n  {'current': 'releases/20261113T120001Z',\n-  'previous': 'releases/20261113T120001Z'}\n?                                      ^\n\n+  'previous': 'releases/20261113T120000Z'}\n?                                      ^\n : Rejected operation changed serving/history links\n"
+    },
+    {
+      "case": "test_prepare_is_unserved_and_promote_keeps_runtime_bytes",
+      "status": "pass"
+    },
+    {
+      "case": "test_private_manifest_symlink_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_publish_retains_previous_and_rollback_preserves_releases",
+      "status": "pass"
+    },
+    {
+      "case": "test_republish_same_release_keeps_previous",
+      "status": "pass"
+    },
+    {
+      "case": "test_runtime_directory_symlink_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_runtime_file_symlink_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_runtime_root_symlink_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_stale_rollback_cannot_undo_newer_publication",
+      "status": "pass"
+    },
+    {
+      "case": "test_unsafe_release_id_rejects_without_mutation",
+      "status": "pass"
+    },
+    {
+      "case": "test_wrong_expected_manifest_hash_rejects_promote",
+      "status": "pass"
+    },
+    {
+      "case": "test_wrong_expected_manifest_hash_rejects_publish",
+      "status": "pass"
+    }
+  ]
+}

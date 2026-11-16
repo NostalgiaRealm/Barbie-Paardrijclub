@@ -1,0 +1,188 @@
+// Offline desktop host. Original game code remains in the bundled Wasm/runtime.
+import { app, BrowserWindow, Menu, dialog, protocol, session } from 'electron';
+import { mkdirSync } from 'node:fs';
+import path from 'node:path';
+import { assertGameRuntime, createGameProtocolHandler } from './game-protocol.mjs';
+import { APP_NAME, GAME_SCHEME, GAME_ORIGIN, MANUAL_PATH, RENDERER_PREFERENCES, gamePaths,
+  isGameNavigation, isManualNavigation, isGameDownload, launchURL, userDataPath } from './runtime.mjs';
+
+// Register before app.ready: workers, fetch, synchronous XHR and persistent
+// IndexedDB all use the same secure, version-independent origin.
+protocol.registerSchemesAsPrivileged([{ scheme: GAME_SCHEME, privileges: {
+  standard: true, secure: true, supportFetchAPI: true, stream: true, corsEnabled: true,
+} }]);
+app.setName(APP_NAME);
+try {
+  const profile = userDataPath(app.getPath('appData'), process.env.BARBIE_USER_DATA);
+  mkdirSync(profile, { recursive: true });
+  app.setPath('userData', profile); app.setPath('sessionData', profile);
+} catch (error) { console.error(error); app.exit(1); }
+
+let mainWindow, manualWindow, runtimePaths, quitRequested = false;
+const startURL = launchURL(process.argv);
+const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
+const bounded = (operation, ms) => Promise.race([operation, new Promise((_, reject) => {
+  const timer = setTimeout(() => reject(new Error('Het spel reageert niet.')), ms); timer.unref();
+})]);
+
+function guardContents(window, navigation) {
+  for (const name of ['will-navigate', 'will-redirect']) window.webContents.on(name, (event, url) => {
+    if (!navigation(url)) event.preventDefault();
+  });
+  window.webContents.on('will-attach-webview', event => event.preventDefault());
+}
+
+function createManualWindow(paths) {
+  if (manualWindow && !manualWindow.isDestroyed()) { manualWindow.show(); manualWindow.focus(); return; }
+  const window = new BrowserWindow({ title: 'Handleiding — ' + APP_NAME, icon: paths.icon,
+    width: 900, height: 800, minWidth: 480, minHeight: 360, show: false,
+    webPreferences: { ...RENDERER_PREFERENCES, plugins: true } });
+  manualWindow = window;
+  window.once('ready-to-show', () => window.show());
+  window.on('closed', () => { if (manualWindow === window) manualWindow = null; });
+  guardContents(window, isManualNavigation);
+  window.webContents.setWindowOpenHandler(() => ({ action: 'deny' }));
+  window.loadURL(GAME_ORIGIN + MANUAL_PATH).catch(error => {
+    dialog.showErrorBox(APP_NAME, 'De handleiding kon niet worden geopend.\n' + error.message);
+    window.destroy();
+  });
+}
+
+function attachGracefulClose(window) {
+  let allowClose = false, closing = false;
+  const nativeState = () => bounded(window.webContents.executeJavaScript(
+    'window.__game ? window.__game.state() : {running:false}', true), 2500);
+  const finish = () => {
+    if (window.isDestroyed()) return;
+    session.defaultSession.flushStorageData();
+    allowClose = true; window.close();
+  };
+  window.on('close', event => {
+    if (allowClose) return;
+    event.preventDefault();
+    if (closing) return;
+    closing = true;
+    (async () => {
+      try {
+        if (!(await nativeState()).running) { finish(); return; }
+        if (window.isMinimized()) window.restore();
+        window.show(); window.focus();
+        // Resume the browser's focus pause before delivering the original native
+        // WM_CLOSE. Native writes wait for IndexedDB commit before native exit.
+        await bounded(window.webContents.executeJavaScript(`
+          window.dispatchEvent(new Event('focus'));
+          window.__game.pushInput(6);
+          window.__game.pushInput(7);
+        `, true), 2500);
+        const deadline = Date.now() + 15000;
+        while (!window.isDestroyed() && Date.now() < deadline) {
+          await delay(100);
+          if (!(await nativeState()).running) { finish(); return; }
+        }
+      } catch (error) { console.warn('Native close did not finish:', error.message); }
+      if (window.isDestroyed()) return;
+      const result = await dialog.showMessageBox(window, {
+        type: 'question', title: APP_NAME,
+        message: 'Het spel is nog niet afgesloten.',
+        detail: 'Ga terug om een vraag in het spel te beantwoorden of gebruik Stoppen in het spel. Bij direct afsluiten kunnen nog niet opgeslagen wijzigingen verloren gaan.',
+        buttons: ['Terug naar het spel', 'Direct afsluiten'], defaultId: 0, cancelId: 0, noLink: true,
+      });
+      if (result.response === 1) finish();
+      else { closing = false; quitRequested = false; window.focus(); }
+    })().catch(error => { closing = false; quitRequested = false; console.error(error); });
+  });
+}
+
+function createWindow(paths) {
+  const window = new BrowserWindow({ title: APP_NAME, icon: paths.icon,
+    width: 1100, height: 780, minWidth: 640, minHeight: 480, backgroundColor: '#000000', show: false,
+    webPreferences: { ...RENDERER_PREFERENCES } });
+  mainWindow = window;
+  window.once('ready-to-show', () => window.show());
+  window.on('closed', () => {
+    if (mainWindow === window) mainWindow = null;
+    if (manualWindow && !manualWindow.isDestroyed()) manualWindow.close();
+  });
+  window.on('page-title-updated', event => event.preventDefault());
+  guardContents(window, isGameNavigation);
+  window.webContents.setWindowOpenHandler(details => {
+    if (isManualNavigation(details.url)) createManualWindow(paths);
+    return { action: 'deny' };
+  });
+  attachGracefulClose(window);
+  window.loadURL(startURL).catch(error => {
+    dialog.showErrorBox(APP_NAME, 'Het spel kon niet worden geladen.\n' + error.message);
+    window.destroy();
+  });
+}
+
+function requestQuit() {
+  quitRequested = true;
+  if (mainWindow && !mainWindow.isDestroyed()) mainWindow.close();
+  else app.quit();
+}
+
+function installMenu(paths) {
+  const mac = process.platform === 'darwin';
+  app.setAboutPanelOptions({ applicationName: APP_NAME, applicationVersion: app.getVersion(),
+    version: app.getVersion(), iconPath: paths.icon });
+  const about = { label: 'Over ' + APP_NAME, click: () => app.showAboutPanel() };
+  const quit = { label: 'Afsluiten', accelerator: 'CommandOrControl+Q', click: requestQuit };
+  Menu.setApplicationMenu(Menu.buildFromTemplate([
+    mac ? { label: APP_NAME, submenu: [about, { type: 'separator' }, { role: 'services', label: 'Voorzieningen' },
+      { type: 'separator' }, { role: 'hide', label: 'Verberg ' + APP_NAME }, { role: 'hideOthers', label: 'Verberg andere' },
+      { role: 'unhide', label: 'Toon alles' }, { type: 'separator' }, quit] } :
+      { label: 'Spel', submenu: [about, { type: 'separator' }, quit] },
+    { label: 'Bewerken', submenu: [{ role: 'undo', label: 'Ongedaan maken' }, { role: 'redo', label: 'Opnieuw' },
+      { type: 'separator' }, { role: 'cut', label: 'Knippen' }, { role: 'copy', label: 'Kopiëren' },
+      { role: 'paste', label: 'Plakken' }, { role: 'selectAll', label: 'Alles selecteren' }] },
+    { label: 'Beeld', submenu: [{ label: 'Volledig scherm', accelerator: mac ? 'Control+Command+F' : 'F11',
+      click: () => { if (mainWindow) mainWindow.setFullScreen(!mainWindow.isFullScreen()); } }] },
+    { label: 'Help', submenu: [{ label: 'Oorspronkelijke handleiding', click: () => createManualWindow(paths) }] },
+    ...(mac ? [{ role: 'windowMenu', label: 'Venster' }] : []),
+  ]));
+}
+
+if (!app.requestSingleInstanceLock()) {
+  app.quit();
+} else {
+  app.on('second-instance', () => {
+    if (mainWindow && !mainWindow.isDestroyed()) {
+      if (mainWindow.isMinimized()) mainWindow.restore();
+      mainWindow.show(); mainWindow.focus();
+    } else if (runtimePaths) createWindow(runtimePaths);
+  });
+  app.on('before-quit', () => { quitRequested = true; });
+  app.whenReady().then(async () => {
+    const paths = gamePaths({ packaged: app.isPackaged, appPath: app.getAppPath(), resourcesPath: process.resourcesPath });
+    await assertGameRuntime(paths);
+    protocol.handle(GAME_SCHEME, await createGameProtocolHandler(paths));
+    session.defaultSession.setPermissionRequestHandler((contents, permission, callback) =>
+      callback(permission === 'fullscreen' && isGameNavigation(contents?.getURL())));
+    session.defaultSession.setPermissionCheckHandler((contents, permission) =>
+      permission === 'fullscreen' && isGameNavigation(contents?.getURL()));
+    // The packaged game has no network dependency, updater or remote document.
+    // File inputs use user-selected File objects; arbitrary file:// loads remain blocked.
+    session.defaultSession.webRequest.onBeforeRequest({ urls: ['http://*/*', 'https://*/*', 'ws://*/*', 'wss://*/*', 'file://*/*'] },
+      (_details, callback) => callback({ cancel: true }));
+    session.defaultSession.on('will-download', (event, item, contents) => {
+      if ((!isGameNavigation(contents?.getURL()) && !isManualNavigation(contents?.getURL())) || !isGameDownload(item.getURL())) {
+        event.preventDefault(); return;
+      }
+      const fileName = path.basename(item.getFilename()).replace(/[\\/\u0000-\u001f\u007f]/g, '_') || 'barbiepaardrijclub';
+      item.setSaveDialogOptions({ title: 'Bestand bewaren', defaultPath: path.join(app.getPath('downloads'), fileName) });
+    });
+    runtimePaths = paths;
+    installMenu(paths);
+    createWindow(paths);
+    app.on('activate', () => {
+      if (!mainWindow || mainWindow.isDestroyed()) createWindow(paths);
+    });
+  }).catch(error => {
+    console.error(error);
+    dialog.showErrorBox(APP_NAME, 'Het spel kan niet starten.\n' + error.message); app.quit();
+  });
+  app.on('window-all-closed', () => {
+    if (process.platform !== 'darwin' || quitRequested) app.quit();
+  });
+}

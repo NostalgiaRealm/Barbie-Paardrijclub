@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="theme-color" content="#101418">
+<title>Barbie Paardrijclub</title>
+<link rel="icon" href="favicon.ico" type="image/x-icon" sizes="16x16 32x32">
+  <link rel="stylesheet" href="src/web/style.css">
+  <link rel="stylesheet" href="src/web/cutscene-skip.css">
+<link rel="stylesheet" href="src/web/ride-controls.css">
+</head>
+<body>
+<div id="app">
+  <div id="stage">
+    <canvas id="screen" width="640" height="480" tabindex="0" aria-label="Barbie Paardrijclub"></canvas>
+    <div id="vcursor" hidden></div>
+    <div id="start" class="overlay">
+      <div class="card">
+        <h1>Barbie Paardrijclub</h1>
+        <p class="sub">De oorspronkelijke Nederlandse cd-romgame</p>
+        <button id="play" class="primary" disabled>Laden…</button>
+        <p id="status" class="status"></p>
+      </div>
+    </div>
+    <div id="dialog" class="overlay" hidden>
+      <div class="card">
+        <h2 id="dlg-title"></h2>
+        <p id="dlg-text"></p>
+        <div id="dlg-buttons" class="row"></div>
+      </div>
+    </div>
+    <div id="paused" class="overlay" hidden><div class="card"><h2>Gepauzeerd</h2><button id="resume" class="primary">Verder spelen</button></div></div>
+  </div>
+  <div id="bar" role="toolbar" aria-label="Browserbediening">
+    <button id="b-text" title="Naam typen">⌨</button>
+    <button id="b-hover" title="Aanwijzen zonder te klikken" aria-pressed="false">☝</button>
+    <button id="b-mute" title="Geluid aan of uit" aria-pressed="false">🔊</button>
+    <button id="b-full" title="Volledig scherm">⛶</button>
+    <button id="b-settings" title="Instellingen">⚙</button>
+    <span id="res" title="Werkelijke beeldafmetingen"></span>
+  </div>
+  <div id="settings" class="panel" hidden>
+    <h2>Browserinstellingen</h2>
+    <label>Resolutie
+      <select id="s-res">
+        <option value="auto">Auto (hele venster)</option>
+        <option value="640">640 × 480 (oorspronkelijk)</option>
+        <option value="1280">1280 × 960</option>
+        <option value="1920">1920 × 1440</option>
+      </select>
+    </label>
+    <label>Beeldschaal <output id="o-scale"></output>
+      <input id="s-scale" type="range" min="25" max="200" step="5" value="100">
+    </label>
+    <label>Vergroting
+      <select id="s-smooth">
+        <option value="pixel">Scherpe pixels</option>
+        <option value="smooth">Vloeiend</option>
+      </select>
+    </label>
+    <label>Volume <output id="o-vol"></output>
+      <input id="s-vol" type="range" min="0" max="100" step="5" value="100">
+    </label>
+    <label class="check"><input id="s-hover" type="checkbox"> Aanraken wijst aan zonder te klikken</label>
+    <label>Aanwijzersnelheid controller <output id="o-pad"></output>
+      <input id="s-pad" type="range" min="20" max="200" step="10" value="100">
+    </label>
+    <p class="hint" id="s-info"></p>
+    <p class="hint" id="save-status" role="status"></p>
+    <div class="row">
+      <button id="s-export">Voortgang downloaden</button>
+      <button id="s-import">Voortgang terugzetten</button>
+      <input id="save-file" type="file" accept="application/json,.json" hidden>
+    </div>
+    <div class="row">
+      <button id="s-help">Spelhulp</button>
+      <button id="s-reset">Voortgang wissen</button>
+      <button id="s-close" class="primary">Sluiten</button>
+    </div>
+  </div>
+  <div id="help" class="panel" hidden>
+    <h2>Barbie Paardrijclub: spelhulp</h2>
+    <pre id="help-text"></pre>
+    <p><a href="game/Handleiding.pdf" target="_blank" rel="noopener">Oorspronkelijke Nederlandse handleiding openen</a></p>
+    <div class="row"><button id="help-close" class="primary">Sluiten</button></div>
+  </div>
+  <div id="notice" class="panel" hidden>
+    <h2>Barbie Paardrijclub</h2>
+    <p id="notice-text" role="status"></p>
+    <div class="row"><button id="notice-close" class="primary">Sluiten</button></div>
+  </div>
+</div>
+<script type="module" src="src/web/main.js"></script>
+</body>
+</html>

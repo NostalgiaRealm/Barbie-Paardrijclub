@@ -1,0 +1,696 @@
+{
+  "schema": 1,
+  "scope": "Original Preferences \u2192 Sign In \u2192 first name character; no gameplay activity executed",
+  "fix": "Retain one HDC and GDI selected-object state per DirectDraw surface; ReleaseDC ends active lease, surface destruction frees handle/bitmap",
+  "nativeEvidence": {
+    "penChangeFunction": "0046a910",
+    "restorePreviousPenReturn": "0046a982",
+    "selectNewPenReturn": "0046ad43",
+    "exceptionSource": "OMediaWinDrawPort.cpp:281",
+    "hdcRecordOffset": "0x18"
+  },
+  "command": "node --import ./tools/tests/graphics-trace-loader.mjs tools/run-headless.mjs --seconds 28 --clicks \"22000,217,355;22300,185,431;22600,526,367\" --script tools/tests/graphics-profile-input.json --out evidence/host/graphics-profile-fixed --fresh true --quiet",
+  "beforeFailure": {
+    "name": "GDI32.DLL!SelectObject",
+    "args": [
+      18640,
+      16412
+    ],
+    "ret": 0,
+    "returnAddress": 4630914,
+    "dcOrigin": {
+      "name": "IDirectDrawSurface::GetDC",
+      "self": 25883024
+    },
+    "recent": [
+      {
+        "name": "GDI32.DLL!CreateSolidBrush",
+        "args": [
+          0
+        ],
+        "ret": 18536
+      },
+      {
+        "name": "GDI32.DLL!CreateCompatibleDC",
+        "args": [
+          16536
+        ],
+        "ret": 18540
+      },
+      {
+        "name": "GDI32.DLL!SelectObject",
+        "args": [
+          18540,
+          18544
+        ],
+        "ret": 18548
+      },
+      {
+        "name": "GDI32.DLL!DeleteObject",
+        "args": [
+          18536
+        ],
+        "ret": 1
+      },
+      {
+        "name": "GDI32.DLL!DeleteObject",
+        "args": [
+          18532
+        ],
+        "ret": 1
+      },
+      {
+        "name": "GDI32.DLL!CreatePen",
+        "args": [
+          0,
+          1,
+          0
+        ],
+        "ret": 18552
+      },
+      {
+        "name": "GDI32.DLL!CreateSolidBrush",
+        "args": [
+          0
+        ],
+        "ret": 18556
+      },
+      {
+        "name": "GDI32.DLL!CreateCompatibleDC",
+        "args": [
+          16536
+        ],
+        "ret": 18560
+      },
+      {
+        "name": "GDI32.DLL!SelectObject",
+        "args": [
+          18560,
+          18564
+        ],
+        "ret": 18568
+      },
+      {
+        "name": "GDI32.DLL!DeleteObject",
+        "args": [
+          18556
+        ],
+        "ret": 1
+      },
+      {
+        "name": "GDI32.DLL!DeleteObject",
+        "args": [
+          18552
+        ],
+        "ret": 1
+      },
+      {
+        "name": "USER32.DLL!ReleaseDC",
+        "args": [
+          65792,
+          18140
+        ],
+        "ret": 1
+      },
+      {
+        "name": "USER32.DLL!GetDC",
+        "args": [
+          65792
+        ],
+        "ret": 18572
+      },
+      {
+        "name": "GDI32.DLL!SelectObject",
+        "args": [
+          18540,
+          18548
+        ],
+        "ret": 18544
+      },
+      {
+        "name": "GDI32.DLL!DeleteObject",
+        "args": [
+          18544
+        ],
+        "ret": 1
+      },
+      {
+        "name": "GDI32.DLL!DeleteDC",
+        "args": [
+          18540
+        ],
+        "ret": 1
+      },
+      {
+        "name": "GDI32.DLL!SelectObject",
+        "args": [
+          18520,
+          18528
+        ],
+        "ret": 18524
+      },
+      {
+        "name": "GDI32.DLL!DeleteObject",
+        "args": [
+          18524
+        ],
+        "ret": 1
+      },
+      {
+        "name": "GDI32.DLL!DeleteDC",
+        "args": [
+          18520
+        ],
+        "ret": 1
+      },
+      {
+        "name": "GDI32.DLL!SelectObject",
+        "args": [
+          18560,
+          18568
+        ],
+        "ret": 18564
+      },
+      {
+        "name": "GDI32.DLL!DeleteObject",
+        "args": [
+          18564
+        ],
+        "ret": 1
+      },
+      {
+        "name": "GDI32.DLL!DeleteDC",
+        "args": [
+          18560
+        ],
+        "ret": 1
+      },
+      {
+        "name": "GDI32.DLL!CreatePen",
+        "args": [
+          0,
+          1,
+          0
+        ],
+        "ret": 18576
+      },
+      {
+        "name": "GDI32.DLL!CreateSolidBrush",
+        "args": [
+          0
+        ],
+        "ret": 18580
+      },
+      {
+        "name": "IDirectDrawSurface::GetDC",
+        "self": 25883024,
+        "hdc": 18584,
+        "ret": 0
+      },
+      {
+        "name": "GDI32.DLL!SelectObject",
+        "args": [
+          18584,
+          18576
+        ],
+        "ret": 16412
+      },
+      {
+        "name": "GDI32.DLL!SelectObject",
+        "args": [
+          18584,
+          18580
+        ],
+        "ret": 16384
+      },
+      {
+        "name": "GDI32.DLL!SelectObject",
+        "args": [
+          18584,
+          16412
+        ],
+        "ret": 18576
+      },
+      {
+        "name": "GDI32.DLL!SelectObject",
+        "args": [
+          18584,
+          16384
+        ],
+        "ret": 18580
+      },
+      {
+        "name": "GDI32.DLL!DeleteObject",
+        "args": [
+          18580
+        ],
+        "ret": 1
+      },
+      {
+        "name": "GDI32.DLL!DeleteObject",
+        "args": [
+          18576
+        ],
+        "ret": 1
+      },
+      {
+        "name": "GDI32.DLL!CreatePen",
+        "args": [
+          0,
+          1,
+          16777215
+        ],
+        "ret": 18592
+      },
+      {
+        "name": "GDI32.DLL!CreateSolidBrush",
+        "args": [
+          16777215
+        ],
+        "ret": 18596
+      },
+      {
+        "name": "GDI32.DLL!SelectObject",
+        "args": [
+          18584,
+          18592
+        ],
+        "ret": 16412
+      },
+      {
+        "name": "GDI32.DLL!SelectObject",
+        "args": [
+          18584,
+          18596
+        ],
+        "ret": 16384
+      },
+      {
+        "name": "GDI32.DLL!SelectObject",
+        "args": [
+          18584,
+          16412
+        ],
+        "ret": 18592
+      },
+      {
+        "name": "GDI32.DLL!SelectObject",
+        "args": [
+          18584,
+          16384
+        ],
+        "ret": 18596
+      },
+      {
+        "name": "GDI32.DLL!DeleteObject",
+        "args": [
+          18596
+        ],
+        "ret": 1
+      },
+      {
+        "name": "GDI32.DLL!DeleteObject",
+        "args": [
+          18592
+        ],
+        "ret": 1
+      },
+      {
+        "name": "GDI32.DLL!CreatePen",
+        "args": [
+          0,
+          1,
+          6710886
+        ],
+        "ret": 18600
+      },
+      {
+        "name": "GDI32.DLL!CreateSolidBrush",
+        "args": [
+          6710886
+        ],
+        "ret": 18604
+      },
+      {
+        "name": "GDI32.DLL!SelectObject",
+        "args": [
+          18584,
+          18600
+        ],
+        "ret": 16412
+      },
+      {
+        "name": "GDI32.DLL!SelectObject",
+        "args": [
+          18584,
+          18604
+        ],
+        "ret": 16384
+      },
+      {
+        "name": "GDI32.DLL!SelectObject",
+        "args": [
+          18584,
+          16412
+        ],
+        "ret": 18600
+      },
+      {
+        "name": "GDI32.DLL!SelectObject",
+        "args": [
+          18584,
+          16384
+        ],
+        "ret": 18604
+      },
+      {
+        "name": "GDI32.DLL!DeleteObject",
+        "args": [
+          18604
+        ],
+        "ret": 1
+      },
+      {
+        "name": "GDI32.DLL!DeleteObject",
+        "args": [
+          18600
+        ],
+        "ret": 1
+      },
+      {
+        "name": "GDI32.DLL!CreatePen",
+        "args": [
+          0,
+          1,
+          0
+        ],
+        "ret": 18608
+      },
+      {
+        "name": "GDI32.DLL!CreateSolidBrush",
+        "args": [
+          0
+        ],
+        "ret": 18612
+      },
+      {
+        "name": "GDI32.DLL!SelectObject",
+        "args": [
+          18584,
+          18608
+        ],
+        "ret": 16412
+      },
+      {
+        "name": "GDI32.DLL!SelectObject",
+        "args": [
+          18584,
+          18612
+        ],
+        "ret": 16384
+      },
+      {
+        "name": "GDI32.DLL!SelectObject",
+        "args": [
+          18584,
+          16412
+        ],
+        "ret": 18608
+      },
+      {
+        "name": "GDI32.DLL!SelectObject",
+        "args": [
+          18584,
+          16384
+        ],
+        "ret": 18612
+      },
+      {
+        "name": "GDI32.DLL!DeleteObject",
+        "args": [
+          18612
+        ],
+        "ret": 1
+      },
+      {
+        "name": "GDI32.DLL!DeleteObject",
+        "args": [
+          18608
+        ],
+        "ret": 1
+      },
+      {
+        "name": "GDI32.DLL!CreatePen",
+        "args": [
+          0,
+          1,
+          15658734
+        ],
+        "ret": 18616
+      },
+      {
+        "name": "GDI32.DLL!CreateSolidBrush",
+        "args": [
+          15658734
+        ],
+        "ret": 18620
+      },
+      {
+        "name": "GDI32.DLL!SelectObject",
+        "args": [
+          18584,
+          18616
+        ],
+        "ret": 16412
+      },
+      {
+        "name": "GDI32.DLL!SelectObject",
+        "args": [
+          18584,
+          18620
+        ],
+        "ret": 16384
+      },
+      {
+        "name": "GDI32.DLL!SelectObject",
+        "args": [
+          18584,
+          16412
+        ],
+        "ret": 18616
+      },
+      {
+        "name": "GDI32.DLL!SelectObject",
+        "args": [
+          18584,
+          16384
+        ],
+        "ret": 18620
+      },
+      {
+        "name": "GDI32.DLL!DeleteObject",
+        "args": [
+          18620
+        ],
+        "ret": 1
+      },
+      {
+        "name": "GDI32.DLL!DeleteObject",
+        "args": [
+          18616
+        ],
+        "ret": 1
+      },
+      {
+        "name": "GDI32.DLL!CreatePen",
+        "args": [
+          0,
+          1,
+          0
+        ],
+        "ret": 18624
+      },
+      {
+        "name": "GDI32.DLL!CreateSolidBrush",
+        "args": [
+          0
+        ],
+        "ret": 18628
+      },
+      {
+        "name": "GDI32.DLL!SelectObject",
+        "args": [
+          18584,
+          18624
+        ],
+        "ret": 16412
+      },
+      {
+        "name": "GDI32.DLL!SelectObject",
+        "args": [
+          18584,
+          18628
+        ],
+        "ret": 16384
+      },
+      {
+        "name": "GDI32.DLL!SelectObject",
+        "args": [
+          18584,
+          16412
+        ],
+        "ret": 18624
+      },
+      {
+        "name": "GDI32.DLL!SelectObject",
+        "args": [
+          18584,
+          16384
+        ],
+        "ret": 18628
+      },
+      {
+        "name": "IDirectDrawSurface::ReleaseDC",
+        "self": 25883024,
+        "hdc": 18584,
+        "ret": 0
+      },
+      {
+        "name": "GDI32.DLL!DeleteObject",
+        "args": [
+          18628
+        ],
+        "ret": 1
+      },
+      {
+        "name": "GDI32.DLL!DeleteObject",
+        "args": [
+          18624
+        ],
+        "ret": 1
+      },
+      {
+        "name": "GDI32.DLL!CreatePen",
+        "args": [
+          0,
+          1,
+          0
+        ],
+        "ret": 18632
+      },
+      {
+        "name": "GDI32.DLL!CreateSolidBrush",
+        "args": [
+          0
+        ],
+        "ret": 18636
+      },
+      {
+        "name": "IDirectDrawSurface::GetDC",
+        "self": 25883024,
+        "hdc": 18640,
+        "ret": 0
+      },
+      {
+        "name": "GDI32.DLL!SelectObject",
+        "args": [
+          18640,
+          18632
+        ],
+        "ret": 16412
+      },
+      {
+        "name": "GDI32.DLL!SelectObject",
+        "args": [
+          18640,
+          18636
+        ],
+        "ret": 16384
+      },
+      {
+        "name": "IDirectDrawSurface::ReleaseDC",
+        "self": 25883024,
+        "hdc": 18640,
+        "ret": 0
+      },
+      {
+        "name": "IDirectDrawSurface::GetDC",
+        "self": 25883024,
+        "hdc": 18648,
+        "ret": 0
+      },
+      {
+        "name": "GDI32.DLL!SelectObject",
+        "args": [
+          18640,
+          16412
+        ],
+        "ret": 0
+      }
+    ]
+  },
+  "after": {
+    "completedVirtualSeconds": 28,
+    "selectObjectFailures": 0,
+    "nativeDrawingExceptions": 0,
+    "screenshotObserved": "Sign In card with lowercase r visible",
+    "limits": "Headless virtual-time navigation; no FPS, native timing, font pixel parity, or race completion claim"
+  },
+  "adapterTest": {
+    "command": "node tools/tests/graphics-host.mjs",
+    "result": "pass",
+    "covered": "Concurrent GetDC rejected; inactive lease rejected; same HDC and selected pen survive reacquisition; surface destruction releases cached DC and bitmap; existing graphics checks pass"
+  },
+  "files": [
+    {
+      "path": "source/host/directdraw.js",
+      "sha256": "67c257c23ccae6b5bbef2e6e1102081d1ff2a34afeedf09c4d6f0923da85134c",
+      "bytes": 27561
+    },
+    {
+      "path": "source/host/gdi32.js",
+      "sha256": "0c181fda43110ff096ace00775002ad46c14100af5b0320dd3a9a764fc03b56c",
+      "bytes": 63425
+    },
+    {
+      "path": "tools/tests/graphics-host.mjs",
+      "sha256": "ee122d9040754b04d9fe8dfc223615b3bbbc984641e726f7fb7b984a147222f2",
+      "bytes": 10833
+    },
+    {
+      "path": "tools/tests/graphics-trace-loader.mjs",
+      "sha256": "45b409478961d8cbf6d8a5e43dc18e8f81fa1ec38874143e0ebe78a5f77cf636",
+      "bytes": 1531
+    },
+    {
+      "path": "tools/tests/graphics-profile-input.json",
+      "sha256": "40d069f71fd82d3e55202e42a3917deb8027a033067c79ed8830f7c86b987081",
+      "bytes": 90
+    },
+    {
+      "path": "public/game/barbie.wasm",
+      "sha256": "f54b7bc2fc87faf8df4a81574ed228bb7803a5f475b33f9837bb7c99f41241c8",
+      "bytes": 25825141
+    },
+    {
+      "path": "public/game/barbie.meta.json",
+      "sha256": "dcd0dbfa013c880941b9a6bc52bc3d040b6d54215b20d8376854d874ccb94e7c",
+      "bytes": 35705
+    },
+    {
+      "path": "evidence/host/graphics-profile-probe.log",
+      "sha256": "6e073cf00583e9c9d8d6dca42fbf3802eea892728b4c3dd3816f64bf87d72acf",
+      "bytes": 12875
+    },
+    {
+      "path": "evidence/host/graphics-profile-fixed.log",
+      "sha256": "4e032cdc8a349e22b5c363100203c46153a289d952594bda4dcea3d98b1d8717",
+      "bytes": 6968
+    },
+    {
+      "path": "evidence/host/graphics-profile-fixed/shot-final.png",
+      "sha256": "e77132e5bcd9fb32944eb5b39163dd6acade69aec02c309285b1cc33b94cc1b4",
+      "bytes": 142485
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "status": "passed",
+  "application": "Barbie Paardrijclub",
+  "version": "1.0.0",
+  "validatedAt": "2026-11-13T21:39:30.760Z",
+  "platform": "Linux x64",
+  "artifact": {
+    "file": "native-builds/1.0.0/Barbie-Paardrijclub-1.0.0-linux-x86_64.AppImage",
+    "bytes": 665556100,
+    "sha256": "be50bdd1dc700615f8963ebb6e4145c50566d8340b653a48a5f6d970f19c0652"
+  },
+  "scope": "Actual final offline AppImage, selected race only, manual, normal exit and isolated save transfer/persistence; not a new full-game campaign.",
+  "security": {
+    "chromiumSandboxExplicitlyTrue": true,
+    "mainArgv": [
+      "/tmp/.mount_BarbieK0qJHn/barbiepaardrijclub",
+      "--inspect=0",
+      "--remote-debugging-port=0",
+      "--appimage-extract-and-run",
+      "--game-debug",
+      "--ozone-platform=x11"
+    ],
+    "reopenedMainArgv": [
+      "/tmp/.mount_BarbieIPodAk/barbiepaardrijclub",
+      "--inspect=0",
+      "--remote-debugging-port=0",
+      "--appimage-extract-and-run",
+      "--game-debug",
+      "--ozone-platform=x11"
+    ],
+    "rendererArgv": [
+      "/tmp/.mount_BarbieIPodAk/barbiepaardrijclub --type=renderer --enable-crash-reporter=b42569a1-29df-4adc-bafa-1887c745cdab,no_channel --user-data-dir=/home/rick/Documents/Rebuilds/Barbie Paardrijclub/evidence/native/linux/dev-profile --standard-schemes=barbie --secure-schemes=barbie --cors-schemes=barbie --fetch-schemes=barbie --streaming-schemes=barbie --app-path=/tmp/.mount_BarbieIPodAk/resources/app.asar --enable-sandbox --allow-file-access-from-files --remote-debugging-port=0 --ozone-platform=x11 --disable-gpu-compositing --lang=en-US --num-raster-threads=4 --enable-main-frame-before-activation --renderer-client-id=5 --launch-time-ticks=88452970374 --shared-files=v8_context_snapshot_data:100 --field-trial-handle=3,i,14189230967127196236,16053596853231196779,262144 --enable-features=GlobalShortcutsPortalPreferredTrigger,PdfUseShowSaveFilePicker --disable-features=DropInputEventsWhilePaintHolding,LocalNetworkAccessChecks,ScreenAIOCREnabled,SpareRendererForSitePerProcess,TraceSiteInstanceGetProcessCreation --variations-seed-version --pseudonymization-salt-handle=7,i,6393207410049676754,5941181765594024902,4 --trace-process-track-uuid=3190708990997080739"
+    ],
+    "rendererStatus": [
+      "Name:\tbarbiepaardrijc",
+      "Pid:\t680046",
+      "PPid:\t679896",
+      "NoNewPrivs:\t1",
+      "Seccomp:\t2",
+      "Seccomp_filters:\t1"
+    ],
+    "crossOriginIsolated": true,
+    "sharedArrayBuffer": "function",
+    "rendererRequire": "undefined",
+    "preferenceSandbox": true,
+    "contextIsolation": true,
+    "webSecurity": true
+  },
+  "checks": {
+    "selectedRace": {
+      "completed": true,
+      "normalReturnToTackroom": true,
+      "errors": []
+    },
+    "audio": {
+      "durationSeconds": 24.24,
+      "decoderExit": 0,
+      "meanVolumeDb": -20.1,
+      "maximumVolumeDb": 0,
+      "scope": "Actual final AppImage audio capture; decoded without errors and non-silent. This check does not replace the unchanged runtime full-game audio evidence."
+    },
+    "originalStoppenExit": {
+      "running": false,
+      "remainingAudioDevices": 0
+    },
+    "manual": {
+      "pages": 5,
+      "visualCheck": "All five pages and viewer controls visible in appimage-manual.png; observed by parent test operator",
+      "physicalPrintingTested": false
+    },
+    "export": {
+      "ordinarySettingsButtons": true,
+      "nativeDownloadHandlerRan": true,
+      "destinationSelectionOnly": true,
+      "downloadState": "completed",
+      "saveFiles": 22,
+      "saveBytes": 3399194,
+      "exportBytes": 4534704,
+      "allFileHashesMatch": true
+    },
+    "nativeWindowClose": {
+      "invocation": "BrowserWindow.close()",
+      "runningToStoppedObserved": true,
+      "windowClosed": true,
+      "forceCloseRequired": false,
+      "elapsedMilliseconds": 889
+    },
+    "reopen": {
+      "sameStableProfile": true,
+      "files": 22,
+      "totalBytes": 3399194,
+      "allFileHashesMatch": true
+    },
+    "import": {
+      "freshIsolatedProfile": true,
+      "ordinarySettingsButtons": true,
+      "normalFileChooser": true,
+      "replacementConfirmation": true,
+      "files": 22,
+      "totalBytes": 3399194,
+      "allFileHashesMatch": true
+    }
+  },
+  "evidence": [
+    {
+      "file": "evidence/native/linux/appimage-sandboxed-startup.json",
+      "bytes": 805,
+      "sha256": "b6b181423fbd3f27d47252b00720c2327f2ea39a665b578734042bfb8d01bd12"
+    },
+    {
+      "file": "evidence/native/linux/appimage-race.json",
+      "bytes": 72688,
+      "sha256": "3524f1a46dfdc2e9bcc2c76e8fb2eb092c36ff4bc3bb18d04690f4d2d0b63ae6"
+    },
+    {
+      "file": "evidence/native/linux/appimage-race-audio.webm",
+      "bytes": 585625,
+      "sha256": "0be929b5740921240cbcd54ca6d23ff5d9d9df1d19578c47400de38f3f02e217"
+    },
+    {
+      "file": "evidence/native/linux/appimage-race-audio-analysis.json",
+      "bytes": 406,
+      "sha256": "0fd5714695c9806fbaed030d1ebb3967acd21fc1c174cbc3e19bad8a9cc19203"
+    },
+    {
+      "file": "evidence/native/linux/appimage-race-finished.png",
+      "bytes": 595482,
+      "sha256": "0dca1c7bde823ab180be53020870fbf59eb4333db83d2c26bc77c461625a3221"
+    },
+    {
+      "file": "evidence/native/linux/appimage-returned.png",
+      "bytes": 414715,
+      "sha256": "bda5ada5303c77a4008cadd6029110e7423894161f244915d88aa176cc964735"
+    },
+    {
+      "file": "evidence/native/linux/appimage-native-exit.json",
+      "bytes": 1717,
+      "sha256": "27f63c7b261477eefbb0fd2c30b4e20c2a30d51e2fc543b729880782a2b54c22"
+    },
+    {
+      "file": "evidence/native/linux/appimage-manual.png",
+      "bytes": 418417,
+      "sha256": "c92fcc8fa243144ff95f2a543fc59573995e2c6a2e3020dcddee813aee9fb8b4"
+    },
+    {
+      "file": "evidence/native/linux/export-dialog-selection.json",
+      "bytes": 702,
+      "sha256": "bfa2151459b06f0ce960f25b2a2f66dcea4d4c66ecfb74728d8d03681df3a562"
+    },
+    {
+      "file": "evidence/native/linux/exported-progress.json",
+      "bytes": 4534704,
+      "sha256": "af85f090f39f3713626104c5d61c6e9aaababe5d0083cbd4ed3edff3519a5724"
+    },
+    {
+      "file": "evidence/native/linux/save-before-close.json",
+      "bytes": 4822,
+      "sha256": "c9000b68fb84aaf9c8a8c5f265a30adfd7e9f72c91b5bf49c141c87bada0e68b"
+    },
+    {
+      "file": "evidence/native/linux/native-window-close.json",
+      "bytes": 11020,
+      "sha256": "01c57eddc39e55926865c8dfd2cee200220bc6cae5f7547f740552e60dd2000c"
+    },
+    {
+      "file": "evidence/native/linux/save-reopen.json",
+      "bytes": 7543,
+      "sha256": "e369e96d5e1f064a429f57b741ac8f448d574acc694aee6c3d3afd02886c27d8"
+    },
+    {
+      "file": "evidence/native/linux/save-import.json",
+      "bytes": 5827,
+      "sha256": "cabfa05e59c641bd34851f4eddd0156226309e72d2c74e19654ba12e6c0a02e2"
+    }
+  ],
+  "harnessNotes": [
+    "Default Playwright Electron launches append --no-sandbox. Earlier development/manual/race preflights are diagnostic history only and do not establish sandbox operation. Final appimage-sandboxed-startup.json/appimage-race.json and save-reopen.json/save-import.json use explicit chromiumSandbox:true.",
+    "CDP initially redirected a completed export into Playwright artifacts. The final export reset Browser.setDownloadBehavior to default and only selected its destination with DownloadItem.setSavePath after the production will-download handler.",
+    "An earlier Xvfb environment ended; that is not classified as a game crash. Final accepted checks used the parent-owned Xvfb display with -noreset.",
+    "Only test-owned profiles were used; production browser/desktop saves were not replaced. Final application windows closed normally; parent retains ownership of Xvfb cleanup."
+  ],
+  "limits": [
+    "No new full campaign or non-race gameplay activity.",
+    "No physical print, real controller matrix, or real Windows/macOS gameplay test.",
+    "AppImage was launched with --appimage-extract-and-run; successful execution does not establish FUSE availability on every Linux host.",
+    "Original picture cadence remains unchanged; smooth canvas presentation is not evidence of 60 unique gameplay frames per second."
+  ]
+}

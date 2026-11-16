@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "checks": [
+    "Native timer counter, foreground suspension and private TIB/stack",
+    "Native stream list and +0xbc service condition",
+    "Named mutex recursion and previous suspend count",
+    "Wave PCM snapshot, preparation, completion and reset",
+    "Declared output latency occurs once across consecutive WaveOut buffers",
+    "DirectSound wrapping lock, duplicate lifetime and actual PCM"
+  ],
+  "scope": "Host boundaries with controlled memory and native callback doubles. Native Wasm execution, scene cues and audible browser output are separate required checks."
+}

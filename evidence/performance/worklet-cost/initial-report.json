@@ -1,0 +1,980 @@
+{
+  "scope": "Exact production DirectSoundRenderer kernel in an isolated Chrome worker at calibrated compute slowdown, plus actual unthrottled AudioWorklet thread CPU. This does not claim CDP throttles the AudioWorklet thread.",
+  "bindings": {
+    "source/web/directsound-worklet.js": "90fdaf50d8bf17c1db9ffd0dcf40c571861bfd1e857f8b07c434468e1d59da48",
+    "source/host/audio-ring.js": "4982e16f7bc9dc6e3c158851f9818c66f5b1a3a94caeb7322d11f74c384c0e26",
+    "tools/performance/worklet-cost.mjs": "052ba1d786c530e3031956c7fd768b89e852cc0b9afb4648d3f854457aea3b66"
+  },
+  "samples": [
+    {
+      "mode": "normal",
+      "voices": 4,
+      "quanta": 12000,
+      "commits": false,
+      "elapsedMs": 80.52500000596046,
+      "msPerQuantum": 0.006710416667163372,
+      "quantumBudgetMs": 2.6666666666666665,
+      "budgetFraction": 0.0025164062501862646,
+      "checksum": -3.2048627962358296,
+      "frames": [
+        1600000,
+        1600000,
+        1600000,
+        1600000
+      ]
+    },
+    {
+      "mode": "normal",
+      "voices": 4,
+      "quanta": 12000,
+      "commits": true,
+      "elapsedMs": 171.25499999523163,
+      "msPerQuantum": 0.014271249999602637,
+      "quantumBudgetMs": 2.6666666666666665,
+      "budgetFraction": 0.005351718749850989,
+      "checksum": -3.2048627962358296,
+      "frames": [
+        1600000,
+        1600000,
+        1600000,
+        1600000
+      ]
+    },
+    {
+      "mode": "normal",
+      "voices": 16,
+      "quanta": 12000,
+      "commits": false,
+      "elapsedMs": 249.23499999940395,
+      "msPerQuantum": 0.020769583333283662,
+      "quantumBudgetMs": 2.6666666666666665,
+      "budgetFraction": 0.007788593749981374,
+      "checksum": 37.92693161126226,
+      "frames": [
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000
+      ]
+    },
+    {
+      "mode": "normal",
+      "voices": 16,
+      "quanta": 12000,
+      "commits": true,
+      "elapsedMs": 696.8049999922514,
+      "msPerQuantum": 0.05806708333268762,
+      "quantumBudgetMs": 2.6666666666666665,
+      "budgetFraction": 0.021775156249757857,
+      "checksum": 37.92693161126226,
+      "frames": [
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000
+      ]
+    },
+    {
+      "mode": "normal",
+      "voices": 32,
+      "quanta": 12000,
+      "commits": false,
+      "elapsedMs": 645.7849999964237,
+      "msPerQuantum": 0.053815416666368646,
+      "quantumBudgetMs": 2.6666666666666665,
+      "budgetFraction": 0.020180781249888244,
+      "checksum": -25.529949003830552,
+      "frames": [
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000
+      ]
+    },
+    {
+      "mode": "normal",
+      "voices": 32,
+      "quanta": 12000,
+      "commits": true,
+      "elapsedMs": 1125.6850000023842,
+      "msPerQuantum": 0.09380708333353202,
+      "quantumBudgetMs": 2.6666666666666665,
+      "budgetFraction": 0.03517765625007451,
+      "checksum": -25.529949003830552,
+      "frames": [
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000
+      ]
+    },
+    {
+      "mode": "worker-compute8",
+      "voices": 4,
+      "quanta": 12000,
+      "commits": false,
+      "elapsedMs": 413.3500000089407,
+      "msPerQuantum": 0.03444583333407839,
+      "quantumBudgetMs": 2.6666666666666665,
+      "budgetFraction": 0.012917187500279398,
+      "checksum": -3.2048627962358296,
+      "frames": [
+        1600000,
+        1600000,
+        1600000,
+        1600000
+      ]
+    },
+    {
+      "mode": "worker-compute8",
+      "voices": 4,
+      "quanta": 12000,
+      "commits": true,
+      "elapsedMs": 1167.3349999934435,
+      "msPerQuantum": 0.09727791666612029,
+      "quantumBudgetMs": 2.6666666666666665,
+      "budgetFraction": 0.03647921874979511,
+      "checksum": -3.2048627962358296,
+      "frames": [
+        1600000,
+        1600000,
+        1600000,
+        1600000
+      ]
+    },
+    {
+      "mode": "worker-compute8",
+      "voices": 16,
+      "quanta": 12000,
+      "commits": false,
+      "elapsedMs": 1597.890000000596,
+      "msPerQuantum": 0.13315750000004967,
+      "quantumBudgetMs": 2.6666666666666665,
+      "budgetFraction": 0.049934062500018625,
+      "checksum": 37.92693161126226,
+      "frames": [
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000
+      ]
+    },
+    {
+      "mode": "worker-compute8",
+      "voices": 16,
+      "quanta": 12000,
+      "commits": true,
+      "elapsedMs": 4728.344999998808,
+      "msPerQuantum": 0.3940287499999007,
+      "quantumBudgetMs": 2.6666666666666665,
+      "budgetFraction": 0.14776078124996275,
+      "checksum": 37.92693161126226,
+      "frames": [
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000
+      ]
+    },
+    {
+      "mode": "worker-compute8",
+      "voices": 32,
+      "quanta": 12000,
+      "commits": false,
+      "elapsedMs": 3067.625,
+      "msPerQuantum": 0.25563541666666667,
+      "quantumBudgetMs": 2.6666666666666665,
+      "budgetFraction": 0.09586328125,
+      "checksum": -25.529949003830552,
+      "frames": [
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000
+      ]
+    },
+    {
+      "mode": "worker-compute8",
+      "voices": 32,
+      "quanta": 12000,
+      "commits": true,
+      "elapsedMs": 9631.980000004172,
+      "msPerQuantum": 0.8026650000003477,
+      "quantumBudgetMs": 2.6666666666666665,
+      "budgetFraction": 0.3009993750001304,
+      "checksum": -25.529949003830552,
+      "frames": [
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000,
+        1600000
+      ]
+    }
+  ],
+  "calibration": [
+    {
+      "mode": "baseline",
+      "samples": [
+        {
+          "ms": 41.42000000178814,
+          "x": -288021375
+        },
+        {
+          "ms": 40.75499999523163,
+          "x": -288021375
+        },
+        {
+          "ms": 40.57500000298023,
+          "x": -288021375
+        },
+        {
+          "ms": 40.07500000298023,
+          "x": -288021375
+        },
+        {
+          "ms": 39.92000000178814,
+          "x": -288021375
+        }
+      ]
+    },
+    {
+      "attempt": 0,
+      "rate": 6.5,
+      "factor": 8.099938385139923,
+      "samples": [
+        {
+          "ms": 325.20499999821186,
+          "x": -288021375
+        },
+        {
+          "ms": 328.6550000011921,
+          "x": -288021375
+        },
+        {
+          "ms": 328.4150000065565,
+          "x": -288021375
+        },
+        {
+          "ms": 338.75,
+          "x": -288021375
+        }
+      ]
+    }
+  ],
+  "version": {
+    "protocolVersion": "1.3",
+    "product": "Chrome/157.0.8103.38",
+    "revision": "@a733b5afbb3ba618844ff8876b89ad1a774b2f18",
+    "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+    "jsVersion": "15.7.112.23"
+  },
+  "controllerRate": 6.5,
+  "measuredSlowdown": 8.099938385139923,
+  "throttleStop": {
+    "ownership": {
+      "browser": {
+        "type": "browser",
+        "id": 581441,
+        "cpuTime": 0.34
+      },
+      "target": {
+        "targetId": "90CA0185AEE62E2CA208BCF94AB3E2DB",
+        "type": "worker",
+        "title": "http://127.0.0.1:44483/kernel-worker.js",
+        "url": "http://127.0.0.1:44483/kernel-worker.js",
+        "attached": true,
+        "parentId": "F510AD342CB40D925729090FEB5B5F02",
+        "canAccessOpener": false,
+        "parentFrameId": "F510AD342CB40D925729090FEB5B5F02",
+        "browserContextId": "BB4A484084BE8138731BE33C59895D7F"
+      },
+      "selected": {
+        "pid": 581557,
+        "tid": 581600,
+        "status": "Name:\tDedicatedWorker\nUmask:\t0022\nState:\tS (sleeping)\nTgid:\t581557\nNgid:\t0\nPid:\t581600\nPPid:\t581456\nTracerPid:\t0\nUid:\t1000\t1000\t1000\t1000\nGid:\t1000\t1000\t1000\t1000\nFDSize:\t512\nGroups:\t10 979 1000 \nNStgid:\t581557\nNSpid:\t581600\nNSpgid:\t581441\nNSsid:\t581441\nKthread:\t0\nVmPeak:\t1521391292 kB\nVmSize:\t1521391292 kB\nVmLck:\t       0 kB\nVmPin:\t       0 kB\nVmHWM:\t  156256 kB\nVmRSS:\t  156256 kB\nRssAnon:\t   41688 kB\nRssFile:\t  113580 kB\nRssShmem:\t     988 kB\nVmData:\t  743900 kB\nVmStk:\t     152 kB\nVmExe:\t  233040 kB\nVmLib:\t   40992 kB\nVmPTE:\t    1004 kB\nVmSwap:\t       0 kB\nHugetlbPages:\t       0 kB\nCoreDumping:\t0\nTHP_enabled:\t1\nuntag_mask:\t0xffffffffffffffff\nThreads:\t15\nSigQ:\t1/127524\nSigPnd:\t0000000000000000\nShdPnd:\t0000000000000000\nSigBlk:\t0000000000000000\nSigIgn:\t0000000000001002\nSigCgt:\t00000001018104fc\nCapInh:\t0000000000000000\nCapPrm:\t0000000000000000\nCapEff:\t0000000000000000\nCapBnd:\t000001ffffffffff\nCapAmb:\t0000000000000000\nNoNewPrivs:\t1\nSeccomp:\t0\nSeccomp_filters:\t0\nSpeculation_Store_Bypass:\tvulnerable\nSpeculationIndirectBranch:\talways enabled\nCpus_allowed:\tffffffff\nCpus_allowed_list:\t0-31\nMems_allowed:\t00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000000,00000001\nMems_allowed_list:\t0\nvoluntary_ctxt_switches:\t48\nnonvoluntary_ctxt_switches:\t43\nx86_Thread_features:\t\nx86_Thread_features_locked:\t\n"
+      },
+      "version": {
+        "protocolVersion": "1.3",
+        "product": "Chrome/157.0.8103.38",
+        "revision": "@a733b5afbb3ba618844ff8876b89ad1a774b2f18",
+        "userAgent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36",
+        "jsVersion": "15.7.112.23"
+      }
+    },
+    "rate": 6.5,
+    "runUs": 500,
+    "logs": [
+      {
+        "stdout": "{\"ready\":true,\"renderer_pid\":581557,\"worker_tid\":581600,\"rate\":6.500000,\"run_us\":500}\n"
+      },
+      {
+        "stdout": "{\"stopped\":true,\"cycles\":6290,\"elapsed_ms\":22407.290,\"running_ms\":3489.946,\"cpu_ms\":3446.508,\"suspended_ms\":18912.470,\"failed\":false}\n"
+      },
+      {
+        "exit": 0,
+        "signal": null
+      }
+    ],
+    "exitCode": 0,
+    "detached": true
+  },
+  "audioStart": {
+    "rate": 48000,
+    "state": "running",
+    "messages": [
+      {
+        "op": "ready",
+        "version": 1,
+        "sampleRate": 48000
+      },
+      {
+        "op": "attached",
+        "h": 1
+      },
+      {
+        "op": "attached",
+        "h": 2
+      },
+      {
+        "op": "attached",
+        "h": 3
+      },
+      {
+        "op": "attached",
+        "h": 4
+      },
+      {
+        "op": "attached",
+        "h": 5
+      },
+      {
+        "op": "attached",
+        "h": 6
+      },
+      {
+        "op": "attached",
+        "h": 7
+      },
+      {
+        "op": "attached",
+        "h": 8
+      },
+      {
+        "op": "attached",
+        "h": 9
+      },
+      {
+        "op": "attached",
+        "h": 10
+      },
+      {
+        "op": "attached",
+        "h": 11
+      },
+      {
+        "op": "attached",
+        "h": 12
+      },
+      {
+        "op": "attached",
+        "h": 13
+      },
+      {
+        "op": "attached",
+        "h": 14
+      },
+      {
+        "op": "attached",
+        "h": 15
+      },
+      {
+        "op": "attached",
+        "h": 16
+      }
+    ]
+  },
+  "actualWorklet": {
+    "start": {
+      "wall": 26560.563133,
+      "audio": {
+        "time": 0.4053333333333333,
+        "state": "running",
+        "frames": [
+          19456,
+          19456,
+          19456,
+          19456,
+          19456,
+          19456,
+          19456,
+          19456,
+          19456,
+          19456,
+          19456,
+          19456,
+          19456,
+          19456,
+          19456,
+          19456
+        ],
+        "errors": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "messages": [
+          {
+            "op": "ready",
+            "version": 1,
+            "sampleRate": 48000
+          },
+          {
+            "op": "attached",
+            "h": 1
+          },
+          {
+            "op": "attached",
+            "h": 2
+          },
+          {
+            "op": "attached",
+            "h": 3
+          },
+          {
+            "op": "attached",
+            "h": 4
+          },
+          {
+            "op": "attached",
+            "h": 5
+          },
+          {
+            "op": "attached",
+            "h": 6
+          },
+          {
+            "op": "attached",
+            "h": 7
+          },
+          {
+            "op": "attached",
+            "h": 8
+          },
+          {
+            "op": "attached",
+            "h": 9
+          },
+          {
+            "op": "attached",
+            "h": 10
+          },
+          {
+            "op": "attached",
+            "h": 11
+          },
+          {
+            "op": "attached",
+            "h": 12
+          },
+          {
+            "op": "attached",
+            "h": 13
+          },
+          {
+            "op": "attached",
+            "h": 14
+          },
+          {
+            "op": "attached",
+            "h": 15
+          },
+          {
+            "op": "attached",
+            "h": 16
+          }
+        ]
+      },
+      "threads": [
+        {
+          "pid": 581587,
+          "tid": 581593,
+          "type": "renderer",
+          "comm": "ThreadPoolAudio",
+          "schedstat": [
+            21330,
+            0,
+            1
+          ]
+        },
+        {
+          "pid": 581557,
+          "tid": 581565,
+          "type": "renderer",
+          "comm": "ThreadPoolAudio",
+          "schedstat": [
+            26670,
+            0,
+            2
+          ]
+        },
+        {
+          "pid": 581557,
+          "tid": 582733,
+          "type": "renderer",
+          "comm": "Realtime AudioW",
+          "schedstat": [
+            10901100,
+            0,
+            53
+          ]
+        },
+        {
+          "pid": 581557,
+          "tid": 582734,
+          "type": "renderer",
+          "comm": "AudioOutputDevi",
+          "schedstat": [
+            747610,
+            0,
+            91
+          ]
+        },
+        {
+          "pid": 581546,
+          "tid": 581552,
+          "type": "renderer",
+          "comm": "ThreadPoolAudio",
+          "schedstat": [
+            40370,
+            0,
+            2
+          ]
+        }
+      ]
+    },
+    "end": {
+      "wall": 31562.036979,
+      "audio": {
+        "time": 5.408,
+        "state": "running",
+        "frames": [
+          259584,
+          259584,
+          259584,
+          259584,
+          259584,
+          259584,
+          259584,
+          259584,
+          259584,
+          259584,
+          259584,
+          259584,
+          259584,
+          259584,
+          259584,
+          259584
+        ],
+        "errors": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "messages": [
+          {
+            "op": "ready",
+            "version": 1,
+            "sampleRate": 48000
+          },
+          {
+            "op": "attached",
+            "h": 1
+          },
+          {
+            "op": "attached",
+            "h": 2
+          },
+          {
+            "op": "attached",
+            "h": 3
+          },
+          {
+            "op": "attached",
+            "h": 4
+          },
+          {
+            "op": "attached",
+            "h": 5
+          },
+          {
+            "op": "attached",
+            "h": 6
+          },
+          {
+            "op": "attached",
+            "h": 7
+          },
+          {
+            "op": "attached",
+            "h": 8
+          },
+          {
+            "op": "attached",
+            "h": 9
+          },
+          {
+            "op": "attached",
+            "h": 10
+          },
+          {
+            "op": "attached",
+            "h": 11
+          },
+          {
+            "op": "attached",
+            "h": 12
+          },
+          {
+            "op": "attached",
+            "h": 13
+          },
+          {
+            "op": "attached",
+            "h": 14
+          },
+          {
+            "op": "attached",
+            "h": 15
+          },
+          {
+            "op": "attached",
+            "h": 16
+          }
+        ]
+      },
+      "threads": [
+        {
+          "pid": 581587,
+          "tid": 581593,
+          "type": "renderer",
+          "comm": "ThreadPoolAudio",
+          "schedstat": [
+            21330,
+            0,
+            1
+          ]
+        },
+        {
+          "pid": 581557,
+          "tid": 581565,
+          "type": "renderer",
+          "comm": "ThreadPoolAudio",
+          "schedstat": [
+            26670,
+            0,
+            2
+          ]
+        },
+        {
+          "pid": 581557,
+          "tid": 582733,
+          "type": "renderer",
+          "comm": "Realtime AudioW",
+          "schedstat": [
+            65737100,
+            146150,
+            524
+          ]
+        },
+        {
+          "pid": 581557,
+          "tid": 582734,
+          "type": "renderer",
+          "comm": "AudioOutputDevi",
+          "schedstat": [
+            8864330,
+            17340,
+            1308
+          ]
+        },
+        {
+          "pid": 581546,
+          "tid": 581552,
+          "type": "renderer",
+          "comm": "ThreadPoolAudio",
+          "schedstat": [
+            40370,
+            0,
+            2
+          ]
+        }
+      ]
+    },
+    "durationMs": 5001.473846000001,
+    "threads": [
+      {
+        "pid": 581587,
+        "tid": 581593,
+        "type": "renderer",
+        "comm": "ThreadPoolAudio",
+        "schedstat": [
+          21330,
+          0,
+          1
+        ],
+        "cpuMs": 0,
+        "quanta": 1876,
+        "meanCpuMsPerQuantum": 0,
+        "meanEightfoldBudgetFraction": 0
+      },
+      {
+        "pid": 581557,
+        "tid": 581565,
+        "type": "renderer",
+        "comm": "ThreadPoolAudio",
+        "schedstat": [
+          26670,
+          0,
+          2
+        ],
+        "cpuMs": 0,
+        "quanta": 1876,
+        "meanCpuMsPerQuantum": 0,
+        "meanEightfoldBudgetFraction": 0
+      },
+      {
+        "pid": 581557,
+        "tid": 582733,
+        "type": "renderer",
+        "comm": "Realtime AudioW",
+        "schedstat": [
+          65737100,
+          146150,
+          524
+        ],
+        "cpuMs": 54.836,
+        "quanta": 1876,
+        "meanCpuMsPerQuantum": 0.029230277185501065,
+        "meanEightfoldBudgetFraction": 0.0876908315565032
+      },
+      {
+        "pid": 581557,
+        "tid": 582734,
+        "type": "renderer",
+        "comm": "AudioOutputDevi",
+        "schedstat": [
+          8864330,
+          17340,
+          1308
+        ],
+        "cpuMs": 8.11672,
+        "quanta": 1876,
+        "meanCpuMsPerQuantum": 0.004326609808102346,
+        "meanEightfoldBudgetFraction": 0.012979829424307037
+      },
+      {
+        "pid": 581546,
+        "tid": 581552,
+        "type": "renderer",
+        "comm": "ThreadPoolAudio",
+        "schedstat": [
+          40370,
+          0,
+          2
+        ],
+        "cpuMs": 0,
+        "quanta": 1876,
+        "meanCpuMsPerQuantum": 0,
+        "meanEightfoldBudgetFraction": 0
+      }
+    ]
+  },
+  "status": "measured",
+  "bindingsUnchanged": true
+}

@@ -1,0 +1,148 @@
+# Hosting and release procedure
+
+Public address: **https://games.nostalgiarealm.com/barbiepaardrijclub**. Canonical runtime base: `/barbiepaardrijclub/`.
+
+## Current publication
+
+**The version 1.0.1 skip update `20261113T235712Z` is published and public acceptance passed. All six updated desktop builds and their bounded acceptance checks are complete.** Immutable `release-skip/` retains all 416 runtime files (645,468,475 bytes), manifest and checksums. The manifest SHA-256 is `0cf0ecd2e7f58fbfe695d4c6405a45a5e4d8ba0144e98776dc2bd1c9320e935f`, also bound in `desktop/release.json` for version 1.0.1 packaging. Do not present the original icon update's unchanged-runtime proof or test reports as validation of changed skip code.
+
+`evidence/hosting/skip-update/public-integrity.json` passes all 416 full public hashes/sizes, TLS, query-preserving redirect, direct reload, MIME/isolation/revalidation headers, byte ranges, gzip Wasm integrity and missing/private-path 404 checks. `browser.json` records actual sandboxed Chrome accepting two-second holds for all three logos, the intro video, YardIntro and TackTour, followed by the selected race finish, stable return and Stoppen, with zero errors. The 57-second race audio capture decoded successfully (`audio-decode.log`). The same local browser flow passed before publication; `completion.json` binds the public acceptance evidence. These focused checks do not claim another calibrated 8× performance measurement or whole-game audio audit.
+
+The remote `current` link is `releases/20261113T235712Z`; `previous` is the original-icon release `releases/20261113T210724Z`. The older full-runtime release remains retained. To roll back only the current skip update, use `python3 tools/deploy/deploy-release.py rollback --package release-skip`.
+
+## Retained earlier publication evidence
+
+The retained original-icon update is `20261113T210724Z`. Its413 runtime files total645,438,369bytes. The private manifest SHA-256 is `c532a4dd5644350fcdace008955134594f120ca8518a58b8e96a02d5fba763c0`; local `release-icon/` retains the exact runtime, manifest and checksums. Its gates and delivery records are in `evidence/hosting/icon-update/`. The preceding release `20261113T194124Z` is retained locally in `release/`; it was the remote `previous` target after the icon update and is no longer the current rollback target.
+
+In that icon update, only `favicon.ico`, its relative HTML link and the build timestamp changed. `runtime-delta.json` proves all game code, host services, scheduling and media bytes unchanged for that update; prior audio and race observations are reused with that scope. Its gates explicitly preserve the clarification that59.99 canvas presentations/s is not60FPS gameplay and does not demonstrate30 unique gameplay frames/s. `browser-icon.json` verifies the live icon link, original4710-byte ICO hash, correct MIME and successful32×32 browser decode. Original16/32px native-build assets and provenance are retained in `assets/icons/` and `docs/app-icon.md`. The separate desktop version 1.0.0 packages are retained; see `docs/native-builds.md` for their completed checks and platform limitations.
+
+`evidence/hosting/icon-update/public-integrity.json` passes normal TLS validation, the query-preserving slash redirect, folder reload, all413 complete file hashes/sizes, MIME/isolation/revalidation headers, archive/video byte ranges, gzip Wasm integrity, and404 responses for missing/private paths. Every original audio-containing archive and video is byte-identical to the locally validated input.
+
+The preceding full-runtime release's public race check passes: canonical URL/reload, UI import of22 persisted files, saved rider/white Angel, Teresa's invitation, original countdown and race input, a24-second audible capture, return to the stable and normal quit. All165 observed runtime responses returned200/206, with no failed runtime request or native/browser trap. The public recording fully decodes with no joint-channel near-silence lasting2ms or longer. Evidence is in `evidence/hosting/browser-race/verification.json` and its raw recordings/screenshots. Its root-site favicon404 is historical; the current HTML explicitly selects `/barbiepaardrijclub/favicon.ico` without altering other games. The earlier debug-recorder retry remains documented in that report. The icon-only update required no gameplay rerun.
+
+Initial publication records (retained unchanged):
+
+- `evidence/hosting/setup-staged.json`: exact two private setup files uploaded to the server user home.
+- `evidence/hosting/setup-verified.json`: expected ownership/modes, exact snippet and proof that the only shared-site change is one Barbie include.
+- `evidence/hosting/upload.json`: staged upload verified and promoted to the immutable release.
+- `evidence/hosting/publish.json`: atomic `current` switch; first publication has no `previous` release.
+- `evidence/hosting/public-integrity.json`: all public runtime bytes and delivery checks.
+- `evidence/hosting/browser-race/verification.json`: actual public navigation, input, audio, save import and normal-exit evidence.
+
+The icon update used the same scoped helpers with `--package release-icon --gates evidence/hosting/icon-update/final-gates.json`; its `upload.json`, `publish.json`, `public-integrity.json` and `browser-icon.json` are under `evidence/hosting/icon-update/`. It is no longer the current release: use `release-skip` for a rollback of the current publication, which returns only this game to the retained original-icon release.
+
+No original ISO, Wine prefix, decompilation databases, development tools or private evidence is served. Other games retain their directories and configuration. No service worker is installed.
+
+## Skip behavior and validation scope
+
+Version 1.0.1 adds a continuous two-second hold of **E**, controller **X / □** (standard button 2), or the touch **Overslaan · 2 s** control, following RedCat Spookkasteel's hold method. Releasing early cancels the attempt. All skip inputs must be released before a following scene can be skipped; pause, focus loss and panels also cancel progress. Finite movies/logos, YardIntro, credits and TackTour are eligible. Ambient loops, interactive animations and ordinary dialogue are excluded.
+
+The focused reports under `evidence/skip/` cover the changed input and native completion/audio-cancellation paths; the release gates and public acceptance are under `evidence/hosting/skip-update/`. Desktop acceptance is recorded separately under `evidence/native/1.0.1/`: all six package payloads passed runtime/wrapper/icon/version checks, both macOS static ad-hoc signatures passed, and an actual sandboxed Linux AppImage test passed the three logos, intro, preferences/name entry, intro-audio cleanup and transition to YardIntro with zero errors. Linux race/manual/export/normal in-game quit were not repeated for 1.0.1. Windows/macOS execution remains untested; Windows is unsigned and macOS is not notarized. All six 1.0.0 artifact hashes are unchanged. See `docs/native-builds.md` for package checksums and precise platform limits. This update does not claim another all-game audio audit or calibrated 8× performance run. Preserve the FPS correction and prior releases unchanged.
+
+## Host and scope
+
+Existing SSH alias `Debian` connects as`rick`. In this desktop session the restored agent socket is `/run/user/1000/gcr/ssh`; it contains no credential material and is session-specific.
+
+```sh
+SSH_AUTH_SOCK=/run/user/1000/gcr/ssh ssh -o BatchMode=yes Debian 'id -un'
+```
+
+Nginx1.26.3 serves the existing hostname and certificate. No DNS/TLS change was needed. The shared parent `/var/www/games.nostalgiarealm.com` remains root-owned0755. Only the new Barbie container is`rick:www-data`0755.
+
+The original read-only snapshot is `evidence/hosting/read-only-2026-11-13.json`. At that time both Barbie URLs returned404 and the site SHA-256 was `33e54e49f7405d65a7628f507083810b79881bf5e81d79d9e53c0098fda1e8bb`. After the user's administrator setup, the site hash is `ed7daf9eb73daa9822cb0f2a94545aa2858ff039c5a5c10f823484704d5a3ddf`. Removing exactly the inserted include reproduces the original hash. The snippet hash is `45660ec6aa71848a33b71052b925fe6852851effe5c9f5093dbe594501a744fa`.
+
+Reference procedures were read from A2 `docs/hosting.md` and Maisy `docs/hosting.md`, `tools/deploy-website.sh`, and `tools/server-setup-website.sh`. Their files and live game locations were not changed.
+
+## Layout
+
+```text
+/var/www/games.nostalgiarealm.com/barbiepaardrijclub/
+  staging/<release-id>/             # incomplete transfer, never served
+  releases/<release-id>/
+    manifest.json                  # private, outside served subtree
+    SHA256SUMS
+    final-gates.json
+    barbiepaardrijclub/             # runtime-only files
+      index.html
+      game/
+      src/
+      data/
+  current -> releases/<release-id>
+  previous -> releases/<prior-id>   # absent for the first publication
+  .deploy.lock
+```
+
+Nginx uses `root /var/www/games.nostalgiarealm.com/barbiepaardrijclub/current;`. Normal URI resolution appends `/barbiepaardrijclub/`, reaching the deliberately nested runtime folder. Staging, manifests and old releases are not reachable through this route. Release payloads contain no symlinks, extra files or undeclared directories.
+
+## One-time administrator setup — completed
+
+The user ran the prepared `setup-server.py` using their administrator password locally. The two source files are `tools/deploy/setup-server.py` and `tools/deploy/barbiepaardrijclub.conf`; the exact uploaded copies are retained privately at `/home/rick/.local/share/barbiepaardrijclub-deploy/20261113T194124Z/` on Debian.
+
+The setup requires the inspected original site hash and absent Barbie paths, makes a timestamped backup, creates only the game namespace, inserts one include before the existing HTTPS404 fallback, installs the scoped snippet, runs`nginx -t`, and reloads. If validation fails it restores only its own unchanged candidate. **Do not rerun this first-install script on the now-existing installation.** Routine runtime publication does not require administrator access or an Nginx reload.
+
+The installed snippet provides:
+
+- Bare URL301 redirect preserving query parameters.
+- Game-prefix file serving with actual404 responses and directory listing disabled.
+- `Cross-Origin-Opener-Policy: same-origin`, `Cross-Origin-Embedder-Policy: require-corp`, `Cross-Origin-Resource-Policy: same-origin`, and `Cache-Control: no-cache`, scoped to this game.
+- Inherited complete MIME mapping, with text/JSON/CSS/JS/Wasm gzip compression. Original archives and videos retain uncompressed byte-range behavior.
+- Rejection of hidden path components.
+
+The worker and independent audio reader require SharedArrayBuffer/cross-origin isolation. Neither headers nor caching were broadened to sibling games.
+
+**Change 2026-11-16 (server-wide security headers).** The games site now includes `/etc/nginx/snippets/security-headers.conf` (HSTS, CSP, X-Frame-Options, X-Content-Type-Options, Referrer-Policy) at server level. Because nginx does not pass server-level `add_header` lines into a location that has its own, the Barbie location includes it again: one added line `include /etc/nginx/snippets/security-headers.conf;` after the four `add_header` lines in `tools/deploy/barbiepaardrijclub.conf` and in the installed snippet (both identical). New snippet: 888 bytes, SHA-256 `e281380526658f64c900fc11656a1ac6df663bae1e370413ee1a401bee39befe`; the hashes above and in `release*/manifest.json` describe the state before this change. Keep the line when the snippet is reinstalled; without it nginx raises no error, but Barbie's pages lose the security headers. Background: `Selfhost website/DigiAdvies/server-tls/README.md`.
+
+## Prepare another validated release
+
+Rebuild from maintained source after a relevant change. Run affected checks, preserving the user's one-race general gameplay limit. Full-game audio checks remain the explicit separate requirement when mappings/shared playback/assets change. Do not replace the existing `release/` candidate; choose a fresh output directory and timestamped release ID.
+
+The published skip update is frozen in `release-skip/`; do not reuse that directory for another candidate. It is immutable; never overwrite it to conceal a changed binding. Final gates must identify which checks were rerun and which unchanged-asset evidence is inherited, without presenting historical whole-game audio or 8× results as new measurements.
+
+```sh
+node tools/build.mjs
+python3 tools/deploy/package-release.py --output release-next
+```
+
+`package-release.py` never calls the build or changes`dist`. It accepts only the exact maintained host/web and original asset allowlists, confirms source/build equality and complete decompilation, rejects links/extras, and copies the runtime into an unused candidate directory. The manifest records source hashes and evidence bindings and deliberately says`candidate`.
+
+After the required checks pass, create a separate final gate file containing the exact manifest SHA-256 plus project-relative evidence paths and their hashes:
+
+```json
+{
+  "status": "complete",
+  "releaseManifestSha256": "<actual manifest SHA-256>",
+  "checks": {
+    "audio": {"status": "complete", "evidence": [{"path": "<audio report>", "sha256": "<report SHA-256>"}]},
+    "performance": {"status": "complete", "evidence": [{"path": "<performance report>", "sha256": "<report SHA-256>"}]}
+  }
+}
+```
+
+For the initial release this is `evidence/release/final-gates.json`, bound to the completed cue map/audio report, real browser audio and synchronization checks, final selected-race result, focus behavior and calibrated processing evidence. Do not change frozen reports or production files after creating gates without resolving the changed binding.
+
+## Upload and publish
+
+For the initial full-runtime package, the completed commands were:
+
+```sh
+export SSH_AUTH_SOCK=/run/user/1000/gcr/ssh
+python3 tools/deploy/deploy-release.py upload --package release --gates evidence/release/final-gates.json
+python3 tools/deploy/deploy-release.py publish --package release --gates evidence/release/final-gates.json
+python3 tools/deploy/check-public.py --package release
+```
+
+For a later package, substitute its candidate and gate paths. Upload/publish revalidate every source, runtime and evidence hash. The remote helper independently validates complete file sets, bytes, checksums and gates under the game-specific lock. It refuses occupied release IDs. `rsync` writes only an unused staging directory, never the live tree; promotion renames that complete tree into`releases`.
+
+Publication replaces`current` atomically and retains the prior release in`previous`. Existing file requests may finish against old handles. Stable filenames revalidate; retained release bytes are immutable. The helpers use argument arrays and fixed validated timestamp/hash tokens; no credentials enter source, manifests or public files.
+
+## Public acceptance and rollback
+
+Run the public checker above and the same selected race through real public navigation/input/audio. Retain request errors, served runtime hashes, original native audio dispatch/playback observations and normal return/quit evidence. Do not introduce another general gameplay activity or broad browser/device campaign. Public exact hashes connect all audio assets to their full local native decode and mapping checks; actual browser playback remains separate evidence.
+
+If a release fails a public check, roll back only that still-current release:
+
+```sh
+python3 tools/deploy/deploy-release.py rollback --package release-skip
+```
+
+The helper refuses to undo a newer concurrent publication, validates the retained previous release and changes only`current`. On first publication it removes only`current`, returning Barbie to404 while preserving release/evidence bytes. It does not restore shared Nginx configuration for a runtime-only failure. The35 local transaction fixtures are retained in`evidence/hosting/local-release-transactions.json`; they cover extra/link rejection, staging/promotion, retained-release validation, rollback and concurrency refusal.

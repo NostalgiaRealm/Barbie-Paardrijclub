@@ -1,0 +1,179 @@
+{
+  "schema": 1,
+  "name": "Barbie Paardrijclub",
+  "canonical": "assets/icons/barbiepaardrijclub.ico",
+  "source": {
+    "path": "original-game-decompiled/original/disc/brc.ico",
+    "size": 4710,
+    "sha256": "84ec4b157e104740e626a41a3b072d0c91e7cd817eb1a49354063ccbf75c3729"
+  },
+  "originalSelectionEvidence": [
+    {
+      "path": "original-game-decompiled/original/disc/Autorun.inf",
+      "sha256": "bae12218e890bfae6947f2321cf5a471296f3f89015ec606f5c6a95a2cb65f3c",
+      "selection": "icon = brc.ico"
+    },
+    {
+      "path": "original-game-decompiled/extracted/inno-complete/meta/setup.json",
+      "sha256": "278ab3ccc2d5bb06bb38dae6eb2ab0bfc0e617128644b900b43ed0c10c4a665f",
+      "selection": "Icons[0] and Icons[1]: original game shortcuts, empty IconFile, IconIndex 0; use executable icon"
+    },
+    {
+      "path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/resources/GROUP_ICON/GROUP_ICON_103_1033.bin",
+      "sha256": "44b095a62d7e401671f57271e6cada367bb55cf7b300ef768b3487b841facd3c",
+      "selection": "The only native game GROUP_ICON: all four corresponding decoded RGBA images match the disc icon"
+    }
+  ],
+  "originalFrames": [
+    {
+      "icoIndex": 0,
+      "width": 32,
+      "height": 32,
+      "bitDepth": 4,
+      "paletteColors": 16,
+      "offset": 70,
+      "size": 744,
+      "dibSha256": "78b099c491d1b477fc898cf0961c401dc23b37bade6aa622c3bbc09a79bfb9c2",
+      "decodedRgbaSha256": "d29df10e6013c1e7d54d1bddc54404a0cfd284482f5aef3b2bbdb302228e7a50",
+      "transparentPixels": 602,
+      "opaquePixels": 422,
+      "partialAlphaPixels": 0,
+      "matchingExecutableResource": {
+        "path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/resources/ICON/ICON_3_1033.ico.raw",
+        "sha256": "e1ac0021d84bd43917606ce4a75bb9768512842dbe455597a553df276a324580",
+        "decodedRgbaIdentical": true,
+        "encodedDibIdentical": false
+      }
+    },
+    {
+      "icoIndex": 1,
+      "width": 16,
+      "height": 16,
+      "bitDepth": 4,
+      "paletteColors": 16,
+      "offset": 814,
+      "size": 296,
+      "dibSha256": "72aa4eaf25f0d415e2a1936e100584c395f00431415fb2436f8e390ed8fbcabe",
+      "decodedRgbaSha256": "36b701b6068aafc0324d6bfb5fb0a56146aba04d7a5c407fb5ceee4d2f092f9d",
+      "transparentPixels": 147,
+      "opaquePixels": 109,
+      "partialAlphaPixels": 0,
+      "matchingExecutableResource": {
+        "path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/resources/ICON/ICON_1_1033.ico.raw",
+        "sha256": "34a077c6ae1a62af57d242c9f93b501c63930e96fb295b7034cb449ead89c320",
+        "decodedRgbaIdentical": true,
+        "encodedDibIdentical": false
+      }
+    },
+    {
+      "icoIndex": 2,
+      "width": 32,
+      "height": 32,
+      "bitDepth": 8,
+      "paletteColors": 256,
+      "offset": 1110,
+      "size": 2216,
+      "dibSha256": "ec08350e1d4a3c197e65805c6c5456bf6dcb569ec8e87f9baec49de189e88ad8",
+      "decodedRgbaSha256": "47d46174abf3aa2dd7466a8afbb3e7fc9a677ffa390858040a5d0ac8b94f010c",
+      "transparentPixels": 602,
+      "opaquePixels": 422,
+      "partialAlphaPixels": 0,
+      "matchingExecutableResource": {
+        "path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/resources/ICON/ICON_4_1033.ico.raw",
+        "sha256": "86f57a350eaa2f1a8c83f97874dd384a41d94d786070b935a021762e8321149d",
+        "decodedRgbaIdentical": true,
+        "encodedDibIdentical": false
+      }
+    },
+    {
+      "icoIndex": 3,
+      "width": 16,
+      "height": 16,
+      "bitDepth": 8,
+      "paletteColors": 256,
+      "offset": 3326,
+      "size": 1384,
+      "dibSha256": "16b820410ba4d45bd8cbcb3db4359b21aa018607dc05699ec69036c78e9116f6",
+      "decodedRgbaSha256": "dce1a28789c6a93a0cc17569d845fababd94cef747ac749b596c61b15255cdcb",
+      "transparentPixels": 147,
+      "opaquePixels": 109,
+      "partialAlphaPixels": 0,
+      "matchingExecutableResource": {
+        "path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/resources/ICON/ICON_2_1033.ico.raw",
+        "sha256": "7181be9639646c12c7dbd0e810c8e28238692f82d724f378e599a75903b89b90",
+        "decodedRgbaIdentical": true,
+        "encodedDibIdentical": false
+      }
+    }
+  ],
+  "files": [
+    {
+      "path": "assets/icons/barbiepaardrijclub.ico",
+      "format": "ICO",
+      "size": 4710,
+      "sha256": "84ec4b157e104740e626a41a3b072d0c91e7cd817eb1a49354063ccbf75c3729",
+      "role": [
+        "canonical original icon",
+        "web favicon",
+        "Windows application icon"
+      ],
+      "byteIdenticalToOriginal": true
+    },
+    {
+      "path": "assets/icons/barbiepaardrijclub-16.png",
+      "format": "PNG",
+      "width": 16,
+      "height": 16,
+      "sourceIcoIndex": 3,
+      "sourceBitDepth": 8,
+      "decodedRgbaSha256": "dce1a28789c6a93a0cc17569d845fababd94cef747ac749b596c61b15255cdcb",
+      "size": 349,
+      "sha256": "a6016365adc19895a131dc0528a9ab8ee475deca7514a8c08cc33585a8fd0bf9",
+      "decodedPixelsIdenticalToOriginal": true,
+      "resampled": false
+    },
+    {
+      "path": "assets/icons/barbiepaardrijclub-32.png",
+      "format": "PNG",
+      "width": 32,
+      "height": 32,
+      "sourceIcoIndex": 2,
+      "sourceBitDepth": 8,
+      "decodedRgbaSha256": "47d46174abf3aa2dd7466a8afbb3e7fc9a677ffa390858040a5d0ac8b94f010c",
+      "size": 1007,
+      "sha256": "d74021858d6ca1c241d7f50ab14df0574f6f3b9b76fd2c1589225a5480a4c646",
+      "decodedPixelsIdenticalToOriginal": true,
+      "resampled": false
+    }
+  ],
+  "platforms": {
+    "web": {
+      "favicon": "assets/icons/barbiepaardrijclub.ico"
+    },
+    "windows": {
+      "applicationIcon": "assets/icons/barbiepaardrijclub.ico"
+    },
+    "linux": {
+      "iconName": "barbiepaardrijclub",
+      "pngBySize": {
+        "16": "assets/icons/barbiepaardrijclub-16.png",
+        "32": "assets/icons/barbiepaardrijclub-32.png"
+      }
+    },
+    "macos": {
+      "sourcePngBySize": {
+        "16": "assets/icons/barbiepaardrijclub-16.png",
+        "32": "assets/icons/barbiepaardrijclub-32.png"
+      },
+      "icns": null,
+      "status": "Retained original-resolution input for a future native packager; no macOS build or ICNS is presently configured."
+    }
+  },
+  "conversion": {
+    "tool": "Pillow",
+    "version": "12.3.0",
+    "operation": "Decode the original 8-bit 16px/32px ICO members to RGBA PNG, retaining the original AND-mask transparency. No scaling, recoloring or synthesized detail.",
+    "verification": "Canonical ICO byte-for-byte equality; all four disc and executable icon decoded RGBA equality; PNG decoded RGBA equals selected original frame."
+  },
+  "nativeBuildStatus": "Shared assets and machine-readable platform choices are prepared. There is currently no native build target to wire or validate."
+}

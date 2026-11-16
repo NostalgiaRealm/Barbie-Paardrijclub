@@ -1,0 +1,148 @@
+{
+  "status": "complete",
+  "url": "https://games.nostalgiarealm.com/barbiepaardrijclub",
+  "releaseId": "20261113T194124Z",
+  "manifestSha256": "5849a5bf1cff187c7d87bc0ae909ed6682c745f0d7c76a07f3269864fd847832",
+  "runtimeApproach": "Static x86-to-WebAssembly recompilation of original brc.exe, Mss32.dll and Smackw32.dll with browser host services.",
+  "decompilation": {
+    "native_inputs": 67,
+    "complete_native_export_sets": 67,
+    "native_entries": 45458,
+    "pseudocode": 45458,
+    "assembly_only": 0,
+    "unresolved_native_items": 0,
+    "installer_extracted_records": 13,
+    "original_files": 507,
+    "inf_files": 33,
+    "separately_recovered_dos_entries": 67,
+    "uninstall_actions": 59,
+    "help_topics": 50,
+    "help_macros": 10,
+    "archives": 56,
+    "members": 4124,
+    "explicit_native_scene_names": 27,
+    "active_scripts": 54,
+    "active_script_instructions": 2450,
+    "animation_objects": 734,
+    "animation_sequences": 1623,
+    "animation_frame_records": 14539,
+    "residual_scripts": 22,
+    "palette_members": 13,
+    "image_metadata_members": 364,
+    "source_media_items": 1844
+  },
+  "audio": {
+    "wave_assets": 995,
+    "video_audio_assets": 14,
+    "native_call_records": 699,
+    "native_dispatch_calls": 215,
+    "native_load_preload_calls": 97,
+    "script_sound_calls": 49,
+    "animation_frame_cues": 11,
+    "selector_groups": 35,
+    "symbolic_call_sites": 47,
+    "scene_classes": 27,
+    "controlled_selector_cases": 1198,
+    "shared_native_playback_contracts": 5,
+    "distinct_native_names_conservative": 680,
+    "native_lookup_names": 908,
+    "missing_original_names_preserved": 30,
+    "differing_duplicate_pcm_groups_checked": 21,
+    "wave_preload_only": 5,
+    "wave_nonaudio_raw_references": 9,
+    "wave_targeted_residual_not_selected": 255,
+    "selected_audio_video_paths": 7,
+    "audio_video_paths_not_selected": 7,
+    "complete_native_wave_playbacks": 995,
+    "complete_native_video_playbacks": 14,
+    "native_video_sync_checks": 14,
+    "actual_browser_intro_sync_checks": 1,
+    "actual_browser_output_cases": 12,
+    "required_mapping_gaps": 0,
+    "legacy_waveout_browser_output_cases": 10,
+    "native_output_driver": "same-independent-shared-ring-renderer-as-browser",
+    "shared_ring_controlled_kernel_cases": 20,
+    "shared_ring_original_pcm_frames": 56579553
+  },
+  "performance": {
+    "activity": "Race",
+    "cssViewport": [
+      800,
+      360
+    ],
+    "devicePixelRatio": 2,
+    "drawingBuffer": [
+      1600,
+      720
+    ],
+    "scene": [
+      960,
+      720
+    ],
+    "scalePercent": 100,
+    "resolution": "Auto/native",
+    "cpuProfile": "Calibrated 8x page and game-worker slowdown; independent realtime audio processing cost measured separately.",
+    "presentationsPerSecond": 59.993725656215624,
+    "minimumCompleteOneSecondPresentations": 59,
+    "nativeUpdatesPerSecond": 11.540459726924812
+  },
+  "publication": {
+    "runtimeFiles": 412,
+    "runtimeBytes": 645433582,
+    "allPublicBytesMatch": true,
+    "publicRaceChecks": 15,
+    "publicRuntimeRequests": 165
+  },
+  "limits": [
+    "General gameplay verification is limited to Race and its normal navigation/return paths. Other activities retain original code/data but were not manually played through.",
+    "Audio mapping and controlled native scene/event tests cover the supplied shipped paths; unused assets and original missing names are documented separately.",
+    "Recorded output and video synchronization do not measure physical speaker latency or every physical mobile/browser device.",
+    "Presentation cadence is separate from the preserved original native animation cadence."
+  ],
+  "evidence": [
+    {
+      "path": "release/manifest.json",
+      "sha256": "5849a5bf1cff187c7d87bc0ae909ed6682c745f0d7c76a07f3269864fd847832"
+    },
+    {
+      "path": "evidence/release/final-gates.json",
+      "sha256": "bf2e6605d390d7ab66aeac30af032f5dbe5ffdf2e187b616a211ffdcd4146560"
+    },
+    {
+      "path": "original-game-decompiled/inventory/decompilation-completion.json",
+      "sha256": "fd286835a644d58b218dbb76e5001840e1ef7d40828674b3eb03b1787e518381"
+    },
+    {
+      "path": "evidence/audio-host/completion.json",
+      "sha256": "3238286f7eeca7de5730424904ff942e9fb83019dc4704d5434b0a2efb8c013f"
+    },
+    {
+      "path": "docs/audio-cue-map.json",
+      "sha256": "77f54b854c3c0add5a7686fcc25cfcf062d00a6a5cc6c436897b9ce22b8a9c7a"
+    },
+    {
+      "path": "evidence/performance/race-ring-verification.json",
+      "sha256": "09bfc7d1b328e563d596a7dcac78119acb6c03016da68d02850a62505ef03c76"
+    },
+    {
+      "path": "evidence/hosting/setup-verified.json",
+      "sha256": "13b97d1c463e03ae3525e037e046364626e5b86e7ada32f834a36861c2e5fda8"
+    },
+    {
+      "path": "evidence/hosting/upload.json",
+      "sha256": "1ae17fb904d22a62d91c82660b23a506581dd2bd7ee915952ac336496e94774c"
+    },
+    {
+      "path": "evidence/hosting/publish.json",
+      "sha256": "c32f203bfa5843eed2de5c70c6c8ad45609b40e236d9b0ce4e361feb52b7d7c8"
+    },
+    {
+      "path": "evidence/hosting/public-integrity.json",
+      "sha256": "25736af1d497b0431c06d585a0f13e58a9f0295683fa2cf1e7f59068f3db0e1d"
+    },
+    {
+      "path": "evidence/hosting/browser-race/verification.json",
+      "sha256": "4aa888eaa6e8228c39512a16c178d68a95f7a5a66ba73c546cb4cf279ca5d14c"
+    }
+  ]
+}

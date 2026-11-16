@@ -1,0 +1,16 @@
+{
+  "at": "2026-11-14T00:02:52.713675+00:00",
+  "ownedPids": {
+    "driver": 796565,
+    "electron": 796581,
+    "renderer": 796757,
+    "rendererParent": 796600,
+    "xvfb": 794475
+  },
+  "xvfbCommandBeforeTermination": "Xvfb -displayfd 5 -screen 0 1280x900x24 -nolisten tcp -noreset ",
+  "electronClose": "BrowserWindow.destroy then ElectronApplication.close after smoke assertions",
+  "driverClose": "stdin EOF after report saved",
+  "xvfbTermination": "SIGTERM to exact recorded PID after argv and process-group identity verification",
+  "remaining": {},
+  "otherProfilesModified": false
+}

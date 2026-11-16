@@ -1,0 +1,110 @@
+{
+  "checks": [
+    "All three real startup logos accept their own hold token and reach the original first menu",
+    "Real movie decoding, stable-token rejection, loop rejection, original completion event before finished flag, original owner/destructor/SmackClose and input restoration",
+    "Real fullscreen OpenDoor decoder, original finish-owner destination and original fullscreen destructor/SmackClose",
+    "Remaining exact foreground class/filename mappings and fullscreen finite completion; gameplay decoder names rejected",
+    "Original credits constructor, native Escape handler, authored done loop, ScriptEnded and exactly one exit callback",
+    "Actual first-visit tackroom finite native voice-chain drain, original unlock callback, no added visit, restored pan/toolbar and removed overlay",
+    "Original TackTour initial-silence cancellation reaches the native final completion chain and preserves ongoing ambience"
+  ],
+  "native": [
+    {
+      "owner": "0040ba60",
+      "completion": "004488b0",
+      "destructor": "00450430",
+      "frameSkippedAt": 4,
+      "totalFrames": 333,
+      "events": [
+        {
+          "event": 107,
+          "file": "BellMH1.smk",
+          "finished": 0
+        }
+      ],
+      "closes": 1
+    },
+    {
+      "owner": "00421330",
+      "destructor": "0041a510",
+      "destinations": [
+        {
+          "scene": "carousel",
+          "flag": 1
+        }
+      ],
+      "closes": 1,
+      "transitionRecipient": "test witness; original destructor executed separately"
+    },
+    {
+      "script": "credits",
+      "request": "00411090",
+      "ended": "004110e0",
+      "exitCallbacks": 1
+    },
+    {
+      "tutorial": "TackTour fallback",
+      "visits": 1,
+      "callbacks": [
+        "db02048",
+        "db02049",
+        "db02045",
+        "db02046",
+        "DB9002",
+        "db4073",
+        "db4074",
+        "db4076",
+        "db4077",
+        "db4078",
+        "db4079",
+        "db4080",
+        "DB02050n",
+        "DB0560",
+        "DB0540",
+        "DB0541",
+        "DB9059"
+      ],
+      "blockingFlag": 0,
+      "overlayRemoved": true
+    },
+    {
+      "tutorial": "TackTour original initial-delay branch",
+      "visits": 1,
+      "blockingFlag": 0,
+      "scriptRunning": false,
+      "ambiencePreserved": true,
+      "nativeCompletionCalls": [
+        "db02050n",
+        "DB0560",
+        "DB9059"
+      ],
+      "stoppedVoices": [
+        "DB0560"
+      ]
+    }
+  ],
+  "scope": "Original startup logos; controlled foreground movie fixtures, original completion/owner cleanup, no gameplay progression or existing saves.",
+  "logos": [
+    {
+      "token": 1,
+      "kind": "cutscene",
+      "name": "Mattel",
+      "at": 3743.6709999898476
+    },
+    {
+      "token": 2,
+      "kind": "cutscene",
+      "name": "Human Code",
+      "at": 7085.809000252276
+    },
+    {
+      "token": 3,
+      "kind": "cutscene",
+      "name": "Barbie Software",
+      "at": 10427.673000511388
+    }
+  ],
+  "status": "passed",
+  "timeMs": 12185.763000768102,
+  "wasmSha256": "f54b7bc2fc87faf8df4a81574ed228bb7803a5f475b33f9837bb7c99f41241c8"
+}

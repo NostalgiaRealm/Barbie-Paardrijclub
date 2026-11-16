@@ -1,0 +1,141 @@
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdeco.c: In function ‘ExtractBitmap’:
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdeco.c:1207:33: warning: ‘mapmode’ may be used uninitialized [-Wmaybe-uninitialized]
+ 1207 |                                 putcw(mapmode, fTarget); /* mapping mode */
+      |                                 ^~~~~~~~~~~~~~~~~~~~~~~
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdeco.c:1033:26: note: ‘mapmode’ was declared here
+ 1033 |         uint16_t wMagic, mapmode, colors;
+      |                          ^~~~~~~
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdeco.c:1228:42: warning: ‘colors’ may be used uninitialized [-Wmaybe-uninitialized]
+ 1228 |                         if (byType == 6) CopyBytes(f, colors * 4L, fTarget);
+      |                                          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdeco.c:1033:35: note: ‘colors’ was declared here
+ 1033 |         uint16_t wMagic, mapmode, colors;
+      |                                   ^~~~~~
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdeco.c:1210:33: warning: ‘dwRawSize’ may be used uninitialized [-Wmaybe-uninitialized]
+ 1210 |                                 putcdw(dwRawSize, fTarget);
+      |                                 ^~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdeco.c:1034:18: note: ‘dwRawSize’ was declared here
+ 1034 |         uint32_t dwRawSize, dwDataSize, dwHotspotOffset, dwOffsBitmap, dwHotspotSize, dwPictureOffset, xPels, yPels;
+      |                  ^~~~~~~~~
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdeco.c:1214:33: warning: ‘xPels’ may be used uninitialized [-Wmaybe-uninitialized]
+ 1214 |                                 putcdw(xPels, fTarget);
+      |                                 ^~~~~~~~~~~~~~~~~~~~~~
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdeco.c:1034:104: note: ‘xPels’ was declared here
+ 1034 |         uint32_t dwRawSize, dwDataSize, dwHotspotOffset, dwOffsBitmap, dwHotspotSize, dwPictureOffset, xPels, yPels;
+      |                                                                                                        ^~~~~
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdeco.c:1215:33: warning: ‘yPels’ may be used uninitialized [-Wmaybe-uninitialized]
+ 1215 |                                 putcdw(yPels, fTarget);
+      |                                 ^~~~~~~~~~~~~~~~~~~~~~
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdeco.c:1034:111: note: ‘yPels’ was declared here
+ 1034 |         uint32_t dwRawSize, dwDataSize, dwHotspotOffset, dwOffsBitmap, dwHotspotSize, dwPictureOffset, xPels, yPels;
+      |                                                                                                               ^~~~~
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdeco.c:1330:25: warning: ‘pos’ may be used uninitialized [-Wmaybe-uninitialized]
+ 1330 |                         fseek(fTarget, pos, SEEK_SET);
+      |                         ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdeco.c:1028:17: note: ‘pos’ was declared here
+ 1028 |         long l, pos, offset, nextpict, FileStart;
+      |                 ^~~
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdeco.c:1327:50: warning: ‘offset’ may be used uninitialized [-Wmaybe-uninitialized]
+ 1327 |                         dwPictureOffset = offset - nextpict;
+      |                                           ~~~~~~~^~~~~~~~~~
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdeco.c:1028:22: note: ‘offset’ was declared here
+ 1028 |         long l, pos, offset, nextpict, FileStart;
+      |                      ^~~~~~
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdeco.c: In function ‘TopicDump’:
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdeco.c:3415:121: warning: ‘l1’ may be used uninitialized [-Wmaybe-uninitialized]
+ 3415 |                                                 fprintf(rtf, "\\trleft%ld \\cellx%ld ", ((iptr[1] * scaling - rounderr) * l1 - 32767) / 32767, ((iptr[0] * scaling - rounderr) * l1) / 32767);
+      |                                                                                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdeco.c:3200:14: note: ‘l1’ was declared here
+ 3200 |         long l1;
+      |              ^~
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdeco.c:3485:206: warning: ‘MaxTopicOffset’ may be used uninitialized [-Wmaybe-uninitialized]
+ 3485 |                                                                 while (NextContextRec < ContextRecs && ContextRec[NextContextRec].TopicOffset <= ActualTopicOffset && ContextRec[NextContextRec].TopicOffset < MaxTopicOffset)
+      |                                                                                                                                                                       ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdeco.c:3204:33: note: ‘MaxTopicOffset’ was declared here
+ 3204 |         long ActualTopicOffset, MaxTopicOffset;
+      |                                 ^~~~~~~~~~~~~~
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdeco.c:3485:143: warning: ‘ActualTopicOffset’ may be used uninitialized [-Wmaybe-uninitialized]
+ 3485 |                                                                 while (NextContextRec < ContextRecs && ContextRec[NextContextRec].TopicOffset <= ActualTopicOffset && ContextRec[NextContextRec].TopicOffset < MaxTopicOffset)
+      |                                                                                                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdeco.c:3204:14: note: ‘ActualTopicOffset’ was declared here
+ 3204 |         long ActualTopicOffset, MaxTopicOffset;
+      |              ^~~~~~~~~~~~~~~~~
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdec1.c: In function ‘strlcpy’:
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdec1.c:46:12: warning: ‘nonnull’ argument ‘dest’ compared to NULL [-Wnonnull-compare]
+   46 |         if (!dest) return 0;
+      |            ^
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdec1.c:47:33: warning: ‘nonnull’ argument ‘src’ compared to NULL [-Wnonnull-compare]
+   47 |         for (i = 0; i < len - 1 && src && src[i]; i++) dest[i] = src[i];
+      |                     ~~~~~~~~~~~~^~~~~~
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdec1.c: In function ‘FileRead’:
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdec1.c:260:16: warning: ‘result’ may be used uninitialized [-Wmaybe-uninitialized]
+  260 |         return my_fread(ptr, bytes, f->f);
+      |                ^~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdec1.c:92:16: note: ‘result’ was declared here
+   92 |         size_t result;
+      |                ^~~~~~
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdec1.c: In function ‘my_fread’:
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdec1.c:99:16: warning: ‘result’ may be used uninitialized [-Wmaybe-uninitialized]
+   99 |         return result;
+      |                ^~~~~~
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdec1.c:92:16: note: ‘result’ was declared here
+   92 |         size_t result;
+      |                ^~~~~~
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdec1.c: In function ‘CTXOMAPDump’:
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdec1.c:1036:17: warning: ‘CTXORec.TopicOffset’ may be used uninitialized [-Wmaybe-uninitialized]
+ 1036 |                 printf("MapId: %-12d TopicOffset: 0x%08X\n", CTXORec.MapID, (unsigned int)CTXORec.TopicOffset);
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdec1.c:1029:20: note: ‘CTXORec.TopicOffset’ was declared here
+ 1029 |         CTXOMAPREC CTXORec;
+      |                    ^~~~~~~
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdec1.c:1036:17: warning: ‘CTXORec.MapID’ may be used uninitialized [-Wmaybe-uninitialized]
+ 1036 |                 printf("MapId: %-12d TopicOffset: 0x%08X\n", CTXORec.MapID, (unsigned int)CTXORec.TopicOffset);
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdec1.c:1029:20: note: ‘CTXORec.MapID’ was declared here
+ 1029 |         CTXOMAPREC CTXORec;
+      |                    ^~~~~~~
+In function ‘get_NEWFONT’,
+    inlined from ‘read_NEWFONT’ at /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdec1.c:1323:1:
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdec1.c:1098:18: warning: array subscript 39 is outside array bounds of ‘BYTE[39]’ {aka ‘unsigned char[39]’} [-Warray-bounds=]
+ 1098 |         obj->a = *(buf+i); i++;
+      |                  ^~~~~~~~
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdec1.c:1317:1: note: in expansion of macro ‘b’
+ 1317 | b(unknown17)
+      | ^
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdec1.c: In function ‘read_NEWFONT’:
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdec1.c:1083:14: note: at offset 39 into object ‘buf’ of size 39
+ 1083 |         BYTE buf[sizeof_##a]; \
+      |              ^~~
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdec1.c:1322:1: note: in expansion of macro ‘s’
+ 1322 | s(NEWFONT)
+      | ^
+In function ‘get_NEWFONT’,
+    inlined from ‘read_NEWFONT’ at /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdec1.c:1323:1:
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdec1.c:1098:18: warning: array subscript 40 is outside array bounds of ‘BYTE[39]’ {aka ‘unsigned char[39]’} [-Warray-bounds=]
+ 1098 |         obj->a = *(buf+i); i++;
+      |                  ^~~~~~~~
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdec1.c:1318:1: note: in expansion of macro ‘b’
+ 1318 | b(unknown18)
+      | ^
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdec1.c: In function ‘read_NEWFONT’:
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdec1.c:1083:14: note: at offset 40 into object ‘buf’ of size 39
+ 1083 |         BYTE buf[sizeof_##a]; \
+      |              ^~~
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdec1.c:1322:1: note: in expansion of macro ‘s’
+ 1322 | s(NEWFONT)
+      | ^
+In function ‘get_NEWFONT’,
+    inlined from ‘read_NEWFONT’ at /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdec1.c:1323:1:
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdec1.c:1098:18: warning: array subscript 41 is outside array bounds of ‘BYTE[39]’ {aka ‘unsigned char[39]’} [-Warray-bounds=]
+ 1098 |         obj->a = *(buf+i); i++;
+      |                  ^~~~~~~~
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdec1.c:1319:1: note: in expansion of macro ‘b’
+ 1319 | b(PitchAndFamily)
+      | ^
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdec1.c: In function ‘read_NEWFONT’:
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdec1.c:1083:14: note: at offset 41 into object ‘buf’ of size 39
+ 1083 |         BYTE buf[sizeof_##a]; \
+      |              ^~~
+/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/helpdeco-ilp32/src/helpdec1.c:1322:1: note: in expansion of macro ‘s’
+ 1322 | s(NEWFONT)
+      | ^

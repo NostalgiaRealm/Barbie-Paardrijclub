@@ -1,0 +1,44 @@
+{
+  "status": "complete",
+  "baseline": "release-icon/manifest.json",
+  "baselineManifestSha256": "c532a4dd5644350fcdace008955134594f120ca8518a58b8e96a02d5fba763c0",
+  "runtimeFileCount": 416,
+  "changed": [
+    "game/files.json",
+    "game/help.txt",
+    "index.html",
+    "src/host/runtime.js",
+    "src/host/user32.js",
+    "src/web/help.txt",
+    "src/web/main.js",
+    "src/web/worker.js"
+  ],
+  "added": [
+    "src/host/cutscene-skip.js",
+    "src/web/cutscene-skip.css",
+    "src/web/cutscene-skip.js"
+  ],
+  "removed": [],
+  "unchangedFiles": 405,
+  "assetManifestDifference": "build timestamp only",
+  "originalDataWasmAudioRendererUnchanged": true,
+  "scope": "Hold-to-skip UI and guarded native completion only. Original assets, Wasm, audio renderer, decoding, game clock, save format and icon unchanged. Prior full-game audio and calibrated performance evidence retained for unchanged engine; new native/UI/browser checks cover changed paths. No fresh 8x or full-asset decode claim.",
+  "evidence": [
+    {
+      "path": "evidence/skip/native.json",
+      "sha256": "0a02371f3baa5be0c640dccbc879ff1004209206ca2e6d02cc0850f989cbffb8"
+    },
+    {
+      "path": "evidence/skip/ui/verification.json",
+      "sha256": "14a86af98696f214522fde25ecba6665280751e0932b1d8f3844793af217fb29"
+    },
+    {
+      "path": "evidence/skip/browser/verification.json",
+      "sha256": "5912414f666c58e2dbba8260ecf158d1e2a841f90756865fd29d5ec060dacd3b"
+    },
+    {
+      "path": "evidence/skip/browser/audio-decode.log",
+      "sha256": "71537ac5037851035673f244fd6015673ad8da57e9e4a08a4b6d0eb56ebfcde0"
+    }
+  ]
+}

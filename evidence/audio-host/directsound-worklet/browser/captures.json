@@ -1,0 +1,1929 @@
+{
+  "schema": 1,
+  "pass": true,
+  "scope": "Actual maintained main graph and independent AudioWorklet, controlled PCM only; no gameplay. Captures independently measured by measure-directsound-worklet.py.",
+  "browser": "157.0.8103.38",
+  "clock": {
+    "sampleRate": 48000,
+    "currentTime": 0.05333333333333334
+  },
+  "scriptSha256": "c870a92be74b13a87a43cdac8a237fd70944691f126ea7d64c4c0f068c0770e1",
+  "served": {
+    "public/index.html": "08bca12a3f355e45a45eebf6303247d04ed3e56b6aa7f50e9e8e17c8e7969571",
+    "source/web/style.css": "f22de09daaf65e1013cb3a6dc1bad6a473e1730d96c9a859433d3ef9803084a8",
+    "source/web/ride-controls.css": "a3b39c127e0efb8fd440853022c90c046937dbebf03a54630c77d3dbe0264e3b",
+    "source/web/main.js": "e48d7a052d05e4577be83e635ef318b7690425f91b1f2cccd2d25d819ea8e897",
+    "source/web/ride-controls.js": "83fd8875a445c87b8f260c63e6a31a77f8daacb27c6029842f1e4158d1d54b0f",
+    "source/web/storage.js": "42b5fed3cb7316a0ccf12c86e4d4497d0508eb11a83f5231488b78707652f2d4",
+    "source/host/audio-ring.js": "4982e16f7bc9dc6e3c158851f9818c66f5b1a3a94caeb7322d11f74c384c0e26",
+    "source/web/directsound-worklet.js": "a0d9a75c3df2b05c6012c16c4e3c23d00a2ef70fc476950dc3416cd0a323d3f1"
+  },
+  "errors": [],
+  "cases": [
+    {
+      "name": "stereo16-nonloop",
+      "spec": {
+        "bits": 16,
+        "channels": 2,
+        "rate": 11025,
+        "seconds": 0.6,
+        "frequencies": [
+          400,
+          600
+        ]
+      },
+      "options": {},
+      "before": {
+        "VERSION": 1,
+        "READY": 1,
+        "COMMAND_SEQ": 0,
+        "FLAGS": 0,
+        "FREQUENCY": 11025,
+        "VOLUME_DB": 0,
+        "PAN_DB": 0,
+        "SEEK_SERIAL": 0,
+        "SEEK_FRAME": 0,
+        "STATUS": 0,
+        "CURSOR_FRAME": 0,
+        "CURSOR_FRACTION": 0,
+        "APPLIED_COMMAND": 0,
+        "RENDERED_FRAMES": 0,
+        "SNAPSHOT_RETRIES": 0,
+        "ERROR": 0,
+        "PLAY_SERIAL": 0,
+        "APPLIED_PLAY": 0,
+        "END_COUNT": 0,
+        "APPLIED_SEEK": 0
+      },
+      "beforeStop": {
+        "VERSION": 1,
+        "READY": 1,
+        "COMMAND_SEQ": 2,
+        "FLAGS": 1,
+        "FREQUENCY": 11025,
+        "VOLUME_DB": 0,
+        "PAN_DB": 0,
+        "SEEK_SERIAL": 0,
+        "SEEK_FRAME": 0,
+        "STATUS": 0,
+        "CURSOR_FRAME": 0,
+        "CURSOR_FRACTION": 0,
+        "APPLIED_COMMAND": 2,
+        "RENDERED_FRAMES": 28800,
+        "SNAPSHOT_RETRIES": 0,
+        "ERROR": 0,
+        "PLAY_SERIAL": 1,
+        "APPLIED_PLAY": 1,
+        "END_COUNT": 1,
+        "APPLIED_SEEK": 0
+      },
+      "stopped": {
+        "VERSION": 1,
+        "READY": 1,
+        "COMMAND_SEQ": 4,
+        "FLAGS": 0,
+        "FREQUENCY": 11025,
+        "VOLUME_DB": 0,
+        "PAN_DB": 0,
+        "SEEK_SERIAL": 0,
+        "SEEK_FRAME": 0,
+        "STATUS": 0,
+        "CURSOR_FRAME": 0,
+        "CURSOR_FRACTION": 0,
+        "APPLIED_COMMAND": 4,
+        "RENDERED_FRAMES": 28800,
+        "SNAPSHOT_RETRIES": 0,
+        "ERROR": 0,
+        "PLAY_SERIAL": 1,
+        "APPLIED_PLAY": 1,
+        "END_COUNT": 1,
+        "APPLIED_SEEK": 0
+      },
+      "extra": {},
+      "events": [
+        {
+          "event": "capture-start",
+          "wallMs": 0.04500000178813934,
+          "audioTime": 0.05333333333333334
+        },
+        {
+          "event": "directsound-register",
+          "wallMs": 103.89499999582767,
+          "audioTime": 0.16,
+          "device": 101,
+          "format": {
+            "rate": 11025,
+            "bits": 16,
+            "channels": 2,
+            "align": 4
+          }
+        },
+        {
+          "event": "directsound-attached",
+          "wallMs": 104.42000000178814,
+          "audioTime": 0.16,
+          "op": "attached",
+          "h": 101
+        },
+        {
+          "event": "fixture-play",
+          "wallMs": 107.31499999761581,
+          "audioTime": 0.16,
+          "name": "stereo16-nonloop"
+        },
+        {
+          "event": "fixture-stop",
+          "wallMs": 859.5699999928474,
+          "audioTime": 0.9173333333333333
+        },
+        {
+          "event": "directsound-remove",
+          "wallMs": 942.0750000029802,
+          "audioTime": 1.0026666666666666,
+          "device": 101
+        },
+        {
+          "event": "directsound-removed",
+          "wallMs": 942.2049999982119,
+          "audioTime": 1.0026666666666666,
+          "op": "removed",
+          "h": 101
+        },
+        {
+          "event": "capture-stop",
+          "wallMs": 1004.8250000029802,
+          "audioTime": 1.056
+        }
+      ],
+      "wav": "evidence/audio-host/directsound-worklet/browser/stereo16-nonloop.wav",
+      "wavSha256": "d597b36fa23b66fe86689bf84a2e8be7b1ce81a792eda51e4bd3885caaadad31",
+      "webmSha256": "e8556f49768a76781b094ebfbf9054c0c37f9524625e06d304a052f876e13ab3"
+    },
+    {
+      "name": "mono8-nonloop",
+      "spec": {
+        "bits": 8,
+        "channels": 1,
+        "rate": 22050,
+        "seconds": 0.6,
+        "frequencies": [
+          500
+        ]
+      },
+      "options": {},
+      "before": {
+        "VERSION": 1,
+        "READY": 1,
+        "COMMAND_SEQ": 0,
+        "FLAGS": 0,
+        "FREQUENCY": 22050,
+        "VOLUME_DB": 0,
+        "PAN_DB": 0,
+        "SEEK_SERIAL": 0,
+        "SEEK_FRAME": 0,
+        "STATUS": 0,
+        "CURSOR_FRAME": 0,
+        "CURSOR_FRACTION": 0,
+        "APPLIED_COMMAND": 0,
+        "RENDERED_FRAMES": 0,
+        "SNAPSHOT_RETRIES": 0,
+        "ERROR": 0,
+        "PLAY_SERIAL": 0,
+        "APPLIED_PLAY": 0,
+        "END_COUNT": 0,
+        "APPLIED_SEEK": 0
+      },
+      "beforeStop": {
+        "VERSION": 1,
+        "READY": 1,
+        "COMMAND_SEQ": 2,
+        "FLAGS": 1,
+        "FREQUENCY": 22050,
+        "VOLUME_DB": 0,
+        "PAN_DB": 0,
+        "SEEK_SERIAL": 0,
+        "SEEK_FRAME": 0,
+        "STATUS": 0,
+        "CURSOR_FRAME": 0,
+        "CURSOR_FRACTION": 0,
+        "APPLIED_COMMAND": 2,
+        "RENDERED_FRAMES": 28800,
+        "SNAPSHOT_RETRIES": 0,
+        "ERROR": 0,
+        "PLAY_SERIAL": 1,
+        "APPLIED_PLAY": 1,
+        "END_COUNT": 1,
+        "APPLIED_SEEK": 0
+      },
+      "stopped": {
+        "VERSION": 1,
+        "READY": 1,
+        "COMMAND_SEQ": 4,
+        "FLAGS": 0,
+        "FREQUENCY": 22050,
+        "VOLUME_DB": 0,
+        "PAN_DB": 0,
+        "SEEK_SERIAL": 0,
+        "SEEK_FRAME": 0,
+        "STATUS": 0,
+        "CURSOR_FRAME": 0,
+        "CURSOR_FRACTION": 0,
+        "APPLIED_COMMAND": 4,
+        "RENDERED_FRAMES": 28800,
+        "SNAPSHOT_RETRIES": 0,
+        "ERROR": 0,
+        "PLAY_SERIAL": 1,
+        "APPLIED_PLAY": 1,
+        "END_COUNT": 1,
+        "APPLIED_SEEK": 0
+      },
+      "extra": {},
+      "events": [
+        {
+          "event": "capture-start",
+          "wallMs": 0.025000005960464478,
+          "audioTime": 1.1733333333333333
+        },
+        {
+          "event": "directsound-register",
+          "wallMs": 102.3200000077486,
+          "audioTime": 1.28,
+          "device": 102,
+          "format": {
+            "rate": 22050,
+            "bits": 8,
+            "channels": 1,
+            "align": 1
+          }
+        },
+        {
+          "event": "directsound-attached",
+          "wallMs": 102.91000001132488,
+          "audioTime": 1.28,
+          "op": "attached",
+          "h": 102
+        },
+        {
+          "event": "fixture-play",
+          "wallMs": 107.6550000011921,
+          "audioTime": 1.28,
+          "name": "mono8-nonloop"
+        },
+        {
+          "event": "fixture-stop",
+          "wallMs": 860.234999999404,
+          "audioTime": 2.037333333333333
+        },
+        {
+          "event": "directsound-remove",
+          "wallMs": 942.5700000077486,
+          "audioTime": 2.1226666666666665,
+          "device": 102
+        },
+        {
+          "event": "directsound-removed",
+          "wallMs": 942.6450000107288,
+          "audioTime": 2.1226666666666665,
+          "op": "removed",
+          "h": 102
+        },
+        {
+          "event": "capture-stop",
+          "wallMs": 1004.5750000029802,
+          "audioTime": 2.176
+        }
+      ],
+      "wav": "evidence/audio-host/directsound-worklet/browser/mono8-nonloop.wav",
+      "wavSha256": "fee562dc3e09771926905e8bb3306019f467e8619a02d0d769ce9b47847b766b",
+      "webmSha256": "e4b8edb44c3d487d99186be03ae8047971413017b21ed96a93cf4bbc36c3459c"
+    },
+    {
+      "name": "stereo8-nonloop",
+      "spec": {
+        "bits": 8,
+        "channels": 2,
+        "rate": 22050,
+        "seconds": 0.6,
+        "frequencies": [
+          400,
+          600
+        ]
+      },
+      "options": {},
+      "before": {
+        "VERSION": 1,
+        "READY": 1,
+        "COMMAND_SEQ": 0,
+        "FLAGS": 0,
+        "FREQUENCY": 22050,
+        "VOLUME_DB": 0,
+        "PAN_DB": 0,
+        "SEEK_SERIAL": 0,
+        "SEEK_FRAME": 0,
+        "STATUS": 0,
+        "CURSOR_FRAME": 0,
+        "CURSOR_FRACTION": 0,
+        "APPLIED_COMMAND": 0,
+        "RENDERED_FRAMES": 0,
+        "SNAPSHOT_RETRIES": 0,
+        "ERROR": 0,
+        "PLAY_SERIAL": 0,
+        "APPLIED_PLAY": 0,
+        "END_COUNT": 0,
+        "APPLIED_SEEK": 0
+      },
+      "beforeStop": {
+        "VERSION": 1,
+        "READY": 1,
+        "COMMAND_SEQ": 2,
+        "FLAGS": 1,
+        "FREQUENCY": 22050,
+        "VOLUME_DB": 0,
+        "PAN_DB": 0,
+        "SEEK_SERIAL": 0,
+        "SEEK_FRAME": 0,
+        "STATUS": 0,
+        "CURSOR_FRAME": 0,
+        "CURSOR_FRACTION": 0,
+        "APPLIED_COMMAND": 2,
+        "RENDERED_FRAMES": 28800,
+        "SNAPSHOT_RETRIES": 0,
+        "ERROR": 0,
+        "PLAY_SERIAL": 1,
+        "APPLIED_PLAY": 1,
+        "END_COUNT": 1,
+        "APPLIED_SEEK": 0
+      },
+      "stopped": {
+        "VERSION": 1,
+        "READY": 1,
+        "COMMAND_SEQ": 4,
+        "FLAGS": 0,
+        "FREQUENCY": 22050,
+        "VOLUME_DB": 0,
+        "PAN_DB": 0,
+        "SEEK_SERIAL": 0,
+        "SEEK_FRAME": 0,
+        "STATUS": 0,
+        "CURSOR_FRAME": 0,
+        "CURSOR_FRACTION": 0,
+        "APPLIED_COMMAND": 4,
+        "RENDERED_FRAMES": 28800,
+        "SNAPSHOT_RETRIES": 0,
+        "ERROR": 0,
+        "PLAY_SERIAL": 1,
+        "APPLIED_PLAY": 1,
+        "END_COUNT": 1,
+        "APPLIED_SEEK": 0
+      },
+      "extra": {},
+      "events": [
+        {
+          "event": "capture-start",
+          "wallMs": 0.034999996423721313,
+          "audioTime": 2.304
+        },
+        {
+          "event": "directsound-register",
+          "wallMs": 102.82500000298023,
+          "audioTime": 2.4106666666666667,
+          "device": 103,
+          "format": {
+            "rate": 22050,
+            "bits": 8,
+            "channels": 2,
+            "align": 2
+          }
+        },
+        {
+          "event": "directsound-attached",
+          "wallMs": 102.95499999821186,
+          "audioTime": 2.4106666666666667,
+          "op": "attached",
+          "h": 103
+        },
+        {
+          "event": "fixture-play",
+          "wallMs": 105.64000000059605,
+          "audioTime": 2.4106666666666667,
+          "name": "stereo8-nonloop"
+        },
+        {
+          "event": "fixture-stop",
+          "wallMs": 858.484999999404,
+          "audioTime": 3.168
+        },
+        {
+          "event": "directsound-remove",
+          "wallMs": 941.1550000011921,
+          "audioTime": 3.2533333333333334,
+          "device": 103
+        },
+        {
+          "event": "directsound-removed",
+          "wallMs": 941.2249999940395,
+          "audioTime": 3.2533333333333334,
+          "op": "removed",
+          "h": 103
+        },
+        {
+          "event": "capture-stop",
+          "wallMs": 1003.3400000035763,
+          "audioTime": 3.3066666666666666
+        }
+      ],
+      "wav": "evidence/audio-host/directsound-worklet/browser/stereo8-nonloop.wav",
+      "wavSha256": "fd9c7825f45cb6cf82439dfc0e46e0de6f29b67eab80234ba588b91fb0a3fccf",
+      "webmSha256": "1d16ed99fc45247f96732be37ddacde77b228c1eccf70b3e9491ab4d7c4f528d"
+    },
+    {
+      "name": "mono16-nonloop",
+      "spec": {
+        "bits": 16,
+        "channels": 1,
+        "rate": 44100,
+        "seconds": 0.6,
+        "frequencies": [
+          700
+        ]
+      },
+      "options": {},
+      "before": {
+        "VERSION": 1,
+        "READY": 1,
+        "COMMAND_SEQ": 0,
+        "FLAGS": 0,
+        "FREQUENCY": 44100,
+        "VOLUME_DB": 0,
+        "PAN_DB": 0,
+        "SEEK_SERIAL": 0,
+        "SEEK_FRAME": 0,
+        "STATUS": 0,
+        "CURSOR_FRAME": 0,
+        "CURSOR_FRACTION": 0,
+        "APPLIED_COMMAND": 0,
+        "RENDERED_FRAMES": 0,
+        "SNAPSHOT_RETRIES": 0,
+        "ERROR": 0,
+        "PLAY_SERIAL": 0,
+        "APPLIED_PLAY": 0,
+        "END_COUNT": 0,
+        "APPLIED_SEEK": 0
+      },
+      "beforeStop": {
+        "VERSION": 1,
+        "READY": 1,
+        "COMMAND_SEQ": 2,
+        "FLAGS": 1,
+        "FREQUENCY": 44100,
+        "VOLUME_DB": 0,
+        "PAN_DB": 0,
+        "SEEK_SERIAL": 0,
+        "SEEK_FRAME": 0,
+        "STATUS": 0,
+        "CURSOR_FRAME": 0,
+        "CURSOR_FRACTION": 0,
+        "APPLIED_COMMAND": 2,
+        "RENDERED_FRAMES": 28800,
+        "SNAPSHOT_RETRIES": 0,
+        "ERROR": 0,
+        "PLAY_SERIAL": 1,
+        "APPLIED_PLAY": 1,
+        "END_COUNT": 1,
+        "APPLIED_SEEK": 0
+      },
+      "stopped": {
+        "VERSION": 1,
+        "READY": 1,
+        "COMMAND_SEQ": 4,
+        "FLAGS": 0,
+        "FREQUENCY": 44100,
+        "VOLUME_DB": 0,
+        "PAN_DB": 0,
+        "SEEK_SERIAL": 0,
+        "SEEK_FRAME": 0,
+        "STATUS": 0,
+        "CURSOR_FRAME": 0,
+        "CURSOR_FRACTION": 0,
+        "APPLIED_COMMAND": 4,
+        "RENDERED_FRAMES": 28800,
+        "SNAPSHOT_RETRIES": 0,
+        "ERROR": 0,
+        "PLAY_SERIAL": 1,
+        "APPLIED_PLAY": 1,
+        "END_COUNT": 1,
+        "APPLIED_SEEK": 0
+      },
+      "extra": {},
+      "events": [
+        {
+          "event": "capture-start",
+          "wallMs": 0.015000000596046448,
+          "audioTime": 3.4346666666666668
+        },
+        {
+          "event": "directsound-register",
+          "wallMs": 102.37000000476837,
+          "audioTime": 3.530666666666667,
+          "device": 104,
+          "format": {
+            "rate": 44100,
+            "bits": 16,
+            "channels": 1,
+            "align": 2
+          }
+        },
+        {
+          "event": "directsound-attached",
+          "wallMs": 102.57500000298023,
+          "audioTime": 3.530666666666667,
+          "op": "attached",
+          "h": 104
+        },
+        {
+          "event": "fixture-play",
+          "wallMs": 104.5,
+          "audioTime": 3.541333333333333,
+          "name": "mono16-nonloop"
+        },
+        {
+          "event": "fixture-stop",
+          "wallMs": 856.3449999988079,
+          "audioTime": 4.288
+        },
+        {
+          "event": "directsound-remove",
+          "wallMs": 938.2750000059605,
+          "audioTime": 4.373333333333333,
+          "device": 104
+        },
+        {
+          "event": "directsound-removed",
+          "wallMs": 938.375,
+          "audioTime": 4.373333333333333,
+          "op": "removed",
+          "h": 104
+        },
+        {
+          "event": "capture-stop",
+          "wallMs": 1000.2750000059605,
+          "audioTime": 4.437333333333333
+        }
+      ],
+      "wav": "evidence/audio-host/directsound-worklet/browser/mono16-nonloop.wav",
+      "wavSha256": "6b9efec79b9cd27daa46b9572786cb15fec5944ff6d7ccdf5f1e3c2ab771f0ea",
+      "webmSha256": "25523af2d2ae26624682cfd6b1378288daa63b8b39bae728ef3c34dfc3d18d51"
+    },
+    {
+      "name": "frequency-double",
+      "spec": {
+        "bits": 16,
+        "channels": 2,
+        "rate": 22050,
+        "seconds": 0.2,
+        "frequencies": [
+          300,
+          450
+        ]
+      },
+      "options": {
+        "loop": true,
+        "frequency": 44100
+      },
+      "before": {
+        "VERSION": 1,
+        "READY": 1,
+        "COMMAND_SEQ": 0,
+        "FLAGS": 0,
+        "FREQUENCY": 22050,
+        "VOLUME_DB": 0,
+        "PAN_DB": 0,
+        "SEEK_SERIAL": 0,
+        "SEEK_FRAME": 0,
+        "STATUS": 0,
+        "CURSOR_FRAME": 0,
+        "CURSOR_FRACTION": 0,
+        "APPLIED_COMMAND": 0,
+        "RENDERED_FRAMES": 0,
+        "SNAPSHOT_RETRIES": 0,
+        "ERROR": 0,
+        "PLAY_SERIAL": 0,
+        "APPLIED_PLAY": 0,
+        "END_COUNT": 0,
+        "APPLIED_SEEK": 0
+      },
+      "beforeStop": {
+        "VERSION": 1,
+        "READY": 1,
+        "COMMAND_SEQ": 4,
+        "FLAGS": 3,
+        "FREQUENCY": 44100,
+        "VOLUME_DB": 0,
+        "PAN_DB": 0,
+        "SEEK_SERIAL": 0,
+        "SEEK_FRAME": 0,
+        "STATUS": 3,
+        "CURSOR_FRAME": 176,
+        "CURSOR_FRACTION": 1717986906,
+        "APPLIED_COMMAND": 4,
+        "RENDERED_FRAMES": 33792,
+        "SNAPSHOT_RETRIES": 0,
+        "ERROR": 0,
+        "PLAY_SERIAL": 1,
+        "APPLIED_PLAY": 1,
+        "END_COUNT": 0,
+        "APPLIED_SEEK": 0
+      },
+      "stopped": {
+        "VERSION": 1,
+        "READY": 1,
+        "COMMAND_SEQ": 6,
+        "FLAGS": 0,
+        "FREQUENCY": 44100,
+        "VOLUME_DB": 0,
+        "PAN_DB": 0,
+        "SEEK_SERIAL": 0,
+        "SEEK_FRAME": 0,
+        "STATUS": 0,
+        "CURSOR_FRAME": 176,
+        "CURSOR_FRACTION": 1717986906,
+        "APPLIED_COMMAND": 6,
+        "RENDERED_FRAMES": 33792,
+        "SNAPSHOT_RETRIES": 0,
+        "ERROR": 0,
+        "PLAY_SERIAL": 1,
+        "APPLIED_PLAY": 1,
+        "END_COUNT": 0,
+        "APPLIED_SEEK": 0
+      },
+      "extra": {},
+      "events": [
+        {
+          "event": "capture-start",
+          "wallMs": 0.025000005960464478,
+          "audioTime": 4.544
+        },
+        {
+          "event": "directsound-register",
+          "wallMs": 101.31499999761581,
+          "audioTime": 4.64,
+          "device": 105,
+          "format": {
+            "rate": 22050,
+            "bits": 16,
+            "channels": 2,
+            "align": 4
+          }
+        },
+        {
+          "event": "directsound-attached",
+          "wallMs": 101.48499999940395,
+          "audioTime": 4.64,
+          "op": "attached",
+          "h": 105
+        },
+        {
+          "event": "fixture-play",
+          "wallMs": 103.98000000417233,
+          "audioTime": 4.64,
+          "name": "frequency-double"
+        },
+        {
+          "event": "fixture-stop",
+          "wallMs": 805.8200000077486,
+          "audioTime": 5.344
+        },
+        {
+          "event": "directsound-remove",
+          "wallMs": 888.3050000071526,
+          "audioTime": 5.429333333333333,
+          "device": 105
+        },
+        {
+          "event": "directsound-removed",
+          "wallMs": 888.4450000077486,
+          "audioTime": 5.429333333333333,
+          "op": "removed",
+          "h": 105
+        },
+        {
+          "event": "capture-stop",
+          "wallMs": 950.9750000089407,
+          "audioTime": 5.493333333333333
+        }
+      ],
+      "wav": "evidence/audio-host/directsound-worklet/browser/frequency-double.wav",
+      "wavSha256": "4f22efcda531b84f5ecd826c7b406e00c53a9d96027d42355a623b3567c53547",
+      "webmSha256": "2075b734ec96e2169e0a42bef91c9b9f35fcecb5f97ab6a61bdd88d1f1a2527e"
+    },
+    {
+      "name": "buffer-gain-pan",
+      "spec": {
+        "bits": 16,
+        "channels": 2,
+        "rate": 11025,
+        "seconds": 0.2,
+        "frequencies": [
+          400,
+          600
+        ]
+      },
+      "options": {
+        "loop": true,
+        "volume": -602,
+        "pan": -602
+      },
+      "before": {
+        "VERSION": 1,
+        "READY": 1,
+        "COMMAND_SEQ": 0,
+        "FLAGS": 0,
+        "FREQUENCY": 11025,
+        "VOLUME_DB": 0,
+        "PAN_DB": 0,
+        "SEEK_SERIAL": 0,
+        "SEEK_FRAME": 0,
+        "STATUS": 0,
+        "CURSOR_FRAME": 0,
+        "CURSOR_FRACTION": 0,
+        "APPLIED_COMMAND": 0,
+        "RENDERED_FRAMES": 0,
+        "SNAPSHOT_RETRIES": 0,
+        "ERROR": 0,
+        "PLAY_SERIAL": 0,
+        "APPLIED_PLAY": 0,
+        "END_COUNT": 0,
+        "APPLIED_SEEK": 0
+      },
+      "beforeStop": {
+        "VERSION": 1,
+        "READY": 1,
+        "COMMAND_SEQ": 4,
+        "FLAGS": 3,
+        "FREQUENCY": 11025,
+        "VOLUME_DB": -602,
+        "PAN_DB": -602,
+        "SEEK_SERIAL": 0,
+        "SEEK_FRAME": 0,
+        "STATUS": 3,
+        "CURSOR_FRAME": 1146,
+        "CURSOR_FRACTION": -1717986921,
+        "APPLIED_COMMAND": 4,
+        "RENDERED_FRAMES": 33792,
+        "SNAPSHOT_RETRIES": 0,
+        "ERROR": 0,
+        "PLAY_SERIAL": 1,
+        "APPLIED_PLAY": 1,
+        "END_COUNT": 0,
+        "APPLIED_SEEK": 0
+      },
+      "stopped": {
+        "VERSION": 1,
+        "READY": 1,
+        "COMMAND_SEQ": 6,
+        "FLAGS": 0,
+        "FREQUENCY": 11025,
+        "VOLUME_DB": -602,
+        "PAN_DB": -602,
+        "SEEK_SERIAL": 0,
+        "SEEK_FRAME": 0,
+        "STATUS": 0,
+        "CURSOR_FRAME": 1146,
+        "CURSOR_FRACTION": -1717986921,
+        "APPLIED_COMMAND": 6,
+        "RENDERED_FRAMES": 33792,
+        "SNAPSHOT_RETRIES": 0,
+        "ERROR": 0,
+        "PLAY_SERIAL": 1,
+        "APPLIED_PLAY": 1,
+        "END_COUNT": 0,
+        "APPLIED_SEEK": 0
+      },
+      "extra": {},
+      "events": [
+        {
+          "event": "capture-start",
+          "wallMs": 0.019999995827674866,
+          "audioTime": 5.610666666666667
+        },
+        {
+          "event": "directsound-register",
+          "wallMs": 101.0949999988079,
+          "audioTime": 5.706666666666667,
+          "device": 106,
+          "format": {
+            "rate": 11025,
+            "bits": 16,
+            "channels": 2,
+            "align": 4
+          }
+        },
+        {
+          "event": "directsound-attached",
+          "wallMs": 101.375,
+          "audioTime": 5.706666666666667,
+          "op": "attached",
+          "h": 106
+        },
+        {
+          "event": "fixture-play",
+          "wallMs": 103.73000000417233,
+          "audioTime": 5.706666666666667,
+          "name": "buffer-gain-pan"
+        },
+        {
+          "event": "fixture-stop",
+          "wallMs": 805.4449999928474,
+          "audioTime": 6.410666666666667
+        },
+        {
+          "event": "directsound-remove",
+          "wallMs": 887.8250000029802,
+          "audioTime": 6.496,
+          "device": 106
+        },
+        {
+          "event": "directsound-removed",
+          "wallMs": 887.9099999964237,
+          "audioTime": 6.496,
+          "op": "removed",
+          "h": 106
+        },
+        {
+          "event": "capture-stop",
+          "wallMs": 950.6949999928474,
+          "audioTime": 6.56
+        }
+      ],
+      "wav": "evidence/audio-host/directsound-worklet/browser/buffer-gain-pan.wav",
+      "wavSha256": "a4b7cfd4a22f75ec12730728497649ce745ce59ac499640148869b6507af86c0",
+      "webmSha256": "fdf264d56c52d52d1c36ac7030b47ad99b6b186e2dc15f20cb197305d078e812"
+    },
+    {
+      "name": "global-left-right",
+      "spec": {
+        "bits": 16,
+        "channels": 2,
+        "rate": 11025,
+        "seconds": 0.2,
+        "frequencies": [
+          400,
+          600
+        ]
+      },
+      "options": {
+        "loop": true,
+        "globalLR": [
+          0.25,
+          0.75
+        ]
+      },
+      "before": {
+        "VERSION": 1,
+        "READY": 1,
+        "COMMAND_SEQ": 0,
+        "FLAGS": 0,
+        "FREQUENCY": 11025,
+        "VOLUME_DB": 0,
+        "PAN_DB": 0,
+        "SEEK_SERIAL": 0,
+        "SEEK_FRAME": 0,
+        "STATUS": 0,
+        "CURSOR_FRAME": 0,
+        "CURSOR_FRACTION": 0,
+        "APPLIED_COMMAND": 0,
+        "RENDERED_FRAMES": 0,
+        "SNAPSHOT_RETRIES": 0,
+        "ERROR": 0,
+        "PLAY_SERIAL": 0,
+        "APPLIED_PLAY": 0,
+        "END_COUNT": 0,
+        "APPLIED_SEEK": 0
+      },
+      "beforeStop": {
+        "VERSION": 1,
+        "READY": 1,
+        "COMMAND_SEQ": 2,
+        "FLAGS": 3,
+        "FREQUENCY": 11025,
+        "VOLUME_DB": 0,
+        "PAN_DB": 0,
+        "SEEK_SERIAL": 0,
+        "SEEK_FRAME": 0,
+        "STATUS": 3,
+        "CURSOR_FRAME": 1028,
+        "CURSOR_FRACTION": -3,
+        "APPLIED_COMMAND": 2,
+        "RENDERED_FRAMES": 33280,
+        "SNAPSHOT_RETRIES": 0,
+        "ERROR": 0,
+        "PLAY_SERIAL": 1,
+        "APPLIED_PLAY": 1,
+        "END_COUNT": 0,
+        "APPLIED_SEEK": 0
+      },
+      "stopped": {
+        "VERSION": 1,
+        "READY": 1,
+        "COMMAND_SEQ": 4,
+        "FLAGS": 0,
+        "FREQUENCY": 11025,
+        "VOLUME_DB": 0,
+        "PAN_DB": 0,
+        "SEEK_SERIAL": 0,
+        "SEEK_FRAME": 0,
+        "STATUS": 0,
+        "CURSOR_FRAME": 1028,
+        "CURSOR_FRACTION": -3,
+        "APPLIED_COMMAND": 4,
+        "RENDERED_FRAMES": 33280,
+        "SNAPSHOT_RETRIES": 0,
+        "ERROR": 0,
+        "PLAY_SERIAL": 1,
+        "APPLIED_PLAY": 1,
+        "END_COUNT": 0,
+        "APPLIED_SEEK": 0
+      },
+      "extra": {},
+      "events": [
+        {
+          "event": "capture-start",
+          "wallMs": 0.030000001192092896,
+          "audioTime": 6.677333333333333
+        },
+        {
+          "event": "directsound-register",
+          "wallMs": 102.39499999582767,
+          "audioTime": 6.773333333333333,
+          "device": 107,
+          "format": {
+            "rate": 11025,
+            "bits": 16,
+            "channels": 2,
+            "align": 4
+          }
+        },
+        {
+          "event": "directsound-attached",
+          "wallMs": 102.54999999701977,
+          "audioTime": 6.773333333333333,
+          "op": "attached",
+          "h": 107
+        },
+        {
+          "event": "fixture-play",
+          "wallMs": 105.3049999922514,
+          "audioTime": 6.784,
+          "name": "global-left-right"
+        },
+        {
+          "event": "fixture-stop",
+          "wallMs": 807.3649999946356,
+          "audioTime": 7.477333333333333
+        },
+        {
+          "event": "directsound-remove",
+          "wallMs": 889.1599999964237,
+          "audioTime": 7.562666666666667,
+          "device": 107
+        },
+        {
+          "event": "directsound-removed",
+          "wallMs": 889.2399999946356,
+          "audioTime": 7.562666666666667,
+          "op": "removed",
+          "h": 107
+        },
+        {
+          "event": "capture-stop",
+          "wallMs": 950.0750000029802,
+          "audioTime": 7.626666666666667
+        }
+      ],
+      "wav": "evidence/audio-host/directsound-worklet/browser/global-left-right.wav",
+      "wavSha256": "34673627e8ff9a1a2cb3385bd70d4ad6c1bff14d1c85534e598ae87d593e3368",
+      "webmSha256": "a2b70e83b27fc037ce7d43e4f3bcf8067ae2bf753c117711fe76c3596898bdee"
+    },
+    {
+      "name": "master-quarter",
+      "spec": {
+        "bits": 16,
+        "channels": 2,
+        "rate": 11025,
+        "seconds": 0.2,
+        "frequencies": [
+          400,
+          600
+        ]
+      },
+      "options": {
+        "loop": true,
+        "master": 25
+      },
+      "before": {
+        "VERSION": 1,
+        "READY": 1,
+        "COMMAND_SEQ": 0,
+        "FLAGS": 0,
+        "FREQUENCY": 11025,
+        "VOLUME_DB": 0,
+        "PAN_DB": 0,
+        "SEEK_SERIAL": 0,
+        "SEEK_FRAME": 0,
+        "STATUS": 0,
+        "CURSOR_FRAME": 0,
+        "CURSOR_FRACTION": 0,
+        "APPLIED_COMMAND": 0,
+        "RENDERED_FRAMES": 0,
+        "SNAPSHOT_RETRIES": 0,
+        "ERROR": 0,
+        "PLAY_SERIAL": 0,
+        "APPLIED_PLAY": 0,
+        "END_COUNT": 0,
+        "APPLIED_SEEK": 0
+      },
+      "beforeStop": {
+        "VERSION": 1,
+        "READY": 1,
+        "COMMAND_SEQ": 2,
+        "FLAGS": 3,
+        "FREQUENCY": 11025,
+        "VOLUME_DB": 0,
+        "PAN_DB": 0,
+        "SEEK_SERIAL": 0,
+        "SEEK_FRAME": 0,
+        "STATUS": 3,
+        "CURSOR_FRAME": 1146,
+        "CURSOR_FRACTION": -1717986921,
+        "APPLIED_COMMAND": 2,
+        "RENDERED_FRAMES": 33792,
+        "SNAPSHOT_RETRIES": 0,
+        "ERROR": 0,
+        "PLAY_SERIAL": 1,
+        "APPLIED_PLAY": 1,
+        "END_COUNT": 0,
+        "APPLIED_SEEK": 0
+      },
+      "stopped": {
+        "VERSION": 1,
+        "READY": 1,
+        "COMMAND_SEQ": 4,
+        "FLAGS": 0,
+        "FREQUENCY": 11025,
+        "VOLUME_DB": 0,
+        "PAN_DB": 0,
+        "SEEK_SERIAL": 0,
+        "SEEK_FRAME": 0,
+        "STATUS": 0,
+        "CURSOR_FRAME": 1146,
+        "CURSOR_FRACTION": -1717986921,
+        "APPLIED_COMMAND": 4,
+        "RENDERED_FRAMES": 33792,
+        "SNAPSHOT_RETRIES": 0,
+        "ERROR": 0,
+        "PLAY_SERIAL": 1,
+        "APPLIED_PLAY": 1,
+        "END_COUNT": 0,
+        "APPLIED_SEEK": 0
+      },
+      "extra": {},
+      "events": [
+        {
+          "event": "capture-start",
+          "wallMs": 0.019999995827674866,
+          "audioTime": 7.722666666666667
+        },
+        {
+          "event": "directsound-register",
+          "wallMs": 100.8449999988079,
+          "audioTime": 7.818666666666667,
+          "device": 108,
+          "format": {
+            "rate": 11025,
+            "bits": 16,
+            "channels": 2,
+            "align": 4
+          }
+        },
+        {
+          "event": "directsound-attached",
+          "wallMs": 100.98000000417233,
+          "audioTime": 7.818666666666667,
+          "op": "attached",
+          "h": 108
+        },
+        {
+          "event": "fixture-play",
+          "wallMs": 102.8049999922514,
+          "audioTime": 7.818666666666667,
+          "name": "master-quarter"
+        },
+        {
+          "event": "fixture-stop",
+          "wallMs": 804.0750000029802,
+          "audioTime": 8.522666666666666
+        },
+        {
+          "event": "directsound-remove",
+          "wallMs": 885.6550000011921,
+          "audioTime": 8.608,
+          "device": 108
+        },
+        {
+          "event": "directsound-removed",
+          "wallMs": 885.7300000041723,
+          "audioTime": 8.608,
+          "op": "removed",
+          "h": 108
+        },
+        {
+          "event": "capture-stop",
+          "wallMs": 946.1850000023842,
+          "audioTime": 8.661333333333333
+        }
+      ],
+      "wav": "evidence/audio-host/directsound-worklet/browser/master-quarter.wav",
+      "wavSha256": "9c4bd12b14c146ee6e339b682a320a2edcdad5aec628cc12d965b675f2dbddd3",
+      "webmSha256": "002008f5e427da239b08d79954427023e8ed3cd8d6b8c4c276788f830adbca9d"
+    },
+    {
+      "name": "master-mute",
+      "spec": {
+        "bits": 16,
+        "channels": 2,
+        "rate": 11025,
+        "seconds": 0.2,
+        "frequencies": [
+          400,
+          600
+        ]
+      },
+      "options": {
+        "loop": true,
+        "mute": true
+      },
+      "before": {
+        "VERSION": 1,
+        "READY": 1,
+        "COMMAND_SEQ": 0,
+        "FLAGS": 0,
+        "FREQUENCY": 11025,
+        "VOLUME_DB": 0,
+        "PAN_DB": 0,
+        "SEEK_SERIAL": 0,
+        "SEEK_FRAME": 0,
+        "STATUS": 0,
+        "CURSOR_FRAME": 0,
+        "CURSOR_FRACTION": 0,
+        "APPLIED_COMMAND": 0,
+        "RENDERED_FRAMES": 0,
+        "SNAPSHOT_RETRIES": 0,
+        "ERROR": 0,
+        "PLAY_SERIAL": 0,
+        "APPLIED_PLAY": 0,
+        "END_COUNT": 0,
+        "APPLIED_SEEK": 0
+      },
+      "beforeStop": {
+        "VERSION": 1,
+        "READY": 1,
+        "COMMAND_SEQ": 2,
+        "FLAGS": 3,
+        "FREQUENCY": 11025,
+        "VOLUME_DB": 0,
+        "PAN_DB": 0,
+        "SEEK_SERIAL": 0,
+        "SEEK_FRAME": 0,
+        "STATUS": 3,
+        "CURSOR_FRAME": 1146,
+        "CURSOR_FRACTION": -1717986921,
+        "APPLIED_COMMAND": 2,
+        "RENDERED_FRAMES": 33792,
+        "SNAPSHOT_RETRIES": 0,
+        "ERROR": 0,
+        "PLAY_SERIAL": 1,
+        "APPLIED_PLAY": 1,
+        "END_COUNT": 0,
+        "APPLIED_SEEK": 0
+      },
+      "stopped": {
+        "VERSION": 1,
+        "READY": 1,
+        "COMMAND_SEQ": 4,
+        "FLAGS": 0,
+        "FREQUENCY": 11025,
+        "VOLUME_DB": 0,
+        "PAN_DB": 0,
+        "SEEK_SERIAL": 0,
+        "SEEK_FRAME": 0,
+        "STATUS": 0,
+        "CURSOR_FRAME": 1146,
+        "CURSOR_FRACTION": -1717986921,
+        "APPLIED_COMMAND": 4,
+        "RENDERED_FRAMES": 33792,
+        "SNAPSHOT_RETRIES": 0,
+        "ERROR": 0,
+        "PLAY_SERIAL": 1,
+        "APPLIED_PLAY": 1,
+        "END_COUNT": 0,
+        "APPLIED_SEEK": 0
+      },
+      "extra": {},
+      "events": [
+        {
+          "event": "capture-start",
+          "wallMs": 0.02000001072883606,
+          "audioTime": 8.789333333333333
+        },
+        {
+          "event": "directsound-register",
+          "wallMs": 101.33500000834465,
+          "audioTime": 8.896,
+          "device": 109,
+          "format": {
+            "rate": 11025,
+            "bits": 16,
+            "channels": 2,
+            "align": 4
+          }
+        },
+        {
+          "event": "directsound-attached",
+          "wallMs": 101.4750000089407,
+          "audioTime": 8.896,
+          "op": "attached",
+          "h": 109
+        },
+        {
+          "event": "fixture-play",
+          "wallMs": 103.03500001132488,
+          "audioTime": 8.896,
+          "name": "master-mute"
+        },
+        {
+          "event": "fixture-stop",
+          "wallMs": 804.190000012517,
+          "audioTime": 9.6
+        },
+        {
+          "event": "directsound-remove",
+          "wallMs": 885.8800000101328,
+          "audioTime": 9.674666666666667,
+          "device": 109
+        },
+        {
+          "event": "directsound-removed",
+          "wallMs": 885.9450000077486,
+          "audioTime": 9.674666666666667,
+          "op": "removed",
+          "h": 109
+        },
+        {
+          "event": "capture-stop",
+          "wallMs": 947.5600000023842,
+          "audioTime": 9.738666666666667
+        }
+      ],
+      "wav": "evidence/audio-host/directsound-worklet/browser/master-mute.wav",
+      "wavSha256": "ec427efcda6425c671f2783df9925aaa4725e64e91ff4381cd4bb22d0adf159c",
+      "webmSha256": "543722b298155ddaf952d2a35450a37c9103db0b2eead93cb023799f199dbb1f"
+    },
+    {
+      "name": "loop-page-stall",
+      "spec": {
+        "bits": 16,
+        "channels": 2,
+        "rate": 44100,
+        "seconds": 0.2,
+        "frequencies": [
+          400,
+          600
+        ]
+      },
+      "options": {
+        "loop": true
+      },
+      "before": {
+        "VERSION": 1,
+        "READY": 1,
+        "COMMAND_SEQ": 0,
+        "FLAGS": 0,
+        "FREQUENCY": 44100,
+        "VOLUME_DB": 0,
+        "PAN_DB": 0,
+        "SEEK_SERIAL": 0,
+        "SEEK_FRAME": 0,
+        "STATUS": 0,
+        "CURSOR_FRAME": 0,
+        "CURSOR_FRACTION": 0,
+        "APPLIED_COMMAND": 0,
+        "RENDERED_FRAMES": 0,
+        "SNAPSHOT_RETRIES": 0,
+        "ERROR": 0,
+        "PLAY_SERIAL": 0,
+        "APPLIED_PLAY": 0,
+        "END_COUNT": 0,
+        "APPLIED_SEEK": 0
+      },
+      "beforeStop": {
+        "VERSION": 1,
+        "READY": 1,
+        "COMMAND_SEQ": 2,
+        "FLAGS": 3,
+        "FREQUENCY": 44100,
+        "VOLUME_DB": 0,
+        "PAN_DB": 0,
+        "SEEK_SERIAL": 0,
+        "SEEK_FRAME": 0,
+        "STATUS": 3,
+        "CURSOR_FRAME": 117,
+        "CURSOR_FRACTION": -1717986933,
+        "APPLIED_COMMAND": 2,
+        "RENDERED_FRAMES": 48128,
+        "SNAPSHOT_RETRIES": 0,
+        "ERROR": 0,
+        "PLAY_SERIAL": 1,
+        "APPLIED_PLAY": 1,
+        "END_COUNT": 0,
+        "APPLIED_SEEK": 0
+      },
+      "stopped": {
+        "VERSION": 1,
+        "READY": 1,
+        "COMMAND_SEQ": 4,
+        "FLAGS": 0,
+        "FREQUENCY": 44100,
+        "VOLUME_DB": 0,
+        "PAN_DB": 0,
+        "SEEK_SERIAL": 0,
+        "SEEK_FRAME": 0,
+        "STATUS": 0,
+        "CURSOR_FRAME": 117,
+        "CURSOR_FRACTION": -1717986933,
+        "APPLIED_COMMAND": 4,
+        "RENDERED_FRAMES": 48128,
+        "SNAPSHOT_RETRIES": 0,
+        "ERROR": 0,
+        "PLAY_SERIAL": 1,
+        "APPLIED_PLAY": 1,
+        "END_COUNT": 0,
+        "APPLIED_SEEK": 0
+      },
+      "extra": {
+        "block": {
+          "before": {
+            "VERSION": 1,
+            "READY": 1,
+            "COMMAND_SEQ": 2,
+            "FLAGS": 3,
+            "FREQUENCY": 44100,
+            "VOLUME_DB": 0,
+            "PAN_DB": 0,
+            "SEEK_SERIAL": 0,
+            "SEEK_FRAME": 0,
+            "STATUS": 3,
+            "CURSOR_FRAME": 1999,
+            "CURSOR_FRACTION": 858993456,
+            "APPLIED_COMMAND": 2,
+            "RENDERED_FRAMES": 11776,
+            "SNAPSHOT_RETRIES": 0,
+            "ERROR": 0,
+            "PLAY_SERIAL": 1,
+            "APPLIED_PLAY": 1,
+            "END_COUNT": 0,
+            "APPLIED_SEEK": 0
+          },
+          "after": {
+            "VERSION": 1,
+            "READY": 1,
+            "COMMAND_SEQ": 2,
+            "FLAGS": 3,
+            "FREQUENCY": 44100,
+            "VOLUME_DB": 0,
+            "PAN_DB": 0,
+            "SEEK_SERIAL": 0,
+            "SEEK_FRAME": 0,
+            "STATUS": 3,
+            "CURSOR_FRAME": 6703,
+            "CURSOR_FRACTION": 858993452,
+            "APPLIED_COMMAND": 2,
+            "RENDERED_FRAMES": 16896,
+            "SNAPSHOT_RETRIES": 0,
+            "ERROR": 0,
+            "PLAY_SERIAL": 1,
+            "APPLIED_PLAY": 1,
+            "END_COUNT": 0,
+            "APPLIED_SEEK": 0
+          },
+          "elapsed": 100.02500000596046
+        }
+      },
+      "events": [
+        {
+          "event": "capture-start",
+          "wallMs": 0.015000000596046448,
+          "audioTime": 9.866666666666667
+        },
+        {
+          "event": "directsound-register",
+          "wallMs": 101.74000000953674,
+          "audioTime": 9.973333333333333,
+          "device": 110,
+          "format": {
+            "rate": 44100,
+            "bits": 16,
+            "channels": 2,
+            "align": 4
+          }
+        },
+        {
+          "event": "directsound-attached",
+          "wallMs": 101.88500000536442,
+          "audioTime": 9.973333333333333,
+          "op": "attached",
+          "h": 110
+        },
+        {
+          "event": "fixture-play",
+          "wallMs": 103.8200000077486,
+          "audioTime": 9.973333333333333,
+          "name": "loop-page-stall"
+        },
+        {
+          "event": "fixture-main-block-start",
+          "wallMs": 354.55500000715256,
+          "audioTime": 10.218666666666667
+        },
+        {
+          "event": "fixture-main-block-end",
+          "wallMs": 454.57999999821186,
+          "audioTime": 10.325333333333333
+        },
+        {
+          "event": "fixture-stop",
+          "wallMs": 1106.7900000065565,
+          "audioTime": 10.976
+        },
+        {
+          "event": "directsound-remove",
+          "wallMs": 1187.4750000089407,
+          "audioTime": 11.050666666666666,
+          "device": 110
+        },
+        {
+          "event": "directsound-removed",
+          "wallMs": 1187.5450000017881,
+          "audioTime": 11.050666666666666,
+          "op": "removed",
+          "h": 110
+        },
+        {
+          "event": "capture-stop",
+          "wallMs": 1249.1050000041723,
+          "audioTime": 11.114666666666666
+        }
+      ],
+      "wav": "evidence/audio-host/directsound-worklet/browser/loop-page-stall.wav",
+      "wavSha256": "94b731364ff3fcf7b9fce309e85ba8c67db9c48f9651832b094f8130da2ef7e2",
+      "webmSha256": "dabf0a673d50ab4b20bae136792a81c7dd7f3a7df9c03e06ddf0c3c14ab086ea"
+    },
+    {
+      "name": "stop-seek-reset-resume",
+      "spec": {
+        "bits": 16,
+        "channels": 1,
+        "rate": 22050,
+        "seconds": 2,
+        "frequencies": [
+          400
+        ],
+        "split": [
+          800
+        ]
+      },
+      "options": {
+        "loop": true
+      },
+      "before": {
+        "VERSION": 1,
+        "READY": 1,
+        "COMMAND_SEQ": 0,
+        "FLAGS": 0,
+        "FREQUENCY": 22050,
+        "VOLUME_DB": 0,
+        "PAN_DB": 0,
+        "SEEK_SERIAL": 0,
+        "SEEK_FRAME": 0,
+        "STATUS": 0,
+        "CURSOR_FRAME": 0,
+        "CURSOR_FRACTION": 0,
+        "APPLIED_COMMAND": 0,
+        "RENDERED_FRAMES": 0,
+        "SNAPSHOT_RETRIES": 0,
+        "ERROR": 0,
+        "PLAY_SERIAL": 0,
+        "APPLIED_PLAY": 0,
+        "END_COUNT": 0,
+        "APPLIED_SEEK": 0
+      },
+      "beforeStop": {
+        "VERSION": 1,
+        "READY": 1,
+        "COMMAND_SEQ": 12,
+        "FLAGS": 0,
+        "FREQUENCY": 22050,
+        "VOLUME_DB": 0,
+        "PAN_DB": 0,
+        "SEEK_SERIAL": 2,
+        "SEEK_FRAME": 0,
+        "STATUS": 0,
+        "CURSOR_FRAME": 0,
+        "CURSOR_FRACTION": 0,
+        "APPLIED_COMMAND": 12,
+        "RENDERED_FRAMES": 31232,
+        "SNAPSHOT_RETRIES": 0,
+        "ERROR": 0,
+        "PLAY_SERIAL": 2,
+        "APPLIED_PLAY": 2,
+        "END_COUNT": 0,
+        "APPLIED_SEEK": 2
+      },
+      "stopped": {
+        "VERSION": 1,
+        "READY": 1,
+        "COMMAND_SEQ": 14,
+        "FLAGS": 0,
+        "FREQUENCY": 22050,
+        "VOLUME_DB": 0,
+        "PAN_DB": 0,
+        "SEEK_SERIAL": 2,
+        "SEEK_FRAME": 0,
+        "STATUS": 0,
+        "CURSOR_FRAME": 0,
+        "CURSOR_FRACTION": 0,
+        "APPLIED_COMMAND": 14,
+        "RENDERED_FRAMES": 31232,
+        "SNAPSHOT_RETRIES": 0,
+        "ERROR": 0,
+        "PLAY_SERIAL": 2,
+        "APPLIED_PLAY": 2,
+        "END_COUNT": 0,
+        "APPLIED_SEEK": 2
+      },
+      "extra": {
+        "first": {
+          "VERSION": 1,
+          "READY": 1,
+          "COMMAND_SEQ": 4,
+          "FLAGS": 0,
+          "FREQUENCY": 22050,
+          "VOLUME_DB": 0,
+          "PAN_DB": 0,
+          "SEEK_SERIAL": 0,
+          "SEEK_FRAME": 0,
+          "STATUS": 0,
+          "CURSOR_FRAME": 6585,
+          "CURSOR_FRACTION": -1717986913,
+          "APPLIED_COMMAND": 4,
+          "RENDERED_FRAMES": 14336,
+          "SNAPSHOT_RETRIES": 0,
+          "ERROR": 0,
+          "PLAY_SERIAL": 1,
+          "APPLIED_PLAY": 1,
+          "END_COUNT": 0,
+          "APPLIED_SEEK": 0
+        },
+        "frozen": {
+          "VERSION": 1,
+          "READY": 1,
+          "COMMAND_SEQ": 4,
+          "FLAGS": 0,
+          "FREQUENCY": 22050,
+          "VOLUME_DB": 0,
+          "PAN_DB": 0,
+          "SEEK_SERIAL": 0,
+          "SEEK_FRAME": 0,
+          "STATUS": 0,
+          "CURSOR_FRAME": 6585,
+          "CURSOR_FRACTION": -1717986913,
+          "APPLIED_COMMAND": 4,
+          "RENDERED_FRAMES": 14336,
+          "SNAPSHOT_RETRIES": 0,
+          "ERROR": 0,
+          "PLAY_SERIAL": 1,
+          "APPLIED_PLAY": 1,
+          "END_COUNT": 0,
+          "APPLIED_SEEK": 0
+        },
+        "resumed": {
+          "VERSION": 1,
+          "READY": 1,
+          "COMMAND_SEQ": 8,
+          "FLAGS": 3,
+          "FREQUENCY": 22050,
+          "VOLUME_DB": 0,
+          "PAN_DB": 0,
+          "SEEK_SERIAL": 1,
+          "SEEK_FRAME": 22050,
+          "STATUS": 3,
+          "CURSOR_FRAME": 29811,
+          "CURSOR_FRACTION": -1717987024,
+          "APPLIED_COMMAND": 8,
+          "RENDERED_FRAMES": 31232,
+          "SNAPSHOT_RETRIES": 0,
+          "ERROR": 0,
+          "PLAY_SERIAL": 2,
+          "APPLIED_PLAY": 2,
+          "END_COUNT": 0,
+          "APPLIED_SEEK": 1
+        },
+        "reset": {
+          "VERSION": 1,
+          "READY": 1,
+          "COMMAND_SEQ": 12,
+          "FLAGS": 0,
+          "FREQUENCY": 22050,
+          "VOLUME_DB": 0,
+          "PAN_DB": 0,
+          "SEEK_SERIAL": 2,
+          "SEEK_FRAME": 0,
+          "STATUS": 0,
+          "CURSOR_FRAME": 0,
+          "CURSOR_FRACTION": 0,
+          "APPLIED_COMMAND": 12,
+          "RENDERED_FRAMES": 31232,
+          "SNAPSHOT_RETRIES": 0,
+          "ERROR": 0,
+          "PLAY_SERIAL": 2,
+          "APPLIED_PLAY": 2,
+          "END_COUNT": 0,
+          "APPLIED_SEEK": 2
+        }
+      },
+      "events": [
+        {
+          "event": "capture-start",
+          "wallMs": 0.015000000596046448,
+          "audioTime": 11.221333333333334
+        },
+        {
+          "event": "directsound-register",
+          "wallMs": 104.29000000655651,
+          "audioTime": 11.328,
+          "device": 111,
+          "format": {
+            "rate": 22050,
+            "bits": 16,
+            "channels": 1,
+            "align": 2
+          }
+        },
+        {
+          "event": "directsound-attached",
+          "wallMs": 104.51500000059605,
+          "audioTime": 11.328,
+          "op": "attached",
+          "h": 111
+        },
+        {
+          "event": "fixture-play",
+          "wallMs": 106.51000000536442,
+          "audioTime": 11.328,
+          "name": "stop-seek-reset-resume"
+        },
+        {
+          "event": "fixture-pause",
+          "wallMs": 407.42000000178814,
+          "audioTime": 11.626666666666667
+        },
+        {
+          "event": "fixture-seek-resume",
+          "wallMs": 631.9950000047684,
+          "audioTime": 11.850666666666667,
+          "frame": 22050
+        },
+        {
+          "event": "fixture-stop",
+          "wallMs": 1015.3000000119209,
+          "audioTime": 12.234666666666667
+        },
+        {
+          "event": "directsound-remove",
+          "wallMs": 1097.2000000029802,
+          "audioTime": 12.32,
+          "device": 111
+        },
+        {
+          "event": "directsound-removed",
+          "wallMs": 1097.2950000017881,
+          "audioTime": 12.32,
+          "op": "removed",
+          "h": 111
+        },
+        {
+          "event": "capture-stop",
+          "wallMs": 1158.484999999404,
+          "audioTime": 12.384
+        }
+      ],
+      "wav": "evidence/audio-host/directsound-worklet/browser/stop-seek-reset-resume.wav",
+      "wavSha256": "761b59526b943cd366eefb9fc196de22fddbeac36a48b80e3d9c9e3954eb53ed",
+      "webmSha256": "fbe8e73cb73db093a28f8e4478582d24c25994d9cfdae99870893ccba4d5509b"
+    },
+    {
+      "name": "unlock-mirror-busy-writer",
+      "spec": {
+        "bits": 16,
+        "channels": 1,
+        "rate": 22050,
+        "seconds": 0.2,
+        "frequencies": [
+          400
+        ]
+      },
+      "options": {
+        "loop": true
+      },
+      "before": {
+        "VERSION": 1,
+        "READY": 1,
+        "COMMAND_SEQ": 0,
+        "FLAGS": 0,
+        "FREQUENCY": 22050,
+        "VOLUME_DB": 0,
+        "PAN_DB": 0,
+        "SEEK_SERIAL": 0,
+        "SEEK_FRAME": 0,
+        "STATUS": 0,
+        "CURSOR_FRAME": 0,
+        "CURSOR_FRACTION": 0,
+        "APPLIED_COMMAND": 0,
+        "RENDERED_FRAMES": 0,
+        "SNAPSHOT_RETRIES": 0,
+        "ERROR": 0,
+        "PLAY_SERIAL": 0,
+        "APPLIED_PLAY": 0,
+        "END_COUNT": 0,
+        "APPLIED_SEEK": 0
+      },
+      "beforeStop": {
+        "VERSION": 1,
+        "READY": 1,
+        "COMMAND_SEQ": 2,
+        "FLAGS": 3,
+        "FREQUENCY": 22050,
+        "VOLUME_DB": 0,
+        "PAN_DB": 0,
+        "SEEK_SERIAL": 0,
+        "SEEK_FRAME": 0,
+        "STATUS": 3,
+        "CURSOR_FRAME": 470,
+        "CURSOR_FRACTION": 1717986912,
+        "APPLIED_COMMAND": 2,
+        "RENDERED_FRAMES": 39424,
+        "SNAPSHOT_RETRIES": 44,
+        "ERROR": 0,
+        "PLAY_SERIAL": 1,
+        "APPLIED_PLAY": 1,
+        "END_COUNT": 0,
+        "APPLIED_SEEK": 0
+      },
+      "stopped": {
+        "VERSION": 1,
+        "READY": 1,
+        "COMMAND_SEQ": 4,
+        "FLAGS": 0,
+        "FREQUENCY": 22050,
+        "VOLUME_DB": 0,
+        "PAN_DB": 0,
+        "SEEK_SERIAL": 0,
+        "SEEK_FRAME": 0,
+        "STATUS": 0,
+        "CURSOR_FRAME": 470,
+        "CURSOR_FRACTION": 1717986912,
+        "APPLIED_COMMAND": 4,
+        "RENDERED_FRAMES": 39424,
+        "SNAPSHOT_RETRIES": 44,
+        "ERROR": 0,
+        "PLAY_SERIAL": 1,
+        "APPLIED_PLAY": 1,
+        "END_COUNT": 0,
+        "APPLIED_SEEK": 0
+      },
+      "extra": {
+        "before": {
+          "VERSION": 1,
+          "READY": 1,
+          "COMMAND_SEQ": 2,
+          "FLAGS": 3,
+          "FREQUENCY": 22050,
+          "VOLUME_DB": 0,
+          "PAN_DB": 0,
+          "SEEK_SERIAL": 0,
+          "SEEK_FRAME": 0,
+          "STATUS": 3,
+          "CURSOR_FRAME": 2175,
+          "CURSOR_FRACTION": -1717986921,
+          "APPLIED_COMMAND": 2,
+          "RENDERED_FRAMES": 14336,
+          "SNAPSHOT_RETRIES": 0,
+          "ERROR": 0,
+          "PLAY_SERIAL": 1,
+          "APPLIED_PLAY": 1,
+          "END_COUNT": 0,
+          "APPLIED_SEEK": 0
+        },
+        "busy": {
+          "VERSION": 1,
+          "READY": 1,
+          "COMMAND_SEQ": 2,
+          "FLAGS": 3,
+          "FREQUENCY": 22050,
+          "VOLUME_DB": 0,
+          "PAN_DB": 0,
+          "SEEK_SERIAL": 0,
+          "SEEK_FRAME": 0,
+          "STATUS": 3,
+          "CURSOR_FRAME": 352,
+          "CURSOR_FRACTION": -858993462,
+          "APPLIED_COMMAND": 2,
+          "RENDERED_FRAMES": 19968,
+          "SNAPSHOT_RETRIES": 44,
+          "ERROR": 0,
+          "PLAY_SERIAL": 1,
+          "APPLIED_PLAY": 1,
+          "END_COUNT": 0,
+          "APPLIED_SEEK": 0
+        }
+      },
+      "events": [
+        {
+          "event": "capture-start",
+          "wallMs": 0.03500001132488251,
+          "audioTime": 12.512
+        },
+        {
+          "event": "directsound-register",
+          "wallMs": 101.85500000417233,
+          "audioTime": 12.608,
+          "device": 112,
+          "format": {
+            "rate": 22050,
+            "bits": 16,
+            "channels": 1,
+            "align": 2
+          }
+        },
+        {
+          "event": "directsound-attached",
+          "wallMs": 101.96500000357628,
+          "audioTime": 12.608,
+          "op": "attached",
+          "h": 112
+        },
+        {
+          "event": "fixture-play",
+          "wallMs": 104.39500001072884,
+          "audioTime": 12.618666666666666,
+          "name": "unlock-mirror-busy-writer"
+        },
+        {
+          "event": "fixture-unlock-begin",
+          "wallMs": 407.21000000834465,
+          "audioTime": 12.917333333333334
+        },
+        {
+          "event": "fixture-unlock-commit",
+          "wallMs": 528.6700000017881,
+          "audioTime": 13.034666666666666
+        },
+        {
+          "event": "fixture-stop",
+          "wallMs": 929.5500000119209,
+          "audioTime": 13.44
+        },
+        {
+          "event": "directsound-remove",
+          "wallMs": 1011.765000000596,
+          "audioTime": 13.525333333333334,
+          "device": 112
+        },
+        {
+          "event": "directsound-removed",
+          "wallMs": 1011.8450000137091,
+          "audioTime": 13.525333333333334,
+          "op": "removed",
+          "h": 112
+        },
+        {
+          "event": "capture-stop",
+          "wallMs": 1072.925000011921,
+          "audioTime": 13.578666666666667
+        }
+      ],
+      "wav": "evidence/audio-host/directsound-worklet/browser/unlock-mirror-busy-writer.wav",
+      "wavSha256": "fc9c581adc7f607cc214d972d62daac506d9d7d7ef2bebd94a7ace79de14f086",
+      "webmSha256": "a662298759b3b35e3b56d6ba2a9c2ca9a34e8625038698b7d4a903f0dcc27adf"
+    }
+  ]
+}

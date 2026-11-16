@@ -1,0 +1,5617 @@
+{
+  "scope": "Original native Miles two sample formats plus one stream; no scene/gameplay navigation. Node fallback driver, controlled clock. Storage snapshots prove observed writes stay inside a matching Lock/Unlock lifetime, not every hypothetical client.",
+  "binding": {
+    "public/game/barbie.wasm": "f54b7bc2fc87faf8df4a81574ed228bb7803a5f475b33f9837bb7c99f41241c8",
+    "source/host/audio.js": "70126c7aed739a3c1fda5800d5f58b421ac05125942d3ed353fce96ee07d0b57",
+    "source/host/audio-ring.js": "4982e16f7bc9dc6e3c158851f9818c66f5b1a3a94caeb7322d11f74c384c0e26",
+    "source/web/directsound-worklet.js": "a0d9a75c3df2b05c6012c16c4e3c23d00a2ef70fc476950dc3416cd0a323d3f1",
+    "tools/audio/native-harness.mjs": "2cecad683b83f6fef1504acff5b158eb5e8804fee8bbb4cccfb85f2273d7827d",
+    "tools/audio/native-ring-platform.mjs": "fc71bf123e6f176ce5ec3fc98164b61d3e2d8991f93bc997f3d1510d214f2f4a",
+    "source/host/runtime.js": "941257e833384129f11d1c00a08b705adaa09f698663661d9161dc64fcde95da",
+    "source/host/threads.js": "bea2555b546b05e9bf6b99322276b7922dfe9949fb080d7e005fa3b1fdf286dc",
+    "tools/performance/check-native-dsound-locks.mjs": "8458af9c74ee003d9454b0fcba158b99c9bd3510d3145cd7f58d3453b7bda623"
+  },
+  "buffers": [
+    {
+      "buffer": 25513056,
+      "output": 49153,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "frames": 32768,
+      "ringMs": 1486.077097505669
+    },
+    {
+      "buffer": 25513056,
+      "output": 49154,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "frames": 16384,
+      "ringMs": 743.0385487528345
+    },
+    {
+      "buffer": 25513056,
+      "output": 49155,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "frames": 32768,
+      "ringMs": 1486.077097505669
+    }
+  ],
+  "calls": [
+    {
+      "method": "IDirectSound.SetCooperativeLevel",
+      "time": 1.0069999999999997,
+      "returnAddress": 8904049,
+      "args": [
+        25170048,
+        0,
+        2
+      ],
+      "result": 0
+    },
+    {
+      "method": "IDirectSound.CreateSoundBuffer",
+      "time": 1.0069999999999997,
+      "returnAddress": 8904165,
+      "args": [
+        25170048,
+        4062704,
+        25169976,
+        0
+      ],
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.SetFormat",
+      "time": 1.0069999999999997,
+      "returnAddress": 8904238,
+      "args": [
+        25170080,
+        25169948
+      ],
+      "primary": true,
+      "size": 0,
+      "format": {
+        "tag": 1,
+        "channels": 2,
+        "rate": 22050,
+        "align": 4,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.Play",
+      "time": 1.0069999999999997,
+      "returnAddress": 8904288,
+      "args": [
+        25170080,
+        0,
+        0,
+        1
+      ],
+      "primary": true,
+      "size": 0,
+      "format": {
+        "tag": 1,
+        "channels": 2,
+        "rate": 22050,
+        "align": 4,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSound.GetCaps",
+      "time": 1.0079999999999996,
+      "returnAddress": 8904336,
+      "args": [
+        25170048,
+        4062724
+      ],
+      "result": 0
+    },
+    {
+      "method": "IDirectSound.CreateSoundBuffer",
+      "time": 1.0089999999999995,
+      "returnAddress": 8907508,
+      "args": [
+        25170048,
+        4062900,
+        25207500,
+        0
+      ],
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.Lock",
+      "time": 1.0089999999999995,
+      "returnAddress": 8902582,
+      "args": [
+        25513056,
+        0,
+        32768,
+        4062908,
+        4062904,
+        4062916,
+        4062912,
+        0
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0,
+      "ranges": [
+        [
+          0,
+          32768
+        ]
+      ]
+    },
+    {
+      "method": "IDirectSoundBuffer.Unlock",
+      "time": 1.0089999999999995,
+      "returnAddress": 8902714,
+      "args": [
+        25513056,
+        25480272,
+        32768,
+        0,
+        0
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0,
+      "ranges": [
+        [
+          0,
+          32768
+        ]
+      ]
+    },
+    {
+      "method": "IDirectSoundBuffer.SetCurrentPosition",
+      "time": 1.0089999999999995,
+      "returnAddress": 8907640,
+      "args": [
+        25513056,
+        0
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.Lock",
+      "time": 1.0089999999999995,
+      "returnAddress": 8903684,
+      "args": [
+        25513056,
+        0,
+        16384,
+        4062904,
+        4062900,
+        4062916,
+        4062912,
+        0
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0,
+      "ranges": [
+        [
+          0,
+          16384
+        ]
+      ]
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1.0089999999999995,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        4062848,
+        4062852
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.Unlock",
+      "time": 1.0089999999999995,
+      "returnAddress": 8903825,
+      "args": [
+        25513056,
+        25480272,
+        16384,
+        0,
+        0
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0,
+      "ranges": [
+        [
+          0,
+          16384
+        ]
+      ]
+    },
+    {
+      "method": "IDirectSoundBuffer.Lock",
+      "time": 1.0089999999999995,
+      "returnAddress": 8903684,
+      "args": [
+        25513056,
+        16384,
+        16384,
+        4062904,
+        4062900,
+        4062916,
+        4062912,
+        0
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0,
+      "ranges": [
+        [
+          16384,
+          16384
+        ]
+      ]
+    },
+    {
+      "method": "IDirectSoundBuffer.Unlock",
+      "time": 1.0089999999999995,
+      "returnAddress": 8903825,
+      "args": [
+        25513056,
+        25496656,
+        16384,
+        0,
+        0
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0,
+      "ranges": [
+        [
+          16384,
+          16384
+        ]
+      ]
+    },
+    {
+      "method": "IDirectSoundBuffer.SetFrequency",
+      "time": 1.0089999999999995,
+      "returnAddress": 8906673,
+      "args": [
+        25513056,
+        22050
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.SetVolume",
+      "time": 1.0099999999999993,
+      "returnAddress": 8906794,
+      "args": [
+        25513056,
+        0
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.SetPan",
+      "time": 1.0099999999999993,
+      "returnAddress": 8907023,
+      "args": [
+        25513056,
+        0
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.Play",
+      "time": 1.0099999999999993,
+      "returnAddress": 8906596,
+      "args": [
+        25513056,
+        0,
+        0,
+        1
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.SetVolume",
+      "time": 1.0109999999999992,
+      "returnAddress": 8906794,
+      "args": [
+        25513056,
+        4294957296
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.SetVolume",
+      "time": 1.0109999999999992,
+      "returnAddress": 8906794,
+      "args": [
+        25513056,
+        0
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 16.024000000000004,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 26.034000000000017,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 36.04400000000002,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 46.053999999999995,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 56.06399999999997,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 66.07399999999997,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 76.08400000000002,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 86.09400000000007,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 96.10400000000011,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 106.11400000000016,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 116.12400000000021,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 126.13400000000026,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 136.1440000000003,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 146.15400000000034,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 156.16400000000039,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 166.17400000000043,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 176.18400000000048,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 186.19400000000053,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 196.20400000000058,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 206.21400000000062,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 216.22400000000067,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 226.23400000000072,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 236.24400000000077,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 246.25400000000081,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 256.2640000000008,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 266.27400000000057,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 276.28400000000033,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 286.2940000000001,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 296.30399999999986,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 306.3139999999996,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 316.3239999999994,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 326.33399999999915,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 336.3439999999989,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 346.3539999999987,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 356.36399999999844,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 366.3739999999982,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 376.38399999999797,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 386.39399999999773,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 396.4039999999975,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 406.41399999999726,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 416.423999999997,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 426.4339999999968,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 436.44399999999655,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 446.4539999999963,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.Stop",
+      "time": 446.4539999999963,
+      "returnAddress": 8902510,
+      "args": [
+        25513056
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.Lock",
+      "time": 446.4539999999963,
+      "returnAddress": 8902582,
+      "args": [
+        25513056,
+        0,
+        32768,
+        25470024,
+        25470020,
+        25470032,
+        25470028,
+        0
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0,
+      "ranges": [
+        [
+          0,
+          32768
+        ]
+      ]
+    },
+    {
+      "method": "IDirectSoundBuffer.Unlock",
+      "time": 446.4539999999963,
+      "returnAddress": 8902714,
+      "args": [
+        25513056,
+        25480272,
+        32768,
+        0,
+        0
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0,
+      "ranges": [
+        [
+          0,
+          32768
+        ]
+      ]
+    },
+    {
+      "method": "IDirectSoundBuffer.Release",
+      "time": 446.45599999999627,
+      "returnAddress": 8906170,
+      "args": [
+        25513056
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSound.CreateSoundBuffer",
+      "time": 446.45599999999627,
+      "returnAddress": 8907508,
+      "args": [
+        25170048,
+        4062900,
+        25207500,
+        0
+      ],
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.Lock",
+      "time": 446.45599999999627,
+      "returnAddress": 8902582,
+      "args": [
+        25513056,
+        0,
+        32768,
+        4062908,
+        4062904,
+        4062916,
+        4062912,
+        0
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0,
+      "ranges": [
+        [
+          0,
+          32768
+        ]
+      ]
+    },
+    {
+      "method": "IDirectSoundBuffer.Unlock",
+      "time": 446.45599999999627,
+      "returnAddress": 8902714,
+      "args": [
+        25513056,
+        25480272,
+        32768,
+        0,
+        0
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0,
+      "ranges": [
+        [
+          0,
+          32768
+        ]
+      ]
+    },
+    {
+      "method": "IDirectSoundBuffer.SetCurrentPosition",
+      "time": 446.45599999999627,
+      "returnAddress": 8907640,
+      "args": [
+        25513056,
+        0
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.Lock",
+      "time": 446.45599999999627,
+      "returnAddress": 8903684,
+      "args": [
+        25513056,
+        0,
+        16384,
+        4062904,
+        4062900,
+        4062916,
+        4062912,
+        0
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0,
+      "ranges": [
+        [
+          0,
+          16384
+        ]
+      ]
+    },
+    {
+      "method": "IDirectSoundBuffer.Unlock",
+      "time": 446.45599999999627,
+      "returnAddress": 8903825,
+      "args": [
+        25513056,
+        25480272,
+        16384,
+        0,
+        0
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0,
+      "ranges": [
+        [
+          0,
+          16384
+        ]
+      ]
+    },
+    {
+      "method": "IDirectSoundBuffer.Lock",
+      "time": 446.45599999999627,
+      "returnAddress": 8903684,
+      "args": [
+        25513056,
+        16384,
+        16384,
+        4062904,
+        4062900,
+        4062916,
+        4062912,
+        0
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0,
+      "ranges": [
+        [
+          16384,
+          16384
+        ]
+      ]
+    },
+    {
+      "method": "IDirectSoundBuffer.Unlock",
+      "time": 446.45599999999627,
+      "returnAddress": 8903825,
+      "args": [
+        25513056,
+        25496656,
+        16384,
+        0,
+        0
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0,
+      "ranges": [
+        [
+          16384,
+          16384
+        ]
+      ]
+    },
+    {
+      "method": "IDirectSoundBuffer.SetFrequency",
+      "time": 446.45599999999627,
+      "returnAddress": 8906673,
+      "args": [
+        25513056,
+        22050
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.SetVolume",
+      "time": 446.45699999999624,
+      "returnAddress": 8906794,
+      "args": [
+        25513056,
+        0
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.SetPan",
+      "time": 446.45699999999624,
+      "returnAddress": 8907023,
+      "args": [
+        25513056,
+        0
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.Play",
+      "time": 446.45699999999624,
+      "returnAddress": 8906596,
+      "args": [
+        25513056,
+        0,
+        0,
+        1
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.SetVolume",
+      "time": 446.4579999999962,
+      "returnAddress": 8906794,
+      "args": [
+        25513056,
+        4294957296
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.SetVolume",
+      "time": 446.4579999999962,
+      "returnAddress": 8906794,
+      "args": [
+        25513056,
+        0
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 456.46599999999603,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 496.5059999999951,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 546.5559999999939,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 596.6059999999927,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 646.6559999999915,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 696.7059999999904,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 746.7559999999892,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 796.805999999988,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 846.8559999999868,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.Lock",
+      "time": 846.8559999999868,
+      "returnAddress": 8903684,
+      "args": [
+        25513056,
+        0,
+        16384,
+        25470020,
+        25470016,
+        25470032,
+        25470028,
+        0
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0,
+      "ranges": [
+        [
+          0,
+          16384
+        ]
+      ]
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 846.8559999999868,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25469964,
+        25469968
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.Unlock",
+      "time": 846.8559999999868,
+      "returnAddress": 8903825,
+      "args": [
+        25513056,
+        25480272,
+        16384,
+        0,
+        0
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0,
+      "ranges": [
+        [
+          0,
+          16384
+        ]
+      ]
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 856.8659999999866,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 866.8759999999863,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 876.8859999999861,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 886.8959999999859,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 896.9059999999856,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 906.9159999999854,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 916.9259999999852,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 926.9359999999849,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 936.9459999999847,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 946.9559999999844,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 956.9659999999842,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 966.975999999984,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 976.9859999999837,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 986.9959999999835,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 997.0059999999833,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1007.015999999983,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1017.0259999999828,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1027.0359999999826,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1037.0459999999823,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1047.055999999982,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1057.0659999999818,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1067.0759999999816,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1077.0859999999814,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1087.0959999999811,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1097.105999999981,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1107.1159999999807,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1117.1259999999804,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1127.1359999999802,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1137.14599999998,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1147.1559999999797,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1157.1659999999795,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1167.1759999999792,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1177.185999999979,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1187.1959999999788,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.Lock",
+      "time": 1187.1959999999788,
+      "returnAddress": 8903684,
+      "args": [
+        25513056,
+        16384,
+        16384,
+        25470020,
+        25470016,
+        25470032,
+        25470028,
+        0
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0,
+      "ranges": [
+        [
+          16384,
+          16384
+        ]
+      ]
+    },
+    {
+      "method": "IDirectSoundBuffer.Unlock",
+      "time": 1187.1959999999788,
+      "returnAddress": 8903825,
+      "args": [
+        25513056,
+        25496656,
+        16384,
+        0,
+        0
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0,
+      "ranges": [
+        [
+          16384,
+          16384
+        ]
+      ]
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1197.2059999999785,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1207.2159999999783,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1217.225999999978,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1227.2359999999778,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1237.2459999999776,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1247.2559999999773,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1257.265999999977,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1267.2759999999769,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1277.2859999999766,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1287.2959999999764,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.Stop",
+      "time": 1287.2959999999764,
+      "returnAddress": 8902510,
+      "args": [
+        25513056
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.Lock",
+      "time": 1287.2959999999764,
+      "returnAddress": 8902582,
+      "args": [
+        25513056,
+        0,
+        32768,
+        25470024,
+        25470020,
+        25470032,
+        25470028,
+        0
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0,
+      "ranges": [
+        [
+          0,
+          32768
+        ]
+      ]
+    },
+    {
+      "method": "IDirectSoundBuffer.Unlock",
+      "time": 1287.2959999999764,
+      "returnAddress": 8902714,
+      "args": [
+        25513056,
+        25480272,
+        32768,
+        0,
+        0
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0,
+      "ranges": [
+        [
+          0,
+          32768
+        ]
+      ]
+    },
+    {
+      "method": "IDirectSoundBuffer.Release",
+      "time": 1287.2979999999764,
+      "returnAddress": 8906170,
+      "args": [
+        25513056
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 2,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSound.CreateSoundBuffer",
+      "time": 1352.3629999999748,
+      "returnAddress": 8907508,
+      "args": [
+        25170048,
+        25469992,
+        25207500,
+        0
+      ],
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.Lock",
+      "time": 1352.3629999999748,
+      "returnAddress": 8902582,
+      "args": [
+        25513056,
+        0,
+        32768,
+        25470000,
+        25469996,
+        25470008,
+        25470004,
+        0
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0,
+      "ranges": [
+        [
+          0,
+          32768
+        ]
+      ]
+    },
+    {
+      "method": "IDirectSoundBuffer.Unlock",
+      "time": 1352.3629999999748,
+      "returnAddress": 8902714,
+      "args": [
+        25513056,
+        25812656,
+        32768,
+        0,
+        0
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0,
+      "ranges": [
+        [
+          0,
+          32768
+        ]
+      ]
+    },
+    {
+      "method": "IDirectSoundBuffer.SetCurrentPosition",
+      "time": 1352.3629999999748,
+      "returnAddress": 8907640,
+      "args": [
+        25513056,
+        0
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.Lock",
+      "time": 1352.3629999999748,
+      "returnAddress": 8903684,
+      "args": [
+        25513056,
+        0,
+        16384,
+        25469996,
+        25469992,
+        25470008,
+        25470004,
+        0
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0,
+      "ranges": [
+        [
+          0,
+          16384
+        ]
+      ]
+    },
+    {
+      "method": "IDirectSoundBuffer.Unlock",
+      "time": 1352.3629999999748,
+      "returnAddress": 8903825,
+      "args": [
+        25513056,
+        25812656,
+        16384,
+        0,
+        0
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0,
+      "ranges": [
+        [
+          0,
+          16384
+        ]
+      ]
+    },
+    {
+      "method": "IDirectSoundBuffer.Lock",
+      "time": 1352.3629999999748,
+      "returnAddress": 8903684,
+      "args": [
+        25513056,
+        16384,
+        16384,
+        25469996,
+        25469992,
+        25470008,
+        25470004,
+        0
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0,
+      "ranges": [
+        [
+          16384,
+          16384
+        ]
+      ]
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1352.3629999999748,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25469940,
+        25469944
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.Unlock",
+      "time": 1352.3629999999748,
+      "returnAddress": 8903825,
+      "args": [
+        25513056,
+        25829040,
+        16384,
+        0,
+        0
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0,
+      "ranges": [
+        [
+          16384,
+          16384
+        ]
+      ]
+    },
+    {
+      "method": "IDirectSoundBuffer.SetFrequency",
+      "time": 1352.3629999999748,
+      "returnAddress": 8906673,
+      "args": [
+        25513056,
+        22050
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.SetVolume",
+      "time": 1352.3639999999748,
+      "returnAddress": 8906794,
+      "args": [
+        25513056,
+        0
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.SetPan",
+      "time": 1352.3639999999748,
+      "returnAddress": 8907023,
+      "args": [
+        25513056,
+        0
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.Play",
+      "time": 1352.3639999999748,
+      "returnAddress": 8906596,
+      "args": [
+        25513056,
+        0,
+        0,
+        1
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1357.3699999999747,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1367.3799999999744,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1377.3899999999742,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1387.399999999974,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1397.4109999999737,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1407.4209999999734,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1417.4309999999732,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1427.440999999973,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1437.4509999999727,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1447.4619999999725,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1457.4719999999722,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1467.481999999972,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1477.4919999999718,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1487.5019999999715,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1497.5129999999713,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1507.522999999971,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1517.5329999999708,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1527.5429999999706,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1537.5529999999703,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1547.56399999997,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1557.5739999999698,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1567.5839999999696,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1577.5939999999694,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1587.6039999999691,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1597.6149999999689,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1607.6249999999686,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1617.6349999999684,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1627.6449999999681,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1637.654999999968,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1647.6659999999677,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1657.6759999999674,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1667.6859999999672,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1677.695999999967,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1687.7059999999667,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1697.7169999999664,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1707.7269999999662,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1717.736999999966,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1727.7469999999657,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1737.7569999999655,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1747.7679999999652,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1757.777999999965,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1767.7879999999648,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1777.7979999999645,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1787.8079999999643,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1797.818999999964,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1807.8289999999638,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1817.8389999999636,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1827.8489999999633,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1837.858999999963,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1847.8699999999628,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1857.8799999999626,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1867.8899999999624,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1877.8999999999621,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1887.9099999999619,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1897.9209999999616,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1907.9309999999614,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1917.9409999999612,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1927.950999999961,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1937.9609999999607,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1947.9719999999604,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1957.9819999999602,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1967.99199999996,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1978.0019999999597,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1988.0119999999595,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 1998.0229999999592,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 2008.032999999959,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 2018.0429999999587,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 2028.0529999999585,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 2038.0629999999583,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 2048.0739999999587,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 2058.0839999999607,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 2068.0939999999628,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 2078.103999999965,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 2088.113999999967,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 2098.124999999969,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.Lock",
+      "time": 2098.124999999969,
+      "returnAddress": 8903684,
+      "args": [
+        25513056,
+        0,
+        16384,
+        25470020,
+        25470016,
+        25470032,
+        25470028,
+        0
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0,
+      "ranges": [
+        [
+          0,
+          16384
+        ]
+      ]
+    },
+    {
+      "method": "IDirectSoundBuffer.Unlock",
+      "time": 2098.124999999969,
+      "returnAddress": 8903825,
+      "args": [
+        25513056,
+        25812656,
+        16384,
+        0,
+        0
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0,
+      "ranges": [
+        [
+          0,
+          16384
+        ]
+      ]
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 2108.134999999971,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 2118.144999999973,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 2128.154999999975,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 2138.164999999977,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 2148.1759999999795,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 2158.1859999999815,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 2168.1959999999835,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 2178.2059999999856,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 2188.2159999999876,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 2198.22699999999,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 2208.236999999992,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 2218.246999999994,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 2228.256999999996,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 2238.266999999998,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 2248.2780000000002,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 2258.2880000000023,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 2268.2980000000043,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 2278.3080000000064,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 2288.3180000000084,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 2298.3290000000106,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 2308.3390000000127,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 2318.3490000000147,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 2328.3590000000167,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.GetCurrentPosition",
+      "time": 2338.369000000019,
+      "returnAddress": 8902783,
+      "args": [
+        25513056,
+        25470024,
+        25470028
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.Stop",
+      "time": 2338.369000000019,
+      "returnAddress": 8902510,
+      "args": [
+        25513056
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.Lock",
+      "time": 2338.369000000019,
+      "returnAddress": 8902582,
+      "args": [
+        25513056,
+        0,
+        32768,
+        25470024,
+        25470020,
+        25470032,
+        25470028,
+        0
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0,
+      "ranges": [
+        [
+          0,
+          32768
+        ]
+      ]
+    },
+    {
+      "method": "IDirectSoundBuffer.Unlock",
+      "time": 2338.369000000019,
+      "returnAddress": 8902714,
+      "args": [
+        25513056,
+        25812656,
+        32768,
+        0,
+        0
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0,
+      "ranges": [
+        [
+          0,
+          32768
+        ]
+      ]
+    },
+    {
+      "method": "IDirectSoundBuffer.Release",
+      "time": 2338.37500000002,
+      "returnAddress": 8905653,
+      "args": [
+        25513056
+      ],
+      "primary": false,
+      "size": 32768,
+      "format": {
+        "tag": 1,
+        "channels": 1,
+        "rate": 22050,
+        "align": 1,
+        "bits": 8
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSoundBuffer.Release",
+      "time": 2338.37500000002,
+      "returnAddress": 8905681,
+      "args": [
+        25170080
+      ],
+      "primary": true,
+      "size": 0,
+      "format": {
+        "tag": 1,
+        "channels": 2,
+        "rate": 22050,
+        "align": 4,
+        "bits": 16
+      },
+      "result": 0
+    },
+    {
+      "method": "IDirectSound.Release",
+      "time": 2338.37500000002,
+      "returnAddress": 8905707,
+      "args": [
+        25170048
+      ],
+      "result": 0
+    }
+  ],
+  "violations": [],
+  "checks": [
+    "Two actual sample formats complete through native Miles",
+    "Actual native stream completes",
+    "No changed byte observed outside an active returned Lock range",
+    "Every observed successful Lock is matched by Unlock before release/shutdown"
+  ],
+  "cases": [
+    {
+      "kind": "sample",
+      "asset": "wave:applesort:6",
+      "sourceSha256": "8593b20481ad26e2ac0bb01a45c239a2585485813c55a75af3d5a015625300f7",
+      "width": 1,
+      "statuses": [
+        3,
+        1
+      ],
+      "callStart": 5,
+      "callEnd": 67
+    },
+    {
+      "kind": "sample",
+      "asset": "wave:grooming:11",
+      "sourceSha256": "97d7517072bfa342a572a3f37584a872b10b5a3b2688a9dcc6c92bace17a5f93",
+      "width": 2,
+      "statuses": [
+        3,
+        1
+      ],
+      "callStart": 67,
+      "callEnd": 143
+    },
+    {
+      "kind": "stream",
+      "asset": "wave:bellgame:21",
+      "sourceSha256": "add0dd09928f06f549167c27adeb33e8e83e21c64035b95dd43d19cf790393f4",
+      "statuses": [
+        4,
+        2
+      ],
+      "callStart": 144,
+      "callEnd": 261
+    }
+  ],
+  "status": "passed",
+  "driver": "ring",
+  "ringDevice": {
+    "driver": "same-browser-AudioWorklet-renderer",
+    "rate": 44100,
+    "quantumFrames": 128,
+    "quanta": 805,
+    "activeQuanta": 783,
+    "liveBuffers": 0,
+    "liveStorages": 0
+  },
+  "mirrorLifetimeChecks": 18,
+  "mirrorCommitChecks": 15,
+  "duplicatesExercised": false,
+  "primarySetVolumeCalls": [],
+  "checkedBytes": 38535168,
+  "changedBytes": 114757,
+  "remainingLocks": 0,
+  "time": 2339.3810000000212,
+  "callsByMethod": {
+    "IDirectSound.SetCooperativeLevel": 1,
+    "IDirectSound.CreateSoundBuffer": 4,
+    "IDirectSoundBuffer.SetFormat": 1,
+    "IDirectSoundBuffer.Play": 4,
+    "IDirectSound.GetCaps": 1,
+    "IDirectSoundBuffer.Lock": 15,
+    "IDirectSoundBuffer.Unlock": 15,
+    "IDirectSoundBuffer.SetCurrentPosition": 3,
+    "IDirectSoundBuffer.GetCurrentPosition": 199,
+    "IDirectSoundBuffer.SetFrequency": 3,
+    "IDirectSoundBuffer.SetVolume": 7,
+    "IDirectSoundBuffer.SetPan": 3,
+    "IDirectSoundBuffer.Stop": 3,
+    "IDirectSoundBuffer.Release": 4,
+    "IDirectSound.Release": 1
+  },
+  "sourceUnchanged": true
+}

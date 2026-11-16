@@ -1,0 +1,147 @@
+{
+  "status": "passed",
+  "applicationVersion": "1.0.0",
+  "artifacts": [
+    {
+      "file": "Barbie-Paardrijclub-1.0.0-linux-x64.tar.gz",
+      "bytes": 664051610,
+      "sha256": "e815af04655a7c9d327c4b8bec4d79e4711fe9e90006a7f295734ea3ed41c852"
+    },
+    {
+      "file": "Barbie-Paardrijclub-1.0.0-linux-x86_64.AppImage",
+      "bytes": 665556100,
+      "sha256": "be50bdd1dc700615f8963ebb6e4145c50566d8340b653a48a5f6d970f19c0652"
+    },
+    {
+      "file": "Barbie-Paardrijclub-1.0.0-mac-arm64.zip",
+      "bytes": 662244893,
+      "sha256": "d9a25a2bae9a8346448389dd69dece6f836003e514f4511e9b25990f35e7845c"
+    },
+    {
+      "file": "Barbie-Paardrijclub-1.0.0-mac-x64.zip",
+      "bytes": 668181868,
+      "sha256": "63923c2873f4a7ef8a4c176deb6b89c4130b6e00222186b34b8ec321832b926f"
+    },
+    {
+      "file": "Barbie-Paardrijclub-1.0.0-win-x64.exe",
+      "bytes": 632945878,
+      "sha256": "6ab3671aa56939117365f330d9b4fb92b088f46bda5df67efd4265441dd0c595"
+    },
+    {
+      "file": "Barbie-Paardrijclub-1.0.0-win-x64.zip",
+      "bytes": 698314324,
+      "sha256": "d7463f3a90caa73b8438a47d1358aaef4540f9dd8e6d985584704ebbf6450d7f"
+    }
+  ],
+  "runtimeFilesPerPackage": 413,
+  "asarSha256": "85be350f83a40fda96a93ba67c8944a493912a49166fb3bcfc178a01af70d2c4",
+  "checks": {
+    "archivePayloads": [
+      {
+        "file": "Barbie-Paardrijclub-1.0.0-linux-x64.tar.gz",
+        "platform": "linux",
+        "arch": "x64",
+        "filesChecked": 484,
+        "runtimeFiles": 413,
+        "symlinksChecked": 0,
+        "asarSha256": "85be350f83a40fda96a93ba67c8944a493912a49166fb3bcfc178a01af70d2c4",
+        "status": "passed",
+        "signedBinariesChecked": 0
+      },
+      {
+        "file": "Barbie-Paardrijclub-1.0.0-mac-arm64.zip",
+        "platform": "darwin",
+        "arch": "arm64",
+        "filesChecked": 681,
+        "runtimeFiles": 413,
+        "symlinksChecked": 14,
+        "asarSha256": "85be350f83a40fda96a93ba67c8944a493912a49166fb3bcfc178a01af70d2c4",
+        "originalIconVerified": true,
+        "status": "passed",
+        "signedBinariesChecked": 14,
+        "macMetadata": {
+          "CFBundleIdentifier": "com.nostalgiarealm.barbiepaardrijclub",
+          "CFBundleShortVersionString": "1.0.0",
+          "CFBundleVersion": "1.0.0",
+          "LSMinimumSystemVersion": "13.0",
+          "CFBundleIconFile": "icon.icns"
+        }
+      },
+      {
+        "file": "Barbie-Paardrijclub-1.0.0-mac-x64.zip",
+        "platform": "darwin",
+        "arch": "x64",
+        "filesChecked": 681,
+        "runtimeFiles": 413,
+        "symlinksChecked": 14,
+        "asarSha256": "85be350f83a40fda96a93ba67c8944a493912a49166fb3bcfc178a01af70d2c4",
+        "originalIconVerified": true,
+        "status": "passed",
+        "signedBinariesChecked": 14,
+        "macMetadata": {
+          "CFBundleIdentifier": "com.nostalgiarealm.barbiepaardrijclub",
+          "CFBundleShortVersionString": "1.0.0",
+          "CFBundleVersion": "1.0.0",
+          "LSMinimumSystemVersion": "13.0",
+          "CFBundleIconFile": "icon.icns"
+        }
+      },
+      {
+        "file": "Barbie-Paardrijclub-1.0.0-win-x64.zip",
+        "platform": "win32",
+        "arch": "x64",
+        "filesChecked": 485,
+        "runtimeFiles": 413,
+        "symlinksChecked": 0,
+        "asarSha256": "85be350f83a40fda96a93ba67c8944a493912a49166fb3bcfc178a01af70d2c4",
+        "status": "passed",
+        "signedBinariesChecked": 0
+      }
+    ],
+    "appImage": {
+      "extraction": "passed",
+      "runtimeAndAsar": "passed",
+      "strictLauncher": "passed",
+      "automaticSandboxDisable": false
+    },
+    "windowsInstaller": {
+      "nsisCrc": "passed",
+      "embeddedArchiveExtraction": "passed",
+      "runtimeAndAsar": "passed",
+      "versionAndOriginalIconResources": "passed"
+    }
+  },
+  "macSigning": {
+    "kind": "ad-hoc",
+    "signer": "rcodesign 0.29.0",
+    "developerId": false,
+    "notarized": false,
+    "verification": "Independent Mach-O CodeDirectory code-page/special-slot hashes, nested code links, JIT entitlements and sealed resource hashes verified on Linux.",
+    "verificationLimitation": "Static integrity only. Apple codesign/Gatekeeper validation and macOS execution have not been performed.",
+    "rcodesignVerifyLimitation": "The rcodesign 0.29.0 verify command incorrectly parses the intentionally empty ad-hoc CMS; independent signature checks are the acceptance gate.",
+    "architectures": [
+      {
+        "arch": "arm64",
+        "status": "passed",
+        "codePages": 55538,
+        "specialSlots": 42,
+        "nestedCodeLinks": 10,
+        "sealedResourceHashes": 651,
+        "signedBinaries": 14
+      },
+      {
+        "arch": "x64",
+        "status": "passed",
+        "codePages": 56968,
+        "specialSlots": 42,
+        "nestedCodeLinks": 10,
+        "sealedResourceHashes": 651,
+        "signedBinaries": 14
+      }
+    ]
+  },
+  "limits": [
+    "No actual macOS launch or Apple Gatekeeper validation.",
+    "Windows Wine reached the launch screen; full Windows gameplay and audio were not verified."
+  ]
+}

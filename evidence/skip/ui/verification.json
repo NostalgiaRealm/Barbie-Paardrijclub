@@ -1,0 +1,266 @@
+{
+  "status": "passed",
+  "scope": "Standalone skip UI; no game activity or media payload played.",
+  "chromiumSandbox": true,
+  "checks": [
+    {
+      "name": "keyboard hold progresses without early skip",
+      "passed": true,
+      "detail": 0.29540000000149014
+    },
+    {
+      "name": "early keyboard release clears progress",
+      "passed": true
+    },
+    {
+      "name": "two-second keyboard hold completes once",
+      "passed": true,
+      "detail": {
+        "token": "keyboard",
+        "at": 2745.6000000089407,
+        "heldFor": 2003.1000000089407
+      }
+    },
+    {
+      "name": "consumed E autorepeat cannot leak after scene ends",
+      "passed": true
+    },
+    {
+      "name": "owned E cannot type into a newly focused panel that stops propagation",
+      "passed": true
+    },
+    {
+      "name": "held E does not skip following scene",
+      "passed": true
+    },
+    {
+      "name": "release then a new E hold skips following scene",
+      "passed": true
+    },
+    {
+      "name": "pause resets and held input cannot carry through resume",
+      "passed": true
+    },
+    {
+      "name": "fresh post-pause hold completes",
+      "passed": true
+    },
+    {
+      "name": "normal text input keeps E",
+      "passed": true
+    },
+    {
+      "name": "contenteditable keeps E",
+      "passed": true
+    },
+    {
+      "name": "Ctrl+E is not consumed as skip",
+      "passed": true
+    },
+    {
+      "name": "real touch starts hold progress",
+      "passed": true,
+      "detail": 0.29925000000148977
+    },
+    {
+      "name": "touch cancellation resets progress",
+      "passed": true
+    },
+    {
+      "name": "real touch hold skips once",
+      "passed": true
+    },
+    {
+      "name": "held touch does not carry into following scene",
+      "passed": true
+    },
+    {
+      "name": "new touch after release can skip again",
+      "passed": true
+    },
+    {
+      "name": "pre-held controller X requires release when scene begins",
+      "passed": true
+    },
+    {
+      "name": "standard controller button2 is reserved and advances progress",
+      "passed": true
+    },
+    {
+      "name": "controller two-second hold skips once",
+      "passed": true
+    },
+    {
+      "name": "controller button2 remains reserved until release",
+      "passed": true
+    },
+    {
+      "name": "controller release clears reservation",
+      "passed": true
+    },
+    {
+      "name": "focused skip button supports a held Enter",
+      "passed": true
+    },
+    {
+      "name": "consumed Enter repeat and release cannot leak after button hides",
+      "passed": true
+    },
+    {
+      "name": "focused skip button supports a held Space",
+      "passed": true
+    },
+    {
+      "name": "consumed Space repeat and release cannot leak after button hides",
+      "passed": true
+    },
+    {
+      "name": "landscape touch control stays clear of the original toolbar and right browser controls",
+      "passed": true,
+      "detail": {
+        "x": 562.34375,
+        "y": 218,
+        "width": 179.65625,
+        "height": 56
+      }
+    },
+    {
+      "name": "portrait touch control stays clear of the original toolbar and right browser controls",
+      "passed": true,
+      "detail": {
+        "x": 136.34375,
+        "y": 600,
+        "width": 171.65625,
+        "height": 56
+      }
+    },
+    {
+      "name": "no page errors",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "sources": [
+    {
+      "file": "source/web/cutscene-skip.js",
+      "sha256": "aee60da64f2b1edb41268a8fb1bc6fcfa64973adbed4103e7338f67eeccd1622"
+    },
+    {
+      "file": "source/web/cutscene-skip.css",
+      "sha256": "54e1c75bdbac1071c64b927547879e2146097b5aa09b7247847294703100ab00"
+    },
+    {
+      "file": "tools/tests/cutscene-skip-browser.mjs",
+      "sha256": "90c1e8fd33448f459c044e82c858887f6ef15f0b24cdac5f54f03d0377dc139a"
+    }
+  ],
+  "finalState": {
+    "token": "layout",
+    "active": true,
+    "progress": 0,
+    "elapsedMs": 0,
+    "blocked": false,
+    "latched": false,
+    "held": [],
+    "owned": [],
+    "scene": {
+      "token": "layout",
+      "label": "Filmpje"
+    },
+    "controller": false,
+    "destroyed": false,
+    "skipped": [
+      {
+        "token": "keyboard",
+        "at": 2745.6000000089407,
+        "heldFor": 2003.1000000089407
+      },
+      {
+        "token": "following",
+        "at": 7128.79999999702,
+        "heldFor": 2016.2999999970198
+      },
+      {
+        "token": "pause",
+        "at": 12245.40000000596,
+        "heldFor": 2007.9000000059605
+      },
+      {
+        "token": "touch",
+        "at": 15128.40000000596,
+        "heldFor": 2724.4000000059605
+      },
+      {
+        "token": "touch-next",
+        "at": 19411.60000000894,
+        "heldFor": 7007.600000008941
+      },
+      {
+        "token": "pad",
+        "at": 23861.5,
+        "heldFor": 11457.5
+      },
+      {
+        "token": "accessible-Enter",
+        "at": 26178,
+        "heldFor": 13774
+      },
+      {
+        "token": "accessible-Space",
+        "at": 28344.90000000596,
+        "heldFor": 15940.90000000596
+      }
+    ],
+    "forwarded": [
+      {
+        "type": "keydown",
+        "code": "KeyE",
+        "repeat": false,
+        "target": "edit",
+        "ctrl": false,
+        "meta": false
+      },
+      {
+        "type": "keyup",
+        "code": "KeyE",
+        "repeat": false,
+        "target": "edit",
+        "ctrl": false,
+        "meta": false
+      },
+      {
+        "type": "keydown",
+        "code": "ControlLeft",
+        "repeat": false,
+        "target": "original",
+        "ctrl": true,
+        "meta": false
+      },
+      {
+        "type": "keydown",
+        "code": "KeyE",
+        "repeat": false,
+        "target": "original",
+        "ctrl": true,
+        "meta": false
+      },
+      {
+        "type": "keyup",
+        "code": "KeyE",
+        "repeat": false,
+        "target": "original",
+        "ctrl": true,
+        "meta": false
+      },
+      {
+        "type": "keyup",
+        "code": "ControlLeft",
+        "repeat": false,
+        "target": "original",
+        "ctrl": false,
+        "meta": false
+      }
+    ],
+    "padSuppressed": false
+  }
+}

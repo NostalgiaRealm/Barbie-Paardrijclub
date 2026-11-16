@@ -1,0 +1,119 @@
+{
+  "status": "complete",
+  "completedUtc": "2026-11-14T00:06:36.245814+00:00",
+  "request": "Skip cutscenes and in-game videos using the RedCat Spookkasteel hold method",
+  "version": "1.0.1",
+  "controls": {
+    "holdMilliseconds": 2000,
+    "keyboard": "E",
+    "standardGamepadButton": 2,
+    "gamepadLabels": [
+      "X",
+      "Square"
+    ],
+    "touch": "Overslaan",
+    "earlyRelease": "cancels",
+    "nextScene": "requires release and a new hold"
+  },
+  "web": {
+    "url": "https://games.nostalgiarealm.com/barbiepaardrijclub/",
+    "releaseId": "20261113T235712Z",
+    "files": 416,
+    "status": "published and browser verified"
+  },
+  "desktop": {
+    "directory": "native-builds/1.0.1",
+    "artifacts": [
+      {
+        "file": "Barbie-Paardrijclub-1.0.1-linux-x64.tar.gz",
+        "bytes": 667268186,
+        "sha256": "fc1dd3f6f5428e729ebb15d48738fad9bfbf0ebb97af8a2f28ccac3e77b609a7"
+      },
+      {
+        "file": "Barbie-Paardrijclub-1.0.1-linux-x86_64.AppImage",
+        "bytes": 665564269,
+        "sha256": "9a6419d1bfb229c31377189218a715e6b745073e0ba690ca65adb76e458dd0ff"
+      },
+      {
+        "file": "Barbie-Paardrijclub-1.0.1-mac-arm64.zip",
+        "bytes": 664278533,
+        "sha256": "89f04f614307232ced1b0cc78222d3115431e99e5cffcf2ef1170efea212a03f"
+      },
+      {
+        "file": "Barbie-Paardrijclub-1.0.1-mac-x64.zip",
+        "bytes": 670214853,
+        "sha256": "b1d14306de8941674604279cbba042414add83c8a097c719db00e88272a8e052"
+      },
+      {
+        "file": "Barbie-Paardrijclub-1.0.1-win-x64.exe",
+        "bytes": 633602386,
+        "sha256": "eac48333e08ec940bfde8593e71a7c484d320216851b530ec0c7f3835aa87670"
+      },
+      {
+        "file": "Barbie-Paardrijclub-1.0.1-win-x64.zip",
+        "bytes": 700601384,
+        "sha256": "20aa9963b25007ce13243d2fc66a069adb4b1c94b8d28cae88482d56e70e02f6"
+      }
+    ],
+    "linux": "actual sandboxed startup/Intro skip smoke passed",
+    "windowsAndMacOS": "static package verification passed; no actual OS execution",
+    "signing": "Windows unsigned; macOS ad-hoc signed, not notarized"
+  },
+  "preserved": [
+    "original icon",
+    "original media",
+    "Wasm and original timing",
+    "audio renderer",
+    "save format and personal profiles",
+    "six1.0.0 release artifacts",
+    "reference projects"
+  ],
+  "validationLimits": [
+    "Same representative Race only, local/public normal completion, return and quit.",
+    "No fresh full-game audio decode/mapping or calibrated8x campaign; unchanged engine/media proof retained.",
+    "No30/60unique gameplayFPS claim.",
+    "Native1.0.1Linux smoke did not repeat Race/manual/save transfer or normal in-game quit."
+  ],
+  "evidence": [
+    {
+      "path": "evidence/skip/native.json",
+      "sha256": "0a02371f3baa5be0c640dccbc879ff1004209206ca2e6d02cc0850f989cbffb8"
+    },
+    {
+      "path": "evidence/skip/ui/verification.json",
+      "sha256": "14a86af98696f214522fde25ecba6665280751e0932b1d8f3844793af217fb29"
+    },
+    {
+      "path": "evidence/skip/browser/verification.json",
+      "sha256": "5912414f666c58e2dbba8260ecf158d1e2a841f90756865fd29d5ec060dacd3b"
+    },
+    {
+      "path": "evidence/skip/runtime-delta.json",
+      "sha256": "e2e731be215a50ebe820c699c68c83c6b3911ec7f72866718b97bd17045fdc73"
+    },
+    {
+      "path": "evidence/hosting/skip-update/completion.json",
+      "sha256": "f499b34c58806dbcbf316ff1b2726465e6cc6de49fba1206601af848e7d8b2c1"
+    },
+    {
+      "path": "evidence/native/1.0.1/packaging/final-verification-summary.json",
+      "sha256": "fbad65ebb2c37989608dd4ef002ff79d3a7c7f2debf530ba8b71472e1a588737"
+    },
+    {
+      "path": "evidence/native/1.0.1/linux/summary.json",
+      "sha256": "73a9636176cda53d3d0524fc9115e7cf0d3b0bbcf3ef13254c71bdc8d1fc3ed8"
+    },
+    {
+      "path": "native-builds/1.0.1/SHA256SUMS.txt",
+      "sha256": "c3c0b96215778ec1ce1802d9d565167ec36970ce0e58fb288b6327e0daecbeca"
+    },
+    {
+      "path": "evidence/native/1.0.1/linux/cleanup.json",
+      "sha256": "809f730fe3d3d582093c2a5bcb82557f2b879ac47af2ff3dbbd335af5782f2a0"
+    },
+    {
+      "path": "evidence/skip/browser/cleanup.json",
+      "sha256": "a4310f16b49495399d3b844f7fc6f87237ec06966a8f3bc07efa5b5667304885"
+    }
+  ]
+}

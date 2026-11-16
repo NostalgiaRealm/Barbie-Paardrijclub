@@ -1,0 +1,20 @@
+--- upstream/src/helpdeco.c
++++ patched/src/helpdeco.c
+@@ -3310,7 +3310,7 @@
+ 						{
+ 							nonscroll = TopicHdr->NextTopic;
+ 						}
+-						if (resolvebrowse)
++						if (resolvebrowse && (TopicHdr->BrowseFor != UINT32_MAX || TopicHdr->BrowseBck != UINT32_MAX))
+ 						{
+ 							if ((TopicHdr->BrowseFor > TopicOffset && TopicHdr->BrowseBck > TopicOffset)
+ 								|| (TopicHdr->BrowseFor == -1L && TopicHdr->BrowseBck > TopicOffset)
+@@ -4942,7 +4942,7 @@
+ 					alternatives++;
+ 				}
+ 				TopicHdr = (TOPICHEADER*)LinkData1;
+-				if (resolvebrowse)
++				if (resolvebrowse && (TopicHdr->BrowseFor != UINT32_MAX || TopicHdr->BrowseBck != UINT32_MAX))
+ 				{
+ 					if ((TopicHdr->BrowseFor > TopicOffset && TopicHdr->BrowseBck > TopicOffset)
+ 						|| (TopicHdr->BrowseFor == -1L && TopicHdr->BrowseBck > TopicOffset)

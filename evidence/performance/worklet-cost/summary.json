@@ -1,0 +1,78 @@
+{
+  "sourceReport": "report.json",
+  "caseSummary": [
+    {
+      "voices": 4,
+      "commitEveryQuantum": false,
+      "normalFinalMedianMs": 0.006967499999950329,
+      "measuredSlowedMs": 0.03313625000044704,
+      "measuredKernelRatio": 4.755830642365735,
+      "eightTimesLargerOfBeforeOrFinalReferenceMs": 0.055739999999602635,
+      "conservativeMeanCostMs": 0.055739999999602635,
+      "quantumBudgetMs": 2.6666666666666665,
+      "conservativeMeanBudgetFraction": 0.020902499999850988
+    },
+    {
+      "voices": 4,
+      "commitEveryQuantum": true,
+      "normalFinalMedianMs": 0.012421250000596046,
+      "measuredSlowedMs": 0.09249333333348235,
+      "measuredKernelRatio": 7.446378853098035,
+      "eightTimesLargerOfBeforeOrFinalReferenceMs": 0.11677999999125799,
+      "conservativeMeanCostMs": 0.11677999999125799,
+      "quantumBudgetMs": 2.6666666666666665,
+      "conservativeMeanBudgetFraction": 0.043792499996721745
+    },
+    {
+      "voices": 16,
+      "commitEveryQuantum": false,
+      "normalFinalMedianMs": 0.026601250000298022,
+      "measuredSlowedMs": 0.12763666666671633,
+      "measuredKernelRatio": 4.798145450506513,
+      "eightTimesLargerOfBeforeOrFinalReferenceMs": 0.21281000000238418,
+      "conservativeMeanCostMs": 0.21281000000238418,
+      "quantumBudgetMs": 2.6666666666666665,
+      "conservativeMeanBudgetFraction": 0.07980375000089407
+    },
+    {
+      "voices": 16,
+      "commitEveryQuantum": true,
+      "normalFinalMedianMs": 0.05098958333333333,
+      "measuredSlowedMs": 0.37654499999930463,
+      "measuredKernelRatio": 7.38474361592099,
+      "eightTimesLargerOfBeforeOrFinalReferenceMs": 0.4647700000007947,
+      "conservativeMeanCostMs": 0.4647700000007947,
+      "quantumBudgetMs": 2.6666666666666665,
+      "conservativeMeanBudgetFraction": 0.17428875000029803
+    },
+    {
+      "voices": 32,
+      "commitEveryQuantum": false,
+      "normalFinalMedianMs": 0.0376033333328863,
+      "measuredSlowedMs": 0.2530250000009934,
+      "measuredKernelRatio": 6.728791773885332,
+      "eightTimesLargerOfBeforeOrFinalReferenceMs": 0.43857666666309036,
+      "conservativeMeanCostMs": 0.43857666666309036,
+      "quantumBudgetMs": 2.6666666666666665,
+      "conservativeMeanBudgetFraction": 0.1644662499986589
+    },
+    {
+      "voices": 32,
+      "commitEveryQuantum": true,
+      "normalFinalMedianMs": 0.10904500000054637,
+      "measuredSlowedMs": 0.749827083333085,
+      "measuredKernelRatio": 6.876308710434481,
+      "eightTimesLargerOfBeforeOrFinalReferenceMs": 0.872360000004371,
+      "conservativeMeanCostMs": 0.872360000004371,
+      "quantumBudgetMs": 2.6666666666666665,
+      "conservativeMeanBudgetFraction": 0.32713500000163914
+    }
+  ],
+  "scope": [
+    "The final report overlaps a separate native/browser Intro fixture; this is disclosed, not a claim of idle-system peak hardware performance.",
+    "Synthetic calls execute the exact maintained kernel. Full-commit cases additionally charge the writer-side complete32768byte commit of every voice on every128frame quantum, heavier than the native normal refill cadence.",
+    "Busycompute calibration is7.988x, but kernel wall-time ratios range differently due to workload/runtime behavior. No claim of exact8x per kernel operation: use the larger of observed slowed cost and8times the larger ordinary reference.",
+    "The actual AudioWorklet thread was never suspended/throttled. OS-thread CPU per128frame quantum is a mean; eightfold scaling is an estimate, not a measured worst-case real-time deadline guarantee.",
+    "These are headroom checks, not a replacement for final real output audio and same-race performance."
+  ]
+}

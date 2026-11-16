@@ -1,0 +1,26 @@
+/* Logical-pixel controls are independent of game render resolution and scale. */
+.ride-controls { position: absolute; inset: 0; pointer-events: none; }
+.ride-controls *, .ride-settings * { box-sizing: border-box; }
+.ride-pads[hidden], .ride-text-panel[hidden], .ride-help[hidden] { display: none; }
+.ride-directions, .ride-actions { position: absolute; z-index: 4; bottom: max(12px, env(safe-area-inset-bottom)); gap: 6px; display: grid; }
+.ride-directions { left: max(10px, env(safe-area-inset-left)); grid-template-columns: repeat(3, 46px); grid-template-rows: repeat(2, 46px); }
+.ride-actions { right: max(10px, env(safe-area-inset-right)); grid-template-columns: 100px; grid-template-rows: repeat(2, 46px); }
+.ride-button { pointer-events: auto; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; border: 1px solid #fff9; border-radius: 12px; color: #fff; background: #20212fd9; box-shadow: 0 2px 5px #0008; font: 600 16px/1.15 system-ui, sans-serif; padding: 4px; }
+.ride-button:focus-visible, .ride-text-panel button:focus-visible, .ride-text-open:focus-visible { outline: 3px solid #ffdb85; outline-offset: 2px; }
+.ride-button[data-pressed="true"], .ride-button:active { background: #b14580; border-color: #fff; }
+.ride-left { grid-area: 2 / 1; font-size: 26px; }
+.ride-faster { grid-area: 1 / 2; font-size: 26px; }
+.ride-right { grid-area: 2 / 3; font-size: 26px; }
+.ride-slower { grid-area: 2 / 2; font-size: 26px; }
+.ride-settings .ride-help { font-size: 12px; line-height: 1.5; color: var(--dim, #b9c3cf); margin: 6px 0 12px; }
+.ride-settings select { min-height: 44px; }
+.ride-text-open, .ride-text-panel button { min-height: 44px; color: #fff; background: #343344; border: 1px solid #ffffff60; border-radius: 8px; padding: 8px 12px; font: 14px system-ui, sans-serif; }
+.ride-text-panel { pointer-events: auto; position: fixed; z-index: 12; top: max(10px, env(safe-area-inset-top)); left: 50%; transform: translateX(-50%); width: min(460px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); overflow: auto; border: 1px solid #ffffff70; border-radius: 12px; padding: 14px; color: #fff; background: #20212ff7; box-shadow: 0 5px 30px #000a; }
+.ride-text-panel h2 { font-size: 18px; margin: 0 0 6px; }
+.ride-text-panel p { font-size: 13px; margin: 6px 0 10px; }
+.ride-text-panel input { box-sizing: border-box; width: 100%; min-height: 44px; border: 1px solid #abb4bf; border-radius: 6px; padding: 8px; background: #fff; color: #111; font: 16px system-ui, sans-serif; user-select: text; -webkit-user-select: text; }
+.ride-text-row { display: flex; flex-wrap: wrap; gap: 6px; }
+.ride-text-panel button:disabled { opacity: .5; }
+.ride-text-status { min-height: 1.3em; }
+@media (orientation: portrait) { .ride-directions, .ride-actions { bottom: max(58px, env(safe-area-inset-bottom)); } }
+@media (max-height: 300px) { .ride-directions, .ride-actions { bottom: max(4px, env(safe-area-inset-bottom)); } }

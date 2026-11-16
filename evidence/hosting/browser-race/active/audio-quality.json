@@ -1,0 +1,132 @@
+{
+  "recording": "evidence/performance/../hosting/browser-race/active/audio.webm",
+  "recordingSha256": "ae4e9a9bd96fbc533ff0f23777146c06e227489b0e702bbf4c4176a5af9ede8c",
+  "decode": {
+    "command": [
+      "ffmpeg",
+      "-v",
+      "error",
+      "-i",
+      "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/evidence/performance/../hosting/browser-race/active/audio.webm",
+      "-f",
+      "f32le",
+      "-ac",
+      "2",
+      "-ar",
+      "48000",
+      "pipe:1"
+    ],
+    "ffmpegStderr": "",
+    "rate": 48000,
+    "channels": 2,
+    "frames": 1152000,
+    "seconds": 24.0,
+    "decodedFloatSha256": "d104ccb065748873600bb08083cc4699fee0e2b66633dbe7cacc2e2e4d91bea4",
+    "rms": 0.09838084543183363,
+    "peak": 0.8031441569328308
+  },
+  "silenceAnalysis": [
+    {
+      "jointChannelPeakThreshold": 0,
+      "maximumRunMs": 0.0,
+      "runsAtLeast2ms": [],
+      "interiorRunsAtLeast2ms": 0
+    },
+    {
+      "jointChannelPeakThreshold": 1e-07,
+      "maximumRunMs": 0.020833333333333332,
+      "runsAtLeast2ms": [],
+      "interiorRunsAtLeast2ms": 0
+    },
+    {
+      "jointChannelPeakThreshold": 1e-05,
+      "maximumRunMs": 0.125,
+      "runsAtLeast2ms": [],
+      "interiorRunsAtLeast2ms": 0
+    },
+    {
+      "jointChannelPeakThreshold": 0.001,
+      "maximumRunMs": 0.75,
+      "runsAtLeast2ms": [],
+      "interiorRunsAtLeast2ms": 0
+    }
+  ],
+  "hardware": {
+    "sampleCount": 25,
+    "persistentVoices": [
+      {
+        "handle": 49168,
+        "format": {
+          "tag": 1,
+          "channels": 2,
+          "rate": 22050,
+          "align": 2,
+          "bits": 8
+        },
+        "statuses": [
+          3
+        ],
+        "totalRenderedFrames": 1152000,
+        "maximumAbsoluteAudioClockFrameError": 2.6921043172478676e-10
+      },
+      {
+        "handle": 49169,
+        "format": {
+          "tag": 1,
+          "channels": 2,
+          "rate": 22050,
+          "align": 2,
+          "bits": 8
+        },
+        "statuses": [
+          3
+        ],
+        "totalRenderedFrames": 1152000,
+        "maximumAbsoluteAudioClockFrameError": 2.6921043172478676e-10
+      },
+      {
+        "handle": 49173,
+        "format": {
+          "tag": 1,
+          "channels": 1,
+          "rate": 22050,
+          "align": 1,
+          "bits": 8
+        },
+        "statuses": [
+          3
+        ],
+        "totalRenderedFrames": 1152000,
+        "maximumAbsoluteAudioClockFrameError": 2.6921043172478676e-10
+      }
+    ],
+    "uniqueHandles": [
+      49168,
+      49169,
+      49172,
+      49173,
+      49174,
+      49175,
+      49177,
+      49178,
+      49180,
+      49181,
+      49183,
+      49184,
+      49185,
+      49186,
+      49187
+    ],
+    "maximumSnapshotRetries": 0,
+    "hardwareErrors": [],
+    "eventErrors": []
+  },
+  "limitations": [
+    "This is the actual mixed browser graph recorded through Opus, not a bit-exact lossless device capture.",
+    "A missing or repeated individual voice can be masked by other voices. No global silence is not proof of every voice sample.",
+    "Near-silence is classified by both channels simultaneously; a recording-edge fade is separate from an interior dropout.",
+    "No silence is automatically called a defect: native intentional rests and transitions require source/scene context.",
+    "One-second shared-counter observations establish hardware progress, not sample-by-sample producer freshness.",
+    "AudioWorklet was not throttled; calibrated slowdown applies to the page and native game worker. Independent kernel headroom is reported separately."
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "state": {
+    "running": true,
+    "paused": false,
+    "frame": 7244,
+    "audio": {
+      "submits": 0,
+      "seconds": 0,
+      "resets": 0,
+      "context": "running",
+      "time": 108.384,
+      "devices": [
+        {
+          "handle": 49152,
+          "sources": 0,
+          "queuedSeconds": 0
+        },
+        {
+          "handle": 49153,
+          "sources": 0,
+          "queuedSeconds": 0
+        }
+      ],
+      "directSound": [
+        {
+          "handle": 49154,
+          "format": {
+            "tag": 1,
+            "channels": 2,
+            "rate": 22050,
+            "align": 2,
+            "bits": 8
+          },
+          "status": 0,
+          "cursor": 11459,
+          "renderedFrames": 310272,
+          "snapshotRetries": 0,
+          "ends": 0,
+          "error": 0
+        }
+      ]
+    }
+  },
+  "log": [
+    "ScriptStarted - music\n",
+    "Node \"HCLogoNode\" created in 5 milliseconds.\n",
+    "\n",
+    "Godiva::CreateNewNode( BarbieSoftLogoNode )",
+    "\n",
+    "Unable to read \"Debug Display\" registry key: 2\n",
+    "Node \"BarbieSoftLogoNode\" created in 1 milliseconds.\n",
+    "\n",
+    "Godiva::CreateNewNode( Preferences )",
+    "\n",
+    "Unable to read \"Debug Display\" registry key: 2\n",
+    "Node \"preferences\" created in 38 milliseconds.\n"
+  ]
+}

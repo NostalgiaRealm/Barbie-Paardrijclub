@@ -1,0 +1,24 @@
+{
+  "authorization": "User-requested compatible reference reuse; references unchanged; original notices retained.",
+  "phase": "Copied after parent-confirmed full-decompilation prerequisite closure.",
+  "files": [
+    {
+      "source": "/home/rick/Documents/Rebuilds/Maisy's Playhouse (1999)/source/host/gdi32.js",
+      "sha256": "e40afd688ca04458563df0511d13dacef86369dfa2445c5c65f41393e8c9b920",
+      "commit": "b1a51c5d02b69ff44539a81d7d7aa54d8ce990f8",
+      "usage": "GDI implementation copied, then adapted for Barbie imports and DirectDraw DC interoperability"
+    },
+    {
+      "source": "/home/rick/Documents/Rebuilds/A2 Racer 4/source/host/directx.js",
+      "sha256": "4f1d69875b56b33488c07a93a78871a7c825e8b84ba6d354618848fe8bdeaf90",
+      "commit": "9bec9e95fbaa2a30d063523199dca183708bf868",
+      "usage": "Read-only reference for DirectDraw COM slot/layout; no wholesale copy"
+    },
+    {
+      "source": "/home/rick/Documents/Rebuilds/A2 Racer 4/source/host/machine.js",
+      "sha256": "e3a7b5ed3ea9487aaee4a0d0b2d2c036a31e283f8037ae6e56fd74c7457901ef",
+      "commit": "9bec9e95fbaa2a30d063523199dca183708bf868",
+      "usage": "COM helper model adapted locally inside directdraw.js, preserving shared Machine ownership"
+    }
+  ]
+}

@@ -1,0 +1,374 @@
+{
+  "continuation_register_audit": [
+    {
+      "entry": 4202318,
+      "instructions": 8,
+      "explicit_incoming_registers_other_than_ebp_esp": [],
+      "table_index": 4126
+    },
+    {
+      "entry": 4273256,
+      "instructions": 8,
+      "explicit_incoming_registers_other_than_ebp_esp": [],
+      "table_index": 4607
+    },
+    {
+      "entry": 4359208,
+      "instructions": 9,
+      "explicit_incoming_registers_other_than_ebp_esp": [],
+      "table_index": 5020
+    },
+    {
+      "entry": 4364665,
+      "instructions": 8,
+      "explicit_incoming_registers_other_than_ebp_esp": [],
+      "table_index": 5026
+    },
+    {
+      "entry": 4484050,
+      "instructions": 9,
+      "explicit_incoming_registers_other_than_ebp_esp": [],
+      "table_index": 5390
+    },
+    {
+      "entry": 4491238,
+      "instructions": 8,
+      "explicit_incoming_registers_other_than_ebp_esp": [],
+      "table_index": 5414
+    },
+    {
+      "entry": 4501546,
+      "instructions": 8,
+      "explicit_incoming_registers_other_than_ebp_esp": [],
+      "table_index": 5459
+    },
+    {
+      "entry": 4509646,
+      "instructions": 14,
+      "explicit_incoming_registers_other_than_ebp_esp": [],
+      "table_index": 5491
+    },
+    {
+      "entry": 4511161,
+      "instructions": 15,
+      "explicit_incoming_registers_other_than_ebp_esp": [],
+      "table_index": 5497
+    },
+    {
+      "entry": 4711245,
+      "instructions": 14,
+      "explicit_incoming_registers_other_than_ebp_esp": [],
+      "table_index": 6751
+    }
+  ],
+  "native_sha256": "8ee045a381892bb0d9777b55aacd5e5894ef8110fad609204d6450d70e604782",
+  "wasm_sha256": "f54b7bc2fc87faf8df4a81574ed228bb7803a5f475b33f9837bb7c99f41241c8",
+  "unwind_entries": 1234,
+  "catch_entries": 10,
+  "copy_destructor_entries": [
+    4273776,
+    4496448
+  ],
+  "missing_generated_entries": [],
+  "catches": [
+    {
+      "funcinfo": 8360064,
+      "try_low": 0,
+      "try_high": 4,
+      "catch_high": 5,
+      "adjectives": 0,
+      "type": 8389264,
+      "frame_offset": -60,
+      "handler": 4364682
+    },
+    {
+      "funcinfo": 8356176,
+      "try_low": 0,
+      "try_high": 1,
+      "catch_high": 4,
+      "adjectives": 0,
+      "type": 8389264,
+      "frame_offset": -44,
+      "handler": 4273273
+    },
+    {
+      "funcinfo": 8362424,
+      "try_low": 0,
+      "try_high": 1,
+      "catch_high": 3,
+      "adjectives": 0,
+      "type": 8389264,
+      "frame_offset": -56,
+      "handler": 4483972
+    },
+    {
+      "funcinfo": 8362688,
+      "try_low": 0,
+      "try_high": 0,
+      "catch_high": 3,
+      "adjectives": 0,
+      "type": 8389264,
+      "frame_offset": -48,
+      "handler": 4490891
+    },
+    {
+      "funcinfo": 8352752,
+      "try_low": 0,
+      "try_high": 4,
+      "catch_high": 5,
+      "adjectives": 0,
+      "type": 8389264,
+      "frame_offset": -60,
+      "handler": 4202335
+    },
+    {
+      "funcinfo": 8373280,
+      "try_low": 1,
+      "try_high": 1,
+      "catch_high": 3,
+      "adjectives": 0,
+      "type": 8389264,
+      "frame_offset": -72,
+      "handler": 4711112
+    },
+    {
+      "funcinfo": 8363096,
+      "try_low": 0,
+      "try_high": 5,
+      "catch_high": 8,
+      "adjectives": 0,
+      "type": 8389264,
+      "frame_offset": -76,
+      "handler": 4501073
+    },
+    {
+      "funcinfo": 8363456,
+      "try_low": 2,
+      "try_high": 6,
+      "catch_high": 8,
+      "adjectives": 0,
+      "type": 8389264,
+      "frame_offset": -92,
+      "handler": 4509474
+    },
+    {
+      "funcinfo": 8363640,
+      "try_low": 1,
+      "try_high": 3,
+      "catch_high": 4,
+      "adjectives": 0,
+      "type": 8389264,
+      "frame_offset": -68,
+      "handler": 4511484
+    },
+    {
+      "funcinfo": 8359688,
+      "try_low": 0,
+      "try_high": 4,
+      "catch_high": 5,
+      "adjectives": 0,
+      "type": 8389264,
+      "frame_offset": -60,
+      "handler": 4359190
+    }
+  ],
+  "throw_info": {
+    "address": 8362216,
+    "attributes": 0,
+    "destructor": 4273776,
+    "forward": 0,
+    "catchable_types": [
+      {
+        "address": 8362176,
+        "properties": 0,
+        "type": 8389264,
+        "mdisp": 0,
+        "pdisp": -1,
+        "vdisp": 0,
+        "size": 20,
+        "copy": 4496448
+      }
+    ]
+  },
+  "exact_instruction_checks": {
+    "0x7df563": "e892010000",
+    "0x7df57a": "e8bce4ffff",
+    "0x7df58b": "e805ffffff",
+    "0x7df59c": "894708",
+    "0x7df5ac": "e813000000",
+    "0x7df649": "e83c000000",
+    "0x7dda1e": "8b63fc",
+    "0x7dda21": "8b6dfc",
+    "0x7dda24": "ffe0"
+  },
+  "sources": [
+    {
+      "address": 8254793,
+      "ranges": [
+        {
+          "start": 8254793,
+          "end_inclusive": 8254915,
+          "sha256": "e3d1f2af1e9bf9037e31631bd5c200d28ac1ff8705b17b3ab0caa667c4e2b1fc"
+        }
+      ],
+      "assembly": "evidence/recompiler/exception-abi/007df549.asm"
+    },
+    {
+      "address": 8255226,
+      "ranges": [
+        {
+          "start": 8255226,
+          "end_inclusive": 8255665,
+          "sha256": "dbf34b7cbe4e5e21561fa3cbde18f7f36ec57aad3a6dc20dc5c925d4db54aea8"
+        }
+      ],
+      "assembly": "evidence/recompiler/exception-abi/007df6fa.asm"
+    },
+    {
+      "address": 8254613,
+      "ranges": [
+        {
+          "start": 8254613,
+          "end_inclusive": 8254715,
+          "sha256": "18e73e72046d98f1bf0ede00d786ea35131aa6500dcb7a4e0a2be74ac88ee1e1"
+        }
+      ],
+      "assembly": "evidence/recompiler/exception-abi/007df495.asm"
+    },
+    {
+      "address": 8254916,
+      "ranges": [
+        {
+          "start": 8254916,
+          "end_inclusive": 8255071,
+          "sha256": "9c02dd65270cbe11a991455a47f9084171a7c2be07d52599321e384902213ca2"
+        }
+      ],
+      "assembly": "evidence/recompiler/exception-abi/007df5c4.asm"
+    },
+    {
+      "address": 8255114,
+      "ranges": [
+        {
+          "start": 8255114,
+          "end_inclusive": 8255183,
+          "sha256": "e8c6a7a25ae24f4f42391da5d33216a3531d54d723af66577d6cdfa62571004f"
+        }
+      ],
+      "assembly": "evidence/recompiler/exception-abi/007df68a.asm"
+    },
+    {
+      "address": 8255678,
+      "ranges": [
+        {
+          "start": 8255678,
+          "end_inclusive": 8255763,
+          "sha256": "fc9397a0e05f5b6c6ce92b8b6dd49eed0ce0a692724c4e2a17a57e468a71ede7"
+        }
+      ],
+      "assembly": "evidence/recompiler/exception-abi/007df8be.asm"
+    },
+    {
+      "address": 8247801,
+      "ranges": [
+        {
+          "start": 8247801,
+          "end_inclusive": 8247845,
+          "sha256": "b49041c40c906d03627285a28e73db85a5aa2afb30c781c280caed2ef99391b4"
+        }
+      ],
+      "assembly": "evidence/recompiler/exception-abi/007dd9f9.asm"
+    },
+    {
+      "address": 8255824,
+      "ranges": [
+        {
+          "start": 8255824,
+          "end_inclusive": 8255899,
+          "sha256": "09928484dac8362940e4a2e8e5350c05f0589ae74d102b3e8cc609f68ee7ed3d"
+        }
+      ],
+      "assembly": "evidence/recompiler/exception-abi/007df950.asm"
+    },
+    {
+      "address": 8247853,
+      "ranges": [
+        {
+          "start": 8247853,
+          "end_inclusive": 8247859,
+          "sha256": "ccbf196d9aacc84670c54b300822f455a21100f68e6b748f305d03175df37b65"
+        }
+      ],
+      "assembly": "evidence/recompiler/exception-abi/007dda2d.asm"
+    },
+    {
+      "address": 8248000,
+      "ranges": [
+        {
+          "start": 8248000,
+          "end_inclusive": 8248083,
+          "sha256": "f2f23cf48098b1fe61e222a75e3aafb52b02a81cf591ff4798d8a96a17a87751"
+        }
+      ],
+      "assembly": "evidence/recompiler/exception-abi/007ddac0.asm"
+    },
+    {
+      "address": 4496448,
+      "ranges": [
+        {
+          "start": 4496448,
+          "end_inclusive": 4496574,
+          "sha256": "51474735c49c355ad857ac5d84da3cac1b2e1e9e427dcc0c24625bb514a4a716"
+        }
+      ],
+      "assembly": "evidence/recompiler/exception-abi/00449c40.asm"
+    },
+    {
+      "address": 4273776,
+      "ranges": [
+        {
+          "start": 4273776,
+          "end_inclusive": 4273786,
+          "sha256": "5083e017d055ce155d7431705cd563ffb9fe74230669e21dec3772d091152ed8"
+        }
+      ],
+      "assembly": "evidence/recompiler/exception-abi/00413670.asm"
+    },
+    {
+      "address": 4511484,
+      "ranges": [
+        {
+          "start": 4511484,
+          "end_inclusive": 4511508,
+          "sha256": "d20a8ce65654e6261253aaa64186297257bd58a3e24d55e0873aeb6588c5a907"
+        }
+      ],
+      "assembly": "evidence/recompiler/exception-abi/0044d6fc.asm"
+    },
+    {
+      "address": 4509474,
+      "ranges": [
+        {
+          "start": 4509474,
+          "end_inclusive": 4509645,
+          "sha256": "f405cc0f83eec0ac8fbc9d1ec62870a9151d80670d3af7119b67448ddf33864d"
+        }
+      ],
+      "assembly": "evidence/recompiler/exception-abi/0044cf22.asm"
+    }
+  ],
+  "order": [
+    "Construct catch copy before unwinding any frame:7df549 calls7df6fa at7df563",
+    "Global unwind via7dda3b at7df57a",
+    "Target-frame local unwind via7df495 at7df58b",
+    "Set target state=tryHigh+1 at7df59c",
+    "Invoke catch via7df5c4 at7df5ac",
+    "Native catch/unwind code owns catch-copy destruction",
+    "After successful catch,7df5c4 calls7df68a then7df8be for original thrown-object destruction; rethrow paths are guarded",
+    "Restore ESP=[node-4], EBP=node+12 and jump to native continuation via7dd9f9"
+  ],
+  "limitations": [
+    "This records native order and entry availability; host implementation remains separately tested.",
+    "A catch throwing a new exception or rethrowing requires original-object lifetime guards; do not destroy twice."
+  ]
+}

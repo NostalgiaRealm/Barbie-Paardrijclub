@@ -1,0 +1,326 @@
+{
+  "result": "pass",
+  "scope": "Real browser output of maintained main.js with synthetic known PCM; no original game or activity launched. Focus/pause tested separately by the root on the selected race.",
+  "browser": "157.0.8103.38",
+  "captureManifestSha256": "8f1cf68b9882d4e725a5cd66cbb6221a038fd4380545b777da842d47222255e1",
+  "measurementScriptSha256": "37e3d11496b452beaa002f0a03744b577be445f6ed8746cc99c8d0eddc3a2bee",
+  "checks": [
+    "decoded recorded PCM frequency and duration",
+    "stereo channel separation",
+    "unsigned8 and signed16 source rates",
+    "mono upmix",
+    "master50% output gain",
+    "independent L/R device gain",
+    "mute recorded silence",
+    "contiguous queued buffers",
+    "reset/close stop recorded output",
+    "ended source cleanup"
+  ],
+  "gainRatios": [
+    {
+      "name": "stereo16-half",
+      "measured": [
+        0.49992741779631655,
+        0.49930697625879306
+      ],
+      "expected": [
+        0.5,
+        0.5
+      ]
+    },
+    {
+      "name": "stereo16-device-channels",
+      "measured": [
+        0.24982014796575822,
+        0.7494531934175247
+      ],
+      "expected": [
+        0.25,
+        0.75
+      ]
+    }
+  ],
+  "results": [
+    {
+      "name": "stereo16-full",
+      "recordedRate": 48000,
+      "channels": 2,
+      "recordedSeconds": 0.96,
+      "totalRms": 0.14431828425809012,
+      "audibleSeconds": 0.655,
+      "expectedAudibleSeconds": 0.65,
+      "segments": [
+        [
+          {
+            "channel": 0,
+            "frequency": 440.00001753125173,
+            "expectedFrequency": 440,
+            "rms": 0.17660859681769228,
+            "otherToneLeakRatio": 4.189808256505586e-05
+          },
+          {
+            "channel": 1,
+            "frequency": 879.9999970595392,
+            "expectedFrequency": 880,
+            "rms": 0.17598182845241125,
+            "otherToneLeakRatio": 8.76309087026096e-05
+          }
+        ]
+      ]
+    },
+    {
+      "name": "stereo16-half",
+      "recordedRate": 48000,
+      "channels": 2,
+      "recordedSeconds": 0.96,
+      "totalRms": 0.07209180912587933,
+      "audibleSeconds": 0.655,
+      "expectedAudibleSeconds": 0.65,
+      "segments": [
+        [
+          {
+            "channel": 0,
+            "frequency": 439.99998179363433,
+            "expectedFrequency": 440,
+            "rms": 0.08829147976769967,
+            "otherToneLeakRatio": 3.721854599841838e-05
+          },
+          {
+            "channel": 1,
+            "frequency": 880.0000022705327,
+            "expectedFrequency": 880,
+            "rms": 0.0878689546410671,
+            "otherToneLeakRatio": 5.135432289656843e-05
+          }
+        ]
+      ]
+    },
+    {
+      "name": "stereo16-device-channels",
+      "recordedRate": 48000,
+      "channels": 2,
+      "recordedSeconds": 0.96,
+      "totalRms": 0.08050916182752546,
+      "audibleSeconds": 0.655,
+      "expectedAudibleSeconds": 0.65,
+      "segments": [
+        [
+          {
+            "channel": 0,
+            "frequency": 440.00004139268447,
+            "expectedFrequency": 440,
+            "rms": 0.04412038578902082,
+            "otherToneLeakRatio": 4.950462356582245e-05
+          },
+          {
+            "channel": 1,
+            "frequency": 879.9999990140275,
+            "expectedFrequency": 880,
+            "rms": 0.13189014331711463,
+            "otherToneLeakRatio": 4.418198661449644e-05
+          }
+        ]
+      ]
+    },
+    {
+      "name": "stereo16-muted",
+      "recordedRate": 48000,
+      "channels": 2,
+      "recordedSeconds": 0.96,
+      "totalRms": 0.0,
+      "check": "master mute recorded silence"
+    },
+    {
+      "name": "stereo8-rate",
+      "recordedRate": 48000,
+      "channels": 2,
+      "recordedSeconds": 0.96,
+      "totalRms": 0.14268692920486242,
+      "audibleSeconds": 0.655,
+      "expectedAudibleSeconds": 0.65,
+      "segments": [
+        [
+          {
+            "channel": 0,
+            "frequency": 329.99988472269973,
+            "expectedFrequency": 330,
+            "rms": 0.17505142489586314,
+            "otherToneLeakRatio": 0.0004973366529943742
+          },
+          {
+            "channel": 1,
+            "frequency": 660.0001407444705,
+            "expectedFrequency": 660,
+            "rms": 0.17351778956753297,
+            "otherToneLeakRatio": 0.00047059952562529246
+          }
+        ]
+      ]
+    },
+    {
+      "name": "mono8-upmix",
+      "recordedRate": 48000,
+      "channels": 2,
+      "recordedSeconds": 0.96,
+      "totalRms": 0.14350197091291525,
+      "audibleSeconds": 0.655,
+      "expectedAudibleSeconds": 0.65,
+      "segments": [
+        [
+          {
+            "channel": 0,
+            "frequency": 220.00011099677053,
+            "expectedFrequency": 220,
+            "rms": 0.17532822484734276
+          },
+          {
+            "channel": 1,
+            "frequency": 220.00011099677053,
+            "expectedFrequency": 220,
+            "rms": 0.17532822484734276
+          }
+        ]
+      ]
+    },
+    {
+      "name": "queued-contiguous",
+      "recordedRate": 48000,
+      "channels": 2,
+      "recordedSeconds": 0.9,
+      "totalRms": 0.14214500640002756,
+      "audibleSeconds": 0.605,
+      "expectedAudibleSeconds": 0.6,
+      "segments": [
+        [
+          {
+            "channel": 0,
+            "frequency": 439.99665060665876,
+            "expectedFrequency": 440,
+            "rms": 0.1763390286521641,
+            "otherToneLeakRatio": 4.612235701359166e-05
+          },
+          {
+            "channel": 1,
+            "frequency": 879.9998252740296,
+            "expectedFrequency": 880,
+            "rms": 0.1757624616127878,
+            "otherToneLeakRatio": 7.071486443466106e-05
+          }
+        ],
+        [
+          {
+            "channel": 0,
+            "frequency": 550.0001031766344,
+            "expectedFrequency": 550,
+            "rms": 0.17654376393570378,
+            "otherToneLeakRatio": 1.26729123474846e-05
+          },
+          {
+            "channel": 1,
+            "frequency": 1100.0001915975706,
+            "expectedFrequency": 1100,
+            "rms": 0.17535462168009242,
+            "otherToneLeakRatio": 2.093053189347625e-05
+          }
+        ]
+      ]
+    },
+    {
+      "name": "delayed-queued-contiguous",
+      "recordedRate": 48000,
+      "channels": 2,
+      "recordedSeconds": 1.02,
+      "totalRms": 0.1335381696935452,
+      "audibleSeconds": 0.605,
+      "expectedAudibleSeconds": 0.6,
+      "segments": [
+        [
+          {
+            "channel": 0,
+            "frequency": 439.9999889803497,
+            "expectedFrequency": 440,
+            "rms": 0.17670151328043796,
+            "otherToneLeakRatio": 4.1095518408101256e-05
+          },
+          {
+            "channel": 1,
+            "frequency": 879.9965034955255,
+            "expectedFrequency": 880,
+            "rms": 0.17598184834786282,
+            "otherToneLeakRatio": 8.791648737356528e-05
+          }
+        ],
+        [
+          {
+            "channel": 0,
+            "frequency": 549.9999207478417,
+            "expectedFrequency": 550,
+            "rms": 0.17639580493524185,
+            "otherToneLeakRatio": 4.830385944492141e-05
+          },
+          {
+            "channel": 1,
+            "frequency": 1100.0000708797174,
+            "expectedFrequency": 1100,
+            "rms": 0.17541590470280338,
+            "otherToneLeakRatio": 0.0001311662820820516
+          }
+        ]
+      ]
+    },
+    {
+      "name": "reset-stops-sources",
+      "recordedRate": 48000,
+      "channels": 2,
+      "recordedSeconds": 0.66,
+      "totalRms": 0.12054299919301467,
+      "audibleSeconds": 0.32,
+      "expectedAudibleSeconds": 0.31219506835937594,
+      "segments": [
+        [
+          {
+            "channel": 0,
+            "frequency": 439.99907428168933,
+            "expectedFrequency": 440,
+            "rms": 0.17655225786085169,
+            "otherToneLeakRatio": 3.180480362208693e-05
+          },
+          {
+            "channel": 1,
+            "frequency": 879.9988854519559,
+            "expectedFrequency": 880,
+            "rms": 0.1756906192093487,
+            "otherToneLeakRatio": 2.6513622710688585e-05
+          }
+        ]
+      ]
+    },
+    {
+      "name": "close-stops-sources",
+      "recordedRate": 48000,
+      "channels": 2,
+      "recordedSeconds": 0.66,
+      "totalRms": 0.1206937085469118,
+      "audibleSeconds": 0.32,
+      "expectedAudibleSeconds": 0.3126950683593748,
+      "segments": [
+        [
+          {
+            "channel": 0,
+            "frequency": 440.0012003077144,
+            "expectedFrequency": 440,
+            "rms": 0.17666828007158908,
+            "otherToneLeakRatio": 5.7428567283194574e-05
+          },
+          {
+            "channel": 1,
+            "frequency": 880.0006094116052,
+            "expectedFrequency": 880,
+            "rms": 0.17590648212504312,
+            "otherToneLeakRatio": 6.177956036160422e-05
+          }
+        ]
+      ]
+    }
+  ]
+}

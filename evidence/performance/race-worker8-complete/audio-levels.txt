@@ -1,0 +1,25 @@
+Input #0, matroska,webm, from 'evidence/performance/race-worker8-complete/audio.webm':
+  Metadata:
+    encoder         : Chrome
+  Duration: N/A, start: 0.000000, bitrate: N/A
+  Stream #0:0(eng): Audio: opus, 48000 Hz, stereo, fltp (default)
+[Parsed_volumedetect_0 @ 0x562d7c4af500] n_samples: 0
+Stream mapping:
+  Stream #0:0 -> #0:0 (opus (native) -> pcm_s16le (native))
+Press [q] to stop, [?] for help
+Output #0, null, to 'pipe:':
+  Metadata:
+    encoder         : Lavf63.1.102
+  Stream #0:0(eng): Audio: pcm_s16le, 48000 Hz, stereo, s16, 1536 kb/s (default)
+    Metadata:
+      encoder         : Lavc63.1.102 pcm_s16le
+[Parsed_volumedetect_0 @ 0x7f040c0049c0] n_samples: 2304000
+[Parsed_volumedetect_0 @ 0x7f040c0049c0] mean_volume: -20.5 dB
+[Parsed_volumedetect_0 @ 0x7f040c0049c0] max_volume: -1.4 dB
+[Parsed_volumedetect_0 @ 0x7f040c0049c0] histogram_1db: 3
+[Parsed_volumedetect_0 @ 0x7f040c0049c0] histogram_2db: 77
+[Parsed_volumedetect_0 @ 0x7f040c0049c0] histogram_3db: 362
+[Parsed_volumedetect_0 @ 0x7f040c0049c0] histogram_4db: 853
+[Parsed_volumedetect_0 @ 0x7f040c0049c0] histogram_5db: 1512
+[out#0/null @ 0x562d7c4acb00] video:0KiB audio:4500KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:00:23.99 bitrate=N/A speed= 567x elapsed=0:00:00.04    

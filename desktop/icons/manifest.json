@@ -1,0 +1,463 @@
+{
+  "schema": 1,
+  "application": "Barbie Paardrijclub",
+  "applicationVersion": "1.0.0",
+  "canonicalOriginalIcon": "assets/icons/barbiepaardrijclub.ico",
+  "canonicalOriginalSha256": "84ec4b157e104740e626a41a3b072d0c91e7cd817eb1a49354063ccbf75c3729",
+  "originalManifestSha256": "7e597601e57069a22b7cd375d646c6120855f015c3824ca9399027b4d9812ab4",
+  "sourceAssets": [
+    {
+      "path": "assets/icons/barbiepaardrijclub.ico",
+      "sha256": "84ec4b157e104740e626a41a3b072d0c91e7cd817eb1a49354063ccbf75c3729"
+    },
+    {
+      "path": "assets/icons/barbiepaardrijclub-16.png",
+      "sha256": "a6016365adc19895a131dc0528a9ab8ee475deca7514a8c08cc33585a8fd0bf9"
+    },
+    {
+      "path": "assets/icons/barbiepaardrijclub-32.png",
+      "sha256": "d74021858d6ca1c241d7f50ab14df0574f6f3b9b76fd2c1589225a5480a4c646"
+    }
+  ],
+  "platformSelection": {
+    "windows": "desktop/icons/windows.ico",
+    "macos": "desktop/icons/macos.icns",
+    "linux": "desktop/icons/linux",
+    "window": "desktop/icons/icon.png"
+  },
+  "derivation": "Native16px and32px artwork retained at those physical sizes, including original32px for Retina16px@2x. Larger desktop sizes use explicit nearest-neighbor pixel scaling of the original32px artwork. No smoothing, recoloring, AI detail or new artwork.",
+  "tools": {
+    "python": "3.15.2",
+    "pillow": "12.3.0",
+    "generator": "desktop/icons/build-icons.py",
+    "generatorSha256": "6b5e788d7b859c8aee17b2403d1559ae063b64f0008e0f13d09a624c56e3d00a"
+  },
+  "files": [
+    {
+      "path": "desktop/icons/linux/16x16.png",
+      "format": "PNG",
+      "pixels": [
+        16,
+        16
+      ],
+      "sourcePixels": [
+        16,
+        16
+      ],
+      "resampling": "none",
+      "sha256": "0612113b120e8b9a0c2f8f5f57cbe8a92758d686589b84d7321a6429b71ee7ec",
+      "rgbaSha256": "dce1a28789c6a93a0cc17569d845fababd94cef747ac749b596c61b15255cdcb",
+      "size": 343
+    },
+    {
+      "path": "desktop/icons/linux/32x32.png",
+      "format": "PNG",
+      "pixels": [
+        32,
+        32
+      ],
+      "sourcePixels": [
+        32,
+        32
+      ],
+      "resampling": "none",
+      "sha256": "d74701ae38be20872c14a02be51aa905f468db1e996a8c4194ce51620ce47d61",
+      "rgbaSha256": "47d46174abf3aa2dd7466a8afbb3e7fc9a677ffa390858040a5d0ac8b94f010c",
+      "size": 973
+    },
+    {
+      "path": "desktop/icons/linux/48x48.png",
+      "format": "PNG",
+      "pixels": [
+        48,
+        48
+      ],
+      "sourcePixels": [
+        32,
+        32
+      ],
+      "resampling": "nearest-neighbor",
+      "sha256": "d7b2d90640e711fa5754e68efebb48010b28ba30c74926a11ecef61bc02e92b4",
+      "rgbaSha256": "c9cebf52225b916923de836c0ea3bed8556dcccb2475469f58b6647d269b2290",
+      "size": 1096
+    },
+    {
+      "path": "desktop/icons/linux/64x64.png",
+      "format": "PNG",
+      "pixels": [
+        64,
+        64
+      ],
+      "sourcePixels": [
+        32,
+        32
+      ],
+      "resampling": "nearest-neighbor",
+      "sha256": "d90399a8eb64848930744d23c88105749b31c914c3ff01af3dca927d85329cc2",
+      "rgbaSha256": "47d8c7e0053cac877c3fb0b7d194467d26db077d74013b5ef49eb0b50ff293ed",
+      "size": 1106
+    },
+    {
+      "path": "desktop/icons/linux/128x128.png",
+      "format": "PNG",
+      "pixels": [
+        128,
+        128
+      ],
+      "sourcePixels": [
+        32,
+        32
+      ],
+      "resampling": "nearest-neighbor",
+      "sha256": "e04d41096270966e66e856de7959db515e7c0c847b27f70cb8fc497b7e7b657c",
+      "rgbaSha256": "f1e180d0302aba071e59070b434fd991736767e3d1ad824155e82c05d625618d",
+      "size": 1373
+    },
+    {
+      "path": "desktop/icons/linux/256x256.png",
+      "format": "PNG",
+      "pixels": [
+        256,
+        256
+      ],
+      "sourcePixels": [
+        32,
+        32
+      ],
+      "resampling": "nearest-neighbor",
+      "sha256": "eb19c78ee858a34ab33e09b8314390e0dfb577cf38a4fccbf0f78387d6788226",
+      "rgbaSha256": "ebae3ac900cbb266f2cd67e5bea491042bcec551fecad49fd8f806d92bd789b9",
+      "size": 1876
+    },
+    {
+      "path": "desktop/icons/linux/512x512.png",
+      "format": "PNG",
+      "pixels": [
+        512,
+        512
+      ],
+      "sourcePixels": [
+        32,
+        32
+      ],
+      "resampling": "nearest-neighbor",
+      "sha256": "f298e67128ad580fd405f73c643e0628c421b4959f6d2085d9c277126f109329",
+      "rgbaSha256": "8177e4974877d650283daad0ff7274b97379999cbb38e414c93dff9fa4279b8f",
+      "size": 3246
+    },
+    {
+      "path": "desktop/icons/icon.png",
+      "format": "PNG",
+      "pixels": [
+        512,
+        512
+      ],
+      "sourcePixels": [
+        32,
+        32
+      ],
+      "resampling": "nearest-neighbor",
+      "sha256": "f298e67128ad580fd405f73c643e0628c421b4959f6d2085d9c277126f109329",
+      "rgbaSha256": "8177e4974877d650283daad0ff7274b97379999cbb38e414c93dff9fa4279b8f",
+      "size": 3246
+    },
+    {
+      "path": "desktop/icons/windows.ico",
+      "format": "ICO",
+      "pixelSizes": [
+        16,
+        32,
+        48,
+        64,
+        128,
+        256
+      ],
+      "sha256": "e54fb0da7eced65b3b88996c87320b8b21a6ae78bf0981fc0e8ade39318c10b3",
+      "size": 6869,
+      "verification": "All directory records and decoded pixels match explicit source/nearest-neighbor inputs."
+    },
+    {
+      "path": "desktop/icons/macos.iconset/icon_16x16.png",
+      "format": "PNG",
+      "pixels": [
+        16,
+        16
+      ],
+      "sourcePixels": [
+        16,
+        16
+      ],
+      "resampling": "none",
+      "sha256": "0612113b120e8b9a0c2f8f5f57cbe8a92758d686589b84d7321a6429b71ee7ec",
+      "rgbaSha256": "dce1a28789c6a93a0cc17569d845fababd94cef747ac749b596c61b15255cdcb",
+      "size": 343
+    },
+    {
+      "path": "desktop/icons/macos.iconset/icon_16x16@2x.png",
+      "format": "PNG",
+      "pixels": [
+        32,
+        32
+      ],
+      "sourcePixels": [
+        32,
+        32
+      ],
+      "resampling": "none",
+      "sha256": "d74701ae38be20872c14a02be51aa905f468db1e996a8c4194ce51620ce47d61",
+      "rgbaSha256": "47d46174abf3aa2dd7466a8afbb3e7fc9a677ffa390858040a5d0ac8b94f010c",
+      "size": 973
+    },
+    {
+      "path": "desktop/icons/macos.iconset/icon_32x32.png",
+      "format": "PNG",
+      "pixels": [
+        32,
+        32
+      ],
+      "sourcePixels": [
+        32,
+        32
+      ],
+      "resampling": "none",
+      "sha256": "d74701ae38be20872c14a02be51aa905f468db1e996a8c4194ce51620ce47d61",
+      "rgbaSha256": "47d46174abf3aa2dd7466a8afbb3e7fc9a677ffa390858040a5d0ac8b94f010c",
+      "size": 973
+    },
+    {
+      "path": "desktop/icons/macos.iconset/icon_32x32@2x.png",
+      "format": "PNG",
+      "pixels": [
+        64,
+        64
+      ],
+      "sourcePixels": [
+        32,
+        32
+      ],
+      "resampling": "nearest-neighbor",
+      "sha256": "d90399a8eb64848930744d23c88105749b31c914c3ff01af3dca927d85329cc2",
+      "rgbaSha256": "47d8c7e0053cac877c3fb0b7d194467d26db077d74013b5ef49eb0b50ff293ed",
+      "size": 1106
+    },
+    {
+      "path": "desktop/icons/macos.iconset/icon_128x128.png",
+      "format": "PNG",
+      "pixels": [
+        128,
+        128
+      ],
+      "sourcePixels": [
+        32,
+        32
+      ],
+      "resampling": "nearest-neighbor",
+      "sha256": "e04d41096270966e66e856de7959db515e7c0c847b27f70cb8fc497b7e7b657c",
+      "rgbaSha256": "f1e180d0302aba071e59070b434fd991736767e3d1ad824155e82c05d625618d",
+      "size": 1373
+    },
+    {
+      "path": "desktop/icons/macos.iconset/icon_128x128@2x.png",
+      "format": "PNG",
+      "pixels": [
+        256,
+        256
+      ],
+      "sourcePixels": [
+        32,
+        32
+      ],
+      "resampling": "nearest-neighbor",
+      "sha256": "eb19c78ee858a34ab33e09b8314390e0dfb577cf38a4fccbf0f78387d6788226",
+      "rgbaSha256": "ebae3ac900cbb266f2cd67e5bea491042bcec551fecad49fd8f806d92bd789b9",
+      "size": 1876
+    },
+    {
+      "path": "desktop/icons/macos.iconset/icon_256x256.png",
+      "format": "PNG",
+      "pixels": [
+        256,
+        256
+      ],
+      "sourcePixels": [
+        32,
+        32
+      ],
+      "resampling": "nearest-neighbor",
+      "sha256": "eb19c78ee858a34ab33e09b8314390e0dfb577cf38a4fccbf0f78387d6788226",
+      "rgbaSha256": "ebae3ac900cbb266f2cd67e5bea491042bcec551fecad49fd8f806d92bd789b9",
+      "size": 1876
+    },
+    {
+      "path": "desktop/icons/macos.iconset/icon_256x256@2x.png",
+      "format": "PNG",
+      "pixels": [
+        512,
+        512
+      ],
+      "sourcePixels": [
+        32,
+        32
+      ],
+      "resampling": "nearest-neighbor",
+      "sha256": "f298e67128ad580fd405f73c643e0628c421b4959f6d2085d9c277126f109329",
+      "rgbaSha256": "8177e4974877d650283daad0ff7274b97379999cbb38e414c93dff9fa4279b8f",
+      "size": 3246
+    },
+    {
+      "path": "desktop/icons/macos.iconset/icon_512x512.png",
+      "format": "PNG",
+      "pixels": [
+        512,
+        512
+      ],
+      "sourcePixels": [
+        32,
+        32
+      ],
+      "resampling": "nearest-neighbor",
+      "sha256": "f298e67128ad580fd405f73c643e0628c421b4959f6d2085d9c277126f109329",
+      "rgbaSha256": "8177e4974877d650283daad0ff7274b97379999cbb38e414c93dff9fa4279b8f",
+      "size": 3246
+    },
+    {
+      "path": "desktop/icons/macos.iconset/icon_512x512@2x.png",
+      "format": "PNG",
+      "pixels": [
+        1024,
+        1024
+      ],
+      "sourcePixels": [
+        32,
+        32
+      ],
+      "resampling": "nearest-neighbor",
+      "sha256": "02a8d929bfd35c1387742c23992f284dc67d3c9313cb8febcc6196fa1e0d12d3",
+      "rgbaSha256": "2d67b5fdad00d6292e06e7ce2c998f653804267dcea1082bbcee241b677e9590",
+      "size": 7058
+    },
+    {
+      "path": "desktop/icons/macos.icns",
+      "format": "ICNS",
+      "sha256": "ceeb7f6351cf9376a618c20726b623ae0e7b15b1f09d1abb012e226adeea94a2",
+      "size": 23368,
+      "entries": [
+        {
+          "type": "icp4",
+          "points": 16,
+          "scale": 1,
+          "pixels": 16,
+          "sourcePixels": 16,
+          "rgbaSha256": "dce1a28789c6a93a0cc17569d845fababd94cef747ac749b596c61b15255cdcb",
+          "iconsetFile": "icon_16x16.png"
+        },
+        {
+          "type": "ic11",
+          "points": 16,
+          "scale": 2,
+          "pixels": 32,
+          "sourcePixels": 32,
+          "rgbaSha256": "47d46174abf3aa2dd7466a8afbb3e7fc9a677ffa390858040a5d0ac8b94f010c",
+          "iconsetFile": "icon_16x16@2x.png"
+        },
+        {
+          "type": "icp5",
+          "points": 32,
+          "scale": 1,
+          "pixels": 32,
+          "sourcePixels": 32,
+          "rgbaSha256": "47d46174abf3aa2dd7466a8afbb3e7fc9a677ffa390858040a5d0ac8b94f010c",
+          "iconsetFile": "icon_32x32.png"
+        },
+        {
+          "type": "ic12",
+          "points": 32,
+          "scale": 2,
+          "pixels": 64,
+          "sourcePixels": 32,
+          "rgbaSha256": "47d8c7e0053cac877c3fb0b7d194467d26db077d74013b5ef49eb0b50ff293ed",
+          "iconsetFile": "icon_32x32@2x.png"
+        },
+        {
+          "type": "icp6",
+          "points": 64,
+          "scale": 1,
+          "pixels": 64,
+          "sourcePixels": 32,
+          "rgbaSha256": "47d8c7e0053cac877c3fb0b7d194467d26db077d74013b5ef49eb0b50ff293ed",
+          "iconsetFile": null
+        },
+        {
+          "type": "ic07",
+          "points": 128,
+          "scale": 1,
+          "pixels": 128,
+          "sourcePixels": 32,
+          "rgbaSha256": "f1e180d0302aba071e59070b434fd991736767e3d1ad824155e82c05d625618d",
+          "iconsetFile": "icon_128x128.png"
+        },
+        {
+          "type": "ic13",
+          "points": 128,
+          "scale": 2,
+          "pixels": 256,
+          "sourcePixels": 32,
+          "rgbaSha256": "ebae3ac900cbb266f2cd67e5bea491042bcec551fecad49fd8f806d92bd789b9",
+          "iconsetFile": "icon_128x128@2x.png"
+        },
+        {
+          "type": "ic08",
+          "points": 256,
+          "scale": 1,
+          "pixels": 256,
+          "sourcePixels": 32,
+          "rgbaSha256": "ebae3ac900cbb266f2cd67e5bea491042bcec551fecad49fd8f806d92bd789b9",
+          "iconsetFile": "icon_256x256.png"
+        },
+        {
+          "type": "ic14",
+          "points": 256,
+          "scale": 2,
+          "pixels": 512,
+          "sourcePixels": 32,
+          "rgbaSha256": "8177e4974877d650283daad0ff7274b97379999cbb38e414c93dff9fa4279b8f",
+          "iconsetFile": "icon_256x256@2x.png"
+        },
+        {
+          "type": "ic09",
+          "points": 512,
+          "scale": 1,
+          "pixels": 512,
+          "sourcePixels": 32,
+          "rgbaSha256": "8177e4974877d650283daad0ff7274b97379999cbb38e414c93dff9fa4279b8f",
+          "iconsetFile": "icon_512x512.png"
+        },
+        {
+          "type": "ic10",
+          "points": 512,
+          "scale": 2,
+          "pixels": 1024,
+          "sourcePixels": 32,
+          "rgbaSha256": "2d67b5fdad00d6292e06e7ce2c998f653804267dcea1082bbcee241b677e9590",
+          "iconsetFile": "icon_512x512@2x.png"
+        }
+      ],
+      "verification": "Container lengths, unique entry IDs, table of contents, embedded PNG sizes and all decoded pixels verified. Pillow independently decodes every point/scale entry."
+    }
+  ],
+  "verification": {
+    "status": "passed",
+    "frozenOriginalSourcesUnchanged": true,
+    "pngDecodedPixels": true,
+    "icoAllFrames": true,
+    "icnsStructureAndAllFrames": true,
+    "transparency": "Original binary alpha retained; no new partial-alpha pixels."
+  },
+  "validationLimits": [
+    "ICNS structure and pixel payloads are checked locally; native macOS Finder/Dock rendering requires macOS and is not claimed here."
+  ],
+  "references": [
+    "https://www.electron.build/v26/docs/features/icons-and-images/",
+    "https://developer.apple.com/library/archive/documentation/Xcode/Reference/xcode_ref-Asset_Catalog_Format/IconSetType.html"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "scope": "Icon-only browser update plus shared original icon assets for future native builds.",
+  "previousReleaseId": "20261113T194124Z",
+  "releaseId": "20261113T210724Z",
+  "releaseManifestSha256": "c532a4dd5644350fcdace008955134594f120ca8518a58b8e96a02d5fba763c0",
+  "added": [
+    "favicon.ico"
+  ],
+  "removed": [],
+  "changed": [
+    "game/files.json",
+    "index.html"
+  ],
+  "indexChange": "Only the relative favicon link was added.",
+  "gameManifestChange": "Build timestamp only; original file/wasm mappings identical.",
+  "unchangedRuntimeFiles": 410,
+  "gameplayAudioVideoAndHostBytesUnchanged": true,
+  "canonicalIconSha256": "84ec4b157e104740e626a41a3b072d0c91e7cd817eb1a49354063ccbf75c3729",
+  "iconManifestSha256": "7e597601e57069a22b7cd375d646c6120855f015c3824ca9399027b4d9812ab4",
+  "validationReuse": "Original audio/native/browser measurements retained because all game code, scheduling, host services and media bytes are identical.",
+  "performanceInterpretation": "59.99 canvas redraws/s repeats about10\u201312 original gameplay pictures/s. It is not60FPS gameplay and does not demonstrate30 unique gameplay frames/s."
+}

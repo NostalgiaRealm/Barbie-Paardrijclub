@@ -1,0 +1,196 @@
+{
+  "profile": "Final shared-ring driver; normal page and game worker;800×360CSS,DPR2,1600×720buffer",
+  "before": {
+    "display": {
+      "canvas": [
+        1600,
+        720
+      ],
+      "scene": {
+        "x": 320,
+        "y": 0,
+        "w": 960,
+        "h": 720
+      },
+      "dpr": 2,
+      "ui": {
+        "res": "auto",
+        "scale": 100,
+        "smooth": "pixel",
+        "volume": 100,
+        "mute": false,
+        "hover": false,
+        "pad": 100
+      }
+    },
+    "game": {
+      "running": true,
+      "paused": false,
+      "frame": 11249,
+      "audio": {
+        "submits": 0,
+        "seconds": 0,
+        "resets": 0,
+        "context": "running",
+        "time": 107.24266666666666,
+        "devices": [
+          {
+            "handle": 49152,
+            "sources": 0,
+            "queuedSeconds": 0
+          },
+          {
+            "handle": 49153,
+            "sources": 0,
+            "queuedSeconds": 0
+          }
+        ],
+        "directSound": [
+          {
+            "handle": 49168,
+            "format": {
+              "tag": 1,
+              "channels": 2,
+              "rate": 22050,
+              "align": 2,
+              "bits": 8
+            },
+            "status": 3,
+            "cursor": 15944,
+            "renderedFrames": 2424320,
+            "snapshotRetries": 0,
+            "ends": 0,
+            "error": 0
+          },
+          {
+            "handle": 49173,
+            "format": {
+              "tag": 1,
+              "channels": 2,
+              "rate": 22050,
+              "align": 2,
+              "bits": 8
+            },
+            "status": 3,
+            "cursor": 14742,
+            "renderedFrames": 103424,
+            "snapshotRetries": 0,
+            "ends": 0,
+            "error": 0
+          },
+          {
+            "handle": 49174,
+            "format": {
+              "tag": 1,
+              "channels": 1,
+              "rate": 22050,
+              "align": 1,
+              "bits": 8
+            },
+            "status": 3,
+            "cursor": 5174,
+            "renderedFrames": 52736,
+            "snapshotRetries": 0,
+            "ends": 0,
+            "error": 0
+          },
+          {
+            "handle": 49175,
+            "format": {
+              "tag": 1,
+              "channels": 1,
+              "rate": 22050,
+              "align": 1,
+              "bits": 8
+            },
+            "status": 3,
+            "cursor": 4393,
+            "renderedFrames": 80896,
+            "snapshotRetries": 0,
+            "ends": 0,
+            "error": 0
+          }
+        ]
+      }
+    },
+    "viewport": [
+      800,
+      360
+    ],
+    "clock": 116580.95000000298,
+    "log": [
+      "Anim \"sbFlapOut\" created in 0 milliseconds.\n",
+      "Anim \"tbHelpOut\" created in 0 milliseconds.\n",
+      "Anim \"tbHomeOut\" created in 0 milliseconds.\n",
+      "Anim \"raceTeresa\" created in 5 milliseconds.\n",
+      "Anim \"race white\" created in 3 milliseconds.\n",
+      "Anim \"raceBarbie\" created in 3 milliseconds.\n",
+      "Anim \"startBarbie\" created in 4 milliseconds.\n",
+      "Anim \"start flag\" created in 4 milliseconds.\n",
+      "Anim \"end flag\" created in 0 milliseconds.\n",
+      "\n",
+      "Race speed level = low",
+      "\n",
+      "Anim \"stream\" created in 1 milliseconds.\n",
+      "ScriptStarted - Delay\n",
+      "Node \"race\" created in 55 milliseconds.\n",
+      "ScriptStarted - raceStart\n",
+      "ScriptStarted - raceCStart\n",
+      "Can't find sound racewhit.\n",
+      "ScriptStarted - raceCRun\n",
+      "ScriptStarted - raceRun\n"
+    ]
+  },
+  "start": 2077387.908352,
+  "trace": [
+    {
+      "t": 1,
+      "key": "ArrowUp",
+      "action": "down",
+      "invokedMs": 998.7878310000524,
+      "completedMs": 1013.8222030000761
+    },
+    {
+      "t": 5,
+      "key": "Enter",
+      "action": "tap",
+      "invokedMs": 4999.780936999945,
+      "completedMs": 5041.716962000122
+    },
+    {
+      "t": 8,
+      "key": "Enter",
+      "action": "tap",
+      "invokedMs": 7999.974224000005,
+      "completedMs": 8041.831130000064
+    },
+    {
+      "t": 11,
+      "key": "Enter",
+      "action": "tap",
+      "invokedMs": 10998.832301000133,
+      "completedMs": 11040.63086699997
+    },
+    {
+      "t": 14,
+      "key": "ArrowUp",
+      "action": "up",
+      "invokedMs": 13999.483055999968,
+      "completedMs": 14000.227661000099
+    },
+    {
+      "t": 16,
+      "key": "ArrowDown",
+      "action": "down",
+      "invokedMs": 15999.90633899998,
+      "completedMs": 16001.100981000112
+    },
+    {
+      "t": 20,
+      "key": "ArrowDown",
+      "action": "up",
+      "invokedMs": 19999.997531000292,
+      "completedMs": 20000.834355000174
+    }
+  ]
+}

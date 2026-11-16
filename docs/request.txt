@@ -1,0 +1,244 @@
+Create a faithful browser port of **Barbie Paardrijclub**, preserving the original game's complete content, Dutch localization, behavior, graphics, music, speech, and sound effects.
+
+Prefer **static x86-to-WebAssembly recompilation of the original game and required native modules** where the actual architecture makes this feasible. Use the existing A2 Racer 4 and Maisy's Playhouse ports as technical references, together with the other ports listed below.
+
+Work autonomously through original-game setup, investigation, full decompilation, implementation, focused checks, optimization, and deployment. **Do NOT pause between milestones or ask whether to proceed.** Continue beyond a plan, prototype, or first playable scene.
+
+**Mandatory order: install/extract and investigate the original as needed; fully decompile the game into a separate directory; only then begin recompilation or porting; complete the required audio and performance checks; then publish the finished browser build.**
+
+General gameplay/performance verification is limited to **one representative level or activity**, including navigation into and out of it. The **full-game audio checks** and **deployment checks** requested below are explicit exceptions to that limit. Do not perform an unrelated exhaustive gameplay/browser/device test campaign. **Do not invoke a final critic, reviewer agent, or separate final review pass.**
+
+1. **Locations, original files, and Wine installation**
+
+   Project directory:
+
+   `/home/rick/Documents/Rebuilds/Barbie Paardrijclub/`
+
+   Original media directory:
+
+   `/home/rick/Games/Barbie Paardrijclub/`
+
+   Original disc image:
+
+   `/home/rick/Games/Barbie Paardrijclub/Barbie Paardrijclub.iso`
+
+   Final public URL:
+
+   `https://games.nostalgiarealm.com/barbiepaardrijclub`
+
+   Inspect existing project contents first and preserve any prior work. Keep the original ISO, cover/disc artwork, and all reference projects unchanged. Extract and analyze working copies inside the new project.
+
+   The game is not yet installed in Wine. **Install it if needed** to obtain the actual installed payload, configuration, registry data, dependencies, or original-game observations. Use a dedicated Wine prefix at:
+
+   `/home/rick/Documents/Rebuilds/Barbie Paardrijclub/wine-prefix/`
+
+   Inspect the installer and existing Wine tools before choosing an appropriate prefix architecture and compatibility settings. Keep game-specific dependencies and registry changes inside that prefix; do not alter unrelated Wine installations.
+
+   Determine the original install directory, executable names, language/version, disc-drive mapping, working directory, startup arguments, and settings/save locations. Record a reproducible installation procedure. Mount the disc read-only or use extracted working files as appropriate. Use a separate working copy for any reference test that changes game data.
+
+   Installing or observing the original game is allowed before decompilation. Starting a browser port or recompilation prototype is not.
+
+2. **Mandatory first phase: full game decompilation**
+
+   Complete the decompilation in:
+
+   `/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/`
+
+   Keep this directory separate from the Wine prefix, maintained port source, generated WebAssembly, converted browser assets, and release output.
+
+   Inventory the disc and installed payload, including every executable, DLL, native plug-in, archive, script, and other code-bearing file. Preserve distinct versions and record original paths, sizes, types, and SHA-256 hashes.
+
+   Decompile the complete game and required runtime modules, including all discovered native functions rather than just entry points or the chosen test level. Include launchers, installers, configuration utilities, and other bundled executables, documenting their roles separately from gameplay code. Inspect archive and installation payloads for additional modules.
+
+   Export readable decompiled code, disassembly, function/address maps, imports/exports, strings, resources, and reusable analysis projects or databases. Preserve the input binaries alongside the results.
+
+   Recover authored scripts, bytecode, object/event definitions, and other code-bearing game data into readable representations where present. Preserve raw assets and data, and document their relationship to the code. Images, sound, and video are to be inventoried and extracted, not described as decompiled source.
+
+   Include a `README.md`, `LLM_GUIDE.md`, and coverage report inside the decompilation directory. Explain every folder, each executable/module's purpose, source-to-output mappings, reproduction commands, and unresolved findings. Label decompiler output as reconstructed code/pseudocode; do not claim exact original authored source or buildability without evidence.
+
+   Reconcile the module inventory with the analysis exports. Record and resolve missing coverage, failed functions, and unresolved code-bearing formats before treating the phase as complete. If a genuine blocker prevents completion, document it and continue independent decompilation work; do not bypass this prerequisite.
+
+   **Do not generate a recompiled Wasm module, implement the browser host, or build a port prototype until the full decompilation phase is complete.** Reading reference source and preparing analysis tools are allowed.
+
+   The one-level gameplay-test limit does not restrict decompilation or content coverage. Keep coverage checks focused on the inventories and analysis outputs.
+
+3. **Reference the existing ports**
+
+   Read the current documentation and maintained source in these projects before duplicating work:
+
+   - **A2 Racer 4:** `/home/rick/Documents/Rebuilds/A2 Racer 4/`. Start with `docs/recompiler.md`, `docs/LLM_GUIDE.md`, `docs/behavior/audio.md`, `docs/parity/audio.md`, and `docs/hosting.md`. Inspect `tools/recomp/` and `source/host/` for the x86-to-Wasm pipeline, host services, audio routing, and persistence.
+   - **Maisy's Playhouse (1999):** `/home/rick/Documents/Rebuilds/Maisy's Playhouse (1999)/`. Start with the current `docs/LLM_GUIDE.md`, `docs/recompiler.md`, and `docs/hosting.md`; inspect `tools/recomp/`, `source/host/`, and `source/web/`. Use its implemented multi-module work as a reference for PE relocation, module loading, exports, callbacks, GDI, WinMM, exception handling, and browser/worker scheduling. Do not rely solely on its older preliminary feasibility notes.
+   - **RedCat Superkarts:** `/home/rick/Documents/Rebuilds/RedCat Superkarts/`. Consult `docs/research-menu-audio.md`, `docs/research-powerup-audio.md`, `docs/research-touch-controls.md`, `docs/mobile-performance.md`, and `docs/hosting.md`.
+   - **RedCat Spookkasteel:** `/home/rick/Documents/Rebuilds/RedCat Spookkasteel/RCSPOOK_NEW/`. Consult `docs/audio-native.md`, `docs/audio-completion-native.md`, `docs/audio-media-lifetime.md`, `docs/touch-controls.md`, `docs/mobile-performance.md`, and `docs/nginx-hosting.md`.
+   - **Other relevant local ports:** `/home/rick/Documents/Rebuilds/KAO the Kangaroo/` and `/home/rick/Documents/Rebuilds/Bookworm Dutch/`. Reuse compatible input, presentation, asset, or browser infrastructure where their current documentation supports it.
+
+   Verify compatibility before reusing game-specific code. Barbie's original binaries, data, and observed behavior remain authoritative. Do not assume its engine, file formats, executable names, graphics API, scripts, physics, or timing match any reference.
+
+   Identify maintained-source and generated-output boundaries in each reference. Copy or adapt suitable components into the Barbie project, document provenance and changes, and preserve required license notices. Keep all reference projects unchanged.
+
+4. **Determine the port architecture and recompile where feasible**
+
+   Establish the actual engine, CPU architecture, graphics/audio APIs, asset formats, scripting system, and division between native code and authored content. Do not assume the main binary is named `spel.dat` or that the game uses Direct3D, GDI, mTropolis, or another reference game's runtime.
+
+   After full decompilation, assess adapting the existing static x86-to-Wasm pipeline. Preserve original game logic, structure layouts, calling conventions, data, and script execution where feasible. Define a Barbie-specific module/memory layout, function inventory, import bridge, indirect-call dispatch, and browser scheduling scheme.
+
+   Implement required module loading, relocation, callbacks, operating-system services, input, graphics, audio, resource access, file access, and persistence. Investigate exception handling, x87 behavior, blocking waits, and threading where relevant. Do not transfer game-specific addresses, patches, or timing replacements from other projects.
+
+   Build an early interactive proof in the selected test level only after the decompilation prerequisite is satisfied. It must load original content, render an original scene, accept gameplay input, execute original logic, and play the appropriate audio while remaining responsive.
+
+   A compiled Wasm file, blank window, or screenshot is not a working proof. Resolve concrete blockers and continue into the complete port without milestone approval.
+
+   If static recompilation is demonstrably impractical for the actual runtime, document the technical blocker and attempted remedy, then use the most faithful viable alternative, such as a compatible data/script interpreter or evidence-led native-logic reconstruction. Clearly identify the chosen approach; do not call a rewrite or emulator a static recompilation.
+
+   Never hide required behavior behind success-returning API stubs, arbitrary replacement rules, or disabled unfinished features.
+
+5. **Complete original gameplay and presentation**
+
+   Build and maintain an inventory of every level/location, activity, character, horse, selectable option, difficulty, objective, menu, progression feature, and persistence mechanism actually present.
+
+   Reproduce the original startup, introductions, menu flow, transitions, gameplay, results, and return paths. Preserve Dutch text and speech from the supplied edition.
+
+   Investigate and reproduce riding, steering, speed/gait changes, stopping, reversing, jumping, collisions, interaction, care/customization, races, exploration, and other systems only where they exist in this game. Determine their controls and numerical behavior from original evidence; do not import car physics or invent horse mechanics.
+
+   Preserve geometry or authored scene layouts, textures, artwork, fonts, animation, cameras, effects, lighting, transparency, clipping, HUD, and object visibility as applicable. Use original assets and maintain their proportions.
+
+   Recreate original menu and help behavior. Disable only options genuinely inapplicable to the browser, explain why, and provide an appropriate browser equivalent for save/export/print functions where possible. Do not disable gameplay options because they remain unfinished.
+
+   Implement the full game even though general gameplay testing is limited to one representative level.
+
+6. **Required full-game audio placement and playback checks**
+
+   **Check that all game audio is present and used in the correct place, with the correct event, scene, character, and timing.** This requirement covers the whole game, not just the representative test level.
+
+   Build an audio inventory and cue map from the original data, scripts, and native call sites. Include music, ambient sound, narration, dialogue, instructions, horse/movement sounds, interactions, UI feedback, effects, and audio embedded in videos where present.
+
+   For each asset/cue, record:
+
+   - Original archive/file and member ID or offset, language, and source hash.
+   - Converted/output file and conversion settings, if conversion is needed.
+   - Expected level/scene, character or source object, event/condition, and supporting original evidence.
+   - Timing, delay, loop boundaries, gain, channel/spatial behavior, interruption/replacement policy, and completion behavior where applicable.
+   - The corresponding port mapping and check result.
+
+   Determine placement from original evidence rather than guessing from filenames or spoken content alone. Preserve lookup/index ordering and language selection. Prevent clips being swapped through sorting, duplicate basenames, incorrect archive indices, or missing path case.
+
+   Implement focused, reproducible checks for:
+
+   - Complete source-to-output coverage: missing, unreadable, corrupt, unexpectedly silent, truncated, duplicated, or incorrectly converted assets.
+   - Every reachable cue resolving to the intended original clip or allowed variation set.
+   - Correct scene/event/character association, including negative cases where a cue must not play.
+   - Speech order, interruption, replay, delays, and transitions between activities or menus.
+   - Music and ambient-loop selection, boundaries, stopping, crossfades, and resume behavior where present.
+   - Correct playback speed, pitch, duration, channel order, volume, and spatial placement where relevant.
+   - Video/audio synchronization and audio-completion callbacks that affect game progression.
+   - Audio activation, mute/settings, focus loss, and resumption without stacked duplicate playback.
+
+   Derive expected results independently from the originals, not by copying the port's own table into a test. Exercise real cue resolution and dispatch paths with controlled scene/event state; capture the actual selected asset IDs and playback events. Use brief targeted playback/listening or audio captures where semantic correctness cannot be established from mapping checks alone.
+
+   Run the audio mapping checks across every level's cues. Where needed, use focused audio-only scene/event checks outside the representative gameplay level. This is the explicit exception to the one-level verification limit; it does not require a full manual playthrough of every level.
+
+   An audio file existing or returning HTTP 200 does not prove that it plays in the right place. Conversely, a bundled but unreachable/unused clip must be documented as such rather than assigned an invented trigger.
+
+   Record mapping, conversion, and observed-playback status separately. Fix every detected misplaced or broken cue and resolve required mapping gaps before declaring the audio complete or publishing. Keep reusable commands and results in `docs/audio-validation.md` and a machine-readable cue map.
+
+7. **Desktop/mobile controls and responsive presentation**
+
+   Target desktop browsers on Linux, Windows, and macOS and mobile browsers on Android and iOS.
+
+   Support original keyboard/mouse actions, controllers through the Gamepad API where appropriate, and touch controls adapted to the actual gameplay. Allow simultaneous steering/movement and action input where needed. Preserve analog behavior and provide sensible deadzones, release/cancellation handling, and connection/disconnection behavior.
+
+   Reuse compatible input infrastructure from other ports, but apply Barbie's original controls and movement rules. Do not add a car steering wheel merely because the racing ports use one.
+
+   Support landscape and portrait orientation, safe areas, and responsive menus/HUD. Preserve artwork proportions and essential visibility. For fixed-layout scenes, keep the original logical coordinate system and transform input accurately when scaling or letterboxing. For 3D scenes, preserve original camera framing at the original aspect ratio and document wider/taller-view behavior.
+
+   Keep original game presentation recognizable. Handle browser audio activation through the smallest necessary user interaction.
+
+8. **Resolution, settings, and frame-independent behavior**
+
+   Support Auto/native resolution, suitable explicit presets, and render scale from 25% to 200%. Define 100% as the selected base rendering resolution, scale both dimensions consistently, account for device pixel ratio once, and display effective rendering dimensions.
+
+   Keep menus, HUD, and touch controls readable independently of the gameplay render scale. Persist display, audio, and control settings, plus original save/progression data.
+
+   Measure the original timing model. Decouple presentation from simulation without arbitrarily changing the original update rate or multiplying every calculation by delta time.
+
+   Higher rendering rates must not change movement, jumping, collisions, AI, animation cadence, timers, speech, sound triggers, or activity progression. Handle focus loss and suspension without stuck inputs, skipped state transitions, or uncontrolled catch-up.
+
+9. **Mobile performance goal and limited gameplay verification**
+
+   **Reach and sustain at least 30 FPS at an 800×360 CSS-pixel viewport, DPR 2, and 8× CPU throttle.**
+
+   Benchmark with Auto/native resolution and 100% render scale, giving a full-viewport drawing buffer of 1600×720. Document any aspect-correct letterboxed game area. Do not silently lower resolution, DPR, render scale, scene content, or throttling to reach the goal.
+
+   Use **one representative level/activity**, a short repeatable route or input sequence, and the same measurement window for baseline and optimization runs. Include active gameplay and meaningful animation/audio rather than menus, empty scenes, or an idle camera.
+
+   Measure after initial loading and warm-up. Record FPS and frame times; do not use a peak number or an average concealing sustained slow sections as evidence of success.
+
+   Profile actual bottlenecks and optimize code, draw work, scene updates, allocations, media decoding, and asset access while preserving original visuals and behavior.
+
+   **Keep going until this optimization goal is reached without introducing visual anomalies or breaking the game.** Do not remove required scenery, effects, audio, AI, collisions, or gameplay logic, or change game speed to improve performance.
+
+   After relevant changes, repeat the same short performance measurement and brief gameplay/visual checks. Run the full-game audio checks specified above when audio mappings, shared playback behavior, or asset packaging change.
+
+   No broad campaign playthrough, exhaustive device/browser matrix, or final critic is required. Report CPU throttling as an emulated profile and identify the actual browser/host tested.
+
+10. **Documentation and continuation**
+
+    Maintain:
+
+    - `PLAN.md`: phase order, completed work, blockers, and next actions.
+    - `README.md`: exact original-installation, extraction, preparation, build, test, and launch commands.
+    - `docs/LLM_GUIDE.md`: folder map, executable/module roles, maintained/generated boundaries, subsystem locations, and continuation instructions.
+    - `docs/decompilation-coverage.md`: link to the complete separate decompilation and its coverage report.
+    - `docs/recompiler.md`: feasibility decision, pipeline, memory/modules, host interfaces, overrides, and unsupported paths.
+    - `docs/original-behavior.md`: findings tied to original files, addresses, data objects, or observations.
+    - `docs/feature-parity.md`: complete feature/content inventory with separate implemented and verified status.
+    - `docs/audio-cue-map.json` and `docs/audio-validation.md`: all-game audio mappings, evidence, checks, and results.
+    - `docs/validation.md`: one-level gameplay/performance measurements and known limitations.
+    - `docs/intentional-differences.md`: explicit browser/mobile adaptations.
+    - `docs/hosting.md`: deployment destination, procedure, base-path settings, required headers, rollback, and public checks.
+
+    Distinguish confirmed behavior, inference, and unresolved questions. Do not claim runtime parity from static code, a build, or isolated checks. Update documentation throughout so the task can be resumed without chat history.
+
+    Investigate routine blockers autonomously. Ask for input only when an unavailable fact, access requirement, or consequential scope decision prevents further progress. If interrupted, leave a precise checkpoint and evidence locations.
+
+11. **Publish the finished game at the requested address**
+
+    **After completing decompilation, the full port, audio checks, and the mobile optimization goal, deploy the finished browser build to:**
+
+    `https://games.nostalgiarealm.com/barbiepaardrijclub`
+
+    Deployment to this address is part of the task. Continue into deployment without requesting another routine milestone approval.
+
+    Inspect the existing ports' current hosting documentation and use the established deployment method and available authorized access. Determine the actual host, document root, and release procedure rather than guessing paths or providers. Keep credentials out of source, logs, and public artifacts.
+
+    Use the existing `games.nostalgiarealm.com` hostname and verify its DNS/TLS configuration. Follow the established hosting setup for the other ports. If deployment requires access you do not have, report the concrete missing access and continue preparing everything else.
+
+    Build for the `/barbiepaardrijclub/` subdirectory. Ensure module imports, workers, Wasm, audio, video, textures, save handling, and any service worker respect that base path. Scope caches and service workers so they cannot intercept unrelated games.
+
+    Publish only the runtime build and required game assets. Keep the original ISO, Wine prefix, decompilation databases, analysis files, development tools, and secrets out of the public directory.
+
+    Use a staging/release directory and retain a rollback for any existing Barbie deployment. Update only this game's files and necessary narrowly scoped hosting configuration; preserve other hosted games.
+
+    Configure the MIME types, compression, caching, and any byte-range or cross-origin-isolation headers actually required by the chosen runtime. Do not apply unnecessary global changes.
+
+    Perform focused public deployment checks:
+
+    - The exact requested URL opens the game over valid HTTPS; its trailing-slash behavior and direct reload work.
+    - Wasm, scripts, workers, media, and assets resolve under the correct path without HTML error pages masquerading as successful responses.
+    - The selected representative level loads, accepts input, and plays the expected audio.
+    - Every deployed referenced audio asset resolves, is nonempty/decodable, and matches the validated release manifest; streaming/range behavior works where needed.
+    - Required runtime headers are present, and no critical loading, MIME, mixed-content, or cross-origin errors prevent play.
+
+    Fix deployment-specific failures before reporting the game as hosted. If publication is blocked by unavailable access, provide the finished deployable build, exact blocker, and next action; do not claim it is live.
+
+12. **Completion criteria**
+
+    Completion means the complete decompilation is retained separately; the full discovered game and requested browser/mobile adaptations are implemented; all-game audio mapping and required playback checks pass; the one-level mobile performance goal is reached without observed regressions; and the validated browser build is reachable at the requested public URL.
+
+    Report the chosen runtime approach, decompilation coverage, full-game audio-check results, tested level, performance profile and measurements, remaining unverified gameplay areas, and public deployment result.
+
+    Keep claims proportional to the checks performed. One tested level does not establish every level's gameplay correctness, and an audio manifest alone does not establish correct cue placement.
+
+    Do not stop at a successful build or first playable scene. Do not add a final critic or unrelated exhaustive verification campaign.
+
+Begin by inspecting the original disc and project state, installing the original into the dedicated Wine prefix if needed, and completing the full decompilation. Then continue through recompilation/porting, the required full-game audio checks, focused optimization, and deployment without pausing between milestones.

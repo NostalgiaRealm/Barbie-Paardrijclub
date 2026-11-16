@@ -1,0 +1,96 @@
+{
+  "status": "passed",
+  "artifact": {
+    "path": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/native-builds/1.0.1/Barbie-Paardrijclub-1.0.1-linux-x86_64.AppImage",
+    "sha256": "9a6419d1bfb229c31377189218a715e6b745073e0ba690ca65adb76e458dd0ff"
+  },
+  "version": "1.0.1",
+  "closed": true,
+  "originalIconSha256": "f298e67128ad580fd405f73c643e0628c421b4959f6d2085d9c277126f109329",
+  "web": {
+    "url": "barbie://game/barbiepaardrijclub/?debug&log",
+    "crossOriginIsolated": true,
+    "sharedArrayBuffer": "function",
+    "require": "undefined",
+    "process": "undefined"
+  },
+  "sandbox": {
+    "launchChromiumSandbox": true,
+    "preferences": {
+      "sandbox": true,
+      "contextIsolation": true,
+      "nodeIntegration": false,
+      "webSecurity": true
+    },
+    "noNoSandboxFlag": true,
+    "kernel": [
+      "Name:\tbarbiepaardrijc",
+      "Pid:\t796757",
+      "PPid:\t796600",
+      "NSpid:\t796757\t14\t1",
+      "NoNewPrivs:\t1",
+      "Seccomp:\t2",
+      "Seccomp_filters:\t1"
+    ]
+  },
+  "acceptedSkips": [
+    {
+      "name": "Mattel",
+      "token": 1,
+      "halfwayProgress": 0.4932650000017882,
+      "accepted": true
+    },
+    {
+      "name": "Human Code",
+      "token": 2,
+      "halfwayProgress": 0.4970375000020863,
+      "accepted": true
+    },
+    {
+      "name": "Barbie Software",
+      "token": 3,
+      "halfwayProgress": 0.49850750000357585,
+      "accepted": true
+    },
+    {
+      "name": "Introductie",
+      "token": 4,
+      "halfwayProgress": 0.49819499999910477,
+      "accepted": true
+    }
+  ],
+  "ordinaryInputs": [
+    "Original preferences: desktop horse No, OK",
+    "Original sign-in: Skipnative via keyboard, Enter, house click"
+  ],
+  "afterIntro": {
+    "scene": {
+      "token": 5,
+      "kind": "cutscene",
+      "name": "Introductie op de binnenplaats",
+      "label": "Introductie op de binnenplaats"
+    },
+    "held": [],
+    "latched": false,
+    "introAudioDeviceAbsent": true
+  },
+  "pageErrors": [],
+  "profile": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/evidence/native/1.0.1/linux/profile-smoke",
+  "limitations": [
+    "Focused smoke only: startup logos, preferences, name entry and Intro movie skip. No additional race or full campaign.",
+    "Keyboard E exercised in this native smoke. Pointer/gamepad methods and other cutscenes were not exercised in this run; consult separate browser and focused native evidence.",
+    "Audio stream lifecycle observed; sound was not listened to on a physical output device.",
+    "Test window was destroyed after smoke; this run does not validate in-game exit.",
+    "An initial harness import issue was corrected before the passing fresh-profile run; retained in harness-startup-error.json."
+  ],
+  "evidence": [
+    "verification.json",
+    "cleanup.json",
+    "hold-1.png",
+    "hold-2.png",
+    "hold-3.png",
+    "name-confirmed.png",
+    "intro-hold.png",
+    "after-intro.png"
+  ]
+}

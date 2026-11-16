@@ -1,0 +1,101 @@
+{
+  "source": {
+    "id": "wave:applesort:6",
+    "path": "original-game-decompiled/authored-content/archives/applesort/members/WAVE_00000006.wav",
+    "sha256": "8593b20481ad26e2ac0bb01a45c239a2585485813c55a75af3d5a015625300f7",
+    "pcm_sha256": "73857422cafee84ba64af7a1ea49537ca13204d5645f4d7fd8dd3e50190a9676",
+    "duration": 0.44117913832199546
+  },
+  "buildSha256": "f54b7bc2fc87faf8df4a81574ed228bb7803a5f475b33f9837bb7c99f41241c8",
+  "checks": [
+    "original DLL initialization",
+    "original quick_startup default DirectSound path",
+    "original Smacker selects native Miles backend",
+    "native sample load/play/completion and duration",
+    "native audio emits nonzero PCM",
+    "original stream open/service/completion and worker",
+    "original Smacker full decode with native Miles audio backend",
+    "native shutdown signals worker exits"
+  ],
+  "statuses": [
+    3,
+    1
+  ],
+  "quickElapsedMs": 445.6659999999944,
+  "streamStatuses": [
+    4,
+    2
+  ],
+  "video": {
+    "source": "original-game-decompiled/original/disc/Resources/SMK/ApplePickAnim.smk",
+    "sha256": "6e4e4fc6048b968aba2da3291124c6d63459b05f3d309ade39f5c6944cbb84d0",
+    "width": 640,
+    "height": 480,
+    "frames": 76,
+    "outputChunks": 740
+  },
+  "threads": [
+    {
+      "kind": "Miles timer",
+      "iterations": 1692,
+      "exited": true
+    },
+    {
+      "kind": "Miles stream",
+      "iterations": 10,
+      "exited": true
+    }
+  ],
+  "status": "passed",
+  "time": 8669.55100003538,
+  "chunkCount": 830,
+  "formats": [
+    [
+      49152,
+      {
+        "tag": 1,
+        "channels": 2,
+        "rate": 44100,
+        "align": 4,
+        "bits": 16
+      }
+    ],
+    [
+      49153,
+      {
+        "tag": 1,
+        "channels": 2,
+        "rate": 44100,
+        "align": 4,
+        "bits": 16
+      }
+    ],
+    [
+      49154,
+      {
+        "tag": 1,
+        "channels": 2,
+        "rate": 44100,
+        "align": 4,
+        "bits": 16
+      }
+    ],
+    [
+      49155,
+      {
+        "tag": 1,
+        "channels": 2,
+        "rate": 44100,
+        "align": 4,
+        "bits": 16
+      }
+    ]
+  ],
+  "logs": [
+    "GetProcAddress KERNEL32.DLL!IsTNT -> not available",
+    "GetProcAddress KERNEL32.DLL!GetProcessAffinityMask -> not available",
+    "GetProcAddress KERNEL32.DLL!IsTNT -> not available"
+  ],
+  "outputBytes": 1505920,
+  "outputSha256": "a7d392c5e5eecb276a3ee9ce8eb58ad357ba5e3e4e725def2208993f54b78c73"
+}

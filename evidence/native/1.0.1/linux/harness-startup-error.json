@@ -1,0 +1,33 @@
+{
+  "status": "failed",
+  "scope": "Actual Linux1.0.1 AppImage, sandbox enabled, fresh isolated profile, three startup logos and Intro skipping plus ordinary preferences/name input; no additional gameplay activity.",
+  "artifact": {
+    "path": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/native-builds/1.0.1/Barbie-Paardrijclub-1.0.1-linux-x86_64.AppImage",
+    "sha256": "9a6419d1bfb229c31377189218a715e6b745073e0ba690ca65adb76e458dd0ff"
+  },
+  "chromiumSandbox": true,
+  "profile": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/evidence/native/1.0.1/linux/profile",
+  "xvfb": {
+    "pid": 794475,
+    "pgid": 794475,
+    "display": ":2",
+    "command": [
+      "Xvfb",
+      "-displayfd",
+      "<owned-pipe>",
+      "-screen",
+      "0",
+      "1280x900x24",
+      "-nolisten",
+      "tcp",
+      "-noreset"
+    ],
+    "start_new_session": true,
+    "startedAt": 1794614308.3777854
+  },
+  "logos": [],
+  "errors": [],
+  "events": [],
+  "electronPid": 796048,
+  "error": "electronApplication.evaluate: TypeError: A dynamic import callback was not specified.\n    at importModuleDynamicallyCallback (node:internal/modules/esm/utils:280:9)\n    at eval (eval at evaluate (:370:30), <anonymous>:2:12)\n    at UtilityScript.evaluate (<anonymous>:372:16)\n    at UtilityScript.<anonymous> (<anonymous>:1:44)\n    at WebContents.emit (node:events:489:44)\n    at /home/rick/Documents/Rebuilds/Barbie Paardrijclub/evidence/native/1.0.1/linux/smoke.mjs:21:24"
+}

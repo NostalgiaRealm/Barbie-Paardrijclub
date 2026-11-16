@@ -1,0 +1,35 @@
+/* Keep the intentional skip control above the original bottom toolbar and
+   clear of the browser controls at the right edge. It only appears for media. */
+.cutscene-skip {
+  position: fixed; z-index: 4;
+  right: max(58px, calc(env(safe-area-inset-right) + 58px));
+  bottom: max(86px, 18vh, calc(env(safe-area-inset-bottom) + 86px));
+  max-width: calc(100vw - 80px); pointer-events: none;
+}
+.cutscene-skip[hidden] { display: none; }
+.cutscene-active .ride-pads { display: none; }
+.cutscene-skip-button {
+  display: flex; align-items: center; gap: 11px; min-height: 52px;
+  padding: 5px 10px 5px 14px; border: 1px solid #ffffff66; border-radius: 28px;
+  color: #fff; background: #151c25df; box-shadow: 0 2px 12px #0008;
+  font: 14px/1.3 system-ui, sans-serif; cursor: pointer; touch-action: none;
+  pointer-events: auto; -webkit-user-select: none; user-select: none;
+}
+.cutscene-skip-button[data-holding="true"] { background: #493044f0; }
+.cutscene-skip-words { display: flex; flex-direction: column; text-align: left; }
+.cutscene-skip-label { font-weight: 650; }
+.cutscene-skip-key { font-size: 11px; color: #e7dbe4; }
+.cutscene-skip-circle { position: relative; width: 42px; height: 42px; flex: 0 0 42px; display: grid; place-items: center; }
+.cutscene-skip-circle svg { position: absolute; inset: 0; width: 100%; height: 100%; transform: rotate(-90deg); fill: none; stroke-width: 3; }
+.cutscene-skip-track { stroke: #ffffff40; }
+.cutscene-skip-fill { stroke: #fff; stroke-dasharray: 100; stroke-dashoffset: 100; stroke-linecap: round; }
+.cutscene-skip-circle b { font-size: 11px; font-weight: 650; }
+@media (pointer: coarse) {
+  .cutscene-skip-key { display: none; }
+  .cutscene-skip:not([data-controller="true"]) .cutscene-skip-circle b { visibility: hidden; }
+  .cutscene-skip-button { min-height: 56px; }
+}
+@media (max-width: 420px) {
+  .cutscene-skip { right: max(52px, calc(env(safe-area-inset-right) + 52px)); }
+  .cutscene-skip-button { gap: 6px; padding-left: 11px; }
+}

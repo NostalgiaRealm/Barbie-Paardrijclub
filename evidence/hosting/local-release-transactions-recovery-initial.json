@@ -1,0 +1,167 @@
+{
+  "status": "failed",
+  "scope": "Synthetic temporary-directory release transactions only. No SSH, remote server, game build, original media, or real dist access.",
+  "createdUtc": "2026-11-13T19:17:29.875174+00:00",
+  "durationSeconds": 0.08576432301197201,
+  "tests": 35,
+  "failures": 0,
+  "errors": 2,
+  "toolBindings": [
+    {
+      "path": "tools/deploy/release_common.py",
+      "sha256": "370ab52fc5f7a0ec60c0d88c4c637588e4d4efb1f2b57e7155cd143037f9a96b"
+    },
+    {
+      "path": "tools/deploy/remote-release.py",
+      "sha256": "baddf3b05796270ddb7990ea718b7c96152b1a21c9f680c40eae5adfa87e7a9f"
+    },
+    {
+      "path": "tools/tests/release-transactions.py",
+      "sha256": "a36c8c49fe82807c419726cc75460a2aa9fab888e04e59245e0dc70e0bafaac4"
+    }
+  ],
+  "cases": [
+    {
+      "case": "test_changed_current_cannot_become_previous",
+      "status": "pass"
+    },
+    {
+      "case": "test_changed_previous_payload_rejects_rollback",
+      "status": "pass"
+    },
+    {
+      "case": "test_changed_runtime_bytes_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_corrupted_current_payload_can_roll_back_to_valid_previous",
+      "status": "error",
+      "detail": "Traceback (most recent call last):\n  File \"/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/tests/release-transactions.py\", line 130, in test_corrupted_current_payload_can_roll_back_to_valid_previous\n    self.action('rollback',IDS[1])\n    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^\n  File \"/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/tests/release-transactions.py\", line 56, in action\n    return remote.operation(action, identity, manifest_hash or self.hashes.get(identity, 'a'*64))\n           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/deploy/remote-release.py\", line 81, in operation\n    validate_package(release, remote=True, manifest_hash=manifest_hash)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/deploy/release_common.py\", line 112, in validate_package\n    verify_tree(package / runtime, manifest['runtimeFiles'])\n    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/deploy/release_common.py\", line 79, in verify_tree\n    require(p.stat().st_size == row['size'] and sha256(p) == row['sha256'],\n    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n            'Runtime bytes differ: ' + row['path'])\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/deploy/release_common.py\", line 17, in require\n    raise ValueError(message)\nValueError: Runtime bytes differ: index.html\n"
+    },
+    {
+      "case": "test_corrupted_first_payload_can_return_to_unserved_state",
+      "status": "error",
+      "detail": "Traceback (most recent call last):\n  File \"/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/tests/release-transactions.py\", line 136, in test_corrupted_first_payload_can_return_to_unserved_state\n    self.action('rollback')\n    ~~~~~~~~~~~^^^^^^^^^^^^\n  File \"/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/tests/release-transactions.py\", line 56, in action\n    return remote.operation(action, identity, manifest_hash or self.hashes.get(identity, 'a'*64))\n           ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/deploy/remote-release.py\", line 81, in operation\n    validate_package(release, remote=True, manifest_hash=manifest_hash)\n    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/deploy/release_common.py\", line 112, in validate_package\n    verify_tree(package / runtime, manifest['runtimeFiles'])\n    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/deploy/release_common.py\", line 79, in verify_tree\n    require(p.stat().st_size == row['size'] and sha256(p) == row['sha256'],\n    ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n            'Runtime bytes differ: ' + row['path'])\n            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/deploy/release_common.py\", line 17, in require\n    raise ValueError(message)\nValueError: Runtime bytes differ: index.html\n"
+    },
+    {
+      "case": "test_dangling_release_symlink_is_an_occupied_id",
+      "status": "pass"
+    },
+    {
+      "case": "test_duplicate_complete_release_id_rejected",
+      "status": "pass"
+    },
+    {
+      "case": "test_duplicate_staging_id_rejected",
+      "status": "pass"
+    },
+    {
+      "case": "test_extra_empty_directory_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_extra_private_file_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_extra_runtime_file_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_first_publish_rollback_returns_to_unserved_state",
+      "status": "pass"
+    },
+    {
+      "case": "test_gate_binding_to_other_manifest_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_incomplete_audio_gate_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_incomplete_final_gate_rejects_promote",
+      "status": "pass"
+    },
+    {
+      "case": "test_incomplete_performance_gate_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_incomplete_previous_gate_rejects_rollback",
+      "status": "pass"
+    },
+    {
+      "case": "test_lock_contention_does_not_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_lock_symlink_rejects_without_touching_destination",
+      "status": "pass"
+    },
+    {
+      "case": "test_missing_gate_evidence_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_outside_current_link_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_outside_previous_link_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_preexisting_current_temp_link_does_not_change_history",
+      "status": "pass"
+    },
+    {
+      "case": "test_prepare_is_unserved_and_promote_keeps_runtime_bytes",
+      "status": "pass"
+    },
+    {
+      "case": "test_private_manifest_symlink_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_publish_retains_previous_and_rollback_preserves_releases",
+      "status": "pass"
+    },
+    {
+      "case": "test_republish_same_release_keeps_previous",
+      "status": "pass"
+    },
+    {
+      "case": "test_runtime_directory_symlink_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_runtime_file_symlink_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_runtime_root_symlink_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_stale_rollback_cannot_undo_newer_publication",
+      "status": "pass"
+    },
+    {
+      "case": "test_unsafe_release_id_rejects_without_mutation",
+      "status": "pass"
+    },
+    {
+      "case": "test_wrong_expected_manifest_hash_rejects_promote",
+      "status": "pass"
+    },
+    {
+      "case": "test_wrong_expected_manifest_hash_rejects_publish",
+      "status": "pass"
+    },
+    {
+      "case": "test_wrong_failed_manifest_hash_still_rejects_rollback",
+      "status": "pass"
+    }
+  ]
+}

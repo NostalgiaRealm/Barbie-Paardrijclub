@@ -1,0 +1,47 @@
+// Isolated original-key contract and cancellation tests; no gameplay is run.
+import assert from 'node:assert/strict';
+import { createRidingInput, createRidingGamepad, ridingAxis, encodeGameText } from '../../source/web/ride-controls.js';
+
+const events = [];
+let running = true, full = false;
+const input = createRidingInput({ pushInput(...e) { if (full) return false; events.push(e); return true; }, isRunning: () => running });
+const take = () => events.splice(0);
+input.press('touch:1', 'left'); input.press('touch:2', 'faster'); input.press('touch:3', 'jump');
+assert.deepEqual(take(), [[4, 37, 0, 75], [4, 38, 0, 72]], 'simultaneous steering and gait; jump waits for release');
+input.release('touch:3');
+assert.deepEqual(take(), [[4, 13, 0, 28], [5, 13, 0, 28]], 'native Enter release is the deliberate jump');
+input.press('pad:axis-left', 'left'); input.release('touch:1');
+assert.deepEqual(take(), [], 'one source does not release another source holding the key');
+input.cancel(); assert.deepEqual(take(), [[5, 38, 0, 72], [5, 37, 0, 75]]);
+input.press('touch:1', 'jump'); input.release('touch:1', true); assert.deepEqual(take(), [], 'pointer cancellation cannot jump');
+input.press('touch:2', 'stop'); input.release('touch:2', true); assert.deepEqual(take(), [], 'cancel cannot stop/restart');
+input.press('touch:2', 'stop'); input.release('touch:2');
+assert.deepEqual(take(), [[4, 32, 32, 57], [5, 32, 0, 57]], 'Space includes original WM_CHAR action');
+running = false; input.press('touch:1', 'faster'); assert.deepEqual(take(), []); running = true;
+full = true; input.press('touch:1', 'slower'); input.release('touch:1'); assert.equal(input.pending, 2);
+full = false; input.flush(); assert.deepEqual(take(), [[4, 40, 0, 80], [5, 40, 0, 80]], 'ring backpressure retains key order');
+assert.equal(ridingAxis(.29), 0); assert.equal(ridingAxis(.31), 1);
+assert.equal(ridingAxis(.25, 1), 1); assert.equal(ridingAxis(.19, 1), 0);
+assert.equal(ridingAxis(-.31, 1), -1); assert.equal(ridingAxis(NaN), 0);
+
+const pad = { index: 0, id: 'test pad', mapping: 'standard', connected: true, axes: [0, 0], buttons: Array.from({ length: 16 }, () => ({ pressed: false })) };
+const gp = createRidingGamepad(input);
+pad.buttons[0].pressed = true; gp.poll([pad]); pad.buttons[0].pressed = false; gp.poll([pad]);
+assert.deepEqual(take(), [], 'newly connected held action must return neutral without firing');
+pad.axes = [-.8, -.8]; pad.buttons[0].pressed = true; gp.poll([pad]);
+assert.deepEqual(take(), [[4, 37, 0, 75], [4, 38, 0, 72]]);
+pad.connected = false; gp.poll([pad]);
+assert.deepEqual(take(), [[5, 37, 0, 75], [5, 38, 0, 72]], 'disconnect releases directions and cancels jump');
+pad.connected = true; gp.poll([pad]); pad.axes = [0, 0]; pad.buttons[0].pressed = false; gp.poll([pad]);
+assert.deepEqual(take(), [], 'reconnect also requires neutral');
+pad.buttons[0].pressed = true; gp.poll([pad]); pad.buttons[0].pressed = false; gp.poll([pad]);
+assert.deepEqual(take(), [[4, 13, 0, 28], [5, 13, 0, 28]]);
+pad.buttons[4].pressed = true; pad.buttons[2].pressed = true; gp.poll([pad]); pad.buttons[2].pressed = false; gp.poll([pad]);
+assert.deepEqual(take(), [[4, 40, 0, 80], [4, 32, 32, 57], [5, 32, 0, 57]], 'shoulder gait and deliberate stop can coexist');
+gp.cancel(); assert.deepEqual(take(), [[5, 40, 0, 80]]);
+assert.deepEqual(encodeGameText('Zoë Éva'), [90, 111, 235, 32, 201, 118, 97]);
+assert.deepEqual(encodeGameText('e\u0301'), [233], 'composition is normalized before original ANSI input');
+assert.deepEqual(encodeGameText('€ “pony”'), [128, 32, 147, 112, 111, 110, 121, 148]);
+assert.throws(() => encodeGameText('pony 🐴'), /dit teken/);
+assert.throws(() => encodeGameText('a\nb'), /dit teken/);
+console.log(JSON.stringify({ result: 'pass', scope: 'isolated riding input adapter; no gameplay', contracts: ['original keys and WM_CHAR', 'multi-source holds', 'cancel without jump', 'disconnect/reconnect', 'deadzone hysteresis', 'input ring backpressure', 'Dutch text and composition'] }));

@@ -1,0 +1,533 @@
+{
+  "status": "passed",
+  "url": "https://games.nostalgiarealm.com/barbiepaardrijclub/",
+  "recordingUrl": "https://games.nostalgiarealm.com/barbiepaardrijclub/?debug",
+  "releaseId": "20261113T194124Z",
+  "manifestSha256": "5849a5bf1cff187c7d87bc0ae909ed6682c745f0d7c76a07f3269864fd847832",
+  "checkedUtc": "2026-11-13T20:09:51.834Z",
+  "checks": [
+    {
+      "name": "exact requested public origin/folder and real secure isolation",
+      "passed": true
+    },
+    {
+      "name": "independent complete published-byte verification",
+      "passed": true
+    },
+    {
+      "name": "actual observed main/worker/audio modules match published release",
+      "passed": true
+    },
+    {
+      "name": "runtime responses successful",
+      "passed": true
+    },
+    {
+      "name": "no caught page crash/error or failed runtime request",
+      "passed": true
+    },
+    {
+      "name": "only retained browser network diagnostic is root-site favicon",
+      "passed": true
+    },
+    {
+      "name": "UI save restore confirmed and all22 files persisted",
+      "passed": true
+    },
+    {
+      "name": "all non-log imported bytes preserved through reload and startup",
+      "passed": true
+    },
+    {
+      "name": "same native Race reached active script",
+      "passed": true
+    },
+    {
+      "name": "full1600x720 retained",
+      "passed": true
+    },
+    {
+      "name": "native motion progressed during original input sequence",
+      "passed": true
+    },
+    {
+      "name": "actual24second output fully decoded and nonzero",
+      "passed": true
+    },
+    {
+      "name": "no interior mixed near-silence >=2ms",
+      "passed": true
+    },
+    {
+      "name": "no hardware error and persistent output-clock progress",
+      "passed": true
+    },
+    {
+      "name": "normal stable return and original exit released audio",
+      "passed": true
+    }
+  ],
+  "scope": "Focused public navigation/reload/import, same Teresa Race motion/input/audio, normal stable return and quit. No8x rebenchmark or additional gameplay activity.",
+  "runtimeRequestCount": 165,
+  "actualResponseHashes": {
+    "/barbiepaardrijclub/src/web/main.js": {
+      "bytes": 40542,
+      "sha256": "e48d7a052d05e4577be83e635ef318b7690425f91b1f2cccd2d25d819ea8e897"
+    },
+    "/barbiepaardrijclub/src/host/audio-ring.js": {
+      "bytes": 2796,
+      "sha256": "4982e16f7bc9dc6e3c158851f9818c66f5b1a3a94caeb7322d11f74c384c0e26"
+    },
+    "/barbiepaardrijclub/src/web/worker.js": {
+      "bytes": 12576,
+      "sha256": "a27fbb345f10f1a20cccb32a7e4ef9eaf129b1e79f362089f94b235480fa299c"
+    },
+    "/barbiepaardrijclub/src/host/audio.js": {
+      "bytes": 12934,
+      "sha256": "70126c7aed739a3c1fda5800d5f58b421ac05125942d3ed353fce96ee07d0b57"
+    }
+  },
+  "publishedNativeAndWorklet": {
+    "game/barbie.wasm": {
+      "path": "game/barbie.wasm",
+      "size": 25825141,
+      "sha256": "f54b7bc2fc87faf8df4a81574ed228bb7803a5f475b33f9837bb7c99f41241c8",
+      "mime": "application/wasm",
+      "isolation": true
+    },
+    "src/web/directsound-worklet.js": {
+      "path": "src/web/directsound-worklet.js",
+      "size": 9472,
+      "sha256": "a0d9a75c3df2b05c6012c16c4e3c23d00a2ef70fc476950dc3416cd0a323d3f1",
+      "mime": "application/javascript",
+      "isolation": true
+    }
+  },
+  "importedSave": {
+    "files": 22,
+    "exportTotalBytes": 3402734,
+    "comparisons": [
+      {
+        "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\PROGRAM\\LOG.OLD.TXT",
+        "exportBytes": 11757,
+        "exportSha256": "203255c349a1100428a0abc6bb4e3b16822665ec1578bc89da1814bd89a1c560",
+        "persisted": {
+          "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\PROGRAM\\LOG.OLD.TXT",
+          "bytes": 105,
+          "sha256": "7511cccef04bddc8d4171819c68e5e7ccb2ee3d07b536df868d53bb12ad295db"
+        },
+        "bytesMatch": false,
+        "nativeRotatingLog": true
+      },
+      {
+        "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\PROGRAM\\LOG.TXT",
+        "exportBytes": 105,
+        "exportSha256": "7511cccef04bddc8d4171819c68e5e7ccb2ee3d07b536df868d53bb12ad295db",
+        "persisted": {
+          "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\PROGRAM\\LOG.TXT",
+          "bytes": 4816,
+          "sha256": "b93f2cb45d722469ea70404635845b30b3931259f7608dcafc283a2cfe03e0f0"
+        },
+        "bytesMatch": false,
+        "nativeRotatingLog": true
+      },
+      {
+        "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\RESOURCES\\DESKTOPHORSE\\DARK.BMP",
+        "exportBytes": 12140,
+        "exportSha256": "e36dcd9708bd2c99e0b484f0dd14ff8358b47176378bc6835dfa00f26d837abd",
+        "persisted": {
+          "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\RESOURCES\\DESKTOPHORSE\\DARK.BMP",
+          "bytes": 12140,
+          "sha256": "e36dcd9708bd2c99e0b484f0dd14ff8358b47176378bc6835dfa00f26d837abd"
+        },
+        "bytesMatch": true,
+        "nativeRotatingLog": false
+      },
+      {
+        "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\RESOURCES\\DESKTOPHORSE\\FEED.BMP",
+        "exportBytes": 807978,
+        "exportSha256": "013332a81fbe61d27f2a44713c72f8cb300c8f1d7dff81c00baa50400d81da1d",
+        "persisted": {
+          "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\RESOURCES\\DESKTOPHORSE\\FEED.BMP",
+          "bytes": 807978,
+          "sha256": "013332a81fbe61d27f2a44713c72f8cb300c8f1d7dff81c00baa50400d81da1d"
+        },
+        "bytesMatch": true,
+        "nativeRotatingLog": false
+      },
+      {
+        "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\RESOURCES\\DESKTOPHORSE\\GENERAL1.BMP",
+        "exportBytes": 223954,
+        "exportSha256": "e7a78750a407f040d7b394b8b07bdabe6b40063222f0daa525c098823d41b2f8",
+        "persisted": {
+          "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\RESOURCES\\DESKTOPHORSE\\GENERAL1.BMP",
+          "bytes": 223954,
+          "sha256": "e7a78750a407f040d7b394b8b07bdabe6b40063222f0daa525c098823d41b2f8"
+        },
+        "bytesMatch": true,
+        "nativeRotatingLog": false
+      },
+      {
+        "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\RESOURCES\\DESKTOPHORSE\\GENERAL2.BMP",
+        "exportBytes": 300260,
+        "exportSha256": "e8f0bd1c127cf334b4d9abe7020073d35d4b9daafc29f4912c3d5fc4bdeafd13",
+        "persisted": {
+          "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\RESOURCES\\DESKTOPHORSE\\GENERAL2.BMP",
+          "bytes": 300260,
+          "sha256": "e8f0bd1c127cf334b4d9abe7020073d35d4b9daafc29f4912c3d5fc4bdeafd13"
+        },
+        "bytesMatch": true,
+        "nativeRotatingLog": false
+      },
+      {
+        "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\RESOURCES\\DESKTOPHORSE\\GENERAL3.BMP",
+        "exportBytes": 223600,
+        "exportSha256": "ecd2884dc8b6f10bd2a14c7451b9671aa1dbc7bfbbd7a1abe51ee0cc6a4cc39b",
+        "persisted": {
+          "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\RESOURCES\\DESKTOPHORSE\\GENERAL3.BMP",
+          "bytes": 223600,
+          "sha256": "ecd2884dc8b6f10bd2a14c7451b9671aa1dbc7bfbbd7a1abe51ee0cc6a4cc39b"
+        },
+        "bytesMatch": true,
+        "nativeRotatingLog": false
+      },
+      {
+        "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\RESOURCES\\DESKTOPHORSE\\GENERAL4.BMP",
+        "exportBytes": 215900,
+        "exportSha256": "e069ed40830df22a712ede43e7d70d96974901f2ac40243b4e54bb3cd73e95a0",
+        "persisted": {
+          "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\RESOURCES\\DESKTOPHORSE\\GENERAL4.BMP",
+          "bytes": 215900,
+          "sha256": "e069ed40830df22a712ede43e7d70d96974901f2ac40243b4e54bb3cd73e95a0"
+        },
+        "bytesMatch": true,
+        "nativeRotatingLog": false
+      },
+      {
+        "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\RESOURCES\\DESKTOPHORSE\\GENERAL5.BMP",
+        "exportBytes": 204150,
+        "exportSha256": "2933d6aa0ed4adf900c7d52f78391b5b1306d6afe1d4d07a8e41c94e3341ab2d",
+        "persisted": {
+          "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\RESOURCES\\DESKTOPHORSE\\GENERAL5.BMP",
+          "bytes": 204150,
+          "sha256": "2933d6aa0ed4adf900c7d52f78391b5b1306d6afe1d4d07a8e41c94e3341ab2d"
+        },
+        "bytesMatch": true,
+        "nativeRotatingLog": false
+      },
+      {
+        "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\RESOURCES\\DESKTOPHORSE\\MAIN.BMP",
+        "exportBytes": 1988,
+        "exportSha256": "8e338f1240871be756d51831a87ef07e99e67dca97a51d00037bd0ba43300e5f",
+        "persisted": {
+          "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\RESOURCES\\DESKTOPHORSE\\MAIN.BMP",
+          "bytes": 1988,
+          "sha256": "8e338f1240871be756d51831a87ef07e99e67dca97a51d00037bd0ba43300e5f"
+        },
+        "bytesMatch": true,
+        "nativeRotatingLog": false
+      },
+      {
+        "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\RESOURCES\\DESKTOPHORSE\\START.BMP",
+        "exportBytes": 252370,
+        "exportSha256": "f2e9dd08563a4995900e9889dc18e22ffe14cbcf91370b26bce5a99bf6782066",
+        "persisted": {
+          "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\RESOURCES\\DESKTOPHORSE\\START.BMP",
+          "bytes": 252370,
+          "sha256": "f2e9dd08563a4995900e9889dc18e22ffe14cbcf91370b26bce5a99bf6782066"
+        },
+        "bytesMatch": true,
+        "nativeRotatingLog": false
+      },
+      {
+        "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\RESOURCES\\DESKTOPHORSE\\STOP.BMP",
+        "exportBytes": 153276,
+        "exportSha256": "6b344e86e8c515c6532a294cd5a6e5c9cc8107eced2f996103730e94e2576d62",
+        "persisted": {
+          "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\RESOURCES\\DESKTOPHORSE\\STOP.BMP",
+          "bytes": 153276,
+          "sha256": "6b344e86e8c515c6532a294cd5a6e5c9cc8107eced2f996103730e94e2576d62"
+        },
+        "bytesMatch": true,
+        "nativeRotatingLog": false
+      },
+      {
+        "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\RESOURCES\\DESKTOPHORSE\\SUBTLE1.BMP",
+        "exportBytes": 224026,
+        "exportSha256": "9f27ef55c5bb73f167bddf34cdddc981f90d5f02cccf50e8ae0fcc20818cde95",
+        "persisted": {
+          "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\RESOURCES\\DESKTOPHORSE\\SUBTLE1.BMP",
+          "bytes": 224026,
+          "sha256": "9f27ef55c5bb73f167bddf34cdddc981f90d5f02cccf50e8ae0fcc20818cde95"
+        },
+        "bytesMatch": true,
+        "nativeRotatingLog": false
+      },
+      {
+        "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\RESOURCES\\DESKTOPHORSE\\SUBTLE2.BMP",
+        "exportBytes": 204298,
+        "exportSha256": "496d1bbd6ca2ecd2669f887a40d9d35c0bd863fc9f2afc413cf070c6308bcbba",
+        "persisted": {
+          "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\RESOURCES\\DESKTOPHORSE\\SUBTLE2.BMP",
+          "bytes": 204298,
+          "sha256": "496d1bbd6ca2ecd2669f887a40d9d35c0bd863fc9f2afc413cf070c6308bcbba"
+        },
+        "bytesMatch": true,
+        "nativeRotatingLog": false
+      },
+      {
+        "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\RESOURCES\\DESKTOPHORSE\\SUBTLE3.BMP",
+        "exportBytes": 192646,
+        "exportSha256": "efedac25130e9464a8d9d4a9bab62d25c10281dfa2b3d161d7f9c13b282379fd",
+        "persisted": {
+          "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\RESOURCES\\DESKTOPHORSE\\SUBTLE3.BMP",
+          "bytes": 192646,
+          "sha256": "efedac25130e9464a8d9d4a9bab62d25c10281dfa2b3d161d7f9c13b282379fd"
+        },
+        "bytesMatch": true,
+        "nativeRotatingLog": false
+      },
+      {
+        "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\RESOURCES\\DESKTOPHORSE\\SUBTLE4.BMP",
+        "exportBytes": 224704,
+        "exportSha256": "735c984b30591c9944ce9cc94bcf616686e61a56017ffaeffb1a8c88bfcd5e60",
+        "persisted": {
+          "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\RESOURCES\\DESKTOPHORSE\\SUBTLE4.BMP",
+          "bytes": 224704,
+          "sha256": "735c984b30591c9944ce9cc94bcf616686e61a56017ffaeffb1a8c88bfcd5e60"
+        },
+        "bytesMatch": true,
+        "nativeRotatingLog": false
+      },
+      {
+        "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\RESOURCES\\DESKTOPHORSE\\TAIL.BMP",
+        "exportBytes": 1748,
+        "exportSha256": "a96c17bf9e342ed258a064604c2feabe6c06fdba3020458a89290589cdd85e86",
+        "persisted": {
+          "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\RESOURCES\\DESKTOPHORSE\\TAIL.BMP",
+          "bytes": 1748,
+          "sha256": "a96c17bf9e342ed258a064604c2feabe6c06fdba3020458a89290589cdd85e86"
+        },
+        "bytesMatch": true,
+        "nativeRotatingLog": false
+      },
+      {
+        "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\RESOURCES\\DESKTOPHORSE\\WALK.BMP",
+        "exportBytes": 135208,
+        "exportSha256": "4f7ce50320a75f883b7ef1ad5fdc9f1e57390767a92e8a913438c22ac6ed8175",
+        "persisted": {
+          "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\RESOURCES\\DESKTOPHORSE\\WALK.BMP",
+          "bytes": 135208,
+          "sha256": "4f7ce50320a75f883b7ef1ad5fdc9f1e57390767a92e8a913438c22ac6ed8175"
+        },
+        "bytesMatch": true,
+        "nativeRotatingLog": false
+      },
+      {
+        "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\RESOURCES\\DESKTOPHORSE\\WASH.BMP",
+        "exportBytes": 12250,
+        "exportSha256": "c2e6a72cc3ddf36c3be26d64cb04dde9e6354ff4f6abcebcab75ce1fe7440dd9",
+        "persisted": {
+          "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\RESOURCES\\DESKTOPHORSE\\WASH.BMP",
+          "bytes": 12250,
+          "sha256": "c2e6a72cc3ddf36c3be26d64cb04dde9e6354ff4f6abcebcab75ce1fe7440dd9"
+        },
+        "bytesMatch": true,
+        "nativeRotatingLog": false
+      },
+      {
+        "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\RESOURCES\\PERF.INF",
+        "exportBytes": 32,
+        "exportSha256": "cf31198069aefc105d93a69a1f6054dc894198c0d0fc62de5dd4b1e479a4a7cd",
+        "persisted": {
+          "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\RESOURCES\\PERF.INF",
+          "bytes": 32,
+          "sha256": "cf31198069aefc105d93a69a1f6054dc894198c0d0fc62de5dd4b1e479a4a7cd"
+        },
+        "bytesMatch": true,
+        "nativeRotatingLog": false
+      },
+      {
+        "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\RESOURCES\\PREFS\\PREFERENCES.OMT",
+        "exportBytes": 8,
+        "exportSha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc",
+        "persisted": {
+          "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\RESOURCES\\PREFS\\PREFERENCES.OMT",
+          "bytes": 8,
+          "sha256": "af5570f5a1810b7af78caf4bc70a660f0df51e42baf91d4de5b2328de0e83dfc"
+        },
+        "bytesMatch": true,
+        "nativeRotatingLog": false
+      },
+      {
+        "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\RESOURCES\\SAVED GAMES\\SAVEGAME0.BRC",
+        "exportBytes": 336,
+        "exportSha256": "b5183e008de32639e9afac7ff740cd4c56a2aa7a71d16e0ecd51a174b2231f07",
+        "persisted": {
+          "name": "C:\\GAMES\\BARBIEPAARDRIJCLUB\\RESOURCES\\SAVED GAMES\\SAVEGAME0.BRC",
+          "bytes": 336,
+          "sha256": "b5183e008de32639e9afac7ff740cd4c56a2aa7a71d16e0ecd51a174b2231f07"
+        },
+        "bytesMatch": true,
+        "nativeRotatingLog": false
+      }
+    ],
+    "meaning": "Actual Download/Restore controls exported local22-file progress and imported it into the separate public origin.20 non-log files remain byte-identical after public reload/startup. Only LOG.TXT and LOG.OLD.TXT rotate through native startup. Local origin was never replaced."
+  },
+  "audio": {
+    "seconds": 24.0,
+    "rms": 0.09838084543183363,
+    "peak": 0.8031441569328308,
+    "silenceAnalysis": [
+      {
+        "jointChannelPeakThreshold": 0,
+        "maximumRunMs": 0.0,
+        "runsAtLeast2ms": [],
+        "interiorRunsAtLeast2ms": 0
+      },
+      {
+        "jointChannelPeakThreshold": 1e-07,
+        "maximumRunMs": 0.020833333333333332,
+        "runsAtLeast2ms": [],
+        "interiorRunsAtLeast2ms": 0
+      },
+      {
+        "jointChannelPeakThreshold": 1e-05,
+        "maximumRunMs": 0.125,
+        "runsAtLeast2ms": [],
+        "interiorRunsAtLeast2ms": 0
+      },
+      {
+        "jointChannelPeakThreshold": 0.001,
+        "maximumRunMs": 0.75,
+        "runsAtLeast2ms": [],
+        "interiorRunsAtLeast2ms": 0
+      }
+    ],
+    "hardware": {
+      "sampleCount": 25,
+      "persistentVoices": [
+        {
+          "handle": 49168,
+          "format": {
+            "tag": 1,
+            "channels": 2,
+            "rate": 22050,
+            "align": 2,
+            "bits": 8
+          },
+          "statuses": [
+            3
+          ],
+          "totalRenderedFrames": 1152000,
+          "maximumAbsoluteAudioClockFrameError": 2.6921043172478676e-10
+        },
+        {
+          "handle": 49169,
+          "format": {
+            "tag": 1,
+            "channels": 2,
+            "rate": 22050,
+            "align": 2,
+            "bits": 8
+          },
+          "statuses": [
+            3
+          ],
+          "totalRenderedFrames": 1152000,
+          "maximumAbsoluteAudioClockFrameError": 2.6921043172478676e-10
+        },
+        {
+          "handle": 49173,
+          "format": {
+            "tag": 1,
+            "channels": 1,
+            "rate": 22050,
+            "align": 1,
+            "bits": 8
+          },
+          "statuses": [
+            3
+          ],
+          "totalRenderedFrames": 1152000,
+          "maximumAbsoluteAudioClockFrameError": 2.6921043172478676e-10
+        }
+      ],
+      "uniqueHandles": [
+        49168,
+        49169,
+        49172,
+        49173,
+        49174,
+        49175,
+        49177,
+        49178,
+        49180,
+        49181,
+        49183,
+        49184,
+        49185,
+        49186,
+        49187
+      ],
+      "maximumSnapshotRetries": 0,
+      "hardwareErrors": [],
+      "eventErrors": []
+    },
+    "report": "active/audio-quality.json"
+  },
+  "diagnosticDispositions": [
+    "Automatic root-site favicon.ico returns404 outside the game folder; no game runtime response fails. Retained explicitly, no production edit.",
+    "Inspector body eviction prevents rereading the large Wasm response through CDP. Independent TLS/412-file published-byte verification binds the Wasm; actual main/worker/audio response hashes also match.",
+    "Canonical navigation reaches active Race. Its initial recording attempt stops because __audioCapture is intentionally absent without ?debug. The retained observer failure is not a game failure; the complete recorded pass uses the same public build with ?debug.",
+    "A first save-dialog observer used a one-shot listener and raced dialog dismissal; retry with a persistent listener succeeded. No game or source change.",
+    "REPL array reassignment did not update event-handler closures. Retained original monitor arrays were recovered with a synchronous harness-only listener probe, excluded from the saved records."
+  ],
+  "limitations": [
+    "This is the actual mixed browser graph recorded through Opus, not a bit-exact lossless device capture.",
+    "A missing or repeated individual voice can be masked by other voices. No global silence is not proof of every voice sample.",
+    "Near-silence is classified by both channels simultaneously; a recording-edge fade is separate from an interior dropout.",
+    "No silence is automatically called a defect: native intentional rests and transitions require source/scene context.",
+    "One-second shared-counter observations establish hardware progress, not sample-by-sample producer freshness.",
+    "AudioWorklet was not throttled; calibrated slowdown applies to the page and native game worker. Independent kernel headroom is reported separately.",
+    "Headless Chrome157 desktop/SwiftShader,800x360CSS,DPR2; no physical-device claim.",
+    "Public check uses normal CPU only. Required8x calibrated performance is the separate final local same-build report.",
+    "Only the same representative Race was played; full-game audio-only verification remains a separate artifact."
+  ],
+  "evidenceSha256": {
+    "evidence/hosting/browser-race/local-profile-export.json": "15f10950eebb07e2ef0f40d4fd10785a8858ff2b10e32db990c4f59d5d1fa5a5",
+    "evidence/hosting/browser-race/01-public-import-state.png": "37a0d249fe1283ef8e8b2bf9373424a0120c1ada076822b95b0a55d58b417789",
+    "evidence/hosting/browser-race/02-public-restored.png": "a45effe7bf00aa05b7ab7ce19d7b9bfcbacb33874f934cc16cf69e53b17aacfe",
+    "evidence/hosting/browser-race/03-public-startup.png": "4a4fe7d4e15587280bc13fabb440da386b45fe510f4c7727c517519ca25dc8a2",
+    "evidence/hosting/browser-race/04-public-options.png": "9472e8101289be1940448158906080b7bd28815777abb8bf3172b9094e8ef508",
+    "evidence/hosting/browser-race/05-public-preferences.png": "934f6ebc1e7b08455630d03b113d7ead3b164f58c8a09d2931f0c983dae0d9b7",
+    "evidence/hosting/browser-race/06-public-sign-in.png": "75598a4c05095fd3770946df9a67236e25016d2a645b5566bac5ead87508c4f9",
+    "evidence/hosting/browser-race/07-public-selected-rider.png": "a7e8a1ff51e7877c54478be085252a82b9da23b3980580650e78e7b7f31186f1",
+    "evidence/hosting/browser-race/08-public-stable.png": "61c9d46cc23a74601daf7292c30ca797a2fd67476b25d4811cedea59675b6aa8",
+    "evidence/hosting/browser-race/09-public-teresa-invitation.png": "11770715cfb5b0f29aca412d0c0a2bf3d73389db7c782a3b490a28e8d18758df",
+    "evidence/hosting/browser-race/10-public-starting-line.png": "1ed232d55cd8ebca8ff86e41966cdadc5580ccbc24e5c95238f70b6fd488bfd4",
+    "evidence/hosting/browser-race/active-start.json": "1e2fd5af9fc907de7e0c03b7ae399184524dd6fef7e8d36ac0dea3881a889c93",
+    "evidence/hosting/browser-race/canonical-first-pass.json": "3fdf49e6252e4a8b362d73eb5535717cd7b54e4c82f62b6f0b41d5feb9265891",
+    "evidence/hosting/browser-race/11-public-recording-preferences.png": "934f6ebc1e7b08455630d03b113d7ead3b164f58c8a09d2931f0c983dae0d9b7",
+    "evidence/hosting/browser-race/12-public-recording-invitation.png": "c24a468331b98a4c1f81d19cebdee3ffa62f43af7a5eb96f02647602a3986e9a",
+    "evidence/hosting/browser-race/recorded-active-start.json": "24278e24701a9aa2dcae1ea95d7193556b2a471a68a6de13c5efd5c23bcd4c6e",
+    "evidence/hosting/browser-race/13-public-finish-check.png": "6f260c5dbd5155f295fe38a418ab64250fb5b2bdb99c51e50e7ad7c6e8017d03",
+    "evidence/hosting/browser-race/14-public-returned-stable.png": "39b6641edcef5b1abca82700f3d6c6e1646571f5dd3d230e477e09b6a8d9673e",
+    "evidence/hosting/browser-race/15-public-quit-confirmation.png": "f77bb400de490abb0cc1509de8d16b306ae9ba1941c48821e8ca8d8342b379a1",
+    "evidence/hosting/browser-race/16-public-normal-exit.png": "6113c2e6e42cc76bebf6f12bd7fc81b9c4c72890523f551936fd0a5cc0372783",
+    "evidence/hosting/browser-race/browser-record.json": "99c2548c798b43521f5d9d987273a3e9bdaada31231fcc0d0b0f5267299f750c",
+    "evidence/hosting/browser-race/canonical-observer-unavailable/before.png": "316374f0fbaee07f423081612aa289814c6bd221ca2fc8a2865ae02e01cbcbb4",
+    "evidence/hosting/browser-race/canonical-observer-unavailable/interruption.json": "4e8abb66c78eb58924486d4fe5ded4d992269f93b909be2ad618a1a65192bb61",
+    "evidence/hosting/browser-race/active/before.png": "fdd6375e414c7aa77c6e2640caa06e46e0ac44c4f74312397f59c592b2f5ed91",
+    "evidence/hosting/browser-race/active/live-input-trace.json": "6a06dc7d548b184a2b5d161f623ecd74d827c91af32f2ce528a9323a9da7c3dd",
+    "evidence/hosting/browser-race/active/hardware-timeline.json": "5d9856bb08c83e2417d6648631a52e96c9ef7798e02f18e93b02f22e8c95f71a",
+    "evidence/hosting/browser-race/active/audio.webm": "ae4e9a9bd96fbc533ff0f23777146c06e227489b0e702bbf4c4176a5af9ede8c",
+    "evidence/hosting/browser-race/active/audio-events.json": "cdd9c6c2f4b375d46a90459e8cc58145b6cd77e426d1619d9071adb89b6a0305",
+    "evidence/hosting/browser-race/active/after.png": "43662d1c72749ec2d7975cb49271dd0a6a80e6b85b4e2fa873cd9b946c6e8159",
+    "evidence/hosting/browser-race/active/measurement.json": "81fe1bde676451136be073766bf7120d05621d11c8195dd44f811bd26b72a563",
+    "evidence/hosting/browser-race/active/audio-quality.json": "25c24a960d1d364b53703a1748e47136a485d4e84f6ebdb619aad12c865d7724",
+    "evidence/hosting/public-integrity.json": "25736af1d497b0431c06d585a0f13e58a9f0295683fa2cf1e7f59068f3db0e1d",
+    "tools/performance/verify-public-race.py": "d71dc5d183b3c19189f24fd8167e8822b76c0ed799df34bdea89290ebf667394",
+    "tools/performance/verify-race-ring.py": "80e2b8f252924b4d9ed30da248bd45f9932e3b04fb20d259ed8d70200020c47e"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "problem": "Host EH-guard thunk inferred zero cleanup for a native frame-sharing tail epilogue",
+  "function": "0044cd20",
+  "epilogue": "0044cfd3",
+  "ret": "0044cff0",
+  "ret_bytes": "c20c00",
+  "native_argument_cleanup": 12,
+  "old_metadata_cleanup": 0,
+  "effect": "44d400 returned ESI=801a68 instead of180ab00, causing second path lookup through invalid626e6961",
+  "evidence": [
+    "tools/recomp/out/startup-trace.log",
+    "evidence/browser/recomp-startup-probe3/native-failure.json",
+    "original-game-decompiled/decompiled/brc_exe__8ee045a38189/disassembly.asm"
+  ],
+  "regression": "tools/recomp/test_native_lowering.py entry_tail_epilogue",
+  "old_wasm_sha256": "5e6265fc93a8dbe7f0f6cedb3c76457a9135a7056cee0530a1879809e013b820",
+  "native_sha256": "8ee045a381892bb0d9777b55aacd5e5894ef8110fad609204d6450d70e604782",
+  "corrected_wasm_sha256": "f54b7bc2fc87faf8df4a81574ed228bb7803a5f475b33f9837bb7c99f41241c8",
+  "validation": {
+    "startup_virtual_seconds": 6,
+    "native_archive_calls_completed": 8,
+    "render_presents": 388,
+    "audio_buffers": 12,
+    "audio_bytes": 23728,
+    "runtime_error": false,
+    "log": "tools/recomp/out/startup-fixed.log",
+    "output": "evidence/browser/recomp-startup-fixed"
+  }
+}

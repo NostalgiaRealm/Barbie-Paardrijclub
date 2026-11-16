@@ -1,0 +1,140 @@
+{
+  "name": "close-stops-sources",
+  "spec": {
+    "rate": 22050,
+    "bits": 16,
+    "channels": 2,
+    "seconds": 1.2,
+    "frequencies": [
+      440,
+      880
+    ]
+  },
+  "masterVolume": 100,
+  "deviceVolume": [
+    1,
+    1
+  ],
+  "mute": false,
+  "interrupt": "close",
+  "queued": null,
+  "queuedJitterMs": 0,
+  "submitted": {
+    "running": false,
+    "paused": false,
+    "frame": 0,
+    "audio": {
+      "submits": 12,
+      "seconds": 7.500045351473923,
+      "resets": 1,
+      "context": "running",
+      "time": 9.706666666666667,
+      "devices": [
+        {
+          "handle": 100,
+          "sources": 1,
+          "queuedSeconds": 1.2393049316406248
+        }
+      ]
+    }
+  },
+  "ended": {
+    "running": false,
+    "paused": false,
+    "frame": 0,
+    "audio": {
+      "submits": 12,
+      "seconds": 7.500045351473923,
+      "resets": 1,
+      "context": "running",
+      "time": 10.282666666666668,
+      "devices": []
+    }
+  },
+  "mimeType": "audio/webm;codecs=opus",
+  "events": [
+    {
+      "event": "capture-start",
+      "wallMs": 0.015000000596046448,
+      "audioTime": 9.589333333333334
+    },
+    {
+      "event": "open",
+      "wallMs": 122.73000000417233,
+      "audioTime": 9.706666666666667,
+      "device": 100,
+      "fmt": {
+        "rate": 22050,
+        "bits": 16,
+        "channels": 2,
+        "align": 4
+      }
+    },
+    {
+      "event": "volume",
+      "wallMs": 122.73499999940395,
+      "audioTime": 9.706666666666667,
+      "device": 100
+    },
+    {
+      "event": "fixture",
+      "wallMs": 122.73999999463558,
+      "audioTime": 9.706666666666667,
+      "name": "close-stops-sources",
+      "spec": {
+        "rate": 22050,
+        "bits": 16,
+        "channels": 2,
+        "seconds": 1.2,
+        "frequencies": [
+          440,
+          880
+        ]
+      },
+      "deviceVolume": [
+        1,
+        1
+      ],
+      "expectedTargetEpochMs": 1794597225877.555
+    },
+    {
+      "event": "submit",
+      "wallMs": 122.73999999463558,
+      "audioTime": 9.706666666666667,
+      "device": 100,
+      "bytes": 105840,
+      "targetEpochMs": 1794597225877.555
+    },
+    {
+      "event": "scheduled",
+      "wallMs": 123.43500000238419,
+      "audioTime": 9.706666666666667,
+      "device": 100,
+      "when": 9.745971598307293,
+      "frames": 26460,
+      "rate": 22050,
+      "channels": 2
+    },
+    {
+      "event": "fixture-interrupt",
+      "wallMs": 474.1449999958277,
+      "audioTime": 10.058666666666667,
+      "op": "close"
+    },
+    {
+      "event": "close",
+      "wallMs": 474.16499999165535,
+      "audioTime": 10.058666666666667,
+      "device": 100
+    },
+    {
+      "event": "capture-stop",
+      "wallMs": 696.359999999404,
+      "audioTime": 10.282666666666668
+    }
+  ],
+  "webm": "evidence/audio-host/browser-output/close-stops-sources.webm",
+  "wav": "evidence/audio-host/browser-output/close-stops-sources.wav",
+  "webmSha256": "10fd677b29e9924ec70b1c99570089a5738d563384dc9d0b5dc3bd4707e587d5",
+  "wavSha256": "52d0e0b16bf67c1e410e84d7a3afdefce00b9b2e86d1ae2ca0edab986650c3b3"
+}
