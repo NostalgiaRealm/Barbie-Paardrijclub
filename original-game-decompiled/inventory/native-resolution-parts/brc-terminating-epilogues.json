@@ -1,0 +1,18 @@
+[
+  {
+    "module": "brc_exe__8ee045a38189",
+    "kind": "instructions-outside-functions",
+    "address": "007de703",
+    "status": "resolved",
+    "evidence": "decompiled/brc_exe__8ee045a38189/disassembly.asm; analysis-history/brc_exe__8ee045a38189/initial-export/unreachable_after_noreturn.csv",
+    "explanation": "Compiler epilogue after process termination, retained as complete disassembly rather than invented function: __exit(0x7e00e2) invokes termination with return-mode argument zero; 0x7e00f3 conditionally runs cleanup then ExitProcess at0x7e0184"
+  },
+  {
+    "module": "brc_exe__8ee045a38189",
+    "kind": "instructions-outside-functions",
+    "address": "007de729",
+    "status": "resolved",
+    "evidence": "decompiled/brc_exe__8ee045a38189/disassembly.asm; analysis-history/brc_exe__8ee045a38189/initial-export/unreachable_after_noreturn.csv",
+    "explanation": "Compiler epilogue after process termination, retained as complete disassembly rather than invented function: immediately after original KERNEL32 ExitProcess call at0x7de723"
+  }
+]

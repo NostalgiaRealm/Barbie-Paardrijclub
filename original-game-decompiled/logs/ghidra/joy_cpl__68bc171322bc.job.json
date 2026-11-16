@@ -1,0 +1,182 @@
+{
+  "id": "joy_cpl__68bc171322bc",
+  "input": "original/disc/DirectX/joy.cpl",
+  "sha256": "68bc171322bc7b9cc2a4b4b1c6aad4134b52edf7e2fb9ef8ec032d6e8c7e13e0",
+  "rc": 0,
+  "seconds": 38.3,
+  "command": [
+    "systemd-run",
+    "--user",
+    "--scope",
+    "-q",
+    "-p",
+    "MemoryMax=6G",
+    "-p",
+    "MemorySwapMax=0",
+    "env",
+    "GHIDRA_HEADLESS_MAXMEM=2G",
+    "/home/rick/.local/bin/ghidra-headless",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/analysis-projects/joy_cpl__68bc171322bc",
+    "analysis",
+    "-import",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/joy.cpl",
+    "-overwrite",
+    "-scriptPath",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra",
+    "-preScript",
+    "ConfigureAnalysis.java",
+    "standard",
+    "-max-cpu",
+    "4",
+    "-analysisTimeoutPerFile",
+    "7200",
+    "-postScript",
+    "RecoverGaps.java",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/joy_cpl__68bc171322bc",
+    "1",
+    "-postScript",
+    "ExportModule.java",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/joy_cpl__68bc171322bc",
+    "1",
+    "2"
+  ],
+  "signature": {
+    "sha256": "68bc171322bc7b9cc2a4b4b1c6aad4134b52edf7e2fb9ef8ec032d6e8c7e13e0",
+    "scripts": {
+      "ConfigureAnalysis.java": "42d2dfcbdefbe197bc5cc2b94389d141bc4e44e05ce9d9990e40dccfbeb87354",
+      "ExportModule.java": "716a24ffbf56b3fb191213a421dce052b82ddeaab2444b7adcec161f31487856",
+      "RecoverGaps.java": "fbb4836468c74472998d1b7e47ca33dfa348ab73c45d25def56c6301186fc4d6",
+      "SplitNonCode.java": "4c23c733ec9b0279b48c3a2aba0a7fb1a751653cad78d52b633bd51524c4020e"
+    },
+    "analysis_mode": "standard"
+  },
+  "complete_export": true,
+  "summary": {
+    "program": "joy.cpl",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "windows",
+    "image_base": "2bfd0000",
+    "ghidra_version": "12.1.4",
+    "functions": 1134,
+    "decompiled": 1134,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 2209,
+    "instructions": 22448,
+    "executable_bytes": 69120,
+    "executable_bytes_without_instructions": 3492,
+    "gap_padding_bytes": 1866,
+    "gap_defined_data_bytes": 1409,
+    "gap_ambiguous_bytes": 8,
+    "instruction_bytes_outside_functions": 15,
+    "unreachable_after_noreturn_regions": 0,
+    "unreachable_after_noreturn_bytes": 0,
+    "error_bookmarks": 4
+  },
+  "initial_summary": {
+    "program": "joy.cpl",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "windows",
+    "image_base": "2bfd0000",
+    "ghidra_version": "12.1.4",
+    "functions": 1136,
+    "decompiled": 1136,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 2209,
+    "instructions": 22448,
+    "executable_bytes": 69120,
+    "executable_bytes_without_instructions": 3492,
+    "gap_padding_bytes": 1866,
+    "gap_defined_data_bytes": 562,
+    "gap_ambiguous_bytes": 84,
+    "instruction_bytes_outside_functions": 19,
+    "unreachable_after_noreturn_regions": 5,
+    "unreachable_after_noreturn_bytes": 15,
+    "error_bookmarks": 4
+  },
+  "post_corrections": [
+    {
+      "tag": "compiler-data",
+      "input_snapshots": [
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/compiler-data/joy_cpl__68bc171322bc/data-ranges.tsv",
+          "snapshot": "correction-inputs/data-0-data-ranges.tsv",
+          "sha256": "ae7f45e1cb24d7d90329e5632b277d479823c764320b9bcd2d0f1a676b9dc573"
+        }
+      ],
+      "inputs": {
+        "data": [
+          "inventory/compiler-data/joy_cpl__68bc171322bc/data-ranges.tsv"
+        ],
+        "code": [],
+        "seeds": null
+      },
+      "log": "logs/ghidra/joy_cpl__68bc171322bc.compiler-data.log",
+      "summary": {
+        "program": "joy.cpl",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "2bfd0000",
+        "ghidra_version": "12.1.4",
+        "functions": 1132,
+        "decompiled": 1132,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 2209,
+        "instructions": 22444,
+        "executable_bytes": 69120,
+        "executable_bytes_without_instructions": 3504,
+        "gap_padding_bytes": 1866,
+        "gap_defined_data_bytes": 1409,
+        "gap_ambiguous_bytes": 20,
+        "instruction_bytes_outside_functions": 15,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 4
+      }
+    },
+    {
+      "tag": "native-filters",
+      "input_snapshots": [
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/crt-filter-evidence/joy_cpl__68bc171322bc/seeds.tsv",
+          "snapshot": "correction-inputs/seeds-0-seeds.tsv",
+          "sha256": "0b238831a93265a32d292dceaab0a94355d41e828800ee31e3a4b6d5a4875022"
+        }
+      ],
+      "inputs": {
+        "data": [],
+        "code": [],
+        "seeds": "inventory/crt-filter-evidence/joy_cpl__68bc171322bc/seeds.tsv"
+      },
+      "log": "logs/ghidra/joy_cpl__68bc171322bc.native-filters.log",
+      "summary": {
+        "program": "joy.cpl",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "2bfd0000",
+        "ghidra_version": "12.1.4",
+        "functions": 1134,
+        "decompiled": 1134,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 2209,
+        "instructions": 22448,
+        "executable_bytes": 69120,
+        "executable_bytes_without_instructions": 3492,
+        "gap_padding_bytes": 1866,
+        "gap_defined_data_bytes": 1409,
+        "gap_ambiguous_bytes": 8,
+        "instruction_bytes_outside_functions": 15,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 4
+      }
+    }
+  ]
+}

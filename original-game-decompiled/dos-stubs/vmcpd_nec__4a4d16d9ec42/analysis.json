@@ -1,0 +1,23 @@
+{
+  "module_id": "vmcpd_nec__4a4d16d9ec42",
+  "source": "original/disc/DirectX/vmcpd.nec",
+  "source_sha256": "4a4d16d9ec4205e9a427d4c834ad18755f6129d9f5ed8cdb293642f78fe1298c",
+  "dos_image_file_offset": 64,
+  "dos_entry_file_offset": 64,
+  "native_header_offset": 128,
+  "relocation_count": 0,
+  "header_cs": 0,
+  "header_ip": 0,
+  "header_ss": 0,
+  "header_sp": 184,
+  "code_size": 14,
+  "instruction_count": 7,
+  "code_sha256": "9aa2d7dfd1aababa3338bc0b1ddc0c68c9c1c5b94e32ab192f0b8dbb64827ece",
+  "preserved_stub_sha256": "bb4f027953f252021715c2e500731ced204150ab68ee6610a17ae9f71a20adb2",
+  "message_segment_offset": 14,
+  "message": "This program cannot be run in DOS mode.\r\n",
+  "message_terminator_segment_offset": 55,
+  "terminal_instruction": "INT21 AX=4c01",
+  "unresolved_code_paths": 0,
+  "reconstruction": "dos-stubs/vmcpd_nec__4a4d16d9ec42/reconstructed.c"
+}

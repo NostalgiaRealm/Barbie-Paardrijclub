@@ -1,0 +1,301 @@
+{
+  "version": 5,
+  "code_start": 8,
+  "symbol_table_offset": 92,
+  "symbols": [
+    {
+      "index": 0,
+      "type": 0,
+      "name": "faded",
+      "offset": 96
+    },
+    {
+      "index": 1,
+      "type": 1,
+      "name": "mystery1",
+      "offset": 113
+    }
+  ],
+  "parsed_bytes": 133,
+  "trailing_bytes": 3,
+  "trailing_hex": "eaeaf8",
+  "status": "all-opcode-boundaries-and-native-handlers-recovered; see native handlers for exact behavior",
+  "member": {
+    "type": "SCR ",
+    "id": 0,
+    "directory_type_order": 3,
+    "directory_member_order": 0,
+    "directory_entry_offset": 899184,
+    "offset": 328683,
+    "size": 136,
+    "sha256": "3431288ea836909e40b4df30541a321f2661adffe176db0ae11606acbd74f0f2",
+    "name": "music",
+    "extracted_path": "original-game-decompiled/authored-content/archives/hclogonode/members/SCR_00000000.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/hclogonode.omt",
+    "archive_sha256": "9416878fbb1b3f10cb3d5bc08b63fdc01d5c84a59e5112bccc2f13e4e9998428"
+  },
+  "instructions": [
+    {
+      "offset": 8,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": 0.0,
+      "raw_hex": "010000000000"
+    },
+    {
+      "offset": 14,
+      "opcode": 3,
+      "label": "PUSH_SYMBOL_INDEX",
+      "handler_address": "0x459e1e",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 0,
+      "symbol": {
+        "index": 0,
+        "type": 0,
+        "name": "faded",
+        "offset": 96
+      },
+      "raw_hex": "03000000"
+    },
+    {
+      "offset": 18,
+      "opcode": 13,
+      "label": "ASSIGN_SYMBOL_FLOAT",
+      "handler_address": "0x459f5f",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "0d00"
+    },
+    {
+      "offset": 20,
+      "opcode": 5,
+      "label": "POP_FLOAT",
+      "handler_address": "0x459e3c",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "0500"
+    },
+    {
+      "offset": 22,
+      "opcode": 4,
+      "label": "LOAD_SYMBOL_FLOAT",
+      "handler_address": "0x459df4",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 0,
+      "symbol": {
+        "index": 0,
+        "type": 0,
+        "name": "faded",
+        "offset": 96
+      },
+      "raw_hex": "04000000"
+    },
+    {
+      "offset": 26,
+      "opcode": 29,
+      "label": "LOGICAL_NOT",
+      "handler_address": "0x45a354",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "1d00"
+    },
+    {
+      "offset": 28,
+      "opcode": 2,
+      "label": "PUSH_INT16",
+      "handler_address": "0x459dda",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 48,
+      "raw_hex": "02003000"
+    },
+    {
+      "offset": 32,
+      "opcode": 8,
+      "label": "JUMP_IF_ZERO_FROM_STACK",
+      "handler_address": "0x459e72",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "0800"
+    },
+    {
+      "offset": 34,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": 1.0,
+      "raw_hex": "01000000803f"
+    },
+    {
+      "offset": 40,
+      "opcode": 95,
+      "label": "DELAY_MILLISECONDS",
+      "handler_address": "0x45b7a0",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "5f00"
+    },
+    {
+      "offset": 42,
+      "opcode": 2,
+      "label": "PUSH_INT16",
+      "handler_address": "0x459dda",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 22,
+      "raw_hex": "02001600"
+    },
+    {
+      "offset": 46,
+      "opcode": 9,
+      "label": "JUMP_FROM_STACK",
+      "handler_address": "0x459eaf",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "0900"
+    },
+    {
+      "offset": 48,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": 1.0,
+      "raw_hex": "01000000803f"
+    },
+    {
+      "offset": 54,
+      "opcode": 3,
+      "label": "PUSH_SYMBOL_INDEX",
+      "handler_address": "0x459e1e",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 1,
+      "symbol": {
+        "index": 1,
+        "type": 1,
+        "name": "mystery1",
+        "offset": 113
+      },
+      "raw_hex": "03000100"
+    },
+    {
+      "offset": 58,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": -1.0,
+      "raw_hex": "0100000080bf"
+    },
+    {
+      "offset": 64,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": -1.0,
+      "raw_hex": "0100000080bf"
+    },
+    {
+      "offset": 70,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": 0.0,
+      "raw_hex": "010000000000"
+    },
+    {
+      "offset": 76,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": 0.0,
+      "raw_hex": "010000000000"
+    },
+    {
+      "offset": 82,
+      "opcode": 62,
+      "label": "PLAY_SOUND",
+      "handler_address": "0x45b2fd",
+      "dispatch_function": "0x45b200",
+      "table_address": "0x45b534",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "3e00"
+    },
+    {
+      "offset": 84,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": 2000.0,
+      "raw_hex": "01000000fa44"
+    },
+    {
+      "offset": 90,
+      "opcode": 95,
+      "label": "DELAY_MILLISECONDS",
+      "handler_address": "0x45b7a0",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "5f00"
+    }
+  ]
+}

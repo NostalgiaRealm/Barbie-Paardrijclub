@@ -1,0 +1,88 @@
+{
+  "code": [
+    {
+      "start": "1000:0012",
+      "name": "recovered_runtime_gate_0012",
+      "evidence": "Register-saving runtime gate; branch targets0030/0042/0054",
+      "clear_end": "1000:0048"
+    },
+    {
+      "start": "1000:002b",
+      "name": "recovered_runtime_gate_002b",
+      "evidence": "XOR AX,AX; RETF alternate entry embedded in runtime gate"
+    },
+    {
+      "start": "1000:0034",
+      "name": "recovered_runtime_gate_0034",
+      "evidence": "Native CALLF runtime helper and conditional return entry"
+    },
+    {
+      "start": "1000:07cb",
+      "name": "recovered_runtime_entry_07cb",
+      "evidence": "MOV AX,DS; NOP; INC BP; PUSH BP; MOV BP,SP precedes previously recognized body07da",
+      "remove_function": "1000:07da"
+    },
+    {
+      "start": "1000:0819",
+      "name": "recovered_runtime_cleanup_0819",
+      "evidence": "DOS interrupt-vector restoration cleanup ends RET0841"
+    },
+    {
+      "start": "1000:0a0b",
+      "name": "recovered_wrapper_0a0b",
+      "evidence": "XOR AH,AH; CALL0a11; RETF wrapper"
+    },
+    {
+      "start": "1000:11ce",
+      "name": "recovered_stack_entry_11ce",
+      "evidence": "MOV AX,-4; PUSH CS; CALL13aa into explicit far stack helper; identity inferred"
+    },
+    {
+      "start": "1000:1326",
+      "name": "recovered_shared_tail_1326",
+      "evidence": "MOV stack arguments and LDS followed by existing shared conversion tail; function boundary inferred"
+    },
+    {
+      "start": "1000:138a",
+      "name": "recovered_stack_near_138a",
+      "evidence": "Near dynamic stack allocation helper; SP adjustment and JMP BX"
+    },
+    {
+      "start": "1000:13aa",
+      "name": "recovered_stack_far_13aa",
+      "evidence": "Far dynamic stack allocation helper; restores CS/IP and RETF"
+    },
+    {
+      "start": "1000:13e4",
+      "name": "recovered_runtime_error_13e4",
+      "evidence": "CALLF12c8; MOV DS,AX; MOV AX,3 then shared error tail13ee"
+    }
+  ],
+  "data": [
+    {
+      "start": "1000:0000",
+      "size": 18,
+      "evidence": "Runtime writable header: zero fields plus selector field at0010"
+    },
+    {
+      "start": "1000:0049",
+      "size": 11,
+      "evidence": "CDD signature and offset metadata between branch-around code and entry0054"
+    },
+    {
+      "start": "1010:0072",
+      "size": 12,
+      "evidence": "Three relocated far procedure pointers in thunk record"
+    },
+    {
+      "start": "1010:0071",
+      "size": 13,
+      "evidence": "Alignment byte followed by three relocated far procedure pointers"
+    },
+    {
+      "start": "1018:0000",
+      "size": 477,
+      "evidence": "Entire literal-only segment: driver filenames, settings/registry names, diagnostics and table values"
+    }
+  ]
+}

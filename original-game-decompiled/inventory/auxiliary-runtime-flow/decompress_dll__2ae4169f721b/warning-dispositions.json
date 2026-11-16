@@ -1,0 +1,20 @@
+{
+  "module": "decompress_dll__2ae4169f721b",
+  "input_sha256": "2ae4169f721beb389a661e6dbb18bc84ef38556af1f46807da9d87aec2a6f06f",
+  "canonical_c_sha256": "d83c3802778f91a5aa4bf9c6b79705ffa74d8b7265c7a9e7a6a74299f892daf0",
+  "original_assembly_sha256": "b31f2ab506e77f0e0fa22afae5618a45e7c1c9cb48a1e0484fd98515bc31d4e2",
+  "diagnostics": [
+    {
+      "function": "011043f0",
+      "address": null,
+      "warning": "Unable to track spacebase fully for stack",
+      "classification": "decompiler-type-or-stack-limit",
+      "status": "preserved-diagnostic",
+      "evidence": "Original function assembly and supplementary C retained for nonstandard stack/type propagation. This diagnostic is not treated as proof that inferred types are exact or recovered C is buildable.",
+      "original_function": "inventory/auxiliary-runtime-flow/decompress_dll__2ae4169f721b/original-warning-functions.asm#011043f0",
+      "c_file": "functions/011043f0_recovered_code_011043f0.c",
+      "c_sha256": "7aa7ef57c73fe01e0c368d3c6b338a7e503116febfe270b138cdbcb46d9a9f0d"
+    }
+  ],
+  "open": []
+}

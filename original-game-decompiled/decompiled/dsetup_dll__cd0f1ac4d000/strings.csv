@@ -1,0 +1,2468 @@
+address,length,type,value,referenced_from_functions
+10001360,24,string,Windows DirectX Setup,
+10005654,11,TerminatedCString,DSETUP.dll,100055ac
+1000565f,26,TerminatedCString,DirectXDeviceDriverSetupA,10005600
+10005679,26,TerminatedCString,DirectXDeviceDriverSetupW,10005604
+10005693,18,TerminatedCString,DirectXLoadString,10005608
+100056a5,28,TerminatedCString,DirectXRegisterApplicationA,1000560c
+100056c1,28,TerminatedCString,DirectXRegisterApplicationW,10005610
+100056dd,14,TerminatedCString,DirectXSetupA,10005614
+100056eb,21,TerminatedCString,DirectXSetupCallback,10005618
+10005700,27,TerminatedCString,DirectXSetupGetFileVersion,1000561c
+1000571b,23,TerminatedCString,DirectXSetupGetVersion,10005620
+10005732,20,TerminatedCString,DirectXSetupIsJapan,10005624
+10005746,23,TerminatedCString,DirectXSetupIsJapanNec,10005628
+1000575d,24,TerminatedCString,DirectXSetupSetCallback,1000562c
+10005775,14,TerminatedCString,DirectXSetupW,10005630
+10005783,29,TerminatedCString,DirectXUnRegisterApplication,10005634
+1000603f,21,string,\DSETUP DLL Mutex,
+10006054,8,string,Version,100014d0
+1000605c,27,string,software\microsoft\directx,100014d0
+10006078,25,string,"Couldn't CreateSurface
+",10001570
+10006094,26,string,"Couldn't Set coop level
+",10001570
+100060b0,21,string,"Couldn't QI DDraw2
+",10001570
+100060c8,24,string,"Couldn't create DDraw
+",10001570
+100060e0,29,string,"Couldn't LoadLibrary DDraw
+",10001570
+10006100,17,string,DirectDrawCreate,10001570
+10006114,10,string,\DRAW.DLL,10001570
+10006120,39,string,"Couldn't GetProcAddress DInputCreate
+",10001570
+10006148,19,string,DirectInputCreateA,10001570
+1000615c,30,string,"Couldn't LoadLibrary DInput
+",10001570
+1000617c,12,string,\DINPUT.DLL,10001570
+10006188,26,string,iDirectXDeviceDriverSetup,10001ba0
+100061a4,14,string,iDirectXSetup,10001ba0
+100061b4,13,string,DSETUP32.DLL,10001ba0
+100061d0,43,string,SOFTWARE\Microsoft\DirectPlay\Applications,10002850
+10006214,6,string,IsTNT,10002e40
+1000621c,13,string,kernel32.dll,10002e40
+100064c0,16,string,runtime error ,
+100064d4,16,string,"TLOSS error
+",
+100064e4,16,string,"SING error
+",
+100064f4,16,string,"DOMAIN error
+",
+10006504,56,string,"R6027
+- not enough space for lowio initialization
+",
+1000653c,56,string,"R6026
+- not enough space for stdio initialization
+",
+10006574,40,string,"R6025
+- pure virtual function call
+",
+1000659c,56,string,"R6024
+- not enough space for _onexit/atexit table
+",
+100065d4,44,string,"R6019
+- unable to open console device
+",
+10006600,36,string,"R6018
+- unexpected heap error
+",
+10006624,48,string,"R6017
+- unexpected multithread lock error
+",
+10006654,44,string,"R6016
+- not enough space for thread data
+",
+10006680,36,string,"
+abnormal program termination
+",
+100066a4,44,string,"R6009
+- not enough space for environment
+",10004040;1000673c
+100066d0,44,string,"R6008
+- not enough space for arguments
+",
+100066fc,40,string,"R6002
+- floating point not loaded
+",
+100067b4,37,string,Microsoft Visual C++ Runtime Library,10004040
+100067e0,28,string,"Runtime Error!
+
+Program: ",10004040
+10006800,24,string,<program name unknown>,10004040
+10006ba0,19,string,GetLastActivePopup,100045e0
+10006bb4,16,string,GetActiveWindow,100045e0
+10006bc4,12,string,MessageBoxA,100045e0
+10006bd0,11,string,user32.dll,100045e0
+10006e80,40,string,"Assertion failed: %s, file %s, line %d
+",
+10007038,14,unicode,(null),10007054
+10007048,7,string,(null),10007050
+10009386,12,TerminatedCString,CloseHandle,
+10009394,13,TerminatedCString,GetLastError,
+100093a4,13,TerminatedCString,CreateMutexA,
+100093b4,12,TerminatedCString,FreeLibrary,
+100093c2,21,TerminatedCString,SetCurrentDirectoryA,
+100093da,19,TerminatedCString,OutputDebugStringA,
+100093f0,14,TerminatedCString,RtlZeroMemory,
+10009400,15,TerminatedCString,GetProcAddress,
+10009412,9,TerminatedCString,lstrcpyA,
+1000941e,13,TerminatedCString,LoadLibraryA,
+1000942e,9,TerminatedCString,lstrcatA,
+1000943a,14,TerminatedCString,GetVersionExA,
+1000944a,20,TerminatedCString,GetSystemDirectoryA,
+10009460,21,TerminatedCString,GetCurrentDirectoryA,
+10009478,19,TerminatedCString,GetModuleFileNameA,
+1000948e,10,TerminatedCString,LocalFree,
+1000949a,11,TerminatedCString,LocalAlloc,
+100094a8,18,TerminatedCString,GetDiskFreeSpaceA,
+100094bc,21,TerminatedCString,GetWindowsDirectoryA,
+100094d4,9,TerminatedCString,lstrlenA,
+100094e0,20,TerminatedCString,WideCharToMultiByte,
+100094f6,9,TerminatedCString,lstrlenW,
+10009502,9,TerminatedCString,lstrcmpA,
+1000950e,21,TerminatedCString,GetSystemDefaultLCID,
+10009526,16,TerminatedCString,IsBadStringPtrA,
+10009538,13,TerminatedCString,IsBadReadPtr,
+10009548,16,TerminatedCString,IsBadStringPtrW,
+1000955a,16,TerminatedCString,GetCommandLineA,
+1000956c,17,TerminatedCString,GetModuleHandleA,
+10009580,11,TerminatedCString,GetVersion,
+1000958e,12,TerminatedCString,ExitProcess,
+1000959c,19,TerminatedCString,GetCurrentThreadId,
+100095b2,12,TerminatedCString,TlsSetValue,
+100095c0,9,TerminatedCString,TlsAlloc,
+100095cc,8,TerminatedCString,TlsFree,
+100095d6,13,TerminatedCString,SetLastError,
+100095e6,12,TerminatedCString,TlsGetValue,
+100095f4,11,TerminatedCString,HeapCreate,
+10009602,12,TerminatedCString,HeapDestroy,
+10009610,15,TerminatedCString,SetHandleCount,
+10009622,12,TerminatedCString,GetFileType,
+10009630,13,TerminatedCString,GetStdHandle,
+10009640,16,TerminatedCString,GetStartupInfoA,
+10009652,22,TerminatedCString,DeleteCriticalSection,
+1000966a,10,TerminatedCString,GetCPInfo,
+10009676,7,TerminatedCString,GetACP,
+10009680,9,TerminatedCString,GetOEMCP,
+1000968c,24,TerminatedCString,FreeEnvironmentStringsA,
+100096a6,20,TerminatedCString,MultiByteToWideChar,
+100096bc,22,TerminatedCString,GetEnvironmentStrings,
+100096d4,24,TerminatedCString,FreeEnvironmentStringsW,
+100096ee,23,TerminatedCString,GetEnvironmentStringsW,
+10009708,10,TerminatedCString,WriteFile,
+10009714,26,TerminatedCString,InitializeCriticalSection,
+10009730,21,TerminatedCString,EnterCriticalSection,
+10009748,21,TerminatedCString,LeaveCriticalSection,
+10009760,10,TerminatedCString,HeapAlloc,
+1000976c,9,TerminatedCString,HeapFree,
+10009778,15,TerminatedCString,GetStringTypeA,
+1000978a,15,TerminatedCString,GetStringTypeW,
+1000979c,17,TerminatedCString,FlushFileBuffers,
+100097b0,13,TerminatedCString,SetStdHandle,
+100097c0,15,TerminatedCString,SetFilePointer,
+100097d0,13,TerminatedCString,KERNEL32.dll,
+100097e0,12,TerminatedCString,LoadStringA,
+100097ee,17,TerminatedCString,TranslateMessage,
+10009802,12,TerminatedCString,GetMessageA,
+10009810,17,TerminatedCString,DispatchMessageA,
+10009824,13,TerminatedCString,PeekMessageA,
+10009834,12,TerminatedCString,MessageBoxA,
+10009842,16,TerminatedCString,SetDlgItemTextA,
+10009854,19,TerminatedCString,CreateDialogParamA,
+1000986a,14,TerminatedCString,DestroyWindow,
+1000987a,10,TerminatedCString,wsprintfA,
+10009886,10,TerminatedCString,wsprintfW,
+10009892,12,TerminatedCString,LoadStringW,
+100098a0,16,TerminatedCString,GetKeyboardType,
+100098b0,11,TerminatedCString,USER32.dll,
+100098be,12,TerminatedCString,RegCloseKey,
+100098cc,17,TerminatedCString,RegQueryValueExA,
+100098e0,14,TerminatedCString,RegOpenKeyExA,
+100098f0,15,TerminatedCString,RegSetValueExA,
+10009902,16,TerminatedCString,RegCreateKeyExA,
+10009914,15,TerminatedCString,RegSetValueExW,
+10009926,16,TerminatedCString,RegCreateKeyExW,
+10009938,14,TerminatedCString,RegDeleteKeyA,
+10009948,14,TerminatedCString,RegEnumKeyExA,
+10009958,17,TerminatedCString,RegQueryInfoKeyA,
+1000996a,13,TerminatedCString,ADVAPI32.dll,
+1000997a,15,TerminatedCString,VerQueryValueA,
+1000998c,20,TerminatedCString,GetFileVersionInfoA,
+100099a2,24,TerminatedCString,GetFileVersionInfoSizeA,
+100099ba,12,TerminatedCString,VERSION.dll,
+100099c8,16,TerminatedCString,StringFromGUID2,
+100099d8,10,TerminatedCString,ole32.dll,
+1000b614,2,PascalUnicode,,
+1000b616,2,PascalUnicode,,
+1000b618,2,PascalUnicode,,
+1000b61a,2,PascalUnicode,,
+1000b61c,2,PascalUnicode,,
+1000b61e,2,PascalUnicode,,
+1000b620,2,PascalUnicode,,
+1000b622,2,PascalUnicode,,
+1000b624,26,PascalUnicode,DirectX 安裝程式,10001e30
+1000b63e,26,PascalUnicode,DirectX 驅動程式,
+1000b658,2,PascalUnicode,,
+1000b65a,2,PascalUnicode,,
+1000b65c,2,PascalUnicode,,
+1000b65e,2,PascalUnicode,,
+1000b660,2,PascalUnicode,,
+1000b662,2,PascalUnicode,,
+1000b664,2,PascalUnicode,,
+1000b666,2,PascalUnicode,,
+1000b668,2,PascalUnicode,,
+1000b66a,2,PascalUnicode,,
+1000b66c,2,PascalUnicode,,
+1000b66e,2,PascalUnicode,,
+1000b670,2,PascalUnicode,,
+1000b672,2,PascalUnicode,,
+1000b674,36,PascalUnicode,Instalace DirectX,
+1000b698,34,PascalUnicode,Ovladače DirectX,
+1000b6ba,2,PascalUnicode,,
+1000b6bc,2,PascalUnicode,,
+1000b6be,2,PascalUnicode,,
+1000b6c0,2,PascalUnicode,,
+1000b6c2,2,PascalUnicode,,
+1000b6c4,2,PascalUnicode,,
+1000b6c8,2,PascalUnicode,,
+1000b6ca,2,PascalUnicode,,
+1000b6cc,2,PascalUnicode,,
+1000b6ce,2,PascalUnicode,,
+1000b6d0,2,PascalUnicode,,
+1000b6d2,2,PascalUnicode,,
+1000b6d4,2,PascalUnicode,,
+1000b6d6,2,PascalUnicode,,
+1000b6d8,28,PascalUnicode,DirectX Setup,
+1000b6f4,32,PascalUnicode,DirectX-Treiber,
+1000b714,2,PascalUnicode,,
+1000b716,2,PascalUnicode,,
+1000b718,2,PascalUnicode,,
+1000b71a,2,PascalUnicode,,
+1000b71c,2,PascalUnicode,,
+1000b71e,2,PascalUnicode,,
+1000b720,2,PascalUnicode,,
+1000b722,2,PascalUnicode,,
+1000b724,2,PascalUnicode,,
+1000b726,2,PascalUnicode,,
+1000b728,2,PascalUnicode,,
+1000b72a,2,PascalUnicode,,
+1000b72c,2,PascalUnicode,,
+1000b72e,2,PascalUnicode,,
+1000b730,28,PascalUnicode,DirectX Setup,
+1000b74c,32,PascalUnicode,DirectX Drivers,
+1000b76c,2,PascalUnicode,,
+1000b76e,2,PascalUnicode,,
+1000b770,2,PascalUnicode,,
+1000b772,2,PascalUnicode,,
+1000b774,2,PascalUnicode,,
+1000b776,2,PascalUnicode,,
+1000b778,2,PascalUnicode,,
+1000b77a,2,PascalUnicode,,
+1000b77c,2,PascalUnicode,,
+1000b77e,2,PascalUnicode,,
+1000b780,2,PascalUnicode,,
+1000b782,2,PascalUnicode,,
+1000b784,2,PascalUnicode,,
+1000b786,2,PascalUnicode,,
+1000b788,48,PascalUnicode,Installation de DirectX,
+1000b7b8,32,PascalUnicode,Pilotes DirectX,
+1000b7d8,2,PascalUnicode,,
+1000b7da,2,PascalUnicode,,
+1000b7dc,2,PascalUnicode,,
+1000b7de,2,PascalUnicode,,
+1000b7e0,2,PascalUnicode,,
+1000b7e2,2,PascalUnicode,,
+1000b7e4,2,PascalUnicode,,
+1000b7e6,2,PascalUnicode,,
+1000b7e8,2,PascalUnicode,,
+1000b7ea,2,PascalUnicode,,
+1000b7ec,2,PascalUnicode,,
+1000b7ee,2,PascalUnicode,,
+1000b7f0,2,PascalUnicode,,
+1000b7f2,2,PascalUnicode,,
+1000b7f4,50,PascalUnicode,Installazione di DirectX,
+1000b826,30,PascalUnicode,Driver DirectX,
+1000b844,2,PascalUnicode,,
+1000b846,2,PascalUnicode,,
+1000b848,2,PascalUnicode,,
+1000b84a,2,PascalUnicode,,
+1000b84c,2,PascalUnicode,,
+1000b84e,2,PascalUnicode,,
+1000b850,2,PascalUnicode,,
+1000b852,2,PascalUnicode,,
+1000b854,2,PascalUnicode,,
+1000b856,2,PascalUnicode,,
+1000b858,2,PascalUnicode,,
+1000b85a,2,PascalUnicode,,
+1000b85c,2,PascalUnicode,,
+1000b85e,2,PascalUnicode,,
+1000b860,32,PascalUnicode,DirectX ｾｯﾄｱｯﾌﾟ,
+1000b880,30,PascalUnicode,DirectX ﾄﾞﾗｲﾊﾞ,
+1000b89e,2,PascalUnicode,,
+1000b8a0,2,PascalUnicode,,
+1000b8a2,2,PascalUnicode,,
+1000b8a4,2,PascalUnicode,,
+1000b8a6,2,PascalUnicode,,
+1000b8a8,2,PascalUnicode,,
+1000b8ac,2,PascalUnicode,,
+1000b8ae,2,PascalUnicode,,
+1000b8b0,2,PascalUnicode,,
+1000b8b2,2,PascalUnicode,,
+1000b8b4,2,PascalUnicode,,
+1000b8b6,2,PascalUnicode,,
+1000b8b8,2,PascalUnicode,,
+1000b8ba,2,PascalUnicode,,
+1000b8bc,22,PascalUnicode,DirectX 설치,
+1000b8d2,26,PascalUnicode,DirectX 드라이버,
+1000b8ec,2,PascalUnicode,,
+1000b8ee,2,PascalUnicode,,
+1000b8f0,2,PascalUnicode,,
+1000b8f2,2,PascalUnicode,,
+1000b8f4,2,PascalUnicode,,
+1000b8f6,2,PascalUnicode,,
+1000b8f8,2,PascalUnicode,,
+1000b8fa,2,PascalUnicode,,
+1000b8fc,2,PascalUnicode,,
+1000b8fe,2,PascalUnicode,,
+1000b900,2,PascalUnicode,,
+1000b902,2,PascalUnicode,,
+1000b904,2,PascalUnicode,,
+1000b906,2,PascalUnicode,,
+1000b908,28,PascalUnicode,DirectX Setup,
+1000b924,50,PascalUnicode,DirectX-stuurprogramma's,
+1000b956,2,PascalUnicode,,
+1000b958,2,PascalUnicode,,
+1000b95a,2,PascalUnicode,,
+1000b95c,2,PascalUnicode,,
+1000b95e,2,PascalUnicode,,
+1000b960,2,PascalUnicode,,
+1000b964,2,PascalUnicode,,
+1000b966,2,PascalUnicode,,
+1000b968,2,PascalUnicode,,
+1000b96a,2,PascalUnicode,,
+1000b96c,2,PascalUnicode,,
+1000b96e,2,PascalUnicode,,
+1000b970,2,PascalUnicode,,
+1000b972,2,PascalUnicode,,
+1000b974,38,PascalUnicode,Instalator DirectX,
+1000b99a,38,PascalUnicode,Sterowniki DirectX,
+1000b9c0,2,PascalUnicode,,
+1000b9c2,2,PascalUnicode,,
+1000b9c4,2,PascalUnicode,,
+1000b9c6,2,PascalUnicode,,
+1000b9c8,2,PascalUnicode,,
+1000b9ca,2,PascalUnicode,,
+1000b9cc,2,PascalUnicode,,
+1000b9ce,2,PascalUnicode,,
+1000b9d0,2,PascalUnicode,,
+1000b9d2,2,PascalUnicode,,
+1000b9d4,2,PascalUnicode,,
+1000b9d6,2,PascalUnicode,,
+1000b9d8,2,PascalUnicode,,
+1000b9da,2,PascalUnicode,,
+1000b9dc,68,PascalUnicode,Programa de Instalação do DirectX,
+1000ba20,38,PascalUnicode,Drivers do DirectX,
+1000ba46,2,PascalUnicode,,
+1000ba48,2,PascalUnicode,,
+1000ba4a,2,PascalUnicode,,
+1000ba4c,2,PascalUnicode,,
+1000ba4e,2,PascalUnicode,,
+1000ba50,2,PascalUnicode,,
+1000ba54,2,PascalUnicode,,
+1000ba56,2,PascalUnicode,,
+1000ba58,2,PascalUnicode,,
+1000ba5a,2,PascalUnicode,,
+1000ba5c,2,PascalUnicode,,
+1000ba5e,2,PascalUnicode,,
+1000ba60,2,PascalUnicode,,
+1000ba62,2,PascalUnicode,,
+1000ba64,36,PascalUnicode,Установка DirectX,
+1000ba88,34,PascalUnicode,Драйверы DirectX,
+1000baaa,2,PascalUnicode,,
+1000baac,2,PascalUnicode,,
+1000baae,2,PascalUnicode,,
+1000bab0,2,PascalUnicode,,
+1000bab2,2,PascalUnicode,,
+1000bab4,2,PascalUnicode,,
+1000bab8,2,PascalUnicode,,
+1000baba,2,PascalUnicode,,
+1000babc,2,PascalUnicode,,
+1000babe,2,PascalUnicode,,
+1000bac0,2,PascalUnicode,,
+1000bac2,2,PascalUnicode,,
+1000bac4,2,PascalUnicode,,
+1000bac6,2,PascalUnicode,,
+1000bac8,66,PascalUnicode,Installationsprogram för DirectX,
+1000bb0a,40,PascalUnicode,DirectX-drivrutiner,
+1000bb32,2,PascalUnicode,,
+1000bb34,2,PascalUnicode,,
+1000bb36,2,PascalUnicode,,
+1000bb38,2,PascalUnicode,,
+1000bb3a,2,PascalUnicode,,
+1000bb3c,2,PascalUnicode,,
+1000bb40,2,PascalUnicode,,
+1000bb42,2,PascalUnicode,,
+1000bb44,2,PascalUnicode,,
+1000bb46,2,PascalUnicode,,
+1000bb48,2,PascalUnicode,,
+1000bb4a,2,PascalUnicode,,
+1000bb4c,2,PascalUnicode,,
+1000bb4e,2,PascalUnicode,,
+1000bb50,26,PascalUnicode,DirectX 安装程序,
+1000bb6a,26,PascalUnicode,DirectX 驱动程序,
+1000bb84,2,PascalUnicode,,
+1000bb86,2,PascalUnicode,,
+1000bb88,2,PascalUnicode,,
+1000bb8a,2,PascalUnicode,,
+1000bb8c,2,PascalUnicode,,
+1000bb8e,2,PascalUnicode,,
+1000bb90,2,PascalUnicode,,
+1000bb92,2,PascalUnicode,,
+1000bb94,2,PascalUnicode,,
+1000bb96,2,PascalUnicode,,
+1000bb98,2,PascalUnicode,,
+1000bb9a,2,PascalUnicode,,
+1000bb9c,2,PascalUnicode,,
+1000bb9e,2,PascalUnicode,,
+1000bba0,46,PascalUnicode,Instalación de DirectX,
+1000bbce,44,PascalUnicode,Controladores DirectX,
+1000bbfa,2,PascalUnicode,,
+1000bbfc,2,PascalUnicode,,
+1000bbfe,2,PascalUnicode,,
+1000bc00,2,PascalUnicode,,
+1000bc02,2,PascalUnicode,,
+1000bc04,2,PascalUnicode,,
+1000bc08,2,PascalUnicode,,
+1000bc0a,2,PascalUnicode,,
+1000bc0c,2,PascalUnicode,,
+1000bc0e,2,PascalUnicode,,
+1000bc10,2,PascalUnicode,,
+1000bc12,2,PascalUnicode,,
+1000bc14,2,PascalUnicode,,
+1000bc16,2,PascalUnicode,,
+1000bc18,46,PascalUnicode,Instalación de DirectX,
+1000bc46,44,PascalUnicode,Controladores DirectX,
+1000bc72,2,PascalUnicode,,
+1000bc74,2,PascalUnicode,,
+1000bc76,2,PascalUnicode,,
+1000bc78,2,PascalUnicode,,
+1000bc7a,2,PascalUnicode,,
+1000bc7c,2,PascalUnicode,,
+1000bc80,92,PascalUnicode,Software\Microsoft\DirectPlay\Applications\%s,
+1000bcdc,10,PascalUnicode,Guid,
+1000bce6,10,PascalUnicode,File,
+1000bcf0,24,PascalUnicode,CommandLine,
+1000bd08,34,PascalUnicode,CurrentDirectory,
+1000bd2a,10,PascalUnicode,Path,
+1000bd34,2,PascalUnicode,,
+1000bd36,2,PascalUnicode,,
+1000bd38,2,PascalUnicode,,
+1000bd3a,2,PascalUnicode,,
+1000bd3c,2,PascalUnicode,,
+1000bd3e,2,PascalUnicode,,
+1000bd40,2,PascalUnicode,,
+1000bd42,2,PascalUnicode,,
+1000bd44,2,PascalUnicode,,
+1000bd46,2,PascalUnicode,,
+1000bd48,84,PascalUnicode,Software\Microsoft\DirectPlay\Aplikace\%s,
+1000bd9c,16,PascalUnicode,Poradce,
+1000bdac,14,PascalUnicode,Soubor,
+1000bdba,32,PascalUnicode,Příkazový řádek,
+1000bdda,34,PascalUnicode,Aktuální adresář,
+1000bdfc,12,PascalUnicode,Cesta,
+1000be08,2,PascalUnicode,,
+1000be0a,2,PascalUnicode,,
+1000be0c,2,PascalUnicode,,
+1000be0e,2,PascalUnicode,,
+1000be10,2,PascalUnicode,,
+1000be12,2,PascalUnicode,,
+1000be14,2,PascalUnicode,,
+1000be16,2,PascalUnicode,,
+1000be18,2,PascalUnicode,,
+1000be1a,2,PascalUnicode,,
+1000be1c,92,PascalUnicode,Software\Microsoft\DirectPlay\Applications\%s,
+1000be78,10,PascalUnicode,Guid,
+1000be82,10,PascalUnicode,File,
+1000be8c,24,PascalUnicode,CommandLine,
+1000bea4,34,PascalUnicode,CurrentDirectory,
+1000bec6,10,PascalUnicode,Path,
+1000bed0,2,PascalUnicode,,
+1000bed2,2,PascalUnicode,,
+1000bed4,2,PascalUnicode,,
+1000bed6,2,PascalUnicode,,
+1000bed8,2,PascalUnicode,,
+1000beda,2,PascalUnicode,,
+1000bedc,2,PascalUnicode,,
+1000bede,2,PascalUnicode,,
+1000bee0,2,PascalUnicode,,
+1000bee2,2,PascalUnicode,,
+1000bee4,92,PascalUnicode,Software\Microsoft\DirectPlay\Applications\%s,
+1000bf40,10,PascalUnicode,Guid,
+1000bf4a,10,PascalUnicode,File,
+1000bf54,24,PascalUnicode,CommandLine,
+1000bf6c,34,PascalUnicode,CurrentDirectory,
+1000bf8e,10,PascalUnicode,Path,
+1000bf98,2,PascalUnicode,,
+1000bf9a,2,PascalUnicode,,
+1000bf9c,2,PascalUnicode,,
+1000bf9e,2,PascalUnicode,,
+1000bfa0,2,PascalUnicode,,
+1000bfa2,2,PascalUnicode,,
+1000bfa4,2,PascalUnicode,,
+1000bfa6,2,PascalUnicode,,
+1000bfa8,2,PascalUnicode,,
+1000bfaa,2,PascalUnicode,,
+1000bfac,92,PascalUnicode,Software\Microsoft\DirectPlay\Applications\%s,
+1000c008,10,PascalUnicode,Guid,
+1000c012,10,PascalUnicode,File,
+1000c01c,24,PascalUnicode,CommandLine,
+1000c034,34,PascalUnicode,CurrentDirectory,
+1000c056,10,PascalUnicode,Path,
+1000c060,2,PascalUnicode,,
+1000c062,2,PascalUnicode,,
+1000c064,2,PascalUnicode,,
+1000c066,2,PascalUnicode,,
+1000c068,2,PascalUnicode,,
+1000c06a,2,PascalUnicode,,
+1000c06c,2,PascalUnicode,,
+1000c06e,2,PascalUnicode,,
+1000c070,2,PascalUnicode,,
+1000c072,2,PascalUnicode,,
+1000c074,92,PascalUnicode,Software\Microsoft\DirectPlay\Applications\%s,
+1000c0d0,10,PascalUnicode,Guid,
+1000c0da,10,PascalUnicode,File,
+1000c0e4,24,PascalUnicode,CommandLine,
+1000c0fc,34,PascalUnicode,CurrentDirectory,
+1000c11e,10,PascalUnicode,Path,
+1000c128,2,PascalUnicode,,
+1000c12a,2,PascalUnicode,,
+1000c12c,2,PascalUnicode,,
+1000c12e,2,PascalUnicode,,
+1000c130,2,PascalUnicode,,
+1000c132,2,PascalUnicode,,
+1000c134,2,PascalUnicode,,
+1000c136,2,PascalUnicode,,
+1000c138,2,PascalUnicode,,
+1000c13a,2,PascalUnicode,,
+1000c13c,92,PascalUnicode,Software\Microsoft\DirectPlay\Applications\%s,
+1000c198,10,PascalUnicode,Guid,
+1000c1a2,10,PascalUnicode,File,
+1000c1ac,24,PascalUnicode,CommandLine,
+1000c1c4,34,PascalUnicode,CurrentDirectory,
+1000c1e6,10,PascalUnicode,Path,
+1000c1f0,2,PascalUnicode,,
+1000c1f2,2,PascalUnicode,,
+1000c1f4,2,PascalUnicode,,
+1000c1f6,2,PascalUnicode,,
+1000c1f8,2,PascalUnicode,,
+1000c1fa,2,PascalUnicode,,
+1000c1fc,2,PascalUnicode,,
+1000c1fe,2,PascalUnicode,,
+1000c200,2,PascalUnicode,,
+1000c202,2,PascalUnicode,,
+1000c204,92,PascalUnicode,Software\Microsoft\DirectPlay\Applications\%s,
+1000c260,10,PascalUnicode,Guid,
+1000c26a,10,PascalUnicode,File,
+1000c274,24,PascalUnicode,CommandLine,
+1000c28c,34,PascalUnicode,CurrentDirectory,
+1000c2ae,10,PascalUnicode,Path,
+1000c2b8,2,PascalUnicode,,
+1000c2ba,2,PascalUnicode,,
+1000c2bc,2,PascalUnicode,,
+1000c2be,2,PascalUnicode,,
+1000c2c0,2,PascalUnicode,,
+1000c2c2,2,PascalUnicode,,
+1000c2c4,2,PascalUnicode,,
+1000c2c6,2,PascalUnicode,,
+1000c2c8,2,PascalUnicode,,
+1000c2ca,2,PascalUnicode,,
+1000c2cc,92,PascalUnicode,Software\Microsoft\DirectPlay\Applications\%s,
+1000c328,10,PascalUnicode,Guid,
+1000c332,16,PascalUnicode,Bestand,
+1000c342,24,PascalUnicode,CommandLine,
+1000c35a,34,PascalUnicode,CurrentDirectory,
+1000c37c,8,PascalUnicode,Pad,
+1000c384,2,PascalUnicode,,
+1000c386,2,PascalUnicode,,
+1000c388,2,PascalUnicode,,
+1000c38a,2,PascalUnicode,,
+1000c38c,2,PascalUnicode,,
+1000c38e,2,PascalUnicode,,
+1000c390,2,PascalUnicode,,
+1000c392,2,PascalUnicode,,
+1000c394,2,PascalUnicode,,
+1000c396,2,PascalUnicode,,
+1000c398,92,PascalUnicode,Software\Microsoft\DirectPlay\Applications\%s,
+1000c3f4,10,PascalUnicode,Guid,
+1000c3fe,10,PascalUnicode,File,
+1000c408,24,PascalUnicode,CommandLine,
+1000c420,34,PascalUnicode,CurrentDirectory,
+1000c442,10,PascalUnicode,Path,
+1000c44c,2,PascalUnicode,,
+1000c44e,2,PascalUnicode,,
+1000c450,2,PascalUnicode,,
+1000c452,2,PascalUnicode,,
+1000c454,2,PascalUnicode,,
+1000c456,2,PascalUnicode,,
+1000c458,2,PascalUnicode,,
+1000c45a,2,PascalUnicode,,
+1000c45c,2,PascalUnicode,,
+1000c45e,2,PascalUnicode,,
+1000c460,92,PascalUnicode,Software\Microsoft\DirectPlay\Applications\%s,
+1000c4bc,10,PascalUnicode,Guid,
+1000c4c6,16,PascalUnicode,Arquivo,
+1000c4d6,24,PascalUnicode,CommandLine,
+1000c4ee,34,PascalUnicode,CurrentDirectory,
+1000c510,10,PascalUnicode,Path,
+1000c51a,2,PascalUnicode,,
+1000c51c,2,PascalUnicode,,
+1000c51e,2,PascalUnicode,,
+1000c520,2,PascalUnicode,,
+1000c522,2,PascalUnicode,,
+1000c524,2,PascalUnicode,,
+1000c526,2,PascalUnicode,,
+1000c528,2,PascalUnicode,,
+1000c52a,2,PascalUnicode,,
+1000c52c,2,PascalUnicode,,
+1000c530,92,PascalUnicode,Software\Microsoft\DirectPlay\Applications\%s,
+1000c58c,10,PascalUnicode,Guid,
+1000c596,10,PascalUnicode,File,
+1000c5a0,24,PascalUnicode,CommandLine,
+1000c5b8,34,PascalUnicode,CurrentDirectory,
+1000c5da,10,PascalUnicode,Path,
+1000c5e4,2,PascalUnicode,,
+1000c5e6,2,PascalUnicode,,
+1000c5e8,2,PascalUnicode,,
+1000c5ea,2,PascalUnicode,,
+1000c5ec,2,PascalUnicode,,
+1000c5ee,2,PascalUnicode,,
+1000c5f0,2,PascalUnicode,,
+1000c5f2,2,PascalUnicode,,
+1000c5f4,2,PascalUnicode,,
+1000c5f6,2,PascalUnicode,,
+1000c5f8,92,PascalUnicode,Software\Microsoft\DirectPlay\Applications\%s,
+1000c654,10,PascalUnicode,Guid,
+1000c65e,8,PascalUnicode,fil,
+1000c666,24,PascalUnicode,CommandLine,
+1000c67e,34,PascalUnicode,CurrentDirectory,
+1000c6a0,14,PascalUnicode,Sökväg,
+1000c6ae,2,PascalUnicode,,
+1000c6b0,2,PascalUnicode,,
+1000c6b2,2,PascalUnicode,,
+1000c6b4,2,PascalUnicode,,
+1000c6b6,2,PascalUnicode,,
+1000c6b8,2,PascalUnicode,,
+1000c6ba,2,PascalUnicode,,
+1000c6bc,2,PascalUnicode,,
+1000c6be,2,PascalUnicode,,
+1000c6c0,2,PascalUnicode,,
+1000c6c4,92,PascalUnicode,Software\Microsoft\DirectPlay\Applications\%s,
+1000c720,10,PascalUnicode,Guid,
+1000c72a,10,PascalUnicode,File,
+1000c734,24,PascalUnicode,CommandLine,
+1000c74c,34,PascalUnicode,CurrentDirectory,
+1000c76e,10,PascalUnicode,Path,
+1000c778,2,PascalUnicode,,
+1000c77a,2,PascalUnicode,,
+1000c77c,2,PascalUnicode,,
+1000c77e,2,PascalUnicode,,
+1000c780,2,PascalUnicode,,
+1000c782,2,PascalUnicode,,
+1000c784,2,PascalUnicode,,
+1000c786,2,PascalUnicode,,
+1000c788,2,PascalUnicode,,
+1000c78a,2,PascalUnicode,,
+1000c78c,92,PascalUnicode,Software\Microsoft\DirectPlay\Applications\%s,
+1000c7e8,10,PascalUnicode,Guid,
+1000c7f2,16,PascalUnicode,Archivo,
+1000c802,24,PascalUnicode,CommandLine,
+1000c81a,34,PascalUnicode,CurrentDirectory,
+1000c83c,30,PascalUnicode,Ruta de acceso,
+1000c85a,2,PascalUnicode,,
+1000c85c,2,PascalUnicode,,
+1000c85e,2,PascalUnicode,,
+1000c860,2,PascalUnicode,,
+1000c862,2,PascalUnicode,,
+1000c864,2,PascalUnicode,,
+1000c866,2,PascalUnicode,,
+1000c868,2,PascalUnicode,,
+1000c86a,2,PascalUnicode,,
+1000c86c,2,PascalUnicode,,
+1000c870,92,PascalUnicode,Software\Microsoft\DirectPlay\Applications\%s,
+1000c8cc,10,PascalUnicode,Guid,
+1000c8d6,16,PascalUnicode,Archivo,
+1000c8e6,24,PascalUnicode,CommandLine,
+1000c8fe,34,PascalUnicode,CurrentDirectory,
+1000c920,30,PascalUnicode,Ruta de acceso,
+1000c93e,2,PascalUnicode,,
+1000c940,2,PascalUnicode,,
+1000c942,2,PascalUnicode,,
+1000c944,2,PascalUnicode,,
+1000c946,2,PascalUnicode,,
+1000c948,2,PascalUnicode,,
+1000c94a,2,PascalUnicode,,
+1000c94c,2,PascalUnicode,,
+1000c94e,2,PascalUnicode,,
+1000c950,2,PascalUnicode,,
+1000c954,2,PascalUnicode,,
+1000c956,2,PascalUnicode,,
+1000c958,2,PascalUnicode,,
+1000c95a,2,PascalUnicode,,
+1000c95c,2,PascalUnicode,,
+1000c95e,2,PascalUnicode,,
+1000c960,2,PascalUnicode,,
+1000c962,2,PascalUnicode,,
+1000c964,112,PascalUnicode,SOFTWARE\Microsoft\Active Setup\Installed Components\%s,
+1000c9d4,16,PascalUnicode,Version,
+1000c9e4,36,PascalUnicode,Microsoft DirectX,
+1000ca08,2,PascalUnicode,,
+1000ca0a,2,PascalUnicode,,
+1000ca0c,2,PascalUnicode,,
+1000ca0e,2,PascalUnicode,,
+1000ca10,2,PascalUnicode,,
+1000ca14,2,PascalUnicode,,
+1000ca16,2,PascalUnicode,,
+1000ca18,2,PascalUnicode,,
+1000ca1a,2,PascalUnicode,,
+1000ca1c,2,PascalUnicode,,
+1000ca1e,2,PascalUnicode,,
+1000ca20,2,PascalUnicode,,
+1000ca22,2,PascalUnicode,,
+1000ca24,122,PascalUnicode,SOFTWARE\Microsoft\Aktivní instalace\Instalované součásti\%s,
+1000ca9e,12,PascalUnicode,Verze,
+1000caaa,36,PascalUnicode,Microsoft DirectX,
+1000cace,2,PascalUnicode,,
+1000cad0,2,PascalUnicode,,
+1000cad2,2,PascalUnicode,,
+1000cad4,2,PascalUnicode,,
+1000cad6,2,PascalUnicode,,
+1000cad8,2,PascalUnicode,,
+1000cada,2,PascalUnicode,,
+1000cadc,2,PascalUnicode,,
+1000cade,2,PascalUnicode,,
+1000cae0,2,PascalUnicode,,
+1000cae2,2,PascalUnicode,,
+1000cae4,2,PascalUnicode,,
+1000cae6,2,PascalUnicode,,
+1000cae8,112,PascalUnicode,SOFTWARE\Microsoft\Active Setup\Installed Components\%s,
+1000cb58,16,PascalUnicode,Version,
+1000cb68,36,PascalUnicode,Microsoft DirectX,
+1000cb8c,2,PascalUnicode,,
+1000cb8e,2,PascalUnicode,,
+1000cb90,2,PascalUnicode,,
+1000cb92,2,PascalUnicode,,
+1000cb94,2,PascalUnicode,,
+1000cb98,2,PascalUnicode,,
+1000cb9a,2,PascalUnicode,,
+1000cb9c,2,PascalUnicode,,
+1000cb9e,2,PascalUnicode,,
+1000cba0,2,PascalUnicode,,
+1000cba2,2,PascalUnicode,,
+1000cba4,2,PascalUnicode,,
+1000cba6,2,PascalUnicode,,
+1000cba8,112,PascalUnicode,SOFTWARE\Microsoft\Active Setup\Installed Components\%s,
+1000cc18,16,PascalUnicode,Version,
+1000cc28,36,PascalUnicode,Microsoft DirectX,
+1000cc4c,2,PascalUnicode,,
+1000cc4e,2,PascalUnicode,,
+1000cc50,2,PascalUnicode,,
+1000cc52,2,PascalUnicode,,
+1000cc54,2,PascalUnicode,,
+1000cc58,2,PascalUnicode,,
+1000cc5a,2,PascalUnicode,,
+1000cc5c,2,PascalUnicode,,
+1000cc5e,2,PascalUnicode,,
+1000cc60,2,PascalUnicode,,
+1000cc62,2,PascalUnicode,,
+1000cc64,2,PascalUnicode,,
+1000cc66,2,PascalUnicode,,
+1000cc68,112,PascalUnicode,SOFTWARE\Microsoft\Active Setup\Installed Components\%s,
+1000ccd8,16,PascalUnicode,Version,
+1000cce8,36,PascalUnicode,Microsoft DirectX,
+1000cd0c,2,PascalUnicode,,
+1000cd0e,2,PascalUnicode,,
+1000cd10,2,PascalUnicode,,
+1000cd12,2,PascalUnicode,,
+1000cd14,2,PascalUnicode,,
+1000cd18,2,PascalUnicode,,
+1000cd1a,2,PascalUnicode,,
+1000cd1c,2,PascalUnicode,,
+1000cd1e,2,PascalUnicode,,
+1000cd20,2,PascalUnicode,,
+1000cd22,2,PascalUnicode,,
+1000cd24,2,PascalUnicode,,
+1000cd26,2,PascalUnicode,,
+1000cd28,112,PascalUnicode,SOFTWARE\Microsoft\Active Setup\Installed Components\%s,
+1000cd98,18,PascalUnicode,Versione,
+1000cdaa,36,PascalUnicode,Microsoft DirectX,
+1000cdce,2,PascalUnicode,,
+1000cdd0,2,PascalUnicode,,
+1000cdd2,2,PascalUnicode,,
+1000cdd4,2,PascalUnicode,,
+1000cdd6,2,PascalUnicode,,
+1000cdd8,2,PascalUnicode,,
+1000cdda,2,PascalUnicode,,
+1000cddc,2,PascalUnicode,,
+1000cdde,2,PascalUnicode,,
+1000cde0,2,PascalUnicode,,
+1000cde2,2,PascalUnicode,,
+1000cde4,2,PascalUnicode,,
+1000cde6,2,PascalUnicode,,
+1000cde8,112,PascalUnicode,SOFTWARE\Microsoft\Active Setup\Installed Components\%s,
+1000ce58,16,PascalUnicode,Version,
+1000ce68,36,PascalUnicode,Microsoft DirectX,
+1000ce8c,2,PascalUnicode,,
+1000ce8e,2,PascalUnicode,,
+1000ce90,2,PascalUnicode,,
+1000ce92,2,PascalUnicode,,
+1000ce94,2,PascalUnicode,,
+1000ce98,2,PascalUnicode,,
+1000ce9a,2,PascalUnicode,,
+1000ce9c,2,PascalUnicode,,
+1000ce9e,2,PascalUnicode,,
+1000cea0,2,PascalUnicode,,
+1000cea2,2,PascalUnicode,,
+1000cea4,2,PascalUnicode,,
+1000cea6,2,PascalUnicode,,
+1000cea8,112,PascalUnicode,SOFTWARE\Microsoft\Active Setup\Installed Components\%s,
+1000cf18,6,PascalUnicode,버전,
+1000cf1e,36,PascalUnicode,Microsoft DirectX,
+1000cf42,2,PascalUnicode,,
+1000cf44,2,PascalUnicode,,
+1000cf46,2,PascalUnicode,,
+1000cf48,2,PascalUnicode,,
+1000cf4a,2,PascalUnicode,,
+1000cf4c,2,PascalUnicode,,
+1000cf4e,2,PascalUnicode,,
+1000cf50,2,PascalUnicode,,
+1000cf52,2,PascalUnicode,,
+1000cf54,2,PascalUnicode,,
+1000cf56,2,PascalUnicode,,
+1000cf58,2,PascalUnicode,,
+1000cf5a,2,PascalUnicode,,
+1000cf5c,112,PascalUnicode,SOFTWARE\Microsoft\Active Setup\Installed Components\%s,
+1000cfcc,14,PascalUnicode,Versie,
+1000cfda,36,PascalUnicode,Microsoft DirectX,
+1000cffe,2,PascalUnicode,,
+1000d000,2,PascalUnicode,,
+1000d002,2,PascalUnicode,,
+1000d004,2,PascalUnicode,,
+1000d006,2,PascalUnicode,,
+1000d008,2,PascalUnicode,,
+1000d00a,2,PascalUnicode,,
+1000d00c,2,PascalUnicode,,
+1000d00e,2,PascalUnicode,,
+1000d010,2,PascalUnicode,,
+1000d012,2,PascalUnicode,,
+1000d014,2,PascalUnicode,,
+1000d016,2,PascalUnicode,,
+1000d018,112,PascalUnicode,SOFTWARE\Microsoft\Active Setup\Installed Components\%s,
+1000d088,16,PascalUnicode,Version,
+1000d098,36,PascalUnicode,Microsoft DirectX,
+1000d0bc,2,PascalUnicode,,
+1000d0be,2,PascalUnicode,,
+1000d0c0,2,PascalUnicode,,
+1000d0c2,2,PascalUnicode,,
+1000d0c4,2,PascalUnicode,,
+1000d0c8,2,PascalUnicode,,
+1000d0ca,2,PascalUnicode,,
+1000d0cc,2,PascalUnicode,,
+1000d0ce,2,PascalUnicode,,
+1000d0d0,2,PascalUnicode,,
+1000d0d2,2,PascalUnicode,,
+1000d0d4,2,PascalUnicode,,
+1000d0d6,2,PascalUnicode,,
+1000d0d8,112,PascalUnicode,SOFTWARE\Microsoft\Active Setup\Installed Components\%s,
+1000d148,14,PascalUnicode,Versão,
+1000d156,36,PascalUnicode,Microsoft DirectX,
+1000d17a,2,PascalUnicode,,
+1000d17c,2,PascalUnicode,,
+1000d17e,2,PascalUnicode,,
+1000d180,2,PascalUnicode,,
+1000d182,2,PascalUnicode,,
+1000d184,2,PascalUnicode,,
+1000d186,2,PascalUnicode,,
+1000d188,2,PascalUnicode,,
+1000d18a,2,PascalUnicode,,
+1000d18c,2,PascalUnicode,,
+1000d18e,2,PascalUnicode,,
+1000d190,2,PascalUnicode,,
+1000d192,2,PascalUnicode,,
+1000d194,112,PascalUnicode,SOFTWARE\Microsoft\Active Setup\Installed Components\%s,
+1000d204,14,PascalUnicode,Версия,
+1000d212,36,PascalUnicode,Поддержка DirectX,
+1000d236,2,PascalUnicode,,
+1000d238,2,PascalUnicode,,
+1000d23a,2,PascalUnicode,,
+1000d23c,2,PascalUnicode,,
+1000d23e,2,PascalUnicode,,
+1000d240,2,PascalUnicode,,
+1000d242,2,PascalUnicode,,
+1000d244,2,PascalUnicode,,
+1000d246,2,PascalUnicode,,
+1000d248,2,PascalUnicode,,
+1000d24a,2,PascalUnicode,,
+1000d24c,2,PascalUnicode,,
+1000d24e,2,PascalUnicode,,
+1000d250,112,PascalUnicode,SOFTWARE\Microsoft\Active Setup\Installed Components\%s,
+1000d2c0,16,PascalUnicode,Version,
+1000d2d0,36,PascalUnicode,Microsoft DirectX,
+1000d2f4,2,PascalUnicode,,
+1000d2f6,2,PascalUnicode,,
+1000d2f8,2,PascalUnicode,,
+1000d2fa,2,PascalUnicode,,
+1000d2fc,2,PascalUnicode,,
+1000d300,2,PascalUnicode,,
+1000d302,2,PascalUnicode,,
+1000d304,2,PascalUnicode,,
+1000d306,2,PascalUnicode,,
+1000d308,2,PascalUnicode,,
+1000d30a,2,PascalUnicode,,
+1000d30c,2,PascalUnicode,,
+1000d30e,2,PascalUnicode,,
+1000d310,112,PascalUnicode,SOFTWARE\Microsoft\Active Setup\Installed Components\%s,
+1000d380,6,PascalUnicode,版本,
+1000d386,36,PascalUnicode,Microsoft DirectX,
+1000d3aa,2,PascalUnicode,,
+1000d3ac,2,PascalUnicode,,
+1000d3ae,2,PascalUnicode,,
+1000d3b0,2,PascalUnicode,,
+1000d3b2,2,PascalUnicode,,
+1000d3b4,2,PascalUnicode,,
+1000d3b6,2,PascalUnicode,,
+1000d3b8,2,PascalUnicode,,
+1000d3ba,2,PascalUnicode,,
+1000d3bc,2,PascalUnicode,,
+1000d3be,2,PascalUnicode,,
+1000d3c0,2,PascalUnicode,,
+1000d3c2,2,PascalUnicode,,
+1000d3c4,112,PascalUnicode,SOFTWARE\Microsoft\Active Setup\Installed Components\%s,
+1000d434,16,PascalUnicode,Versión,
+1000d444,36,PascalUnicode,Microsoft DirectX,
+1000d468,2,PascalUnicode,,
+1000d46a,2,PascalUnicode,,
+1000d46c,2,PascalUnicode,,
+1000d46e,2,PascalUnicode,,
+1000d470,2,PascalUnicode,,
+1000d474,2,PascalUnicode,,
+1000d476,2,PascalUnicode,,
+1000d478,2,PascalUnicode,,
+1000d47a,2,PascalUnicode,,
+1000d47c,2,PascalUnicode,,
+1000d47e,2,PascalUnicode,,
+1000d480,2,PascalUnicode,,
+1000d482,2,PascalUnicode,,
+1000d484,112,PascalUnicode,SOFTWARE\Microsoft\Active Setup\Installed Components\%s,
+1000d4f4,16,PascalUnicode,Versión,
+1000d504,36,PascalUnicode,Microsoft DirectX,
+1000d528,2,PascalUnicode,,
+1000d52a,2,PascalUnicode,,
+1000d52c,2,PascalUnicode,,
+1000d52e,2,PascalUnicode,,
+1000d530,2,PascalUnicode,,
+1000d534,2,PascalUnicode,,
+1000d536,2,PascalUnicode,,
+1000d538,2,PascalUnicode,,
+1000d53a,2,PascalUnicode,,
+1000d53c,2,PascalUnicode,,
+1000d53e,2,PascalUnicode,,
+1000d540,2,PascalUnicode,,
+1000d542,2,PascalUnicode,,
+1000d544,46,PascalUnicode,DirectX 安裝程式無法辨識這個  OS,
+1000d572,102,PascalUnicode,DirectX 只能在 Windows NT 4.0 或版本號碼更大的 Windows NT 上執行,
+1000d5d8,56,PascalUnicode,DirectX 需要有最後版本的 Windows 95,
+1000d610,40,PascalUnicode,DirectX 需要 Win32 平台,
+1000d638,78,PascalUnicode,這個版本的 Windows 不支援這個語言版本的 DirectX 驅動程式 ,
+1000d686,74,PascalUnicode,這個版本的 Windows 不支援這個版本的 DirectX 驅動程式 ,
+1000d6d0,66,PascalUnicode,DirectX 已經安裝在這個版本的  Windows NT 上,
+1000d712,70,PascalUnicode,無法將 DirectX 安裝在這個版本的  Windows NT 上,
+1000d758,2,PascalUnicode,,
+1000d75a,2,PascalUnicode,,
+1000d75c,2,PascalUnicode,,
+1000d75e,2,PascalUnicode,,
+1000d760,2,PascalUnicode,,
+1000d762,2,PascalUnicode,,
+1000d764,2,PascalUnicode,,
+1000d766,2,PascalUnicode,,
+1000d768,100,PascalUnicode,Instalátor DirectX nepoznal tento operační systém,
+1000d7cc,112,PascalUnicode,DirectX pracuje pouze se systémem Windows NT 4.0 a výše,
+1000d83c,86,PascalUnicode,DirectX vyžaduje konečnou verzi Windows 95,
+1000d892,84,PascalUnicode,DirectX vyžaduje 32bitovou verzi Windows.,
+1000d8e6,138,PascalUnicode,Jazyková verze ovladačů DirectX není podporována touto verzí Windows,
+1000d970,138,PascalUnicode,Současná verze ovladačů DirectX není podporována touto verzí Windows,
+1000d9fa,102,PascalUnicode,DirectX je již instalován v  této verzi Windows NT,
+1000da60,98,PascalUnicode,DirectX nelze instalovat v této verzi Windows NT,
+1000dac4,2,PascalUnicode,,
+1000dac6,2,PascalUnicode,,
+1000dac8,2,PascalUnicode,,
+1000daca,2,PascalUnicode,,
+1000dacc,2,PascalUnicode,,
+1000dace,2,PascalUnicode,,
+1000dad0,2,PascalUnicode,,
+1000dad2,2,PascalUnicode,,
+1000dad4,78,PascalUnicode,DirectX Setup erkennt dieses BS nicht.,
+1000db22,132,PascalUnicode,DirectX kann nur auf Windows NT 4.0 oder höher ausgeführt werden.,
+1000dba6,162,PascalUnicode,DirectX kann nur unter der aktuellsten Version von Windows 95 ausgeführt werden.,
+1000dc48,124,PascalUnicode,DirectX kann nur auf einer Win32-Plattform ausgeführt werden.,
+1000dcc4,192,PascalUnicode,Diese Sprachversion von DirectX-Treibern wird nicht von dieser Version von Windows unterstützt.,
+1000dd84,180,PascalUnicode,Diese Version von DirectX-Treibern wird nicht von dieser Version von Windows unterstützt.,
+1000de38,134,PascalUnicode,DirectX ist bereits auf dieser Version von Windows NT installiert.,
+1000debe,146,PascalUnicode,DirectX kann nicht auf dieser Version von Windows NT installiert werden.,
+1000df50,2,PascalUnicode,,
+1000df52,2,PascalUnicode,,
+1000df54,2,PascalUnicode,,
+1000df56,2,PascalUnicode,,
+1000df58,2,PascalUnicode,,
+1000df5a,2,PascalUnicode,,
+1000df5c,2,PascalUnicode,,
+1000df5e,2,PascalUnicode,,
+1000df60,82,PascalUnicode,DirectX Setup does not recognize this OS,
+1000dfb2,96,PascalUnicode,DirectX only works on Windows NT 4.0 or greater,
+1000e012,98,PascalUnicode,DirectX requires the final version of Windows 95,
+1000e074,68,PascalUnicode,DirectX requires a Win32 platform,
+1000e0b8,170,PascalUnicode,This language version of DirectX drivers is not supported by this version of Windows,
+1000e162,152,PascalUnicode,This version of DirectX drivers is not supported by this version of Windows,
+1000e1fa,118,PascalUnicode,DirectX is already installed on this version of Windows NT,
+1000e270,116,PascalUnicode,DirectX cannot be installed on this version of Windows NT,
+1000e2e4,2,PascalUnicode,,
+1000e2e6,2,PascalUnicode,,
+1000e2e8,2,PascalUnicode,,
+1000e2ea,2,PascalUnicode,,
+1000e2ec,2,PascalUnicode,,
+1000e2ee,2,PascalUnicode,,
+1000e2f0,2,PascalUnicode,,
+1000e2f2,2,PascalUnicode,,
+1000e2f4,166,PascalUnicode,Le programme d'installation de DirectX ne reconnaît pas ce système d'exploitation.,
+1000e39a,136,PascalUnicode,DirectX ne fonctionne qu'avec Windows NT version 4.0 ou ultérieure.,
+1000e422,104,PascalUnicode,DirectX requiert la dernière version de Windows 95.,
+1000e48a,80,PascalUnicode,DirectX requiert une plate-forme Win32.,
+1000e4da,200,PascalUnicode,Cette version de langue des pilotes DirectX n'est pas prise en charge par cette version de Windows.,
+1000e5a2,180,PascalUnicode,Cette version des pilotes DirectX n'est pas prise en charge par cette version de Windows.,
+1000e656,118,PascalUnicode,DirectX est déjà installé sur cette version de Windows NT.,
+1000e6cc,134,PascalUnicode,DirectX ne peut pas être installé sur cette version de Windows NT.,
+1000e754,2,PascalUnicode,,
+1000e756,2,PascalUnicode,,
+1000e758,2,PascalUnicode,,
+1000e75a,2,PascalUnicode,,
+1000e75c,2,PascalUnicode,,
+1000e75e,2,PascalUnicode,,
+1000e760,2,PascalUnicode,,
+1000e762,2,PascalUnicode,,
+1000e764,144,PascalUnicode,Il programma di installazione di non riconosce questo sistema operativo,
+1000e7f4,114,PascalUnicode,DirectX funziona su Windows NT 4.0 o versioni successive,
+1000e866,100,PascalUnicode,DirectX richiede la versione finale di Windows 95,
+1000e8ca,78,PascalUnicode,DirectX richiede una piattaforma Win32,
+1000e918,196,PascalUnicode,La versione dei driver di DirectX in questa lingua non è supportata da questa versione di Windows,
+1000e9dc,172,PascalUnicode,Questa versione dei driver per DirectX non è supportata da questa versione di Windows,
+1000ea88,116,PascalUnicode,DirectX è già installato su questa versione di Windows NT,
+1000eafc,128,PascalUnicode,Impossibile installare DirectX su questa versione di Windows NT,
+1000eb7c,2,PascalUnicode,,
+1000eb7e,2,PascalUnicode,,
+1000eb80,2,PascalUnicode,,
+1000eb82,2,PascalUnicode,,
+1000eb84,2,PascalUnicode,,
+1000eb86,2,PascalUnicode,,
+1000eb88,2,PascalUnicode,,
+1000eb8a,2,PascalUnicode,,
+1000eb8c,64,PascalUnicode,DirectX ｾｯﾄｱｯﾌﾟは、この OS を認識できません,
+1000ebcc,98,PascalUnicode,DirectX は、Windows NT 4.0 またはそれ以上のﾊﾞｰｼﾞｮﾝでのみ動作します,
+1000ec2e,64,PascalUnicode,DirectX には、Windows 95 の製品版が必要です,
+1000ec6e,64,PascalUnicode,DirectX には Win32 ﾌﾟﾗｯﾄﾌｫｰﾑが必要です,
+1000ecae,124,PascalUnicode,この言語のﾊﾞｰｼﾞｮﾝの DirectX ﾄﾞﾗｲﾊﾞは、このﾊﾞｰｼﾞｮﾝの Windows ではｻﾎﾟｰﾄされません,
+1000ed2a,118,PascalUnicode,このﾊﾞｰｼﾞｮﾝの DirectX ﾄﾞﾗｲﾊﾞは、このﾊﾞｰｼﾞｮﾝの Windows ではｻﾎﾟｰﾄされません,
+1000eda0,96,PascalUnicode,DirectX は、既にこのﾊﾞｰｼﾞｮﾝの Windows NT にｲﾝｽﾄｰﾙされています,
+1000ee00,92,PascalUnicode,このﾊﾞｰｼﾞｮﾝの Windows NT には、DirectX をｲﾝｽﾄｰﾙできません,
+1000ee5c,2,PascalUnicode,,
+1000ee5e,2,PascalUnicode,,
+1000ee60,2,PascalUnicode,,
+1000ee62,2,PascalUnicode,,
+1000ee64,2,PascalUnicode,,
+1000ee66,2,PascalUnicode,,
+1000ee68,2,PascalUnicode,,
+1000ee6a,2,PascalUnicode,,
+1000ee6c,70,PascalUnicode,DirectX 설치 프로그램이 이 OS를 인식할 수 없습니다.,
+1000eeb2,82,PascalUnicode,DirectX는 Windows NT 4.0 이상의 버전에서만 작동합니다.,
+1000ef04,68,PascalUnicode,DirectX는 Windows 95 최종 버전이 필요합니다.,
+1000ef48,54,PascalUnicode,DirectX는 Win32 플랫폼이 필요합니다.,
+1000ef7e,98,PascalUnicode,이 버전의 Windows는 이 언어 버전의 DirectX 드라이버를 지원하지 않습니다.,
+1000efe0,92,PascalUnicode,이 버전의 Windows는 이 버전의 DirectX 드라이버를 지원하지 않습니다.,
+1000f03c,82,PascalUnicode,DirectX가 이 버전의 Windows NT에 이미 설치되어 있습니다.,
+1000f08e,78,PascalUnicode,DirectX는 이 버전의 Windows NT에 설치될 수 없습니다.,
+1000f0dc,2,PascalUnicode,,
+1000f0de,2,PascalUnicode,,
+1000f0e0,2,PascalUnicode,,
+1000f0e2,2,PascalUnicode,,
+1000f0e4,2,PascalUnicode,,
+1000f0e6,2,PascalUnicode,,
+1000f0e8,2,PascalUnicode,,
+1000f0ea,2,PascalUnicode,,
+1000f0ec,108,PascalUnicode,Dit besturingssysteem wordt niet herkend door DirectX,
+1000f158,102,PascalUnicode,DirectX werkt alleen onder Windows NT 4.0 of hoger,
+1000f1be,124,PascalUnicode,Voor DirectX is de uitgebrachte versie van Windows 95 vereist,
+1000f23a,86,PascalUnicode,Voor DirectX is een Win32-platform vereist,
+1000f290,194,PascalUnicode,Deze taalversie van DirectX-stuurprogramma's wordt niet ondersteund door deze versie van Windows,
+1000f352,186,PascalUnicode,Deze versie van DirectX-stuurprogramma's wordt niet ondersteund door deze versie van Windows,
+1000f40c,116,PascalUnicode,DirectX is al geïnstalleerd op deze versie van Windows NT,
+1000f480,136,PascalUnicode,DirectX kan niet worden geïnstalleerd op deze versie van Windows NT,
+1000f508,2,PascalUnicode,,
+1000f50a,2,PascalUnicode,,
+1000f50c,2,PascalUnicode,,
+1000f50e,2,PascalUnicode,,
+1000f510,2,PascalUnicode,,
+1000f512,2,PascalUnicode,,
+1000f514,2,PascalUnicode,,
+1000f516,2,PascalUnicode,,
+1000f518,120,PascalUnicode,Instalator DirectX nie rozpoznaje tego systemu operacyjnego,
+1000f590,158,PascalUnicode,DirectX może działać jedynie w systemie operacyjnym Windows NT 4.0 lub nowszym,
+1000f62e,100,PascalUnicode,DirectX wymaga finalnej wersji systemu Windows 95,
+1000f692,62,PascalUnicode,DirectX wymaga platformy Win32,
+1000f6d0,210,PascalUnicode,Ta wersja językowa sterowników DirectX nie jest obsługiwana przez tę wersję systemu operacyjnego Windows,
+1000f7a2,168,PascalUnicode,Ta wersja DirectX nie jest obsługiwana przez tę wersję systemu operacyjnego Windows,
+1000f84a,152,PascalUnicode,DirectX jest już zainstalowany w tej wersji systemu operacyjnego Windows NT,
+1000f8e2,166,PascalUnicode,DirectX nie może zostać zainstalowany w tej wersji systemu operacyjnego Windows NT,
+1000f988,2,PascalUnicode,,
+1000f98a,2,PascalUnicode,,
+1000f98c,2,PascalUnicode,,
+1000f98e,2,PascalUnicode,,
+1000f990,2,PascalUnicode,,
+1000f992,2,PascalUnicode,,
+1000f994,2,PascalUnicode,,
+1000f996,2,PascalUnicode,,
+1000f998,150,PascalUnicode,O Programa de Instalação do DirectX não reconhece este sistema operacional,
+1000fa2e,132,PascalUnicode,O DirectX só funciona com o Windows NT 4.0 ou versão mais recente,
+1000fab2,92,PascalUnicode,O DirectX requer a versão final do Windows 95,
+1000fb0e,72,PascalUnicode,O DirectX requer a plataforma Win32,
+1000fb56,170,PascalUnicode,Esta versão de idioma dos drivers do DirectX não é aceita por esta versão do Windows,
+1000fc00,150,PascalUnicode,Esta versão dos drivers do DirectX não é aceita por esta versão do Windows,
+1000fc96,108,PascalUnicode,O DirectX já foi instalado nesta versão do Windows NT,
+1000fd02,120,PascalUnicode,O DirectX não pode ser instalado nesta versão do Windows NT,
+1000fd7c,2,PascalUnicode,,
+1000fd7e,2,PascalUnicode,,
+1000fd80,2,PascalUnicode,,
+1000fd82,2,PascalUnicode,,
+1000fd84,2,PascalUnicode,,
+1000fd86,2,PascalUnicode,,
+1000fd88,2,PascalUnicode,,
+1000fd8a,2,PascalUnicode,,
+1000fd8c,94,PascalUnicode,Программа установки не может определить тип ОС,
+1000fdea,134,PascalUnicode,Поддержка DirectX работает только в Windows NT версии 4.0 или выше,
+1000fe70,120,PascalUnicode,Для работы DirectX требуется окончательая версия Windows 95,
+1000fee8,130,PascalUnicode,Для работы DirectX необходима 32-разрядная опрерационная система,
+1000ff6a,140,PascalUnicode,Версия языка драйверов DirectX не поддерживается этой версией Windows,
+1000fff6,128,PascalUnicode,Версия драйверов DirectX не поддерживается этой версией Windows,
+10010076,118,PascalUnicode,Поддержка DirectX уже установлена в этой версии Windows NT,
+100100ec,138,PascalUnicode,Поддержка DirectX не может быть установлена в этой версии Windows NT,
+10010178,2,PascalUnicode,,
+1001017a,2,PascalUnicode,,
+1001017c,2,PascalUnicode,,
+1001017e,2,PascalUnicode,,
+10010180,2,PascalUnicode,,
+10010182,2,PascalUnicode,,
+10010184,2,PascalUnicode,,
+10010186,2,PascalUnicode,,
+10010188,94,PascalUnicode,Det gick inte att identifiera operativsystemet,
+100101e6,104,PascalUnicode,DirectX stöds endast av Windows NT 4.0 eller senare,
+1001024e,160,PascalUnicode,Den slutgiltiga versionen av Windows 95 måste köras får att DirectX ska fungera,
+100102ee,82,PascalUnicode,Det krävs en Win32-plattform för DirectX,
+10010340,166,PascalUnicode,Språkversionen av DirectX-drivrutinerna stöds inte av den här versionen av Windows,
+100103e6,156,PascalUnicode,Versionen av DirectX-drivrutinerna stöds inte av den här versionen av Windows,
+10010482,132,PascalUnicode,DirectX har redan installerats på den här versionen av Windows NT,
+10010506,142,PascalUnicode,Det går inte att installera DirectX på den här versionen av Windows NT,
+10010594,2,PascalUnicode,,
+10010596,2,PascalUnicode,,
+10010598,2,PascalUnicode,,
+1001059a,2,PascalUnicode,,
+1001059c,2,PascalUnicode,,
+1001059e,2,PascalUnicode,,
+100105a0,2,PascalUnicode,,
+100105a2,2,PascalUnicode,,
+100105a4,46,PascalUnicode,DirectX 安装程序无法识别这个操作系统,
+100105d2,76,PascalUnicode,DirectX 只能在 Windows NT 的 4.0 或更新版本上运行,
+1001061e,56,PascalUnicode,DirectX 需要有最后版本的 Windows 95,
+10010656,40,PascalUnicode,DirectX 需要 Win32 平台,
+1001067e,78,PascalUnicode,这个版本的 Windows 不支持这个语言版本的 DirectX 驱动程序 ,
+100106cc,74,PascalUnicode,这个版本的 Windows 不支持这个版本的 DirectX 驱动程序 ,
+10010716,66,PascalUnicode,DirectX 已经安装在这个版本的  Windows NT 上,
+10010758,68,PascalUnicode,无法将 DirectX 安装在这个版本的 Windows NT 上,
+1001079c,2,PascalUnicode,,
+1001079e,2,PascalUnicode,,
+100107a0,2,PascalUnicode,,
+100107a2,2,PascalUnicode,,
+100107a4,2,PascalUnicode,,
+100107a6,2,PascalUnicode,,
+100107a8,2,PascalUnicode,,
+100107aa,2,PascalUnicode,,
+100107ac,146,PascalUnicode,El programa de instalación de DirectX no reconoce este sistema operativo,
+1001083e,104,PascalUnicode,DirectX solo funciona con Windows NT 4.0 o superior,
+100108a6,96,PascalUnicode,DirectX requiere la versión final de Windows 95,
+10010906,76,PascalUnicode,DirectX requiere una plataforma Win32,
+10010952,190,PascalUnicode,La versión de idioma de los controladores DirectX no es compatible con esta versión de Windows,
+10010a10,170,PascalUnicode,Esta versión de los controladores DirectX no es compatible con su versión de Windows,
+10010aba,112,PascalUnicode,DirectX ya está instalado en esta versión de Windows NT,
+10010b2a,122,PascalUnicode,DirectX no puede ser instalada en esta versión de Windows NT,
+10010ba4,2,PascalUnicode,,
+10010ba6,2,PascalUnicode,,
+10010ba8,2,PascalUnicode,,
+10010baa,2,PascalUnicode,,
+10010bac,2,PascalUnicode,,
+10010bae,2,PascalUnicode,,
+10010bb0,2,PascalUnicode,,
+10010bb2,2,PascalUnicode,,
+10010bb4,146,PascalUnicode,El programa de instalación de DirectX no reconoce este sistema operativo,
+10010c46,104,PascalUnicode,DirectX solo funciona con Windows NT 4.0 o superior,
+10010cae,96,PascalUnicode,DirectX requiere la versión final de Windows 95,
+10010d0e,76,PascalUnicode,DirectX requiere una plataforma Win32,
+10010d5a,190,PascalUnicode,La versión de idioma de los controladores DirectX no es compatible con esta versión de Windows,
+10010e18,170,PascalUnicode,Esta versión de los controladores DirectX no es compatible con su versión de Windows,
+10010ec2,112,PascalUnicode,DirectX ya está instalado en esta versión de Windows NT,
+10010f32,122,PascalUnicode,DirectX no puede ser instalada en esta versión de Windows NT,
+10010fac,32,PascalUnicode,DirectX 安裝初始化失敗,
+10010fcc,30,PascalUnicode,DirectX 安裝內部錯誤,
+10010fea,2,PascalUnicode,,
+10010fec,18,PascalUnicode,顯示驅動程式安裝,
+10010ffe,24,PascalUnicode,媒體/音效驅動程式安裝,
+10011016,14,PascalUnicode,驅動程式安裝,
+10011024,74,PascalUnicode,"安裝程式發現一個較新版本的驅動程式，而且現在可以安裝它以增進遊戲效能。
+",
+1001106e,42,PascalUnicode,"安裝程式無法為裝置升級現存的驅動程式。
+",
+10011098,44,PascalUnicode,"安裝程式無法辨別這個裝置的現存驅動程式。
+",
+100110c4,38,PascalUnicode,"這個裝置的現存驅動程式不需要升級。
+",
+100110ea,52,PascalUnicode,Direct X 安裝程式必須升級現存的驅動程式。,
+1001111e,2,PascalUnicode,,
+10011120,46,PascalUnicode,DirectX 安裝程式正在進行初始化...,
+1001114e,98,PascalUnicode,正在搜尋更新的 DirectX Runtime 元件，並視需要進行更新。這可能要花費數分鐘...,
+100111b0,60,PascalUnicode,正在搜尋 DirectX 驅動程式，並視需要進行更新...,
+100111ec,34,PascalUnicode,正在還原先前的裝置驅動程式...,
+10011210,88,PascalUnicode,Inicializace instalace DirectX se nezdařila,
+10011268,64,PascalUnicode,Vnitřní chyba instalace DirectX,
+100112a8,2,PascalUnicode,,
+100112aa,58,PascalUnicode,Instalace ovladače obrazovky,
+100112e4,76,PascalUnicode,Instalace ovladačů multimédií a zvuku,
+10011330,38,PascalUnicode,Instalace ovladače,
+10011356,158,PascalUnicode,"Instalátor našel novější verzi tohoto ovladače a je připraven jej instalovat.
+",
+100113f4,136,PascalUnicode,"Instalátor nemůže aktualizovat současný ovladač pro toto zařízení.
+",
+1001147c,114,PascalUnicode,"Instalátor nerozeznal současný ovladač tohoto zařízení.
+",
+100114ee,120,PascalUnicode,"Stávající ovladač tohoto zařízení není třeba aktualizovat.
+",
+10011566,130,PascalUnicode,"Instalátor musí aktualizovat stávající ovladač tohoto zařízení.
+",
+100115e8,2,PascalUnicode,,
+100115ea,70,PascalUnicode,Připravuje se instalace DirectX...,
+10011630,192,PascalUnicode,Vyhledávají se aktualizované součásti DirectX a provádí se aktualizace. To může chvíli trvat...,
+100116f0,142,PascalUnicode,Hledají se nové verze ovladačů DirectX a dle potřeby se aktualizují...,
+1001177e,86,PascalUnicode,Obnovují se předchozí ovladače zařízení...,
+100117d4,100,PascalUnicode,Initialisierung von DirectX Setup fehlgeschlagen.,
+10011838,68,PascalUnicode,Interner Fehler in DirectX Setup.,
+1001187c,2,PascalUnicode,,
+1001187e,62,PascalUnicode,Bildschirmtreiber installieren,
+100118bc,66,PascalUnicode,Media-/Audiotreiber installieren,
+100118fe,42,PascalUnicode,Treiber installieren,
+10011928,334,PascalUnicode,"Es wurde festgestellt, dass eine neuere Version dieses Treibers vorhanden ist. Diese Version kann jetzt installiert werden, um die bestmögliche Leistung zu erzielen.
+",
+10011a76,144,PascalUnicode,"Der vorhandene Treiber für diese Gerät kann nicht aktualisiert werden.
+",
+10011b06,126,PascalUnicode,"Setup erkennt den vorhandenen Treiber für dieses Gerät nicht.
+",
+10011b84,144,PascalUnicode,"Der vorhandene Treiber für diese Gerät muss nicht aktualisiert werden.
+",
+10011c14,132,PascalUnicode,"Der vorhandene Treiber für diese Gerät muss aktualisiert werden.
+",
+10011c98,2,PascalUnicode,,
+10011c9a,74,PascalUnicode,Initialisierung von DirectX Setup...,
+10011ce4,258,PascalUnicode,Suche nach aktualisierten DirectX-Laufzeit-Komponenten. Eine notwendige Aktualisierung kann einige Minuten in Anspruch nehmen...,
+10011de6,234,PascalUnicode,Suche nach aktualisierten DirectX-Treibern. Eine notwendige Aktualisierung kann einige Minuten in Anspruch nehmen...,
+10011ed0,86,PascalUnicode,Wiederherstellung älterer Gerätetreiber...,
+10011f28,72,PascalUnicode,DirectX Setup Initialization Failed,
+10011f70,58,PascalUnicode,DirectX Setup Internal Error,
+10011faa,2,PascalUnicode,,
+10011fac,46,PascalUnicode,Display Driver Install,
+10011fda,54,PascalUnicode,Media/Audio Driver Install,
+10012010,30,PascalUnicode,Driver Install,
+1001202e,210,PascalUnicode,"Setup has found a newer version of this driver and can install it now to get the best game performance.
+",
+10012100,118,PascalUnicode,"Setup cannot upgrade the existing driver for this device.
+",
+10012176,126,PascalUnicode,"Setup does not recognize the existing driver for this device.
+",
+100121f4,134,PascalUnicode,"The existing driver for this device does not need to be upgraded.
+",
+1001227a,114,PascalUnicode,"Setup must upgrade the existing driver for this device.
+",
+100122ec,2,PascalUnicode,,
+100122ee,62,PascalUnicode,Direct X Setup Initializing...,
+1001232c,214,PascalUnicode,Searching for updated DirectX Runtime Components and updating as necessary. This may take a few minutes...,
+10012402,134,PascalUnicode,Searching for updated DirectX Drivers and updating as necessary...,
+10012488,74,PascalUnicode,Restoring previous device drivers...,
+100124d4,132,PascalUnicode,Échec de l'initialisation du programme d'installation de DirectX.,
+10012558,110,PascalUnicode,Erreur interne du programme d'installation de DirectX.,
+100125c6,2,PascalUnicode,,
+100125c8,72,PascalUnicode,Installation du pilote d'affichage.,
+10012610,72,PascalUnicode,Installation du pilote Media/Audio.,
+10012658,48,PascalUnicode,Installation du pilote.,
+10012688,304,PascalUnicode,"Le programme d'installation a détecté une nouvelle version de ce pilote et peut l'installer maintenant pour obtenir de meilleures performances de jeu.
+",
+100127b8,188,PascalUnicode,"Le programme d'installation ne peut pas mettre à jour le pilote existant de ce périphérique.
+",
+10012874,166,PascalUnicode,"Le programme d'installation ne reconnaît pas le pilote actuel de ce périphérique.
+",
+1001291a,146,PascalUnicode,"Le pilote actuel de ce périphérique n'a pas besoin d'être mis à niveau.
+",
+100129ac,174,PascalUnicode,"Le programme d'installation doit mettre à niveau le pilote actuel de ce périphérique.
+",
+10012a5a,2,PascalUnicode,,
+10012a5c,114,PascalUnicode,Initialisation du programme d'installation de DirectX...,
+10012ace,214,PascalUnicode,Recherche des pilotes DirectX modifiés et mise à jour si nécessaire. Ceci peut prendre quelques minutes...,
+10012ba4,142,PascalUnicode,Recherche des pilotes DirectX modifiés et mise à jour si nécessaire...,
+10012c32,110,PascalUnicode,Restauration des pilotes de périphérique précédents...,
+10012ca0,120,PascalUnicode,Inizializzazione dell'installazione di DirectX non riuscita,
+10012d18,90,PascalUnicode,Errore interno dell'installazione di DirectX,
+10012d72,2,PascalUnicode,,
+10012d74,80,PascalUnicode,Installazione Driver di visualizzazione,
+10012dc4,66,PascalUnicode,Installazione Driver Audio/Media,
+10012e06,42,PascalUnicode,Installazione Driver,
+10012e30,272,PascalUnicode,"È stata trovata una versione più recente di questo driver che può essere installata adesso per ottenere migliori prestazioni di gioco.
+",
+10012f40,134,PascalUnicode,"Impossibile aggiornare il driver esistente per questa periferica.
+",
+10012fc6,170,PascalUnicode,"L'utilità di installazione non riconosce il driver esistente per questa periferica.
+",
+10013070,146,PascalUnicode,"Il driver esistente per questa periferica, non necessita aggiornamento.
+",
+10013102,152,PascalUnicode,"L'installazione deve aggiornare il driver esistente per questa periferica.
+",
+1001319a,2,PascalUnicode,,
+1001319c,118,PascalUnicode,Inizializzazione dell'installazione di DirectX in corso...,
+10013212,222,PascalUnicode,Ricerca dei componenti run-time di DirectX aggiornati. Questa operazione potrebbe richiedere qualche minuto...,
+100132f0,114,PascalUnicode,Ricerca ed eventuale aggiornamento dei driver DirectX...,
+10013362,118,PascalUnicode,Ripristino dei precedenti driver di periferica in corso...,
+100133d8,54,PascalUnicode,DirectX ｾｯﾄｱｯﾌﾟの初期化に失敗しました,
+1001340e,42,PascalUnicode,DirectX ｾｯﾄｱｯﾌﾟ内部ｴﾗｰ,
+10013438,2,PascalUnicode,,
+1001343a,46,PascalUnicode,ﾃﾞｨｽﾌﾟﾚｲ ﾄﾞﾗｲﾊﾞのｲﾝｽﾄｰﾙ,
+10013468,54,PascalUnicode,ﾒﾃﾞｨｱ/ｵｰﾃﾞｨｵ ﾄﾞﾗｲﾊﾞのｲﾝｽﾄｰﾙ,
+1001349e,28,PascalUnicode,ﾄﾞﾗｲﾊﾞのｲﾝｽﾄｰﾙ,
+100134ba,142,PascalUnicode,"このﾄﾞﾗｲﾊﾞの新しいﾊﾞｰｼﾞｮﾝが見つかりました。これを直ちにｲﾝｽﾄｰﾙして最適なｹﾞｰﾑのﾊﾟﾌｫｰﾏﾝｽを得ることができます。
+",
+10013548,74,PascalUnicode,"このﾃﾞﾊﾞｲｽの既存のﾄﾞﾗｲﾊﾞをｱｯﾌﾟｸﾞﾚｰﾄﾞできません。
+",
+10013592,58,PascalUnicode,"このﾃﾞﾊﾞｲｽの既存のﾄﾞﾗｲﾊﾞを認識できません。
+",
+100135cc,86,PascalUnicode,"このﾃﾞﾊﾞｲｽの既存のﾄﾞﾗｲﾊﾞは、ｱｯﾌﾟｸﾞﾚｰﾄﾞする必要はありません。
+",
+10013622,84,PascalUnicode,"このﾃﾞﾊﾞｲｽの既存のﾄﾞﾗｲﾊﾞは、ｱｯﾌﾟｸﾞﾚｰﾄﾞする必要があります。
+",
+10013676,2,PascalUnicode,,
+10013678,46,PascalUnicode,DirectX ｾｯﾄｱｯﾌﾟ初期化中...,
+100136a6,140,PascalUnicode,更新された DirectX ﾗﾝﾀｲﾑ ｺﾝﾎﾟｰﾈﾝﾄを検索して必要であれば更新しています。この作業は、時間がかかることがあります...,
+10013732,84,PascalUnicode,更新された DirectX ﾄﾞﾗｲﾊﾞを検索して必要であれば更新しています...,
+10013786,48,PascalUnicode,以前のﾃﾞﾊﾞｲｽ ﾄﾞﾗｲﾊﾞを復元中...,
+100137b8,46,PascalUnicode,DirectX 설치 프로그램 초기화 오류,
+100137e6,44,PascalUnicode,DirectX 설치 프로그램 내부 오류,
+10013812,2,PascalUnicode,,
+10013814,28,PascalUnicode,디스플레이 드라이버 설치,
+10013830,32,PascalUnicode,미디어/오디오 드라이버 설치,
+10013850,16,PascalUnicode,드라이버 설치,
+10013860,130,PascalUnicode,"설치 프로그램이 더 새 버전의 드라이버를 찾았으며, 최상의 게임 성능을 위해 드라이버를 지금 설치할 수 있습니다.
+",
+100138e2,80,PascalUnicode,"설치 프로그램이 이 장치의 현재 드라이버를 업그레이드할 수 없습니다.
+",
+10013932,74,PascalUnicode,"설치 프로그램이 이 장치의 현재 드라이버를 인식할 수 없습니다.
+",
+1001397c,62,PascalUnicode,"이 장치의 현재 드라이버를 업그레이드할 수 없습니다.
+",
+100139ba,76,PascalUnicode,"설치 프로그램이 이 장치의 현재 드라이버를 업그레이드해야 합니다.
+",
+10013a06,2,PascalUnicode,,
+10013a08,42,PascalUnicode,Direct X 설치 초기화 중...,
+10013a32,114,PascalUnicode,"업데이트된 DirectX 런타임 구성 요소를 찾아, 필요하면 업데이트합니다. 시간이 좀 걸립니다...",
+10013aa4,80,PascalUnicode,"업데이트된 DirectX 드라이버를 찾아, 필요하면 업데이트합니다...",
+10013af4,40,PascalUnicode,이전 장치 드라이버를 복원 중...,
+10013b1c,86,PascalUnicode,Initialisatie van DirectX Setup is mislukt,
+10013b72,60,PascalUnicode,Interne fout in DirectX Setup,
+10013bae,2,PascalUnicode,,
+10013bb0,72,PascalUnicode,Installatie van beeldschermadapters,
+10013bf8,92,PascalUnicode,Installatie van media/geluidsstuurprogramma's,
+10013c54,62,PascalUnicode,Installatie van stuurprogramma,
+10013c92,242,PascalUnicode,"Setup heeft een nieuwere versie gevonden van dit stuurprogramma en kan het nu installeren voor de beste spelprestaties.
+",
+10013d84,148,PascalUnicode,"Setup kan het bestaande stuurprogramma voor dit apparaat niet bijwerken.
+",
+10013e18,134,PascalUnicode,"Setup herkent het bestaande stuurprogramma van dit apparaat niet.
+",
+10013e9e,166,PascalUnicode,"Het is niet nodig om het bestaande stuurprogramma van dit apparaat bij te werken.
+",
+10013f44,118,PascalUnicode,"Setup moet het stuurprogramma van dit apparaat bijwerken.
+",
+10013fba,2,PascalUnicode,,
+10013fbc,100,PascalUnicode,Bezig met het initialiseren van Direct X Setup...,
+10014020,268,PascalUnicode,"Bezig met zoeken naar bijgewerkte DirectX Runtime-onderdelen en indien nodig, worden deze bijgewerkt. Dit kan enkele minuten duren...",
+1001412c,204,PascalUnicode,"Bezig met zoeken naar bijgewerkte DirectX-stuurprogramma's en indien nodig, worden deze bijgewerkt...",
+100141f8,130,PascalUnicode,Bezig met het terugzetten van vorige apparaatstuurprogramma's...,
+1001427c,122,PascalUnicode,Nie powiodło się inicjowanie programu instalacyjnego DirectX,
+100142f6,96,PascalUnicode,Błąd wewnętrzny programu instalacyjnego DirectX,
+10014356,2,PascalUnicode,,
+10014358,64,PascalUnicode,Instalowanie sterowników ekranu,
+10014398,98,PascalUnicode,Instalowanie sterowników multimedialnych i audio,
+100143fa,48,PascalUnicode,Instalowanie sterownika,
+1001442a,252,PascalUnicode,"Instalator znalazł nowszą wersję tego sterownika, i może go teraz zainstalować w celu uzyskania największej wydajności gier.
+",
+10014526,146,PascalUnicode,"Instalator nie może uaktualnić istniejącego sterownika tego urządzenia.
+",
+100145b8,136,PascalUnicode,"Instalator nie rozpoznaje istniejącego sterownika tego urządzenia.
+",
+10014640,130,PascalUnicode,"Istniejący sterownik tego urządzenia nie musi być uaktualniony.
+",
+100146c2,132,PascalUnicode,"Instalator musi uaktualnić istniejący sterownik tego urządzenia.
+",
+10014746,2,PascalUnicode,,
+10014748,100,PascalUnicode,Inicjalizacja programu instalacyjnego Direct X...,
+100147ac,282,PascalUnicode,Wyszukiwanie zaktualizowanych komponentów uruchomieniowych DirectX i aktualizowanie ich w razie konieczności. Może to potrwać kilka minut...,
+100148c6,190,PascalUnicode,Wyszukiwanie zaktualizowanych sterowników DirectX i aktualizowanie ich w razie konieczności...,
+10014984,102,PascalUnicode,Przywracanie poprzednich sterowników urządzenia...,
+100149ec,144,PascalUnicode,Ocorreu uma falha de inicialização no Programa de Instalação do DirectX,
+10014a7c,100,PascalUnicode,Erro interno do Programa de Instalação do DirectX,
+10014ae0,2,PascalUnicode,,
+10014ae2,60,PascalUnicode,Instalação de driver de vídeo,
+10014b1e,72,PascalUnicode,Instalação de driver de áudio/mídia,
+10014b66,42,PascalUnicode,Instalação de driver,
+10014b90,290,PascalUnicode,"O Programa de Instalação encontrou uma versão mais recente deste driver e pode instalá-la agora, a fim de obter um melhor desempenho dos jogos.
+",
+10014cb2,146,PascalUnicode,"O Programa de Instalação não pode atualizar o driver deste dispositivo.
+",
+10014d44,136,PascalUnicode,"O Programa de Instalação não reconhece o driver deste dispositivo.
+",
+10014dcc,112,PascalUnicode,"O driver deste dispositivo não precisa ser atualizado.
+",
+10014e3c,144,PascalUnicode,"O Programa de Instalação precisa atualizar o driver deste dispositivo.
+",
+10014ecc,2,PascalUnicode,,
+10014ece,108,PascalUnicode,Inicializando o Programa de Instalação do Direct X...,
+10014f3a,264,PascalUnicode,Procurando os componentes de tempo de execução do Direct X e fazendo as atualizações necessárias. Isto pode levar alguns minutos...,
+10015042,148,PascalUnicode,Procurando os drivers do DirectX e fazendo as atualizações necessárias...,
+100150d6,104,PascalUnicode,Restaurando os drivers de dispositivo anteriores...,
+10015140,106,PascalUnicode,Невозможна инициализация программы установки DirectX,
+100151aa,92,PascalUnicode,Внутренняя ошибка программы установки DirectX,
+10015206,2,PascalUnicode,,
+10015208,52,PascalUnicode,Установка драйвера экрана,
+1001523c,62,PascalUnicode,Установка драйвера среды/звука,
+1001527a,38,PascalUnicode,Установка драйвера,
+100152a0,262,PascalUnicode,"Программа установки обнаружила обновленную версию драйвера и может установить ее сейчас для достижения наилучшего быстродействия.
+",
+100153a6,144,PascalUnicode,"Программа установки не может обновить существующий драйвер устройства.
+",
+10015436,156,PascalUnicode,"Программа установки не может определить существующий драйвер для устройства.
+",
+100154d2,98,PascalUnicode,"Существующий драйвер не нуждается в обновлении.
+",
+10015534,160,PascalUnicode,"Программа установки должна обновить существующий драйвер для этого устройства.
+",
+100155d4,2,PascalUnicode,,
+100155d6,70,PascalUnicode,Подготовка к установке Direct X...,
+1001561c,250,PascalUnicode,Производится поиск новых модулей библиотеки DirectX и обновление в случае необходимости. Это может занять несколько минут...,
+10015716,98,PascalUnicode,Поиск новых драйверов DirectX и их обновление...,
+10015778,92,PascalUnicode,"Восстановление старых драйверов устройств...
+",
+100157d4,106,PascalUnicode,Det gick inte att initiera installationen av DirectX,
+1001583e,74,PascalUnicode,Internt installationsfel för DirectX,
+10015888,2,PascalUnicode,,
+1001588a,72,PascalUnicode,Installation av bildskärmsdrivrutin,
+100158d2,74,PascalUnicode,Installation av media-/ljuddrivrutin,
+1001591c,46,PascalUnicode,Drivrutinsinstallation,
+1001594a,214,PascalUnicode,"Det har identifierats en ny version av drivrutinen. Installera denna nu för att förbättra spelprestandan.
+",
+10015a20,140,PascalUnicode,"Det gick inte att uppgradera den befintliga drivrutinen för enheten.
+",
+10015aac,142,PascalUnicode,"Det gick inte att identifiera den befintliga drivrutinen för enheten.
+",
+10015b3a,112,PascalUnicode,"Du behöver inte uppgradera den befintliga drivrutinen.
+",
+10015baa,88,PascalUnicode,"Drivrutinen måste uppgraderas för enheten.
+",
+10015c02,2,PascalUnicode,,
+10015c04,80,PascalUnicode,Initierar installationen av Direct X...,
+10015c54,214,PascalUnicode,Söker efter uppdaterade Direct X-komponenter och uppdaterar dessa vid behov. Detta kan ta några minuter...,
+10015d2a,158,PascalUnicode,Identifierar uppdaterade DirectX-drivrutiner och uppdaterar dessa vid behov...,
+10015dc8,68,PascalUnicode,Återställ tidigare drivrutiner...,
+10015e0c,32,PascalUnicode,DirectX 安装初始化失败,
+10015e2c,30,PascalUnicode,DirectX 安装内部错误,
+10015e4a,2,PascalUnicode,,
+10015e4c,18,PascalUnicode,显示驱动程序安装,
+10015e5e,24,PascalUnicode,媒体/音频驱动程序安装,
+10015e76,14,PascalUnicode,驱动程序安装,
+10015e84,74,PascalUnicode,"安装程序发现一个较新版本的驱动程序，而且现在可以安装它以增进游戏性能。
+",
+10015ece,42,PascalUnicode,"安装程序无法为设备升级现存的驱动程序。
+",
+10015ef8,46,PascalUnicode,"安装程序没有辨认出这个设备的现存驱动程序。
+",
+10015f26,38,PascalUnicode,"不需要更新这个设备的现存驱动程序。
+",
+10015f4c,44,PascalUnicode,"安装程序必须更新这个设备的现存驱动程序。
+",
+10015f78,2,PascalUnicode,,
+10015f7a,46,PascalUnicode,Direct X 安装程序正在进行安装...,
+10015fa8,90,PascalUnicode,正在搜索更新了的 DirectX 运行时间组件以及所需的更新。这可能需要几分钟时间...,
+10016002,72,PascalUnicode,正在搜寻更新了的 DirectX 驱动程序并根据需要进行更新操作...,
+1001604a,34,PascalUnicode,正在还原以前的设备驱动程序...,
+1001606c,132,PascalUnicode,Fallo en la inicialización del programa de instalación de DirectX,
+100160f0,106,PascalUnicode,Error interno del programa de instalación de DirectX,
+1001615a,2,PascalUnicode,,
+1001615c,80,PascalUnicode,Instalación del controlador de pantalla,
+100161ac,88,PascalUnicode,Instalación del controlador de sonido/medio,
+10016204,54,PascalUnicode,Instalación de controlador,
+1001623a,308,PascalUnicode,"El programa de instalación ha encontrado una versión más reciente de este controlador y puede instalar para obtener un mejor rendimiento con los juegos.
+",
+1001636e,192,PascalUnicode,"El programa de instalación no puede actualizar el controlador existente para este dispositivo.
+",
+1001642e,176,PascalUnicode,"El programa de instalación no reconoce el controlador existente para este dispositivo.
+",
+100164de,130,PascalUnicode,"No se necesita actualizar el controlador para este dispositivo.
+",
+10016560,184,PascalUnicode,"El programa de instalación debe actualizar el controlador existente para este dispositivo.
+",
+10016618,2,PascalUnicode,,
+1001661a,102,PascalUnicode,Iniciando el programa de instalación de DirectX...,
+10016680,292,PascalUnicode,Buscando componentes actualizados en tiempo de ejecución de DirectX y realizando la actualización necesaria. Esto puede tardar algunos minutos...,
+100167a4,180,PascalUnicode,Buscando controladores actualizados de DirectX y realizando la actualización necesaria...,
+10016858,112,PascalUnicode,Restaurando controladores de dispositivos anteriores...,
+100168c8,132,PascalUnicode,Fallo en la inicialización del programa de instalación de DirectX,
+1001694c,106,PascalUnicode,Error interno del programa de instalación de DirectX,
+100169b6,2,PascalUnicode,,
+100169b8,80,PascalUnicode,Instalación del controlador de pantalla,
+10016a08,88,PascalUnicode,Instalación del controlador de sonido/medio,
+10016a60,54,PascalUnicode,Instalación de controlador,
+10016a96,308,PascalUnicode,"El programa de instalación ha encontrado una versión más reciente de este controlador y puede instalar para obtener un mejor rendimiento con los juegos.
+",
+10016bca,192,PascalUnicode,"El programa de instalación no puede actualizar el controlador existente para este dispositivo.
+",
+10016c8a,176,PascalUnicode,"El programa de instalación no reconoce el controlador existente para este dispositivo.
+",
+10016d3a,130,PascalUnicode,"No se necesita actualizar el controlador para este dispositivo.
+",
+10016dbc,184,PascalUnicode,"El programa de instalación debe actualizar el controlador existente para este dispositivo.
+",
+10016e74,2,PascalUnicode,,
+10016e76,102,PascalUnicode,Iniciando el programa de instalación de DirectX...,
+10016edc,292,PascalUnicode,Buscando componentes actualizados en tiempo de ejecución de DirectX y realizando la actualización necesaria. Esto puede tardar algunos minutos...,
+10017000,180,PascalUnicode,Buscando controladores actualizados de DirectX y realizando la actualización necesaria...,
+100170b4,112,PascalUnicode,Restaurando controladores de dispositivos anteriores...,
+10017124,2,PascalUnicode,,
+10017126,8,PascalUnicode,使用中,
+1001712e,12,PascalUnicode,不在使用中,
+1001713a,40,PascalUnicode,"
+您要安裝新驅動程式嗎? (建議安裝)",
+10017162,42,PascalUnicode,"
+您要安裝新驅動程式嗎? (不建議安裝)",
+1001718c,22,PascalUnicode,"
+請按「確定」繼續。",
+100171a2,26,PascalUnicode,"%s
+%s (%s)
+
+",
+100171bc,2,PascalUnicode,,
+100171be,130,PascalUnicode,"以下的驅動程式會被升級成  Microsoft 所提供最新的 DirectX 驅動程式:
+
+%s
+
+以下程式可能會被影響:
+%s",
+10017240,64,PascalUnicode,DirectX 需要最少 15MB 的可用磁碟空間才能正確安裝,
+10017280,84,PascalUnicode,"驅動程式的空間不足，無法將檔案 %s 複製到 %s。
+
+您要重試還是跳過這個檔案?",
+100172d4,70,PascalUnicode,"將檔案 %s 複製到 %s 時發生錯誤
+
+您要重試還是跳過這個檔案?",
+1001731a,152,PascalUnicode,"
+如果您在安裝新驅動程式後發生問題，可以到「開始」功能表「設定」「控制台」「新增/移除程式」，選取 DirectX 驅動程式，將原先的驅動程式還原。
+",
+100173b2,94,PascalUnicode,"
+如果您在安裝新驅動程式後發生問題，您可以從硬體廠商所提供的磁片中，將原先的驅動程式還原。
+",
+10017410,42,PascalUnicode,"
+安裝新的驅動程式可能會影響以下程式:
+",
+1001743a,2,PascalUnicode,,
+1001743c,2,PascalUnicode,,
+1001743e,16,PascalUnicode,aktivní,
+1001744e,20,PascalUnicode,neaktivní,
+10017462,78,PascalUnicode,"
+Instalovat nový ovladač? (doporučeno)",
+100174b0,92,PascalUnicode,"
+Má se instalovat ovladač ? (nedoporučuje se)",
+1001750c,76,PascalUnicode,"
+Pokračujte klepnutím na tlačítko OK.",
+10017558,26,PascalUnicode,"%s
+%s (%s)
+
+",
+10017572,2,PascalUnicode,,
+10017574,298,PascalUnicode,"Tento ovladač bude aktualizován nejnovějším ovladačem DirectX od společnosti Microsoft:
+
+%s
+
+Ovladač může ovlivnit funkci následujících programů:
+%s",
+1001769e,144,PascalUnicode,Instalace programu DirectX vyžaduje nejméně 15MB volného místa na disku,
+1001772e,182,PascalUnicode,"Není dost místa pro kopírování souboru %s do %s.
+
+Zkusit znovu nebo vynechat tento soubor?",
+100177e4,144,PascalUnicode,"Chyba při kopírování %s do %s
+
+Zkusit znovu nebo vynechat tento soubor?",
+10017874,496,PascalUnicode,"
+Setkáte-li se s problémy po instalaci nového ovladače, můžete obnovit původní ovladač spuštěním Přidat nebo ubrat programy a vybrat ovladače DirectX. Položku Přidat nebo ubrat programy spustíte klepnutím na Start -> Nastavení -> Ovládací panely.
+",
+10017a64,268,PascalUnicode,"
+Setkáte-li se s problémy po instalaci nového ovladače, můžete původní ovladač obnovit instalací z disku dodaného výrobcem hardwaru.
+",
+10017b70,134,PascalUnicode,"
+Instalace  nového ovladače může ovlivnit funkci těchto programů:
+",
+10017bf6,2,PascalUnicode,,
+10017bf8,2,PascalUnicode,,
+10017bfa,12,PascalUnicode,aktiv,
+10017c06,16,PascalUnicode,inaktiv,
+10017c16,82,PascalUnicode,"
+Neuen Treiber installieren? (empfohlen)",
+10017c68,94,PascalUnicode,"
+Neuen Treiber installieren? (nicht empfohlen)",
+10017cc6,80,PascalUnicode,"
+Klicken Sie auf 'OK', um fortzufahren.",
+10017d16,26,PascalUnicode,"%s
+%s (%s)
+
+",
+10017d30,2,PascalUnicode,,
+10017d32,322,PascalUnicode,"Der folgende Treiber wird auf den neusten, von Microsoft bereitgestellten DirectX-Treiber aktualisiert:
+
+%s.
+
+Die folgenden Programme können betroffen sein:
+%s.",
+10017e74,208,PascalUnicode,"DirectX benötigt mindestens 15 MB freien Speicherplatz, um eine korrekte Installation zu gewährleisten.",
+10017f44,336,PascalUnicode,"Es steht nicht genügend freier Speicherplatz zur Verfügung, um die Datei %s nach %s zu kopieren.
+
+Möchten Sie den Vorgang wiederholen oder den Kopiervorgang abbrechen?",
+10018094,268,PascalUnicode,"Beim Kopieren von Datei %s nach %s ist ein Fehler aufgetreten.
+
+Möchten Sie den Vorgang wiederholen oder den Kopiervorgang abbrechen?",
+100181a0,418,PascalUnicode,"
+Falls Sie nach der Installierung des neuen Treibers auf Probleme stossen, können Sie den Originaltreiber wiederherstellen, indem Sie auf 'Software' in der Systemsteuerung klicken und DirectX-Treiber wählen.
+",
+10018342,416,PascalUnicode,"
+Falls Sie nach der Installierung des neuen Treibers auf Probleme stossen, können Sie den Originaltreiber wiederherstellen, indem Sie diesen erneut von den Disketten Ihres Hardware-Herstellers installieren.
+",
+100184e2,172,PascalUnicode,"
+Die Installation eines neuen Treibers kann die folgenden Programme beeinträchtigen:
+",
+1001858e,2,PascalUnicode,,
+10018590,2,PascalUnicode,,
+10018592,14,PascalUnicode,active,
+100185a0,18,PascalUnicode,inactive,
+100185b2,70,PascalUnicode,"
+Install new driver? (recommended)",
+100185f8,78,PascalUnicode,"
+Install new driver? (not recommended)",
+10018646,46,PascalUnicode,"
+Press OK to continue.",
+10018674,26,PascalUnicode,"%s
+%s (%s)
+
+",
+1001868e,2,PascalUnicode,,
+10018690,288,PascalUnicode,"The following driver is about to be upgraded to the latest Microsoft-provided DirectX driver:
+
+%s
+
+The following program(s) may be affected:
+%s",
+100187b0,170,PascalUnicode,DirectX requires a minimum of 15MB of free disk space to ensure correct installation,
+1001885a,170,PascalUnicode,"Not enough space on drive to copy file %s to %s.
+
+Retry or cancel copy of this file?",
+10018904,128,PascalUnicode,"Error copying file %s to %s
+
+Retry or cancel copy of this file?",
+10018984,482,PascalUnicode,"
+If you experience problems after installing the new driver, you can restore the original driver by running Add/Remove Programs and selecting DirectX Drivers. Add/Remove Programs can be found by clicking Start -> Settings -> Control Panel.
+",
+10018b66,330,PascalUnicode,"
+If you experience problems after installing the new driver, you can restore the original driver by reinstalling from the disk(s) provided by your hardware vendor.
+",
+10018cb0,126,PascalUnicode,"
+Installing a new driver may affect the following program(s):
+",
+10018d2e,2,PascalUnicode,,
+10018d30,2,PascalUnicode,,
+10018d32,12,PascalUnicode,actif,
+10018d3e,16,PascalUnicode,inactif,
+10018d4e,88,PascalUnicode,"
+Installer le nouveau pilote ? (recommandé)",
+10018da6,90,PascalUnicode,"
+Installer le nouveau pilote ? (déconseillé)",
+10018e00,64,PascalUnicode,"
+Cliquez sur OK pour continuer.",
+10018e40,26,PascalUnicode,"%s
+%s (%s)
+
+",
+10018e5a,2,PascalUnicode,,
+10018e5c,298,PascalUnicode,"Le pilote suivant va être mis à niveau avec le dernier pilote DirectX fourni par Microsoft :
+
+%s
+
+Les programmes suivants peuvent être affectés :
+%s",
+10018f86,198,PascalUnicode,DirectX requiert un minimum de 15 Mo d'espace disque libre pour assurer une installation correcte.,
+1001904c,258,PascalUnicode,"Espace insuffisant sur le disque pour copier le fichier %s vers %s.
+
+Voulez-vous recommencer ou annuler la copie de ce fichier ?",
+1001914e,216,PascalUnicode,"Erreur lors de la copie du fichier %s vers %s.
+
+Voulez-vous recommencer ou annuler la copie de ce fichier ?",
+10019226,632,PascalUnicode,"
+Si vous rencontrez des problèmes après avoir installé le nouveau pilote, vous pouvez restaurer le pilote précédent en exécutant Ajout/Suppression de programmes et en sélectionnant Pilotes DirectX. Ajout/Suppression de programmes peut être trouvé en cliquant sur Démarrer -> Paramètres -> Panneau de configuration.
+",
+1001949e,412,PascalUnicode,"
+Si vous rencontrez des problèmes après avoir installé le nouveau pilote, vous pouvez restaurer le pilote précédent en l'installant à nouveau depuis les disques fournis par votre vendeur de périphériques.
+",
+1001963a,154,PascalUnicode,"
+L'installation d'un nouveau pilote peut affecter les programmes suivants :
+",
+100196d4,2,PascalUnicode,,
+100196d8,2,PascalUnicode,,
+100196da,14,PascalUnicode,attivo,
+100196e8,18,PascalUnicode,inattivo,
+100196fa,88,PascalUnicode,"
+Installare il driver (scelta consigliata).",
+10019752,96,PascalUnicode,"
+Installare il driver (scelta non consigliata).",
+100197b2,56,PascalUnicode,"
+Premere OK per continuare.",
+100197ea,26,PascalUnicode,"%s
+%s (%s)
+
+",
+10019804,2,PascalUnicode,,
+10019806,304,PascalUnicode,"Il driver seguente verrà aggiornato con l'ultima versione del driver Microsoft DirectX:
+
+%s
+
+I seguenti programmi potrebbero risultarne influenzati:
+%s",
+10019936,182,PascalUnicode,DirectX richiede almeno 15MB di spazio disponibile su disco per una corretta installazione,
+100199ec,192,PascalUnicode,"Spazio insufficiente sull'unità per copiare %s in %s.
+
+Riprovare o annullare la copia del file?",
+10019aac,158,PascalUnicode,"Errore nella copia del file %s in %s
+
+Riprovare o annullare la copia del file?",
+10019b4a,512,PascalUnicode,"
+Se si verificano dei problemi dopo l'installazione del nuovo driver, è possibile ripristinare il driver originale avviando Installazione applicazioni. Installazione applicazioni può essere avviato selezionando Start, Impostazioni, Pannello di controllo.
+",
+10019d4a,330,PascalUnicode,"
+Se si verificano dei problemi dopo l'installazione del nuovo driver, è possibile ripristinare il driver originale installandolo dai dischi del fornitore hardware.
+",
+10019e94,160,PascalUnicode,"
+L'installazione di un nuovo driver potrebbe influenzare i seguenti programmi:
+",
+10019f34,2,PascalUnicode,,
+10019f38,2,PascalUnicode,,
+10019f3a,14,PascalUnicode,ｱｸﾃｨﾌﾞ,
+10019f48,8,PascalUnicode,停止中,
+10019f50,56,PascalUnicode,"
+新しいﾄﾞﾗｲﾊﾞをｲﾝｽﾄｰﾙしますか? (推奨)",
+10019f88,64,PascalUnicode,"
+新しいﾄﾞﾗｲﾊﾞをｲﾝｽﾄｰﾙしますか? (推奨しません)",
+10019fc8,46,PascalUnicode,"
+[OK] をｸﾘｯｸして続行してください。",
+10019ff6,26,PascalUnicode,"%s
+%s (%s)
+
+",
+1001a010,2,PascalUnicode,,
+1001a012,188,PascalUnicode,"次のﾄﾞﾗｲﾊﾞは、Microsoft が提供する最新の DirectX ﾄﾞﾗｲﾊﾞにｱｯﾌﾟｸﾞﾚｰﾄﾞされます:
+
+%s
+
+次のﾌﾟﾛｸﾞﾗﾑが影響を受ける可能性があります:
+%s",
+1001a0ce,104,PascalUnicode,DirectX を正しくｲﾝｽﾄｰﾙするためには、15 MB 以上の空きﾃﾞｨｽｸ領域が必要になります,
+1001a136,160,PascalUnicode,"ﾌｧｲﾙ %s を %s へｺﾋﾟｰするための十分な空き領域が、ﾄﾞﾗｲﾌﾞにありません。
+
+再試行しますか、あるいはこのﾌｧｲﾙのｺﾋﾟｰを取り消しますか?",
+1001a1d6,116,PascalUnicode,"ﾌｧｲﾙ %s の %s へのｺﾋﾟｰ ｴﾗｰ
+
+再試行しますか、あるいはこのﾌｧｲﾙのｺﾋﾟｰを取り消しますか?",
+1001a24a,384,PascalUnicode,"
+新しいﾄﾞﾗｲﾊﾞをｲﾝｽﾄｰﾙして問題が発生した場合は、[ｱﾌﾟﾘｹｰｼｮﾝの追加と削除] を実行して DirectX ﾄﾞﾗｲﾊﾞを選択することにより、元のﾄﾞﾗｲﾊﾞを復元することができます。[ｱﾌﾟﾘｹｰｼｮﾝの追加と削除] を見つけるには、[ｽﾀｰﾄ] ﾎﾞﾀﾝをｸﾘｯｸし、[設定] をﾎﾟｲﾝﾄします。 次に、 [ｺﾝﾄﾛｰﾙ ﾊﾟﾈﾙ] をｸﾘｯｸしてください。
+",
+1001a3ca,200,PascalUnicode,"
+新しいﾄﾞﾗｲﾊﾞをｲﾝｽﾄｰﾙして問題が発生した場合は、ﾊｰﾄﾞｳｪｱ ﾍﾞﾝﾀﾞによって提供されたﾃﾞｨｽｸからもう一度ｲﾝｽﾄｰﾙすることにより、元のﾄﾞﾗｲﾊﾞを復元することができます。
+",
+1001a492,96,PascalUnicode,"
+新しいﾄﾞﾗｲﾊﾞをｲﾝｽﾄｰﾙすると、次のﾌﾟﾛｸﾞﾗﾑが影響を受ける可能性があります:
+",
+1001a4f2,2,PascalUnicode,,
+1001a4f4,2,PascalUnicode,,
+1001a4f6,10,PascalUnicode,사용 중,
+1001a500,16,PascalUnicode,사용 중 아님,
+1001a510,46,PascalUnicode,"
+새 드라이버를 설치하시겠습니까?(권장)",
+1001a53e,52,PascalUnicode,"
+새 드라이버를 설치하시겠습니까?(권장 안함)",
+1001a572,40,PascalUnicode,"
+계속하려면 [확인]을 누르십시오.",
+1001a59a,26,PascalUnicode,"%s
+%s (%s)
+
+",
+1001a5b4,2,PascalUnicode,,
+1001a5b6,178,PascalUnicode,"다음 드라이버를 Microsoft가 제공하는 최신의 DirectX 드라이버로 업그레이드하려고 합니다.
+
+%s
+
+다음 프로그램이 영향을 받을 수 있습니다
+:%s",
+1001a668,92,PascalUnicode,DirectX를 올바로 설치하려면 적어도 15MB의 빈 디스크 공간이 필요합니다.,
+1001a6c4,128,PascalUnicode,"%s 파일을 %s(으)로 복사하기 위한 드라이버 공간이 충분하지 않습니다.
+
+복사를 다시 하거나 취소하시겠습니까?",
+1001a744,98,PascalUnicode,"%s 파일을 %s(으)로 복사하는데 오류입니다.
+
+복사를 다시 하거나 취소하시겠습니까?",
+1001a7a6,254,PascalUnicode,"
+새 드라이버를 설치한 후 문제가 생기면, [프로그램 추가/제거]를 실행하고 DirectX 드라이버를 선택하여 원래 드라이버를 복원할 수 있습니다. [프로그램 추가/제거]는 [시작]->[설정]->[제어판]을 누르면 나옵니다.
+",
+1001a8a4,148,PascalUnicode,"
+새 드라이버를 설치한 후 문제가 생기면, 하드웨어 제조업체가 제공한 디스크로 다시 설치하여 원래 드라이버를 복원할 수 있습니다.
+",
+1001a938,76,PascalUnicode,"
+새 드라이버를 설치하면 다음 프로그램에 영향을 줄 수 있습니다.
+",
+1001a984,2,PascalUnicode,,
+1001a988,2,PascalUnicode,,
+1001a98a,14,PascalUnicode,Actief,
+1001a998,24,PascalUnicode,niet-actief,
+1001a9b0,96,PascalUnicode,"
+Nieuw stuurprogramma installeren? (aanbevolen)",
+1001aa10,106,PascalUnicode,"
+Nieuw stuurprogramma installeren? (niet aanbevolen)",
+1001aa7a,58,PascalUnicode,"
+Klik op OK om door te gaan.",
+1001aab4,26,PascalUnicode,"%s
+%s (%s)
+
+",
+1001aace,2,PascalUnicode,,
+1001aad0,384,PascalUnicode,"Het volgende stuurprogramma zal worden bijgewerkt met het nieuwste, door Microsoft geleverde, DirectX-stuurprogramma:
+
+%s
+
+De volgende programma's kunnen hierdoor gevolgen van ondervinden:
+%s",
+1001ac50,200,PascalUnicode,Voor DirectX is minimaal 15 MB vrije schijfruimte vereist om een correcte installatie te verzekeren,
+1001ad18,236,PascalUnicode,"Er is onvoldoende ruimte om bestand %s te kopiëren naar %s.
+
+Kopiëren opnieuw proberen of bestand kopiëren annuleren?",
+1001ae04,206,PascalUnicode,"Fout bij het kopiëren van bestand %s naar %s
+
+Kopiëren opnieuw proberen of bestand kopiëren annuleren?",
+1001aed2,596,PascalUnicode,"
+Als u problemen ondervindt na het installeren van het nieuwe stuurprogramma, dan kunt u het oorspronkelijke stuurprogramma terugzetten door Software uit te voeren en de DirectX-stuurprogramma's te selecteren. Software kunt u vinden door te klikken op Start -> Instellingen -> Configuratiescherm.
+",
+1001b126,466,PascalUnicode,"
+Als u problemen ondervindt na het installeren van het nieuwe stuurprogramma, dan kunt u het oorspronkelijke stuurprogramma terugzetten door dit opnieuw te installeren van de diskette(s) die door de hardwarefabrikant zijn geleverd.
+",
+1001b2f8,196,PascalUnicode,"
+Het installeren van een nieuw stuurprogramma kan gevolgen hebben voor de volgende programma's):
+",
+1001b3bc,2,PascalUnicode,,
+1001b3c0,2,PascalUnicode,,
+1001b3c2,16,PascalUnicode,aktywna,
+1001b3d2,22,PascalUnicode,nieaktywna,
+1001b3e8,82,PascalUnicode,"
+Zainstalować nowy sterownik? (zalecane)",
+1001b43a,90,PascalUnicode,"
+Zainstalować nowy sterownik? (nie zalecane)",
+1001b494,62,PascalUnicode,"
+Naciśnij OK, aby kontynuować.",
+1001b4d2,26,PascalUnicode,"%s
+%s (%s)
+
+",
+1001b4ec,2,PascalUnicode,,
+1001b4ee,314,PascalUnicode,"Następujący sterownik zostanie  uaktualniony do najnowszej wersji sterownika Microsoft DirectX.
+
+%s
+
+Może to wpłynąć na działanie następujących programów
+%s",
+1001b628,176,PascalUnicode,Do poprawnej instalacji DirectX wymagane jest co najmniej 15MB wolnego miejsca na dysku,
+1001b6d8,274,PascalUnicode,"Niewystarczająca ilość wolnego miejsca na dysku aby móc skopiować plik %s do %s.
+
+Spróbować ponownie czy anulować kopiowanie tego pliku?",
+1001b7ea,184,PascalUnicode,"Błąd przy kopiowaniu pliku %s do %s
+
+Spróbować ponownie czy anulować kopiowanie tego pliku?",
+1001b8a2,586,PascalUnicode,"
+Jeżeli po zainstalowaniu nowego sterownika napotkasz problemy podczas pracy, możesz przywrócić stary sterownik uruchamiając Dodaj/Usuń programy, a następnie wybierając Sterowniki DirectX. Program Dodaj/Usuń programy można uruchomić klikając po kolei Start -> Ustawienia -> Panel sterowania.
+",
+1001baec,370,PascalUnicode,"
+Jeżeli po zainstalowaniu nowego sterownika napotkasz problemy podczas pracy, możesz przywrócić stary sterownik instalując go ponownie z dysków dostarczanych przez producenta sprzętu.
+",
+1001bc5e,178,PascalUnicode,"
+Zainstalowanie nowego sterownika może mieć wpływ na działanie następujących programów:
+",
+1001bd10,2,PascalUnicode,,
+1001bd14,2,PascalUnicode,,
+1001bd16,12,PascalUnicode,ativo,
+1001bd22,16,PascalUnicode,inativo,
+1001bd32,80,PascalUnicode,"
+Instalar um novo driver? (recomendado)",
+1001bd82,90,PascalUnicode,"
+Instalar o novo driver? (não é recomendado)",
+1001bddc,64,PascalUnicode,"
+Pressione 'OK' para continuar.",
+1001be1c,26,PascalUnicode,"%s
+%s (%s)
+
+",
+1001be36,2,PascalUnicode,,
+1001be38,316,PascalUnicode,"O seguinte driver será atualizado com o driver do DirectX mais recente fornecido pela Microsoft:
+
+%s
+
+O(s) seguinte(s) programa(s) pode(m) ser afetado(s):
+%s",
+1001bf74,184,PascalUnicode,O DirectX requer o mínimo de 15MB de espaço disponível em disco para uma correta instalação,
+1001c02c,220,PascalUnicode,"Não há espaço suficiente em disco para se copiar o arquivo %s para %s.
+
+Tentar novamente ou cancelar a cópia?",
+1001c108,154,PascalUnicode,"Erro ao copiar o arquivo %s para %s
+
+Tentar novamente ou cancelar o arquivo?",
+1001c1a2,430,PascalUnicode,"
+Caso tenha problemas após a instalação do novo driver, você pode restaurar o driver original selecionando 'Iniciar', 'Configurações', 'Painel de controle', 'Adicionar ou remover programas' e 'Drivers do DirectX'.
+",
+1001c350,330,PascalUnicode,"
+Caso tenha problemas após a instalação do novo driver, você pode restaurar o driver original a partir do(s) disco(s) fornecido(s) pelo seu revendedor de hardware.
+",
+1001c49a,150,PascalUnicode,"
+A instalação de um novo driver pode afetar o(s) seguinte(s) programa(s):
+",
+1001c530,2,PascalUnicode,,
+1001c534,2,PascalUnicode,,
+1001c536,16,PascalUnicode,Активно,
+1001c546,20,PascalUnicode,Неактивно,
+1001c55a,86,PascalUnicode,"
+Установить новый драйвер? (рекомендуется)",
+1001c5b0,92,PascalUnicode,"
+Установить новый драйвер? (не рекомендуется)",
+1001c60c,58,PascalUnicode,"
+Для продолжения нажмите ОК.",
+1001c646,26,PascalUnicode,"%s
+%s (%s)
+
+",
+1001c660,2,PascalUnicode,,
+1001c662,290,PascalUnicode,"Рекомендуется установить последние версии следующих драйверов Microsoft DirectX:
+
+%s
+
+Однако это может повлиять на работу следующих программ:
+%s",
+1001c784,166,PascalUnicode,Для правильной установки DirectX требуется не менее 15MB свободного места на диске,
+1001c82a,194,PascalUnicode,"Не достаточно места на диске для копирования %s в %s.
+
+Повторить или отменить копирование файла?",
+1001c8ec,160,PascalUnicode,"Ошибка при копировании файла %s в %s
+
+Повторить или отменить копирование файла?",
+1001c98c,434,PascalUnicode,"
+Если возникнут проблемы после установки нового драйвера, можно восстановить старую версию драйвера. Для этого дважды щелкните значок ""Утановка и удаление программ"" в панели управления и выберите ""Драйверы DirectX"".
+",
+1001cb3e,308,PascalUnicode,"
+Если возникнут проблемы после установки нового драйвера, можно восстановить старую версию драйвера с установочных дисков от производителя оборудования.
+",
+1001cc72,146,PascalUnicode,"
+Установка нового драйвера может повлиять на работу следующих программ:
+",
+1001cd04,2,PascalUnicode,,
+1001cd08,2,PascalUnicode,,
+1001cd0a,12,PascalUnicode,aktiv,
+1001cd16,16,PascalUnicode,inaktiv,
+1001cd26,106,PascalUnicode,"
+Vill du installera nya drivrutiner? (rekommenderas)",
+1001cd90,100,PascalUnicode,"
+Installera nya drivrutiner? (rekommenderas inte)",
+1001cdf4,70,PascalUnicode,"
+Tryck på OK om du vill fortsätta.",
+1001ce3a,26,PascalUnicode,"%s
+%s (%s)
+
+",
+1001ce54,2,PascalUnicode,,
+1001ce56,296,PascalUnicode,"Följande drivrutin kommer att uppdateras med den senaste Microsoft-levererade drivrutinen:
+
+%s
+
+Åtgärden kan komma att påverka följande program:
+%s",
+1001cf7e,148,PascalUnicode,Det krävs 15 MB med ledigt diskutrymme för att installera DirectX korrekt,
+1001d012,208,PascalUnicode,"Det finns inte tillräckligt med minnesutrymme för att kopiera %s till %s.
+
+Försök på nytt eller avbryt?",
+1001d0e2,144,PascalUnicode,"Det går inte att kopiera filen %s till %s
+
+Försök på nytt eller avbryt?",
+1001d172,434,PascalUnicode,"
+Om det uppstår problem när du har installerat nya drivrutiner kan du återställa de tidigare genom att köra Lägg till/ta bort program och välja DirectX-drivrutiner. Lägg till/ta bort program finns i Kontrollpanelen.
+",
+1001d324,336,PascalUnicode,"
+Om det uppstår problem när du har installerat nya drivrutiner kan du återställa de tidigare genom återinstallera från en diskett levererad av maskinvarutillevrkaren.
+",
+1001d474,148,PascalUnicode,"
+Följande program påverkas eventuellt om du installerar nya drivrutiner:
+",
+1001d508,2,PascalUnicode,,
+1001d50c,2,PascalUnicode,,
+1001d50e,6,PascalUnicode,活动,
+1001d514,8,PascalUnicode,非活动,
+1001d51c,36,PascalUnicode,"
+是否安装新的驱动程序? (推荐)",
+1001d540,32,PascalUnicode,"
+要安装驱动程序吗?（不推荐）",
+1001d560,22,PascalUnicode,"
+请按「确定」继续。",
+1001d576,26,PascalUnicode,"%s
+%s (%s)
+
+",
+1001d590,2,PascalUnicode,,
+1001d592,130,PascalUnicode,"以下的驱动程序会被升级成  Microsoft 所提供的最新版 DirectX 驱动程序：
+
+%s
+
+下列程序可能受影响：
+%s",
+1001d614,64,PascalUnicode,DirectX 需要最少 15MB 的可用磁盘空间才能正确安装,
+1001d654,84,PascalUnicode,"驱动器空间不足，无法将文件 %s 复制到 %s。
+
+您要重试还是取消复制这个文件?",
+1001d6a8,70,PascalUnicode,"将文件 %s 复制到 %s 时出错
+
+您要重试还是取消复制这个文件?",
+1001d6ee,196,PascalUnicode,"
+如果您在安装新的驱动程序之后遇到问题，可通过运行“添加/删除”程序和选择 DirectX 驱动程序来恢复原来的驱动程序。您可单击“开始”-> “设置”->“控制面板”找到“添加/删除”程序。
+",
+1001d7b2,108,PascalUnicode,"
+如果您在安装新的驱动程序之后遇到问题，可从硬件厂商所提供的磁盘上重新安装原来的驱动程序以恢复驱动程序。
+",
+1001d81e,42,PascalUnicode,"
+安装新的驱动程序可能会影响下列程序:
+",
+1001d848,2,PascalUnicode,,
+1001d84c,2,PascalUnicode,,
+1001d84e,14,PascalUnicode,activo,
+1001d85c,18,PascalUnicode,inactivo,
+1001d86e,110,PascalUnicode,"
+¿Desea instalar el nuevo controlador? (se recomienda)",
+1001d8dc,104,PascalUnicode,"
+¿Desea instalar el controlador? (no se recomienda)",
+1001d944,68,PascalUnicode,"
+Presione Aceptar para continuar.",
+1001d988,26,PascalUnicode,"%s
+%s (%s)
+
+",
+1001d9a2,2,PascalUnicode,,
+1001d9a4,352,PascalUnicode,"El siguiente controlador está a punto de actualizarse a la versión más reciente del controlador de DirectX de Microsoft:
+
+%s
+
+Pueden ser afectados los siguientes programas:
+%s",
+1001db04,182,PascalUnicode,DirectX necesita un mínimo de 15 MB de espacio libre en disco para su correcta instalación,
+1001dbba,240,PascalUnicode,"No hay suficiente espacio en la unidad para copiar el archivo %s a %s.
+
+¿Desea intentarlo de nuevo u omitir el archivo?",
+1001dcaa,168,PascalUnicode,"Error al copiar el archivo %s a %s
+
+¿Desea intentarlo de nuevo u omitir el archivo?",
+1001dd52,552,PascalUnicode,"
+Si tiene problemas después de instalar el nuevo controlador, puede restaurar el original ejecutando Agregar o quitar programas y seleccionando Controladores DirectX. Agregar o quitar programas se puede encontrar haciendo clic en Inicio -> Configuración -> Panel de control.
+",
+1001df7a,336,PascalUnicode,"
+Si tiene problemas después de instalar el nuevo controlador, puede restaurar el original reinstalando del o los discos que le proporcionó el fabricante del hardware.
+",
+1001e0ca,148,PascalUnicode,"
+Instalar un nuevo controlador puede afectar a los siguientes programas:
+",
+1001e15e,2,PascalUnicode,,
+1001e160,2,PascalUnicode,,
+1001e162,14,PascalUnicode,activo,
+1001e170,18,PascalUnicode,inactivo,
+1001e182,110,PascalUnicode,"
+¿Desea instalar el nuevo controlador? (se recomienda)",
+1001e1f0,104,PascalUnicode,"
+¿Desea instalar el controlador? (no se recomienda)",
+1001e258,68,PascalUnicode,"
+Presione Aceptar para continuar.",
+1001e29c,26,PascalUnicode,"%s
+%s (%s)
+
+",
+1001e2b6,2,PascalUnicode,,
+1001e2b8,352,PascalUnicode,"El siguiente controlador está a punto de actualizarse a la versión más reciente del controlador de DirectX de Microsoft:
+
+%s
+
+Pueden ser afectados los siguientes programas:
+%s",
+1001e418,182,PascalUnicode,DirectX necesita un mínimo de 15 MB de espacio libre en disco para su correcta instalación,
+1001e4ce,240,PascalUnicode,"No hay suficiente espacio en la unidad para copiar el archivo %s a %s.
+
+¿Desea intentarlo de nuevo u omitir el archivo?",
+1001e5be,168,PascalUnicode,"Error al copiar el archivo %s a %s
+
+¿Desea intentarlo de nuevo u omitir el archivo?",
+1001e666,552,PascalUnicode,"
+Si tiene problemas después de instalar el nuevo controlador, puede restaurar el original ejecutando Agregar o quitar programas y seleccionando Controladores DirectX. Agregar o quitar programas se puede encontrar haciendo clic en Inicio -> Configuración -> Panel de control.
+",
+1001e88e,336,PascalUnicode,"
+Si tiene problemas después de instalar el nuevo controlador, puede restaurar el original reinstalando del o los discos que le proporcionó el fabricante del hardware.
+",
+1001e9de,148,PascalUnicode,"
+Instalar un nuevo controlador puede afectar a los siguientes programas:
+",
+1001ea72,2,PascalUnicode,,
+1001ead6,30,TerminatedUnicode,StringFileInfo,
+1001eafa,18,TerminatedUnicode,040404B0,
+1001eb12,24,TerminatedUnicode,CompanyName,
+1001eb2c,44,TerminatedUnicode,Microsoft Corporation,
+1001eb5e,32,TerminatedUnicode,FileDescription,
+1001eb80,48,TerminatedUnicode,Direct driver preloader,
+1001ebb6,24,TerminatedUnicode,FileVersion,
+1001ebd0,26,TerminatedUnicode,4.05.00.0155,
+1001ebf2,26,TerminatedUnicode,InternalName,
+1001ec0c,22,TerminatedUnicode,dsetup.dll,
+1001ec2a,30,TerminatedUnicode,LegalCopyright,
+1001ec48,76,TerminatedUnicode,Copyright c Microsoft Corp. 1994-1997,
+1001ec9a,34,TerminatedUnicode,OriginalFilename,
+1001ecbc,22,TerminatedUnicode,dsetup.dll,
+1001ecda,24,TerminatedUnicode,ProductName,
+1001ecf4,72,TerminatedUnicode,MicrosoftR DirectX for WindowsR  95,
+1001ed42,30,TerminatedUnicode,ProductVersion,
+1001ed60,26,TerminatedUnicode,4.05.00.0155,
+1001ed82,24,TerminatedUnicode,VarFileInfo,
+1001eda2,24,TerminatedUnicode,Translation,
+1001ee26,30,TerminatedUnicode,StringFileInfo,
+1001ee4a,18,TerminatedUnicode,040504B0,
+1001ee62,24,TerminatedUnicode,CompanyName,
+1001ee7c,44,TerminatedUnicode,Microsoft Corporation,
+1001eeae,32,TerminatedUnicode,FileDescription,
+1001eed0,50,TerminatedUnicode,Příprava ovladače Direct,
+1001ef0a,24,TerminatedUnicode,FileVersion,
+1001ef24,26,TerminatedUnicode,4.05.00.0155,
+1001ef46,26,TerminatedUnicode,InternalName,
+1001ef60,22,TerminatedUnicode,dsetup.dll,
+1001ef7e,30,TerminatedUnicode,LegalCopyright,
+1001ef9c,76,TerminatedUnicode,Copyright © Microsoft Corp. 1994-1997,
+1001efee,34,TerminatedUnicode,OriginalFilename,
+1001f010,22,TerminatedUnicode,dsetup.dll,
+1001f02e,24,TerminatedUnicode,ProductName,
+1001f048,72,TerminatedUnicode,Microsoft® DirectX for Windows®  95,
+1001f096,30,TerminatedUnicode,ProductVersion,
+1001f0b4,26,TerminatedUnicode,4.05.00.0155,
+1001f0d6,24,TerminatedUnicode,VarFileInfo,
+1001f0f6,24,TerminatedUnicode,Translation,
+1001f176,30,TerminatedUnicode,StringFileInfo,
+1001f19a,18,TerminatedUnicode,040704B0,
+1001f1b2,24,TerminatedUnicode,CompanyName,
+1001f1cc,44,TerminatedUnicode,Microsoft Corporation,
+1001f1fe,32,TerminatedUnicode,FileDescription,
+1001f220,48,TerminatedUnicode,Direct driver preloader,
+1001f256,24,TerminatedUnicode,FileVersion,
+1001f270,26,TerminatedUnicode,4.05.00.0155,
+1001f292,26,TerminatedUnicode,InternalName,
+1001f2ac,22,TerminatedUnicode,dsetup.dll,
+1001f2ca,30,TerminatedUnicode,LegalCopyright,
+1001f2e8,76,TerminatedUnicode,Copyright © Microsoft Corp. 1994-1997,
+1001f33a,34,TerminatedUnicode,OriginalFilename,
+1001f35c,22,TerminatedUnicode,dsetup.dll,
+1001f37a,24,TerminatedUnicode,ProductName,
+1001f394,72,TerminatedUnicode,Microsoft® DirectX für Windows®  95,
+1001f3e2,30,TerminatedUnicode,ProductVersion,
+1001f400,26,TerminatedUnicode,4.05.00.0155,
+1001f422,24,TerminatedUnicode,VarFileInfo,
+1001f442,24,TerminatedUnicode,Translation,
+1001f4c6,30,TerminatedUnicode,StringFileInfo,
+1001f4ea,18,TerminatedUnicode,040904E4,
+1001f502,24,TerminatedUnicode,CompanyName,
+1001f51c,44,TerminatedUnicode,Microsoft Corporation,
+1001f54e,32,TerminatedUnicode,FileDescription,
+1001f570,48,TerminatedUnicode,Direct driver preloader,
+1001f5a6,24,TerminatedUnicode,FileVersion,
+1001f5c0,26,TerminatedUnicode,4.05.00.0155,
+1001f5e2,26,TerminatedUnicode,InternalName,
+1001f5fc,22,TerminatedUnicode,dsetup.dll,
+1001f61a,30,TerminatedUnicode,LegalCopyright,
+1001f638,76,TerminatedUnicode,Copyright © Microsoft Corp. 1994-1997,
+1001f68a,34,TerminatedUnicode,OriginalFilename,
+1001f6ac,22,TerminatedUnicode,dsetup.dll,
+1001f6ca,24,TerminatedUnicode,ProductName,
+1001f6e4,72,TerminatedUnicode,Microsoft® DirectX for Windows®  95,
+1001f732,30,TerminatedUnicode,ProductVersion,
+1001f750,26,TerminatedUnicode,4.05.00.0155,
+1001f772,24,TerminatedUnicode,VarFileInfo,
+1001f792,24,TerminatedUnicode,Translation,
+1001f812,30,TerminatedUnicode,StringFileInfo,
+1001f836,18,TerminatedUnicode,040C04B0,
+1001f84e,24,TerminatedUnicode,CompanyName,
+1001f868,44,TerminatedUnicode,Microsoft Corporation,
+1001f89a,32,TerminatedUnicode,FileDescription,
+1001f8bc,60,TerminatedUnicode,Préchargeur de pilote DirectX,
+1001f8fe,24,TerminatedUnicode,FileVersion,
+1001f918,26,TerminatedUnicode,4.05.00.0155,
+1001f93a,26,TerminatedUnicode,InternalName,
+1001f954,22,TerminatedUnicode,dsetup.dll,
+1001f972,30,TerminatedUnicode,LegalCopyright,
+1001f990,76,TerminatedUnicode,Copyright © Microsoft Corp. 1994-1997,
+1001f9e2,34,TerminatedUnicode,OriginalFilename,
+1001fa04,22,TerminatedUnicode,dsetup.dll,
+1001fa22,24,TerminatedUnicode,ProductName,
+1001fa3c,72,TerminatedUnicode,Microsoft® DirectX pour Windows® 95,
+1001fa8a,30,TerminatedUnicode,ProductVersion,
+1001faa8,26,TerminatedUnicode,4.05.00.0155,
+1001faca,24,TerminatedUnicode,VarFileInfo,
+1001faea,24,TerminatedUnicode,Translation,
+1001fb72,30,TerminatedUnicode,StringFileInfo,
+1001fb96,18,TerminatedUnicode,041004B0,
+1001fbae,24,TerminatedUnicode,CompanyName,
+1001fbc8,44,TerminatedUnicode,Microsoft Corporation,
+1001fbfa,32,TerminatedUnicode,FileDescription,
+1001fc1c,62,TerminatedUnicode,Precaricatore di driver Direct,
+1001fc62,24,TerminatedUnicode,FileVersion,
+1001fc7c,26,TerminatedUnicode,4.05.00.0155,
+1001fc9e,26,TerminatedUnicode,InternalName,
+1001fcb8,22,TerminatedUnicode,dsetup.dll,
+1001fcd6,30,TerminatedUnicode,LegalCopyright,
+1001fcf4,76,TerminatedUnicode,Copyright © Microsoft Corp. 1994-1997,
+1001fd46,34,TerminatedUnicode,OriginalFilename,
+1001fd68,22,TerminatedUnicode,dsetup.dll,
+1001fd86,24,TerminatedUnicode,ProductName,
+1001fda0,70,TerminatedUnicode,Microsoft® DirectX per Windows® 95,
+1001fdee,30,TerminatedUnicode,ProductVersion,
+1001fe0c,26,TerminatedUnicode,4.05.00.0155,
+1001fe2e,24,TerminatedUnicode,VarFileInfo,
+1001fe4e,24,TerminatedUnicode,Translation,
+1001fed2,30,TerminatedUnicode,StringFileInfo,
+1001fef6,18,TerminatedUnicode,041104B0,
+1001ff0e,24,TerminatedUnicode,CompanyName,
+1001ff28,44,TerminatedUnicode,Microsoft Corporation,
+1001ff5a,32,TerminatedUnicode,FileDescription,
+1001ff7c,48,TerminatedUnicode,Direct driver preloader,
+1001ffb2,24,TerminatedUnicode,FileVersion,
+1001ffcc,26,TerminatedUnicode,4.05.00.0155,
+1001ffee,26,TerminatedUnicode,InternalName,
+10020008,22,TerminatedUnicode,dsetup.dll,
+10020026,30,TerminatedUnicode,LegalCopyright,
+10020044,80,TerminatedUnicode,Copyright (C) Microsoft Corp. 1994-1997,
+1002009a,34,TerminatedUnicode,OriginalFilename,
+100200bc,22,TerminatedUnicode,dsetup.dll,
+100200da,24,TerminatedUnicode,ProductName,
+100200f4,78,TerminatedUnicode,Microsoft(R) DirectX for Windows(R) 95,
+1002014a,30,TerminatedUnicode,ProductVersion,
+10020168,26,TerminatedUnicode,4.05.00.0155,
+1002018a,24,TerminatedUnicode,VarFileInfo,
+100201aa,24,TerminatedUnicode,Translation,
+10020232,30,TerminatedUnicode,StringFileInfo,
+10020256,18,TerminatedUnicode,041204B0,
+1002026e,24,TerminatedUnicode,CompanyName,
+10020288,44,TerminatedUnicode,Microsoft Corporation,
+100202ba,32,TerminatedUnicode,FileDescription,
+100202dc,48,TerminatedUnicode,Direct driver preloader,
+10020312,24,TerminatedUnicode,FileVersion,
+1002032c,26,TerminatedUnicode,4.05.00.0155,
+1002034e,26,TerminatedUnicode,InternalName,
+10020368,22,TerminatedUnicode,dsetup.dll,
+10020386,30,TerminatedUnicode,LegalCopyright,
+100203a4,78,TerminatedUnicode,Copyright(c) Microsoft Corp. 1994-1997,
+100203fa,34,TerminatedUnicode,OriginalFilename,
+1002041c,22,TerminatedUnicode,dsetup.dll,
+1002043a,24,TerminatedUnicode,ProductName,
+10020454,80,TerminatedUnicode,Microsoft(R) DirectX for Windows(R)  95,
+100204aa,30,TerminatedUnicode,ProductVersion,
+100204c8,26,TerminatedUnicode,4.05.00.0155,
+100204ea,24,TerminatedUnicode,VarFileInfo,
+1002050a,24,TerminatedUnicode,Translation,
+10020592,30,TerminatedUnicode,StringFileInfo,
+100205b6,18,TerminatedUnicode,041304B0,
+100205ce,24,TerminatedUnicode,CompanyName,
+100205e8,44,TerminatedUnicode,Microsoft Corporation,
+1002061a,32,TerminatedUnicode,FileDescription,
+1002063c,64,TerminatedUnicode,Direct-stuurprogramma preloader,
+10020682,24,TerminatedUnicode,FileVersion,
+1002069c,26,TerminatedUnicode,4.05.00.0155,
+100206be,26,TerminatedUnicode,InternalName,
+100206d8,22,TerminatedUnicode,dsetup.dll,
+100206f6,30,TerminatedUnicode,LegalCopyright,
+10020714,76,TerminatedUnicode,Copyright © Microsoft Corp. 1994-1997,
+10020766,34,TerminatedUnicode,OriginalFilename,
+10020788,22,TerminatedUnicode,dsetup.dll,
+100207a6,24,TerminatedUnicode,ProductName,
+100207c0,74,TerminatedUnicode,Microsoft® DirectX voor Windows®  95,
+10020812,30,TerminatedUnicode,ProductVersion,
+10020830,26,TerminatedUnicode,4.05.00.0155,
+10020852,24,TerminatedUnicode,VarFileInfo,
+10020872,24,TerminatedUnicode,Translation,
+100208f2,30,TerminatedUnicode,StringFileInfo,
+10020916,18,TerminatedUnicode,041504B0,
+1002092e,24,TerminatedUnicode,CompanyName,
+10020948,44,TerminatedUnicode,Microsoft Corporation,
+1002097a,32,TerminatedUnicode,FileDescription,
+1002099c,56,TerminatedUnicode,Preloader sterownika Direct,
+100209da,24,TerminatedUnicode,FileVersion,
+100209f4,26,TerminatedUnicode,4.05.00.0155,
+10020a16,26,TerminatedUnicode,InternalName,
+10020a30,22,TerminatedUnicode,dsetup.dll,
+10020a4e,30,TerminatedUnicode,LegalCopyright,
+10020a6c,76,TerminatedUnicode,Copyright © Microsoft Corp. 1994-1997,
+10020abe,34,TerminatedUnicode,OriginalFilename,
+10020ae0,22,TerminatedUnicode,dsetup.dll,
+10020afe,24,TerminatedUnicode,ProductName,
+10020b18,72,TerminatedUnicode,Microsoft® DirectX dla Windows®  95,
+10020b66,30,TerminatedUnicode,ProductVersion,
+10020b84,26,TerminatedUnicode,4.05.00.0155,
+10020ba6,24,TerminatedUnicode,VarFileInfo,
+10020bc6,24,TerminatedUnicode,Translation,
+10020c52,30,TerminatedUnicode,StringFileInfo,
+10020c76,18,TerminatedUnicode,041604B0,
+10020c8e,24,TerminatedUnicode,CompanyName,
+10020ca8,44,TerminatedUnicode,Microsoft Corporation,
+10020cda,32,TerminatedUnicode,FileDescription,
+10020cfc,50,TerminatedUnicode,Pré-carregador de driver,
+10020d36,24,TerminatedUnicode,FileVersion,
+10020d50,26,TerminatedUnicode,4.05.00.0155,
+10020d72,26,TerminatedUnicode,InternalName,
+10020d8c,22,TerminatedUnicode,dsetup.dll,
+10020daa,30,TerminatedUnicode,LegalCopyright,
+10020dc8,76,TerminatedUnicode,Copyright © 1994-1997 Microsoft Corp.,
+10020e1a,34,TerminatedUnicode,OriginalFilename,
+10020e3c,22,TerminatedUnicode,dsetup.dll,
+10020e5a,24,TerminatedUnicode,ProductName,
+10020e74,74,TerminatedUnicode,Microsoft® DirectX para Windows®  95,
+10020ec6,30,TerminatedUnicode,ProductVersion,
+10020ee4,26,TerminatedUnicode,4.05.00.0155,
+10020f06,24,TerminatedUnicode,VarFileInfo,
+10020f26,24,TerminatedUnicode,Translation,
+10020fb2,30,TerminatedUnicode,StringFileInfo,
+10020fd6,18,TerminatedUnicode,041904B0,
+10020fee,24,TerminatedUnicode,CompanyName,
+10021008,42,TerminatedUnicode,Корпорация Microsoft,
+1002103a,32,TerminatedUnicode,FileDescription,
+1002105c,52,TerminatedUnicode,Загрузчик драйвера Direct,
+10021096,24,TerminatedUnicode,FileVersion,
+100210b0,26,TerminatedUnicode,4.05.00.0155,
+100210d2,26,TerminatedUnicode,InternalName,
+100210ec,22,TerminatedUnicode,dsetup.dll,
+1002110a,30,TerminatedUnicode,LegalCopyright,
+10021128,68,TerminatedUnicode,"© Корпорация Microsoft, 1994-1997",
+10021172,34,TerminatedUnicode,OriginalFilename,
+10021194,22,TerminatedUnicode,dsetup.dll,
+100211b2,24,TerminatedUnicode,ProductName,
+100211cc,72,TerminatedUnicode,Microsoft® DirectX для Windows®  95,
+1002121a,30,TerminatedUnicode,ProductVersion,
+10021238,26,TerminatedUnicode,4.05.00.0155,
+1002125a,24,TerminatedUnicode,VarFileInfo,
+1002127a,24,TerminatedUnicode,Translation,
+10021302,30,TerminatedUnicode,StringFileInfo,
+10021326,18,TerminatedUnicode,041D04B0,
+1002133e,24,TerminatedUnicode,CompanyName,
+10021358,44,TerminatedUnicode,Microsoft Corporation,
+1002138a,32,TerminatedUnicode,FileDescription,
+100213ac,64,TerminatedUnicode,Förladdare för direkt drivrutin,
+100213f2,24,TerminatedUnicode,FileVersion,
+1002140c,26,TerminatedUnicode,4.05.00.0155,
+1002142e,26,TerminatedUnicode,InternalName,
+10021448,22,TerminatedUnicode,dsetup.dll,
+10021466,30,TerminatedUnicode,LegalCopyright,
+10021484,76,TerminatedUnicode,Copyright © Microsoft Corp. 1994-1997,
+100214d6,34,TerminatedUnicode,OriginalFilename,
+100214f8,22,TerminatedUnicode,dsetup.dll,
+10021516,24,TerminatedUnicode,ProductName,
+10021530,72,TerminatedUnicode,Microsoft® DirectX för Windows®  95,
+1002157e,30,TerminatedUnicode,ProductVersion,
+1002159c,26,TerminatedUnicode,4.05.00.0155,
+100215be,24,TerminatedUnicode,VarFileInfo,
+100215de,24,TerminatedUnicode,Translation,
+10021662,30,TerminatedUnicode,StringFileInfo,
+10021686,18,TerminatedUnicode,080404B0,
+1002169e,24,TerminatedUnicode,CompanyName,
+100216b8,44,TerminatedUnicode,Microsoft Corporation,
+100216ea,32,TerminatedUnicode,FileDescription,
+1002170c,48,TerminatedUnicode,Direct driver preloader,
+10021742,24,TerminatedUnicode,FileVersion,
+1002175c,26,TerminatedUnicode,4.05.00.0155,
+1002177e,26,TerminatedUnicode,InternalName,
+10021798,22,TerminatedUnicode,dsetup.dll,
+100217b6,30,TerminatedUnicode,LegalCopyright,
+100217d4,80,TerminatedUnicode,Copyright (C) Microsoft Corp. 1994-1997,
+1002182a,34,TerminatedUnicode,OriginalFilename,
+1002184c,22,TerminatedUnicode,dsetup.dll,
+1002186a,24,TerminatedUnicode,ProductName,
+10021884,82,TerminatedUnicode,Microsoft(R) DirectX for Windows(TM)  95,
+100218de,30,TerminatedUnicode,ProductVersion,
+100218fc,26,TerminatedUnicode,4.05.00.0155,
+1002191e,24,TerminatedUnicode,VarFileInfo,
+1002193e,24,TerminatedUnicode,Translation,
+100219c2,30,TerminatedUnicode,StringFileInfo,
+100219e6,18,TerminatedUnicode,080A04B0,
+100219fe,24,TerminatedUnicode,CompanyName,
+10021a18,44,TerminatedUnicode,Microsoft Corporation,
+10021a4a,32,TerminatedUnicode,FileDescription,
+10021a6c,68,TerminatedUnicode,Precargador de controlador Direct,
+10021ab6,24,TerminatedUnicode,FileVersion,
+10021ad0,26,TerminatedUnicode,4.05.00.0155,
+10021af2,26,TerminatedUnicode,InternalName,
+10021b0c,22,TerminatedUnicode,dsetup.dll,
+10021b2a,30,TerminatedUnicode,LegalCopyright,
+10021b48,76,TerminatedUnicode,Copyright © Microsoft Corp. 1994-1997,
+10021b9a,34,TerminatedUnicode,OriginalFilename,
+10021bbc,22,TerminatedUnicode,dsetup.dll,
+10021bda,24,TerminatedUnicode,ProductName,
+10021bf4,74,TerminatedUnicode,Microsoft® DirectX para Windows®  95,
+10021c46,30,TerminatedUnicode,ProductVersion,
+10021c64,26,TerminatedUnicode,4.05.00.0155,
+10021c86,24,TerminatedUnicode,VarFileInfo,
+10021ca6,24,TerminatedUnicode,Translation,
+10021d32,30,TerminatedUnicode,StringFileInfo,
+10021d56,18,TerminatedUnicode,0C0A04B0,
+10021d6e,24,TerminatedUnicode,CompanyName,
+10021d88,44,TerminatedUnicode,Microsoft Corporation,
+10021dba,32,TerminatedUnicode,FileDescription,
+10021ddc,68,TerminatedUnicode,Precargador de controlador Direct,
+10021e26,24,TerminatedUnicode,FileVersion,
+10021e40,26,TerminatedUnicode,4.05.00.0155,
+10021e62,26,TerminatedUnicode,InternalName,
+10021e7c,22,TerminatedUnicode,dsetup.dll,
+10021e9a,30,TerminatedUnicode,LegalCopyright,
+10021eb8,76,TerminatedUnicode,Copyright © Microsoft Corp. 1994-1997,
+10021f0a,34,TerminatedUnicode,OriginalFilename,
+10021f2c,22,TerminatedUnicode,dsetup.dll,
+10021f4a,24,TerminatedUnicode,ProductName,
+10021f64,74,TerminatedUnicode,Microsoft® DirectX para Windows®  95,
+10021fb6,30,TerminatedUnicode,ProductVersion,
+10021fd4,26,TerminatedUnicode,4.05.00.0155,
+10021ff6,24,TerminatedUnicode,VarFileInfo,
+10022016,24,TerminatedUnicode,Translation,
+10022040,452,string,PADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDINGPADDINGXXPADDING,

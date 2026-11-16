@@ -1,0 +1,22 @@
+HC script v5: 'm6_rabbit'
+Source: original-game-decompiled/original/disc/Resources/trails.omt SCR / 16, offset 0x15ae5
+SHA-256: f4228454cd5c2db1c041b268906326b2a8136a6b3d6cf616a426c47bd4af5f28
+Reconstructed bytecode disassembly. Native opcode names are analyst labels.
+
+0008: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+000e: PUSH_SYMBOL_INDEX 0 ('newrabit', type 1) ; handler 0x459e1e in 0x459cf0
+0012: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+0018: PUSH_FLOAT32 112 ; handler 0x459db5 in 0x459cf0
+001e: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0024: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+002a: PLAY_SOUND ; handler 0x45b2fd in 0x45b200
+002c: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0032: PUSH_SYMBOL_INDEX 1 ('m6 rabbit', type 1) ; handler 0x459e1e in 0x459cf0
+0036: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+003c: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+
+SYMBOL TABLE
+  0: type=1 name='newrabit'
+  1: type=1 name='m6 rabbit'
+
+Bytes after parsed symbol table: 105; preserved in JSON/raw member, not executed as part of declared bytecode.

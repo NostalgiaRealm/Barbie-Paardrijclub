@@ -1,0 +1,21 @@
+
+/* ==== FUN_54458680 @ 54458680 ==== 
+ * signature: undefined1[10] __cdecl FUN_54458680(int param_1, float param_2)
+ * body: 54458680-544586a7
+ */
+
+undefined1  [10] __cdecl FUN_54458680(int param_1,float param_2)
+
+{
+  float10 fVar1;
+  undefined1 auVar2 [10];
+  float10 fVar3;
+  
+  fVar3 = (float10)1.4426950408889634 * -((float10)*(float *)(param_1 + 0x14) * (float10)param_2);
+  fVar1 = ROUND(fVar3);
+  fVar3 = (float10)f2xm1(fVar3 - fVar1);
+  auVar2 = (undefined1  [10])fscale(fVar3 + (float10)1,fVar1);
+  return auVar2;
+}
+
+

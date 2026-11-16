@@ -1,0 +1,42 @@
+
+/* ==== FUN_1000_0e90 @ 1000:0e90 ==== 
+ * signature: undefined __cdecl16far FUN_1000_0e90(void)
+ * body: 1000:0e90-1000:0ee5
+ */
+
+int __cdecl16far FUN_1000_0e90(byte *param_1)
+
+{
+  byte *pbVar1;
+  byte bVar2;
+  byte bVar3;
+  int iVar4;
+  byte *pbVar5;
+  undefined2 uVar6;
+  
+  uVar6 = (undefined2)((ulong)param_1 >> 0x10);
+  pbVar5 = (byte *)param_1;
+  iVar4 = 0;
+  do {
+    do {
+      pbVar1 = pbVar5;
+      pbVar5 = pbVar5 + 1;
+      bVar2 = *pbVar1;
+    } while (bVar2 == 0x20);
+  } while (bVar2 == 9);
+  if ((bVar2 != 0x2d) && (bVar3 = bVar2, bVar2 != 0x2b)) goto LAB_1000_0eb1;
+  while( true ) {
+    pbVar1 = pbVar5;
+    pbVar5 = pbVar5 + 1;
+    bVar3 = *pbVar1;
+LAB_1000_0eb1:
+    if ((0x39 < bVar3) || (bVar3 < 0x30)) break;
+    iVar4 = iVar4 * 10 + (uint)(byte)(bVar3 - 0x30);
+  }
+  if (bVar2 == 0x2d) {
+    iVar4 = -iVar4;
+  }
+  return iVar4;
+}
+
+

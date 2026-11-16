@@ -1,0 +1,19 @@
+HC script v5: None
+Source: original-game-decompiled/original/disc/Resources/trails.omt SCR / None, offset 0xed78d
+SHA-256: 7a91a25c53b9815ccb1382934afb553cd6ca7f1939d1c8dd48e365747cf72f04
+Reconstructed bytecode disassembly. Native opcode names are analyst labels.
+
+0008: PUSH_SYMBOL_INDEX 0 ('initWalkAmb', type 1) ; handler 0x459e1e in 0x459cf0
+000c: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+000e: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0014: PUSH_SYMBOL_INDEX 1 ('barbie ambients', type 1) ; handler 0x459e1e in 0x459cf0
+0018: PUSH_FLOAT32 10 ; handler 0x459db5 in 0x459cf0
+001e: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+0020: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0026: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+
+SYMBOL TABLE
+  0: type=1 name='initWalkAmb'
+  1: type=1 name='barbie ambients'
+
+Bytes after parsed symbol table: 0; preserved in JSON/raw member, not executed as part of declared bytecode.

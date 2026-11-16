@@ -1,0 +1,25 @@
+Reconstructed HC script None (analysis pseudocode)
+Source: original-game-decompiled/original/disc/Resources/trails.omt SCR/None; SHA-256 6345289b31efe7a25d972e2e7641f5629f5b0879a7fcfcb4a87f93d9a14fb8b7
+Types/branch targets derive from original v5 bytecode. Actions link to native handlers.
+Reachability and playback are not established by this disassembly.
+
+  var['delay'] = 0  # opcode @0012, native 0x459f5f
+  var['talking'] = 0  # opcode @0020, native 0x459f5f
+  var['busy'] = 0  # opcode @002e, native 0x459f5f
+  var['first_time'] = 1  # opcode @003c, native 0x459f5f
+  send_event_to_owner(event='initPagerDelay')  # opcode @0044, native 0x45b746
+  if not (((var['delay'] - 250) > 0)): goto L0074  # opcode @005e, native 0x459e72
+  delay_milliseconds(milliseconds=(var['delay'] - 250))  # opcode @006c, native 0x45b7a0
+  goto L0000  # opcode @0072, native 0x459eaf
+L0074:
+  delay_milliseconds(milliseconds=var['delay'])  # opcode @0078, native 0x45b7a0
+L0080:
+  if not ((var['first_time'] or (var['talking'] or var['busy']))): goto L00b8  # opcode @0094, native 0x459e72
+  var['first_time'] = 0  # opcode @00a0, native 0x459f5f
+  delay_milliseconds(milliseconds=250)  # opcode @00aa, native 0x45b7a0
+  send_event_to_owner(event='PagerOKToGo')  # opcode @00b0, native 0x45b746
+  goto L0080  # opcode @00b6, native 0x459eaf
+L00b8:
+  END
+
+SOURCE ANOMALY (preserved): At member offset 0x6e opcode 2 pushes int16 zero; opcode 9 at 0x72 jumps to member offset 0 (the v5 header), not code offset 8. Native 0x459cf0 uses member-base-relative jumps. The header then supplies opcode 5 and unknown opcode 0; its default branch terminates execution. Native 0x432880 and 0x4331e0 start this script with nonzero delay; detailed runtime reachability remains unobserved.

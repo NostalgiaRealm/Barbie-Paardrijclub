@@ -1,0 +1,219 @@
+{
+  "module": "decompress_dll__2ae4169f721b",
+  "input_sha256": "2ae4169f721beb389a661e6dbb18bc84ef38556af1f46807da9d87aec2a6f06f",
+  "source": "extracted/inno-complete/embedded/decompress.dll",
+  "ranges": [
+    {
+      "start": 17829894,
+      "end_exclusive": 17829904,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "01101005  c3                   RET",
+        "decoded": [
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop "
+        ],
+        "next_entry": "01101010",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "bde559b24d3a5302d82a4e56eb6f4b12d39057d100fd0ca81b337f5c1aa80cba",
+      "bytes": "90909090909090909090"
+    },
+    {
+      "start": 17830094,
+      "end_exclusive": 17830096,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "011010cb  c20c00               RET 0xc",
+        "decoded": [
+          "nop ",
+          "nop "
+        ],
+        "next_entry": "011010d0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "182003d5c37dc5253d84cc5156ca9f93aab75e72e395d157748de67cc20f4f76",
+      "bytes": "9090"
+    },
+    {
+      "start": 17830143,
+      "end_exclusive": 17830144,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "011010fc  c20800               RET 0x8",
+        "decoded": [
+          "nop "
+        ],
+        "next_entry": "01101100",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "bytes": "90"
+    },
+    {
+      "start": 17830383,
+      "end_exclusive": 17830384,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "011011ec  c20400               RET 0x4",
+        "decoded": [
+          "nop "
+        ],
+        "next_entry": "011011f0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "bytes": "90"
+    },
+    {
+      "start": 17831682,
+      "end_exclusive": 17831696,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "011016fd  e912feffff           JMP 0x01101514",
+        "decoded": [
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop "
+        ],
+        "next_entry": "01101710",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "e2dac2a3e4166130a2801c775fbc9d722fbafd40c777e11c307e3e69c0feaffc",
+      "bytes": "9090909090909090909090909090"
+    },
+    {
+      "start": 17833406,
+      "end_exclusive": 17833408,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "01101dbb  c20400               RET 0x4",
+        "decoded": [
+          "nop ",
+          "nop "
+        ],
+        "next_entry": "01101dc0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "182003d5c37dc5253d84cc5156ca9f93aab75e72e395d157748de67cc20f4f76",
+      "bytes": "9090"
+    },
+    {
+      "start": 17833538,
+      "end_exclusive": 17833552,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "01101e3f  c20400               RET 0x4",
+        "decoded": [
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop "
+        ],
+        "next_entry": "01101e50",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "e2dac2a3e4166130a2801c775fbc9d722fbafd40c777e11c307e3e69c0feaffc",
+      "bytes": "9090909090909090909090909090"
+    },
+    {
+      "start": 17842649,
+      "end_exclusive": 17842652,
+      "kind": "bytes",
+      "why": "identity-alignment-after-terminator-before-table",
+      "proof": {
+        "before": "011041d6  c20400               RET 0x4",
+        "instruction": "011041d9  8d4900               LEA ECX,[ECX]",
+        "after": "011041dc  addr 0110200b",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "53e090edb4fca0626d458dbefa0ae1bcbffc511ed159f1a70641610ad0d9a200",
+      "bytes": "8d4900"
+    },
+    {
+      "start": 17842881,
+      "end_exclusive": 17842896,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "011042be  c20400               RET 0x4",
+        "decoded": [
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop "
+        ],
+        "next_entry": "011042d0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "40f0d021fa824f3b40dc646f67479997734d273d9121690b6f042c512df3a838",
+      "bytes": "909090909090909090909090909090"
+    },
+    {
+      "start": 17843148,
+      "end_exclusive": 17843152,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "011043c9  c21c00               RET 0x1c",
+        "decoded": [
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop "
+        ],
+        "next_entry": "011043d0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "e61d6a793b42951d4e466a18683567c9011cd840b03559c0cc9e94c761995098",
+      "bytes": "90909090"
+    }
+  ]
+}

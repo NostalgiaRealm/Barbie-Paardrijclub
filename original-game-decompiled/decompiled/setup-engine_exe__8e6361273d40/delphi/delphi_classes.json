@@ -1,0 +1,180 @@
+{
+ "file": "setup-engine.exe",
+ "vmt_layout": "Delphi 5 (vmtSelfPtr=-76)",
+ "init_table": null,
+ "unit_count": 0,
+ "class_count": 0,
+ "seed_count": 0,
+ "forms": [
+  {
+   "resource": "TMAINFORM",
+   "size": 308,
+   "handlers": [
+    {
+     "component": "MainForm",
+     "event": "OnClose",
+     "method": "FormClose"
+    },
+    {
+     "component": "MainForm",
+     "event": "OnCloseQuery",
+     "method": "FormCloseQuery"
+    },
+    {
+     "component": "MainForm",
+     "event": "OnKeyDown",
+     "method": "FormKeyDown"
+    },
+    {
+     "component": "MainForm",
+     "event": "OnPaint",
+     "method": "FormPaint"
+    },
+    {
+     "component": "MainForm",
+     "event": "OnResize",
+     "method": "FormResize"
+    }
+   ]
+  },
+  {
+   "resource": "TNEWDISKFORM",
+   "size": 967,
+   "handlers": [
+    {
+     "component": "NewDiskForm",
+     "event": "OnCloseQuery",
+     "method": "FormCloseQuery"
+    },
+    {
+     "component": "DiskPaintBox",
+     "event": "OnPaint",
+     "method": "DiskPaintBoxPaint"
+    },
+    {
+     "component": "BrowseButton",
+     "event": "OnClick",
+     "method": "BrowseButtonClick"
+    }
+   ]
+  },
+  {
+   "resource": "TSELECTLANGUAGEFORM",
+   "size": 789,
+   "handlers": [
+    {
+     "component": "IconPaintBox",
+     "event": "OnPaint",
+     "method": "IconPaintBoxPaint"
+    }
+   ]
+  },
+  {
+   "resource": "TWIZARDFORM",
+   "size": 7835,
+   "handlers": [
+    {
+     "component": "WizardForm",
+     "event": "OnClose",
+     "method": "FormClose"
+    },
+    {
+     "component": "CancelButton",
+     "event": "OnClick",
+     "method": "CancelButtonClick"
+    },
+    {
+     "component": "NextButton",
+     "event": "OnClick",
+     "method": "NextButtonClick"
+    },
+    {
+     "component": "BackButton",
+     "event": "OnClick",
+     "method": "BackButtonClick"
+    },
+    {
+     "component": "PicturePaintBox",
+     "event": "OnPaint",
+     "method": "PicturePaintBoxPaint"
+    },
+    {
+     "component": "LicenseNotAcceptedRadio",
+     "event": "OnClick",
+     "method": "LicenseNotAcceptedRadioClick"
+    },
+    {
+     "component": "LicenseAcceptedRadio",
+     "event": "OnClick",
+     "method": "LicenseAcceptedRadioClick"
+    },
+    {
+     "component": "UserInfoSerialEdit",
+     "event": "OnChange",
+     "method": "UserInfoEditChange"
+    },
+    {
+     "component": "UserInfoOrgEdit",
+     "event": "OnChange",
+     "method": "UserInfoEditChange"
+    },
+    {
+     "component": "UserInfoNameEdit",
+     "event": "OnChange",
+     "method": "UserInfoEditChange"
+    },
+    {
+     "component": "DirList",
+     "event": "OnChange",
+     "method": "DirListChange"
+    },
+    {
+     "component": "ComponentsList",
+     "event": "OnClickCheck",
+     "method": "ComponentsListClickCheck"
+    },
+    {
+     "component": "TypesCombo",
+     "event": "OnChange",
+     "method": "TypesComboChange"
+    },
+    {
+     "component": "NoIconsCheck",
+     "event": "OnClick",
+     "method": "NoIconsCheckClick"
+    },
+    {
+     "component": "GroupList",
+     "event": "OnClick",
+     "method": "GroupListClick"
+    },
+    {
+     "component": "GroupEdit",
+     "event": "OnChange",
+     "method": "GroupEditChange"
+    },
+    {
+     "component": "ReadyMemo",
+     "event": "OnKeyPress",
+     "method": "ReadyMemoKeyPress"
+    },
+    {
+     "component": "PreparingErrorPaintBox",
+     "event": "OnPaint",
+     "method": "PreparingErrorPaintBoxPaint"
+    },
+    {
+     "component": "SmallPicturePaintBox",
+     "event": "OnPaint",
+     "method": "PicturePaintBoxPaint"
+    },
+    {
+     "component": "PicturePaintBox2",
+     "event": "OnPaint",
+     "method": "PicturePaintBoxPaint"
+    }
+   ]
+  }
+ ],
+ "classes": []
+}

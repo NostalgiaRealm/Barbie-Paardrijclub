@@ -1,0 +1,72 @@
+{
+  "source": {
+    "type": "SCR ",
+    "id": 15,
+    "directory_type_order": 7,
+    "directory_member_order": 15,
+    "directory_entry_offset": 26733436,
+    "offset": 108181,
+    "size": 65,
+    "sha256": "221a4af740fab26802174b5ecf79957e8852d6c9b069ae8264877d5605ef81e1",
+    "name": "loadwalk",
+    "extracted_path": "original-game-decompiled/authored-content/archives/trails/members/SCR_0000000f.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+    "archive_sha256": "6d6e226c4dfc4587f51ac497cc2114d9e91e4d8b43a16676319b84bc563e7ea1"
+  },
+  "statements": [
+    {
+      "offset": 24,
+      "text": "start_animation_sequence(wait=0, animation='barbieWalkOutside', sequence=0)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'barbieWalkOutside'",
+            "literal": "barbieWalkOutside",
+            "symbol": {
+              "index": 0,
+              "type": 1,
+              "name": "barbieWalkOutside",
+              "offset": 36
+            }
+          },
+          "sequence": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 30,
+      "text": "hide_animation(animation='barbieWalkOutside')",
+      "handler": "0x45add2",
+      "details": {
+        "call": "hide_animation",
+        "arguments": {
+          "animation": {
+            "text": "'barbieWalkOutside'",
+            "literal": "barbieWalkOutside",
+            "symbol": {
+              "index": 0,
+              "type": 1,
+              "name": "barbieWalkOutside",
+              "offset": 36
+            }
+          }
+        }
+      }
+    }
+  ],
+  "branches": [],
+  "source_anomalies": [],
+  "max_linear_expression_stack": 3,
+  "analysis_status": "static expression reconstruction; no runtime execution"
+}

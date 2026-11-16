@@ -1,0 +1,14 @@
+Reconstructed HC script 'music' (analysis pseudocode)
+Source: original-game-decompiled/original/disc/Resources/hclogonode.omt SCR/0; SHA-256 3431288ea836909e40b4df30541a321f2661adffe176db0ae11606acbd74f0f2
+Types/branch targets derive from original v5 bytecode. Actions link to native handlers.
+Reachability and playback are not established by this disassembly.
+
+  var['faded'] = 0  # opcode @0012, native 0x459f5f
+L0016:
+  if not (not(var['faded'])): goto L0030  # opcode @0020, native 0x459e72
+  delay_milliseconds(milliseconds=1)  # opcode @0028, native 0x45b7a0
+  goto L0016  # opcode @002e, native 0x459eaf
+L0030:
+  play_sound(wait=1, sound='mystery1', channel=-1, volume=-1, queue=0, preempt=0)  # opcode @0052, native 0x45b2fd
+  delay_milliseconds(milliseconds=2000)  # opcode @005a, native 0x45b7a0
+  END

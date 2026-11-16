@@ -1,0 +1,3 @@
+address	convention	result	args	evidence
+7005a110	__cdecl	u32	u32,p32	original two stack arguments and plain RET; second output forwarded into allocating helpers 70044940/70045430, caller pops 8 bytes
+7005a000	__cdecl	u32	u32,u32,p32	original three-argument tail wrapper returns vtable method status in EAX; 7005a110 immediately tests returned status

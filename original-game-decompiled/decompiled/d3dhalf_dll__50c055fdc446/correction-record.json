@@ -1,0 +1,53 @@
+{
+  "tag": "directx-final-r6",
+  "input_snapshots": [
+    {
+      "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/directx-recovery/d3dhalf_dll__50c055fdc446/specific-data.tsv",
+      "snapshot": "correction-inputs/data-0-specific-data.tsv",
+      "sha256": "88159cfb128c45965d05848801ce53a89a69cf8ade554638969447f0dd31fc1e"
+    },
+    {
+      "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/directx-recovery/d3dhalf_dll__50c055fdc446/final-alignment.tsv",
+      "snapshot": "correction-inputs/data-1-final-alignment.tsv",
+      "sha256": "ee149b3bc462fd6722e23f178b8d32e91af000f238c6f2c1bbb28975b0c546b7"
+    },
+    {
+      "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/directx-recovery/d3dhalf_dll__50c055fdc446/termination-joins.tsv",
+      "snapshot": "correction-inputs/join-0-termination-joins.tsv",
+      "sha256": "d243158b6f9cbfac841e0891b1c4e01c9a556ecf6166c7bba334e896e7435f9c"
+    }
+  ],
+  "inputs": {
+    "data": [
+      "inventory/directx-recovery/d3dhalf_dll__50c055fdc446/specific-data.tsv",
+      "inventory/directx-recovery/d3dhalf_dll__50c055fdc446/final-alignment.tsv"
+    ],
+    "code": [],
+    "seeds": null,
+    "dispatch": null
+  },
+  "log": "logs/ghidra/d3dhalf_dll__50c055fdc446.directx-final-r6.log",
+  "summary": {
+    "program": "d3dhalf.dll",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "windows",
+    "image_base": "52220000",
+    "ghidra_version": "12.1.4",
+    "functions": 416,
+    "decompiled": 416,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 127,
+    "instructions": 30199,
+    "executable_bytes": 98304,
+    "executable_bytes_without_instructions": 3925,
+    "gap_padding_bytes": 2604,
+    "gap_defined_data_bytes": 1321,
+    "gap_ambiguous_bytes": 0,
+    "instruction_bytes_outside_functions": 0,
+    "unreachable_after_noreturn_regions": 0,
+    "unreachable_after_noreturn_bytes": 0,
+    "error_bookmarks": 6
+  }
+}

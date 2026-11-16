@@ -1,0 +1,32 @@
+{
+  "module": "d3drg56x_dll__a2c9b4b983bf",
+  "sha256": "a2c9b4b983bf8ed7d69818adff16877b62b2d536290a812fc7bf5f7d0678d527",
+  "regions": [
+    {
+      "original_detection": {
+        "region_start": "5445c294",
+        "region_end": "5445c297",
+        "bytes": "4",
+        "parent_function": "5445c260",
+        "call_site": "5445c28e",
+        "noreturn_target": "__exit"
+      },
+      "source": "analysis-history/d3drg56x_dll__a2c9b4b983bf/directx-dispatch-r2/unreachable_after_noreturn.csv",
+      "source_sha256": "7a557a923140bf6b3b59ffd47ef64ee2d46f05aa0b820a38919d9e863f7ba08b",
+      "bytes": "83c404c3"
+    },
+    {
+      "original_detection": {
+        "region_start": "5445d31a",
+        "region_end": "5445d31c",
+        "bytes": "3",
+        "parent_function": "5445d290",
+        "call_site": "5445d314",
+        "noreturn_target": "KERNEL32.DLL::ExitProcess"
+      },
+      "source": "analysis-history/d3drg56x_dll__a2c9b4b983bf/directx-dispatch-r2/unreachable_after_noreturn.csv",
+      "source_sha256": "7a557a923140bf6b3b59ffd47ef64ee2d46f05aa0b820a38919d9e863f7ba08b",
+      "bytes": "5e5bc3"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "tag": "metadata-complete",
+  "inputs": {
+    "data": [
+      "inventory/delphi-engine-evidence/padding-ranges.tsv",
+      "inventory/delphi-engine-evidence/extra-data-ranges.tsv"
+    ],
+    "code": [],
+    "seeds": "inventory/delphi-engine-evidence/extra-code-seeds.tsv"
+  },
+  "log": "logs/ghidra/setup-engine_exe__8e6361273d40.metadata-complete.log",
+  "summary": {
+    "program": "setup-engine.exe",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "borlanddelphi",
+    "image_base": "00400000",
+    "ghidra_version": "12.1.4",
+    "functions": 5708,
+    "decompiled": 5708,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 769,
+    "instructions": 134909,
+    "executable_bytes": 496128,
+    "executable_bytes_without_instructions": 106801,
+    "gap_padding_bytes": 871,
+    "gap_defined_data_bytes": 12354,
+    "gap_ambiguous_bytes": 5769,
+    "instruction_bytes_outside_functions": 0,
+    "unreachable_after_noreturn_regions": 0,
+    "unreachable_after_noreturn_bytes": 0,
+    "error_bookmarks": 89
+  }
+}

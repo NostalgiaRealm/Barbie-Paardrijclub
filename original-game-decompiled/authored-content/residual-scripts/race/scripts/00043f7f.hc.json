@@ -1,0 +1,95 @@
+{
+  "source": {
+    "archive": "original-game-decompiled/original/disc/Resources/race.omt",
+    "archive_sha256": "ceaae003045d107cb10d69d9992363e7f56b97edc7a361f28706cd2a59e94c95",
+    "type": "SCR-remnant",
+    "id": null,
+    "name": null,
+    "offset": 278399,
+    "size": 134,
+    "sha256": "2828b768be9d4387fd5eca938b8f0f9dd37cb155e8f9f6c0053b4873db426295",
+    "extracted_path": "original-game-decompiled/authored-content/residual-scripts/race/scripts/00043f7f.bin",
+    "status": "unindexed-remnant; not a current directory member",
+    "containing_regions": [
+      {
+        "kind": "free-block",
+        "offset": 278187,
+        "size": 360,
+        "sha256": "d8c2f3d445ff5f6237518f5d53e1a450f16115dcfa5068c8141fd810932e3366"
+      }
+    ]
+  },
+  "statements": [
+    {
+      "offset": 16,
+      "text": "strvar['competitor'] = ''",
+      "handler": "0x45a591",
+      "details": null
+    },
+    {
+      "offset": 30,
+      "text": "var['jumpseq'] = 0",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 38,
+      "text": "send_event_to_owner(event='initCRace')",
+      "handler": "0x45b746",
+      "details": {
+        "call": "send_event_to_owner",
+        "arguments": {
+          "event": {
+            "text": "'initCRace'",
+            "literal": "initCRace",
+            "symbol": {
+              "index": 3,
+              "type": 1,
+              "name": "initCRace",
+              "offset": 94
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 54,
+      "text": "start_animation_sequence(wait=1, animation=symbol[0:'competitor'], sequence=var['jumpseq'])",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "symbol[0:'competitor']",
+            "literal": null,
+            "symbol": {
+              "index": 0,
+              "type": 2,
+              "name": "competitor",
+              "offset": 72
+            }
+          },
+          "sequence": {
+            "text": "var['jumpseq']",
+            "literal": null,
+            "symbol": {
+              "index": 2,
+              "type": 0,
+              "name": "jumpseq",
+              "offset": 115
+            }
+          }
+        }
+      }
+    }
+  ],
+  "branches": [],
+  "source_anomalies": [],
+  "max_linear_expression_stack": 3,
+  "analysis_status": "static expression reconstruction; no runtime execution"
+}

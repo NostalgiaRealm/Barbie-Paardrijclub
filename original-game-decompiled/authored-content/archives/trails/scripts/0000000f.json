@@ -1,0 +1,115 @@
+{
+  "version": 5,
+  "code_start": 8,
+  "symbol_table_offset": 32,
+  "symbols": [
+    {
+      "index": 0,
+      "type": 1,
+      "name": "barbieWalkOutside",
+      "offset": 36
+    }
+  ],
+  "parsed_bytes": 65,
+  "trailing_bytes": 0,
+  "trailing_hex": "",
+  "status": "all-opcode-boundaries-and-native-handlers-recovered; see native handlers for exact behavior",
+  "member": {
+    "type": "SCR ",
+    "id": 15,
+    "directory_type_order": 7,
+    "directory_member_order": 15,
+    "directory_entry_offset": 26733436,
+    "offset": 108181,
+    "size": 65,
+    "sha256": "221a4af740fab26802174b5ecf79957e8852d6c9b069ae8264877d5605ef81e1",
+    "name": "loadwalk",
+    "extracted_path": "original-game-decompiled/authored-content/archives/trails/members/SCR_0000000f.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+    "archive_sha256": "6d6e226c4dfc4587f51ac497cc2114d9e91e4d8b43a16676319b84bc563e7ea1"
+  },
+  "instructions": [
+    {
+      "offset": 8,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": 0.0,
+      "raw_hex": "010000000000"
+    },
+    {
+      "offset": 14,
+      "opcode": 3,
+      "label": "PUSH_SYMBOL_INDEX",
+      "handler_address": "0x459e1e",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 0,
+      "symbol": {
+        "index": 0,
+        "type": 1,
+        "name": "barbieWalkOutside",
+        "offset": 36
+      },
+      "raw_hex": "03000000"
+    },
+    {
+      "offset": 18,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": 0.0,
+      "raw_hex": "010000000000"
+    },
+    {
+      "offset": 24,
+      "opcode": 43,
+      "label": "START_ANIMATION_SEQUENCE",
+      "handler_address": "0x45a88f",
+      "dispatch_function": "0x45a870",
+      "table_address": "0x45aef4",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "2b00"
+    },
+    {
+      "offset": 26,
+      "opcode": 3,
+      "label": "PUSH_SYMBOL_INDEX",
+      "handler_address": "0x459e1e",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 0,
+      "symbol": {
+        "index": 0,
+        "type": 1,
+        "name": "barbieWalkOutside",
+        "offset": 36
+      },
+      "raw_hex": "03000000"
+    },
+    {
+      "offset": 30,
+      "opcode": 50,
+      "label": "HIDE_ANIMATION",
+      "handler_address": "0x45add2",
+      "dispatch_function": "0x45a870",
+      "table_address": "0x45aef4",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "3200"
+    }
+  ]
+}

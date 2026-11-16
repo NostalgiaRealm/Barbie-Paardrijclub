@@ -1,0 +1,19 @@
+HC script v5: 'Delay'
+Source: original-game-decompiled/original/disc/Resources/common.omt SCR / 0, offset 0x72540
+SHA-256: 8db54322ad8a8962462f4f874a724642cfd36903097b17c64afee80024b96d88
+Reconstructed bytecode disassembly. Native opcode names are analyst labels.
+
+0008: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+000e: PUSH_SYMBOL_INDEX 0 ('delay', type 0) ; handler 0x459e1e in 0x459cf0
+0012: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+0014: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0016: PUSH_SYMBOL_INDEX 1 ('initDelay', type 1) ; handler 0x459e1e in 0x459cf0
+001a: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+001c: LOAD_SYMBOL_FLOAT 0 ('delay', type 0) ; handler 0x459df4 in 0x459cf0
+0020: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+
+SYMBOL TABLE
+  0: type=0 name='delay'
+  1: type=1 name='initDelay'
+
+Bytes after parsed symbol table: 0; preserved in JSON/raw member, not executed as part of declared bytecode.

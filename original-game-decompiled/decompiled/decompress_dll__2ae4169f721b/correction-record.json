@@ -1,0 +1,41 @@
+{
+  "tag": "stack-probe-recovered",
+  "input_snapshots": [
+    {
+      "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/decompress-known-code.tsv",
+      "snapshot": "correction-inputs/code-0-decompress-known-code.tsv",
+      "sha256": "61b0d40f6d755da96680cb26310ed24cca82dc3abd5f507a1c46f809ee31d18a"
+    }
+  ],
+  "inputs": {
+    "data": [],
+    "code": [
+      "inventory/decompress-known-code.tsv"
+    ],
+    "seeds": null
+  },
+  "log": "logs/ghidra/decompress_dll__2ae4169f721b.stack-probe-recovered.log",
+  "summary": {
+    "program": "decompress.dll",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "windows",
+    "image_base": "01100000",
+    "ghidra_version": "12.1.4",
+    "functions": 12,
+    "decompiled": 12,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 8,
+    "instructions": 4281,
+    "executable_bytes": 16384,
+    "executable_bytes_without_instructions": 3277,
+    "gap_padding_bytes": 3110,
+    "gap_defined_data_bytes": 167,
+    "gap_ambiguous_bytes": 0,
+    "instruction_bytes_outside_functions": 0,
+    "unreachable_after_noreturn_regions": 0,
+    "unreachable_after_noreturn_bytes": 0,
+    "error_bookmarks": 1
+  }
+}

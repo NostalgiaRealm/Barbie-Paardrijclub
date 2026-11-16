@@ -1,0 +1,1352 @@
+{
+  "version": 5,
+  "code_start": 8,
+  "symbol_table_offset": 362,
+  "symbols": [
+    {
+      "index": 1,
+      "type": 1,
+      "name": "",
+      "offset": 366
+    },
+    {
+      "index": 11,
+      "type": 1,
+      "name": "SayHorseName",
+      "offset": 378
+    },
+    {
+      "index": 4,
+      "type": 1,
+      "name": "bMountRun",
+      "offset": 402
+    },
+    {
+      "index": 2,
+      "type": 0,
+      "name": "fancy",
+      "offset": 423
+    },
+    {
+      "index": 5,
+      "type": 1,
+      "name": "fancyMountRun",
+      "offset": 440
+    },
+    {
+      "index": 0,
+      "type": 2,
+      "name": "hMountRun",
+      "offset": 465
+    },
+    {
+      "index": 3,
+      "type": 1,
+      "name": "initHMountRun",
+      "offset": 486
+    },
+    {
+      "index": 6,
+      "type": 0,
+      "name": "r",
+      "offset": 511
+    },
+    {
+      "index": 14,
+      "type": 1,
+      "name": "road10",
+      "offset": 524
+    },
+    {
+      "index": 13,
+      "type": 1,
+      "name": "road2",
+      "offset": 542
+    },
+    {
+      "index": 9,
+      "type": 1,
+      "name": "voice db04034",
+      "offset": 559
+    },
+    {
+      "index": 10,
+      "type": 1,
+      "name": "voice db04035",
+      "offset": 584
+    },
+    {
+      "index": 12,
+      "type": 1,
+      "name": "voice db04036",
+      "offset": 609
+    },
+    {
+      "index": 7,
+      "type": 1,
+      "name": "voice dbe3033a",
+      "offset": 634
+    },
+    {
+      "index": 8,
+      "type": 1,
+      "name": "voice dbe3033b",
+      "offset": 660
+    }
+  ],
+  "parsed_bytes": 686,
+  "trailing_bytes": 467,
+  "trailing_hex": "575f56666473717786899798a3a6adada8a9a7a39c958e88847e737572737274787c8384888c90908f8d8b8985807a76726a655e56585f536157606569736b838090939ba2a5ada5a8a6a59d96928b887e7a7175757175777f8288898c92918f8b8b87837f7874716c645d56565f53645660686a756c848190959aa1a5ada4a5a3a19b938f86867c7b6f747573777983858e8e909495918c8a85827d746e6a645a53505c5162575a686a796d8485919a9ca2a3aea7a2a19d9a928f827f7d76726f7473797e828b9196939796938e89827d7b7169645e544a585155635467667c767d8d8b9c9ea5a2a7aca1a09e998e86807671706e70777f88929fa4a7a6a096897d716c66635d56514a4734466b7184779fa7aea88d958f8b6c697473736e7683989b959da4a4958c8486867c7c88989c9a9998998a7667645c5040383535264b90a0a4a7cdc3ba94676762483452707b8e9db2c9cfb9a499876b534955677280a1c2d1cbbdaf9b7c58403b3e3d373f4a554b81cbcab7b5c099824c2a38463c4c8bb0c0cbcdcbc5a87d61544845485e82a4b5c4d5d6be9a7d6652423d48616f706d6e725d68a0a997919c8a7e6146516463688faab4b0aaa79e8d74656062686d7e98adb1b4b9b09a7f6e635f5b596370776f",
+  "status": "all-opcode-boundaries-and-native-handlers-recovered; see native handlers for exact behavior",
+  "member": {
+    "type": "SCR ",
+    "id": 19,
+    "directory_type_order": 7,
+    "directory_member_order": 19,
+    "directory_entry_offset": 26733484,
+    "offset": 808204,
+    "size": 1153,
+    "sha256": "88c871fec5a1de2fdab9efd65997aca57bd462e4767e8be93ae348bac8fb05ae",
+    "name": "runoff",
+    "extracted_path": "original-game-decompiled/authored-content/archives/trails/members/SCR_00000013.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+    "archive_sha256": "6d6e226c4dfc4587f51ac497cc2114d9e91e4d8b43a16676319b84bc563e7ea1"
+  },
+  "instructions": [
+    {
+      "offset": 8,
+      "opcode": 3,
+      "label": "PUSH_SYMBOL_INDEX",
+      "handler_address": "0x459e1e",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 1,
+      "symbol": {
+        "index": 1,
+        "type": 1,
+        "name": "",
+        "offset": 366
+      },
+      "raw_hex": "03000100"
+    },
+    {
+      "offset": 12,
+      "opcode": 3,
+      "label": "PUSH_SYMBOL_INDEX",
+      "handler_address": "0x459e1e",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 0,
+      "symbol": {
+        "index": 0,
+        "type": 2,
+        "name": "hMountRun",
+        "offset": 465
+      },
+      "raw_hex": "03000000"
+    },
+    {
+      "offset": 16,
+      "opcode": 36,
+      "label": "ASSIGN_STRING",
+      "handler_address": "0x45a591",
+      "dispatch_function": "0x45a570",
+      "table_address": "0x45a850",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "2400"
+    },
+    {
+      "offset": 18,
+      "opcode": 5,
+      "label": "POP_FLOAT",
+      "handler_address": "0x459e3c",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "0500"
+    },
+    {
+      "offset": 20,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": 0.0,
+      "raw_hex": "010000000000"
+    },
+    {
+      "offset": 26,
+      "opcode": 3,
+      "label": "PUSH_SYMBOL_INDEX",
+      "handler_address": "0x459e1e",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 2,
+      "symbol": {
+        "index": 2,
+        "type": 0,
+        "name": "fancy",
+        "offset": 423
+      },
+      "raw_hex": "03000200"
+    },
+    {
+      "offset": 30,
+      "opcode": 13,
+      "label": "ASSIGN_SYMBOL_FLOAT",
+      "handler_address": "0x459f5f",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "0d00"
+    },
+    {
+      "offset": 32,
+      "opcode": 5,
+      "label": "POP_FLOAT",
+      "handler_address": "0x459e3c",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "0500"
+    },
+    {
+      "offset": 34,
+      "opcode": 3,
+      "label": "PUSH_SYMBOL_INDEX",
+      "handler_address": "0x459e1e",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 3,
+      "symbol": {
+        "index": 3,
+        "type": 1,
+        "name": "initHMountRun",
+        "offset": 486
+      },
+      "raw_hex": "03000300"
+    },
+    {
+      "offset": 38,
+      "opcode": 93,
+      "label": "SEND_EVENT_TO_OWNER",
+      "handler_address": "0x45b746",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "5d00"
+    },
+    {
+      "offset": 40,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": 0.0,
+      "raw_hex": "010000000000"
+    },
+    {
+      "offset": 46,
+      "opcode": 3,
+      "label": "PUSH_SYMBOL_INDEX",
+      "handler_address": "0x459e1e",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 4,
+      "symbol": {
+        "index": 4,
+        "type": 1,
+        "name": "bMountRun",
+        "offset": 402
+      },
+      "raw_hex": "03000400"
+    },
+    {
+      "offset": 50,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": 2.0,
+      "raw_hex": "010000000040"
+    },
+    {
+      "offset": 56,
+      "opcode": 43,
+      "label": "START_ANIMATION_SEQUENCE",
+      "handler_address": "0x45a88f",
+      "dispatch_function": "0x45a870",
+      "table_address": "0x45aef4",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "2b00"
+    },
+    {
+      "offset": 58,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": 0.0,
+      "raw_hex": "010000000000"
+    },
+    {
+      "offset": 64,
+      "opcode": 3,
+      "label": "PUSH_SYMBOL_INDEX",
+      "handler_address": "0x459e1e",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 0,
+      "symbol": {
+        "index": 0,
+        "type": 2,
+        "name": "hMountRun",
+        "offset": 465
+      },
+      "raw_hex": "03000000"
+    },
+    {
+      "offset": 68,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": 2.0,
+      "raw_hex": "010000000040"
+    },
+    {
+      "offset": 74,
+      "opcode": 43,
+      "label": "START_ANIMATION_SEQUENCE",
+      "handler_address": "0x45a88f",
+      "dispatch_function": "0x45a870",
+      "table_address": "0x45aef4",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "2b00"
+    },
+    {
+      "offset": 76,
+      "opcode": 4,
+      "label": "LOAD_SYMBOL_FLOAT",
+      "handler_address": "0x459df4",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 2,
+      "symbol": {
+        "index": 2,
+        "type": 0,
+        "name": "fancy",
+        "offset": 423
+      },
+      "raw_hex": "04000200"
+    },
+    {
+      "offset": 80,
+      "opcode": 2,
+      "label": "PUSH_INT16",
+      "handler_address": "0x459dda",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 110,
+      "raw_hex": "02006e00"
+    },
+    {
+      "offset": 84,
+      "opcode": 8,
+      "label": "JUMP_IF_ZERO_FROM_STACK",
+      "handler_address": "0x459e72",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "0800"
+    },
+    {
+      "offset": 86,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": 0.0,
+      "raw_hex": "010000000000"
+    },
+    {
+      "offset": 92,
+      "opcode": 3,
+      "label": "PUSH_SYMBOL_INDEX",
+      "handler_address": "0x459e1e",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 5,
+      "symbol": {
+        "index": 5,
+        "type": 1,
+        "name": "fancyMountRun",
+        "offset": 440
+      },
+      "raw_hex": "03000500"
+    },
+    {
+      "offset": 96,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": 2.0,
+      "raw_hex": "010000000040"
+    },
+    {
+      "offset": 102,
+      "opcode": 43,
+      "label": "START_ANIMATION_SEQUENCE",
+      "handler_address": "0x45a88f",
+      "dispatch_function": "0x45a870",
+      "table_address": "0x45aef4",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "2b00"
+    },
+    {
+      "offset": 104,
+      "opcode": 2,
+      "label": "PUSH_INT16",
+      "handler_address": "0x459dda",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 110,
+      "raw_hex": "02006e00"
+    },
+    {
+      "offset": 108,
+      "opcode": 9,
+      "label": "JUMP_FROM_STACK",
+      "handler_address": "0x459eaf",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "0900"
+    },
+    {
+      "offset": 110,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": 5.0,
+      "raw_hex": "01000000a040"
+    },
+    {
+      "offset": 116,
+      "opcode": 21,
+      "label": "RANDOM_INTEGER_1_TO_N",
+      "handler_address": "0x45a12b",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "1500"
+    },
+    {
+      "offset": 118,
+      "opcode": 3,
+      "label": "PUSH_SYMBOL_INDEX",
+      "handler_address": "0x459e1e",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 6,
+      "symbol": {
+        "index": 6,
+        "type": 0,
+        "name": "r",
+        "offset": 511
+      },
+      "raw_hex": "03000600"
+    },
+    {
+      "offset": 122,
+      "opcode": 13,
+      "label": "ASSIGN_SYMBOL_FLOAT",
+      "handler_address": "0x459f5f",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "0d00"
+    },
+    {
+      "offset": 124,
+      "opcode": 5,
+      "label": "POP_FLOAT",
+      "handler_address": "0x459e3c",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "0500"
+    },
+    {
+      "offset": 126,
+      "opcode": 4,
+      "label": "LOAD_SYMBOL_FLOAT",
+      "handler_address": "0x459df4",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 6,
+      "symbol": {
+        "index": 6,
+        "type": 0,
+        "name": "r",
+        "offset": 511
+      },
+      "raw_hex": "04000600"
+    },
+    {
+      "offset": 130,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": 1.0,
+      "raw_hex": "01000000803f"
+    },
+    {
+      "offset": 136,
+      "opcode": 25,
+      "label": "EQUAL",
+      "handler_address": "0x45a1ea",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "1900"
+    },
+    {
+      "offset": 138,
+      "opcode": 2,
+      "label": "PUSH_INT16",
+      "handler_address": "0x459dda",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 156,
+      "raw_hex": "02009c00"
+    },
+    {
+      "offset": 142,
+      "opcode": 8,
+      "label": "JUMP_IF_ZERO_FROM_STACK",
+      "handler_address": "0x459e72",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "0800"
+    },
+    {
+      "offset": 144,
+      "opcode": 3,
+      "label": "PUSH_SYMBOL_INDEX",
+      "handler_address": "0x459e1e",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 7,
+      "symbol": {
+        "index": 7,
+        "type": 1,
+        "name": "voice dbe3033a",
+        "offset": 634
+      },
+      "raw_hex": "03000700"
+    },
+    {
+      "offset": 148,
+      "opcode": 93,
+      "label": "SEND_EVENT_TO_OWNER",
+      "handler_address": "0x45b746",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "5d00"
+    },
+    {
+      "offset": 150,
+      "opcode": 2,
+      "label": "PUSH_INT16",
+      "handler_address": "0x459dda",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 282,
+      "raw_hex": "02001a01"
+    },
+    {
+      "offset": 154,
+      "opcode": 9,
+      "label": "JUMP_FROM_STACK",
+      "handler_address": "0x459eaf",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "0900"
+    },
+    {
+      "offset": 156,
+      "opcode": 4,
+      "label": "LOAD_SYMBOL_FLOAT",
+      "handler_address": "0x459df4",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 6,
+      "symbol": {
+        "index": 6,
+        "type": 0,
+        "name": "r",
+        "offset": 511
+      },
+      "raw_hex": "04000600"
+    },
+    {
+      "offset": 160,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": 2.0,
+      "raw_hex": "010000000040"
+    },
+    {
+      "offset": 166,
+      "opcode": 25,
+      "label": "EQUAL",
+      "handler_address": "0x45a1ea",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "1900"
+    },
+    {
+      "offset": 168,
+      "opcode": 2,
+      "label": "PUSH_INT16",
+      "handler_address": "0x459dda",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 186,
+      "raw_hex": "0200ba00"
+    },
+    {
+      "offset": 172,
+      "opcode": 8,
+      "label": "JUMP_IF_ZERO_FROM_STACK",
+      "handler_address": "0x459e72",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "0800"
+    },
+    {
+      "offset": 174,
+      "opcode": 3,
+      "label": "PUSH_SYMBOL_INDEX",
+      "handler_address": "0x459e1e",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 8,
+      "symbol": {
+        "index": 8,
+        "type": 1,
+        "name": "voice dbe3033b",
+        "offset": 660
+      },
+      "raw_hex": "03000800"
+    },
+    {
+      "offset": 178,
+      "opcode": 93,
+      "label": "SEND_EVENT_TO_OWNER",
+      "handler_address": "0x45b746",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "5d00"
+    },
+    {
+      "offset": 180,
+      "opcode": 2,
+      "label": "PUSH_INT16",
+      "handler_address": "0x459dda",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 282,
+      "raw_hex": "02001a01"
+    },
+    {
+      "offset": 184,
+      "opcode": 9,
+      "label": "JUMP_FROM_STACK",
+      "handler_address": "0x459eaf",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "0900"
+    },
+    {
+      "offset": 186,
+      "opcode": 4,
+      "label": "LOAD_SYMBOL_FLOAT",
+      "handler_address": "0x459df4",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 6,
+      "symbol": {
+        "index": 6,
+        "type": 0,
+        "name": "r",
+        "offset": 511
+      },
+      "raw_hex": "04000600"
+    },
+    {
+      "offset": 190,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": 3.0,
+      "raw_hex": "010000004040"
+    },
+    {
+      "offset": 196,
+      "opcode": 25,
+      "label": "EQUAL",
+      "handler_address": "0x45a1ea",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "1900"
+    },
+    {
+      "offset": 198,
+      "opcode": 2,
+      "label": "PUSH_INT16",
+      "handler_address": "0x459dda",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 216,
+      "raw_hex": "0200d800"
+    },
+    {
+      "offset": 202,
+      "opcode": 8,
+      "label": "JUMP_IF_ZERO_FROM_STACK",
+      "handler_address": "0x459e72",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "0800"
+    },
+    {
+      "offset": 204,
+      "opcode": 3,
+      "label": "PUSH_SYMBOL_INDEX",
+      "handler_address": "0x459e1e",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 9,
+      "symbol": {
+        "index": 9,
+        "type": 1,
+        "name": "voice db04034",
+        "offset": 559
+      },
+      "raw_hex": "03000900"
+    },
+    {
+      "offset": 208,
+      "opcode": 93,
+      "label": "SEND_EVENT_TO_OWNER",
+      "handler_address": "0x45b746",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "5d00"
+    },
+    {
+      "offset": 210,
+      "opcode": 2,
+      "label": "PUSH_INT16",
+      "handler_address": "0x459dda",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 282,
+      "raw_hex": "02001a01"
+    },
+    {
+      "offset": 214,
+      "opcode": 9,
+      "label": "JUMP_FROM_STACK",
+      "handler_address": "0x459eaf",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "0900"
+    },
+    {
+      "offset": 216,
+      "opcode": 4,
+      "label": "LOAD_SYMBOL_FLOAT",
+      "handler_address": "0x459df4",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 6,
+      "symbol": {
+        "index": 6,
+        "type": 0,
+        "name": "r",
+        "offset": 511
+      },
+      "raw_hex": "04000600"
+    },
+    {
+      "offset": 220,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": 4.0,
+      "raw_hex": "010000008040"
+    },
+    {
+      "offset": 226,
+      "opcode": 25,
+      "label": "EQUAL",
+      "handler_address": "0x45a1ea",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "1900"
+    },
+    {
+      "offset": 228,
+      "opcode": 2,
+      "label": "PUSH_INT16",
+      "handler_address": "0x459dda",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 246,
+      "raw_hex": "0200f600"
+    },
+    {
+      "offset": 232,
+      "opcode": 8,
+      "label": "JUMP_IF_ZERO_FROM_STACK",
+      "handler_address": "0x459e72",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "0800"
+    },
+    {
+      "offset": 234,
+      "opcode": 3,
+      "label": "PUSH_SYMBOL_INDEX",
+      "handler_address": "0x459e1e",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 10,
+      "symbol": {
+        "index": 10,
+        "type": 1,
+        "name": "voice db04035",
+        "offset": 584
+      },
+      "raw_hex": "03000a00"
+    },
+    {
+      "offset": 238,
+      "opcode": 93,
+      "label": "SEND_EVENT_TO_OWNER",
+      "handler_address": "0x45b746",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "5d00"
+    },
+    {
+      "offset": 240,
+      "opcode": 2,
+      "label": "PUSH_INT16",
+      "handler_address": "0x459dda",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 282,
+      "raw_hex": "02001a01"
+    },
+    {
+      "offset": 244,
+      "opcode": 9,
+      "label": "JUMP_FROM_STACK",
+      "handler_address": "0x459eaf",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "0900"
+    },
+    {
+      "offset": 246,
+      "opcode": 4,
+      "label": "LOAD_SYMBOL_FLOAT",
+      "handler_address": "0x459df4",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 6,
+      "symbol": {
+        "index": 6,
+        "type": 0,
+        "name": "r",
+        "offset": 511
+      },
+      "raw_hex": "04000600"
+    },
+    {
+      "offset": 250,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": 5.0,
+      "raw_hex": "01000000a040"
+    },
+    {
+      "offset": 256,
+      "opcode": 25,
+      "label": "EQUAL",
+      "handler_address": "0x45a1ea",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "1900"
+    },
+    {
+      "offset": 258,
+      "opcode": 2,
+      "label": "PUSH_INT16",
+      "handler_address": "0x459dda",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 282,
+      "raw_hex": "02001a01"
+    },
+    {
+      "offset": 262,
+      "opcode": 8,
+      "label": "JUMP_IF_ZERO_FROM_STACK",
+      "handler_address": "0x459e72",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "0800"
+    },
+    {
+      "offset": 264,
+      "opcode": 3,
+      "label": "PUSH_SYMBOL_INDEX",
+      "handler_address": "0x459e1e",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 11,
+      "symbol": {
+        "index": 11,
+        "type": 1,
+        "name": "SayHorseName",
+        "offset": 378
+      },
+      "raw_hex": "03000b00"
+    },
+    {
+      "offset": 268,
+      "opcode": 93,
+      "label": "SEND_EVENT_TO_OWNER",
+      "handler_address": "0x45b746",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "5d00"
+    },
+    {
+      "offset": 270,
+      "opcode": 3,
+      "label": "PUSH_SYMBOL_INDEX",
+      "handler_address": "0x459e1e",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 12,
+      "symbol": {
+        "index": 12,
+        "type": 1,
+        "name": "voice db04036",
+        "offset": 609
+      },
+      "raw_hex": "03000c00"
+    },
+    {
+      "offset": 274,
+      "opcode": 93,
+      "label": "SEND_EVENT_TO_OWNER",
+      "handler_address": "0x45b746",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "5d00"
+    },
+    {
+      "offset": 276,
+      "opcode": 2,
+      "label": "PUSH_INT16",
+      "handler_address": "0x459dda",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 282,
+      "raw_hex": "02001a01"
+    },
+    {
+      "offset": 280,
+      "opcode": 9,
+      "label": "JUMP_FROM_STACK",
+      "handler_address": "0x459eaf",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "0900"
+    },
+    {
+      "offset": 282,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": 1000.0,
+      "raw_hex": "010000007a44"
+    },
+    {
+      "offset": 288,
+      "opcode": 95,
+      "label": "DELAY_MILLISECONDS",
+      "handler_address": "0x45b7a0",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "5f00"
+    },
+    {
+      "offset": 290,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": 1.0,
+      "raw_hex": "01000000803f"
+    },
+    {
+      "offset": 296,
+      "opcode": 3,
+      "label": "PUSH_SYMBOL_INDEX",
+      "handler_address": "0x459e1e",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 13,
+      "symbol": {
+        "index": 13,
+        "type": 1,
+        "name": "road2",
+        "offset": 542
+      },
+      "raw_hex": "03000d00"
+    },
+    {
+      "offset": 300,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": -1.0,
+      "raw_hex": "0100000080bf"
+    },
+    {
+      "offset": 306,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": -1.0,
+      "raw_hex": "0100000080bf"
+    },
+    {
+      "offset": 312,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": 0.0,
+      "raw_hex": "010000000000"
+    },
+    {
+      "offset": 318,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": 0.0,
+      "raw_hex": "010000000000"
+    },
+    {
+      "offset": 324,
+      "opcode": 62,
+      "label": "PLAY_SOUND",
+      "handler_address": "0x45b2fd",
+      "dispatch_function": "0x45b200",
+      "table_address": "0x45b534",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "3e00"
+    },
+    {
+      "offset": 326,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": 1.0,
+      "raw_hex": "01000000803f"
+    },
+    {
+      "offset": 332,
+      "opcode": 3,
+      "label": "PUSH_SYMBOL_INDEX",
+      "handler_address": "0x459e1e",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 14,
+      "symbol": {
+        "index": 14,
+        "type": 1,
+        "name": "road10",
+        "offset": 524
+      },
+      "raw_hex": "03000e00"
+    },
+    {
+      "offset": 336,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": -1.0,
+      "raw_hex": "0100000080bf"
+    },
+    {
+      "offset": 342,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": -1.0,
+      "raw_hex": "0100000080bf"
+    },
+    {
+      "offset": 348,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": 0.0,
+      "raw_hex": "010000000000"
+    },
+    {
+      "offset": 354,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": 0.0,
+      "raw_hex": "010000000000"
+    },
+    {
+      "offset": 360,
+      "opcode": 62,
+      "label": "PLAY_SOUND",
+      "handler_address": "0x45b2fd",
+      "dispatch_function": "0x45b200",
+      "table_address": "0x45b534",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "3e00"
+    }
+  ]
+}

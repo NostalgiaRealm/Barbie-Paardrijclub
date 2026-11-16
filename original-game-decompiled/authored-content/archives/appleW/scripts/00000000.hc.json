@@ -1,0 +1,906 @@
+{
+  "source": {
+    "type": "SCR ",
+    "id": 0,
+    "directory_type_order": 1,
+    "directory_member_order": 0,
+    "directory_entry_offset": 620040,
+    "offset": 618654,
+    "size": 1114,
+    "sha256": "dea95f2f44f64a7753a84d352ce9ee014f2743b2d8d9dc7d1405b34ec506934b",
+    "name": "appleestop",
+    "extracted_path": "original-game-decompiled/authored-content/archives/appleW/members/SCR_00000000.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/appleW.omt",
+    "archive_sha256": "dd9f73737645830a211f6af99085bca788951eeb015ed77009a34dd8b3bd7e15"
+  },
+  "statements": [
+    {
+      "offset": 12,
+      "text": "wait_for_script(script='slowdown')",
+      "handler": "0x45b637",
+      "details": {
+        "call": "wait_for_script",
+        "arguments": {
+          "script": {
+            "text": "'slowdown'",
+            "literal": "slowdown",
+            "symbol": {
+              "index": 0,
+              "type": 1,
+              "name": "slowdown",
+              "offset": 905
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 34,
+      "text": "wait_for_animation(animation='BRidesIn', sequence=0, parameter_2=-1, optional_symbol=symbol[-1:'NULL (optional callback; native 0x45abb8)'])",
+      "handler": "0x45ab85",
+      "details": {
+        "call": "wait_for_animation",
+        "arguments": {
+          "animation": {
+            "text": "'BRidesIn'",
+            "literal": "BRidesIn",
+            "symbol": {
+              "index": 1,
+              "type": 1,
+              "name": "BRidesIn",
+              "offset": 610
+            }
+          },
+          "sequence": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "parameter_2": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "optional_symbol": {
+            "text": "symbol[-1:'NULL (optional callback; native 0x45abb8)']",
+            "literal": null,
+            "symbol": {
+              "index": -1,
+              "type": "null-sentinel",
+              "name": "NULL (optional callback; native 0x45abb8)"
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 70,
+      "text": "play_sound(wait=0, sound='pants', channel=-1, volume=-1, queue=0, preempt=0)",
+      "handler": "0x45b2fd",
+      "details": {
+        "call": "play_sound",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "sound": {
+            "text": "'pants'",
+            "literal": "pants",
+            "symbol": {
+              "index": 2,
+              "type": 1,
+              "name": "pants",
+              "offset": 859
+            }
+          },
+          "channel": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "volume": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "queue": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "preempt": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 76,
+      "text": "send_event_to_owner(event='barbieAmbient')",
+      "handler": "0x45b746",
+      "details": {
+        "call": "send_event_to_owner",
+        "arguments": {
+          "event": {
+            "text": "'barbieAmbient'",
+            "literal": "barbieAmbient",
+            "symbol": {
+              "index": 3,
+              "type": 1,
+              "name": "barbieAmbient",
+              "offset": 630
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 88,
+      "text": "var['i'] = 1",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 96,
+      "text": "goto L0076",
+      "handler": "0x459eaf",
+      "details": null
+    },
+    {
+      "offset": 114,
+      "text": "var['i'] = (1 + var['i'])",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 134,
+      "text": "if not ((20 >= var['i'])): goto L009c",
+      "handler": "0x459e72",
+      "details": null
+    },
+    {
+      "offset": 140,
+      "text": "send_event_to_owner(event='stepapplefade')",
+      "handler": "0x45b746",
+      "details": {
+        "call": "send_event_to_owner",
+        "arguments": {
+          "event": {
+            "text": "'stepapplefade'",
+            "literal": "stepapplefade",
+            "symbol": {
+              "index": 5,
+              "type": 1,
+              "name": "stepapplefade",
+              "offset": 949
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 148,
+      "text": "delay_milliseconds(milliseconds=100)",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "100",
+            "literal": 100.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 154,
+      "text": "goto L0062",
+      "handler": "0x459eaf",
+      "details": null
+    },
+    {
+      "offset": 190,
+      "text": "play_sound(wait=0, sound='bridle', channel=-1, volume=-1, queue=0, preempt=0)",
+      "handler": "0x45b2fd",
+      "details": {
+        "call": "play_sound",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "sound": {
+            "text": "'bridle'",
+            "literal": "bridle",
+            "symbol": {
+              "index": 6,
+              "type": 1,
+              "name": "bridle",
+              "offset": 731
+            }
+          },
+          "channel": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "volume": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "queue": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "preempt": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 196,
+      "text": "send_event_to_owner(event='voice dbe3036')",
+      "handler": "0x45b746",
+      "details": {
+        "call": "send_event_to_owner",
+        "arguments": {
+          "event": {
+            "text": "'voice dbe3036'",
+            "literal": "voice dbe3036",
+            "symbol": {
+              "index": 7,
+              "type": 1,
+              "name": "voice dbe3036",
+              "offset": 1019
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 202,
+      "text": "wait_for_sound(sound='dbe3036')",
+      "handler": "0x45b399",
+      "details": {
+        "call": "wait_for_sound",
+        "arguments": {
+          "sound": {
+            "text": "'dbe3036'",
+            "literal": "dbe3036",
+            "symbol": {
+              "index": 8,
+              "type": 1,
+              "name": "dbe3036",
+              "offset": 749
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 208,
+      "text": "send_event_to_owner(event='startmystery')",
+      "handler": "0x45b746",
+      "details": {
+        "call": "send_event_to_owner",
+        "arguments": {
+          "event": {
+            "text": "'startmystery'",
+            "literal": "startmystery",
+            "symbol": {
+              "index": 9,
+              "type": 1,
+              "name": "startmystery",
+              "offset": 925
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 244,
+      "text": "play_sound(wait=0, sound='mysgrass', channel=-1, volume=-1, queue=0, preempt=0)",
+      "handler": "0x45b2fd",
+      "details": {
+        "call": "play_sound",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "sound": {
+            "text": "'mysgrass'",
+            "literal": "mysgrass",
+            "symbol": {
+              "index": 10,
+              "type": 1,
+              "name": "mysgrass",
+              "offset": 819
+            }
+          },
+          "channel": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "volume": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "queue": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "preempt": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 280,
+      "text": "play_sound(wait=1, sound='breath', channel=-1, volume=-1, queue=0, preempt=0)",
+      "handler": "0x45b2fd",
+      "details": {
+        "call": "play_sound",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "sound": {
+            "text": "'breath'",
+            "literal": "breath",
+            "symbol": {
+              "index": 11,
+              "type": 1,
+              "name": "breath",
+              "offset": 694
+            }
+          },
+          "channel": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "volume": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "queue": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "preempt": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 316,
+      "text": "play_sound(wait=1, sound='breath2', channel=-1, volume=-1, queue=0, preempt=0)",
+      "handler": "0x45b2fd",
+      "details": {
+        "call": "play_sound",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "sound": {
+            "text": "'breath2'",
+            "literal": "breath2",
+            "symbol": {
+              "index": 12,
+              "type": 1,
+              "name": "breath2",
+              "offset": 712
+            }
+          },
+          "channel": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "volume": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "queue": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "preempt": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 352,
+      "text": "play_sound(wait=1, sound='mystwhin', channel=-1, volume=-1, queue=0, preempt=0)",
+      "handler": "0x45b2fd",
+      "details": {
+        "call": "play_sound",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "sound": {
+            "text": "'mystwhin'",
+            "literal": "mystwhin",
+            "symbol": {
+              "index": 13,
+              "type": 1,
+              "name": "mystwhin",
+              "offset": 839
+            }
+          },
+          "channel": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "volume": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "queue": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "preempt": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 388,
+      "text": "play_sound(wait=0, sound='blow', channel=-1, volume=-1, queue=0, preempt=0)",
+      "handler": "0x45b2fd",
+      "details": {
+        "call": "play_sound",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "sound": {
+            "text": "'blow'",
+            "literal": "blow",
+            "symbol": {
+              "index": 14,
+              "type": 1,
+              "name": "blow",
+              "offset": 678
+            }
+          },
+          "channel": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "volume": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "queue": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "preempt": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 394,
+      "text": "send_event_to_owner(event='barbieReact')",
+      "handler": "0x45b746",
+      "details": {
+        "call": "send_event_to_owner",
+        "arguments": {
+          "event": {
+            "text": "'barbieReact'",
+            "literal": "barbieReact",
+            "symbol": {
+              "index": 15,
+              "type": 1,
+              "name": "barbieReact",
+              "offset": 655
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 400,
+      "text": "send_event_to_owner(event='voice dbe3038')",
+      "handler": "0x45b746",
+      "details": {
+        "call": "send_event_to_owner",
+        "arguments": {
+          "event": {
+            "text": "'voice dbe3038'",
+            "literal": "voice dbe3038",
+            "symbol": {
+              "index": 16,
+              "type": 1,
+              "name": "voice dbe3038",
+              "offset": 1044
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 408,
+      "text": "delay_milliseconds(milliseconds=2000)",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "2000",
+            "literal": 2000.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 444,
+      "text": "play_sound(wait=0, sound='trotoff', channel=-1, volume=-1, queue=0, preempt=0)",
+      "handler": "0x45b2fd",
+      "details": {
+        "call": "play_sound",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "sound": {
+            "text": "'trotoff'",
+            "literal": "trotoff",
+            "symbol": {
+              "index": 17,
+              "type": 1,
+              "name": "trotoff",
+              "offset": 1000
+            }
+          },
+          "channel": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "volume": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "queue": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "preempt": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 450,
+      "text": "wait_for_sound(sound='dbe3038')",
+      "handler": "0x45b399",
+      "details": {
+        "call": "wait_for_sound",
+        "arguments": {
+          "sound": {
+            "text": "'dbe3038'",
+            "literal": "dbe3038",
+            "symbol": {
+              "index": 18,
+              "type": 1,
+              "name": "dbe3038",
+              "offset": 768
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 458,
+      "text": "delay_milliseconds(milliseconds=250)",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "250",
+            "literal": 250.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 494,
+      "text": "play_sound(wait=0, sound='whinney2', channel=-1, volume=-1, queue=0, preempt=0)",
+      "handler": "0x45b2fd",
+      "details": {
+        "call": "play_sound",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "sound": {
+            "text": "'whinney2'",
+            "literal": "whinney2",
+            "symbol": {
+              "index": 19,
+              "type": 1,
+              "name": "whinney2",
+              "offset": 1094
+            }
+          },
+          "channel": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "volume": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "queue": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "preempt": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 500,
+      "text": "send_event_to_owner(event='restartapplemusic')",
+      "handler": "0x45b746",
+      "details": {
+        "call": "send_event_to_owner",
+        "arguments": {
+          "event": {
+            "text": "'restartapplemusic'",
+            "literal": "restartapplemusic",
+            "symbol": {
+              "index": 20,
+              "type": 1,
+              "name": "restartapplemusic",
+              "offset": 876
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 512,
+      "text": "var['i'] = 1",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 520,
+      "text": "goto L021e",
+      "handler": "0x459eaf",
+      "details": null
+    },
+    {
+      "offset": 538,
+      "text": "var['i'] = (1 + var['i'])",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 558,
+      "text": "if not ((10 >= var['i'])): goto L0244",
+      "handler": "0x459e72",
+      "details": null
+    },
+    {
+      "offset": 564,
+      "text": "send_event_to_owner(event='stepapplefade2')",
+      "handler": "0x45b746",
+      "details": {
+        "call": "send_event_to_owner",
+        "arguments": {
+          "event": {
+            "text": "'stepapplefade2'",
+            "literal": "stepapplefade2",
+            "symbol": {
+              "index": 21,
+              "type": 1,
+              "name": "stepapplefade2",
+              "offset": 974
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 572,
+      "text": "delay_milliseconds(milliseconds=100)",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "100",
+            "literal": 100.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 578,
+      "text": "goto L020a",
+      "handler": "0x459eaf",
+      "details": null
+    },
+    {
+      "offset": 584,
+      "text": "send_event_to_owner(event='voice dbe3039')",
+      "handler": "0x45b746",
+      "details": {
+        "call": "send_event_to_owner",
+        "arguments": {
+          "event": {
+            "text": "'voice dbe3039'",
+            "literal": "voice dbe3039",
+            "symbol": {
+              "index": 22,
+              "type": 1,
+              "name": "voice dbe3039",
+              "offset": 1069
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 590,
+      "text": "wait_for_sound(sound='dbe3039')",
+      "handler": "0x45b399",
+      "details": {
+        "call": "wait_for_sound",
+        "arguments": {
+          "sound": {
+            "text": "'dbe3039'",
+            "literal": "dbe3039",
+            "symbol": {
+              "index": 23,
+              "type": 1,
+              "name": "dbe3039",
+              "offset": 787
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 596,
+      "text": "send_event_to_owner(event='barbieAmbient')",
+      "handler": "0x45b746",
+      "details": {
+        "call": "send_event_to_owner",
+        "arguments": {
+          "event": {
+            "text": "'barbieAmbient'",
+            "literal": "barbieAmbient",
+            "symbol": {
+              "index": 3,
+              "type": 1,
+              "name": "barbieAmbient",
+              "offset": 630
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 604,
+      "text": "delay_milliseconds(milliseconds=1000)",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "1000",
+            "literal": 1000.0,
+            "symbol": null
+          }
+        }
+      }
+    }
+  ],
+  "branches": [
+    {
+      "from": 96,
+      "to": 118
+    },
+    {
+      "from": 134,
+      "to": 156
+    },
+    {
+      "from": 154,
+      "to": 98
+    },
+    {
+      "from": 520,
+      "to": 542
+    },
+    {
+      "from": 558,
+      "to": 580
+    },
+    {
+      "from": 578,
+      "to": 522
+    }
+  ],
+  "source_anomalies": [],
+  "max_linear_expression_stack": 6,
+  "analysis_status": "static expression reconstruction; no runtime execution"
+}

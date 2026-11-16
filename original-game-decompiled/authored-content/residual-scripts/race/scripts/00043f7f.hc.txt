@@ -1,0 +1,10 @@
+Reconstructed HC script None (analysis pseudocode)
+Source: original-game-decompiled/original/disc/Resources/race.omt SCR/None; SHA-256 2828b768be9d4387fd5eca938b8f0f9dd37cb155e8f9f6c0053b4873db426295
+Types/branch targets derive from original v5 bytecode. Actions link to native handlers.
+Reachability and playback are not established by this disassembly.
+
+  strvar['competitor'] = ''  # opcode @0010, native 0x45a591
+  var['jumpseq'] = 0  # opcode @001e, native 0x459f5f
+  send_event_to_owner(event='initCRace')  # opcode @0026, native 0x45b746
+  start_animation_sequence(wait=1, animation=symbol[0:'competitor'], sequence=var['jumpseq'])  # opcode @0036, native 0x45a88f
+  END

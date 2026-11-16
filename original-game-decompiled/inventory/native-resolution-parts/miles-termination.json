@@ -1,0 +1,26 @@
+[
+  {
+    "module": "mss32_dll__accfc15fa592",
+    "kind": "instructions-outside-functions",
+    "address": "20020a41",
+    "status": "resolved",
+    "evidence": "inventory/miles-repair-evidence/final-data-and-termination.json",
+    "explanation": "Stack cleanup follows proven non-returning longjmp, which restores saved ESP and jumps saved EIP. Other branch lands20020a44, beyond cleanup."
+  },
+  {
+    "module": "mss32_dll__accfc15fa592",
+    "kind": "instructions-outside-functions",
+    "address": "20021b57",
+    "status": "resolved",
+    "evidence": "inventory/miles-repair-evidence/final-data-and-termination.json",
+    "explanation": "Stack cleanup follows non-returning longjmp; original instructions retained."
+  },
+  {
+    "module": "mss32_dll__accfc15fa592",
+    "kind": "instructions-outside-functions",
+    "address": "20025e44",
+    "status": "resolved",
+    "evidence": "inventory/miles-repair-evidence/final-data-and-termination.json",
+    "explanation": "Epilogue follows indirect __exit call. Original pointer2003c35c=20028990; that wrapper passes third argument0 to200289c0, whose test leads ExitProcess IAT200402e0 call at20028a59."
+  }
+]

@@ -1,0 +1,496 @@
+{
+  "source": {
+    "type": "SCR ",
+    "id": 0,
+    "directory_type_order": 3,
+    "directory_member_order": 0,
+    "directory_entry_offset": 2929663,
+    "offset": 1081807,
+    "size": 582,
+    "sha256": "2df8db75e28a8a5dac103fb9fd6a5c785521b2c6c5380a3cdd63baa58378e79e",
+    "name": "flippers",
+    "extracted_path": "original-game-decompiled/authored-content/archives/applesort/members/SCR_00000000.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/applesort.omt",
+    "archive_sha256": "254ba134599265955ff08d08ae93e7f76e68d52c2b85feb81bc605846edd68c2"
+  },
+  "statements": [
+    {
+      "offset": 16,
+      "text": "strvar['flipper1'] = ''",
+      "handler": "0x45a591",
+      "details": null
+    },
+    {
+      "offset": 28,
+      "text": "strvar['flipper2'] = ''",
+      "handler": "0x45a591",
+      "details": null
+    },
+    {
+      "offset": 40,
+      "text": "strvar['flipper3'] = ''",
+      "handler": "0x45a591",
+      "details": null
+    },
+    {
+      "offset": 52,
+      "text": "strvar['flipper4'] = ''",
+      "handler": "0x45a591",
+      "details": null
+    },
+    {
+      "offset": 66,
+      "text": "var['seq1'] = 0",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 80,
+      "text": "var['seq2'] = 0",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 94,
+      "text": "var['seq3'] = 0",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 108,
+      "text": "var['seq4'] = 0",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 122,
+      "text": "var['delay'] = 0",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 130,
+      "text": "send_event_to_owner(event='initFlippers')",
+      "handler": "0x45b746",
+      "details": {
+        "call": "send_event_to_owner",
+        "arguments": {
+          "event": {
+            "text": "'initFlippers'",
+            "literal": "initFlippers",
+            "symbol": {
+              "index": 10,
+              "type": 1,
+              "name": "initFlippers",
+              "offset": 494
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 166,
+      "text": "play_sound(wait=0, sound='click', channel=-1, volume=-1, queue=0, preempt=0)",
+      "handler": "0x45b2fd",
+      "details": {
+        "call": "play_sound",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "sound": {
+            "text": "'click'",
+            "literal": "click",
+            "symbol": {
+              "index": 11,
+              "type": 1,
+              "name": "click",
+              "offset": 380
+            }
+          },
+          "channel": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "volume": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "queue": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "preempt": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 182,
+      "text": "start_animation_sequence(wait=0, animation=symbol[0:'flipper1'], sequence=var['seq1'])",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "symbol[0:'flipper1']",
+            "literal": null,
+            "symbol": {
+              "index": 0,
+              "type": 2,
+              "name": "flipper1",
+              "offset": 414
+            }
+          },
+          "sequence": {
+            "text": "var['seq1']",
+            "literal": null,
+            "symbol": {
+              "index": 5,
+              "type": 0,
+              "name": "seq1",
+              "offset": 518
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 188,
+      "text": "delay_milliseconds(milliseconds=var['delay'])",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "var['delay']",
+            "literal": null,
+            "symbol": {
+              "index": 9,
+              "type": 0,
+              "name": "delay",
+              "offset": 397
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 224,
+      "text": "play_sound(wait=0, sound='click', channel=-1, volume=-1, queue=0, preempt=0)",
+      "handler": "0x45b2fd",
+      "details": {
+        "call": "play_sound",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "sound": {
+            "text": "'click'",
+            "literal": "click",
+            "symbol": {
+              "index": 11,
+              "type": 1,
+              "name": "click",
+              "offset": 380
+            }
+          },
+          "channel": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "volume": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "queue": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "preempt": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 240,
+      "text": "start_animation_sequence(wait=0, animation=symbol[2:'flipper2'], sequence=var['seq2'])",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "symbol[2:'flipper2']",
+            "literal": null,
+            "symbol": {
+              "index": 2,
+              "type": 2,
+              "name": "flipper2",
+              "offset": 434
+            }
+          },
+          "sequence": {
+            "text": "var['seq2']",
+            "literal": null,
+            "symbol": {
+              "index": 6,
+              "type": 0,
+              "name": "seq2",
+              "offset": 534
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 246,
+      "text": "delay_milliseconds(milliseconds=var['delay'])",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "var['delay']",
+            "literal": null,
+            "symbol": {
+              "index": 9,
+              "type": 0,
+              "name": "delay",
+              "offset": 397
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 282,
+      "text": "play_sound(wait=0, sound='click', channel=-1, volume=-1, queue=0, preempt=0)",
+      "handler": "0x45b2fd",
+      "details": {
+        "call": "play_sound",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "sound": {
+            "text": "'click'",
+            "literal": "click",
+            "symbol": {
+              "index": 11,
+              "type": 1,
+              "name": "click",
+              "offset": 380
+            }
+          },
+          "channel": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "volume": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "queue": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "preempt": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 298,
+      "text": "start_animation_sequence(wait=0, animation=symbol[3:'flipper3'], sequence=var['seq3'])",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "symbol[3:'flipper3']",
+            "literal": null,
+            "symbol": {
+              "index": 3,
+              "type": 2,
+              "name": "flipper3",
+              "offset": 454
+            }
+          },
+          "sequence": {
+            "text": "var['seq3']",
+            "literal": null,
+            "symbol": {
+              "index": 7,
+              "type": 0,
+              "name": "seq3",
+              "offset": 550
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 304,
+      "text": "delay_milliseconds(milliseconds=var['delay'])",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "var['delay']",
+            "literal": null,
+            "symbol": {
+              "index": 9,
+              "type": 0,
+              "name": "delay",
+              "offset": 397
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 340,
+      "text": "play_sound(wait=0, sound='click', channel=-1, volume=-1, queue=0, preempt=0)",
+      "handler": "0x45b2fd",
+      "details": {
+        "call": "play_sound",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "sound": {
+            "text": "'click'",
+            "literal": "click",
+            "symbol": {
+              "index": 11,
+              "type": 1,
+              "name": "click",
+              "offset": 380
+            }
+          },
+          "channel": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "volume": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "queue": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "preempt": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 356,
+      "text": "start_animation_sequence(wait=0, animation=symbol[4:'flipper4'], sequence=var['seq4'])",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "symbol[4:'flipper4']",
+            "literal": null,
+            "symbol": {
+              "index": 4,
+              "type": 2,
+              "name": "flipper4",
+              "offset": 474
+            }
+          },
+          "sequence": {
+            "text": "var['seq4']",
+            "literal": null,
+            "symbol": {
+              "index": 8,
+              "type": 0,
+              "name": "seq4",
+              "offset": 566
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 362,
+      "text": "delay_milliseconds(milliseconds=var['delay'])",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "var['delay']",
+            "literal": null,
+            "symbol": {
+              "index": 9,
+              "type": 0,
+              "name": "delay",
+              "offset": 397
+            }
+          }
+        }
+      }
+    }
+  ],
+  "branches": [],
+  "source_anomalies": [],
+  "max_linear_expression_stack": 6,
+  "analysis_status": "static expression reconstruction; no runtime execution"
+}

@@ -1,0 +1,4 @@
+owner	site	convention	result	args	evidence
+004013c0	004013d8	__stdcall	u32	p8,p32,p8	original three pushes; function pointer 40702c populated by GetProcAddress DirectDrawCreate; output ppDD
+004013c0	0040140c	__stdcall	u32	p8,p8,p8	original three pushes; IDirectDraw GetCaps slot 0x2c, this and driver/HEL caps output
+004013c0	00401416	__stdcall	u32	p8	original one push; IDirectDraw Release slot 8

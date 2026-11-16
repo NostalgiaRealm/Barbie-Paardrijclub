@@ -1,0 +1,10 @@
+Reconstructed HC script 'bridgeFrog' (analysis pseudocode)
+Source: original-game-decompiled/original/disc/Resources/trails.omt SCR/11; SHA-256 f3632b46bfcda06ae2d6cac1894bfc8adfaf9f87f5bc75a1d8c5a0c7741c6fe1
+Types/branch targets derive from original v5 bytecode. Actions link to native handlers.
+Reachability and playback are not established by this disassembly.
+
+  play_sound(wait=0, sound='croak2', channel=-1, volume=-1, queue=0, preempt=0)  # opcode @002a, native 0x45b2fd
+  start_animation_sequence(wait=1, animation='coinFrog', sequence=0)  # opcode @003c, native 0x45a88f
+  play_sound(wait=1, sound='frogJump2', channel=-1, volume=-1, queue=0, preempt=0)  # opcode @0060, native 0x45b2fd
+  application_command_and_yield(name='leapfrog')  # opcode @0066, native 0x45b7cc
+  END

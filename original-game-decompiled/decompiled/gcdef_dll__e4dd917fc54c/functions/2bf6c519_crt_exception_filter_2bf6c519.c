@@ -1,0 +1,17 @@
+
+/* ==== crt_exception_filter_2bf6c519 @ 2bf6c519 ==== 
+ * signature: undefined crt_exception_filter_2bf6c519(void)
+ * body: 2bf6c519-2bf6c51e
+ * note: Independently verified entry; input bytes unchanged. Evidence: inventory/crt-filter-evidence/gcdef_dll__e4dd917fc54c/evidence.json
+ */
+
+/* Independently verified entry; input bytes unchanged. Evidence:
+   inventory/crt-filter-evidence/gcdef_dll__e4dd917fc54c/evidence.json */
+
+undefined4 crt_exception_filter_2bf6c519(void)
+
+{
+  return 1;
+}
+
+

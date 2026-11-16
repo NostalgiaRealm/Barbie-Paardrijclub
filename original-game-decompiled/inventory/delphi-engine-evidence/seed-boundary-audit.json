@@ -1,0 +1,57 @@
+[
+  {
+    "address": "0040ea84",
+    "name": "NativeDispatchTarget_0040ea84",
+    "overlaps": [
+      [
+        "0x40ea83",
+        "0040ea83  00558b               ADD byte ptr [EBP + -0x75],DL"
+      ]
+    ],
+    "evidence": "Direct CALL0040e874 targets0040ea84 PUSH EBP prologue; original speculative function inside preceding zero padding must be removed."
+  },
+  {
+    "address": "0041192c",
+    "name": "NativeDispatchTarget_0041192c",
+    "overlaps": [
+      [
+        "0x41192b",
+        "0041192b  0053a1               ADD byte ptr [EBX + -0x5f],DL"
+      ]
+    ],
+    "evidence": "Direct CALL00411ad7 targets0041192c PUSH EBX entry; original speculative function inside preceding zero padding must be removed."
+  },
+  {
+    "address": "0042a124",
+    "name": "TMemoStrings.virtual_15",
+    "overlaps": [
+      [
+        "0x42a123",
+        "0042a123  005356               ADD byte ptr [EBX + 0x56],DL"
+      ]
+    ],
+    "evidence": "TMemoStrings.virtual_15"
+  },
+  {
+    "address": "00430304",
+    "name": "TPanel.set_Alignment",
+    "overlaps": [
+      [
+        "0x430303",
+        "00430303  008890180100         ADD byte ptr [EAX + 0x11890],CL"
+      ]
+    ],
+    "evidence": "TPanel.set_Alignment"
+  },
+  {
+    "address": "0044f500",
+    "name": "TNewDirectoryListBox.virtual_25",
+    "overlaps": [
+      [
+        "0x44f4ff",
+        "0044f4ff  00538b               ADD byte ptr [EBX + -0x75],DL"
+      ]
+    ],
+    "evidence": "TNewDirectoryListBox.virtual_25"
+  }
+]

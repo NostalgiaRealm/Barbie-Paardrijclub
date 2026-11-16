@@ -1,0 +1,88 @@
+{
+  "native_functions": [
+    {
+      "module": "dpwsockx_dll__35ab9668eb50",
+      "source_sha256": "35ab9668eb501642bb2551a22dbd84a76f97d24a7fcc5ff8b8806af5fb52cd17",
+      "function": "700232f0",
+      "original_assembly": "inventory/auxiliary-output-abis/700232f0.asm"
+    },
+    {
+      "module": "dpwsockx_dll__35ab9668eb50",
+      "source_sha256": "35ab9668eb501642bb2551a22dbd84a76f97d24a7fcc5ff8b8806af5fb52cd17",
+      "function": "700233d0",
+      "original_assembly": "inventory/auxiliary-output-abis/700233d0.asm"
+    },
+    {
+      "module": "dsound_dll__1d535bcbbd64",
+      "source_sha256": "1d535bcbbd643534f5d5b7118fae69621ec31e270398ced1adaa782b59731c29",
+      "function": "beb013d0",
+      "original_assembly": "inventory/auxiliary-output-abis/beb013d0.asm"
+    },
+    {
+      "module": "dsound_dll__1d535bcbbd64",
+      "source_sha256": "1d535bcbbd643534f5d5b7118fae69621ec31e270398ced1adaa782b59731c29",
+      "function": "beb014f0",
+      "original_assembly": "inventory/auxiliary-output-abis/beb014f0.asm"
+    },
+    {
+      "module": "dsound_dll__1d535bcbbd64",
+      "source_sha256": "1d535bcbbd643534f5d5b7118fae69621ec31e270398ced1adaa782b59731c29",
+      "function": "beb05c70",
+      "original_assembly": "inventory/auxiliary-output-abis/beb05c70.asm"
+    }
+  ],
+  "abis": [
+    {
+      "module": "dpwsockx_dll__35ab9668eb50",
+      "calls": [
+        "70023313",
+        "70023404"
+      ],
+      "prototype": "HRESULT __stdcall IDirectPlaySP_GetSPData(void *this, void **data, uint32_t *size, uint32_t flags)",
+      "vtable_byte_offset": "30",
+      "pushed_arguments": 4,
+      "callee_stack_cleanup": 16,
+      "evidence": "Both original callers pushflags1,address-ofsize,address-ofdata,this. The size is initialized0xf4 and both output fields are subsequently read. Caller has no ADD ESP16, consistent withstdcall. The12th zero-based COM slot is GetSPData in the retained Wine interface header.",
+      "abi_reference": {
+        "path": "tools/analysis/wine-reference/dplaysp.h",
+        "sha256": "c8fba59553f4fdd38b5287f65f760169811b8b923a325e11cb45147741b1b915",
+        "source": "https://github.com/wine-mirror/wine/blob/f3c34daaeb1515728a9d059805e51b80194f61d9/include/wine/dplaysp.h",
+        "method_order": [
+          "QueryInterface",
+          "AddRef",
+          "Release",
+          "AddMRUEntry",
+          "CreateAddress",
+          "EnumAddress",
+          "EnumMRUEntries",
+          "GetPlayerFlags",
+          "GetSPPlayerData",
+          "HandleMessage",
+          "SetSPPlayerData",
+          "CreateCompoundAddress",
+          "GetSPData",
+          "SetSPData",
+          "SendComplete"
+        ]
+      }
+    },
+    {
+      "module": "dsound_dll__1d535bcbbd64",
+      "function": "beb05c70",
+      "calls": [
+        "beb01420",
+        "beb01599"
+      ],
+      "prototype": "int32_t __cdecl NativeSoundCreateBuffer(uint32_t driver, void *format, uint32_t flags, uint32_t video_memory, uint32_t *size, void **samples, void **driver_buffer)",
+      "pushed_arguments": 7,
+      "caller_stack_cleanup": 28,
+      "evidence": "Each original caller pushes exactly7DWORDs thenADD ESP1c. Last3arguments areaddressesofsize,samplepointer,driverbuffer locals. Callee beb05c70 constructs &incomingarg1 atbeb05c7e and forwards all28bytes as input to imported DeviceIoControl(code9). It returns the4-byte status copied to its separate output buffer; originalRET has no cleanup. Driver mutates pointers contained in the input block; these are real output arguments even though the wrapper does not dereference them itself.",
+      "return_status_from_driver": true,
+      "restored_cleanup_blocks": [
+        "beb014d5",
+        "beb015e5"
+      ]
+    }
+  ],
+  "note": "Native original instructions are authoritative. Prototypes name ABI roles; they are analysis annotations, not rewritten implementation or API stubs."
+}

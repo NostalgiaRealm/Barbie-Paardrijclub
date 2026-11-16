@@ -1,0 +1,157 @@
+{
+  "status": "packed resource directory retained; do not decode logical RVAs before native unpacking",
+  "verified_layer": {
+    "packed_id": "uninstaller-template-packed_exe__c87759b9242e",
+    "unpacked_id": "00009204-unpacked_exe__0bd343e4e215",
+    "packed_sha256": "c87759b9242eb0f17b3c9a659a87a2125566f214aeffb0eae72500fa02f8c7a0",
+    "unpacked_sha256": "0bd343e4e215273edd6764ef415f2f564110c1adaaa2d4b64d85f3f23892ae37",
+    "header_offset": 992,
+    "version": 12,
+    "method": 2,
+    "filter": 38,
+    "filter_parameter": 6,
+    "compressed_start": "00412000",
+    "compressed_end_exclusive": "00418f99",
+    "compressed_size": 28569,
+    "decoded_size": 93526,
+    "uncompressed_adler32": "9c43fa6b",
+    "compressed_adler32": "8a64f78c",
+    "original_file_size_without_overlay": 67072,
+    "entry": "00418fa0",
+    "decode_stop": "00419072",
+    "filter_stop": "004190a6",
+    "stub_end_exclusive": "004190f4",
+    "transfer_instruction": "004190ef",
+    "restored_entry": "0040c518",
+    "tls": {
+      "directory": "004190f4",
+      "start": "0041910c",
+      "end": "00419114",
+      "index": "0040e3d0",
+      "callbacks": 0
+    },
+    "restored_executable_sections": [
+      {
+        "section": "CODE",
+        "size": 48640,
+        "sha256": "d29f5577337aaf310695e072e9c823b433e522af9c85ee2e1ab197619e394235"
+      }
+    ],
+    "validation": "Original decoder consumed exact header length; both Adler checks pass; filtered executable bytes exactly match separately UPX-unpacked input."
+  },
+  "logical_resources": [
+    {
+      "type": "ICON",
+      "name": "1",
+      "lang": 1033,
+      "restored_rva": 107572,
+      "size": 296
+    },
+    {
+      "type": "ICON",
+      "name": "2",
+      "lang": 1033,
+      "restored_rva": 107872,
+      "size": 1384
+    },
+    {
+      "type": "ICON",
+      "name": "3",
+      "lang": 1033,
+      "restored_rva": 109260,
+      "size": 744
+    },
+    {
+      "type": "ICON",
+      "name": "4",
+      "lang": 1033,
+      "restored_rva": 110008,
+      "size": 2216
+    },
+    {
+      "type": "DIALOG",
+      "name": "REMOVESHAREDFILEDLG",
+      "lang": 1033,
+      "restored_rva": 87632,
+      "size": 302
+    },
+    {
+      "type": "DIALOG",
+      "name": "UNINSTPROGRESSDLG",
+      "lang": 1033,
+      "restored_rva": 87936,
+      "size": 182
+    },
+    {
+      "type": "DIALOG",
+      "name": "UNINSTPROGRESSDLGMODERN",
+      "lang": 1033,
+      "restored_rva": 88120,
+      "size": 380
+    },
+    {
+      "type": "STRING",
+      "name": "4089",
+      "lang": 0,
+      "restored_rva": 88500,
+      "size": 754
+    },
+    {
+      "type": "STRING",
+      "name": "4090",
+      "lang": 0,
+      "restored_rva": 89256,
+      "size": 780
+    },
+    {
+      "type": "STRING",
+      "name": "4091",
+      "lang": 0,
+      "restored_rva": 90036,
+      "size": 718
+    },
+    {
+      "type": "STRING",
+      "name": "4093",
+      "lang": 0,
+      "restored_rva": 90756,
+      "size": 104
+    },
+    {
+      "type": "STRING",
+      "name": "4094",
+      "lang": 0,
+      "restored_rva": 90860,
+      "size": 180
+    },
+    {
+      "type": "STRING",
+      "name": "4095",
+      "lang": 0,
+      "restored_rva": 91040,
+      "size": 174
+    },
+    {
+      "type": "GROUP_ICON",
+      "name": "MAINICON",
+      "lang": 1033,
+      "restored_rva": 112228,
+      "size": 62
+    },
+    {
+      "type": "VERSION",
+      "name": "1",
+      "lang": 1033,
+      "restored_rva": 112296,
+      "size": 828
+    },
+    {
+      "type": "MANIFEST",
+      "name": "1",
+      "lang": 1033,
+      "restored_rva": 113128,
+      "size": 649
+    }
+  ],
+  "unpacked_resource_inventory": "decompiled/00009204-unpacked_exe__0bd343e4e215/resources.csv"
+}

@@ -1,0 +1,2982 @@
+{
+  "scope": "brc, Miles, Smacker native flow completion; not browser/runtime parity.",
+  "modules": [
+    {
+      "module": "brc_exe__8ee045a38189",
+      "input_sha256": "8ee045a381892bb0d9777b55aacd5e5894ef8110fad609204d6450d70e604782",
+      "summary": {
+        "program": "brc.exe",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "00400000",
+        "ghidra_version": "12.1.4",
+        "functions": 6823,
+        "decompiled": 6823,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 2213,
+        "instructions": 1181820,
+        "executable_bytes": 4124672,
+        "executable_bytes_without_instructions": 57572,
+        "gap_padding_bytes": 32289,
+        "gap_defined_data_bytes": 2685,
+        "gap_ambiguous_bytes": 4112,
+        "instruction_bytes_outside_functions": 4,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 334
+      },
+      "functions_with_C": 6823,
+      "flow_warning_sites": [
+        {
+          "site": "004113c3",
+          "exports": [
+            "004113b0"
+          ],
+          "native": {
+            "bytes": "ff25b0037f00",
+            "assembly": "JMP dword ptr [0x007f03b0]",
+            "owner": "004113b0"
+          },
+          "status": "resolved-boundary",
+          "kind": "PE import tail transfer",
+          "import_slot": "007f03b0",
+          "import_symbol": {
+            "library": "ole32.dll",
+            "name": "CoUninitialize"
+          },
+          "evidence": "Original import descriptor and FF25 instruction identify the destination; imported OS/API implementation is a native runtime boundary, not a local switch body."
+        },
+        {
+          "site": "0045d1d6",
+          "exports": [
+            "0045d1d0"
+          ],
+          "native": {
+            "bytes": "ff600c",
+            "assembly": "JMP dword ptr [EAX + 0xc]",
+            "owner": "0045d1d0"
+          },
+          "status": "resolved-boundary",
+          "kind": "Object virtual-method tail transfer",
+          "pointer_evidence": "inventory/game-runtime-flow/brc-vtable-pointers.json",
+          "evidence": "Immediately preceding native instructions obtain an object receiver/vtable (including explicit this-pointer adjustments) and jump to a fixed method slot. This is a method-call boundary, not an indexed intraprocedural switch. Every pointer in native-assigned code-pointer runs is an exported instruction."
+        },
+        {
+          "site": "0045de10",
+          "exports": [
+            "0045de10"
+          ],
+          "native": {
+            "bytes": "ff2530017f00",
+            "assembly": "JMP dword ptr [0x007f0130]",
+            "owner": "0045de10"
+          },
+          "status": "resolved-boundary",
+          "kind": "PE import tail transfer",
+          "import_slot": "007f0130",
+          "import_symbol": {
+            "library": "KERNEL32.dll",
+            "name": "GetTickCount"
+          },
+          "evidence": "Original import descriptor and FF25 instruction identify the destination; imported OS/API implementation is a native runtime boundary, not a local switch body."
+        },
+        {
+          "site": "0046d972",
+          "exports": [
+            "0046d970"
+          ],
+          "native": {
+            "bytes": "ff6044",
+            "assembly": "JMP dword ptr [EAX + 0x44]",
+            "owner": "0046d970"
+          },
+          "status": "resolved-boundary",
+          "kind": "Object virtual-method tail transfer",
+          "pointer_evidence": "inventory/game-runtime-flow/brc-vtable-pointers.json",
+          "evidence": "Immediately preceding native instructions obtain an object receiver/vtable (including explicit this-pointer adjustments) and jump to a fixed method slot. This is a method-call boundary, not an indexed intraprocedural switch. Every pointer in native-assigned code-pointer runs is an exported instruction."
+        },
+        {
+          "site": "0046d982",
+          "exports": [
+            "0046d980"
+          ],
+          "native": {
+            "bytes": "ff6040",
+            "assembly": "JMP dword ptr [EAX + 0x40]",
+            "owner": "0046d980"
+          },
+          "status": "resolved-boundary",
+          "kind": "Object virtual-method tail transfer",
+          "pointer_evidence": "inventory/game-runtime-flow/brc-vtable-pointers.json",
+          "evidence": "Immediately preceding native instructions obtain an object receiver/vtable (including explicit this-pointer adjustments) and jump to a fixed method slot. This is a method-call boundary, not an indexed intraprocedural switch. Every pointer in native-assigned code-pointer runs is an exported instruction."
+        },
+        {
+          "site": "0046d9c0",
+          "exports": [
+            "0046d9b0"
+          ],
+          "native": {
+            "bytes": "ff6044",
+            "assembly": "JMP dword ptr [EAX + 0x44]",
+            "owner": "0046d9b0"
+          },
+          "status": "resolved-boundary",
+          "kind": "Object virtual-method tail transfer",
+          "pointer_evidence": "inventory/game-runtime-flow/brc-vtable-pointers.json",
+          "evidence": "Immediately preceding native instructions obtain an object receiver/vtable (including explicit this-pointer adjustments) and jump to a fixed method slot. This is a method-call boundary, not an indexed intraprocedural switch. Every pointer in native-assigned code-pointer runs is an exported instruction."
+        },
+        {
+          "site": "00476e72",
+          "exports": [
+            "00476e70"
+          ],
+          "native": {
+            "bytes": "ff6050",
+            "assembly": "JMP dword ptr [EAX + 0x50]",
+            "owner": "00476e70"
+          },
+          "status": "resolved-boundary",
+          "kind": "Object virtual-method tail transfer",
+          "pointer_evidence": "inventory/game-runtime-flow/brc-vtable-pointers.json",
+          "evidence": "Immediately preceding native instructions obtain an object receiver/vtable (including explicit this-pointer adjustments) and jump to a fixed method slot. This is a method-call boundary, not an indexed intraprocedural switch. Every pointer in native-assigned code-pointer runs is an exported instruction."
+        },
+        {
+          "site": "0047a852",
+          "exports": [
+            "0047a839",
+            "0047a840"
+          ],
+          "native": {
+            "bytes": "ff6004",
+            "assembly": "JMP dword ptr [EAX + 0x4]",
+            "owner": "0047a840"
+          },
+          "status": "resolved-boundary",
+          "kind": "Object virtual-method tail transfer",
+          "pointer_evidence": "inventory/game-runtime-flow/brc-vtable-pointers.json",
+          "evidence": "Immediately preceding native instructions obtain an object receiver/vtable (including explicit this-pointer adjustments) and jump to a fixed method slot. This is a method-call boundary, not an indexed intraprocedural switch. Every pointer in native-assigned code-pointer runs is an exported instruction."
+        },
+        {
+          "site": "0047d0a6",
+          "exports": [
+            "0047d0a0"
+          ],
+          "native": {
+            "bytes": "ff6004",
+            "assembly": "JMP dword ptr [EAX + 0x4]",
+            "owner": "0047d0a0"
+          },
+          "status": "resolved-boundary",
+          "kind": "Object virtual-method tail transfer",
+          "pointer_evidence": "inventory/game-runtime-flow/brc-vtable-pointers.json",
+          "evidence": "Immediately preceding native instructions obtain an object receiver/vtable (including explicit this-pointer adjustments) and jump to a fixed method slot. This is a method-call boundary, not an indexed intraprocedural switch. Every pointer in native-assigned code-pointer runs is an exported instruction."
+        },
+        {
+          "site": "004811e9",
+          "exports": [
+            "004811e0"
+          ],
+          "native": {
+            "bytes": "ff603c",
+            "assembly": "JMP dword ptr [EAX + 0x3c]",
+            "owner": "004811e0"
+          },
+          "status": "resolved-boundary",
+          "kind": "Object virtual-method tail transfer",
+          "pointer_evidence": "inventory/game-runtime-flow/brc-vtable-pointers.json",
+          "evidence": "Immediately preceding native instructions obtain an object receiver/vtable (including explicit this-pointer adjustments) and jump to a fixed method slot. This is a method-call boundary, not an indexed intraprocedural switch. Every pointer in native-assigned code-pointer runs is an exported instruction."
+        },
+        {
+          "site": "00482b64",
+          "exports": [
+            "00482b50"
+          ],
+          "native": {
+            "bytes": "ff6010",
+            "assembly": "JMP dword ptr [EAX + 0x10]",
+            "owner": "00482b50"
+          },
+          "status": "resolved-boundary",
+          "kind": "Object virtual-method tail transfer",
+          "pointer_evidence": "inventory/game-runtime-flow/brc-vtable-pointers.json",
+          "evidence": "Immediately preceding native instructions obtain an object receiver/vtable (including explicit this-pointer adjustments) and jump to a fixed method slot. This is a method-call boundary, not an indexed intraprocedural switch. Every pointer in native-assigned code-pointer runs is an exported instruction."
+        },
+        {
+          "site": "004961a8",
+          "exports": [
+            "004961a0"
+          ],
+          "native": {
+            "bytes": "ff6208",
+            "assembly": "JMP dword ptr [EDX + 0x8]",
+            "owner": "004961a0"
+          },
+          "status": "resolved-boundary",
+          "kind": "Object virtual-method tail transfer",
+          "pointer_evidence": "inventory/game-runtime-flow/brc-vtable-pointers.json",
+          "evidence": "Immediately preceding native instructions obtain an object receiver/vtable (including explicit this-pointer adjustments) and jump to a fixed method slot. This is a method-call boundary, not an indexed intraprocedural switch. Every pointer in native-assigned code-pointer runs is an exported instruction."
+        },
+        {
+          "site": "004961b8",
+          "exports": [
+            "004961b0"
+          ],
+          "native": {
+            "bytes": "ff620c",
+            "assembly": "JMP dword ptr [EDX + 0xc]",
+            "owner": "004961b0"
+          },
+          "status": "resolved-boundary",
+          "kind": "Object virtual-method tail transfer",
+          "pointer_evidence": "inventory/game-runtime-flow/brc-vtable-pointers.json",
+          "evidence": "Immediately preceding native instructions obtain an object receiver/vtable (including explicit this-pointer adjustments) and jump to a fixed method slot. This is a method-call boundary, not an indexed intraprocedural switch. Every pointer in native-assigned code-pointer runs is an exported instruction."
+        },
+        {
+          "site": "004a1fc9",
+          "exports": [
+            "004a1fc0"
+          ],
+          "native": {
+            "bytes": "ff622c",
+            "assembly": "JMP dword ptr [EDX + 0x2c]",
+            "owner": "004a1fc0"
+          },
+          "status": "resolved-boundary",
+          "kind": "Object virtual-method tail transfer",
+          "pointer_evidence": "inventory/game-runtime-flow/brc-vtable-pointers.json",
+          "evidence": "Immediately preceding native instructions obtain an object receiver/vtable (including explicit this-pointer adjustments) and jump to a fixed method slot. This is a method-call boundary, not an indexed intraprocedural switch. Every pointer in native-assigned code-pointer runs is an exported instruction."
+        },
+        {
+          "site": "004c5cd5",
+          "exports": [
+            "004c5cd0"
+          ],
+          "native": {
+            "bytes": "ff604c",
+            "assembly": "JMP dword ptr [EAX + 0x4c]",
+            "owner": "004c5cd0"
+          },
+          "status": "resolved-boundary",
+          "kind": "Object virtual-method tail transfer",
+          "pointer_evidence": "inventory/game-runtime-flow/brc-vtable-pointers.json",
+          "evidence": "Immediately preceding native instructions obtain an object receiver/vtable (including explicit this-pointer adjustments) and jump to a fixed method slot. This is a method-call boundary, not an indexed intraprocedural switch. Every pointer in native-assigned code-pointer runs is an exported instruction."
+        },
+        {
+          "site": "007dda24",
+          "exports": [
+            "007dd9f9"
+          ],
+          "native": {
+            "bytes": "ffe0",
+            "assembly": "JMP EAX",
+            "owner": "007dd9f9"
+          },
+          "status": "resolved-boundary",
+          "kind": "Saved context / caller-supplied continuation",
+          "evidence": "The original helper restores ESP/EBP or exchanges a caller-supplied stack continuation before its final indirect JMP. All helper instructions are retained; no local indexed table is read. Exact assembly distinguishes this from an unresolved finite switch."
+        },
+        {
+          "site": "007dda32",
+          "exports": [
+            "007dda2d"
+          ],
+          "native": {
+            "bytes": "ffe0",
+            "assembly": "JMP EAX",
+            "owner": "007dda2d"
+          },
+          "status": "resolved-boundary",
+          "kind": "Saved context / caller-supplied continuation",
+          "evidence": "The original helper restores ESP/EBP or exchanges a caller-supplied stack continuation before its final indirect JMP. All helper instructions are retained; no local indexed table is read. Exact assembly distinguishes this from an unresolved finite switch."
+        },
+        {
+          "site": "007dda39",
+          "exports": [
+            "007dda34"
+          ],
+          "native": {
+            "bytes": "ffe0",
+            "assembly": "JMP EAX",
+            "owner": "007dda34"
+          },
+          "status": "resolved-boundary",
+          "kind": "Saved context / caller-supplied continuation",
+          "evidence": "The original helper restores ESP/EBP or exchanges a caller-supplied stack continuation before its final indirect JMP. All helper instructions are retained; no local indexed table is read. Exact assembly distinguishes this from an unresolved finite switch."
+        },
+        {
+          "site": "007ddc57",
+          "exports": [
+            "007ddbed"
+          ],
+          "native": {
+            "bytes": "ff6318",
+            "assembly": "JMP dword ptr [EBX + 0x18]",
+            "owner": "007ddbed"
+          },
+          "status": "resolved-boundary",
+          "kind": "Saved context / caller-supplied continuation",
+          "evidence": "The original helper restores ESP/EBP or exchanges a caller-supplied stack continuation before its final indirect JMP. All helper instructions are retained; no local indexed table is read. Exact assembly distinguishes this from an unresolved finite switch."
+        },
+        {
+          "site": "007e2655",
+          "exports": [
+            "007e25f0"
+          ],
+          "native": {
+            "bytes": "ff23",
+            "assembly": "JMP dword ptr [EBX]",
+            "owner": "007e25f0"
+          },
+          "status": "resolved-boundary",
+          "kind": "Parameterized floating-point tail dispatcher",
+          "finite_descriptor_evidence": "inventory/game-runtime-flow/brc_exe__8ee045a38189.floating-dispatch.json",
+          "evidence": "Native FXAM classification and bounded byte lookup select a callable handler from the descriptor argument. Every shipped descriptor cell points to an exported native instruction, including documented alternate entries; handlers remain separate functions."
+        },
+        {
+          "site": "007e26e1",
+          "exports": [
+            "007e2657"
+          ],
+          "native": {
+            "bytes": "ff23",
+            "assembly": "JMP dword ptr [EBX]",
+            "owner": "007e2657"
+          },
+          "status": "resolved-boundary",
+          "kind": "Parameterized floating-point tail dispatcher",
+          "finite_descriptor_evidence": "inventory/game-runtime-flow/brc_exe__8ee045a38189.floating-dispatch.json",
+          "evidence": "Native FXAM classification and bounded byte lookup select a callable handler from the descriptor argument. Every shipped descriptor cell points to an exported native instruction, including documented alternate entries; handlers remain separate functions."
+        },
+        {
+          "site": "007e5ecc",
+          "exports": [
+            "007e5eb2"
+          ],
+          "native": {
+            "bytes": "ff25ec017f00",
+            "assembly": "JMP dword ptr [0x007f01ec]",
+            "owner": "007e5eb2"
+          },
+          "status": "resolved-boundary",
+          "kind": "PE import tail transfer",
+          "import_slot": "007f01ec",
+          "import_symbol": {
+            "library": "KERNEL32.dll",
+            "name": "GetOEMCP"
+          },
+          "evidence": "Original import descriptor and FF25 instruction identify the destination; imported OS/API implementation is a native runtime boundary, not a local switch body."
+        },
+        {
+          "site": "007e5ee1",
+          "exports": [
+            "007e5eb2"
+          ],
+          "native": {
+            "bytes": "ff25e8017f00",
+            "assembly": "JMP dword ptr [0x007f01e8]",
+            "owner": "007e5eb2"
+          },
+          "status": "resolved-boundary",
+          "kind": "PE import tail transfer",
+          "import_slot": "007f01e8",
+          "import_symbol": {
+            "library": "KERNEL32.dll",
+            "name": "GetACP"
+          },
+          "evidence": "Original import descriptor and FF25 instruction identify the destination; imported OS/API implementation is a native runtime boundary, not a local switch body."
+        },
+        {
+          "site": "007e94d0",
+          "exports": [
+            "007e94d0"
+          ],
+          "native": {
+            "bytes": "ff251c007f00",
+            "assembly": "JMP dword ptr [0x007f001c]",
+            "owner": "007e94d0"
+          },
+          "status": "resolved-boundary",
+          "kind": "PE import tail transfer",
+          "import_slot": "007f001c",
+          "import_symbol": {
+            "library": "DDRAW.dll",
+            "name": "DirectDrawCreate"
+          },
+          "evidence": "Original import descriptor and FF25 instruction identify the destination; imported OS/API implementation is a native runtime boundary, not a local switch body."
+        },
+        {
+          "site": "007e94d6",
+          "exports": [
+            "007e94d6"
+          ],
+          "native": {
+            "bytes": "ff2518007f00",
+            "assembly": "JMP dword ptr [0x007f0018]",
+            "owner": "007e94d6"
+          },
+          "status": "resolved-boundary",
+          "kind": "PE import tail transfer",
+          "import_slot": "007f0018",
+          "import_symbol": {
+            "library": "DDRAW.dll",
+            "name": "DirectDrawEnumerateA"
+          },
+          "evidence": "Original import descriptor and FF25 instruction identify the destination; imported OS/API implementation is a native runtime boundary, not a local switch body."
+        },
+        {
+          "site": "007e94dc",
+          "exports": [
+            "007e94dc"
+          ],
+          "native": {
+            "bytes": "ff2524007f00",
+            "assembly": "JMP dword ptr [0x007f0024]",
+            "owner": "007e94dc"
+          },
+          "status": "resolved-boundary",
+          "kind": "PE import tail transfer",
+          "import_slot": "007f0024",
+          "import_symbol": {
+            "library": "DSOUND.dll",
+            "name": "#1"
+          },
+          "evidence": "Original import descriptor and FF25 instruction identify the destination; imported OS/API implementation is a native runtime boundary, not a local switch body."
+        },
+        {
+          "site": "007e94e2",
+          "exports": [
+            "007e94e2"
+          ],
+          "native": {
+            "bytes": "ff2528027f00",
+            "assembly": "JMP dword ptr [0x007f0228]",
+            "owner": "007e94e2"
+          },
+          "status": "resolved-boundary",
+          "kind": "PE import tail transfer",
+          "import_slot": "007f0228",
+          "import_symbol": {
+            "library": "KERNEL32.dll",
+            "name": "RtlUnwind"
+          },
+          "evidence": "Original import descriptor and FF25 instruction identify the destination; imported OS/API implementation is a native runtime boundary, not a local switch body."
+        },
+        {
+          "site": "007e94e8",
+          "exports": [
+            "007e94e8"
+          ],
+          "native": {
+            "bytes": "ff2518037f00",
+            "assembly": "JMP dword ptr [0x007f0318]",
+            "owner": "007e94e8"
+          },
+          "status": "resolved-boundary",
+          "kind": "PE import tail transfer",
+          "import_slot": "007f0318",
+          "import_symbol": {
+            "library": "comdlg32.dll",
+            "name": "PrintDlgA"
+          },
+          "evidence": "Original import descriptor and FF25 instruction identify the destination; imported OS/API implementation is a native runtime boundary, not a local switch body."
+        },
+        {
+          "site": "007e94ee",
+          "exports": [
+            "007e94ee"
+          ],
+          "native": {
+            "bytes": "ff2510037f00",
+            "assembly": "JMP dword ptr [0x007f0310]",
+            "owner": "007e94ee"
+          },
+          "status": "resolved-boundary",
+          "kind": "PE import tail transfer",
+          "import_slot": "007f0310",
+          "import_symbol": {
+            "library": "comdlg32.dll",
+            "name": "GetSaveFileNameA"
+          },
+          "evidence": "Original import descriptor and FF25 instruction identify the destination; imported OS/API implementation is a native runtime boundary, not a local switch body."
+        },
+        {
+          "site": "007e94f4",
+          "exports": [
+            "007e94f4"
+          ],
+          "native": {
+            "bytes": "ff2514037f00",
+            "assembly": "JMP dword ptr [0x007f0314]",
+            "owner": "007e94f4"
+          },
+          "status": "resolved-boundary",
+          "kind": "PE import tail transfer",
+          "import_slot": "007f0314",
+          "import_symbol": {
+            "library": "comdlg32.dll",
+            "name": "GetOpenFileNameA"
+          },
+          "evidence": "Original import descriptor and FF25 instruction identify the destination; imported OS/API implementation is a native runtime boundary, not a local switch body."
+        }
+      ],
+      "all_current_computed_jump_warnings_classified": true,
+      "noncosmetic_supplements": [
+        {
+          "function": "0040c790",
+          "file": "inventory/game-runtime-flow/brc_exe__8ee045a38189/without-unreachable-elimination/0040c790.c",
+          "sha256": "a4ebb56aee80b4305123b00fe5a1d71b7210b638e8cdc5f75df7be09260117cc",
+          "bytes": 882,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        },
+        {
+          "function": "0040c900",
+          "file": "inventory/game-runtime-flow/brc_exe__8ee045a38189/without-unreachable-elimination/0040c900.c",
+          "sha256": "45f1af82736d2f7ed85199f719eb2a029a0a30c2465940d900589aebb0fb9568",
+          "bytes": 5313,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        },
+        {
+          "function": "0040d040",
+          "file": "inventory/game-runtime-flow/brc_exe__8ee045a38189/without-unreachable-elimination/0040d040.c",
+          "sha256": "06c727c4b85642f6f3ef2340112be3675f4f03410c523d0d6d6782849df67736",
+          "bytes": 4993,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        },
+        {
+          "function": "00447790",
+          "file": "inventory/game-runtime-flow/brc_exe__8ee045a38189/without-unreachable-elimination/00447790.c",
+          "sha256": "5d20232d5a63da71e829ac335cef489686305c83b1170acd83b28e096dcbfe06",
+          "bytes": 6035,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        },
+        {
+          "function": "00461840",
+          "file": "inventory/game-runtime-flow/brc_exe__8ee045a38189/without-unreachable-elimination/00461840.c",
+          "sha256": "f65bdc2880398c409d45d62d61e34450f7d348e5afcccef547269ee97689c61c",
+          "bytes": 5362,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        },
+        {
+          "function": "004628a0",
+          "file": "inventory/game-runtime-flow/brc_exe__8ee045a38189/without-unreachable-elimination/004628a0.c",
+          "sha256": "e9c7f23f58a53696546d09630bb294fe8aa1088b64e7cbe14110e828573f5988",
+          "bytes": 1438,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        },
+        {
+          "function": "004656c0",
+          "file": "inventory/game-runtime-flow/brc_exe__8ee045a38189/without-unreachable-elimination/004656c0.c",
+          "sha256": "b684cd94a715b62dbb42b01369eb9d9e1aabcf54731cf9d76022fe9184168445",
+          "bytes": 5947,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        },
+        {
+          "function": "00466ac0",
+          "file": "inventory/game-runtime-flow/brc_exe__8ee045a38189/without-unreachable-elimination/00466ac0.c",
+          "sha256": "769cf5022e3d4cd520a2f760a3aa9af93ae04282f70381b358a2685c0f1891eb",
+          "bytes": 1353,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        },
+        {
+          "function": "004a2720",
+          "file": "inventory/game-runtime-flow/brc_exe__8ee045a38189/without-unreachable-elimination/004a2720.c",
+          "sha256": "0bdb25d71485782d7160ec9737dbe44080943115f0b2ace35331a2f28d3023e4",
+          "bytes": 2371,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        },
+        {
+          "function": "004a3f00",
+          "file": "inventory/game-runtime-flow/brc_exe__8ee045a38189/without-unreachable-elimination/004a3f00.c",
+          "sha256": "d378dd29ab81f66cbaa62f66edf5a2a9f68ba46cf66a4ba50448c19b7c110810",
+          "bytes": 13628,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        },
+        {
+          "function": "004a8a60",
+          "file": "inventory/game-runtime-flow/brc_exe__8ee045a38189/without-unreachable-elimination/004a8a60.c",
+          "sha256": "5d5308eb6c9a4fc39d7d90360e6d6f9203a17384d194d578dd360ed80aa2bc17",
+          "bytes": 9074,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        },
+        {
+          "function": "004a93e0",
+          "file": "inventory/game-runtime-flow/brc_exe__8ee045a38189/without-unreachable-elimination/004a93e0.c",
+          "sha256": "de07dd26cf9945ebeb6c2e54a7cc046c742107054e2ac4aedb003f26de54d9f2",
+          "bytes": 11036,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        },
+        {
+          "function": "004afe00",
+          "file": "inventory/game-runtime-flow/brc_exe__8ee045a38189/without-unreachable-elimination/004afe00.c",
+          "sha256": "fb2676e8906cfdc75c496b5a41b86e2966e5a3b4c6ace2da891d85fbc6193460",
+          "bytes": 11072,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        },
+        {
+          "function": "0055af60",
+          "file": "inventory/game-runtime-flow/brc_exe__8ee045a38189/without-unreachable-elimination/0055af60.c",
+          "sha256": "0fad036e62e78d4f73041915be3c6b4d937de254ee0c8a03a7276c8c886cd7fa",
+          "bytes": 22634,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        },
+        {
+          "function": "0055c660",
+          "file": "inventory/game-runtime-flow/brc_exe__8ee045a38189/without-unreachable-elimination/0055c660.c",
+          "sha256": "1a0937942486b6b25fe8616465a44f4aaa6c41aa5d44e44f25e28c8ee269f20d",
+          "bytes": 24319,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        },
+        {
+          "function": "00583650",
+          "file": "inventory/game-runtime-flow/brc_exe__8ee045a38189/without-unreachable-elimination/00583650.c",
+          "sha256": "f74f144ade5c619f3150eebf8da7d40ca092113304bbf39649d04dfaac4fb1d9",
+          "bytes": 22001,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        },
+        {
+          "function": "005890b0",
+          "file": "inventory/game-runtime-flow/brc_exe__8ee045a38189/without-unreachable-elimination/005890b0.c",
+          "sha256": "832b69d9833a153a8be08b24a7ae87bcf7c6340e3ec068cb599a5b6ef15dda3f",
+          "bytes": 24605,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        },
+        {
+          "function": "007009c0",
+          "file": "inventory/game-runtime-flow/brc_exe__8ee045a38189/without-unreachable-elimination/007009c0.c",
+          "sha256": "87ac34677019f41d03e4236f044dd5625389071398a1fa4151158906ee556a81",
+          "bytes": 7745,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        },
+        {
+          "function": "0073a2a0",
+          "file": "inventory/game-runtime-flow/brc_exe__8ee045a38189/without-unreachable-elimination/0073a2a0.c",
+          "sha256": "8356d59c1349aeb56103b80983d1c9e27d87d70acc7f6cd5019835d5a442f5e7",
+          "bytes": 7665,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        },
+        {
+          "function": "0073b1a0",
+          "file": "inventory/game-runtime-flow/brc_exe__8ee045a38189/without-unreachable-elimination/0073b1a0.c",
+          "sha256": "1e47f2c7ad14e5ce7e3ed3de3d69a3cf0443721cc7a2ca73991fcd4f3e913894",
+          "bytes": 7809,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        },
+        {
+          "function": "0077e6b0",
+          "file": "inventory/game-runtime-flow/brc_exe__8ee045a38189/without-unreachable-elimination/0077e6b0.c",
+          "sha256": "c60edb50e55a9372296b044b87c746d976cc4db6c22eff51e258de55305bb405",
+          "bytes": 8671,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        },
+        {
+          "function": "007de6d6",
+          "file": "inventory/game-runtime-flow/brc_exe__8ee045a38189/without-unreachable-elimination/007de6d6.c",
+          "sha256": "925850a522efc42cd3e82f900aefe54ec4dc32cf5144bfddfb65fd04069e716a",
+          "bytes": 601,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        },
+        {
+          "function": "007df506",
+          "file": "inventory/game-runtime-flow/brc_exe__8ee045a38189/without-unreachable-elimination/007df506.c",
+          "sha256": "f5afbbc35f16af9184e4dd94234e84d52229bdd71b0a083a1bec1448cb931b18",
+          "bytes": 1472,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        },
+        {
+          "function": "007df66a",
+          "file": "inventory/game-runtime-flow/brc_exe__8ee045a38189/without-unreachable-elimination/007df66a.c",
+          "sha256": "107c96b2c5fb9ddfe443c5fecebdc1291773a7b266aa530bb857ed76a750b703",
+          "bytes": 702,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        },
+        {
+          "function": "007df9dd",
+          "file": "inventory/game-runtime-flow/brc_exe__8ee045a38189/without-unreachable-elimination/007df9dd.c",
+          "sha256": "804e2818b33c42affd53e1147d35a8c8ce2d577ce4bc66de049641f07829636e",
+          "bytes": 526,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        },
+        {
+          "function": "007dfa33",
+          "file": "inventory/game-runtime-flow/brc_exe__8ee045a38189/without-unreachable-elimination/007dfa33.c",
+          "sha256": "86fa8734c03729daf26961f531a64b48f55d848b986d2169aa33389cc7c3195a",
+          "bytes": 526,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        },
+        {
+          "function": "007dfa5a",
+          "file": "inventory/game-runtime-flow/brc_exe__8ee045a38189/without-unreachable-elimination/007dfa5a.c",
+          "sha256": "8369351697d7bdc62043d2de6d456460e96c5f2ef98eb978531ea18c369a9889",
+          "bytes": 287,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        },
+        {
+          "function": "007e5c8b",
+          "file": "inventory/game-runtime-flow/brc_exe__8ee045a38189/without-unreachable-elimination/007e5c8b.c",
+          "sha256": "4c0a6c4cf7c6d80add5d9e1f6496b6683fc5fa7a037b0f0aa559e69b682b292d",
+          "bytes": 1781,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        },
+        {
+          "function": "007e7911",
+          "file": "inventory/game-runtime-flow/brc_exe__8ee045a38189/without-unreachable-elimination/007e7911.c",
+          "sha256": "44abc7b0b8fe0e1e111f8857b20cdfa681e248515de726e86f30695f7f1fa828",
+          "bytes": 5703,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        },
+        {
+          "function": "007e79c5",
+          "file": "inventory/game-runtime-flow/brc_exe__8ee045a38189/without-unreachable-elimination/007e79c5.c",
+          "sha256": "40f5d92cd013a8be02f5c42613ef3be850862a4a2e0df39485a533e90fa7ea51",
+          "bytes": 2422,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        },
+        {
+          "function": "007e84f0",
+          "file": "inventory/game-runtime-flow/brc_exe__8ee045a38189/without-unreachable-elimination/007e84f0.c",
+          "sha256": "16246615735ceb9df9d2613f6e1f6cdd97c959b8bd48189a8ef0d16e65c4d510",
+          "bytes": 548,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        },
+        {
+          "function": "007e9022",
+          "file": "inventory/game-runtime-flow/brc_exe__8ee045a38189/without-unreachable-elimination/007e9022.c",
+          "sha256": "90d7b8bcbbca38c736ab8caad395838046a8d211305682a2226cb42448d96efe",
+          "bytes": 4237,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        },
+        {
+          "function": "007e9091",
+          "file": "inventory/game-runtime-flow/brc_exe__8ee045a38189/without-unreachable-elimination/007e9091.c",
+          "sha256": "85757115d651cf7a6e7ee7da2ff5eea137238e66d3637a9adb62214110e4dd77",
+          "bytes": 2044,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        }
+      ],
+      "warnings": [
+        {
+          "function": "004013e0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "004013f0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "00401410",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "00401420",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "00401440",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "00401450",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "00401470",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "00401480",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "004014a0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "004014b0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "004014d0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "004014e0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "00401580",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "00402490",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "00403e80",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "00403fd0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "0040ac90",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "0040c790",
+          "text": "/* WARNING: Removing unreachable block (ram,0x0040c7c3) */"
+        },
+        {
+          "function": "0040c900",
+          "text": "/* WARNING: Removing unreachable block (ram,0x0040c939) */"
+        },
+        {
+          "function": "0040d040",
+          "text": "/* WARNING: Removing unreachable block (ram,0x0040d078) */"
+        },
+        {
+          "function": "0040fe6c",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "0040fe70",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "004113b0",
+          "text": "/* WARNING: Could not recover jumptable at 0x004113c3. Too many branches */"
+        },
+        {
+          "function": "004113b0",
+          "text": "/* WARNING: Treating indirect jump as call */"
+        },
+        {
+          "function": "00413680",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "00413f30",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "004143f0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "00415340",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "0041a650",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "0041acf0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "0041b700",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "0041f1e0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "0041fc50",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "00420350",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "004204f0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "004208f0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "00425800",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "00426000",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "00429e80",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "0042c610",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "00441950",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "00445bf0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "00447790",
+          "text": "/* WARNING: Restarted to delay deadcode elimination for space: stack */"
+        },
+        {
+          "function": "00447790",
+          "text": "/* WARNING: Ignoring partial resolution of indirect */"
+        },
+        {
+          "function": "0044e690",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "00455fd0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "00457430",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "0045d1d0",
+          "text": "/* WARNING: Could not recover jumptable at 0x0045d1d6. Too many branches */"
+        },
+        {
+          "function": "0045d1d0",
+          "text": "/* WARNING: Treating indirect jump as call */"
+        },
+        {
+          "function": "0045de10",
+          "text": "/* WARNING: Could not recover jumptable at 0x0045de10. Too many branches */"
+        },
+        {
+          "function": "0045de10",
+          "text": "/* WARNING: Treating indirect jump as call */"
+        },
+        {
+          "function": "0045dea0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "0045f5b0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "00461840",
+          "text": "/* WARNING: Type propagation algorithm not settling */"
+        },
+        {
+          "function": "004628a0",
+          "text": "/* WARNING: Removing unreachable block (ram,0x004628d2) */"
+        },
+        {
+          "function": "004628a0",
+          "text": "/* WARNING: Removing unreachable block (ram,0x00462906) */"
+        },
+        {
+          "function": "004656c0",
+          "text": "/* WARNING: Type propagation algorithm not settling */"
+        },
+        {
+          "function": "00466590",
+          "text": "/* WARNING: Restarted to delay deadcode elimination for space: stack */"
+        },
+        {
+          "function": "00466ac0",
+          "text": "/* WARNING: Removing unreachable block (ram,0x00466b3d) */"
+        },
+        {
+          "function": "004684b0",
+          "text": "/* WARNING: Restarted to delay deadcode elimination for space: stack */"
+        },
+        {
+          "function": "0046d970",
+          "text": "/* WARNING: Could not recover jumptable at 0x0046d972. Too many branches */"
+        },
+        {
+          "function": "0046d970",
+          "text": "/* WARNING: Treating indirect jump as call */"
+        },
+        {
+          "function": "0046d980",
+          "text": "/* WARNING: Could not recover jumptable at 0x0046d982. Too many branches */"
+        },
+        {
+          "function": "0046d980",
+          "text": "/* WARNING: Treating indirect jump as call */"
+        },
+        {
+          "function": "0046d9b0",
+          "text": "/* WARNING: Could not recover jumptable at 0x0046d9c0. Too many branches */"
+        },
+        {
+          "function": "0046d9b0",
+          "text": "/* WARNING: Treating indirect jump as call */"
+        },
+        {
+          "function": "004742b0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "00475020",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "004757f0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "00476e70",
+          "text": "/* WARNING: Could not recover jumptable at 0x00476e72. Too many branches */"
+        },
+        {
+          "function": "00476e70",
+          "text": "/* WARNING: Treating indirect jump as call */"
+        },
+        {
+          "function": "00477b30",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "0047a839",
+          "text": "/* WARNING: Could not recover jumptable at 0x0047a852. Too many branches */"
+        },
+        {
+          "function": "0047a839",
+          "text": "/* WARNING: Treating indirect jump as call */"
+        },
+        {
+          "function": "0047a840",
+          "text": "/* WARNING: Could not recover jumptable at 0x0047a852. Too many branches */"
+        },
+        {
+          "function": "0047a840",
+          "text": "/* WARNING: Treating indirect jump as call */"
+        },
+        {
+          "function": "0047d0a0",
+          "text": "/* WARNING: Could not recover jumptable at 0x0047d0a6. Too many branches */"
+        },
+        {
+          "function": "0047d0a0",
+          "text": "/* WARNING: Treating indirect jump as call */"
+        },
+        {
+          "function": "004811e0",
+          "text": "/* WARNING: Could not recover jumptable at 0x004811e9. Too many branches */"
+        },
+        {
+          "function": "004811e0",
+          "text": "/* WARNING: Treating indirect jump as call */"
+        },
+        {
+          "function": "00481a60",
+          "text": "/* WARNING: Restarted to delay deadcode elimination for space: stack */"
+        },
+        {
+          "function": "00482b50",
+          "text": "/* WARNING: Could not recover jumptable at 0x00482b64. Too many branches */"
+        },
+        {
+          "function": "00482b50",
+          "text": "/* WARNING: Treating indirect jump as call */"
+        },
+        {
+          "function": "004961a0",
+          "text": "/* WARNING: Could not recover jumptable at 0x004961a8. Too many branches */"
+        },
+        {
+          "function": "004961a0",
+          "text": "/* WARNING: Treating indirect jump as call */"
+        },
+        {
+          "function": "004961b0",
+          "text": "/* WARNING: Could not recover jumptable at 0x004961b8. Too many branches */"
+        },
+        {
+          "function": "004961b0",
+          "text": "/* WARNING: Treating indirect jump as call */"
+        },
+        {
+          "function": "0049fff0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "004a0f40",
+          "text": "/* WARNING: Restarted to delay deadcode elimination for space: stack */"
+        },
+        {
+          "function": "004a1fc0",
+          "text": "/* WARNING: Could not recover jumptable at 0x004a1fc9. Too many branches */"
+        },
+        {
+          "function": "004a1fc0",
+          "text": "/* WARNING: Treating indirect jump as call */"
+        },
+        {
+          "function": "004a2540",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "004a2720",
+          "text": "/* WARNING: Removing unreachable block (ram,0x004a27f0) */"
+        },
+        {
+          "function": "004a2720",
+          "text": "/* WARNING: Removing unreachable block (ram,0x004a2806) */"
+        },
+        {
+          "function": "004a2720",
+          "text": "/* WARNING: Removing unreachable block (ram,0x004a273f) */"
+        },
+        {
+          "function": "004a2720",
+          "text": "/* WARNING: Removing unreachable block (ram,0x004a2755) */"
+        },
+        {
+          "function": "004a2720",
+          "text": "/* WARNING: Removing unreachable block (ram,0x004a277f) */"
+        },
+        {
+          "function": "004a2720",
+          "text": "/* WARNING: Removing unreachable block (ram,0x004a2793) */"
+        },
+        {
+          "function": "004a2720",
+          "text": "/* WARNING: Removing unreachable block (ram,0x004a283f) */"
+        },
+        {
+          "function": "004a2720",
+          "text": "/* WARNING: Removing unreachable block (ram,0x004a285d) */"
+        },
+        {
+          "function": "004a3f00",
+          "text": "/* WARNING: Removing unreachable block (ram,0x004a419f) */"
+        },
+        {
+          "function": "004a3f00",
+          "text": "/* WARNING: Removing unreachable block (ram,0x004a41a0) */"
+        },
+        {
+          "function": "004a4ba0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "004a8a60",
+          "text": "/* WARNING: Removing unreachable block (ram,0x004a8eaf) */"
+        },
+        {
+          "function": "004a93e0",
+          "text": "/* WARNING: Removing unreachable block (ram,0x004a95f7) */"
+        },
+        {
+          "function": "004a93e0",
+          "text": "/* WARNING: Removing unreachable block (ram,0x004a9629) */"
+        },
+        {
+          "function": "004a93e0",
+          "text": "/* WARNING: Removing unreachable block (ram,0x004a963c) */"
+        },
+        {
+          "function": "004a93e0",
+          "text": "/* WARNING: Removing unreachable block (ram,0x004a97d2) */"
+        },
+        {
+          "function": "004a93e0",
+          "text": "/* WARNING: Removing unreachable block (ram,0x004a9804) */"
+        },
+        {
+          "function": "004a93e0",
+          "text": "/* WARNING: Removing unreachable block (ram,0x004a981a) */"
+        },
+        {
+          "function": "004afe00",
+          "text": "/* WARNING: Type propagation algorithm not settling */"
+        },
+        {
+          "function": "004c2d60",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "004c5cd0",
+          "text": "/* WARNING: Could not recover jumptable at 0x004c5cd5. Too many branches */"
+        },
+        {
+          "function": "004c5cd0",
+          "text": "/* WARNING: Treating indirect jump as call */"
+        },
+        {
+          "function": "0055af60",
+          "text": "/* WARNING: Type propagation algorithm not settling */"
+        },
+        {
+          "function": "0055c660",
+          "text": "/* WARNING: Type propagation algorithm not settling */"
+        },
+        {
+          "function": "00583650",
+          "text": "/* WARNING: Type propagation algorithm not settling */"
+        },
+        {
+          "function": "005890b0",
+          "text": "/* WARNING: Type propagation algorithm not settling */"
+        },
+        {
+          "function": "007009c0",
+          "text": "/* WARNING: Type propagation algorithm not settling */"
+        },
+        {
+          "function": "0073a2a0",
+          "text": "/* WARNING: Type propagation algorithm not settling */"
+        },
+        {
+          "function": "0073b1a0",
+          "text": "/* WARNING: Type propagation algorithm not settling */"
+        },
+        {
+          "function": "0077e6b0",
+          "text": "/* WARNING: Type propagation algorithm not settling */"
+        },
+        {
+          "function": "007dd9f9",
+          "text": "/* WARNING: Could not recover jumptable at 0x007dda24. Too many branches */"
+        },
+        {
+          "function": "007dd9f9",
+          "text": "/* WARNING: Treating indirect jump as call */"
+        },
+        {
+          "function": "007dda2d",
+          "text": "/* WARNING: Could not recover jumptable at 0x007dda32. Too many branches */"
+        },
+        {
+          "function": "007dda2d",
+          "text": "/* WARNING: Treating indirect jump as call */"
+        },
+        {
+          "function": "007dda34",
+          "text": "/* WARNING: Could not recover jumptable at 0x007dda39. Too many branches */"
+        },
+        {
+          "function": "007dda34",
+          "text": "/* WARNING: Treating indirect jump as call */"
+        },
+        {
+          "function": "007ddbed",
+          "text": "/* WARNING: Could not recover jumptable at 0x007ddc57. Too many branches */"
+        },
+        {
+          "function": "007ddbed",
+          "text": "/* WARNING: Treating indirect jump as call */"
+        },
+        {
+          "function": "007de5eb",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007de6d6",
+          "text": "/* WARNING: Stack frame is not setup normally: Input value of stackpointer is not used */"
+        },
+        {
+          "function": "007de6d6",
+          "text": "/* WARNING: Subroutine does not return */"
+        },
+        {
+          "function": "007de706",
+          "text": "/* WARNING: Subroutine does not return */"
+        },
+        {
+          "function": "007de979",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007deb55",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007df506",
+          "text": "/* WARNING: Stack frame is not setup normally: Input value of stackpointer is not used */"
+        },
+        {
+          "function": "007df66a",
+          "text": "/* WARNING: Stack frame is not setup normally: Input value of stackpointer is not used */"
+        },
+        {
+          "function": "007df950",
+          "text": "/* WARNING: Restarted to delay deadcode elimination for space: stack */"
+        },
+        {
+          "function": "007df9dd",
+          "text": "/* WARNING: Stack frame is not setup normally: Input value of stackpointer is not used */"
+        },
+        {
+          "function": "007dfa33",
+          "text": "/* WARNING: Stack frame is not setup normally: Input value of stackpointer is not used */"
+        },
+        {
+          "function": "007dfa5a",
+          "text": "/* WARNING: Removing unreachable block (ram,0x007dfa8f) */"
+        },
+        {
+          "function": "007e00f3",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e00f3",
+          "text": "/* WARNING: Subroutine does not return */"
+        },
+        {
+          "function": "007e0aee",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e0b55",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e0d40",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e0e0a",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e0ff2",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e15ae",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e17a4",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e1ba9",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e23e0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e2436",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e2453",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e2458",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e246a",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e2484",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e2494",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e2499",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e249d",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e24ad",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e24e9",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e251f",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e2531",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e253e",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e2581",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e25f0",
+          "text": "/* WARNING: Could not recover jumptable at 0x007e2655. Too many branches */"
+        },
+        {
+          "function": "007e25f0",
+          "text": "/* WARNING: Treating indirect jump as call */"
+        },
+        {
+          "function": "007e2657",
+          "text": "/* WARNING: Could not recover jumptable at 0x007e26e1. Too many branches */"
+        },
+        {
+          "function": "007e2657",
+          "text": "/* WARNING: Treating indirect jump as call */"
+        },
+        {
+          "function": "007e2702",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e2796",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e29ac",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e2c25",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e2c25",
+          "text": "/* WARNING: Subroutine does not return */"
+        },
+        {
+          "function": "007e45ca",
+          "text": "/* WARNING: Subroutine does not return */"
+        },
+        {
+          "function": "007e4d67",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e4ef1",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e4f8b",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e4ff5",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e51da",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e5251",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e52cb",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e5308",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e5376",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e5644",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e5a4e",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e5c8b",
+          "text": "/* WARNING: Stack frame is not setup normally: Input value of stackpointer is not used */"
+        },
+        {
+          "function": "007e5c8b",
+          "text": "/* WARNING: Removing unreachable block (ram,0x007e5c9a) */"
+        },
+        {
+          "function": "007e5c8b",
+          "text": "/* WARNING: Removing unreachable block (ram,0x007e5cb3) */"
+        },
+        {
+          "function": "007e5eb2",
+          "text": "/* WARNING: Could not recover jumptable at 0x007e5ecc. Too many branches */"
+        },
+        {
+          "function": "007e5eb2",
+          "text": "/* WARNING: Treating indirect jump as call */"
+        },
+        {
+          "function": "007e5eb2",
+          "text": "/* WARNING: Could not recover jumptable at 0x007e5ee1. Too many branches */"
+        },
+        {
+          "function": "007e5eb2",
+          "text": "/* WARNING: Treating indirect jump as call */"
+        },
+        {
+          "function": "007e6190",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e6996",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e6b9c",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e6c4e",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e6e54",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e72a8",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e7349",
+          "text": "/* WARNING: Subroutine does not return */"
+        },
+        {
+          "function": "007e7673",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e7911",
+          "text": "/* WARNING: Stack frame is not setup normally: Input value of stackpointer is not used */"
+        },
+        {
+          "function": "007e79c5",
+          "text": "/* WARNING: Stack frame is not setup normally: Input value of stackpointer is not used */"
+        },
+        {
+          "function": "007e79c5",
+          "text": "/* WARNING: Removing unreachable block (ram,0x007e79d7) */"
+        },
+        {
+          "function": "007e79c5",
+          "text": "/* WARNING: Removing unreachable block (ram,0x007e79ef) */"
+        },
+        {
+          "function": "007e79c5",
+          "text": "/* WARNING: Removing unreachable block (ram,0x007e79fa) */"
+        },
+        {
+          "function": "007e79c5",
+          "text": "/* WARNING: Removing unreachable block (ram,0x007e79f6) */"
+        },
+        {
+          "function": "007e79c5",
+          "text": "/* WARNING: Removing unreachable block (ram,0x007e7a00) */"
+        },
+        {
+          "function": "007e79c5",
+          "text": "/* WARNING: Removing unreachable block (ram,0x007e7a1a) */"
+        },
+        {
+          "function": "007e8326",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e84f0",
+          "text": "/* WARNING: Unable to track spacebase fully for stack */"
+        },
+        {
+          "function": "007e87d2",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e89e9",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e8a52",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e8d44",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "007e9022",
+          "text": "/* WARNING: Stack frame is not setup normally: Input value of stackpointer is not used */"
+        },
+        {
+          "function": "007e9091",
+          "text": "/* WARNING: Stack frame is not setup normally: Input value of stackpointer is not used */"
+        },
+        {
+          "function": "007e9091",
+          "text": "/* WARNING: Removing unreachable block (ram,0x007e90a3) */"
+        },
+        {
+          "function": "007e9091",
+          "text": "/* WARNING: Removing unreachable block (ram,0x007e90ba) */"
+        },
+        {
+          "function": "007e94d0",
+          "text": "/* WARNING: Could not recover jumptable at 0x007e94d0. Too many branches */"
+        },
+        {
+          "function": "007e94d0",
+          "text": "/* WARNING: Treating indirect jump as call */"
+        },
+        {
+          "function": "007e94d6",
+          "text": "/* WARNING: Could not recover jumptable at 0x007e94d6. Too many branches */"
+        },
+        {
+          "function": "007e94d6",
+          "text": "/* WARNING: Treating indirect jump as call */"
+        },
+        {
+          "function": "007e94dc",
+          "text": "/* WARNING: Could not recover jumptable at 0x007e94dc. Too many branches */"
+        },
+        {
+          "function": "007e94dc",
+          "text": "/* WARNING: Treating indirect jump as call */"
+        },
+        {
+          "function": "007e94e2",
+          "text": "/* WARNING: Could not recover jumptable at 0x007e94e2. Too many branches */"
+        },
+        {
+          "function": "007e94e2",
+          "text": "/* WARNING: Treating indirect jump as call */"
+        },
+        {
+          "function": "007e94e8",
+          "text": "/* WARNING: Could not recover jumptable at 0x007e94e8. Too many branches */"
+        },
+        {
+          "function": "007e94e8",
+          "text": "/* WARNING: Treating indirect jump as call */"
+        },
+        {
+          "function": "007e94ee",
+          "text": "/* WARNING: Could not recover jumptable at 0x007e94ee. Too many branches */"
+        },
+        {
+          "function": "007e94ee",
+          "text": "/* WARNING: Treating indirect jump as call */"
+        },
+        {
+          "function": "007e94f4",
+          "text": "/* WARNING: Could not recover jumptable at 0x007e94f4. Too many branches */"
+        },
+        {
+          "function": "007e94f4",
+          "text": "/* WARNING: Treating indirect jump as call */"
+        }
+      ],
+      "metadata_code_pointer_count": 0,
+      "native_assigned_code_pointer_roots": 416,
+      "direct_absolute_executable_writes": [],
+      "relevant_imports": [
+        {
+          "library": "KERNEL32.DLL",
+          "name": "GlobalAlloc",
+          "external_address": "EXTERNAL:00000008",
+          "iat_references": "007f0108;0044ec07"
+        },
+        {
+          "library": "KERNEL32.DLL",
+          "name": "GetProcAddress",
+          "external_address": "EXTERNAL:00000026",
+          "iat_references": "007f0180;007e6123;007e6134;007e6141;007dfaad"
+        },
+        {
+          "library": "KERNEL32.DLL",
+          "name": "HeapCreate",
+          "external_address": "EXTERNAL:00000034",
+          "iat_references": "007f01b8;007e20e4"
+        },
+        {
+          "library": "KERNEL32.DLL",
+          "name": "VirtualAlloc",
+          "external_address": "EXTERNAL:00000037",
+          "iat_references": "007f01c4;007e414e;007e41da"
+        },
+        {
+          "library": "KERNEL32.DLL",
+          "name": "LoadLibraryA",
+          "external_address": "EXTERNAL:00000042",
+          "iat_references": "007f01f0;007e610b"
+        }
+      ],
+      "architectural_scan_limit": "Exact absolute stores and import metadata were inspected. Dynamic pointer writes were not exhaustively proved absent; this scan alone is not a blanket no-self-modification claim.",
+      "original_copies": [
+        {
+          "path": "original/disc/brc.exe",
+          "sha256": "8ee045a381892bb0d9777b55aacd5e5894ef8110fad609204d6450d70e604782"
+        },
+        {
+          "path": "original/installed/Program/Barbie Riding Club.exe",
+          "sha256": "8ee045a381892bb0d9777b55aacd5e5894ef8110fad609204d6450d70e604782"
+        }
+      ]
+    },
+    {
+      "module": "mss32_dll__accfc15fa592",
+      "input_sha256": "accfc15fa5924c5ddcc21025f35af908e4e7ed7576b664ab54d7137e45323e75",
+      "summary": {
+        "program": "Mss32.dll",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "20000000",
+        "ghidra_version": "12.1.4",
+        "functions": 1455,
+        "decompiled": 1455,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 1392,
+        "instructions": 57317,
+        "executable_bytes": 189440,
+        "executable_bytes_without_instructions": 8927,
+        "gap_padding_bytes": 1650,
+        "gap_defined_data_bytes": 4883,
+        "gap_ambiguous_bytes": 15,
+        "instruction_bytes_outside_functions": 10,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 27
+      },
+      "functions_with_C": 1455,
+      "flow_warning_sites": [
+        {
+          "site": "20017369",
+          "exports": [
+            "2001735d"
+          ],
+          "native": {
+            "bytes": "ff20",
+            "assembly": "JMP dword ptr [EAX]",
+            "owner": "2001735d"
+          },
+          "status": "resolved-boundary",
+          "kind": "Register-save inline continuation",
+          "evidence": "POP EAX obtains the return address; helper saves/restores general and segment registers, then JMP [EAX] uses the caller-provided inline pointer. No static original caller was discovered; no finite local dispatch table is assumed."
+        },
+        {
+          "site": "20017377",
+          "exports": [
+            "2001736b"
+          ],
+          "native": {
+            "bytes": "ff20",
+            "assembly": "JMP dword ptr [EAX]",
+            "owner": "2001736b"
+          },
+          "status": "resolved-boundary",
+          "kind": "Register-save inline continuation",
+          "evidence": "POP EAX obtains the return address; helper saves/restores general and segment registers, then JMP [EAX] uses the caller-provided inline pointer. No static original caller was discovered; no finite local dispatch table is assumed."
+        },
+        {
+          "site": "20025b95",
+          "exports": [
+            "20025b20"
+          ],
+          "native": {
+            "bytes": "ff6214",
+            "assembly": "JMP dword ptr [EDX + 0x14]",
+            "owner": "20025b20"
+          },
+          "status": "resolved-boundary",
+          "kind": "longjmp saved execution context",
+          "evidence": "Native longjmp restores saved EBP/EBX/EDI/ESI, loads ESP from buffer+0x10, adds four, then jumps through buffer+0x14. This is a runtime continuation; supplemental C and original instructions retain it."
+        },
+        {
+          "site": "2002922d",
+          "exports": [
+            "20029210"
+          ],
+          "native": {
+            "bytes": "ff2508030420",
+            "assembly": "JMP dword ptr [0x20040308]",
+            "owner": "20029210"
+          },
+          "status": "resolved-boundary",
+          "kind": "PE import tail transfer",
+          "import_slot": "20040308",
+          "import_symbol": {
+            "library": "KERNEL32.dll",
+            "name": "GetOEMCP"
+          },
+          "evidence": "Original import descriptor and FF25 instruction identify the destination; imported OS/API implementation is a native runtime boundary, not a local switch body."
+        },
+        {
+          "site": "20029242",
+          "exports": [
+            "20029210"
+          ],
+          "native": {
+            "bytes": "ff2504030420",
+            "assembly": "JMP dword ptr [0x20040304]",
+            "owner": "20029210"
+          },
+          "status": "resolved-boundary",
+          "kind": "PE import tail transfer",
+          "import_slot": "20040304",
+          "import_symbol": {
+            "library": "KERNEL32.dll",
+            "name": "GetACP"
+          },
+          "evidence": "Original import descriptor and FF25 instruction identify the destination; imported OS/API implementation is a native runtime boundary, not a local switch body."
+        },
+        {
+          "site": "2002b405",
+          "exports": [
+            "2002b3a0"
+          ],
+          "native": {
+            "bytes": "ff23",
+            "assembly": "JMP dword ptr [EBX]",
+            "owner": "2002b3a0"
+          },
+          "status": "resolved-boundary",
+          "kind": "Parameterized floating-point tail dispatcher",
+          "finite_descriptor_evidence": "inventory/game-runtime-flow/mss32_dll__accfc15fa592.floating-dispatch.json",
+          "evidence": "Native FXAM classification and bounded byte lookup select a callable handler from the descriptor argument. Every shipped descriptor cell points to an exported native instruction, including documented alternate entries; handlers remain separate functions."
+        },
+        {
+          "site": "2002b491",
+          "exports": [
+            "2002b407"
+          ],
+          "native": {
+            "bytes": "ff23",
+            "assembly": "JMP dword ptr [EBX]",
+            "owner": "2002b407"
+          },
+          "status": "resolved-boundary",
+          "kind": "Parameterized floating-point tail dispatcher",
+          "finite_descriptor_evidence": "inventory/game-runtime-flow/mss32_dll__accfc15fa592.floating-dispatch.json",
+          "evidence": "Native FXAM classification and bounded byte lookup select a callable handler from the descriptor argument. Every shipped descriptor cell points to an exported native instruction, including documented alternate entries; handlers remain separate functions."
+        },
+        {
+          "site": "2002f2a0",
+          "exports": [
+            "2002f2a0"
+          ],
+          "native": {
+            "bytes": "ff25dc020420",
+            "assembly": "JMP dword ptr [0x200402dc]",
+            "owner": "2002f2a0"
+          },
+          "status": "resolved-boundary",
+          "kind": "PE import tail transfer",
+          "import_slot": "200402dc",
+          "import_symbol": {
+            "library": "KERNEL32.dll",
+            "name": "RtlUnwind"
+          },
+          "evidence": "Original import descriptor and FF25 instruction identify the destination; imported OS/API implementation is a native runtime boundary, not a local switch body."
+        }
+      ],
+      "all_current_computed_jump_warnings_classified": true,
+      "noncosmetic_supplements": [
+        {
+          "function": "2001e370",
+          "file": "inventory/game-runtime-flow/mss32_dll__accfc15fa592/without-unreachable-elimination/2001e370.c",
+          "sha256": "aaab5a84a31d38c0de9059ba8155ed408203be3870f18ef67feea20234e1e5a0",
+          "bytes": 2706,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        },
+        {
+          "function": "20021e40",
+          "file": "inventory/game-runtime-flow/mss32_dll__accfc15fa592/without-unreachable-elimination/20021e40.c",
+          "sha256": "f19a645e33ea509fed6ea15bcc61f45171683c60de2f22a4966d014cf7f1fefc",
+          "bytes": 1624,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        },
+        {
+          "function": "20025a79",
+          "file": "inventory/game-runtime-flow/mss32_dll__accfc15fa592/without-unreachable-elimination/20025a79.c",
+          "sha256": "bb7cc6c66129e29afe139409407b7967ff512f8eaaaec029eef7361bd2fca91b",
+          "bytes": 2448,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        },
+        {
+          "function": "20025ae6",
+          "file": "inventory/game-runtime-flow/mss32_dll__accfc15fa592/without-unreachable-elimination/20025ae6.c",
+          "sha256": "593f51071cb6aa561dd8782ea80168213597f2568702da16505895350c17c7a8",
+          "bytes": 1777,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        },
+        {
+          "function": "20025b20",
+          "file": "inventory/game-runtime-flow/mss32_dll__accfc15fa592/without-unreachable-elimination/20025b20.c",
+          "sha256": "7fba708d0f695d6f1ab06faacf7aad2767b4e7211bdb12ff2af274bf7eaa736f",
+          "bytes": 1032,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        },
+        {
+          "function": "2002ebd0",
+          "file": "inventory/game-runtime-flow/mss32_dll__accfc15fa592/without-unreachable-elimination/2002ebd0.c",
+          "sha256": "fc4a629855aad2d3e2b183cc1143ef72c54af907316862cc0a8706af2837651e",
+          "bytes": 548,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        }
+      ],
+      "warnings": [
+        {
+          "function": "2000102e",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20001030",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20001035",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20001040",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20001cde",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20001ce0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "2000b9e8",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "2000b9f0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "2000bb00",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "2000d530",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "200109a0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20014dca",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20014df2",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20014e7c",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20014eaa",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20014f14",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20014faf",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20014fea",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "2001507a",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "200150a7",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20015140",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20015173",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "200151ed",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "200152a9",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "200152ef",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20015382",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "200153aa",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "2001540a",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20015492",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "200154bf",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20015541",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "2001556a",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "200155db",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20015682",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "200156bc",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20015724",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "200157bf",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "200157fa",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20015871",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "2001592d",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20015973",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "200159f0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20015a63",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20015b0a",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20015b44",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20015dab",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20015ec8",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20016227",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "2001634a",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "200165f6",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20016a8c",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20016c1e",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20017168",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20017168",
+          "text": "/* WARNING: Restarted to delay deadcode elimination for space: stack */"
+        },
+        {
+          "function": "2001735d",
+          "text": "/* WARNING: Could not recover jumptable at 0x20017369. Too many branches */"
+        },
+        {
+          "function": "2001735d",
+          "text": "/* WARNING: Treating indirect jump as call */"
+        },
+        {
+          "function": "2001736b",
+          "text": "/* WARNING: Could not recover jumptable at 0x20017377. Too many branches */"
+        },
+        {
+          "function": "2001736b",
+          "text": "/* WARNING: Treating indirect jump as call */"
+        },
+        {
+          "function": "20017410",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20017c80",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "2001e370",
+          "text": "/* WARNING: Removing unreachable block (ram,0x2001e38d) */"
+        },
+        {
+          "function": "2001e3fd",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20020950",
+          "text": "/* WARNING: Subroutine does not return */"
+        },
+        {
+          "function": "20020ab8",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20020ac0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20021ab0",
+          "text": "/* WARNING: Subroutine does not return */"
+        },
+        {
+          "function": "20021e40",
+          "text": "/* WARNING: Removing unreachable block (ram,0x20021e68) */"
+        },
+        {
+          "function": "20021e40",
+          "text": "/* WARNING: Removing unreachable block (ram,0x20021e7a) */"
+        },
+        {
+          "function": "20021f90",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "200223b0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20025b20",
+          "text": "/* WARNING: Unable to track spacebase fully for stack */"
+        },
+        {
+          "function": "20025b20",
+          "text": "/* WARNING: Could not recover jumptable at 0x20025b95. Too many branches */"
+        },
+        {
+          "function": "20025b20",
+          "text": "/* WARNING: Treating indirect jump as call */"
+        },
+        {
+          "function": "20025c20",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20025e50",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "200270f0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20027330",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "200275e0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20028408",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20028434",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20028444",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "2002845d",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20028499",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "200284cf",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "200284e1",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "200284ee",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20028531",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "2002864e",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20028655",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "200289c0",
+          "text": "/* WARNING: Subroutine does not return */"
+        },
+        {
+          "function": "20028db0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20029210",
+          "text": "/* WARNING: Could not recover jumptable at 0x2002922d. Too many branches */"
+        },
+        {
+          "function": "20029210",
+          "text": "/* WARNING: Treating indirect jump as call */"
+        },
+        {
+          "function": "20029210",
+          "text": "/* WARNING: Could not recover jumptable at 0x20029242. Too many branches */"
+        },
+        {
+          "function": "20029210",
+          "text": "/* WARNING: Treating indirect jump as call */"
+        },
+        {
+          "function": "20029880",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20029b10",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "20029e60",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "2002a280",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "2002a3b0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "2002a460",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "2002a4f0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "2002a540",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "2002a5b0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "2002a910",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "2002a9d0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "2002b270",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "2002b3a0",
+          "text": "/* WARNING: Could not recover jumptable at 0x2002b405. Too many branches */"
+        },
+        {
+          "function": "2002b3a0",
+          "text": "/* WARNING: Treating indirect jump as call */"
+        },
+        {
+          "function": "2002b407",
+          "text": "/* WARNING: Could not recover jumptable at 0x2002b491. Too many branches */"
+        },
+        {
+          "function": "2002b407",
+          "text": "/* WARNING: Treating indirect jump as call */"
+        },
+        {
+          "function": "2002b4b2",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "2002b546",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "2002b840",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "2002c046",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "2002c24c",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "2002c2fe",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "2002c504",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "2002ca60",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "2002cbd0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "2002e3e0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "2002e4a0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "2002eb50",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "2002ebd0",
+          "text": "/* WARNING: Unable to track spacebase fully for stack */"
+        },
+        {
+          "function": "2002f2a0",
+          "text": "/* WARNING: Could not recover jumptable at 0x2002f2a0. Too many branches */"
+        },
+        {
+          "function": "2002f2a0",
+          "text": "/* WARNING: Treating indirect jump as call */"
+        }
+      ],
+      "metadata_code_pointer_count": 135,
+      "native_assigned_code_pointer_roots": 0,
+      "direct_absolute_executable_writes": [],
+      "relevant_imports": [
+        {
+          "library": "KERNEL32.DLL",
+          "name": "GetProcAddress",
+          "external_address": "EXTERNAL:0000000d",
+          "iat_references": "20040248;20001a78;20001a8c;2000e2d8;2000e2ea;20025c6b;20019e23;20019e2e;20019e39;20019e44;20019e4f;20019e5a;20019e65;20019e70;20019e7b;20019e86;2002c81a;2002c82b;2002c838;20027d5c;20027d76;20027dbe;20027dd6"
+        },
+        {
+          "library": "KERNEL32.DLL",
+          "name": "GlobalAlloc",
+          "external_address": "EXTERNAL:00000017",
+          "iat_references": "20040270;2000b465"
+        },
+        {
+          "library": "KERNEL32.DLL",
+          "name": "LoadLibraryA",
+          "external_address": "EXTERNAL:00000022",
+          "iat_references": "2004029c;2000e29c;20019d8c;2002c802"
+        },
+        {
+          "library": "KERNEL32.DLL",
+          "name": "HeapCreate",
+          "external_address": "EXTERNAL:00000035",
+          "iat_references": "200402e8;20028a99"
+        }
+      ],
+      "architectural_scan_limit": "Exact absolute stores and import metadata were inspected. Dynamic pointer writes were not exhaustively proved absent; this scan alone is not a blanket no-self-modification claim.",
+      "original_copies": [
+        {
+          "path": "original/disc/Mss32.dll",
+          "sha256": "accfc15fa5924c5ddcc21025f35af908e4e7ed7576b664ab54d7137e45323e75"
+        },
+        {
+          "path": "original/installed/Program/Mss32.dll",
+          "sha256": "accfc15fa5924c5ddcc21025f35af908e4e7ed7576b664ab54d7137e45323e75"
+        }
+      ]
+    },
+    {
+      "module": "smackw32_dll__f9b2fdb5ebc8",
+      "input_sha256": "f9b2fdb5ebc8e659c7ac132c213fcfd2eb059a1195a129121bb68ca21699e5e1",
+      "summary": {
+        "program": "Smackw32.dll",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "10000000",
+        "ghidra_version": "12.1.4",
+        "functions": 502,
+        "decompiled": 502,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 341,
+        "instructions": 21253,
+        "executable_bytes": 70656,
+        "executable_bytes_without_instructions": 3116,
+        "gap_padding_bytes": 1673,
+        "gap_defined_data_bytes": 1181,
+        "gap_ambiguous_bytes": 67,
+        "instruction_bytes_outside_functions": 4,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 1
+      },
+      "functions_with_C": 502,
+      "flow_warning_sites": [
+        {
+          "site": "10007849",
+          "exports": [
+            "10007840"
+          ],
+          "native": {
+            "bytes": "ff25885f0110",
+            "assembly": "JMP dword ptr [0x10015f88]",
+            "owner": "10007840"
+          },
+          "status": "resolved-boundary",
+          "kind": "Selected sound-backend tail callback",
+          "targets": [
+            "10007d60",
+            "100085d0",
+            "10008bc0",
+            "10008f60"
+          ],
+          "writes": [
+            {
+              "site": "10007cdb",
+              "assembly": "MOV dword ptr [0x10015f88],0x10007d60"
+            },
+            {
+              "site": "10008376",
+              "assembly": "MOV dword ptr [0x10015f88],0x100085d0"
+            },
+            {
+              "site": "10008859",
+              "assembly": "MOV dword ptr [0x10015f88],0x10008bc0"
+            },
+            {
+              "site": "1000962a",
+              "assembly": "MOV dword ptr [0x10015f88],0x10008f60"
+            }
+          ],
+          "evidence": "Four original backend initialization stores assign this callback slot. All four native targets have C; SmackSoundCheck tests backend-active global before the tail transfer. This is an interprocedural callback, not a local case body."
+        },
+        {
+          "site": "1000cb3d",
+          "exports": [
+            "1000cb20"
+          ],
+          "native": {
+            "bytes": "ff259c720110",
+            "assembly": "JMP dword ptr [0x1001729c]",
+            "owner": "1000cb20"
+          },
+          "status": "resolved-boundary",
+          "kind": "PE import tail transfer",
+          "import_slot": "1001729c",
+          "import_symbol": {
+            "library": "KERNEL32.dll",
+            "name": "GetOEMCP"
+          },
+          "evidence": "Original import descriptor and FF25 instruction identify the destination; imported OS/API implementation is a native runtime boundary, not a local switch body."
+        },
+        {
+          "site": "1000cb52",
+          "exports": [
+            "1000cb20"
+          ],
+          "native": {
+            "bytes": "ff25ac720110",
+            "assembly": "JMP dword ptr [0x100172ac]",
+            "owner": "1000cb20"
+          },
+          "status": "resolved-boundary",
+          "kind": "PE import tail transfer",
+          "import_slot": "100172ac",
+          "import_symbol": {
+            "library": "KERNEL32.dll",
+            "name": "GetACP"
+          },
+          "evidence": "Original import descriptor and FF25 instruction identify the destination; imported OS/API implementation is a native runtime boundary, not a local switch body."
+        }
+      ],
+      "all_current_computed_jump_warnings_classified": true,
+      "noncosmetic_supplements": [
+        {
+          "function": "100012f0",
+          "file": "inventory/game-runtime-flow/smackw32_dll__f9b2fdb5ebc8/without-unreachable-elimination/100012f0.c",
+          "sha256": "72d86aead0ae5675f8c2034226def19f658c919c2bbcd9f6e8ba4b8f0f77bcee",
+          "bytes": 13640,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        },
+        {
+          "function": "1000bc99",
+          "file": "inventory/game-runtime-flow/smackw32_dll__f9b2fdb5ebc8/without-unreachable-elimination/1000bc99.c",
+          "sha256": "07cad835a38a402ef47493420fdbc40bc88db6d6223913787aa41e98b6329928",
+          "bytes": 2448,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        },
+        {
+          "function": "1000bd06",
+          "file": "inventory/game-runtime-flow/smackw32_dll__f9b2fdb5ebc8/without-unreachable-elimination/1000bd06.c",
+          "sha256": "e66f76cba30fbae853343aeac3e3da84f71f169075714de2e6cc231c6865f943",
+          "bytes": 1777,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        },
+        {
+          "function": "10011f30",
+          "file": "inventory/game-runtime-flow/smackw32_dll__f9b2fdb5ebc8/without-unreachable-elimination/10011f30.c",
+          "sha256": "427247b788f96402c69d9097aa76547560ee95ee799d3b5b464f1bef716b2076",
+          "bytes": 16270,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        },
+        {
+          "function": "10012aae",
+          "file": "inventory/game-runtime-flow/smackw32_dll__f9b2fdb5ebc8/without-unreachable-elimination/10012aae.c",
+          "sha256": "73848a60056ad605236140b80c71875dcc092fbad796306eb94b33fd368158ce",
+          "bytes": 2088,
+          "coverage": "Supplemental C retains branches normally removed by the unreachable-code pass; original disassembly remains authoritative for register and stack idioms."
+        }
+      ],
+      "warnings": [
+        {
+          "function": "100012f0",
+          "text": "/* WARNING: Type propagation algorithm not settling */"
+        },
+        {
+          "function": "100012f0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "10001f20",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "100043b0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "10007840",
+          "text": "/* WARNING: Could not recover jumptable at 0x10007849. Too many branches */"
+        },
+        {
+          "function": "10007840",
+          "text": "/* WARNING: Treating indirect jump as call */"
+        },
+        {
+          "function": "10007a00",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "100081c0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "1000bf30",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "1000c300",
+          "text": "/* WARNING: Subroutine does not return */"
+        },
+        {
+          "function": "1000c5e0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "1000c6c0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "1000c940",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "1000cb20",
+          "text": "/* WARNING: Could not recover jumptable at 0x1000cb3d. Too many branches */"
+        },
+        {
+          "function": "1000cb20",
+          "text": "/* WARNING: Treating indirect jump as call */"
+        },
+        {
+          "function": "1000cb20",
+          "text": "/* WARNING: Could not recover jumptable at 0x1000cb52. Too many branches */"
+        },
+        {
+          "function": "1000cb20",
+          "text": "/* WARNING: Treating indirect jump as call */"
+        },
+        {
+          "function": "1000cbd0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "1000e41e",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "1000e420",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "1000e528",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "1000e530",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "1000e7b0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "1000e9e0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "1000ea30",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "1000eb00",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "1000eb90",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "1000ebe0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "1000ecb0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "1000ee40",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "1000eea0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "1000ef80",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "1000f010",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "1000f070",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "1000f150",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "10011ab0",
+          "text": "/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */"
+        },
+        {
+          "function": "10011ab0",
+          "text": "/* WARNING: Switch is manually overridden */"
+        },
+        {
+          "function": "10011ab0",
+          "text": "/* WARNING: Switch is manually overridden */"
+        },
+        {
+          "function": "10011ab0",
+          "text": "/* WARNING: Switch is manually overridden */"
+        },
+        {
+          "function": "10011ab0",
+          "text": "/* WARNING: Switch is manually overridden */"
+        },
+        {
+          "function": "10011ab0",
+          "text": "/* WARNING: Switch is manually overridden */"
+        },
+        {
+          "function": "10011ab0",
+          "text": "/* WARNING: Switch is manually overridden */"
+        },
+        {
+          "function": "10011ab0",
+          "text": "/* WARNING: Switch is manually overridden */"
+        },
+        {
+          "function": "10011ab0",
+          "text": "/* WARNING: Switch is manually overridden */"
+        },
+        {
+          "function": "10011ab0",
+          "text": "/* WARNING: Switch is manually overridden */"
+        },
+        {
+          "function": "10011ab0",
+          "text": "/* WARNING: Switch is manually overridden */"
+        },
+        {
+          "function": "10011ab0",
+          "text": "/* WARNING: Switch is manually overridden */"
+        },
+        {
+          "function": "10011ab0",
+          "text": "/* WARNING: Switch is manually overridden */"
+        },
+        {
+          "function": "10011ab0",
+          "text": "/* WARNING: Switch is manually overridden */"
+        },
+        {
+          "function": "10011ab0",
+          "text": "/* WARNING: Switch is manually overridden */"
+        },
+        {
+          "function": "10011ab0",
+          "text": "/* WARNING: Switch is manually overridden */"
+        },
+        {
+          "function": "10011ab0",
+          "text": "/* WARNING: Switch is manually overridden */"
+        },
+        {
+          "function": "10011ab0",
+          "text": "/* WARNING: Switch is manually overridden */"
+        },
+        {
+          "function": "10011ab0",
+          "text": "/* WARNING: Switch is manually overridden */"
+        },
+        {
+          "function": "10011ab0",
+          "text": "/* WARNING: Switch is manually overridden */"
+        },
+        {
+          "function": "10011ab0",
+          "text": "/* WARNING: Switch is manually overridden */"
+        },
+        {
+          "function": "10011ab0",
+          "text": "/* WARNING: Switch is manually overridden */"
+        },
+        {
+          "function": "10011ab0",
+          "text": "/* WARNING: Switch is manually overridden */"
+        },
+        {
+          "function": "10011ab0",
+          "text": "/* WARNING: Switch is manually overridden */"
+        },
+        {
+          "function": "10011ab0",
+          "text": "/* WARNING: Switch is manually overridden */"
+        },
+        {
+          "function": "10011ab0",
+          "text": "/* WARNING: Switch is manually overridden */"
+        },
+        {
+          "function": "10011ab0",
+          "text": "/* WARNING: Switch is manually overridden */"
+        },
+        {
+          "function": "10011ab0",
+          "text": "/* WARNING: Switch is manually overridden */"
+        },
+        {
+          "function": "10011ab0",
+          "text": "/* WARNING: Switch is manually overridden */"
+        },
+        {
+          "function": "10011ab0",
+          "text": "/* WARNING: Switch is manually overridden */"
+        },
+        {
+          "function": "10011ab0",
+          "text": "/* WARNING: Switch is manually overridden */"
+        },
+        {
+          "function": "10011ab0",
+          "text": "/* WARNING: Switch is manually overridden */"
+        },
+        {
+          "function": "10011ab0",
+          "text": "/* WARNING: Switch is manually overridden */"
+        },
+        {
+          "function": "10011f30",
+          "text": "/* WARNING: Removing unreachable block (ram,0x10011f94) */"
+        },
+        {
+          "function": "10011f30",
+          "text": "/* WARNING: Removing unreachable block (ram,0x10011fb1) */"
+        },
+        {
+          "function": "10011f30",
+          "text": "/* WARNING: Removing unreachable block (ram,0x1001226f) */"
+        },
+        {
+          "function": "10011f30",
+          "text": "/* WARNING: Removing unreachable block (ram,0x100120c3) */"
+        },
+        {
+          "function": "10011f30",
+          "text": "/* WARNING: Removing unreachable block (ram,0x1001228c) */"
+        },
+        {
+          "function": "10011f30",
+          "text": "/* WARNING: Removing unreachable block (ram,0x10011fce) */"
+        },
+        {
+          "function": "10011f30",
+          "text": "/* WARNING: Removing unreachable block (ram,0x10012435) */"
+        },
+        {
+          "function": "10012aae",
+          "text": "/* WARNING: Removing unreachable block (ram,0x10012afd) */"
+        }
+      ],
+      "metadata_code_pointer_count": 257,
+      "native_assigned_code_pointer_roots": 0,
+      "direct_absolute_executable_writes": [],
+      "relevant_imports": [
+        {
+          "library": "KERNEL32.DLL",
+          "name": "HeapCreate",
+          "external_address": "EXTERNAL:00000044",
+          "iat_references": "100172c8;1000c189"
+        },
+        {
+          "library": "KERNEL32.DLL",
+          "name": "GetProcAddress",
+          "external_address": "EXTERNAL:00000047",
+          "iat_references": "100172d4;10007b18;10007b2b;10007b3d;10007b4f;10007b61;10007b73;10007b85;10007b97;10007ba9;10007bbb;10007bcd;10007bdf;10007bf1;10007c03;10007c15;10007c27;10007c39;10007c4b;10007c5d;10007c6f;10007c81;10007c93;10007ca5;10007cb7;1000bf7b;1000d34a;1000d35b;1000d368;10001d90;10001d9d;10001ea4;10003da9;10001df8;10001e0a;10001e1c;10001e2e;10001e40;10001e52;10009624;10008217;10008229;1000823b;1000824d;1000825f;10008271;10008283;10008295;100082a7;100082b9;100082cb"
+        },
+        {
+          "library": "KERNEL32.DLL",
+          "name": "LoadLibraryA",
+          "external_address": "EXTERNAL:00000058",
+          "iat_references": "10017318;10007a95;1000d332;10001e86;10001dd4;10009606;100081eb"
+        }
+      ],
+      "architectural_scan_limit": "Exact absolute stores and import metadata were inspected. Dynamic pointer writes were not exhaustively proved absent; this scan alone is not a blanket no-self-modification claim.",
+      "original_copies": [
+        {
+          "path": "original/disc/Smackw32.dll",
+          "sha256": "f9b2fdb5ebc8e659c7ac132c213fcfd2eb059a1195a129121bb68ca21699e5e1"
+        },
+        {
+          "path": "original/installed/Program/Smackw32.dll",
+          "sha256": "f9b2fdb5ebc8e659c7ac132c213fcfd2eb059a1195a129121bb68ca21699e5e1"
+        }
+      ]
+    }
+  ]
+}

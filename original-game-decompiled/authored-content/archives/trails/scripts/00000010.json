@@ -1,0 +1,181 @@
+{
+  "version": 5,
+  "code_start": 8,
+  "symbol_table_offset": 62,
+  "symbols": [
+    {
+      "index": 1,
+      "type": 1,
+      "name": "m6 rabbit",
+      "offset": 66
+    },
+    {
+      "index": 0,
+      "type": 1,
+      "name": "newrabit",
+      "offset": 87
+    }
+  ],
+  "parsed_bytes": 107,
+  "trailing_bytes": 105,
+  "trailing_hex": "0080bf0100000080bf0100000000000100000000003e00010000000000030000000100000000002b00040002000200b6000800010000000000030006000100000000002b000200b600090001000000803f030007000100000000002b00020072010900040004000100",
+  "status": "all-opcode-boundaries-and-native-handlers-recovered; see native handlers for exact behavior",
+  "member": {
+    "type": "SCR ",
+    "id": 16,
+    "directory_type_order": 7,
+    "directory_member_order": 16,
+    "directory_entry_offset": 26733448,
+    "offset": 88805,
+    "size": 212,
+    "sha256": "f4228454cd5c2db1c041b268906326b2a8136a6b3d6cf616a426c47bd4af5f28",
+    "name": "m6_rabbit",
+    "extracted_path": "original-game-decompiled/authored-content/archives/trails/members/SCR_00000010.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+    "archive_sha256": "6d6e226c4dfc4587f51ac497cc2114d9e91e4d8b43a16676319b84bc563e7ea1"
+  },
+  "instructions": [
+    {
+      "offset": 8,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": 0.0,
+      "raw_hex": "010000000000"
+    },
+    {
+      "offset": 14,
+      "opcode": 3,
+      "label": "PUSH_SYMBOL_INDEX",
+      "handler_address": "0x459e1e",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 0,
+      "symbol": {
+        "index": 0,
+        "type": 1,
+        "name": "newrabit",
+        "offset": 87
+      },
+      "raw_hex": "03000000"
+    },
+    {
+      "offset": 18,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": -1.0,
+      "raw_hex": "0100000080bf"
+    },
+    {
+      "offset": 24,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": 112.0,
+      "raw_hex": "01000000e042"
+    },
+    {
+      "offset": 30,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": 0.0,
+      "raw_hex": "010000000000"
+    },
+    {
+      "offset": 36,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": 0.0,
+      "raw_hex": "010000000000"
+    },
+    {
+      "offset": 42,
+      "opcode": 62,
+      "label": "PLAY_SOUND",
+      "handler_address": "0x45b2fd",
+      "dispatch_function": "0x45b200",
+      "table_address": "0x45b534",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "3e00"
+    },
+    {
+      "offset": 44,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": 0.0,
+      "raw_hex": "010000000000"
+    },
+    {
+      "offset": 50,
+      "opcode": 3,
+      "label": "PUSH_SYMBOL_INDEX",
+      "handler_address": "0x459e1e",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 1,
+      "symbol": {
+        "index": 1,
+        "type": 1,
+        "name": "m6 rabbit",
+        "offset": 66
+      },
+      "raw_hex": "03000100"
+    },
+    {
+      "offset": 54,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": 1.0,
+      "raw_hex": "01000000803f"
+    },
+    {
+      "offset": 60,
+      "opcode": 43,
+      "label": "START_ANIMATION_SEQUENCE",
+      "handler_address": "0x45a88f",
+      "dispatch_function": "0x45a870",
+      "table_address": "0x45aef4",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "2b00"
+    }
+  ]
+}

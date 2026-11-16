@@ -1,0 +1,71 @@
+HC script v5: 'RunRight'
+Source: original-game-decompiled/original/disc/Resources/trails.omt SCR / 4, offset 0x10ccaa
+SHA-256: 004f7aaa284ce714c7caf7df6714340a2177f4ecd527c5b85ac663cddc76e4d3
+Reconstructed bytecode disassembly. Native opcode names are analyst labels.
+
+0008: PUSH_SYMBOL_INDEX 1 ('', type 1) ; handler 0x459e1e in 0x459cf0
+000c: PUSH_SYMBOL_INDEX 0 ('hTurnRight', type 2) ; handler 0x459e1e in 0x459cf0
+0010: ASSIGN_STRING ; handler 0x45a591 in 0x45a570
+0012: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0014: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+001a: PUSH_SYMBOL_INDEX 2 ('fancy', type 0) ; handler 0x459e1e in 0x459cf0
+001e: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+0020: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0022: PUSH_SYMBOL_INDEX 3 ('initHTurnRight', type 1) ; handler 0x459e1e in 0x459cf0
+0026: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+0028: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+002e: PUSH_SYMBOL_INDEX 4 ('bTurnRight', type 1) ; handler 0x459e1e in 0x459cf0
+0032: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0038: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+003a: LOAD_SYMBOL_FLOAT 2 ('fancy', type 0) ; handler 0x459df4 in 0x459cf0
+003e: PUSH_INT16 92 ; handler 0x459dda in 0x459cf0
+0042: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+0044: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+004a: PUSH_SYMBOL_INDEX 5 ('fTurnRight', type 1) ; handler 0x459e1e in 0x459cf0
+004e: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0054: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+0056: PUSH_INT16 92 ; handler 0x459dda in 0x459cf0
+005a: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+005c: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0062: PUSH_SYMBOL_INDEX 0 ('hTurnRight', type 2) ; handler 0x459e1e in 0x459cf0
+0066: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+006c: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+006e: PUSH_FLOAT32 2 ; handler 0x459db5 in 0x459cf0
+0074: RANDOM_INTEGER_1_TO_N ; handler 0x45a12b in 0x459f40
+0076: PUSH_SYMBOL_INDEX 6 ('r', type 0) ; handler 0x459e1e in 0x459cf0
+007a: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+007c: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+007e: LOAD_SYMBOL_FLOAT 6 ('r', type 0) ; handler 0x459df4 in 0x459cf0
+0082: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0088: EQUAL ; handler 0x45a1ea in 0x459f40
+008a: PUSH_INT16 156 ; handler 0x459dda in 0x459cf0
+008e: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+0090: PUSH_SYMBOL_INDEX 7 ('voice dbe3033a', type 1) ; handler 0x459e1e in 0x459cf0
+0094: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+0096: PUSH_INT16 162 ; handler 0x459dda in 0x459cf0
+009a: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+009c: PUSH_SYMBOL_INDEX 8 ('voice dbe3033b', type 1) ; handler 0x459e1e in 0x459cf0
+00a0: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+00a2: PUSH_FLOAT32 1000 ; handler 0x459db5 in 0x459cf0
+00a8: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+00aa: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+00b0: PUSH_SYMBOL_INDEX 9 ('road2', type 1) ; handler 0x459e1e in 0x459cf0
+00b4: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+00ba: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+00c0: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00c6: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00cc: PLAY_SOUND ; handler 0x45b2fd in 0x45b200
+
+SYMBOL TABLE
+  0: type=2 name='hTurnRight'
+  1: type=1 name=''
+  2: type=0 name='fancy'
+  3: type=1 name='initHTurnRight'
+  4: type=1 name='bTurnRight'
+  5: type=1 name='fTurnRight'
+  6: type=0 name='r'
+  7: type=1 name='voice dbe3033a'
+  8: type=1 name='voice dbe3033b'
+  9: type=1 name='road2'
+
+Bytes after parsed symbol table: 0; preserved in JSON/raw member, not executed as part of declared bytecode.

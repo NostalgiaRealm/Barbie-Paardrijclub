@@ -1,0 +1,106 @@
+[
+  {
+    "module": "setup-engine-packed_exe__044c41ce4e03",
+    "kind": "analysis-error-bookmark",
+    "address": "0048eb95",
+    "status": "resolved",
+    "evidence": "decompiled/setup-engine-packed_exe__044c41ce4e03/upx-state-boundary.json",
+    "explanation": "Obsolete attempt to decode compressed bytes, or future restored entry in packed-address state; exact compressed-range data definition and unpacked-peer export supersede it."
+  },
+  {
+    "module": "setup-engine-packed_exe__044c41ce4e03",
+    "kind": "analysis-error-bookmark",
+    "address": "0048fc31",
+    "status": "resolved",
+    "evidence": "decompiled/setup-engine-packed_exe__044c41ce4e03/upx-state-boundary.json",
+    "explanation": "Obsolete attempt to decode compressed bytes, or future restored entry in packed-address state; exact compressed-range data definition and unpacked-peer export supersede it."
+  },
+  {
+    "module": "setup-engine-packed_exe__044c41ce4e03",
+    "kind": "analysis-error-bookmark",
+    "address": "0049c8ab",
+    "status": "resolved",
+    "evidence": "decompiled/setup-engine-packed_exe__044c41ce4e03/upx-state-boundary.json",
+    "explanation": "Obsolete attempt to decode compressed bytes, or future restored entry in packed-address state; exact compressed-range data definition and unpacked-peer export supersede it."
+  },
+  {
+    "module": "setup-engine-packed_exe__044c41ce4e03",
+    "kind": "analysis-error-bookmark",
+    "address": "0049d97c",
+    "status": "resolved",
+    "evidence": "decompiled/setup-engine-packed_exe__044c41ce4e03/upx-state-boundary.json",
+    "explanation": "Obsolete attempt to decode compressed bytes, or future restored entry in packed-address state; exact compressed-range data definition and unpacked-peer export supersede it."
+  },
+  {
+    "module": "setup-engine-packed_exe__044c41ce4e03",
+    "kind": "analysis-error-bookmark",
+    "address": "00479e34",
+    "status": "resolved",
+    "evidence": "decompiled/setup-engine-packed_exe__044c41ce4e03/upx-state-boundary.json",
+    "explanation": "Obsolete attempt to decode compressed bytes, or future restored entry in packed-address state; exact compressed-range data definition and unpacked-peer export supersede it."
+  },
+  {
+    "module": "setup-engine-packed_exe__044c41ce4e03",
+    "kind": "analysis-error-bookmark",
+    "address": "00479f13",
+    "status": "resolved",
+    "evidence": "decompiled/setup-engine-packed_exe__044c41ce4e03/upx-state-boundary.json",
+    "explanation": "Obsolete attempt to decode compressed bytes, or future restored entry in packed-address state; exact compressed-range data definition and unpacked-peer export supersede it."
+  },
+  {
+    "module": "setup-engine-packed_exe__044c41ce4e03",
+    "kind": "pseudocode-halt",
+    "address": "004a0390",
+    "status": "resolved",
+    "evidence": "decompiled/setup-engine-packed_exe__044c41ce4e03/upx-state-boundary.json",
+    "explanation": "The packed-file analysis contains compressed bytes at the future entry address. Original stub decompresses and filters the bytes before its final JMP. The one halt_baddata in generated C is this runtime-restored-code boundary, not an unexported native stub instruction. Decoder/filter checksums and restored executable section byte identity are verified independently. Both original states remain separately indexed."
+  },
+  {
+    "module": "setup_exe__08611a98e200",
+    "kind": "analysis-error-bookmark",
+    "address": "00419def",
+    "status": "resolved",
+    "evidence": "decompiled/setup_exe__08611a98e200/upx-state-boundary.json",
+    "explanation": "Bookmark is at the exact original final JMP instruction; its restored target lies in the uninitialized unpack workspace in this packed-file state. Independently verified peer export supplies restored target code."
+  },
+  {
+    "module": "setup_exe__08611a98e200",
+    "kind": "pseudocode-halt",
+    "address": "00419ca0",
+    "status": "resolved",
+    "evidence": "decompiled/setup_exe__08611a98e200/upx-state-boundary.json",
+    "explanation": "The packed-file analysis contains compressed bytes at the future entry address. Original stub decompresses and filters the bytes before its final JMP. The one halt_baddata in generated C is this runtime-restored-code boundary, not an unexported native stub instruction. Decoder/filter checksums and restored executable section byte identity are verified independently. Both original states remain separately indexed."
+  },
+  {
+    "module": "unins000_exe__2d1bd6f59111",
+    "kind": "analysis-error-bookmark",
+    "address": "004190ef",
+    "status": "resolved",
+    "evidence": "decompiled/unins000_exe__2d1bd6f59111/upx-state-boundary.json",
+    "explanation": "Bookmark is at the exact original final JMP instruction; its restored target lies in the uninitialized unpack workspace in this packed-file state. Independently verified peer export supplies restored target code."
+  },
+  {
+    "module": "unins000_exe__2d1bd6f59111",
+    "kind": "pseudocode-halt",
+    "address": "00418fa0",
+    "status": "resolved",
+    "evidence": "decompiled/unins000_exe__2d1bd6f59111/upx-state-boundary.json",
+    "explanation": "The packed-file analysis contains compressed bytes at the future entry address. Original stub decompresses and filters the bytes before its final JMP. The one halt_baddata in generated C is this runtime-restored-code boundary, not an unexported native stub instruction. Decoder/filter checksums and restored executable section byte identity are verified independently. Both original states remain separately indexed."
+  },
+  {
+    "module": "uninstaller-template-packed_exe__c87759b9242e",
+    "kind": "analysis-error-bookmark",
+    "address": "004190ef",
+    "status": "resolved",
+    "evidence": "decompiled/uninstaller-template-packed_exe__c87759b9242e/upx-state-boundary.json",
+    "explanation": "Bookmark is at the exact original final JMP instruction; its restored target lies in the uninitialized unpack workspace in this packed-file state. Independently verified peer export supplies restored target code."
+  },
+  {
+    "module": "uninstaller-template-packed_exe__c87759b9242e",
+    "kind": "pseudocode-halt",
+    "address": "00418fa0",
+    "status": "resolved",
+    "evidence": "decompiled/uninstaller-template-packed_exe__c87759b9242e/upx-state-boundary.json",
+    "explanation": "The packed-file analysis contains compressed bytes at the future entry address. Original stub decompresses and filters the bytes before its final JMP. The one halt_baddata in generated C is this runtime-restored-code boundary, not an unexported native stub instruction. Decoder/filter checksums and restored executable section byte identity are verified independently. Both original states remain separately indexed."
+  }
+]

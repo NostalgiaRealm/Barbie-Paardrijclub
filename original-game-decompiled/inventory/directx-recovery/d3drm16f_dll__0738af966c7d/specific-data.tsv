@@ -1,0 +1,4 @@
+start	end	kind	label	evidence
+544596cc	544597ff	bytes	exact_data_544596cc	inventory/directx-recovery/d3drm16f_dll__0738af966c7d/specific-evidence.json; All-zero bytes beyond original executable section VirtualSize up to FileAlignment-rounded SizeOfRawData are file padding.
+54497169	544971ff	bytes	exact_data_54497169	inventory/directx-recovery/d3drm16f_dll__0738af966c7d/specific-evidence.json; All-zero bytes beyond original executable section VirtualSize up to FileAlignment-rounded SizeOfRawData are file padding.
+5445e1cc	5445e1db	bytes	exact_data_5445e1cc	inventory/directx-recovery/d3drm16f_dll__0738af966c7d/specific-evidence.json; Four exact byte-count masks0,FF,FFFF,FFFFFF. Native16-bit rasterizer uses entries0 and2 through CS:[ECX*8+5445e1cc] after AND ECX,3 and SHR ECX,1; unused odd mask entries remain retained constant data.

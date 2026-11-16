@@ -1,0 +1,3242 @@
+{
+  "input": "extracted/installer-unpacked/setup-engine.exe",
+  "input_sha256": "8e6361273d4023693458b7d722633f243ad16f1efc0ee2c7e02f17a54794bb0a",
+  "export_sha256": "031ee7296c612f4ec80ff4437c9c2fdfc48b527191d497b055fdac742d5defcc",
+  "unique_indirect_jump_diagnostics": 394,
+  "import_thunks": 387,
+  "classified": [
+    {
+      "address": "00401220",
+      "classification": "original PE import thunk",
+      "bytes": "ff25c4014800",
+      "iat_slot": "004801c4",
+      "dll": "KERNEL32.DLL",
+      "name": "CloseHandle"
+    },
+    {
+      "address": "00401228",
+      "classification": "original PE import thunk",
+      "bytes": "ff25c0014800",
+      "iat_slot": "004801c0",
+      "dll": "KERNEL32.DLL",
+      "name": "CreateFileA"
+    },
+    {
+      "address": "00401230",
+      "classification": "original PE import thunk",
+      "bytes": "ff25bc014800",
+      "iat_slot": "004801bc",
+      "dll": "KERNEL32.DLL",
+      "name": "ExitProcess"
+    },
+    {
+      "address": "00401238",
+      "classification": "original PE import thunk",
+      "bytes": "ff25b8014800",
+      "iat_slot": "004801b8",
+      "dll": "KERNEL32.DLL",
+      "name": "GetFileType"
+    },
+    {
+      "address": "00401240",
+      "classification": "original PE import thunk",
+      "bytes": "ff25b4014800",
+      "iat_slot": "004801b4",
+      "dll": "KERNEL32.DLL",
+      "name": "GetSystemTime"
+    },
+    {
+      "address": "00401248",
+      "classification": "original PE import thunk",
+      "bytes": "ff25b0014800",
+      "iat_slot": "004801b0",
+      "dll": "KERNEL32.DLL",
+      "name": "GetFileSize"
+    },
+    {
+      "address": "00401250",
+      "classification": "original PE import thunk",
+      "bytes": "ff25ac014800",
+      "iat_slot": "004801ac",
+      "dll": "KERNEL32.DLL",
+      "name": "GetStdHandle"
+    },
+    {
+      "address": "00401258",
+      "classification": "original PE import thunk",
+      "bytes": "ff25cc014800",
+      "iat_slot": "004801cc",
+      "dll": "user32.dll",
+      "name": "MessageBoxA"
+    },
+    {
+      "address": "00401260",
+      "classification": "original PE import thunk",
+      "bytes": "ff25a8014800",
+      "iat_slot": "004801a8",
+      "dll": "KERNEL32.DLL",
+      "name": "RaiseException"
+    },
+    {
+      "address": "00401268",
+      "classification": "original PE import thunk",
+      "bytes": "ff25a4014800",
+      "iat_slot": "004801a4",
+      "dll": "KERNEL32.DLL",
+      "name": "ReadFile"
+    },
+    {
+      "address": "00401270",
+      "classification": "original PE import thunk",
+      "bytes": "ff25a0014800",
+      "iat_slot": "004801a0",
+      "dll": "KERNEL32.DLL",
+      "name": "RtlUnwind"
+    },
+    {
+      "address": "00401278",
+      "classification": "original PE import thunk",
+      "bytes": "ff259c014800",
+      "iat_slot": "0048019c",
+      "dll": "KERNEL32.DLL",
+      "name": "SetEndOfFile"
+    },
+    {
+      "address": "00401280",
+      "classification": "original PE import thunk",
+      "bytes": "ff2598014800",
+      "iat_slot": "00480198",
+      "dll": "KERNEL32.DLL",
+      "name": "SetFilePointer"
+    },
+    {
+      "address": "00401288",
+      "classification": "original PE import thunk",
+      "bytes": "ff2594014800",
+      "iat_slot": "00480194",
+      "dll": "KERNEL32.DLL",
+      "name": "WriteFile"
+    },
+    {
+      "address": "00401290",
+      "classification": "original PE import thunk",
+      "bytes": "ff2590014800",
+      "iat_slot": "00480190",
+      "dll": "KERNEL32.DLL",
+      "name": "GetCommandLineA"
+    },
+    {
+      "address": "00401298",
+      "classification": "original PE import thunk",
+      "bytes": "ff258c014800",
+      "iat_slot": "0048018c",
+      "dll": "KERNEL32.DLL",
+      "name": "GetLastError"
+    },
+    {
+      "address": "004012a0",
+      "classification": "original PE import thunk",
+      "bytes": "ff2588014800",
+      "iat_slot": "00480188",
+      "dll": "KERNEL32.DLL",
+      "name": "GetModuleHandleA"
+    },
+    {
+      "address": "004012a8",
+      "classification": "original PE import thunk",
+      "bytes": "ff2584014800",
+      "iat_slot": "00480184",
+      "dll": "KERNEL32.DLL",
+      "name": "MultiByteToWideChar"
+    },
+    {
+      "address": "004012b0",
+      "classification": "original PE import thunk",
+      "bytes": "ff2580014800",
+      "iat_slot": "00480180",
+      "dll": "KERNEL32.DLL",
+      "name": "SetCurrentDirectoryA"
+    },
+    {
+      "address": "004012b8",
+      "classification": "original PE import thunk",
+      "bytes": "ff257c014800",
+      "iat_slot": "0048017c",
+      "dll": "KERNEL32.DLL",
+      "name": "TlsGetValue"
+    },
+    {
+      "address": "004012c0",
+      "classification": "original PE import thunk",
+      "bytes": "ff2578014800",
+      "iat_slot": "00480178",
+      "dll": "KERNEL32.DLL",
+      "name": "TlsSetValue"
+    },
+    {
+      "address": "004012c8",
+      "classification": "original PE import thunk",
+      "bytes": "ff2574014800",
+      "iat_slot": "00480174",
+      "dll": "KERNEL32.DLL",
+      "name": "WideCharToMultiByte"
+    },
+    {
+      "address": "004012d0",
+      "classification": "original PE import thunk",
+      "bytes": "ff25ec014800",
+      "iat_slot": "004801ec",
+      "dll": "oleaut32.dll",
+      "name": "SysAllocStringLen"
+    },
+    {
+      "address": "004012d8",
+      "classification": "original PE import thunk",
+      "bytes": "ff25e8014800",
+      "iat_slot": "004801e8",
+      "dll": "oleaut32.dll",
+      "name": "SysStringLen"
+    },
+    {
+      "address": "004012e0",
+      "classification": "original PE import thunk",
+      "bytes": "ff25e4014800",
+      "iat_slot": "004801e4",
+      "dll": "oleaut32.dll",
+      "name": "VariantClear"
+    },
+    {
+      "address": "004012e8",
+      "classification": "original PE import thunk",
+      "bytes": "ff25e0014800",
+      "iat_slot": "004801e0",
+      "dll": "oleaut32.dll",
+      "name": "VariantCopyInd"
+    },
+    {
+      "address": "004012f0",
+      "classification": "original PE import thunk",
+      "bytes": "ff25dc014800",
+      "iat_slot": "004801dc",
+      "dll": "oleaut32.dll",
+      "name": "VariantChangeTypeEx"
+    },
+    {
+      "address": "004012f8",
+      "classification": "original PE import thunk",
+      "bytes": "ff25d8014800",
+      "iat_slot": "004801d8",
+      "dll": "oleaut32.dll",
+      "name": "SafeArrayCreate"
+    },
+    {
+      "address": "00401300",
+      "classification": "original PE import thunk",
+      "bytes": "ff25d4014800",
+      "iat_slot": "004801d4",
+      "dll": "oleaut32.dll",
+      "name": "SafeArrayPutElement"
+    },
+    {
+      "address": "00401308",
+      "classification": "original PE import thunk",
+      "bytes": "ff2570014800",
+      "iat_slot": "00480170",
+      "dll": "KERNEL32.DLL",
+      "name": "LocalAlloc"
+    },
+    {
+      "address": "00401310",
+      "classification": "original PE import thunk",
+      "bytes": "ff256c014800",
+      "iat_slot": "0048016c",
+      "dll": "KERNEL32.DLL",
+      "name": "LocalFree"
+    },
+    {
+      "address": "00401318",
+      "classification": "original PE import thunk",
+      "bytes": "ff2568014800",
+      "iat_slot": "00480168",
+      "dll": "KERNEL32.DLL",
+      "name": "VirtualAlloc"
+    },
+    {
+      "address": "00401320",
+      "classification": "original PE import thunk",
+      "bytes": "ff2564014800",
+      "iat_slot": "00480164",
+      "dll": "KERNEL32.DLL",
+      "name": "VirtualFree"
+    },
+    {
+      "address": "00401328",
+      "classification": "original PE import thunk",
+      "bytes": "ff2560014800",
+      "iat_slot": "00480160",
+      "dll": "KERNEL32.DLL",
+      "name": "InitializeCriticalSection"
+    },
+    {
+      "address": "00401330",
+      "classification": "original PE import thunk",
+      "bytes": "ff255c014800",
+      "iat_slot": "0048015c",
+      "dll": "KERNEL32.DLL",
+      "name": "EnterCriticalSection"
+    },
+    {
+      "address": "00401338",
+      "classification": "original PE import thunk",
+      "bytes": "ff2558014800",
+      "iat_slot": "00480158",
+      "dll": "KERNEL32.DLL",
+      "name": "LeaveCriticalSection"
+    },
+    {
+      "address": "00401340",
+      "classification": "original PE import thunk",
+      "bytes": "ff2554014800",
+      "iat_slot": "00480154",
+      "dll": "KERNEL32.DLL",
+      "name": "DeleteCriticalSection"
+    },
+    {
+      "address": "00402c91",
+      "classification": "dynamic-method dispatch",
+      "evidence": "EBX is the target returned by00402c58, whose counted WORD method-ID table and parallel DWORD target table are parsed for every VMT in metadata-expanded. This is a tail call, not an undiscovered local switch.",
+      "start": "00402c58",
+      "end_exclusive": "00402c99",
+      "sha256": "72cbd8e222bd523f8b8f670ac0e292f64a9fe90dc2eb8a53baf630a4795dbc5f",
+      "assembly": "inventory/delphi-engine-evidence/indirect-flow/flow-00402c91.asm"
+    },
+    {
+      "address": "00402cd2",
+      "classification": "dynamic-method dispatch",
+      "evidence": "Method ID comes from[EDX];00402c58 searches the original counted dynamic tables and returns code pointerEBX. All parsed method targets are explicit seeds.",
+      "start": "00402cb4",
+      "end_exclusive": "00402cda",
+      "sha256": "d9f6643732392a6e8a322046e68deaf353d0633aeecfa05531e48ce17c6cf849",
+      "assembly": "inventory/delphi-engine-evidence/indirect-flow/flow-00402cd2.asm"
+    },
+    {
+      "address": "00402cd7",
+      "classification": "virtual default-handler dispatch",
+      "evidence": "Fallback reads the object VMT and tail-calls standard slot-16. Every parsed VMT standard method is an explicit code seed.",
+      "start": "00402cb4",
+      "end_exclusive": "00402cda",
+      "sha256": "d9f6643732392a6e8a322046e68deaf353d0633aeecfa05531e48ce17c6cf849",
+      "assembly": "inventory/delphi-engine-evidence/indirect-flow/flow-00402cd7.asm"
+    },
+    {
+      "address": "00402f8f",
+      "classification": "exception continuation",
+      "evidence": "Loads registered handler from[EDI+4], adds5 to skip its native E9 runtime trampoline, restores exception state, then jumps to that handler body. Registered handlers and their body continuations are preserved in native assembly/functions.",
+      "start": "00402f65",
+      "end_exclusive": "00402f96",
+      "sha256": "5e608f59e3716043547322d187af5a26376e589677056b29efd116554a891e79",
+      "assembly": "inventory/delphi-engine-evidence/indirect-flow/flow-00402f8f.asm"
+    },
+    {
+      "address": "004030bd",
+      "classification": "counted exception-handler table",
+      "evidence": "Original dispatcher reads a counted sequence of(class-VMT,handler) pairs following registered E9 handler. All17 table records and18 targets are independently parsed in extra-data.json and exception-seeds.tsv.",
+      "start": "00403020",
+      "end_exclusive": "004030c0",
+      "sha256": "cbe3c1eaaa9fdbf2fbc656833ad5f5400bb4839713938ea17ef2f9ba5ae1d6d2",
+      "assembly": "inventory/delphi-engine-evidence/indirect-flow/flow-004030bd.asm"
+    },
+    {
+      "address": "0040323d",
+      "classification": "restored call return",
+      "evidence": "POP EDX obtains the original call return; restore FS/ESP/EBP;00402eb8 preserves EDX on both paths;JMP EDX returns. False no-return analysis was corrected, including six caller continuations.",
+      "start": "00403210",
+      "end_exclusive": "0040323f",
+      "sha256": "54af3e0d5d9ae7f38f553183a1f5d604add5a9d2d1e76d5ceaf702302c724f0f",
+      "assembly": "inventory/delphi-engine-evidence/indirect-flow/flow-0040323d.asm"
+    },
+    {
+      "address": "00403702",
+      "classification": "variable-argument return",
+      "evidence": "After restoring its saved registers, POP EAX reads caller return;LEA ESP,[ESP+EDX*4] discards the counted string arguments;JMP EAX returns. No finite local table is missing.",
+      "start": "004036b8",
+      "end_exclusive": "00403704",
+      "sha256": "7659d77f5acd37a14cc5680e4605b403d156030eabfc74a5b1224353d0834393",
+      "assembly": "inventory/delphi-engine-evidence/indirect-flow/flow-00403702.asm"
+    },
+    {
+      "address": "00405be0",
+      "classification": "original PE import thunk",
+      "bytes": "ff2538024800",
+      "iat_slot": "00480238",
+      "dll": "advapi32.dll",
+      "name": "AllocateAndInitializeSid"
+    },
+    {
+      "address": "00405be8",
+      "classification": "original PE import thunk",
+      "bytes": "ff2534024800",
+      "iat_slot": "00480234",
+      "dll": "advapi32.dll",
+      "name": "EqualSid"
+    },
+    {
+      "address": "00405bf0",
+      "classification": "original PE import thunk",
+      "bytes": "ff2530024800",
+      "iat_slot": "00480230",
+      "dll": "advapi32.dll",
+      "name": "FreeSid"
+    },
+    {
+      "address": "00405bf8",
+      "classification": "original PE import thunk",
+      "bytes": "ff252c024800",
+      "iat_slot": "0048022c",
+      "dll": "advapi32.dll",
+      "name": "GetTokenInformation"
+    },
+    {
+      "address": "00405c00",
+      "classification": "original PE import thunk",
+      "bytes": "ff2528024800",
+      "iat_slot": "00480228",
+      "dll": "advapi32.dll",
+      "name": "GetUserNameA"
+    },
+    {
+      "address": "00405c08",
+      "classification": "original PE import thunk",
+      "bytes": "ff2524024800",
+      "iat_slot": "00480224",
+      "dll": "advapi32.dll",
+      "name": "LookupPrivilegeValueA"
+    },
+    {
+      "address": "00405c10",
+      "classification": "original PE import thunk",
+      "bytes": "ff2520024800",
+      "iat_slot": "00480220",
+      "dll": "advapi32.dll",
+      "name": "OpenProcessToken"
+    },
+    {
+      "address": "00405c18",
+      "classification": "original PE import thunk",
+      "bytes": "ff251c024800",
+      "iat_slot": "0048021c",
+      "dll": "advapi32.dll",
+      "name": "OpenThreadToken"
+    },
+    {
+      "address": "00405c20",
+      "classification": "original PE import thunk",
+      "bytes": "ff2518024800",
+      "iat_slot": "00480218",
+      "dll": "advapi32.dll",
+      "name": "RegCloseKey"
+    },
+    {
+      "address": "00405c28",
+      "classification": "original PE import thunk",
+      "bytes": "ff2514024800",
+      "iat_slot": "00480214",
+      "dll": "advapi32.dll",
+      "name": "RegCreateKeyExA"
+    },
+    {
+      "address": "00405c30",
+      "classification": "original PE import thunk",
+      "bytes": "ff2510024800",
+      "iat_slot": "00480210",
+      "dll": "advapi32.dll",
+      "name": "RegDeleteKeyA"
+    },
+    {
+      "address": "00405c38",
+      "classification": "original PE import thunk",
+      "bytes": "ff250c024800",
+      "iat_slot": "0048020c",
+      "dll": "advapi32.dll",
+      "name": "RegDeleteValueA"
+    },
+    {
+      "address": "00405c40",
+      "classification": "original PE import thunk",
+      "bytes": "ff2508024800",
+      "iat_slot": "00480208",
+      "dll": "advapi32.dll",
+      "name": "RegEnumKeyExA"
+    },
+    {
+      "address": "00405c48",
+      "classification": "original PE import thunk",
+      "bytes": "ff2504024800",
+      "iat_slot": "00480204",
+      "dll": "advapi32.dll",
+      "name": "RegEnumValueA"
+    },
+    {
+      "address": "00405c50",
+      "classification": "original PE import thunk",
+      "bytes": "ff2500024800",
+      "iat_slot": "00480200",
+      "dll": "advapi32.dll",
+      "name": "RegOpenKeyExA"
+    },
+    {
+      "address": "00405c58",
+      "classification": "original PE import thunk",
+      "bytes": "ff25fc014800",
+      "iat_slot": "004801fc",
+      "dll": "advapi32.dll",
+      "name": "RegQueryInfoKeyA"
+    },
+    {
+      "address": "00405c60",
+      "classification": "original PE import thunk",
+      "bytes": "ff25f8014800",
+      "iat_slot": "004801f8",
+      "dll": "advapi32.dll",
+      "name": "RegQueryValueExA"
+    },
+    {
+      "address": "00405c68",
+      "classification": "original PE import thunk",
+      "bytes": "ff25f4014800",
+      "iat_slot": "004801f4",
+      "dll": "advapi32.dll",
+      "name": "RegSetValueExA"
+    },
+    {
+      "address": "00405c70",
+      "classification": "original PE import thunk",
+      "bytes": "ff2590034800",
+      "iat_slot": "00480390",
+      "dll": "KERNEL32.DLL",
+      "name": "CloseHandle"
+    },
+    {
+      "address": "00405c78",
+      "classification": "original PE import thunk",
+      "bytes": "ff258c034800",
+      "iat_slot": "0048038c",
+      "dll": "KERNEL32.DLL",
+      "name": "CompareFileTime"
+    },
+    {
+      "address": "00405c80",
+      "classification": "original PE import thunk",
+      "bytes": "ff2588034800",
+      "iat_slot": "00480388",
+      "dll": "KERNEL32.DLL",
+      "name": "CompareStringA"
+    },
+    {
+      "address": "00405c88",
+      "classification": "original PE import thunk",
+      "bytes": "ff2584034800",
+      "iat_slot": "00480384",
+      "dll": "KERNEL32.DLL",
+      "name": "CopyFileA"
+    },
+    {
+      "address": "00405c90",
+      "classification": "original PE import thunk",
+      "bytes": "ff2580034800",
+      "iat_slot": "00480380",
+      "dll": "KERNEL32.DLL",
+      "name": "CreateDirectoryA"
+    },
+    {
+      "address": "00405c98",
+      "classification": "original PE import thunk",
+      "bytes": "ff257c034800",
+      "iat_slot": "0048037c",
+      "dll": "KERNEL32.DLL",
+      "name": "CreateFileA"
+    },
+    {
+      "address": "00405ca0",
+      "classification": "original PE import thunk",
+      "bytes": "ff2578034800",
+      "iat_slot": "00480378",
+      "dll": "KERNEL32.DLL",
+      "name": "CreateMutexA"
+    },
+    {
+      "address": "00405ca8",
+      "classification": "original PE import thunk",
+      "bytes": "ff2574034800",
+      "iat_slot": "00480374",
+      "dll": "KERNEL32.DLL",
+      "name": "CreateProcessA"
+    },
+    {
+      "address": "00405cb0",
+      "classification": "original PE import thunk",
+      "bytes": "ff2570034800",
+      "iat_slot": "00480370",
+      "dll": "KERNEL32.DLL",
+      "name": "CreateThread"
+    },
+    {
+      "address": "00405cb8",
+      "classification": "original PE import thunk",
+      "bytes": "ff256c034800",
+      "iat_slot": "0048036c",
+      "dll": "KERNEL32.DLL",
+      "name": "DeleteFileA"
+    },
+    {
+      "address": "00405cc0",
+      "classification": "original PE import thunk",
+      "bytes": "ff2568034800",
+      "iat_slot": "00480368",
+      "dll": "KERNEL32.DLL",
+      "name": "FileTimeToDosDateTime"
+    },
+    {
+      "address": "00405cc8",
+      "classification": "original PE import thunk",
+      "bytes": "ff2564034800",
+      "iat_slot": "00480364",
+      "dll": "KERNEL32.DLL",
+      "name": "FileTimeToLocalFileTime"
+    },
+    {
+      "address": "00405cd0",
+      "classification": "original PE import thunk",
+      "bytes": "ff2560034800",
+      "iat_slot": "00480360",
+      "dll": "KERNEL32.DLL",
+      "name": "FindClose"
+    },
+    {
+      "address": "00405cd8",
+      "classification": "original PE import thunk",
+      "bytes": "ff255c034800",
+      "iat_slot": "0048035c",
+      "dll": "KERNEL32.DLL",
+      "name": "FindFirstFileA"
+    },
+    {
+      "address": "00405ce0",
+      "classification": "original PE import thunk",
+      "bytes": "ff2558034800",
+      "iat_slot": "00480358",
+      "dll": "KERNEL32.DLL",
+      "name": "FindNextFileA"
+    },
+    {
+      "address": "00405ce8",
+      "classification": "original PE import thunk",
+      "bytes": "ff2554034800",
+      "iat_slot": "00480354",
+      "dll": "KERNEL32.DLL",
+      "name": "FindResourceA"
+    },
+    {
+      "address": "00405cf0",
+      "classification": "original PE import thunk",
+      "bytes": "ff2550034800",
+      "iat_slot": "00480350",
+      "dll": "KERNEL32.DLL",
+      "name": "FormatMessageA"
+    },
+    {
+      "address": "00405cf8",
+      "classification": "original PE import thunk",
+      "bytes": "ff254c034800",
+      "iat_slot": "0048034c",
+      "dll": "KERNEL32.DLL",
+      "name": "FreeLibrary"
+    },
+    {
+      "address": "00405d00",
+      "classification": "original PE import thunk",
+      "bytes": "ff2548034800",
+      "iat_slot": "00480348",
+      "dll": "KERNEL32.DLL",
+      "name": "FreeResource"
+    },
+    {
+      "address": "00405d08",
+      "classification": "original PE import thunk",
+      "bytes": "ff2544034800",
+      "iat_slot": "00480344",
+      "dll": "KERNEL32.DLL",
+      "name": "GetCPInfo"
+    },
+    {
+      "address": "00405d10",
+      "classification": "original PE import thunk",
+      "bytes": "ff2540034800",
+      "iat_slot": "00480340",
+      "dll": "KERNEL32.DLL",
+      "name": "GetCommandLineA"
+    },
+    {
+      "address": "00405d18",
+      "classification": "original PE import thunk",
+      "bytes": "ff253c034800",
+      "iat_slot": "0048033c",
+      "dll": "KERNEL32.DLL",
+      "name": "GetComputerNameA"
+    },
+    {
+      "address": "00405d20",
+      "classification": "original PE import thunk",
+      "bytes": "ff2538034800",
+      "iat_slot": "00480338",
+      "dll": "KERNEL32.DLL",
+      "name": "GetCurrentDirectoryA"
+    },
+    {
+      "address": "00405d28",
+      "classification": "original PE import thunk",
+      "bytes": "ff2534034800",
+      "iat_slot": "00480334",
+      "dll": "KERNEL32.DLL",
+      "name": "GetCurrentProcess"
+    },
+    {
+      "address": "00405d30",
+      "classification": "original PE import thunk",
+      "bytes": "ff2530034800",
+      "iat_slot": "00480330",
+      "dll": "KERNEL32.DLL",
+      "name": "GetCurrentProcessId"
+    },
+    {
+      "address": "00405d38",
+      "classification": "original PE import thunk",
+      "bytes": "ff252c034800",
+      "iat_slot": "0048032c",
+      "dll": "KERNEL32.DLL",
+      "name": "GetCurrentThread"
+    },
+    {
+      "address": "00405d40",
+      "classification": "original PE import thunk",
+      "bytes": "ff2528034800",
+      "iat_slot": "00480328",
+      "dll": "KERNEL32.DLL",
+      "name": "GetCurrentThreadId"
+    },
+    {
+      "address": "00405d48",
+      "classification": "original PE import thunk",
+      "bytes": "ff2524034800",
+      "iat_slot": "00480324",
+      "dll": "KERNEL32.DLL",
+      "name": "GetDiskFreeSpaceA"
+    },
+    {
+      "address": "00405d50",
+      "classification": "original PE import thunk",
+      "bytes": "ff2520034800",
+      "iat_slot": "00480320",
+      "dll": "KERNEL32.DLL",
+      "name": "GetDriveTypeA"
+    },
+    {
+      "address": "00405d58",
+      "classification": "original PE import thunk",
+      "bytes": "ff251c034800",
+      "iat_slot": "0048031c",
+      "dll": "KERNEL32.DLL",
+      "name": "GetEnvironmentVariableA"
+    },
+    {
+      "address": "00405d60",
+      "classification": "original PE import thunk",
+      "bytes": "ff2518034800",
+      "iat_slot": "00480318",
+      "dll": "KERNEL32.DLL",
+      "name": "GetExitCodeProcess"
+    },
+    {
+      "address": "00405d68",
+      "classification": "original PE import thunk",
+      "bytes": "ff2514034800",
+      "iat_slot": "00480314",
+      "dll": "KERNEL32.DLL",
+      "name": "GetFileAttributesA"
+    },
+    {
+      "address": "00405d70",
+      "classification": "original PE import thunk",
+      "bytes": "ff2510034800",
+      "iat_slot": "00480310",
+      "dll": "KERNEL32.DLL",
+      "name": "GetFullPathNameA"
+    },
+    {
+      "address": "00405d78",
+      "classification": "original PE import thunk",
+      "bytes": "ff250c034800",
+      "iat_slot": "0048030c",
+      "dll": "KERNEL32.DLL",
+      "name": "GetLastError"
+    },
+    {
+      "address": "00405d80",
+      "classification": "original PE import thunk",
+      "bytes": "ff2508034800",
+      "iat_slot": "00480308",
+      "dll": "KERNEL32.DLL",
+      "name": "GetLocalTime"
+    },
+    {
+      "address": "00405d88",
+      "classification": "original PE import thunk",
+      "bytes": "ff2504034800",
+      "iat_slot": "00480304",
+      "dll": "KERNEL32.DLL",
+      "name": "GetLocaleInfoA"
+    },
+    {
+      "address": "00405d90",
+      "classification": "original PE import thunk",
+      "bytes": "ff2500034800",
+      "iat_slot": "00480300",
+      "dll": "KERNEL32.DLL",
+      "name": "GetLogicalDrives"
+    },
+    {
+      "address": "00405d98",
+      "classification": "original PE import thunk",
+      "bytes": "ff25fc024800",
+      "iat_slot": "004802fc",
+      "dll": "KERNEL32.DLL",
+      "name": "GetModuleFileNameA"
+    },
+    {
+      "address": "00405da0",
+      "classification": "original PE import thunk",
+      "bytes": "ff25f8024800",
+      "iat_slot": "004802f8",
+      "dll": "KERNEL32.DLL",
+      "name": "GetModuleHandleA"
+    },
+    {
+      "address": "00405da8",
+      "classification": "original PE import thunk",
+      "bytes": "ff25f4024800",
+      "iat_slot": "004802f4",
+      "dll": "KERNEL32.DLL",
+      "name": "GetPrivateProfileStringA"
+    },
+    {
+      "address": "00405db0",
+      "classification": "original PE import thunk",
+      "bytes": "ff25f0024800",
+      "iat_slot": "004802f0",
+      "dll": "KERNEL32.DLL",
+      "name": "GetProcAddress"
+    },
+    {
+      "address": "00405db8",
+      "classification": "original PE import thunk",
+      "bytes": "ff25ec024800",
+      "iat_slot": "004802ec",
+      "dll": "KERNEL32.DLL",
+      "name": "GetProfileStringA"
+    },
+    {
+      "address": "00405dc0",
+      "classification": "original PE import thunk",
+      "bytes": "ff25e8024800",
+      "iat_slot": "004802e8",
+      "dll": "KERNEL32.DLL",
+      "name": "GetShortPathNameA"
+    },
+    {
+      "address": "00405dc8",
+      "classification": "original PE import thunk",
+      "bytes": "ff25e4024800",
+      "iat_slot": "004802e4",
+      "dll": "KERNEL32.DLL",
+      "name": "GetSystemDefaultLCID"
+    },
+    {
+      "address": "00405dd0",
+      "classification": "original PE import thunk",
+      "bytes": "ff25e0024800",
+      "iat_slot": "004802e0",
+      "dll": "KERNEL32.DLL",
+      "name": "GetSystemDirectoryA"
+    },
+    {
+      "address": "00405dd8",
+      "classification": "original PE import thunk",
+      "bytes": "ff25dc024800",
+      "iat_slot": "004802dc",
+      "dll": "KERNEL32.DLL",
+      "name": "GetUserDefaultLangID"
+    },
+    {
+      "address": "00405de0",
+      "classification": "original PE import thunk",
+      "bytes": "ff25d8024800",
+      "iat_slot": "004802d8",
+      "dll": "KERNEL32.DLL",
+      "name": "GetVersion"
+    },
+    {
+      "address": "00405de8",
+      "classification": "original PE import thunk",
+      "bytes": "ff25d4024800",
+      "iat_slot": "004802d4",
+      "dll": "KERNEL32.DLL",
+      "name": "GetVersionExA"
+    },
+    {
+      "address": "00405df0",
+      "classification": "original PE import thunk",
+      "bytes": "ff25d0024800",
+      "iat_slot": "004802d0",
+      "dll": "KERNEL32.DLL",
+      "name": "GetVolumeInformationA"
+    },
+    {
+      "address": "00405df8",
+      "classification": "original PE import thunk",
+      "bytes": "ff25cc024800",
+      "iat_slot": "004802cc",
+      "dll": "KERNEL32.DLL",
+      "name": "GetWindowsDirectoryA"
+    },
+    {
+      "address": "00405e00",
+      "classification": "original PE import thunk",
+      "bytes": "ff25c8024800",
+      "iat_slot": "004802c8",
+      "dll": "KERNEL32.DLL",
+      "name": "GlobalAddAtomA"
+    },
+    {
+      "address": "00405e08",
+      "classification": "original PE import thunk",
+      "bytes": "ff25c4024800",
+      "iat_slot": "004802c4",
+      "dll": "KERNEL32.DLL",
+      "name": "GlobalAlloc"
+    },
+    {
+      "address": "00405e10",
+      "classification": "original PE import thunk",
+      "bytes": "ff25c0024800",
+      "iat_slot": "004802c0",
+      "dll": "KERNEL32.DLL",
+      "name": "GlobalDeleteAtom"
+    },
+    {
+      "address": "00405e18",
+      "classification": "original PE import thunk",
+      "bytes": "ff25bc024800",
+      "iat_slot": "004802bc",
+      "dll": "KERNEL32.DLL",
+      "name": "GlobalFree"
+    },
+    {
+      "address": "00405e20",
+      "classification": "original PE import thunk",
+      "bytes": "ff25b8024800",
+      "iat_slot": "004802b8",
+      "dll": "KERNEL32.DLL",
+      "name": "GlobalLock"
+    },
+    {
+      "address": "00405e28",
+      "classification": "original PE import thunk",
+      "bytes": "ff25b4024800",
+      "iat_slot": "004802b4",
+      "dll": "KERNEL32.DLL",
+      "name": "GlobalHandle"
+    },
+    {
+      "address": "00405e30",
+      "classification": "original PE import thunk",
+      "bytes": "ff25b0024800",
+      "iat_slot": "004802b0",
+      "dll": "KERNEL32.DLL",
+      "name": "GlobalReAlloc"
+    },
+    {
+      "address": "00405e38",
+      "classification": "original PE import thunk",
+      "bytes": "ff25ac024800",
+      "iat_slot": "004802ac",
+      "dll": "KERNEL32.DLL",
+      "name": "GlobalUnlock"
+    },
+    {
+      "address": "00405e40",
+      "classification": "original PE import thunk",
+      "bytes": "ff25a8024800",
+      "iat_slot": "004802a8",
+      "dll": "KERNEL32.DLL",
+      "name": "IsDBCSLeadByte"
+    },
+    {
+      "address": "00405e48",
+      "classification": "original PE import thunk",
+      "bytes": "ff25a4024800",
+      "iat_slot": "004802a4",
+      "dll": "KERNEL32.DLL",
+      "name": "LoadLibraryA"
+    },
+    {
+      "address": "00405e50",
+      "classification": "original PE import thunk",
+      "bytes": "ff25a0024800",
+      "iat_slot": "004802a0",
+      "dll": "KERNEL32.DLL",
+      "name": "LoadResource"
+    },
+    {
+      "address": "00405e58",
+      "classification": "original PE import thunk",
+      "bytes": "ff259c024800",
+      "iat_slot": "0048029c",
+      "dll": "KERNEL32.DLL",
+      "name": "LocalFileTimeToFileTime"
+    },
+    {
+      "address": "00405e60",
+      "classification": "original PE import thunk",
+      "bytes": "ff2598024800",
+      "iat_slot": "00480298",
+      "dll": "KERNEL32.DLL",
+      "name": "LocalFree"
+    },
+    {
+      "address": "00405e68",
+      "classification": "original PE import thunk",
+      "bytes": "ff2594024800",
+      "iat_slot": "00480294",
+      "dll": "KERNEL32.DLL",
+      "name": "LockResource"
+    },
+    {
+      "address": "00405e70",
+      "classification": "original PE import thunk",
+      "bytes": "ff2590024800",
+      "iat_slot": "00480290",
+      "dll": "KERNEL32.DLL",
+      "name": "MoveFileA"
+    },
+    {
+      "address": "00405e78",
+      "classification": "original PE import thunk",
+      "bytes": "ff258c024800",
+      "iat_slot": "0048028c",
+      "dll": "KERNEL32.DLL",
+      "name": "MoveFileExA"
+    },
+    {
+      "address": "00405e80",
+      "classification": "original PE import thunk",
+      "bytes": "ff2588024800",
+      "iat_slot": "00480288",
+      "dll": "KERNEL32.DLL",
+      "name": "MulDiv"
+    },
+    {
+      "address": "00405e88",
+      "classification": "original PE import thunk",
+      "bytes": "ff2584024800",
+      "iat_slot": "00480284",
+      "dll": "KERNEL32.DLL",
+      "name": "OpenMutexA"
+    },
+    {
+      "address": "00405e90",
+      "classification": "original PE import thunk",
+      "bytes": "ff2580024800",
+      "iat_slot": "00480280",
+      "dll": "KERNEL32.DLL",
+      "name": "ReadFile"
+    },
+    {
+      "address": "00405e98",
+      "classification": "original PE import thunk",
+      "bytes": "ff257c024800",
+      "iat_slot": "0048027c",
+      "dll": "KERNEL32.DLL",
+      "name": "RemoveDirectoryA"
+    },
+    {
+      "address": "00405ea0",
+      "classification": "original PE import thunk",
+      "bytes": "ff2578024800",
+      "iat_slot": "00480278",
+      "dll": "KERNEL32.DLL",
+      "name": "SetCurrentDirectoryA"
+    },
+    {
+      "address": "00405ea8",
+      "classification": "original PE import thunk",
+      "bytes": "ff2574024800",
+      "iat_slot": "00480274",
+      "dll": "KERNEL32.DLL",
+      "name": "SetErrorMode"
+    },
+    {
+      "address": "00405eb0",
+      "classification": "original PE import thunk",
+      "bytes": "ff2570024800",
+      "iat_slot": "00480270",
+      "dll": "KERNEL32.DLL",
+      "name": "SetFileAttributesA"
+    },
+    {
+      "address": "00405eb8",
+      "classification": "original PE import thunk",
+      "bytes": "ff256c024800",
+      "iat_slot": "0048026c",
+      "dll": "KERNEL32.DLL",
+      "name": "SetFilePointer"
+    },
+    {
+      "address": "00405ec0",
+      "classification": "original PE import thunk",
+      "bytes": "ff2568024800",
+      "iat_slot": "00480268",
+      "dll": "KERNEL32.DLL",
+      "name": "SetFileTime"
+    },
+    {
+      "address": "00405ec8",
+      "classification": "original PE import thunk",
+      "bytes": "ff2564024800",
+      "iat_slot": "00480264",
+      "dll": "KERNEL32.DLL",
+      "name": "SetLastError"
+    },
+    {
+      "address": "00405ed0",
+      "classification": "original PE import thunk",
+      "bytes": "ff2560024800",
+      "iat_slot": "00480260",
+      "dll": "KERNEL32.DLL",
+      "name": "SizeofResource"
+    },
+    {
+      "address": "00405ed8",
+      "classification": "original PE import thunk",
+      "bytes": "ff255c024800",
+      "iat_slot": "0048025c",
+      "dll": "KERNEL32.DLL",
+      "name": "Sleep"
+    },
+    {
+      "address": "00405ee0",
+      "classification": "original PE import thunk",
+      "bytes": "ff2558024800",
+      "iat_slot": "00480258",
+      "dll": "KERNEL32.DLL",
+      "name": "TerminateThread"
+    },
+    {
+      "address": "00405ee8",
+      "classification": "original PE import thunk",
+      "bytes": "ff2554024800",
+      "iat_slot": "00480254",
+      "dll": "KERNEL32.DLL",
+      "name": "VirtualAlloc"
+    },
+    {
+      "address": "00405ef0",
+      "classification": "original PE import thunk",
+      "bytes": "ff2550024800",
+      "iat_slot": "00480250",
+      "dll": "KERNEL32.DLL",
+      "name": "VirtualFree"
+    },
+    {
+      "address": "00405ef8",
+      "classification": "original PE import thunk",
+      "bytes": "ff254c024800",
+      "iat_slot": "0048024c",
+      "dll": "KERNEL32.DLL",
+      "name": "WriteFile"
+    },
+    {
+      "address": "00405f00",
+      "classification": "original PE import thunk",
+      "bytes": "ff2548024800",
+      "iat_slot": "00480248",
+      "dll": "KERNEL32.DLL",
+      "name": "WritePrivateProfileStringA"
+    },
+    {
+      "address": "00405f08",
+      "classification": "original PE import thunk",
+      "bytes": "ff2544024800",
+      "iat_slot": "00480244",
+      "dll": "KERNEL32.DLL",
+      "name": "WriteProfileStringA"
+    },
+    {
+      "address": "00405f10",
+      "classification": "original PE import thunk",
+      "bytes": "ff2540024800",
+      "iat_slot": "00480240",
+      "dll": "KERNEL32.DLL",
+      "name": "lstrcmpA"
+    },
+    {
+      "address": "00405f18",
+      "classification": "original PE import thunk",
+      "bytes": "ff25a8034800",
+      "iat_slot": "004803a8",
+      "dll": "mpr.dll",
+      "name": "WNetCloseEnum"
+    },
+    {
+      "address": "00405f20",
+      "classification": "original PE import thunk",
+      "bytes": "ff25a4034800",
+      "iat_slot": "004803a4",
+      "dll": "mpr.dll",
+      "name": "WNetEnumResourceA"
+    },
+    {
+      "address": "00405f28",
+      "classification": "original PE import thunk",
+      "bytes": "ff25a0034800",
+      "iat_slot": "004803a0",
+      "dll": "mpr.dll",
+      "name": "WNetGetConnectionA"
+    },
+    {
+      "address": "00405f30",
+      "classification": "original PE import thunk",
+      "bytes": "ff259c034800",
+      "iat_slot": "0048039c",
+      "dll": "mpr.dll",
+      "name": "WNetGetUniversalNameA"
+    },
+    {
+      "address": "00405f38",
+      "classification": "original PE import thunk",
+      "bytes": "ff2598034800",
+      "iat_slot": "00480398",
+      "dll": "mpr.dll",
+      "name": "WNetOpenEnumA"
+    },
+    {
+      "address": "00405f40",
+      "classification": "original PE import thunk",
+      "bytes": "ff25b8034800",
+      "iat_slot": "004803b8",
+      "dll": "version.dll",
+      "name": "GetFileVersionInfoA"
+    },
+    {
+      "address": "00405f48",
+      "classification": "original PE import thunk",
+      "bytes": "ff25b4034800",
+      "iat_slot": "004803b4",
+      "dll": "version.dll",
+      "name": "GetFileVersionInfoSizeA"
+    },
+    {
+      "address": "00405f50",
+      "classification": "original PE import thunk",
+      "bytes": "ff25b0034800",
+      "iat_slot": "004803b0",
+      "dll": "version.dll",
+      "name": "VerQueryValueA"
+    },
+    {
+      "address": "00405f58",
+      "classification": "original PE import thunk",
+      "bytes": "ff25b8044800",
+      "iat_slot": "004804b8",
+      "dll": "gdi32.dll",
+      "name": "AddFontResourceA"
+    },
+    {
+      "address": "00405f60",
+      "classification": "original PE import thunk",
+      "bytes": "ff25b4044800",
+      "iat_slot": "004804b4",
+      "dll": "gdi32.dll",
+      "name": "Arc"
+    },
+    {
+      "address": "00405f68",
+      "classification": "original PE import thunk",
+      "bytes": "ff25b0044800",
+      "iat_slot": "004804b0",
+      "dll": "gdi32.dll",
+      "name": "BitBlt"
+    },
+    {
+      "address": "00405f70",
+      "classification": "original PE import thunk",
+      "bytes": "ff25ac044800",
+      "iat_slot": "004804ac",
+      "dll": "gdi32.dll",
+      "name": "Chord"
+    },
+    {
+      "address": "00405f78",
+      "classification": "original PE import thunk",
+      "bytes": "ff25a8044800",
+      "iat_slot": "004804a8",
+      "dll": "gdi32.dll",
+      "name": "CreateBitmap"
+    },
+    {
+      "address": "00405f80",
+      "classification": "original PE import thunk",
+      "bytes": "ff25a4044800",
+      "iat_slot": "004804a4",
+      "dll": "gdi32.dll",
+      "name": "CreateBrushIndirect"
+    },
+    {
+      "address": "00405f88",
+      "classification": "original PE import thunk",
+      "bytes": "ff25a0044800",
+      "iat_slot": "004804a0",
+      "dll": "gdi32.dll",
+      "name": "CreateCompatibleBitmap"
+    },
+    {
+      "address": "00405f90",
+      "classification": "original PE import thunk",
+      "bytes": "ff259c044800",
+      "iat_slot": "0048049c",
+      "dll": "gdi32.dll",
+      "name": "CreateCompatibleDC"
+    },
+    {
+      "address": "00405f98",
+      "classification": "original PE import thunk",
+      "bytes": "ff2598044800",
+      "iat_slot": "00480498",
+      "dll": "gdi32.dll",
+      "name": "CreateDIBitmap"
+    },
+    {
+      "address": "00405fa0",
+      "classification": "original PE import thunk",
+      "bytes": "ff2594044800",
+      "iat_slot": "00480494",
+      "dll": "gdi32.dll",
+      "name": "CreateFontIndirectA"
+    },
+    {
+      "address": "00405fa8",
+      "classification": "original PE import thunk",
+      "bytes": "ff2590044800",
+      "iat_slot": "00480490",
+      "dll": "gdi32.dll",
+      "name": "CreatePalette"
+    },
+    {
+      "address": "00405fb0",
+      "classification": "original PE import thunk",
+      "bytes": "ff258c044800",
+      "iat_slot": "0048048c",
+      "dll": "gdi32.dll",
+      "name": "CreatePenIndirect"
+    },
+    {
+      "address": "00405fb8",
+      "classification": "original PE import thunk",
+      "bytes": "ff2588044800",
+      "iat_slot": "00480488",
+      "dll": "gdi32.dll",
+      "name": "CreateRectRgn"
+    },
+    {
+      "address": "00405fc0",
+      "classification": "original PE import thunk",
+      "bytes": "ff2584044800",
+      "iat_slot": "00480484",
+      "dll": "gdi32.dll",
+      "name": "CreateSolidBrush"
+    },
+    {
+      "address": "00405fc8",
+      "classification": "original PE import thunk",
+      "bytes": "ff2580044800",
+      "iat_slot": "00480480",
+      "dll": "gdi32.dll",
+      "name": "DeleteDC"
+    },
+    {
+      "address": "00405fd0",
+      "classification": "original PE import thunk",
+      "bytes": "ff257c044800",
+      "iat_slot": "0048047c",
+      "dll": "gdi32.dll",
+      "name": "DeleteObject"
+    },
+    {
+      "address": "00405fd8",
+      "classification": "original PE import thunk",
+      "bytes": "ff2578044800",
+      "iat_slot": "00480478",
+      "dll": "gdi32.dll",
+      "name": "Ellipse"
+    },
+    {
+      "address": "00405fe0",
+      "classification": "original PE import thunk",
+      "bytes": "ff2574044800",
+      "iat_slot": "00480474",
+      "dll": "gdi32.dll",
+      "name": "EnumFontsA"
+    },
+    {
+      "address": "00405fe8",
+      "classification": "original PE import thunk",
+      "bytes": "ff2570044800",
+      "iat_slot": "00480470",
+      "dll": "gdi32.dll",
+      "name": "ExcludeClipRect"
+    },
+    {
+      "address": "00405ff0",
+      "classification": "original PE import thunk",
+      "bytes": "ff256c044800",
+      "iat_slot": "0048046c",
+      "dll": "gdi32.dll",
+      "name": "ExtFloodFill"
+    },
+    {
+      "address": "00405ff8",
+      "classification": "original PE import thunk",
+      "bytes": "ff2568044800",
+      "iat_slot": "00480468",
+      "dll": "gdi32.dll",
+      "name": "GetBitmapBits"
+    },
+    {
+      "address": "00406000",
+      "classification": "original PE import thunk",
+      "bytes": "ff2564044800",
+      "iat_slot": "00480464",
+      "dll": "gdi32.dll",
+      "name": "GetClipBox"
+    },
+    {
+      "address": "00406008",
+      "classification": "original PE import thunk",
+      "bytes": "ff2560044800",
+      "iat_slot": "00480460",
+      "dll": "gdi32.dll",
+      "name": "GetCurrentPositionEx"
+    },
+    {
+      "address": "00406010",
+      "classification": "original PE import thunk",
+      "bytes": "ff255c044800",
+      "iat_slot": "0048045c",
+      "dll": "gdi32.dll",
+      "name": "GetDIBits"
+    },
+    {
+      "address": "00406018",
+      "classification": "original PE import thunk",
+      "bytes": "ff2558044800",
+      "iat_slot": "00480458",
+      "dll": "gdi32.dll",
+      "name": "GetDeviceCaps"
+    },
+    {
+      "address": "00406020",
+      "classification": "original PE import thunk",
+      "bytes": "ff2554044800",
+      "iat_slot": "00480454",
+      "dll": "gdi32.dll",
+      "name": "GetObjectA"
+    },
+    {
+      "address": "00406028",
+      "classification": "original PE import thunk",
+      "bytes": "ff2550044800",
+      "iat_slot": "00480450",
+      "dll": "gdi32.dll",
+      "name": "GetPaletteEntries"
+    },
+    {
+      "address": "00406030",
+      "classification": "original PE import thunk",
+      "bytes": "ff254c044800",
+      "iat_slot": "0048044c",
+      "dll": "gdi32.dll",
+      "name": "GetPixel"
+    },
+    {
+      "address": "00406038",
+      "classification": "original PE import thunk",
+      "bytes": "ff2548044800",
+      "iat_slot": "00480448",
+      "dll": "gdi32.dll",
+      "name": "GetStockObject"
+    },
+    {
+      "address": "00406040",
+      "classification": "original PE import thunk",
+      "bytes": "ff2544044800",
+      "iat_slot": "00480444",
+      "dll": "gdi32.dll",
+      "name": "GetSystemPaletteEntries"
+    },
+    {
+      "address": "00406048",
+      "classification": "original PE import thunk",
+      "bytes": "ff2540044800",
+      "iat_slot": "00480440",
+      "dll": "gdi32.dll",
+      "name": "GetTextColor"
+    },
+    {
+      "address": "00406050",
+      "classification": "original PE import thunk",
+      "bytes": "ff253c044800",
+      "iat_slot": "0048043c",
+      "dll": "gdi32.dll",
+      "name": "GetTextExtentPoint32A"
+    },
+    {
+      "address": "00406058",
+      "classification": "original PE import thunk",
+      "bytes": "ff2538044800",
+      "iat_slot": "00480438",
+      "dll": "gdi32.dll",
+      "name": "GetTextExtentPointA"
+    },
+    {
+      "address": "00406060",
+      "classification": "original PE import thunk",
+      "bytes": "ff2534044800",
+      "iat_slot": "00480434",
+      "dll": "gdi32.dll",
+      "name": "GetTextMetricsA"
+    },
+    {
+      "address": "00406068",
+      "classification": "original PE import thunk",
+      "bytes": "ff2530044800",
+      "iat_slot": "00480430",
+      "dll": "gdi32.dll",
+      "name": "GetWindowOrgEx"
+    },
+    {
+      "address": "00406070",
+      "classification": "original PE import thunk",
+      "bytes": "ff252c044800",
+      "iat_slot": "0048042c",
+      "dll": "gdi32.dll",
+      "name": "IntersectClipRect"
+    },
+    {
+      "address": "00406078",
+      "classification": "original PE import thunk",
+      "bytes": "ff2528044800",
+      "iat_slot": "00480428",
+      "dll": "gdi32.dll",
+      "name": "LineDDA"
+    },
+    {
+      "address": "00406080",
+      "classification": "original PE import thunk",
+      "bytes": "ff2524044800",
+      "iat_slot": "00480424",
+      "dll": "gdi32.dll",
+      "name": "LineTo"
+    },
+    {
+      "address": "00406088",
+      "classification": "original PE import thunk",
+      "bytes": "ff2520044800",
+      "iat_slot": "00480420",
+      "dll": "gdi32.dll",
+      "name": "MoveToEx"
+    },
+    {
+      "address": "00406090",
+      "classification": "original PE import thunk",
+      "bytes": "ff251c044800",
+      "iat_slot": "0048041c",
+      "dll": "gdi32.dll",
+      "name": "PatBlt"
+    },
+    {
+      "address": "00406098",
+      "classification": "original PE import thunk",
+      "bytes": "ff2518044800",
+      "iat_slot": "00480418",
+      "dll": "gdi32.dll",
+      "name": "Pie"
+    },
+    {
+      "address": "004060a0",
+      "classification": "original PE import thunk",
+      "bytes": "ff2514044800",
+      "iat_slot": "00480414",
+      "dll": "gdi32.dll",
+      "name": "Polyline"
+    },
+    {
+      "address": "004060a8",
+      "classification": "original PE import thunk",
+      "bytes": "ff2510044800",
+      "iat_slot": "00480410",
+      "dll": "gdi32.dll",
+      "name": "RealizePalette"
+    },
+    {
+      "address": "004060b0",
+      "classification": "original PE import thunk",
+      "bytes": "ff250c044800",
+      "iat_slot": "0048040c",
+      "dll": "gdi32.dll",
+      "name": "RectVisible"
+    },
+    {
+      "address": "004060b8",
+      "classification": "original PE import thunk",
+      "bytes": "ff2508044800",
+      "iat_slot": "00480408",
+      "dll": "gdi32.dll",
+      "name": "Rectangle"
+    },
+    {
+      "address": "004060c0",
+      "classification": "original PE import thunk",
+      "bytes": "ff2504044800",
+      "iat_slot": "00480404",
+      "dll": "gdi32.dll",
+      "name": "RemoveFontResourceA"
+    },
+    {
+      "address": "004060c8",
+      "classification": "original PE import thunk",
+      "bytes": "ff2500044800",
+      "iat_slot": "00480400",
+      "dll": "gdi32.dll",
+      "name": "RestoreDC"
+    },
+    {
+      "address": "004060d0",
+      "classification": "original PE import thunk",
+      "bytes": "ff25fc034800",
+      "iat_slot": "004803fc",
+      "dll": "gdi32.dll",
+      "name": "RoundRect"
+    },
+    {
+      "address": "004060d8",
+      "classification": "original PE import thunk",
+      "bytes": "ff25f8034800",
+      "iat_slot": "004803f8",
+      "dll": "gdi32.dll",
+      "name": "SaveDC"
+    },
+    {
+      "address": "004060e0",
+      "classification": "original PE import thunk",
+      "bytes": "ff25f4034800",
+      "iat_slot": "004803f4",
+      "dll": "gdi32.dll",
+      "name": "SelectObject"
+    },
+    {
+      "address": "004060e8",
+      "classification": "original PE import thunk",
+      "bytes": "ff25f0034800",
+      "iat_slot": "004803f0",
+      "dll": "gdi32.dll",
+      "name": "SelectPalette"
+    },
+    {
+      "address": "004060f0",
+      "classification": "original PE import thunk",
+      "bytes": "ff25ec034800",
+      "iat_slot": "004803ec",
+      "dll": "gdi32.dll",
+      "name": "SetBkColor"
+    },
+    {
+      "address": "004060f8",
+      "classification": "original PE import thunk",
+      "bytes": "ff25e8034800",
+      "iat_slot": "004803e8",
+      "dll": "gdi32.dll",
+      "name": "SetBkMode"
+    },
+    {
+      "address": "00406100",
+      "classification": "original PE import thunk",
+      "bytes": "ff25e4034800",
+      "iat_slot": "004803e4",
+      "dll": "gdi32.dll",
+      "name": "SetPixel"
+    },
+    {
+      "address": "00406108",
+      "classification": "original PE import thunk",
+      "bytes": "ff25e0034800",
+      "iat_slot": "004803e0",
+      "dll": "gdi32.dll",
+      "name": "SetROP2"
+    },
+    {
+      "address": "00406110",
+      "classification": "original PE import thunk",
+      "bytes": "ff25dc034800",
+      "iat_slot": "004803dc",
+      "dll": "gdi32.dll",
+      "name": "SetStretchBltMode"
+    },
+    {
+      "address": "00406118",
+      "classification": "original PE import thunk",
+      "bytes": "ff25d8034800",
+      "iat_slot": "004803d8",
+      "dll": "gdi32.dll",
+      "name": "SetTextColor"
+    },
+    {
+      "address": "00406120",
+      "classification": "original PE import thunk",
+      "bytes": "ff25d4034800",
+      "iat_slot": "004803d4",
+      "dll": "gdi32.dll",
+      "name": "SetViewportOrgEx"
+    },
+    {
+      "address": "00406128",
+      "classification": "original PE import thunk",
+      "bytes": "ff25d0034800",
+      "iat_slot": "004803d0",
+      "dll": "gdi32.dll",
+      "name": "SetWindowOrgEx"
+    },
+    {
+      "address": "00406130",
+      "classification": "original PE import thunk",
+      "bytes": "ff25cc034800",
+      "iat_slot": "004803cc",
+      "dll": "gdi32.dll",
+      "name": "StretchBlt"
+    },
+    {
+      "address": "00406138",
+      "classification": "original PE import thunk",
+      "bytes": "ff25c8034800",
+      "iat_slot": "004803c8",
+      "dll": "gdi32.dll",
+      "name": "StretchDIBits"
+    },
+    {
+      "address": "00406140",
+      "classification": "original PE import thunk",
+      "bytes": "ff25c4034800",
+      "iat_slot": "004803c4",
+      "dll": "gdi32.dll",
+      "name": "TextOutA"
+    },
+    {
+      "address": "00406148",
+      "classification": "original PE import thunk",
+      "bytes": "ff25c0034800",
+      "iat_slot": "004803c0",
+      "dll": "gdi32.dll",
+      "name": "UnrealizeObject"
+    },
+    {
+      "address": "00406150",
+      "classification": "original PE import thunk",
+      "bytes": "ff2508074800",
+      "iat_slot": "00480708",
+      "dll": "user32.dll",
+      "name": "AdjustWindowRectEx"
+    },
+    {
+      "address": "00406158",
+      "classification": "original PE import thunk",
+      "bytes": "ff25fc064800",
+      "iat_slot": "004806fc",
+      "dll": "user32.dll",
+      "name": "CharLowerA"
+    },
+    {
+      "address": "00406160",
+      "classification": "original PE import thunk",
+      "bytes": "ff25ec064800",
+      "iat_slot": "004806ec",
+      "dll": "user32.dll",
+      "name": "AppendMenuA"
+    },
+    {
+      "address": "00406168",
+      "classification": "original PE import thunk",
+      "bytes": "ff25e8064800",
+      "iat_slot": "004806e8",
+      "dll": "user32.dll",
+      "name": "AttachThreadInput"
+    },
+    {
+      "address": "00406170",
+      "classification": "original PE import thunk",
+      "bytes": "ff25e4064800",
+      "iat_slot": "004806e4",
+      "dll": "user32.dll",
+      "name": "BeginPaint"
+    },
+    {
+      "address": "00406178",
+      "classification": "original PE import thunk",
+      "bytes": "ff25e0064800",
+      "iat_slot": "004806e0",
+      "dll": "user32.dll",
+      "name": "BringWindowToTop"
+    },
+    {
+      "address": "00406180",
+      "classification": "original PE import thunk",
+      "bytes": "ff25dc064800",
+      "iat_slot": "004806dc",
+      "dll": "user32.dll",
+      "name": "CallNextHookEx"
+    },
+    {
+      "address": "00406188",
+      "classification": "original PE import thunk",
+      "bytes": "ff25d8064800",
+      "iat_slot": "004806d8",
+      "dll": "user32.dll",
+      "name": "CallWindowProcA"
+    },
+    {
+      "address": "00406190",
+      "classification": "original PE import thunk",
+      "bytes": "ff25f8064800",
+      "iat_slot": "004806f8",
+      "dll": "user32.dll",
+      "name": "CharLowerBuffA"
+    },
+    {
+      "address": "00406198",
+      "classification": "original PE import thunk",
+      "bytes": "ff25f4064800",
+      "iat_slot": "004806f4",
+      "dll": "user32.dll",
+      "name": "CharNextA"
+    },
+    {
+      "address": "004061a0",
+      "classification": "original PE import thunk",
+      "bytes": "ff25f0064800",
+      "iat_slot": "004806f0",
+      "dll": "user32.dll",
+      "name": "CharPrevA"
+    },
+    {
+      "address": "004061a8",
+      "classification": "original PE import thunk",
+      "bytes": "ff2504074800",
+      "iat_slot": "00480704",
+      "dll": "user32.dll",
+      "name": "CharToOemBuffA"
+    },
+    {
+      "address": "004061b0",
+      "classification": "original PE import thunk",
+      "bytes": "ff2500074800",
+      "iat_slot": "00480700",
+      "dll": "user32.dll",
+      "name": "CharUpperBuffA"
+    },
+    {
+      "address": "004061b8",
+      "classification": "original PE import thunk",
+      "bytes": "ff25d4064800",
+      "iat_slot": "004806d4",
+      "dll": "user32.dll",
+      "name": "CheckMenuItem"
+    },
+    {
+      "address": "004061c0",
+      "classification": "original PE import thunk",
+      "bytes": "ff25d0064800",
+      "iat_slot": "004806d0",
+      "dll": "user32.dll",
+      "name": "ClientToScreen"
+    },
+    {
+      "address": "004061c8",
+      "classification": "original PE import thunk",
+      "bytes": "ff25cc064800",
+      "iat_slot": "004806cc",
+      "dll": "user32.dll",
+      "name": "CreateIcon"
+    },
+    {
+      "address": "004061d0",
+      "classification": "original PE import thunk",
+      "bytes": "ff25c8064800",
+      "iat_slot": "004806c8",
+      "dll": "user32.dll",
+      "name": "CreateMenu"
+    },
+    {
+      "address": "004061d8",
+      "classification": "original PE import thunk",
+      "bytes": "ff25c4064800",
+      "iat_slot": "004806c4",
+      "dll": "user32.dll",
+      "name": "CreatePopupMenu"
+    },
+    {
+      "address": "004061e0",
+      "classification": "original PE import thunk",
+      "bytes": "ff25c0064800",
+      "iat_slot": "004806c0",
+      "dll": "user32.dll",
+      "name": "CreateWindowExA"
+    },
+    {
+      "address": "004061e8",
+      "classification": "original PE import thunk",
+      "bytes": "ff25bc064800",
+      "iat_slot": "004806bc",
+      "dll": "user32.dll",
+      "name": "DefFrameProcA"
+    },
+    {
+      "address": "004061f0",
+      "classification": "original PE import thunk",
+      "bytes": "ff25b8064800",
+      "iat_slot": "004806b8",
+      "dll": "user32.dll",
+      "name": "DefMDIChildProcA"
+    },
+    {
+      "address": "004061f8",
+      "classification": "original PE import thunk",
+      "bytes": "ff25b4064800",
+      "iat_slot": "004806b4",
+      "dll": "user32.dll",
+      "name": "DefWindowProcA"
+    },
+    {
+      "address": "00406200",
+      "classification": "original PE import thunk",
+      "bytes": "ff25b0064800",
+      "iat_slot": "004806b0",
+      "dll": "user32.dll",
+      "name": "DeleteMenu"
+    },
+    {
+      "address": "00406208",
+      "classification": "original PE import thunk",
+      "bytes": "ff25ac064800",
+      "iat_slot": "004806ac",
+      "dll": "user32.dll",
+      "name": "DestroyCursor"
+    },
+    {
+      "address": "00406210",
+      "classification": "original PE import thunk",
+      "bytes": "ff25a8064800",
+      "iat_slot": "004806a8",
+      "dll": "user32.dll",
+      "name": "DestroyIcon"
+    },
+    {
+      "address": "00406218",
+      "classification": "original PE import thunk",
+      "bytes": "ff25a4064800",
+      "iat_slot": "004806a4",
+      "dll": "user32.dll",
+      "name": "DestroyMenu"
+    },
+    {
+      "address": "00406220",
+      "classification": "original PE import thunk",
+      "bytes": "ff25a0064800",
+      "iat_slot": "004806a0",
+      "dll": "user32.dll",
+      "name": "DestroyWindow"
+    },
+    {
+      "address": "00406228",
+      "classification": "original PE import thunk",
+      "bytes": "ff259c064800",
+      "iat_slot": "0048069c",
+      "dll": "user32.dll",
+      "name": "DispatchMessageA"
+    },
+    {
+      "address": "00406230",
+      "classification": "original PE import thunk",
+      "bytes": "ff2598064800",
+      "iat_slot": "00480698",
+      "dll": "user32.dll",
+      "name": "DrawFocusRect"
+    },
+    {
+      "address": "00406238",
+      "classification": "original PE import thunk",
+      "bytes": "ff2594064800",
+      "iat_slot": "00480694",
+      "dll": "user32.dll",
+      "name": "DrawFrameControl"
+    },
+    {
+      "address": "00406240",
+      "classification": "original PE import thunk",
+      "bytes": "ff2590064800",
+      "iat_slot": "00480690",
+      "dll": "user32.dll",
+      "name": "DrawIcon"
+    },
+    {
+      "address": "00406248",
+      "classification": "original PE import thunk",
+      "bytes": "ff258c064800",
+      "iat_slot": "0048068c",
+      "dll": "user32.dll",
+      "name": "DrawMenuBar"
+    },
+    {
+      "address": "00406250",
+      "classification": "original PE import thunk",
+      "bytes": "ff2588064800",
+      "iat_slot": "00480688",
+      "dll": "user32.dll",
+      "name": "DrawTextA"
+    },
+    {
+      "address": "00406258",
+      "classification": "original PE import thunk",
+      "bytes": "ff2584064800",
+      "iat_slot": "00480684",
+      "dll": "user32.dll",
+      "name": "EnableMenuItem"
+    },
+    {
+      "address": "00406260",
+      "classification": "original PE import thunk",
+      "bytes": "ff2580064800",
+      "iat_slot": "00480680",
+      "dll": "user32.dll",
+      "name": "EnableWindow"
+    },
+    {
+      "address": "00406268",
+      "classification": "original PE import thunk",
+      "bytes": "ff257c064800",
+      "iat_slot": "0048067c",
+      "dll": "user32.dll",
+      "name": "EndPaint"
+    },
+    {
+      "address": "00406270",
+      "classification": "original PE import thunk",
+      "bytes": "ff2578064800",
+      "iat_slot": "00480678",
+      "dll": "user32.dll",
+      "name": "EnumThreadWindows"
+    },
+    {
+      "address": "00406278",
+      "classification": "original PE import thunk",
+      "bytes": "ff2574064800",
+      "iat_slot": "00480674",
+      "dll": "user32.dll",
+      "name": "EnumWindows"
+    },
+    {
+      "address": "00406280",
+      "classification": "original PE import thunk",
+      "bytes": "ff2570064800",
+      "iat_slot": "00480670",
+      "dll": "user32.dll",
+      "name": "EqualRect"
+    },
+    {
+      "address": "00406288",
+      "classification": "original PE import thunk",
+      "bytes": "ff256c064800",
+      "iat_slot": "0048066c",
+      "dll": "user32.dll",
+      "name": "ExitWindowsEx"
+    },
+    {
+      "address": "00406290",
+      "classification": "original PE import thunk",
+      "bytes": "ff2568064800",
+      "iat_slot": "00480668",
+      "dll": "user32.dll",
+      "name": "FillRect"
+    },
+    {
+      "address": "00406298",
+      "classification": "original PE import thunk",
+      "bytes": "ff2564064800",
+      "iat_slot": "00480664",
+      "dll": "user32.dll",
+      "name": "FindWindowA"
+    },
+    {
+      "address": "004062a0",
+      "classification": "original PE import thunk",
+      "bytes": "ff2560064800",
+      "iat_slot": "00480660",
+      "dll": "user32.dll",
+      "name": "FrameRect"
+    },
+    {
+      "address": "004062a8",
+      "classification": "original PE import thunk",
+      "bytes": "ff255c064800",
+      "iat_slot": "0048065c",
+      "dll": "user32.dll",
+      "name": "GetActiveWindow"
+    },
+    {
+      "address": "004062b0",
+      "classification": "original PE import thunk",
+      "bytes": "ff2558064800",
+      "iat_slot": "00480658",
+      "dll": "user32.dll",
+      "name": "GetCapture"
+    },
+    {
+      "address": "004062b8",
+      "classification": "original PE import thunk",
+      "bytes": "ff2554064800",
+      "iat_slot": "00480654",
+      "dll": "user32.dll",
+      "name": "GetClassInfoA"
+    },
+    {
+      "address": "004062c0",
+      "classification": "original PE import thunk",
+      "bytes": "ff2550064800",
+      "iat_slot": "00480650",
+      "dll": "user32.dll",
+      "name": "GetClientRect"
+    },
+    {
+      "address": "004062c8",
+      "classification": "original PE import thunk",
+      "bytes": "ff254c064800",
+      "iat_slot": "0048064c",
+      "dll": "user32.dll",
+      "name": "GetCursor"
+    },
+    {
+      "address": "004062d0",
+      "classification": "original PE import thunk",
+      "bytes": "ff2548064800",
+      "iat_slot": "00480648",
+      "dll": "user32.dll",
+      "name": "GetCursorPos"
+    },
+    {
+      "address": "004062d8",
+      "classification": "original PE import thunk",
+      "bytes": "ff2544064800",
+      "iat_slot": "00480644",
+      "dll": "user32.dll",
+      "name": "GetDC"
+    },
+    {
+      "address": "004062e0",
+      "classification": "original PE import thunk",
+      "bytes": "ff2540064800",
+      "iat_slot": "00480640",
+      "dll": "user32.dll",
+      "name": "GetDCEx"
+    },
+    {
+      "address": "004062e8",
+      "classification": "original PE import thunk",
+      "bytes": "ff253c064800",
+      "iat_slot": "0048063c",
+      "dll": "user32.dll",
+      "name": "GetDesktopWindow"
+    },
+    {
+      "address": "004062f0",
+      "classification": "original PE import thunk",
+      "bytes": "ff2538064800",
+      "iat_slot": "00480638",
+      "dll": "user32.dll",
+      "name": "GetFocus"
+    },
+    {
+      "address": "004062f8",
+      "classification": "original PE import thunk",
+      "bytes": "ff2534064800",
+      "iat_slot": "00480634",
+      "dll": "user32.dll",
+      "name": "GetForegroundWindow"
+    },
+    {
+      "address": "00406300",
+      "classification": "original PE import thunk",
+      "bytes": "ff2530064800",
+      "iat_slot": "00480630",
+      "dll": "user32.dll",
+      "name": "GetIconInfo"
+    },
+    {
+      "address": "00406308",
+      "classification": "original PE import thunk",
+      "bytes": "ff252c064800",
+      "iat_slot": "0048062c",
+      "dll": "user32.dll",
+      "name": "GetKeyNameTextA"
+    },
+    {
+      "address": "00406310",
+      "classification": "original PE import thunk",
+      "bytes": "ff2528064800",
+      "iat_slot": "00480628",
+      "dll": "user32.dll",
+      "name": "GetKeyState"
+    },
+    {
+      "address": "00406318",
+      "classification": "original PE import thunk",
+      "bytes": "ff2524064800",
+      "iat_slot": "00480624",
+      "dll": "user32.dll",
+      "name": "GetLastActivePopup"
+    },
+    {
+      "address": "00406320",
+      "classification": "original PE import thunk",
+      "bytes": "ff2520064800",
+      "iat_slot": "00480620",
+      "dll": "user32.dll",
+      "name": "GetMenu"
+    },
+    {
+      "address": "00406328",
+      "classification": "original PE import thunk",
+      "bytes": "ff251c064800",
+      "iat_slot": "0048061c",
+      "dll": "user32.dll",
+      "name": "GetMenuItemCount"
+    },
+    {
+      "address": "00406330",
+      "classification": "original PE import thunk",
+      "bytes": "ff2518064800",
+      "iat_slot": "00480618",
+      "dll": "user32.dll",
+      "name": "GetMenuState"
+    },
+    {
+      "address": "00406338",
+      "classification": "original PE import thunk",
+      "bytes": "ff2514064800",
+      "iat_slot": "00480614",
+      "dll": "user32.dll",
+      "name": "GetMenuStringA"
+    },
+    {
+      "address": "00406340",
+      "classification": "original PE import thunk",
+      "bytes": "ff2510064800",
+      "iat_slot": "00480610",
+      "dll": "user32.dll",
+      "name": "GetMessageA"
+    },
+    {
+      "address": "00406348",
+      "classification": "original PE import thunk",
+      "bytes": "ff2508064800",
+      "iat_slot": "00480608",
+      "dll": "user32.dll",
+      "name": "GetParent"
+    },
+    {
+      "address": "00406350",
+      "classification": "original PE import thunk",
+      "bytes": "ff2504064800",
+      "iat_slot": "00480604",
+      "dll": "user32.dll",
+      "name": "GetPropA"
+    },
+    {
+      "address": "00406358",
+      "classification": "original PE import thunk",
+      "bytes": "ff2500064800",
+      "iat_slot": "00480600",
+      "dll": "user32.dll",
+      "name": "GetScrollPos"
+    },
+    {
+      "address": "00406360",
+      "classification": "original PE import thunk",
+      "bytes": "ff25fc054800",
+      "iat_slot": "004805fc",
+      "dll": "user32.dll",
+      "name": "GetSubMenu"
+    },
+    {
+      "address": "00406368",
+      "classification": "original PE import thunk",
+      "bytes": "ff25f8054800",
+      "iat_slot": "004805f8",
+      "dll": "user32.dll",
+      "name": "GetSysColor"
+    },
+    {
+      "address": "00406370",
+      "classification": "original PE import thunk",
+      "bytes": "ff25f4054800",
+      "iat_slot": "004805f4",
+      "dll": "user32.dll",
+      "name": "GetSystemMenu"
+    },
+    {
+      "address": "00406378",
+      "classification": "original PE import thunk",
+      "bytes": "ff25f0054800",
+      "iat_slot": "004805f0",
+      "dll": "user32.dll",
+      "name": "GetSystemMetrics"
+    },
+    {
+      "address": "00406380",
+      "classification": "original PE import thunk",
+      "bytes": "ff250c064800",
+      "iat_slot": "0048060c",
+      "dll": "user32.dll",
+      "name": "GetWindow"
+    },
+    {
+      "address": "00406388",
+      "classification": "original PE import thunk",
+      "bytes": "ff25ec054800",
+      "iat_slot": "004805ec",
+      "dll": "user32.dll",
+      "name": "GetWindowLongA"
+    },
+    {
+      "address": "00406390",
+      "classification": "original PE import thunk",
+      "bytes": "ff25e8054800",
+      "iat_slot": "004805e8",
+      "dll": "user32.dll",
+      "name": "GetWindowPlacement"
+    },
+    {
+      "address": "00406398",
+      "classification": "original PE import thunk",
+      "bytes": "ff25e4054800",
+      "iat_slot": "004805e4",
+      "dll": "user32.dll",
+      "name": "GetWindowRect"
+    },
+    {
+      "address": "004063a0",
+      "classification": "original PE import thunk",
+      "bytes": "ff25e0054800",
+      "iat_slot": "004805e0",
+      "dll": "user32.dll",
+      "name": "GetWindowRgn"
+    },
+    {
+      "address": "004063a8",
+      "classification": "original PE import thunk",
+      "bytes": "ff25dc054800",
+      "iat_slot": "004805dc",
+      "dll": "user32.dll",
+      "name": "GetWindowTextA"
+    },
+    {
+      "address": "004063b0",
+      "classification": "original PE import thunk",
+      "bytes": "ff25d8054800",
+      "iat_slot": "004805d8",
+      "dll": "user32.dll",
+      "name": "GetWindowThreadProcessId"
+    },
+    {
+      "address": "004063b8",
+      "classification": "original PE import thunk",
+      "bytes": "ff25d4054800",
+      "iat_slot": "004805d4",
+      "dll": "user32.dll",
+      "name": "InflateRect"
+    },
+    {
+      "address": "004063c0",
+      "classification": "original PE import thunk",
+      "bytes": "ff25d0054800",
+      "iat_slot": "004805d0",
+      "dll": "user32.dll",
+      "name": "InsertMenuA"
+    },
+    {
+      "address": "004063c8",
+      "classification": "original PE import thunk",
+      "bytes": "ff25cc054800",
+      "iat_slot": "004805cc",
+      "dll": "user32.dll",
+      "name": "InsertMenuItemA"
+    },
+    {
+      "address": "004063d0",
+      "classification": "original PE import thunk",
+      "bytes": "ff25c8054800",
+      "iat_slot": "004805c8",
+      "dll": "user32.dll",
+      "name": "IntersectRect"
+    },
+    {
+      "address": "004063d8",
+      "classification": "original PE import thunk",
+      "bytes": "ff25c4054800",
+      "iat_slot": "004805c4",
+      "dll": "user32.dll",
+      "name": "InvalidateRect"
+    },
+    {
+      "address": "004063e0",
+      "classification": "original PE import thunk",
+      "bytes": "ff25c0054800",
+      "iat_slot": "004805c0",
+      "dll": "user32.dll",
+      "name": "IsDialogMessageA"
+    },
+    {
+      "address": "004063e8",
+      "classification": "original PE import thunk",
+      "bytes": "ff25bc054800",
+      "iat_slot": "004805bc",
+      "dll": "user32.dll",
+      "name": "IsIconic"
+    },
+    {
+      "address": "004063f0",
+      "classification": "original PE import thunk",
+      "bytes": "ff25b8054800",
+      "iat_slot": "004805b8",
+      "dll": "user32.dll",
+      "name": "IsRectEmpty"
+    },
+    {
+      "address": "004063f8",
+      "classification": "original PE import thunk",
+      "bytes": "ff25b4054800",
+      "iat_slot": "004805b4",
+      "dll": "user32.dll",
+      "name": "IsWindow"
+    },
+    {
+      "address": "00406400",
+      "classification": "original PE import thunk",
+      "bytes": "ff25b0054800",
+      "iat_slot": "004805b0",
+      "dll": "user32.dll",
+      "name": "IsWindowEnabled"
+    },
+    {
+      "address": "00406408",
+      "classification": "original PE import thunk",
+      "bytes": "ff25ac054800",
+      "iat_slot": "004805ac",
+      "dll": "user32.dll",
+      "name": "IsWindowVisible"
+    },
+    {
+      "address": "00406410",
+      "classification": "original PE import thunk",
+      "bytes": "ff25a8054800",
+      "iat_slot": "004805a8",
+      "dll": "user32.dll",
+      "name": "IsZoomed"
+    },
+    {
+      "address": "00406418",
+      "classification": "original PE import thunk",
+      "bytes": "ff25a4054800",
+      "iat_slot": "004805a4",
+      "dll": "user32.dll",
+      "name": "KillTimer"
+    },
+    {
+      "address": "00406420",
+      "classification": "original PE import thunk",
+      "bytes": "ff25a0054800",
+      "iat_slot": "004805a0",
+      "dll": "user32.dll",
+      "name": "LoadBitmapA"
+    },
+    {
+      "address": "00406428",
+      "classification": "original PE import thunk",
+      "bytes": "ff259c054800",
+      "iat_slot": "0048059c",
+      "dll": "user32.dll",
+      "name": "LoadCursorA"
+    },
+    {
+      "address": "00406430",
+      "classification": "original PE import thunk",
+      "bytes": "ff2598054800",
+      "iat_slot": "00480598",
+      "dll": "user32.dll",
+      "name": "LoadIconA"
+    },
+    {
+      "address": "00406438",
+      "classification": "original PE import thunk",
+      "bytes": "ff2594054800",
+      "iat_slot": "00480594",
+      "dll": "user32.dll",
+      "name": "LoadStringA"
+    },
+    {
+      "address": "00406440",
+      "classification": "original PE import thunk",
+      "bytes": "ff2590054800",
+      "iat_slot": "00480590",
+      "dll": "user32.dll",
+      "name": "MapVirtualKeyA"
+    },
+    {
+      "address": "00406448",
+      "classification": "original PE import thunk",
+      "bytes": "ff258c054800",
+      "iat_slot": "0048058c",
+      "dll": "user32.dll",
+      "name": "MapWindowPoints"
+    },
+    {
+      "address": "00406450",
+      "classification": "original PE import thunk",
+      "bytes": "ff2588054800",
+      "iat_slot": "00480588",
+      "dll": "user32.dll",
+      "name": "MessageBeep"
+    },
+    {
+      "address": "00406458",
+      "classification": "original PE import thunk",
+      "bytes": "ff2584054800",
+      "iat_slot": "00480584",
+      "dll": "user32.dll",
+      "name": "MessageBoxA"
+    },
+    {
+      "address": "00406460",
+      "classification": "original PE import thunk",
+      "bytes": "ff2580054800",
+      "iat_slot": "00480580",
+      "dll": "user32.dll",
+      "name": "MsgWaitForMultipleObjects"
+    },
+    {
+      "address": "00406468",
+      "classification": "original PE import thunk",
+      "bytes": "ff257c054800",
+      "iat_slot": "0048057c",
+      "dll": "user32.dll",
+      "name": "OemToCharA"
+    },
+    {
+      "address": "00406470",
+      "classification": "original PE import thunk",
+      "bytes": "ff2578054800",
+      "iat_slot": "00480578",
+      "dll": "user32.dll",
+      "name": "OemToCharBuffA"
+    },
+    {
+      "address": "00406478",
+      "classification": "original PE import thunk",
+      "bytes": "ff2574054800",
+      "iat_slot": "00480574",
+      "dll": "user32.dll",
+      "name": "OffsetRect"
+    },
+    {
+      "address": "00406480",
+      "classification": "original PE import thunk",
+      "bytes": "ff2570054800",
+      "iat_slot": "00480570",
+      "dll": "user32.dll",
+      "name": "PeekMessageA"
+    },
+    {
+      "address": "00406488",
+      "classification": "original PE import thunk",
+      "bytes": "ff256c054800",
+      "iat_slot": "0048056c",
+      "dll": "user32.dll",
+      "name": "PostMessageA"
+    },
+    {
+      "address": "00406490",
+      "classification": "original PE import thunk",
+      "bytes": "ff2568054800",
+      "iat_slot": "00480568",
+      "dll": "user32.dll",
+      "name": "PostQuitMessage"
+    },
+    {
+      "address": "00406498",
+      "classification": "original PE import thunk",
+      "bytes": "ff2564054800",
+      "iat_slot": "00480564",
+      "dll": "user32.dll",
+      "name": "PtInRect"
+    },
+    {
+      "address": "004064a0",
+      "classification": "original PE import thunk",
+      "bytes": "ff2560054800",
+      "iat_slot": "00480560",
+      "dll": "user32.dll",
+      "name": "RegisterClassA"
+    },
+    {
+      "address": "004064a8",
+      "classification": "original PE import thunk",
+      "bytes": "ff255c054800",
+      "iat_slot": "0048055c",
+      "dll": "user32.dll",
+      "name": "RegisterWindowMessageA"
+    },
+    {
+      "address": "004064b0",
+      "classification": "original PE import thunk",
+      "bytes": "ff2558054800",
+      "iat_slot": "00480558",
+      "dll": "user32.dll",
+      "name": "ReleaseCapture"
+    },
+    {
+      "address": "004064b8",
+      "classification": "original PE import thunk",
+      "bytes": "ff2554054800",
+      "iat_slot": "00480554",
+      "dll": "user32.dll",
+      "name": "ReleaseDC"
+    },
+    {
+      "address": "004064c0",
+      "classification": "original PE import thunk",
+      "bytes": "ff2550054800",
+      "iat_slot": "00480550",
+      "dll": "user32.dll",
+      "name": "RemoveMenu"
+    },
+    {
+      "address": "004064c8",
+      "classification": "original PE import thunk",
+      "bytes": "ff254c054800",
+      "iat_slot": "0048054c",
+      "dll": "user32.dll",
+      "name": "RemovePropA"
+    },
+    {
+      "address": "004064d0",
+      "classification": "original PE import thunk",
+      "bytes": "ff2548054800",
+      "iat_slot": "00480548",
+      "dll": "user32.dll",
+      "name": "ScreenToClient"
+    },
+    {
+      "address": "004064d8",
+      "classification": "original PE import thunk",
+      "bytes": "ff2544054800",
+      "iat_slot": "00480544",
+      "dll": "user32.dll",
+      "name": "ScrollWindow"
+    },
+    {
+      "address": "004064e0",
+      "classification": "original PE import thunk",
+      "bytes": "ff2540054800",
+      "iat_slot": "00480540",
+      "dll": "user32.dll",
+      "name": "SendMessageA"
+    },
+    {
+      "address": "004064e8",
+      "classification": "original PE import thunk",
+      "bytes": "ff253c054800",
+      "iat_slot": "0048053c",
+      "dll": "user32.dll",
+      "name": "SendNotifyMessageA"
+    },
+    {
+      "address": "004064f0",
+      "classification": "original PE import thunk",
+      "bytes": "ff2538054800",
+      "iat_slot": "00480538",
+      "dll": "user32.dll",
+      "name": "SetActiveWindow"
+    },
+    {
+      "address": "004064f8",
+      "classification": "original PE import thunk",
+      "bytes": "ff2534054800",
+      "iat_slot": "00480534",
+      "dll": "user32.dll",
+      "name": "SetCapture"
+    },
+    {
+      "address": "00406500",
+      "classification": "original PE import thunk",
+      "bytes": "ff2530054800",
+      "iat_slot": "00480530",
+      "dll": "user32.dll",
+      "name": "SetCursor"
+    },
+    {
+      "address": "00406508",
+      "classification": "original PE import thunk",
+      "bytes": "ff252c054800",
+      "iat_slot": "0048052c",
+      "dll": "user32.dll",
+      "name": "SetFocus"
+    },
+    {
+      "address": "00406510",
+      "classification": "original PE import thunk",
+      "bytes": "ff2528054800",
+      "iat_slot": "00480528",
+      "dll": "user32.dll",
+      "name": "SetForegroundWindow"
+    },
+    {
+      "address": "00406518",
+      "classification": "original PE import thunk",
+      "bytes": "ff2524054800",
+      "iat_slot": "00480524",
+      "dll": "user32.dll",
+      "name": "SetMenu"
+    },
+    {
+      "address": "00406520",
+      "classification": "original PE import thunk",
+      "bytes": "ff2520054800",
+      "iat_slot": "00480520",
+      "dll": "user32.dll",
+      "name": "SetPropA"
+    },
+    {
+      "address": "00406528",
+      "classification": "original PE import thunk",
+      "bytes": "ff251c054800",
+      "iat_slot": "0048051c",
+      "dll": "user32.dll",
+      "name": "SetRect"
+    },
+    {
+      "address": "00406530",
+      "classification": "original PE import thunk",
+      "bytes": "ff2518054800",
+      "iat_slot": "00480518",
+      "dll": "user32.dll",
+      "name": "SetScrollInfo"
+    },
+    {
+      "address": "00406538",
+      "classification": "original PE import thunk",
+      "bytes": "ff2514054800",
+      "iat_slot": "00480514",
+      "dll": "user32.dll",
+      "name": "SetScrollPos"
+    },
+    {
+      "address": "00406540",
+      "classification": "original PE import thunk",
+      "bytes": "ff2510054800",
+      "iat_slot": "00480510",
+      "dll": "user32.dll",
+      "name": "SetTimer"
+    },
+    {
+      "address": "00406548",
+      "classification": "original PE import thunk",
+      "bytes": "ff250c054800",
+      "iat_slot": "0048050c",
+      "dll": "user32.dll",
+      "name": "SetWindowLongA"
+    },
+    {
+      "address": "00406550",
+      "classification": "original PE import thunk",
+      "bytes": "ff2508054800",
+      "iat_slot": "00480508",
+      "dll": "user32.dll",
+      "name": "SetWindowPlacement"
+    },
+    {
+      "address": "00406558",
+      "classification": "original PE import thunk",
+      "bytes": "ff2504054800",
+      "iat_slot": "00480504",
+      "dll": "user32.dll",
+      "name": "SetWindowPos"
+    },
+    {
+      "address": "00406560",
+      "classification": "original PE import thunk",
+      "bytes": "ff2500054800",
+      "iat_slot": "00480500",
+      "dll": "user32.dll",
+      "name": "SetWindowTextA"
+    },
+    {
+      "address": "00406568",
+      "classification": "original PE import thunk",
+      "bytes": "ff25fc044800",
+      "iat_slot": "004804fc",
+      "dll": "user32.dll",
+      "name": "SetWindowsHookExA"
+    },
+    {
+      "address": "00406570",
+      "classification": "original PE import thunk",
+      "bytes": "ff25f8044800",
+      "iat_slot": "004804f8",
+      "dll": "user32.dll",
+      "name": "SetWindowRgn"
+    },
+    {
+      "address": "00406578",
+      "classification": "original PE import thunk",
+      "bytes": "ff25f4044800",
+      "iat_slot": "004804f4",
+      "dll": "user32.dll",
+      "name": "ShowCursor"
+    },
+    {
+      "address": "00406580",
+      "classification": "original PE import thunk",
+      "bytes": "ff25f0044800",
+      "iat_slot": "004804f0",
+      "dll": "user32.dll",
+      "name": "ShowOwnedPopups"
+    },
+    {
+      "address": "00406588",
+      "classification": "original PE import thunk",
+      "bytes": "ff25ec044800",
+      "iat_slot": "004804ec",
+      "dll": "user32.dll",
+      "name": "ShowWindow"
+    },
+    {
+      "address": "00406590",
+      "classification": "original PE import thunk",
+      "bytes": "ff25e8044800",
+      "iat_slot": "004804e8",
+      "dll": "user32.dll",
+      "name": "SystemParametersInfoA"
+    },
+    {
+      "address": "00406598",
+      "classification": "original PE import thunk",
+      "bytes": "ff25e4044800",
+      "iat_slot": "004804e4",
+      "dll": "user32.dll",
+      "name": "TrackPopupMenu"
+    },
+    {
+      "address": "004065a0",
+      "classification": "original PE import thunk",
+      "bytes": "ff25e0044800",
+      "iat_slot": "004804e0",
+      "dll": "user32.dll",
+      "name": "TranslateMDISysAccel"
+    },
+    {
+      "address": "004065a8",
+      "classification": "original PE import thunk",
+      "bytes": "ff25dc044800",
+      "iat_slot": "004804dc",
+      "dll": "user32.dll",
+      "name": "TranslateMessage"
+    },
+    {
+      "address": "004065b0",
+      "classification": "original PE import thunk",
+      "bytes": "ff25d8044800",
+      "iat_slot": "004804d8",
+      "dll": "user32.dll",
+      "name": "UnhookWindowsHookEx"
+    },
+    {
+      "address": "004065b8",
+      "classification": "original PE import thunk",
+      "bytes": "ff25d4044800",
+      "iat_slot": "004804d4",
+      "dll": "user32.dll",
+      "name": "UnregisterClassA"
+    },
+    {
+      "address": "004065c0",
+      "classification": "original PE import thunk",
+      "bytes": "ff25d0044800",
+      "iat_slot": "004804d0",
+      "dll": "user32.dll",
+      "name": "UpdateWindow"
+    },
+    {
+      "address": "004065c8",
+      "classification": "original PE import thunk",
+      "bytes": "ff25cc044800",
+      "iat_slot": "004804cc",
+      "dll": "user32.dll",
+      "name": "WaitForInputIdle"
+    },
+    {
+      "address": "004065d0",
+      "classification": "original PE import thunk",
+      "bytes": "ff25c8044800",
+      "iat_slot": "004804c8",
+      "dll": "user32.dll",
+      "name": "WaitMessage"
+    },
+    {
+      "address": "004065d8",
+      "classification": "original PE import thunk",
+      "bytes": "ff25c4044800",
+      "iat_slot": "004804c4",
+      "dll": "user32.dll",
+      "name": "WinHelpA"
+    },
+    {
+      "address": "004065e0",
+      "classification": "original PE import thunk",
+      "bytes": "ff25c0044800",
+      "iat_slot": "004804c0",
+      "dll": "user32.dll",
+      "name": "WindowFromPoint"
+    },
+    {
+      "address": "0040a00c",
+      "classification": "original PE import thunk",
+      "bytes": "ff2548074800",
+      "iat_slot": "00480748",
+      "dll": "comctl32.dll",
+      "name": "InitCommonControls"
+    },
+    {
+      "address": "0040a014",
+      "classification": "original PE import thunk",
+      "bytes": "ff2544074800",
+      "iat_slot": "00480744",
+      "dll": "comctl32.dll",
+      "name": "ImageList_Create"
+    },
+    {
+      "address": "0040a01c",
+      "classification": "original PE import thunk",
+      "bytes": "ff2540074800",
+      "iat_slot": "00480740",
+      "dll": "comctl32.dll",
+      "name": "ImageList_Destroy"
+    },
+    {
+      "address": "0040a024",
+      "classification": "original PE import thunk",
+      "bytes": "ff253c074800",
+      "iat_slot": "0048073c",
+      "dll": "comctl32.dll",
+      "name": "ImageList_ReplaceIcon"
+    },
+    {
+      "address": "0040a02c",
+      "classification": "original PE import thunk",
+      "bytes": "ff2538074800",
+      "iat_slot": "00480738",
+      "dll": "comctl32.dll",
+      "name": "ImageList_SetBkColor"
+    },
+    {
+      "address": "0040a040",
+      "classification": "original PE import thunk",
+      "bytes": "ff2534074800",
+      "iat_slot": "00480734",
+      "dll": "comctl32.dll",
+      "name": "ImageList_DrawEx"
+    },
+    {
+      "address": "0040a048",
+      "classification": "original PE import thunk",
+      "bytes": "ff2530074800",
+      "iat_slot": "00480730",
+      "dll": "comctl32.dll",
+      "name": "ImageList_BeginDrag"
+    },
+    {
+      "address": "0040a050",
+      "classification": "original PE import thunk",
+      "bytes": "ff252c074800",
+      "iat_slot": "0048072c",
+      "dll": "comctl32.dll",
+      "name": "ImageList_EndDrag"
+    },
+    {
+      "address": "0040a058",
+      "classification": "original PE import thunk",
+      "bytes": "ff2528074800",
+      "iat_slot": "00480728",
+      "dll": "comctl32.dll",
+      "name": "ImageList_DragEnter"
+    },
+    {
+      "address": "0040a060",
+      "classification": "original PE import thunk",
+      "bytes": "ff2524074800",
+      "iat_slot": "00480724",
+      "dll": "comctl32.dll",
+      "name": "ImageList_DragLeave"
+    },
+    {
+      "address": "0040a068",
+      "classification": "original PE import thunk",
+      "bytes": "ff2520074800",
+      "iat_slot": "00480720",
+      "dll": "comctl32.dll",
+      "name": "ImageList_DragMove"
+    },
+    {
+      "address": "0040a070",
+      "classification": "original PE import thunk",
+      "bytes": "ff251c074800",
+      "iat_slot": "0048071c",
+      "dll": "comctl32.dll",
+      "name": "ImageList_SetDragCursorImage"
+    },
+    {
+      "address": "0040a078",
+      "classification": "original PE import thunk",
+      "bytes": "ff2518074800",
+      "iat_slot": "00480718",
+      "dll": "comctl32.dll",
+      "name": "ImageList_DragShowNolock"
+    },
+    {
+      "address": "0040a080",
+      "classification": "original PE import thunk",
+      "bytes": "ff2514074800",
+      "iat_slot": "00480714",
+      "dll": "comctl32.dll",
+      "name": "ImageList_GetDragImage"
+    },
+    {
+      "address": "0040a088",
+      "classification": "original PE import thunk",
+      "bytes": "ff2510074800",
+      "iat_slot": "00480710",
+      "dll": "comctl32.dll",
+      "name": "ImageList_GetIconSize"
+    },
+    {
+      "address": "0042cde4",
+      "classification": "original PE import thunk",
+      "bytes": "ff2558074800",
+      "iat_slot": "00480758",
+      "dll": "ole32.dll",
+      "name": "CoInitialize"
+    },
+    {
+      "address": "0042cdec",
+      "classification": "original PE import thunk",
+      "bytes": "ff2554074800",
+      "iat_slot": "00480754",
+      "dll": "ole32.dll",
+      "name": "CoUninitialize"
+    },
+    {
+      "address": "0042cdf4",
+      "classification": "original PE import thunk",
+      "bytes": "ff2550074800",
+      "iat_slot": "00480750",
+      "dll": "ole32.dll",
+      "name": "CoCreateInstance"
+    },
+    {
+      "address": "0042cdfc",
+      "classification": "original PE import thunk",
+      "bytes": "ff2568074800",
+      "iat_slot": "00480768",
+      "dll": "oleaut32.dll",
+      "name": "SysFreeString"
+    },
+    {
+      "address": "0042ce04",
+      "classification": "original PE import thunk",
+      "bytes": "ff2564074800",
+      "iat_slot": "00480764",
+      "dll": "oleaut32.dll",
+      "name": "LoadTypeLib"
+    },
+    {
+      "address": "0042ce0c",
+      "classification": "original PE import thunk",
+      "bytes": "ff2560074800",
+      "iat_slot": "00480760",
+      "dll": "oleaut32.dll",
+      "name": "RegisterTypeLib"
+    },
+    {
+      "address": "0042ce24",
+      "classification": "original PE import thunk",
+      "bytes": "ff2574074800",
+      "iat_slot": "00480774",
+      "dll": "shell32.dll",
+      "name": "SHGetFileInfoA"
+    },
+    {
+      "address": "0042ce2c",
+      "classification": "original PE import thunk",
+      "bytes": "ff2570074800",
+      "iat_slot": "00480770",
+      "dll": "shell32.dll",
+      "name": "ShellExecuteA"
+    },
+    {
+      "address": "0042ce34",
+      "classification": "original PE import thunk",
+      "bytes": "ff2588074800",
+      "iat_slot": "00480788",
+      "dll": "shell32.dll",
+      "name": "SHGetMalloc"
+    },
+    {
+      "address": "0042ce3c",
+      "classification": "original PE import thunk",
+      "bytes": "ff2584074800",
+      "iat_slot": "00480784",
+      "dll": "shell32.dll",
+      "name": "SHGetPathFromIDList"
+    },
+    {
+      "address": "0042ce44",
+      "classification": "original PE import thunk",
+      "bytes": "ff2580074800",
+      "iat_slot": "00480780",
+      "dll": "shell32.dll",
+      "name": "SHBrowseForFolder"
+    },
+    {
+      "address": "0042ce4c",
+      "classification": "original PE import thunk",
+      "bytes": "ff257c074800",
+      "iat_slot": "0048077c",
+      "dll": "shell32.dll",
+      "name": "SHChangeNotify"
+    },
+    {
+      "address": "0042e614",
+      "classification": "original PE import thunk",
+      "bytes": "ff2590074800",
+      "iat_slot": "00480790",
+      "dll": "comdlg32.dll",
+      "name": "GetOpenFileNameA"
+    },
+    {
+      "address": "00456120",
+      "classification": "original PE import thunk",
+      "bytes": "ff2598074800",
+      "iat_slot": "00480798",
+      "dll": "advapi32.dll",
+      "name": "AdjustTokenPrivileges"
+    }
+  ],
+  "unclassified": [],
+  "bounded_dispatch": [
+    {
+      "address": "00404723",
+      "dispatcher": "0040471c",
+      "role": "variant comparison",
+      "targets": [
+        "00404743",
+        "0040474a",
+        "0040474f",
+        "00404761",
+        "0040478d",
+        "004047a9",
+        "004047b8",
+        "00404761"
+      ],
+      "evidence": "Original type masked with0xfff and bounded0..17; special0x100 maps8. The18-byte classifier yields0..7. Comparison additionally uses8x8 matrix whose values are0..7. Thus exactly8 DWORD slots are possible; duplicate targets are intentional."
+    },
+    {
+      "address": "004047f3",
+      "dispatcher": "004047ec",
+      "role": "variant negation",
+      "targets": [
+        "00404813",
+        "00404818",
+        "00404819",
+        "00404829",
+        "00404837",
+        "00404829",
+        "00404819",
+        "00404841"
+      ],
+      "evidence": "Original type masked with0xfff and bounded0..17; special0x100 maps8. The18-byte classifier yields0..7. Comparison additionally uses8x8 matrix whose values are0..7. Thus exactly8 DWORD slots are possible; duplicate targets are intentional."
+    }
+  ],
+  "special_diagnostics": [
+    {
+      "address": "0040817e",
+      "classification": "proven unreachable compiler sign correction",
+      "evidence": "MOVZX EAX,CX at408174 restrictsEAX to0..65535. AND EAX,80000003 cannot set sign. JNS408183 is therefore always taken and40817e..408182 cannot execute.",
+      "start": "00408170",
+      "end_exclusive": "004081b0",
+      "sha256": "cb05a8beb7fb973906cdec6a1a5811d1b2aae28770618c1676662a42aad4b0b5",
+      "assembly": "inventory/delphi-engine-evidence/indirect-flow/leap-year-sign-correction.asm"
+    },
+    {
+      "address": "004098ac",
+      "classification": "context-specific constant branch folding",
+      "evidence": "The warning occurs only in inlined tail reached from4097ff where AH=0. Scientific formatting entry409861 setsAH=2b at40987f and retains plus-sign output through4098ac. Original shared tail remains decoded in full.",
+      "start": "00409861",
+      "end_exclusive": "004098d4",
+      "sha256": "0d975a65eb989587a88dc2f17389430d75bdc697dbd6d6570209943d9693fa59",
+      "assembly": "inventory/delphi-engine-evidence/indirect-flow/scientific-exponent-shared-tail.asm"
+    },
+    {
+      "address": "00409c7c",
+      "classification": "real CALL and shared output-digit subroutine",
+      "evidence": "CALL409c95 pushes409c81.409c95..409cd9 returns without popping that return into a data register.409c81 decrements[EBP-28] and loops back toCALL. PIC branch rewriting is incorrect; a separate shared routine must preserve this loop.",
+      "start": "00409c74",
+      "end_exclusive": "00409cda",
+      "sha256": "e16a575c66eedd0f51c1372f0152d59ae865f13dfe061a17a852522ca0315af8",
+      "assembly": "inventory/delphi-engine-evidence/indirect-flow/shared-digit-output.asm"
+    },
+    {
+      "address": "004573ba",
+      "classification": "COM output-pointer mutation and cleanup",
+      "evidence": "QueryInterface call pushes &local[EBP-14],IID47b758,this. The original output pointer is later dereferenced at4573dd..4573e3 and conditionally released at45740a..457418. An untyped indirect call can cause false constant-zero folding; original branch and Release are required.",
+      "start": "004572cc",
+      "end_exclusive": "00457435",
+      "sha256": "6ffdb1f0b4b2aa0d4a739748d290107ad9bb6886a73f268af9cc3808b0a5e4a4",
+      "assembly": "inventory/delphi-engine-evidence/indirect-flow/com-create-query-save-release.asm"
+    }
+  ],
+  "scope": "Original-byte analysis only. Correction status must be checked against the latest canonical export; this report never marks a genuine omission resolved by annotation alone."
+}

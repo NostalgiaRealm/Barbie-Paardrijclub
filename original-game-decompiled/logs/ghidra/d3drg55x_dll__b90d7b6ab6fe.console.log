@@ -1,0 +1,168 @@
+openjdk version "25.0.4.1" 2026-08-18
+OpenJDK Runtime Environment (Red_Hat-25.0.4.1.1-1) (build 25.0.4.1+1)
+OpenJDK 64-Bit Server VM (Red_Hat-25.0.4.1.1-1) (build 25.0.4.1+1, mixed mode)
+INFO  Using log config file: jar:file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (718 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (1467 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release
+INFO  HEADLESS Script Paths:
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/analysis-projects/d3drg55x_dll__b90d7b6ab6fe/analysis (HeadlessAnalyzer)  
+INFO  Creating project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/analysis-projects/d3drg55x_dll__b90d7b6ab6fe/analysis (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/analysis-projects/d3drg55x_dll__b90d7b6ab6fe/analysis (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/d3drg55x.dll (HeadlessAnalyzer)  
+INFO  Using Loader: Portable Executable (PE) (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:32:default:windows (ProgramLoader)  
+INFO  Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64] (ProgramLoader)  
+INFO  Additional info:
+Loading file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/d3drg55x.dll?MD5=91078166b2ae7ba314352fd8db971ce4...
+------------------------------------------------
+
+Searching 7 paths for library ADVAPI32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library D3DRGBXF.DLL...
+Loading file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/d3drgbxf.dll?MD5=2fa0f4364c30eea7e4f4402182964017...
+Created exports file: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/symbols/win32/d3drgbxf.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 7 paths for library KERNEL32.DLL...
+Library not found.
+------------------------------------------------
+
+Applying cached symbols from D3DRGBXF.DLL
+Linking the External Programs of 'd3drg55x.dll' to imported libraries...
+  [KERNEL32.DLL] -> not found in project
+  [D3DRGBXF.DLL] -> not found in project
+  [ADVAPI32.DLL] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: ConfigureAnalysis.java 'standard'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/ConfigureAnalysis.java (HeadlessAnalyzer)  
+INFO  ConfigureAnalysis.java> CONFIGURED analysis mode=standard (GhidraScript)  
+INFO  ANALYZING all memory and code: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/d3drg55x.dll (HeadlessAnalyzer)  
+WARN  Ignoring leading '_' chars on no-return name '___raise_securityfailure' specified in file: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
+WARN  Ignoring leading '_' chars on no-return name '___report_rangecheckfailure' specified in file: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
+INFO  Skipping PDB processing: missing PDB information in program metadata (PdbUniversalAnalyzer)  
+INFO  Packed database cache: /var/tmp/rick-ghidra/packed-db-cache (PackedDatabaseCache)  
+INFO  Applied data type archive: windows_vs12_32 (ApplyDataArchiveAnalyzer)  
+INFO  Applied data type archive: windows_vs12_32 (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.222 secs
+    Apply Data Archives                        0.407 secs
+    Call Convention ID                         0.853 secs
+    Call-Fixup Installer                       0.011 secs
+    Create Address Tables                      0.061 secs
+    Create Address Tables - One Time           0.099 secs
+    Create Function                            0.090 secs
+    Data Reference                             0.086 secs
+    Decompiler Parameter ID                    1.560 secs
+    Decompiler Switch Analysis                 3.170 secs
+    Demangler Microsoft                        0.005 secs
+    Disassemble                                0.278 secs
+    Disassemble Entry Points                   0.088 secs
+    Embedded Media                             0.004 secs
+    External Entry References                  0.000 secs
+    Function ID                                0.161 secs
+    Function Start Pre Search                  0.011 secs
+    Function Start Search                      0.049 secs
+    Function Start Search After Code           0.009 secs
+    Function Start Search After Data           0.019 secs
+    Function Start Search delayed - One Time   0.000 secs
+    Non-Returning Functions - Discovered       0.069 secs
+    Non-Returning Functions - Known            0.001 secs
+    PDB Universal                              0.001 secs
+    Reference                                  0.165 secs
+    Scalar Operand References                  0.237 secs
+    Shared Return Calls                        0.045 secs
+    Stack                                      0.614 secs
+    Subroutine References                      0.333 secs
+    Subroutine References - One Time           0.001 secs
+    WindowsResourceReference                   0.235 secs
+    X86 Function Callee Purge                  0.018 secs
+    x86 Constant Reference Analyzer            0.813 secs
+-----------------------------------------------------
+     Total Time   9 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/d3drg55x.dll (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: RecoverGaps.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/d3drg55x_dll__b90d7b6ab6fe' '1'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/RecoverGaps.java (HeadlessAnalyzer)  
+INFO  RecoverGaps.java> RECOVERGAPS prepass removed_padding=0 switch_parents_fixed=0 unreachable_regions=2 (GhidraScript)  
+WARN  Decompiling 54447579, pcode error at 544475b0: Failed to resolve varnode <Sreg>, index=6 (DecompileCallback)  
+WARN  Decompiling 544475ad, pcode error at 544475b0: Failed to resolve varnode <Sreg>, index=6 (DecompileCallback)  
+INFO  RecoverGaps.java> RECOVERGAPS seeds=0 orphan=325 prologue=1 fragment=23 (GhidraScript)  
+INFO  REPORT: Execute script: ExportModule.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/d3drg55x_dll__b90d7b6ab6fe' '1' '2'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/ExportModule.java (HeadlessAnalyzer)  
+WARN  Decompiling 54447579, pcode error at 544475b0: Failed to resolve varnode <Sreg>, index=6 (DecompileCallback)  
+WARN  Decompiling 544475ad, pcode error at 544475b0: Failed to resolve varnode <Sreg>, index=6 (DecompileCallback)  
+WARN  Decompiling 54447579, pcode error at 544475b0: Failed to resolve varnode <Sreg>, index=6 (DecompileCallback)  
+WARN  Decompiling 54447579, pcode error at 544475b0: Failed to resolve varnode <Sreg>, index=6 (DecompileCallback)  
+WARN  Decompiling 54447579, pcode error at 544475b0: Failed to resolve varnode <Sreg>, index=6 (DecompileCallback)  
+INFO  ExportModule.java> EXPORT COMPLETE functions=630 decompiled=629 assembly_only=1 out=/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/d3drg55x_dll__b90d7b6ab6fe (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/d3drg55x.dll (HeadlessAnalyzer)  
+INFO  -----------------------------------------------------
+    Call Convention ID                         0.000 secs
+    Call-Fixup Installer                       0.002 secs
+    Data Reference                             0.000 secs
+    Decompiler Parameter ID                    1.094 secs
+    Decompiler Switch Analysis                 0.000 secs
+    Function Start Search                      0.004 secs
+    Function Start Search After Code           0.000 secs
+    Function Start Search After Data           0.000 secs
+    Non-Returning Functions - Discovered       0.000 secs
+    Reference                                  0.000 secs
+    Scalar Operand References                  0.000 secs
+    Shared Return Calls                        0.004 secs
+    Stack                                      0.014 secs
+    Subroutine References                      0.000 secs
+    WindowsResourceReference                   0.219 secs
+    X86 Function Callee Purge                  0.003 secs
+    x86 Constant Reference Analyzer            0.002 secs
+-----------------------------------------------------
+     Total Time   1 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Post-analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/d3drg55x.dll (HeadlessAnalyzer)  
+INFO  /d3drg55x.dll: file created (rick) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /d3drg55x.dll (analysis:/d3drg55x.dll) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

@@ -1,0 +1,42 @@
+{
+  "tag": "directx-residual-r7",
+  "input_snapshots": [
+    {
+      "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/directx-recovery/d3drg8x_dll__60f57a34d740/residual-code.tsv",
+      "snapshot": "correction-inputs/code-0-residual-code.tsv",
+      "sha256": "8a29cb912d858265b0327acdba91a22f3b14b4ae65907e87c2647fb438824473"
+    }
+  ],
+  "inputs": {
+    "data": [],
+    "code": [
+      "inventory/directx-recovery/d3drg8x_dll__60f57a34d740/residual-code.tsv"
+    ],
+    "seeds": null,
+    "dispatch": null
+  },
+  "log": "logs/ghidra/d3drg8x_dll__60f57a34d740.directx-residual-r7.log",
+  "summary": {
+    "program": "d3drg8x.dll",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "windows",
+    "image_base": "54440000",
+    "ghidra_version": "12.1.4",
+    "functions": 555,
+    "decompiled": 555,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 118,
+    "instructions": 48509,
+    "executable_bytes": 179200,
+    "executable_bytes_without_instructions": 3687,
+    "gap_padding_bytes": 2507,
+    "gap_defined_data_bytes": 1180,
+    "gap_ambiguous_bytes": 0,
+    "instruction_bytes_outside_functions": 0,
+    "unreachable_after_noreturn_regions": 0,
+    "unreachable_after_noreturn_bytes": 0,
+    "error_bookmarks": 6
+  }
+}

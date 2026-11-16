@@ -1,0 +1,50 @@
+
+/* ==== FUN_0040b6e0 @ 0040b6e0 ==== 
+ * signature: undefined __register FUN_0040b6e0(HKEY param_1, LPCSTR param_2, int * param_3, DWORD param_4, DWORD param_5)
+ * body: 0040b6e0-0040b788
+ */
+
+void FUN_0040b6e0(HKEY param_1,LPCSTR param_2,int *param_3,DWORD param_4,DWORD param_5)
+
+{
+  LSTATUS LVar1;
+  LPBYTE lpData;
+  undefined4 *in_FS_OFFSET;
+  DWORD *lpcbData;
+  undefined4 uStack_2c;
+  code *pcStack_28;
+  code *pcStack_24;
+  undefined4 *local_14;
+  DWORD local_10;
+  DWORD local_c;
+  int *local_8;
+  
+  pcStack_24 = (code *)&stack0xfffffffc;
+  local_14 = (undefined4 *)0x0;
+  pcStack_28 = thunk_FUN_00402de0;
+  uStack_2c = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_2c;
+  local_8 = param_3;
+  LVar1 = RegQueryValueExA(param_1,param_2,(LPDWORD)0x0,&local_c,(LPBYTE)0x0,&local_10);
+  if ((LVar1 == 0) && ((local_c == param_5 || (local_c == param_4)))) {
+    if ((int)local_10 < 2) {
+      FUN_0040317c(local_8);
+    }
+    else {
+      FUN_004034f8((int *)&local_14,local_10 - 1);
+      lpcbData = &local_10;
+      lpData = (LPBYTE)FUN_00403428((int *)&local_14);
+      LVar1 = RegQueryValueExA(param_1,param_2,(LPDWORD)0x0,(LPDWORD)0x0,lpData,lpcbData);
+      if (LVar1 == 0) {
+        FUN_004031cc(local_8,local_14);
+      }
+    }
+  }
+  *in_FS_OFFSET = uStack_2c;
+  pcStack_24 = FUN_0040b790;
+  pcStack_28 = (code *)0x40b788;
+  FUN_0040317c((int *)&local_14);
+  return;
+}
+
+

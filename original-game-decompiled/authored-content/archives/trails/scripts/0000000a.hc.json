@@ -1,0 +1,37 @@
+{
+  "source": {
+    "type": "SCR ",
+    "id": 10,
+    "directory_type_order": 7,
+    "directory_member_order": 10,
+    "directory_entry_offset": 26733376,
+    "offset": 153270,
+    "size": 20,
+    "sha256": "615c85287c6dfc127a9a39839271d1c0d48cbb860f5cf22e4cad6d8807e92138",
+    "name": "ambientwait",
+    "extracted_path": "original-game-decompiled/authored-content/archives/trails/members/SCR_0000000a.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+    "archive_sha256": "6d6e226c4dfc4587f51ac497cc2114d9e91e4d8b43a16676319b84bc563e7ea1"
+  },
+  "statements": [
+    {
+      "offset": 14,
+      "text": "delay_milliseconds(milliseconds=100)",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "100",
+            "literal": 100.0,
+            "symbol": null
+          }
+        }
+      }
+    }
+  ],
+  "branches": [],
+  "source_anomalies": [],
+  "max_linear_expression_stack": 1,
+  "analysis_status": "static expression reconstruction; no runtime execution"
+}

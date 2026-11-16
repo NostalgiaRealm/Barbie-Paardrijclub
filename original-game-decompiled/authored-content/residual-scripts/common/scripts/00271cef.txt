@@ -1,0 +1,50 @@
+HC script v5: None
+Source: original-game-decompiled/original/disc/Resources/common.omt SCR / None, offset 0x271cef
+SHA-256: f725f130e240ed53bc660c3aaff5ff3d65a5af328d7c2a9640af7fbb13f9fc23
+Reconstructed bytecode disassembly. Native opcode names are analyst labels.
+
+0008: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+000e: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+0010: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0016: PUSH_SYMBOL_INDEX 0 ('done', type 0) ; handler 0x459e1e in 0x459cf0
+001a: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+001c: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+001e: PUSH_SYMBOL_INDEX 2 ('', type 1) ; handler 0x459e1e in 0x459cf0
+0022: PUSH_SYMBOL_INDEX 1 ('animName', type 2) ; handler 0x459e1e in 0x459cf0
+0026: ASSIGN_STRING ; handler 0x45a591 in 0x45a570
+0028: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+002a: LOAD_SYMBOL_FLOAT 0 ('done', type 0) ; handler 0x459df4 in 0x459cf0
+002e: LOGICAL_NOT ; handler 0x45a354 in 0x459f40
+0030: PUSH_INT16 134 ; handler 0x459dda in 0x459cf0
+0034: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+0036: PUSH_SYMBOL_INDEX 3 ('preload_getnext', type 1) ; handler 0x459e1e in 0x459cf0
+003a: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+003c: PUSH_SYMBOL_INDEX 1 ('animName', type 2) ; handler 0x459e1e in 0x459cf0
+0040: PUSH_SYMBOL_INDEX 2 ('', type 1) ; handler 0x459e1e in 0x459cf0
+0044: COMPARE_STRINGS_IGNORE_CASE ; handler 0x45a7a6 in 0x45a570
+0046: PUSH_INT16 106 ; handler 0x459dda in 0x459cf0
+004a: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+004c: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0052: PUSH_SYMBOL_INDEX 1 ('animName', type 2) ; handler 0x459e1e in 0x459cf0
+0056: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+005c: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+005e: PUSH_SYMBOL_INDEX 1 ('animName', type 2) ; handler 0x459e1e in 0x459cf0
+0062: HIDE_ANIMATION ; handler 0x45add2 in 0x45a870
+0064: PUSH_INT16 120 ; handler 0x459dda in 0x459cf0
+0068: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+006a: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0070: PUSH_SYMBOL_INDEX 0 ('done', type 0) ; handler 0x459e1e in 0x459cf0
+0074: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+0076: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0078: PUSH_FLOAT32 100 ; handler 0x459db5 in 0x459cf0
+007e: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+0080: PUSH_INT16 42 ; handler 0x459dda in 0x459cf0
+0084: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+
+SYMBOL TABLE
+  0: type=0 name='done'
+  1: type=2 name='animName'
+  2: type=1 name=''
+  3: type=1 name='preload_getnext'
+
+Bytes after parsed symbol table: 0; preserved in JSON/raw member, not executed as part of declared bytecode.

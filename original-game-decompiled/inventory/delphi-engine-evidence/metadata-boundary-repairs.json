@@ -1,0 +1,101 @@
+{
+  "source": "extracted/installer-unpacked/setup-engine.exe",
+  "sha256": "8e6361273d4023693458b7d722633f243ad16f1efc0ee2c7e02f17a54794bb0a",
+  "repairs": [
+    {
+      "start": "0x40ea84",
+      "end_exclusive": "0x40ea87",
+      "owner": "new",
+      "new_original_instructions": [
+        "0040ea84 55 push ebp",
+        "0040ea85 8bec mov ebp, esp"
+      ],
+      "original_bytes": "558bec",
+      "resynchronization": "two consecutive original instruction encodings match existing listing at boundary, or exact RET ends code",
+      "old_listing": [
+        "0040ea86  ec                   IN AL,DX"
+      ]
+    },
+    {
+      "start": "0x41192c",
+      "end_exclusive": "0x411939",
+      "owner": "new",
+      "new_original_instructions": [
+        "0041192c 53 push ebx",
+        "0041192d a1b8e54700 mov eax, dword ptr [0x47e5b8]",
+        "00411932 e8f1a2ffff call 0x40bc28",
+        "00411937 8bd8 mov ebx, eax"
+      ],
+      "original_bytes": "53a1b8e54700e8f1a2ffff8bd8",
+      "resynchronization": "two consecutive original instruction encodings match existing listing at boundary, or exact RET ends code",
+      "old_listing": [
+        "0041192e  b8e54700e8           MOV EAX,0xe80047e5",
+        "00411933  f1                   INT1",
+        "00411934  a2ffff8bd8           MOV [0xd88bffff],AL"
+      ]
+    },
+    {
+      "start": "0x425490",
+      "end_exclusive": "0x425492",
+      "owner": "new",
+      "new_original_instructions": [
+        "00425490 53 push ebx",
+        "00425491 56 push esi"
+      ],
+      "original_bytes": "5356",
+      "resynchronization": "two consecutive original instruction encodings match existing listing at boundary, or exact RET ends code",
+      "old_listing": []
+    },
+    {
+      "start": "0x42a124",
+      "end_exclusive": "0x42a126",
+      "owner": "new",
+      "new_original_instructions": [
+        "0042a124 53 push ebx",
+        "0042a125 56 push esi"
+      ],
+      "original_bytes": "5356",
+      "resynchronization": "two consecutive original instruction encodings match existing listing at boundary, or exact RET ends code",
+      "old_listing": []
+    },
+    {
+      "start": "0x430304",
+      "end_exclusive": "0x43030f",
+      "owner": "new",
+      "new_original_instructions": [
+        "00430304 889018010000 mov byte ptr [eax + 0x118], dl",
+        "0043030a 8b10 mov edx, dword ptr [eax]",
+        "0043030c ff5244 call dword ptr [edx + 0x44]"
+      ],
+      "original_bytes": "8890180100008b10ff5244",
+      "resynchronization": "two consecutive original instruction encodings match existing listing at boundary, or exact RET ends code",
+      "old_listing": [
+        "00430309  008b10ff5244         ADD byte ptr [EBX + 0x4452ff10],CL"
+      ]
+    },
+    {
+      "start": "0x44f500",
+      "end_exclusive": "0x44f514",
+      "owner": "new",
+      "new_original_instructions": [
+        "0044f500 53 push ebx",
+        "0044f501 8bd8 mov ebx, eax",
+        "0044f503 8bc3 mov eax, ebx",
+        "0044f505 e82ed1fdff call 0x42c638",
+        "0044f50a 8bc3 mov eax, ebx",
+        "0044f50c 8b10 mov edx, dword ptr [eax]",
+        "0044f50e ff928c000000 call dword ptr [edx + 0x8c]"
+      ],
+      "original_bytes": "538bd88bc3e82ed1fdff8bc38b10ff928c000000",
+      "resynchronization": "two consecutive original instruction encodings match existing listing at boundary, or exact RET ends code",
+      "old_listing": [
+        "0044f502  d88bc3e82ed1         FMUL float ptr [EBX + 0xd12ee8c3]",
+        "0044f508  fd                   STD",
+        "0044f509  ff8bc38b10ff         DEC dword ptr [EBX + 0xff108bc3]",
+        "0044f50f  92                   XCHG EAX,EDX",
+        "0044f510  8c00                 MOV word ptr [EAX],ES",
+        "0044f512  0000                 ADD byte ptr [EAX],AL"
+      ]
+    }
+  ]
+}

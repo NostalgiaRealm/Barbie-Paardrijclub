@@ -1,0 +1,559 @@
+[
+  {
+    "module": "dplay_dll__7f3978149dd4",
+    "source": "original-game-decompiled/original/disc/DirectX/dplay.dll",
+    "source_sha256": "7f3978149dd401c33ab0cf34bf776d794005dccf8307cce5006710976c6df545",
+    "image_base": "0x60000000",
+    "ranges": [
+      {
+        "start": "600024e0",
+        "end_inclusive": "60002603",
+        "bytes": 292,
+        "sha256": "7637d44c8d9d84aaf9e5b80e546597d187438a920a11dbc2324689663eb5b0c8",
+        "raw_hex": "64a100000000558bec6aff68a81000606850310060506489250000000083ec18c745e0000000005356578965e86888a30060ff15dcb000608b750885f60f84be0000008d46248945e48338000f84af0000006a4056ff15f0b0006085c00f859e000000817e2c6172794b0f8591000000837d0c0075156888a30060ff15d8b00060b857000780e986000000c745fc000000008b4510508b3504b10060ffd68b451450ffd6eb10b801000000c38b65e8c745e001000000c745fcffffffff837de00074126888a30060ff15d8b00060b857000780eb3c8b45e46a006a008b55148b08528b45108b750c5056518b01ff50148bf06888a30060ff15d8b000608bc6eb106888a30060ff15d8b00060b8820077888b4df05f64890d000000005e5b8be55dc21000",
+        "disassembly": "original-game-decompiled/inventory/auxiliary-flow-evidence/directplay/600024e0-60002603.asm",
+        "direct_jump_edges": [
+          {
+            "source": "6000251d",
+            "target": "600025e1",
+            "kind": "je"
+          },
+          {
+            "source": "6000252c",
+            "target": "600025e1",
+            "kind": "je"
+          },
+          {
+            "source": "6000253d",
+            "target": "600025e1",
+            "kind": "jne"
+          },
+          {
+            "source": "6000254a",
+            "target": "600025e1",
+            "kind": "jne"
+          },
+          {
+            "source": "60002554",
+            "target": "6000256b",
+            "kind": "jne"
+          },
+          {
+            "source": "60002566",
+            "target": "600025f1",
+            "kind": "jmp"
+          },
+          {
+            "source": "60002584",
+            "target": "60002596",
+            "kind": "jmp"
+          },
+          {
+            "source": "600025a1",
+            "target": "600025b5",
+            "kind": "je"
+          },
+          {
+            "source": "600025b3",
+            "target": "600025f1",
+            "kind": "jmp"
+          },
+          {
+            "source": "600025df",
+            "target": "600025f1",
+            "kind": "jmp"
+          }
+        ]
+      },
+      {
+        "start": "60003150",
+        "end_inclusive": "6000320c",
+        "bytes": 189,
+        "sha256": "b27700a81fe037095e96d7cf8dd73d8494d36db5cd578edede6e0bb2495407d5",
+        "raw_hex": "558bec83ec0853565755fc8b5d0c8b4508f74004060000000f85820000008945f88b45108945fc8d45f88943fc8b730c8b7b0883feff74618d0c76837c8f0400744556558d6b10ff548f045d5e8b5d0c0bc07433783c8b7b0853e8a9feffff83c4048d6b105653e8defeffff83c4088d0c766a018b448f08e861ffffff8b048f89430cff548f088b7b088d0c768b348feba1b800000000eb1cb801000000eb15558d6b106aff53e89efeffff83c4085db8010000005d5f5e5b8be55dc3",
+        "disassembly": "original-game-decompiled/inventory/auxiliary-flow-evidence/directplay/60003150-6000320c.asm",
+        "direct_jump_edges": [
+          {
+            "source": "60003168",
+            "target": "600031f0",
+            "kind": "jne"
+          },
+          {
+            "source": "60003186",
+            "target": "600031e9",
+            "kind": "je"
+          },
+          {
+            "source": "60003190",
+            "target": "600031d7",
+            "kind": "je"
+          },
+          {
+            "source": "600031a2",
+            "target": "600031d7",
+            "kind": "je"
+          },
+          {
+            "source": "600031a4",
+            "target": "600031e2",
+            "kind": "js"
+          },
+          {
+            "source": "600031e0",
+            "target": "60003183",
+            "kind": "jmp"
+          },
+          {
+            "source": "600031e7",
+            "target": "60003205",
+            "kind": "jmp"
+          },
+          {
+            "source": "600031ee",
+            "target": "60003205",
+            "kind": "jmp"
+          }
+        ]
+      }
+    ],
+    "scope_tables": [
+      {
+        "address": "600010a8",
+        "raw_hex": "ffffffff862500608c250060",
+        "u32_values": [
+          "ffffffff",
+          "60002586",
+          "6000258c"
+        ]
+      }
+    ]
+  },
+  {
+    "module": "dplayx_dll__d31af8884552",
+    "source": "original-game-decompiled/original/disc/DirectX/dplayx.dll",
+    "source_sha256": "d31af8884552fd839661df03b16c0205d35ecdc610e278c2c12c616f28f38924",
+    "image_base": "0x70040000",
+    "ranges": [
+      {
+        "start": "7004ea70",
+        "end_inclusive": "7004ecf3",
+        "bytes": 644,
+        "sha256": "11ca2cb748f37c4047c6784485d0cec0f2e38c305087519e21418ecf9516cac4",
+        "raw_hex": "64a100000000558bec6aff68006506706840a905705033c96489250000000083ec40894de4905356578965e8894dfc8b45083bc1be0000000074038b700485f6742868e400000056ff15b482067085c07518813ee400000075108b460cc1e019c1f81f2540017788eb05b88200778885c07d0cc745fcffffffffe9f4010000837d10007411b878007788c745fcffffffffe9dd0100008b463485c07511b8dc007788c745fcffffffffe9c5010000f64005010f84980100008b461c85c00f847f010000f64004020f84750100008b5d1885db0f845c0100006a0453ff15b482067085c00f854b0100008b7d1485ff7506c703000000008b035057ff15b482067085c07411b857000780c745fcffffffffe95e0100008b450c5056e8d12c000083c40885c07511b896007788c745fcffffffffe93c010000f64004017411b896007788c745fcffffffffe925010000c745fcffffffff8b40345056e8912c000083c40885c0750ab896007788e9030100008b4804f6c102740ab896007788e9f10000008d4de48b40605150e811b5000083c40885c00f8cd90000008b45e450e89d5cffff83c4048945e08b451c85c074088b75e083c60ceb138b45e450e87f5cffff83c4048d34450c0000008b033bf076098933be1e007788eb465057ff15608206708b45e0c7070c000000893385c0742d8d770c8b451c85c074138b45e08b4de4505156e8e760000083c40ceb0d8b45e45056e898bd000083c40889770833f68b45e485c0740950e8638f000083c4048bc6eb3fb857000780c745fcffffffffeb31b80a007788c745fcffffffffeb23b801400080c745fcffffffffeb15b801000000c38b65e8c745fcffffffffb8570007808b4df05f64890d000000005e5b8be55dc3",
+        "disassembly": "original-game-decompiled/inventory/auxiliary-flow-evidence/directplay/7004ea70-7004ecf3.asm",
+        "direct_jump_edges": [
+          {
+            "source": "7004eaa9",
+            "target": "7004eaae",
+            "kind": "je"
+          },
+          {
+            "source": "7004eab0",
+            "target": "7004eada",
+            "kind": "je"
+          },
+          {
+            "source": "7004eac0",
+            "target": "7004eada",
+            "kind": "jne"
+          },
+          {
+            "source": "7004eac8",
+            "target": "7004eada",
+            "kind": "jne"
+          },
+          {
+            "source": "7004ead8",
+            "target": "7004eadf",
+            "kind": "jmp"
+          },
+          {
+            "source": "7004eae1",
+            "target": "7004eaef",
+            "kind": "jge"
+          },
+          {
+            "source": "7004eaea",
+            "target": "7004ece3",
+            "kind": "jmp"
+          },
+          {
+            "source": "7004eaf3",
+            "target": "7004eb06",
+            "kind": "je"
+          },
+          {
+            "source": "7004eb01",
+            "target": "7004ece3",
+            "kind": "jmp"
+          },
+          {
+            "source": "7004eb0b",
+            "target": "7004eb1e",
+            "kind": "jne"
+          },
+          {
+            "source": "7004eb19",
+            "target": "7004ece3",
+            "kind": "jmp"
+          },
+          {
+            "source": "7004eb22",
+            "target": "7004ecc0",
+            "kind": "je"
+          },
+          {
+            "source": "7004eb2d",
+            "target": "7004ecb2",
+            "kind": "je"
+          },
+          {
+            "source": "7004eb37",
+            "target": "7004ecb2",
+            "kind": "je"
+          },
+          {
+            "source": "7004eb42",
+            "target": "7004eca4",
+            "kind": "je"
+          },
+          {
+            "source": "7004eb53",
+            "target": "7004eca4",
+            "kind": "jne"
+          },
+          {
+            "source": "7004eb5e",
+            "target": "7004eb66",
+            "kind": "jne"
+          },
+          {
+            "source": "7004eb72",
+            "target": "7004eb85",
+            "kind": "je"
+          },
+          {
+            "source": "7004eb80",
+            "target": "7004ece3",
+            "kind": "jmp"
+          },
+          {
+            "source": "7004eb94",
+            "target": "7004eba7",
+            "kind": "jne"
+          },
+          {
+            "source": "7004eba2",
+            "target": "7004ece3",
+            "kind": "jmp"
+          },
+          {
+            "source": "7004ebab",
+            "target": "7004ebbe",
+            "kind": "je"
+          },
+          {
+            "source": "7004ebb9",
+            "target": "7004ece3",
+            "kind": "jmp"
+          },
+          {
+            "source": "7004ebd4",
+            "target": "7004ebe0",
+            "kind": "jne"
+          },
+          {
+            "source": "7004ebdb",
+            "target": "7004ece3",
+            "kind": "jmp"
+          },
+          {
+            "source": "7004ebe6",
+            "target": "7004ebf2",
+            "kind": "je"
+          },
+          {
+            "source": "7004ebed",
+            "target": "7004ece3",
+            "kind": "jmp"
+          },
+          {
+            "source": "7004ec04",
+            "target": "7004ece3",
+            "kind": "jl"
+          },
+          {
+            "source": "7004ec1e",
+            "target": "7004ec28",
+            "kind": "je"
+          },
+          {
+            "source": "7004ec26",
+            "target": "7004ec3b",
+            "kind": "jmp"
+          },
+          {
+            "source": "7004ec3f",
+            "target": "7004ec4a",
+            "kind": "jbe"
+          },
+          {
+            "source": "7004ec48",
+            "target": "7004ec90",
+            "kind": "jmp"
+          },
+          {
+            "source": "7004ec5f",
+            "target": "7004ec8e",
+            "kind": "je"
+          },
+          {
+            "source": "7004ec69",
+            "target": "7004ec7e",
+            "kind": "je"
+          },
+          {
+            "source": "7004ec7c",
+            "target": "7004ec8b",
+            "kind": "jmp"
+          },
+          {
+            "source": "7004ec95",
+            "target": "7004eca0",
+            "kind": "je"
+          },
+          {
+            "source": "7004eca2",
+            "target": "7004ece3",
+            "kind": "jmp"
+          },
+          {
+            "source": "7004ecb0",
+            "target": "7004ece3",
+            "kind": "jmp"
+          },
+          {
+            "source": "7004ecbe",
+            "target": "7004ece3",
+            "kind": "jmp"
+          },
+          {
+            "source": "7004eccc",
+            "target": "7004ece3",
+            "kind": "jmp"
+          }
+        ]
+      },
+      {
+        "start": "70055fe0",
+        "end_inclusive": "70056110",
+        "bytes": 305,
+        "sha256": "abe244d35fd8b2575ae98d41cae381b8e24876765063eaa9e1d5e23c8c40edba",
+        "raw_hex": "83ec0453568b742414575533ed3bf5750a33c05d5f5e5b83c404c36a1ce88e1b000083c4048bd885db750db80e0007805d5f5e5b83c404c38b44242050e86e1b00008944241483c40485c074398b4424208b7c24108bc8c1e902f3a58bc883e103f3a48b74242485f6746e83feff74698b4424188b484051e8331b000083c4048be885ed753abe0e00078085db740953e88b1b000083c4048b44241085c0740950e87a1b000083c40485ed740955e86d1b000083c4048bc65d5f5e5b83c404c38b4424188bfd8b40408bc8c1e902f3a58bc883e103f3a4eb0233ed8b4424108b4c24208b54242889038b442418894b04896b088953188b404485c075098b442418895844eb168b481485c9740c33c98b40148b501485d275f68958148b4424185d5f5e8b48485b4189484833c083c404c3",
+        "disassembly": "original-game-decompiled/inventory/auxiliary-flow-evidence/directplay/70055fe0-70056110.asm",
+        "direct_jump_edges": [
+          {
+            "source": "70055fef",
+            "target": "70055ffb",
+            "kind": "jne"
+          },
+          {
+            "source": "70056009",
+            "target": "70056018",
+            "kind": "jne"
+          },
+          {
+            "source": "7005602b",
+            "target": "70056066",
+            "kind": "je"
+          },
+          {
+            "source": "70056049",
+            "target": "700560b9",
+            "kind": "je"
+          },
+          {
+            "source": "7005604e",
+            "target": "700560b9",
+            "kind": "je"
+          },
+          {
+            "source": "70056064",
+            "target": "700560a0",
+            "kind": "jne"
+          },
+          {
+            "source": "7005606d",
+            "target": "70056078",
+            "kind": "je"
+          },
+          {
+            "source": "7005607e",
+            "target": "70056089",
+            "kind": "je"
+          },
+          {
+            "source": "7005608b",
+            "target": "70056096",
+            "kind": "je"
+          },
+          {
+            "source": "700560b7",
+            "target": "700560bb",
+            "kind": "jmp"
+          },
+          {
+            "source": "700560db",
+            "target": "700560e6",
+            "kind": "jne"
+          },
+          {
+            "source": "700560e4",
+            "target": "700560fc",
+            "kind": "jmp"
+          },
+          {
+            "source": "700560eb",
+            "target": "700560f9",
+            "kind": "je"
+          },
+          {
+            "source": "700560f7",
+            "target": "700560ef",
+            "kind": "jne"
+          }
+        ]
+      },
+      {
+        "start": "7005a110",
+        "end_inclusive": "7005a185",
+        "bytes": 118,
+        "sha256": "f5fde6595db28c5b95809ff6cffe93e3dfe77abb3b37cf78a155071417b3222b",
+        "raw_hex": "83ec048d44240053566a0450ff15608206708d4c24088b442410516a0150e8cdfeffff83c40c85c07d048bf0eb33a1c87606708b4c241485c08b44240850517410e8dab2feff83c4088bf085f67d10eb10e8daa7feff83c4088bf085f67c0233f68b44240850e8c5fdffff83c4048bc65e5b83c404c3",
+        "disassembly": "original-game-decompiled/inventory/auxiliary-flow-evidence/directplay/7005a110-7005a185.asm",
+        "direct_jump_edges": [
+          {
+            "source": "7005a138",
+            "target": "7005a13e",
+            "kind": "jge"
+          },
+          {
+            "source": "7005a13c",
+            "target": "7005a171",
+            "kind": "jmp"
+          },
+          {
+            "source": "7005a14f",
+            "target": "7005a161",
+            "kind": "je"
+          },
+          {
+            "source": "7005a15d",
+            "target": "7005a16f",
+            "kind": "jge"
+          },
+          {
+            "source": "7005a15f",
+            "target": "7005a171",
+            "kind": "jmp"
+          },
+          {
+            "source": "7005a16d",
+            "target": "7005a171",
+            "kind": "jl"
+          }
+        ]
+      },
+      {
+        "start": "7005a000",
+        "end_inclusive": "7005a029",
+        "bytes": 42,
+        "sha256": "4e655a952ae0c34c5ae5cb1ff2900886af1b597865b56de79d1549548eb4ed48",
+        "raw_hex": "a1c87606708b4c24088b54240485c08b44240c5051527409a1cc760670ff502cc3a1d0760670ff502cc3",
+        "disassembly": "original-game-decompiled/inventory/auxiliary-flow-evidence/directplay/7005a000-7005a029.asm",
+        "direct_jump_edges": [
+          {
+            "source": "7005a016",
+            "target": "7005a021",
+            "kind": "je"
+          }
+        ]
+      },
+      {
+        "start": "70044940",
+        "end_inclusive": "7004499c",
+        "bytes": 93,
+        "sha256": "cff6cb20274e4dc5952c50cee0fbb1f445fe0f02dd12ce303fb6c72ef8087e63",
+        "raw_hex": "53568b7424105785f675108b4c241033c05f5e5bc70100000000c356e84fffffff83c4048d1c450000000053e81f3201008b4c241483c4048bf885ff89017509b80e0007805f5e5bc38bcbc1e902f3a58bcb83e103f3a433c05f5e5bc3",
+        "disassembly": "original-game-decompiled/inventory/auxiliary-flow-evidence/directplay/70044940-7004499c.asm",
+        "direct_jump_edges": [
+          {
+            "source": "70044949",
+            "target": "7004495b",
+            "kind": "jne"
+          },
+          {
+            "source": "7004497e",
+            "target": "70044989",
+            "kind": "jne"
+          }
+        ]
+      },
+      {
+        "start": "70045430",
+        "end_inclusive": "7004548a",
+        "bytes": 91,
+        "sha256": "4af7bb999604ef5a59ecfa2aef5b2f5b39d23ec146aa3edd3a3c90badff82579",
+        "raw_hex": "56578b74241085f6750f8b4c240c33c05f5ec70100000000c38bfeb9ffffffff2bc0f2aef7d18bf98d044d0000000050e82b2701008b4c241083c40485c09089017508b80e0007805f5ec3575650e81df9000083c40c33c05f5ec3",
+        "disassembly": "original-game-decompiled/inventory/auxiliary-flow-evidence/directplay/70045430-7004548a.asm",
+        "direct_jump_edges": [
+          {
+            "source": "70045438",
+            "target": "70045449",
+            "kind": "jne"
+          },
+          {
+            "source": "70045471",
+            "target": "7004547b",
+            "kind": "jne"
+          }
+        ]
+      },
+      {
+        "start": "70057c00",
+        "end_inclusive": "70057c23",
+        "bytes": 36,
+        "sha256": "6ce376ea58a90872ad6884dfbfca27604681c69f201aed2260654e1d77ed084b",
+        "raw_hex": "68e07c0670ff15b08206708b44240450e88b0cffff83c40468e07c0670ff15a8820670c3",
+        "disassembly": "original-game-decompiled/inventory/auxiliary-flow-evidence/directplay/70057c00-70057c23.asm",
+        "direct_jump_edges": []
+      },
+      {
+        "start": "700488a0",
+        "end_inclusive": "700488b9",
+        "bytes": 26,
+        "sha256": "07124d035c40af42d662ba36c39a0b81de7babd6e4a6ddb637d816d08ee6f9ac",
+        "raw_hex": "8b4424045385c0740f506a00a19076067050ff15448206705bc3",
+        "disassembly": "original-game-decompiled/inventory/auxiliary-flow-evidence/directplay/700488a0-700488b9.asm",
+        "direct_jump_edges": [
+          {
+            "source": "700488a7",
+            "target": "700488b8",
+            "kind": "je"
+          }
+        ]
+      }
+    ],
+    "scope_tables": [
+      {
+        "address": "70066500",
+        "raw_hex": "ffffffffceec0470d4ec0470",
+        "u32_values": [
+          "ffffffff",
+          "7004ecce",
+          "7004ecd4"
+        ]
+      }
+    ]
+  }
+]

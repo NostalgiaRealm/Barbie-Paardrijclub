@@ -1,0 +1,50 @@
+{
+  "tag": "toolbar-construction-native-abi",
+  "input_snapshots": [
+    {
+      "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/game-runtime-flow/toolbar-construction-prototypes.tsv",
+      "snapshot": "correction-inputs/function-prototypes-0-toolbar-construction-prototypes.tsv",
+      "sha256": "d29e7ad061dc048238ea3129e11e30e45ad7a43aaa563333a3fe5f87af4c6079"
+    },
+    {
+      "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/game-runtime-flow/toolbar-construction-call-prototypes.tsv",
+      "snapshot": "correction-inputs/call-prototypes-0-toolbar-construction-call-prototypes.tsv",
+      "sha256": "328095328ed8e5b5ff12a4e010f2ba8c0db4994645a3904c39d178bcd2402c2a"
+    }
+  ],
+  "inputs": {
+    "call_prototypes": [
+      "inventory/game-runtime-flow/toolbar-construction-call-prototypes.tsv"
+    ],
+    "graph": [],
+    "manual_calls": [],
+    "jumps": [],
+    "data": [],
+    "code": [],
+    "seeds": null
+  },
+  "log": "logs/ghidra/brc_exe__8ee045a38189.toolbar-construction-native-abi.log",
+  "summary": {
+    "program": "brc.exe",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "windows",
+    "image_base": "00400000",
+    "ghidra_version": "12.1.4",
+    "functions": 6823,
+    "decompiled": 6823,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 2213,
+    "instructions": 1181820,
+    "executable_bytes": 4124672,
+    "executable_bytes_without_instructions": 57572,
+    "gap_padding_bytes": 32289,
+    "gap_defined_data_bytes": 2685,
+    "gap_ambiguous_bytes": 4112,
+    "instruction_bytes_outside_functions": 4,
+    "unreachable_after_noreturn_regions": 0,
+    "unreachable_after_noreturn_bytes": 0,
+    "error_bookmarks": 334
+  }
+}

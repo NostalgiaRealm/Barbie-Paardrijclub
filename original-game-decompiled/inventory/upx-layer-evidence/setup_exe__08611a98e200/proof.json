@@ -1,0 +1,39 @@
+{
+  "packed_id": "setup_exe__08611a98e200",
+  "unpacked_id": "setup_exe__843c7b1dfc22",
+  "packed_sha256": "08611a98e2003a99089b466e75a318d77dea8ba8240bd990959a91f9bdad056d",
+  "unpacked_sha256": "843c7b1dfc2296abea88ca8c4b73e01601f86adfeb56134bfee7965fe6c4c667",
+  "header_offset": 992,
+  "version": 12,
+  "method": 2,
+  "filter": 38,
+  "filter_parameter": 0,
+  "compressed_start": "00413000",
+  "compressed_end_exclusive": "00419c9b",
+  "compressed_size": 27803,
+  "decoded_size": 96218,
+  "uncompressed_adler32": "dd340945",
+  "compressed_adler32": "2e403c61",
+  "original_file_size_without_overlay": 69120,
+  "entry": "00419ca0",
+  "decode_stop": "00419d72",
+  "filter_stop": "00419da6",
+  "stub_end_exclusive": "00419df4",
+  "transfer_instruction": "00419def",
+  "restored_entry": "0040c650",
+  "tls": {
+    "directory": "00419df4",
+    "start": "00419e0c",
+    "end": "00419e14",
+    "index": "0040f3d0",
+    "callbacks": 0
+  },
+  "restored_executable_sections": [
+    {
+      "section": "CODE",
+      "size": 48640,
+      "sha256": "688989c7fd61ce9a376d3e5b7304131e6080a6e60d91dfc4f561619bc18ec41c"
+    }
+  ],
+  "validation": "Original decoder consumed exact header length; both Adler checks pass; filtered executable bytes exactly match separately UPX-unpacked input."
+}

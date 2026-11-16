@@ -1,0 +1,619 @@
+{
+  "status": "packed resource directory retained; do not decode logical RVAs before native unpacking",
+  "verified_layer": {
+    "packed_id": "setup-engine-packed_exe__044c41ce4e03",
+    "unpacked_id": "setup-engine_exe__8e6361273d40",
+    "packed_sha256": "044c41ce4e03bc0a45c9b5361e8a4b47a317a65b9491fe91db96880ae73db122",
+    "unpacked_sha256": "8e6361273d4023693458b7d722633f243ad16f1efc0ee2c7e02f17a54794bb0a",
+    "header_offset": 992,
+    "version": 12,
+    "method": 5,
+    "filter": 38,
+    "filter_parameter": 29,
+    "compressed_start": "0046d000",
+    "compressed_end_exclusive": "004a038d",
+    "compressed_size": 209805,
+    "decoded_size": 649836,
+    "uncompressed_adler32": "5ffdf634",
+    "compressed_adler32": "4448612d",
+    "original_file_size_without_overlay": 586240,
+    "entry": "004a0390",
+    "decode_stop": "004a047e",
+    "filter_stop": "004a04b2",
+    "stub_end_exclusive": "004a0500",
+    "transfer_instruction": "004a04fb",
+    "restored_entry": "00479e34",
+    "tls": {
+      "directory": "004a0500",
+      "start": "004a0518",
+      "end": "004a0520",
+      "index": "0047e3d0",
+      "callbacks": 0
+    },
+    "restored_executable_sections": [
+      {
+        "section": "CODE",
+        "size": 496128,
+        "sha256": "fb715b45da943e8d2b75477159d064796109a2d2978b39cb057ebfc8d467b1ea"
+      }
+    ],
+    "validation": "Original decoder consumed exact header length; both Adler checks pass; filtered executable bytes exactly match separately UPX-unpacked input."
+  },
+  "logical_resources": [
+    {
+      "type": "CURSOR",
+      "name": "1",
+      "lang": 0,
+      "restored_rva": 578552,
+      "size": 308
+    },
+    {
+      "type": "CURSOR",
+      "name": "2",
+      "lang": 0,
+      "restored_rva": 578860,
+      "size": 308
+    },
+    {
+      "type": "CURSOR",
+      "name": "3",
+      "lang": 0,
+      "restored_rva": 579168,
+      "size": 308
+    },
+    {
+      "type": "CURSOR",
+      "name": "4",
+      "lang": 0,
+      "restored_rva": 579476,
+      "size": 308
+    },
+    {
+      "type": "CURSOR",
+      "name": "5",
+      "lang": 0,
+      "restored_rva": 579784,
+      "size": 308
+    },
+    {
+      "type": "CURSOR",
+      "name": "6",
+      "lang": 0,
+      "restored_rva": 580092,
+      "size": 308
+    },
+    {
+      "type": "BITMAP",
+      "name": "BBABORT",
+      "lang": 0,
+      "restored_rva": 580400,
+      "size": 464
+    },
+    {
+      "type": "BITMAP",
+      "name": "BBALL",
+      "lang": 0,
+      "restored_rva": 580864,
+      "size": 484
+    },
+    {
+      "type": "BITMAP",
+      "name": "BBCANCEL",
+      "lang": 0,
+      "restored_rva": 581348,
+      "size": 464
+    },
+    {
+      "type": "BITMAP",
+      "name": "BBCLOSE",
+      "lang": 0,
+      "restored_rva": 581812,
+      "size": 464
+    },
+    {
+      "type": "BITMAP",
+      "name": "BBHELP",
+      "lang": 0,
+      "restored_rva": 582276,
+      "size": 464
+    },
+    {
+      "type": "BITMAP",
+      "name": "BBIGNORE",
+      "lang": 0,
+      "restored_rva": 582740,
+      "size": 464
+    },
+    {
+      "type": "BITMAP",
+      "name": "BBNO",
+      "lang": 0,
+      "restored_rva": 583204,
+      "size": 464
+    },
+    {
+      "type": "BITMAP",
+      "name": "BBOK",
+      "lang": 0,
+      "restored_rva": 583668,
+      "size": 464
+    },
+    {
+      "type": "BITMAP",
+      "name": "BBRETRY",
+      "lang": 0,
+      "restored_rva": 584132,
+      "size": 464
+    },
+    {
+      "type": "BITMAP",
+      "name": "BBYES",
+      "lang": 0,
+      "restored_rva": 584596,
+      "size": 464
+    },
+    {
+      "type": "BITMAP",
+      "name": "CDROM",
+      "lang": 0,
+      "restored_rva": 585060,
+      "size": 192
+    },
+    {
+      "type": "BITMAP",
+      "name": "CLOSEDFOLDER",
+      "lang": 0,
+      "restored_rva": 585252,
+      "size": 224
+    },
+    {
+      "type": "BITMAP",
+      "name": "CURRENTFOLDER",
+      "lang": 0,
+      "restored_rva": 585476,
+      "size": 224
+    },
+    {
+      "type": "BITMAP",
+      "name": "DISKIMAGE",
+      "lang": 0,
+      "restored_rva": 585700,
+      "size": 1256
+    },
+    {
+      "type": "BITMAP",
+      "name": "EXECUTABLE",
+      "lang": 0,
+      "restored_rva": 586956,
+      "size": 224
+    },
+    {
+      "type": "BITMAP",
+      "name": "FLOPPY",
+      "lang": 0,
+      "restored_rva": 587180,
+      "size": 192
+    },
+    {
+      "type": "BITMAP",
+      "name": "HARD",
+      "lang": 0,
+      "restored_rva": 587372,
+      "size": 192
+    },
+    {
+      "type": "BITMAP",
+      "name": "KNOWNFILE",
+      "lang": 0,
+      "restored_rva": 587564,
+      "size": 224
+    },
+    {
+      "type": "BITMAP",
+      "name": "NETWORK",
+      "lang": 0,
+      "restored_rva": 587788,
+      "size": 192
+    },
+    {
+      "type": "BITMAP",
+      "name": "NFC_CDROM",
+      "lang": 1033,
+      "restored_rva": 587980,
+      "size": 192
+    },
+    {
+      "type": "BITMAP",
+      "name": "NFC_CDROM95",
+      "lang": 1033,
+      "restored_rva": 588172,
+      "size": 224
+    },
+    {
+      "type": "BITMAP",
+      "name": "NFC_CLOSEDFOLDER",
+      "lang": 1033,
+      "restored_rva": 588396,
+      "size": 224
+    },
+    {
+      "type": "BITMAP",
+      "name": "NFC_CLOSEDFOLDER95",
+      "lang": 1033,
+      "restored_rva": 588620,
+      "size": 216
+    },
+    {
+      "type": "BITMAP",
+      "name": "NFC_CURRENTFOLDER",
+      "lang": 1033,
+      "restored_rva": 588836,
+      "size": 224
+    },
+    {
+      "type": "BITMAP",
+      "name": "NFC_CURRENTFOLDER95",
+      "lang": 1033,
+      "restored_rva": 589060,
+      "size": 216
+    },
+    {
+      "type": "BITMAP",
+      "name": "NFC_FLOPPY",
+      "lang": 1033,
+      "restored_rva": 589276,
+      "size": 192
+    },
+    {
+      "type": "BITMAP",
+      "name": "NFC_FLOPPY95",
+      "lang": 1033,
+      "restored_rva": 589468,
+      "size": 216
+    },
+    {
+      "type": "BITMAP",
+      "name": "NFC_HARD",
+      "lang": 1033,
+      "restored_rva": 589684,
+      "size": 192
+    },
+    {
+      "type": "BITMAP",
+      "name": "NFC_HARD95",
+      "lang": 1033,
+      "restored_rva": 589876,
+      "size": 216
+    },
+    {
+      "type": "BITMAP",
+      "name": "NFC_NETWORK",
+      "lang": 1033,
+      "restored_rva": 590092,
+      "size": 192
+    },
+    {
+      "type": "BITMAP",
+      "name": "NFC_NETWORK95",
+      "lang": 1033,
+      "restored_rva": 590284,
+      "size": 224
+    },
+    {
+      "type": "BITMAP",
+      "name": "NFC_OPENFOLDER",
+      "lang": 1033,
+      "restored_rva": 590508,
+      "size": 224
+    },
+    {
+      "type": "BITMAP",
+      "name": "NFC_OPENFOLDER95",
+      "lang": 1033,
+      "restored_rva": 590732,
+      "size": 216
+    },
+    {
+      "type": "BITMAP",
+      "name": "NFC_RAM",
+      "lang": 1033,
+      "restored_rva": 590948,
+      "size": 192
+    },
+    {
+      "type": "BITMAP",
+      "name": "NFC_RAM95",
+      "lang": 1033,
+      "restored_rva": 591140,
+      "size": 216
+    },
+    {
+      "type": "BITMAP",
+      "name": "OPENFOLDER",
+      "lang": 0,
+      "restored_rva": 591356,
+      "size": 224
+    },
+    {
+      "type": "BITMAP",
+      "name": "RAM",
+      "lang": 0,
+      "restored_rva": 591580,
+      "size": 192
+    },
+    {
+      "type": "BITMAP",
+      "name": "STOPIMAGE",
+      "lang": 0,
+      "restored_rva": 591772,
+      "size": 232
+    },
+    {
+      "type": "BITMAP",
+      "name": "UNKNOWNFILE",
+      "lang": 0,
+      "restored_rva": 592004,
+      "size": 224
+    },
+    {
+      "type": "ICON",
+      "name": "1",
+      "lang": 1043,
+      "restored_rva": 664572,
+      "size": 296
+    },
+    {
+      "type": "ICON",
+      "name": "2",
+      "lang": 1043,
+      "restored_rva": 664872,
+      "size": 1384
+    },
+    {
+      "type": "ICON",
+      "name": "3",
+      "lang": 1043,
+      "restored_rva": 666260,
+      "size": 744
+    },
+    {
+      "type": "ICON",
+      "name": "4",
+      "lang": 1043,
+      "restored_rva": 667008,
+      "size": 2216
+    },
+    {
+      "type": "STRING",
+      "name": "3841",
+      "lang": 0,
+      "restored_rva": 596868,
+      "size": 936
+    },
+    {
+      "type": "STRING",
+      "name": "3842",
+      "lang": 0,
+      "restored_rva": 597804,
+      "size": 840
+    },
+    {
+      "type": "STRING",
+      "name": "3843",
+      "lang": 0,
+      "restored_rva": 598644,
+      "size": 940
+    },
+    {
+      "type": "STRING",
+      "name": "3844",
+      "lang": 0,
+      "restored_rva": 599584,
+      "size": 994
+    },
+    {
+      "type": "STRING",
+      "name": "3845",
+      "lang": 0,
+      "restored_rva": 600580,
+      "size": 564
+    },
+    {
+      "type": "STRING",
+      "name": "3846",
+      "lang": 0,
+      "restored_rva": 601144,
+      "size": 730
+    },
+    {
+      "type": "STRING",
+      "name": "3847",
+      "lang": 0,
+      "restored_rva": 601876,
+      "size": 762
+    },
+    {
+      "type": "STRING",
+      "name": "3848",
+      "lang": 0,
+      "restored_rva": 602640,
+      "size": 514
+    },
+    {
+      "type": "STRING",
+      "name": "3849",
+      "lang": 0,
+      "restored_rva": 603156,
+      "size": 200
+    },
+    {
+      "type": "STRING",
+      "name": "3850",
+      "lang": 0,
+      "restored_rva": 603356,
+      "size": 492
+    },
+    {
+      "type": "STRING",
+      "name": "3851",
+      "lang": 0,
+      "restored_rva": 603848,
+      "size": 634
+    },
+    {
+      "type": "STRING",
+      "name": "3852",
+      "lang": 0,
+      "restored_rva": 604484,
+      "size": 938
+    },
+    {
+      "type": "STRING",
+      "name": "3853",
+      "lang": 0,
+      "restored_rva": 605424,
+      "size": 126
+    },
+    {
+      "type": "STRING",
+      "name": "3873",
+      "lang": 0,
+      "restored_rva": 605552,
+      "size": 876
+    },
+    {
+      "type": "STRING",
+      "name": "4089",
+      "lang": 0,
+      "restored_rva": 606428,
+      "size": 754
+    },
+    {
+      "type": "STRING",
+      "name": "4090",
+      "lang": 0,
+      "restored_rva": 607184,
+      "size": 780
+    },
+    {
+      "type": "STRING",
+      "name": "4091",
+      "lang": 0,
+      "restored_rva": 607964,
+      "size": 718
+    },
+    {
+      "type": "STRING",
+      "name": "4093",
+      "lang": 0,
+      "restored_rva": 608684,
+      "size": 104
+    },
+    {
+      "type": "STRING",
+      "name": "4094",
+      "lang": 0,
+      "restored_rva": 608788,
+      "size": 180
+    },
+    {
+      "type": "STRING",
+      "name": "4095",
+      "lang": 0,
+      "restored_rva": 608968,
+      "size": 174
+    },
+    {
+      "type": "RCDATA",
+      "name": "SHFOLDERDLL",
+      "lang": 1033,
+      "restored_rva": 609144,
+      "size": 23312
+    },
+    {
+      "type": "RCDATA",
+      "name": "TMAINFORM",
+      "lang": 0,
+      "restored_rva": 632456,
+      "size": 308
+    },
+    {
+      "type": "RCDATA",
+      "name": "TNEWDISKFORM",
+      "lang": 0,
+      "restored_rva": 632764,
+      "size": 967
+    },
+    {
+      "type": "RCDATA",
+      "name": "TSELECTLANGUAGEFORM",
+      "lang": 0,
+      "restored_rva": 633732,
+      "size": 789
+    },
+    {
+      "type": "RCDATA",
+      "name": "TWIZARDFORM",
+      "lang": 0,
+      "restored_rva": 634524,
+      "size": 7835
+    },
+    {
+      "type": "GROUP_CURSOR",
+      "name": "32762",
+      "lang": 0,
+      "restored_rva": 642360,
+      "size": 20
+    },
+    {
+      "type": "GROUP_CURSOR",
+      "name": "32763",
+      "lang": 0,
+      "restored_rva": 642380,
+      "size": 20
+    },
+    {
+      "type": "GROUP_CURSOR",
+      "name": "32764",
+      "lang": 0,
+      "restored_rva": 642400,
+      "size": 20
+    },
+    {
+      "type": "GROUP_CURSOR",
+      "name": "32765",
+      "lang": 0,
+      "restored_rva": 642420,
+      "size": 20
+    },
+    {
+      "type": "GROUP_CURSOR",
+      "name": "32766",
+      "lang": 0,
+      "restored_rva": 642440,
+      "size": 20
+    },
+    {
+      "type": "GROUP_CURSOR",
+      "name": "32767",
+      "lang": 0,
+      "restored_rva": 642460,
+      "size": 20
+    },
+    {
+      "type": "GROUP_ICON",
+      "name": "MAINICON",
+      "lang": 1043,
+      "restored_rva": 669228,
+      "size": 62
+    },
+    {
+      "type": "MANIFEST",
+      "name": "1",
+      "lang": 1033,
+      "restored_rva": 669296,
+      "size": 649
+    }
+  ],
+  "unpacked_resource_inventory": "decompiled/setup-engine_exe__8e6361273d40/resources.csv"
+}

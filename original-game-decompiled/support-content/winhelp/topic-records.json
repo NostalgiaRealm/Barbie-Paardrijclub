@@ -1,0 +1,5174 @@
+{
+  "blocks": [
+    {
+      "block": 0,
+      "source_offset": 0,
+      "compressed_bytes": 4084,
+      "decompressed_bytes": 5232,
+      "retained_bytes": 5232,
+      "header": [
+        4294967295,
+        12,
+        0
+      ],
+      "sha256": "2b0532bfbd59f6b681883eb8d012f721550a31edab7ff2b0029303a38856a383"
+    },
+    {
+      "block": 1,
+      "source_offset": 4096,
+      "compressed_bytes": 3066,
+      "decompressed_bytes": 4163,
+      "retained_bytes": 4163,
+      "header": [
+        5101,
+        16396,
+        5052
+      ],
+      "sha256": "2c10cde12d03fae004c6541153d8c60948aa2ef04152cb4ba9a69fba4848a3fc"
+    }
+  ],
+  "records": [
+    {
+      "position": 12,
+      "topic_offset": 0,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 4294967295,
+      "next": 61,
+      "data1_hex": "a6000000ffffffffffffffff00000000ffffffff3d000000b2000000",
+      "decoded_text": "",
+      "record_sha256": "388187903b0712b84fa3340101176ee8e0810db7494a29c131cfc48845848085",
+      "topic_number": 0,
+      "title": ""
+    },
+    {
+      "position": 61,
+      "topic_offset": 0,
+      "kind": 32,
+      "size": 117,
+      "data1_bytes": 25,
+      "data2_expected_bytes": 156,
+      "previous": 12,
+      "next": 178,
+      "data1_hex": "2a803901008000003a009052989a80000080010080000082ff",
+      "decoded_text": "\u0000Lists the game controllers installed on your system. If you want to test, configure, or recalibrate a controller, select it, and then click \u0000Properties\u0000.\u0000\u0000",
+      "record_sha256": "511b459b389227521a4ea405fc4f5dada209d7f0e2b2d16a94f849634b9327a3",
+      "topic_number": 0,
+      "offset_increment": 156,
+      "expanded_format_size": 21,
+      "commands": [
+        {
+          "topic_number": 0,
+          "position": 61,
+          "topic_offset": 0,
+          "format_offset": 14,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 0,
+          "position": 61,
+          "topic_offset": 0,
+          "format_offset": 17,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 0,
+          "position": 61,
+          "topic_offset": 0,
+          "format_offset": 20,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 0,
+          "position": 61,
+          "topic_offset": 0,
+          "format_offset": 23,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 0,
+          "position": 61,
+          "topic_offset": 0,
+          "format_offset": 24,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 178,
+      "topic_offset": 156,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 61,
+      "next": 227,
+      "data1_hex": "70000000ffffffffffffffff01000000ffffffffe300000022010000",
+      "decoded_text": "",
+      "record_sha256": "c418f54327e4f46f738fb183407a5de0bd13edeca47a1c9a54653a7d8a1a8aa7",
+      "topic_number": 1,
+      "title": ""
+    },
+    {
+      "position": 227,
+      "topic_offset": 156,
+      "kind": 32,
+      "size": 63,
+      "data1_bytes": 18,
+      "data2_expected_bytes": 38,
+      "previous": 178,
+      "next": 290,
+      "data1_hex": "1e804c008000003a009052989a80000082ff",
+      "decoded_text": "\u0000Click to add a new game controller.\u0000\u0000",
+      "record_sha256": "1559f13ad5fb4736d14c1d9a6f8eb85845114771e0008332177d7c02edd210fe",
+      "topic_number": 1,
+      "offset_increment": 38,
+      "expanded_format_size": 15,
+      "commands": [
+        {
+          "topic_number": 1,
+          "position": 227,
+          "topic_offset": 156,
+          "format_offset": 13,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 1,
+          "position": 227,
+          "topic_offset": 156,
+          "format_offset": 16,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 1,
+          "position": 227,
+          "topic_offset": 156,
+          "format_offset": 17,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 290,
+      "topic_offset": 194,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 227,
+      "next": 339,
+      "data1_hex": "78000000ffffffffffffffff02000000ffffffff530100009a010000",
+      "decoded_text": "",
+      "record_sha256": "92467d1f6aade272c188d94e80af9bd56eab969a77a24a1a877c7d6e67eba5f8",
+      "topic_number": 2,
+      "title": ""
+    },
+    {
+      "position": 339,
+      "topic_offset": 194,
+      "kind": 32,
+      "size": 71,
+      "data1_bytes": 18,
+      "data2_expected_bytes": 48,
+      "previous": 290,
+      "next": 410,
+      "data1_hex": "1e8060008000003a009052989a80000082ff",
+      "decoded_text": "\u0000Click to remove the selected game controller.\u0000\u0000",
+      "record_sha256": "28d484d216dc5e9cf9c230e46a4455fd281632b2c79feaa0fdd378bfe7199c0c",
+      "topic_number": 2,
+      "offset_increment": 48,
+      "expanded_format_size": 15,
+      "commands": [
+        {
+          "topic_number": 2,
+          "position": 339,
+          "topic_offset": 194,
+          "format_offset": 13,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 2,
+          "position": 339,
+          "topic_offset": 194,
+          "format_offset": 16,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 2,
+          "position": 339,
+          "topic_offset": 194,
+          "format_offset": 17,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 410,
+      "topic_offset": 242,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 339,
+      "next": 459,
+      "data1_hex": "70000000ffffffffffffffff03000000ffffffffcb0100000a020000",
+      "decoded_text": "",
+      "record_sha256": "89cbb1b04b1839893beb501ef424cd44330ae1eb159acc0f41a3f0a6d722726e",
+      "topic_number": 3,
+      "title": ""
+    },
+    {
+      "position": 459,
+      "topic_offset": 242,
+      "kind": 32,
+      "size": 63,
+      "data1_bytes": 18,
+      "data2_expected_bytes": 63,
+      "previous": 410,
+      "next": 522,
+      "data1_hex": "1e807e008000003a009052989a80000082ff",
+      "decoded_text": "\u0000Click to test, configure, or calibrate this game controller.\u0000\u0000",
+      "record_sha256": "074dbbe9d158ef4b7853561ccc608317d058a3ee337a4fa27d74c89b57ea02f4",
+      "topic_number": 3,
+      "offset_increment": 63,
+      "expanded_format_size": 15,
+      "commands": [
+        {
+          "topic_number": 3,
+          "position": 459,
+          "topic_offset": 242,
+          "format_offset": 13,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 3,
+          "position": 459,
+          "topic_offset": 242,
+          "format_offset": 16,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 3,
+          "position": 459,
+          "topic_offset": 242,
+          "format_offset": 17,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 522,
+      "topic_offset": 305,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 459,
+      "next": 571,
+      "data1_hex": "90000000ffffffffffffffff04000000ffffffff3b0200009a020000",
+      "decoded_text": "",
+      "record_sha256": "ffad9425ed7a06dfbce8cdcefc5c0f560d840c28c434e9cc9f771d9dded9e20a",
+      "topic_number": 4,
+      "title": ""
+    },
+    {
+      "position": 571,
+      "topic_offset": 305,
+      "kind": 32,
+      "size": 95,
+      "data1_bytes": 19,
+      "data2_expected_bytes": 136,
+      "previous": 522,
+      "next": 666,
+      "data1_hex": "1e801101008000003a009052989a80000082ff",
+      "decoded_text": "\u0000Lists the controller IDs for each game controller you have installed. You can change the ID that each game controller is assigned to.\u0000\u0000",
+      "record_sha256": "2570803071832698aa390dcc2912e34896c547ab2d56a617786569cdfdf70adb",
+      "topic_number": 4,
+      "offset_increment": 136,
+      "expanded_format_size": 15,
+      "commands": [
+        {
+          "topic_number": 4,
+          "position": 571,
+          "topic_offset": 305,
+          "format_offset": 14,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 4,
+          "position": 571,
+          "topic_offset": 305,
+          "format_offset": 17,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 4,
+          "position": 571,
+          "topic_offset": 305,
+          "format_offset": 18,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 666,
+      "topic_offset": 441,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 571,
+      "next": 715,
+      "data1_hex": "6c000000ffffffffffffffff05000000ffffffffcb02000006030000",
+      "decoded_text": "",
+      "record_sha256": "5fe3ee47a88c5a44334003137cb835187352f827f782c177adf3a248d29674f9",
+      "topic_number": 5,
+      "title": ""
+    },
+    {
+      "position": 715,
+      "topic_offset": 441,
+      "kind": 32,
+      "size": 59,
+      "data1_bytes": 18,
+      "data2_expected_bytes": 55,
+      "previous": 666,
+      "next": 774,
+      "data1_hex": "1e806e008000003a009052989a80000082ff",
+      "decoded_text": "\u0000Lists the game controllers installed on your system.\u0000\u0000",
+      "record_sha256": "8df8078b4e27bb411bc312b88dc7acfa03f92363b67dae040c1ee67839d8c1a3",
+      "topic_number": 5,
+      "offset_increment": 55,
+      "expanded_format_size": 15,
+      "commands": [
+        {
+          "topic_number": 5,
+          "position": 715,
+          "topic_offset": 441,
+          "format_offset": 13,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 5,
+          "position": 715,
+          "topic_offset": 441,
+          "format_offset": 16,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 5,
+          "position": 715,
+          "topic_offset": 441,
+          "format_offset": 17,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 774,
+      "topic_offset": 496,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 715,
+      "next": 823,
+      "data1_hex": "80000000ffffffffffffffff06000000ffffffff3703000086030000",
+      "decoded_text": "",
+      "record_sha256": "5171db8429e4b0c1e87d9f1f05fbca7fcd575462f9ca73ed889ecf3cb3b4ed73",
+      "topic_number": 6,
+      "title": ""
+    },
+    {
+      "position": 823,
+      "topic_offset": 496,
+      "kind": 32,
+      "size": 79,
+      "data1_bytes": 18,
+      "data2_expected_bytes": 84,
+      "previous": 774,
+      "next": 902,
+      "data1_hex": "1e80a8008000003a009052989a80000082ff",
+      "decoded_text": "\u0000Lists the controller IDs and the game controllers currently assigned to each ID. \u0000\u0000",
+      "record_sha256": "8a58208c67d34f94a69455039d0f658cf5978e8f0f149cdf035dda3de5c0c551",
+      "topic_number": 6,
+      "offset_increment": 84,
+      "expanded_format_size": 15,
+      "commands": [
+        {
+          "topic_number": 6,
+          "position": 823,
+          "topic_offset": 496,
+          "format_offset": 13,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 6,
+          "position": 823,
+          "topic_offset": 496,
+          "format_offset": 16,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 6,
+          "position": 823,
+          "topic_offset": 496,
+          "format_offset": 17,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 902,
+      "topic_offset": 580,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 823,
+      "next": 951,
+      "data1_hex": "7d000000ffffffffffffffff07000000ffffffffb703000003040000",
+      "decoded_text": "",
+      "record_sha256": "2037d2ef195b235652a9740b06b8dc6b52838fd3eabbda32cb5a1a4f0282d1c1",
+      "topic_number": 7,
+      "title": ""
+    },
+    {
+      "position": 951,
+      "topic_offset": 580,
+      "kind": 32,
+      "size": 76,
+      "data1_bytes": 18,
+      "data2_expected_bytes": 92,
+      "previous": 902,
+      "next": 1027,
+      "data1_hex": "1e80b8008000003a009052989a80000082ff",
+      "decoded_text": "\u0000Click this after you select a controller ID to change the game controller assigned to it.\u0000\u0000",
+      "record_sha256": "2fbc35c2f4ac69c7f0ed922595be64cdc0abdc8f0f5613348072d2f8b0aee47e",
+      "topic_number": 7,
+      "offset_increment": 92,
+      "expanded_format_size": 15,
+      "commands": [
+        {
+          "topic_number": 7,
+          "position": 951,
+          "topic_offset": 580,
+          "format_offset": 13,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 7,
+          "position": 951,
+          "topic_offset": 580,
+          "format_offset": 16,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 7,
+          "position": 951,
+          "topic_offset": 580,
+          "format_offset": 17,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 1027,
+      "topic_offset": 672,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 951,
+      "next": 1076,
+      "data1_hex": "8d000000ffffffffffffffff08000000ffffffff3404000090040000",
+      "decoded_text": "",
+      "record_sha256": "5d0504f9c232890e49fd7a73352b5e6e6e62910da58f1f4d39b755a0125746e4",
+      "topic_number": 8,
+      "title": ""
+    },
+    {
+      "position": 1076,
+      "topic_offset": 672,
+      "kind": 32,
+      "size": 92,
+      "data1_bytes": 18,
+      "data2_expected_bytes": 88,
+      "previous": 1027,
+      "next": 1168,
+      "data1_hex": "1e80b0008000003a009052989a80000082ff",
+      "decoded_text": "\u0000Choose a port driver from this list for your game controller port if it requires one.\u0000\u0000",
+      "record_sha256": "16f4094ddcaf897185e48fe169228826f02b8c4f3319495008e7a27915379872",
+      "topic_number": 8,
+      "offset_increment": 88,
+      "expanded_format_size": 15,
+      "commands": [
+        {
+          "topic_number": 8,
+          "position": 1076,
+          "topic_offset": 672,
+          "format_offset": 13,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 8,
+          "position": 1076,
+          "topic_offset": 672,
+          "format_offset": 16,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 8,
+          "position": 1076,
+          "topic_offset": 672,
+          "format_offset": 17,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 1168,
+      "topic_offset": 760,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 1076,
+      "next": 1217,
+      "data1_hex": "83000000ffffffffffffffff09000000ffffffffc104000013050000",
+      "decoded_text": "",
+      "record_sha256": "a2f97b8dee3903ecf831f62cb0ca6dc8c2a82ae79033d1544ef0a56e6d449b21",
+      "topic_number": 9,
+      "title": ""
+    },
+    {
+      "position": 1217,
+      "topic_offset": 760,
+      "kind": 32,
+      "size": 82,
+      "data1_bytes": 18,
+      "data2_expected_bytes": 72,
+      "previous": 1168,
+      "next": 1299,
+      "data1_hex": "1e8090008000003a009052989a80000082ff",
+      "decoded_text": "\u0000Clear box if you are having modem trouble while playing games online.\u0000\u0000",
+      "record_sha256": "37e22cc7c96b184eb18fe1f66f706930ffc1011335b16969ace5add74adb68b6",
+      "topic_number": 9,
+      "offset_increment": 72,
+      "expanded_format_size": 15,
+      "commands": [
+        {
+          "topic_number": 9,
+          "position": 1217,
+          "topic_offset": 760,
+          "format_offset": 13,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 9,
+          "position": 1217,
+          "topic_offset": 760,
+          "format_offset": 16,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 9,
+          "position": 1217,
+          "topic_offset": 760,
+          "format_offset": 17,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 1299,
+      "topic_offset": 832,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 1217,
+      "next": 1348,
+      "data1_hex": "20010000ffffffffffffffff0a000000ffffffff4405000033060000",
+      "decoded_text": "",
+      "record_sha256": "2c95cdddd53f08c182cf0748b42317e0600a588d5e60143f010f7601ada3eed0",
+      "topic_number": 10,
+      "title": ""
+    },
+    {
+      "position": 1348,
+      "topic_offset": 832,
+      "kind": 32,
+      "size": 239,
+      "data1_bytes": 38,
+      "data2_expected_bytes": 327,
+      "previous": 1299,
+      "next": 1587,
+      "data1_hex": "44808f02008000003a009052989a8000008280010080000080010080000080010080000082ff",
+      "decoded_text": "\u0000Lists game controllers both by type (2-button flight yoke) and by product name (Microsoft SideWinder 3D Pro). If possible, choose the specific product name of your game controller.\u0000If your game controller product name or type is not listed, click \u0000Add\u0000 \u0000Other\u0000 to install drivers for it or click \u0000Custom\u0000 to create your own.\u0000\u0000",
+      "record_sha256": "793c93234a10a8660910f5ba8bfdae6b68d681e62d5e0f8639012a32e27d2e2f",
+      "topic_number": 10,
+      "offset_increment": 327,
+      "expanded_format_size": 34,
+      "commands": [
+        {
+          "topic_number": 10,
+          "position": 1348,
+          "topic_offset": 832,
+          "format_offset": 14,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 10,
+          "position": 1348,
+          "topic_offset": 832,
+          "format_offset": 17,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 10,
+          "position": 1348,
+          "topic_offset": 832,
+          "format_offset": 18,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 10,
+          "position": 1348,
+          "topic_offset": 832,
+          "format_offset": 21,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 10,
+          "position": 1348,
+          "topic_offset": 832,
+          "format_offset": 24,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 10,
+          "position": 1348,
+          "topic_offset": 832,
+          "format_offset": 27,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 10,
+          "position": 1348,
+          "topic_offset": 832,
+          "format_offset": 30,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 10,
+          "position": 1348,
+          "topic_offset": 832,
+          "format_offset": 33,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 10,
+          "position": 1348,
+          "topic_offset": 832,
+          "format_offset": 36,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 10,
+          "position": 1348,
+          "topic_offset": 832,
+          "format_offset": 37,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 1587,
+      "topic_offset": 1159,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 1348,
+      "next": 1636,
+      "data1_hex": "7b000000ffffffffffffffff0b000000ffffffff64060000ae060000",
+      "decoded_text": "",
+      "record_sha256": "71c3ee47021bca26e0c3287bdecb51cfd3dd63d92151c3b5c3f94b3bab8deb3e",
+      "topic_number": 11,
+      "title": ""
+    },
+    {
+      "position": 1636,
+      "topic_offset": 1159,
+      "kind": 32,
+      "size": 74,
+      "data1_bytes": 18,
+      "data2_expected_bytes": 71,
+      "previous": 1587,
+      "next": 1710,
+      "data1_hex": "1e808e008000003a009052989a80000082ff",
+      "decoded_text": "\u0000Click here if your game controller isn’t on the list of controllers.\u0000\u0000",
+      "record_sha256": "6dd29ad45abfc970437e53368bce85a84b005c5f01701b211b7ce46a4fe47b02",
+      "topic_number": 11,
+      "offset_increment": 71,
+      "expanded_format_size": 15,
+      "commands": [
+        {
+          "topic_number": 11,
+          "position": 1636,
+          "topic_offset": 1159,
+          "format_offset": 13,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 11,
+          "position": 1636,
+          "topic_offset": 1159,
+          "format_offset": 16,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 11,
+          "position": 1636,
+          "topic_offset": 1159,
+          "format_offset": 17,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 1710,
+      "topic_offset": 1230,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 1636,
+      "next": 1759,
+      "data1_hex": "0c010000ffffffffffffffff0c000000ffffffffdf060000ba070000",
+      "decoded_text": "",
+      "record_sha256": "bb1c033fd796faaeece3c6054bd7b3e6d63b0c4388245ce860d175884e32011a",
+      "topic_number": 12,
+      "title": ""
+    },
+    {
+      "position": 1759,
+      "topic_offset": 1230,
+      "kind": 32,
+      "size": 219,
+      "data1_bytes": 19,
+      "data2_expected_bytes": 298,
+      "previous": 1710,
+      "next": 1978,
+      "data1_hex": "1e805502008000003a009052989a80000082ff",
+      "decoded_text": "\u0000Specifies how many axes your game controller has. Although there are exceptions, two-axis game controllers typically provide up-and-down and side-to-side motion. Three-axis game controllers generally provide a throttle control. Four-axis game controllers usually provide a throttle and a rudder.\u0000\u0000",
+      "record_sha256": "aa0932ecdf6bed4e59779ef4ac97de23a670b6fbfc5352358d8b0cf761f8606a",
+      "topic_number": 12,
+      "offset_increment": 298,
+      "expanded_format_size": 15,
+      "commands": [
+        {
+          "topic_number": 12,
+          "position": 1759,
+          "topic_offset": 1230,
+          "format_offset": 14,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 12,
+          "position": 1759,
+          "topic_offset": 1230,
+          "format_offset": 17,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 12,
+          "position": 1759,
+          "topic_offset": 1230,
+          "format_offset": 18,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 1978,
+      "topic_offset": 1528,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 1759,
+      "next": 2027,
+      "data1_hex": "6e000000ffffffffffffffff0d000000ffffffffeb07000028080000",
+      "decoded_text": "",
+      "record_sha256": "9dd545ff67a59ca1017970c0568f514c361295a46b402028910c99eac3f37f73",
+      "topic_number": 13,
+      "title": ""
+    },
+    {
+      "position": 2027,
+      "topic_offset": 1528,
+      "kind": 32,
+      "size": 61,
+      "data1_bytes": 18,
+      "data2_expected_bytes": 55,
+      "previous": 1978,
+      "next": 2088,
+      "data1_hex": "1e806e008000003a009052989a80000082ff",
+      "decoded_text": "\u0000Specifies how many buttons your game controller has.\u0000\u0000",
+      "record_sha256": "95cecc20b9b24e521964f007a62d6e1560b5436ad9dbf2753032a8907ae87ed8",
+      "topic_number": 13,
+      "offset_increment": 55,
+      "expanded_format_size": 15,
+      "commands": [
+        {
+          "topic_number": 13,
+          "position": 2027,
+          "topic_offset": 1528,
+          "format_offset": 13,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 13,
+          "position": 2027,
+          "topic_offset": 1528,
+          "format_offset": 16,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 13,
+          "position": 2027,
+          "topic_offset": 1528,
+          "format_offset": 17,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 2088,
+      "topic_offset": 1583,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 2027,
+      "next": 2137,
+      "data1_hex": "8f000000ffffffffffffffff0e000000ffffffff59080000b7080000",
+      "decoded_text": "",
+      "record_sha256": "60f830133e38b4a8248b6219e18f79b3fc4f92aacb739be570eb5d61575c0b6d",
+      "topic_number": 14,
+      "title": ""
+    },
+    {
+      "position": 2137,
+      "topic_offset": 1583,
+      "kind": 32,
+      "size": 94,
+      "data1_bytes": 18,
+      "data2_expected_bytes": 86,
+      "previous": 2088,
+      "next": 2231,
+      "data1_hex": "1e80ac008000003a009052989a80000082ff",
+      "decoded_text": "\u0000Select one of these options if your game controller is more than a simple joystick.\u0000\u0000",
+      "record_sha256": "4d5cc656305265434d3a78416d031cfb38e648912e283bd38c5fde85aca682f4",
+      "topic_number": 14,
+      "offset_increment": 86,
+      "expanded_format_size": 15,
+      "commands": [
+        {
+          "topic_number": 14,
+          "position": 2137,
+          "topic_offset": 1583,
+          "format_offset": 13,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 14,
+          "position": 2137,
+          "topic_offset": 1583,
+          "format_offset": 16,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 14,
+          "position": 2137,
+          "topic_offset": 1583,
+          "format_offset": 17,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 2231,
+      "topic_offset": 1669,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 2137,
+      "next": 2280,
+      "data1_hex": "86000000ffffffffffffffff0f000000ffffffffe80800003d090000",
+      "decoded_text": "",
+      "record_sha256": "7f011dfb808c086b7b5ee263d2a882d57b9c1cf958aa214ac22e7a220fbc52d2",
+      "topic_number": 15,
+      "title": ""
+    },
+    {
+      "position": 2280,
+      "topic_offset": 1669,
+      "kind": 32,
+      "size": 85,
+      "data1_bytes": 18,
+      "data2_expected_bytes": 70,
+      "previous": 2231,
+      "next": 2365,
+      "data1_hex": "1e808c008000003a009052989a80000082ff",
+      "decoded_text": "\u0000Specifies that you have a controller for flight-simulator programs.\u0000\u0000",
+      "record_sha256": "3be95d0872a3f13f07cf53d92c8da13097e94254ca4cc768ced9568fa56a5fc5",
+      "topic_number": 15,
+      "offset_increment": 70,
+      "expanded_format_size": 15,
+      "commands": [
+        {
+          "topic_number": 15,
+          "position": 2280,
+          "topic_offset": 1669,
+          "format_offset": 13,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 15,
+          "position": 2280,
+          "topic_offset": 1669,
+          "format_offset": 16,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 15,
+          "position": 2280,
+          "topic_offset": 1669,
+          "format_offset": 17,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 2365,
+      "topic_offset": 1739,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 2280,
+      "next": 2414,
+      "data1_hex": "ab000000ffffffffffffffff10000000ffffffff6e090000e8090000",
+      "decoded_text": "",
+      "record_sha256": "58aab631799a803df4c4fa1a06a7802e634620c1fdca658440474c6215dca526",
+      "topic_number": 16,
+      "title": ""
+    },
+    {
+      "position": 2414,
+      "topic_offset": 1739,
+      "kind": 32,
+      "size": 122,
+      "data1_bytes": 18,
+      "data2_expected_bytes": 125,
+      "previous": 2365,
+      "next": 2536,
+      "data1_hex": "1e80fa008000003a009052989a80000082ff",
+      "decoded_text": "\u0000Specifies that you have a touch-directional controller that moves in eight directions and usually has two to four buttons.\u0000\u0000",
+      "record_sha256": "79630e23bd984ed2d26fc548d7ed97218ab2295e9a35b30b7d6483148ed29c61",
+      "topic_number": 16,
+      "offset_increment": 125,
+      "expanded_format_size": 15,
+      "commands": [
+        {
+          "topic_number": 16,
+          "position": 2414,
+          "topic_offset": 1739,
+          "format_offset": 13,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 16,
+          "position": 2414,
+          "topic_offset": 1739,
+          "format_offset": 16,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 16,
+          "position": 2414,
+          "topic_offset": 1739,
+          "format_offset": 17,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 2536,
+      "topic_offset": 1864,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 2414,
+      "next": 2585,
+      "data1_hex": "8b000000ffffffffffffffff11000000ffffffff190a0000730a0000",
+      "decoded_text": "",
+      "record_sha256": "6e64046123d122619a6414c0690e64622be5340974ed37d1a60449cbb692b4b7",
+      "topic_number": 17,
+      "title": ""
+    },
+    {
+      "position": 2585,
+      "topic_offset": 1864,
+      "kind": 32,
+      "size": 90,
+      "data1_bytes": 18,
+      "data2_expected_bytes": 80,
+      "previous": 2536,
+      "next": 2675,
+      "data1_hex": "1e80a0008000003a009052989a80000082ff",
+      "decoded_text": "\u0000Specifies that your controller has a steering wheel and gas and brake pedals.\u0000\u0000",
+      "record_sha256": "3031cd7a5866df12d6d26e4860cd49fc45e5fe9bc08dc89a3c8e3a0fc921a74c",
+      "topic_number": 17,
+      "offset_increment": 80,
+      "expanded_format_size": 15,
+      "commands": [
+        {
+          "topic_number": 17,
+          "position": 2585,
+          "topic_offset": 1864,
+          "format_offset": 13,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 17,
+          "position": 2585,
+          "topic_offset": 1864,
+          "format_offset": 16,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 17,
+          "position": 2585,
+          "topic_offset": 1864,
+          "format_offset": 17,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 2675,
+      "topic_offset": 1944,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 2585,
+      "next": 2724,
+      "data1_hex": "c8000000ffffffffffffffff12000000ffffffffa40a00003b0b0000",
+      "decoded_text": "",
+      "record_sha256": "48c6f92806ad73049fd09505e9632153bc1806a70c7ffcd592115548702c99d6",
+      "topic_number": 18,
+      "title": ""
+    },
+    {
+      "position": 2724,
+      "topic_offset": 1944,
+      "kind": 32,
+      "size": 151,
+      "data1_bytes": 19,
+      "data2_expected_bytes": 173,
+      "previous": 2675,
+      "next": 2875,
+      "data1_hex": "1e805b01008000003a009052989a80000082ff",
+      "decoded_text": "\u0000Specifies that your game controller has a point-of-view (POV) hat. A POV hat enables you to specify the position or direction from which to view an object on your screen.\u0000\u0000",
+      "record_sha256": "21a381f662c78325a6c0bc61122667e16f42b62fa9e53f2500332c41f7d72e15",
+      "topic_number": 18,
+      "offset_increment": 173,
+      "expanded_format_size": 15,
+      "commands": [
+        {
+          "topic_number": 18,
+          "position": 2724,
+          "topic_offset": 1944,
+          "format_offset": 14,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 18,
+          "position": 2724,
+          "topic_offset": 1944,
+          "format_offset": 17,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 18,
+          "position": 2724,
+          "topic_offset": 1944,
+          "format_offset": 18,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 2875,
+      "topic_offset": 2117,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 2724,
+      "next": 2924,
+      "data1_hex": "c9000000ffffffffffffffff13000000ffffffff6c0b0000040c0000",
+      "decoded_text": "",
+      "record_sha256": "f23f196c1308434038515964edb6c8f84b2d0dd0f8f52f2b8e794cdb399aa9e7",
+      "topic_number": 19,
+      "title": ""
+    },
+    {
+      "position": 2924,
+      "topic_offset": 2117,
+      "kind": 32,
+      "size": 152,
+      "data1_bytes": 31,
+      "data2_expected_bytes": 159,
+      "previous": 2875,
+      "next": 3076,
+      "data1_hex": "36803f01008000003a009052989a80000080010080000080010080000082ff",
+      "decoded_text": "\u0000Provides a space for you to type a name for the custom game controller. This name will appear in the \u0000Controller \u0000list on the \u0000Game Controllers \u0000dialog box.\u0000\u0000",
+      "record_sha256": "abe17d83cbca6b322f46c9791699cbd81bad3ab9218d4047a4d8e692ec1074b3",
+      "topic_number": 19,
+      "offset_increment": 159,
+      "expanded_format_size": 27,
+      "commands": [
+        {
+          "topic_number": 19,
+          "position": 2924,
+          "topic_offset": 2117,
+          "format_offset": 14,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 19,
+          "position": 2924,
+          "topic_offset": 2117,
+          "format_offset": 17,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 19,
+          "position": 2924,
+          "topic_offset": 2117,
+          "format_offset": 20,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 19,
+          "position": 2924,
+          "topic_offset": 2117,
+          "format_offset": 23,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 19,
+          "position": 2924,
+          "topic_offset": 2117,
+          "format_offset": 26,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 19,
+          "position": 2924,
+          "topic_offset": 2117,
+          "format_offset": 29,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 19,
+          "position": 2924,
+          "topic_offset": 2117,
+          "format_offset": 30,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 3076,
+      "topic_offset": 2276,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 2924,
+      "next": 3125,
+      "data1_hex": "a9000000ffffffffffffffff14000000ffffffff350c0000ad0c0000",
+      "decoded_text": "",
+      "record_sha256": "920605c38a963df5ecd6457e60b4b258143820e96655ecd4d1847ba0312df0cf",
+      "topic_number": 20,
+      "title": ""
+    },
+    {
+      "position": 3125,
+      "topic_offset": 2276,
+      "kind": 32,
+      "size": 120,
+      "data1_bytes": 20,
+      "data2_expected_bytes": 130,
+      "previous": 3076,
+      "next": 3245,
+      "data1_hex": "20800501008000003a009052989a8000008282ff",
+      "decoded_text": "\u0000Select a game controller to assign to this controller ID.\u0000Some games require the game controller to be assigned to device ID 1.\u0000\u0000",
+      "record_sha256": "02c5a282d896a570a37431ce9482b44dedef08ddae78d5e4331369a1aa87d976",
+      "topic_number": 20,
+      "offset_increment": 130,
+      "expanded_format_size": 16,
+      "commands": [
+        {
+          "topic_number": 20,
+          "position": 3125,
+          "topic_offset": 2276,
+          "format_offset": 14,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 20,
+          "position": 3125,
+          "topic_offset": 2276,
+          "format_offset": 17,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 20,
+          "position": 3125,
+          "topic_offset": 2276,
+          "format_offset": 18,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 20,
+          "position": 3125,
+          "topic_offset": 2276,
+          "format_offset": 19,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 3245,
+      "topic_offset": 2406,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 3125,
+      "next": 3294,
+      "data1_hex": "a6000000ffffffffffffffff15000000ffffffffde0c0000530d0000",
+      "decoded_text": "",
+      "record_sha256": "eddae5530d52af32ac9028fe4af1c95fdc5bd3b9c60351b1b9d1f77a90982463",
+      "topic_number": 21,
+      "title": ""
+    },
+    {
+      "position": 3294,
+      "topic_offset": 2406,
+      "kind": 32,
+      "size": 117,
+      "data1_bytes": 19,
+      "data2_expected_bytes": 183,
+      "previous": 3245,
+      "next": 3411,
+      "data1_hex": "1e806f01008000003a009052989a80000082ff",
+      "decoded_text": "\u0000Lists game controllers both by type (2-button flight yoke) and by product name (Microsoft SideWinder 3D Pro). If possible, choose the specific product name of your game controller.\u0000\u0000",
+      "record_sha256": "6a8c3d65af5eb8d9334dc50d769a1e0b83d788a353115d4bef7d1946e34bc3a0",
+      "topic_number": 21,
+      "offset_increment": 183,
+      "expanded_format_size": 15,
+      "commands": [
+        {
+          "topic_number": 21,
+          "position": 3294,
+          "topic_offset": 2406,
+          "format_offset": 14,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 21,
+          "position": 3294,
+          "topic_offset": 2406,
+          "format_offset": 17,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 21,
+          "position": 3294,
+          "topic_offset": 2406,
+          "format_offset": 18,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 3411,
+      "topic_offset": 2589,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 3294,
+      "next": 3460,
+      "data1_hex": "c1000000ffffffffffffffff16000000ffffffff840d0000140e0000",
+      "decoded_text": "",
+      "record_sha256": "f7b79be26908303ae4c982070f085746b873f24d24d1b42b1c2213cb24282457",
+      "topic_number": 22,
+      "title": ""
+    },
+    {
+      "position": 3460,
+      "topic_offset": 2589,
+      "kind": 32,
+      "size": 144,
+      "data1_bytes": 31,
+      "data2_expected_bytes": 198,
+      "previous": 3411,
+      "next": 3604,
+      "data1_hex": "36808d01008000003a009052989a80000080010080000080010080000082ff",
+      "decoded_text": "\u0000Shows the range of motion for axes 1 and 2. Follow the instructions in the \u0000Calibration\u0000 \u0000Information\u0000 area to calibrate your game controller’s range of motion for axes 1 and 2 (usually X and Y).\u0000\u0000",
+      "record_sha256": "0115324c331d98fc01d0d9141cafa8f5c21ce06c60984271c061bd2dc00b4605",
+      "topic_number": 22,
+      "offset_increment": 198,
+      "expanded_format_size": 27,
+      "commands": [
+        {
+          "topic_number": 22,
+          "position": 3460,
+          "topic_offset": 2589,
+          "format_offset": 14,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 22,
+          "position": 3460,
+          "topic_offset": 2589,
+          "format_offset": 17,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 22,
+          "position": 3460,
+          "topic_offset": 2589,
+          "format_offset": 20,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 22,
+          "position": 3460,
+          "topic_offset": 2589,
+          "format_offset": 23,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 22,
+          "position": 3460,
+          "topic_offset": 2589,
+          "format_offset": 26,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 22,
+          "position": 3460,
+          "topic_offset": 2589,
+          "format_offset": 29,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 22,
+          "position": 3460,
+          "topic_offset": 2589,
+          "format_offset": 30,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 3604,
+      "topic_offset": 2787,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 3460,
+      "next": 3653,
+      "data1_hex": "aa000000ffffffffffffffff17000000ffffffff450e0000be0e0000",
+      "decoded_text": "",
+      "record_sha256": "e727e8f3953145344b13fa82d24b60de2a4f66de4ea6d230677baafea6ee2dd5",
+      "topic_number": 23,
+      "title": ""
+    },
+    {
+      "position": 3653,
+      "topic_offset": 2787,
+      "kind": 32,
+      "size": 121,
+      "data1_bytes": 31,
+      "data2_expected_bytes": 168,
+      "previous": 3604,
+      "next": 3774,
+      "data1_hex": "36805101008000003a009052989a80000080010080000080010080000082ff",
+      "decoded_text": "\u0000Shows the range of motion for axis 3. Follow the instructions in the \u0000Calibration\u0000 \u0000Information\u0000 area to calibrate your game controller’s range of motion for axis 3.\u0000\u0000",
+      "record_sha256": "f3efac9fcadd58cfbb57296ef635fc914a8a11e224b39306b501d9e0d5941d78",
+      "topic_number": 23,
+      "offset_increment": 168,
+      "expanded_format_size": 27,
+      "commands": [
+        {
+          "topic_number": 23,
+          "position": 3653,
+          "topic_offset": 2787,
+          "format_offset": 14,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 23,
+          "position": 3653,
+          "topic_offset": 2787,
+          "format_offset": 17,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 23,
+          "position": 3653,
+          "topic_offset": 2787,
+          "format_offset": 20,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 23,
+          "position": 3653,
+          "topic_offset": 2787,
+          "format_offset": 23,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 23,
+          "position": 3653,
+          "topic_offset": 2787,
+          "format_offset": 26,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 23,
+          "position": 3653,
+          "topic_offset": 2787,
+          "format_offset": 29,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 23,
+          "position": 3653,
+          "topic_offset": 2787,
+          "format_offset": 30,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 3774,
+      "topic_offset": 2955,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 3653,
+      "next": 3823,
+      "data1_hex": "aa000000ffffffffffffffff18000000ffffffffef0e0000680f0000",
+      "decoded_text": "",
+      "record_sha256": "4eeff42e7ea0ecba2e1ac7b33426488ee0cdfa8e5d4bdbf1674060c07c189f5c",
+      "topic_number": 24,
+      "title": ""
+    },
+    {
+      "position": 3823,
+      "topic_offset": 2955,
+      "kind": 32,
+      "size": 121,
+      "data1_bytes": 31,
+      "data2_expected_bytes": 168,
+      "previous": 3774,
+      "next": 3944,
+      "data1_hex": "36805101008000003a009052989a80000080010080000080010080000082ff",
+      "decoded_text": "\u0000Shows the range of motion for axis 4. Follow the instructions in the \u0000Calibration\u0000 \u0000Information\u0000 area to calibrate your game controller’s range of motion for axis 4.\u0000\u0000",
+      "record_sha256": "002be003470a4ff2ea48cec1a4bff73333ed782e37cf8e27858f7f0887d76bc7",
+      "topic_number": 24,
+      "offset_increment": 168,
+      "expanded_format_size": 27,
+      "commands": [
+        {
+          "topic_number": 24,
+          "position": 3823,
+          "topic_offset": 2955,
+          "format_offset": 14,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 24,
+          "position": 3823,
+          "topic_offset": 2955,
+          "format_offset": 17,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 24,
+          "position": 3823,
+          "topic_offset": 2955,
+          "format_offset": 20,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 24,
+          "position": 3823,
+          "topic_offset": 2955,
+          "format_offset": 23,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 24,
+          "position": 3823,
+          "topic_offset": 2955,
+          "format_offset": 26,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 24,
+          "position": 3823,
+          "topic_offset": 2955,
+          "format_offset": 29,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 24,
+          "position": 3823,
+          "topic_offset": 2955,
+          "format_offset": 30,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 3944,
+      "topic_offset": 3123,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 3823,
+      "next": 3993,
+      "data1_hex": "aa000000ffffffffffffffff19000000ffffffff990f000012100000",
+      "decoded_text": "",
+      "record_sha256": "65db272ca324e5e7c1a90f2373af5b307cd769212ac023185e5660a9246ef234",
+      "topic_number": 25,
+      "title": ""
+    },
+    {
+      "position": 3993,
+      "topic_offset": 3123,
+      "kind": 32,
+      "size": 121,
+      "data1_bytes": 31,
+      "data2_expected_bytes": 168,
+      "previous": 3944,
+      "next": 4114,
+      "data1_hex": "36805101008000003a009052989a80000080010080000080010080000082ff",
+      "decoded_text": "\u0000Shows the range of motion for axis 5. Follow the instructions in the \u0000Calibration\u0000 \u0000Information\u0000 area to calibrate your game controller’s range of motion for axis 5.\u0000\u0000",
+      "record_sha256": "390b7602b1956cd7605ed7d6a5461f3aa854b3f3dd49f22fc9df8dba25789d78",
+      "topic_number": 25,
+      "offset_increment": 168,
+      "expanded_format_size": 27,
+      "commands": [
+        {
+          "topic_number": 25,
+          "position": 3993,
+          "topic_offset": 3123,
+          "format_offset": 14,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 25,
+          "position": 3993,
+          "topic_offset": 3123,
+          "format_offset": 17,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 25,
+          "position": 3993,
+          "topic_offset": 3123,
+          "format_offset": 20,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 25,
+          "position": 3993,
+          "topic_offset": 3123,
+          "format_offset": 23,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 25,
+          "position": 3993,
+          "topic_offset": 3123,
+          "format_offset": 26,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 25,
+          "position": 3993,
+          "topic_offset": 3123,
+          "format_offset": 29,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 25,
+          "position": 3993,
+          "topic_offset": 3123,
+          "format_offset": 30,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 4114,
+      "topic_offset": 3291,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 3993,
+      "next": 4163,
+      "data1_hex": "aa000000ffffffffffffffff1a000000ffffffff43100000bc100000",
+      "decoded_text": "",
+      "record_sha256": "020837ca68bb6b66eeaf704d1fd4e8cdb9ab80562103d2802f323751ff468dd7",
+      "topic_number": 26,
+      "title": ""
+    },
+    {
+      "position": 4163,
+      "topic_offset": 3291,
+      "kind": 32,
+      "size": 121,
+      "data1_bytes": 31,
+      "data2_expected_bytes": 168,
+      "previous": 4114,
+      "next": 4284,
+      "data1_hex": "36805101008000003a009052989a80000080010080000080010080000082ff",
+      "decoded_text": "\u0000Shows the range of motion for axis 6. Follow the instructions in the \u0000Calibration\u0000 \u0000Information\u0000 area to calibrate your game controller’s range of motion for axis 6.\u0000\u0000",
+      "record_sha256": "a7d410c7df34f4d49f5453a4993056dab1fbba5d09d24f4b3b359225f72710d0",
+      "topic_number": 26,
+      "offset_increment": 168,
+      "expanded_format_size": 27,
+      "commands": [
+        {
+          "topic_number": 26,
+          "position": 4163,
+          "topic_offset": 3291,
+          "format_offset": 14,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 26,
+          "position": 4163,
+          "topic_offset": 3291,
+          "format_offset": 17,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 26,
+          "position": 4163,
+          "topic_offset": 3291,
+          "format_offset": 20,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 26,
+          "position": 4163,
+          "topic_offset": 3291,
+          "format_offset": 23,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 26,
+          "position": 4163,
+          "topic_offset": 3291,
+          "format_offset": 26,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 26,
+          "position": 4163,
+          "topic_offset": 3291,
+          "format_offset": 29,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 26,
+          "position": 4163,
+          "topic_offset": 3291,
+          "format_offset": 30,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 4284,
+      "topic_offset": 3459,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 4163,
+      "next": 4333,
+      "data1_hex": "bf000000ffffffffffffffff1b000000ffffffffed1000007b110000",
+      "decoded_text": "",
+      "record_sha256": "b11495002fb09909556335a473bac5c03dca5ac115e27d0bc7647c9f92ce0bc6",
+      "topic_number": 27,
+      "title": ""
+    },
+    {
+      "position": 4333,
+      "topic_offset": 3459,
+      "kind": 32,
+      "size": 142,
+      "data1_bytes": 31,
+      "data2_expected_bytes": 204,
+      "previous": 4284,
+      "next": 4475,
+      "data1_hex": "36809901008000003a009052989a80000080010080000080010080000082ff",
+      "decoded_text": "\u0000Shows the position of your point-of-view (POV) hat as you move it up, left, right, and down. Follow the instructions in the \u0000Calibration\u0000 \u0000Information\u0000 area to calibrate your game controller’s POV hat.\u0000\u0000",
+      "record_sha256": "1480b2c1a951e41f19c92a402a4a340d2c120c999c1823eee0de0ed04daeedf1",
+      "topic_number": 27,
+      "offset_increment": 204,
+      "expanded_format_size": 27,
+      "commands": [
+        {
+          "topic_number": 27,
+          "position": 4333,
+          "topic_offset": 3459,
+          "format_offset": 14,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 27,
+          "position": 4333,
+          "topic_offset": 3459,
+          "format_offset": 17,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 27,
+          "position": 4333,
+          "topic_offset": 3459,
+          "format_offset": 20,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 27,
+          "position": 4333,
+          "topic_offset": 3459,
+          "format_offset": 23,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 27,
+          "position": 4333,
+          "topic_offset": 3459,
+          "format_offset": 26,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 27,
+          "position": 4333,
+          "topic_offset": 3459,
+          "format_offset": 29,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 27,
+          "position": 4333,
+          "topic_offset": 3459,
+          "format_offset": 30,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 4475,
+      "topic_offset": 3663,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 4333,
+      "next": 4524,
+      "data1_hex": "bf000000ffffffffffffffff1c000000ffffffffac1100003a120000",
+      "decoded_text": "",
+      "record_sha256": "99a668158ba8bbf2e7073a6e65d10210a90cc39bd1486585075daace9d5068e5",
+      "topic_number": 28,
+      "title": ""
+    },
+    {
+      "position": 4524,
+      "topic_offset": 3663,
+      "kind": 32,
+      "size": 142,
+      "data1_bytes": 25,
+      "data2_expected_bytes": 159,
+      "previous": 4475,
+      "next": 4666,
+      "data1_hex": "2a803f01008000003a009052989a80000080010080000082ff",
+      "decoded_text": "\u0000Select \u0000Rudder\u0000 if your game controller has a rudder or pedals, or if you have attached a separate rudder or pedals, to ensure they will work in your games.\u0000\u0000",
+      "record_sha256": "b2d931f8b33c102e93a57f82e624c3a2f3d7f70163e7dd16e7e49f2a0bab9bc3",
+      "topic_number": 28,
+      "offset_increment": 159,
+      "expanded_format_size": 21,
+      "commands": [
+        {
+          "topic_number": 28,
+          "position": 4524,
+          "topic_offset": 3663,
+          "format_offset": 14,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 28,
+          "position": 4524,
+          "topic_offset": 3663,
+          "format_offset": 17,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 28,
+          "position": 4524,
+          "topic_offset": 3663,
+          "format_offset": 20,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 28,
+          "position": 4524,
+          "topic_offset": 3663,
+          "format_offset": 23,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 28,
+          "position": 4524,
+          "topic_offset": 3663,
+          "format_offset": 24,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 4666,
+      "topic_offset": 3822,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 4524,
+      "next": 4715,
+      "data1_hex": "c1000000ffffffffffffffff1d000000ffffffff6b120000fb120000",
+      "decoded_text": "",
+      "record_sha256": "25b42e7f500931932aad801d28435a4219811bcef0b79d177bf534253359273b",
+      "topic_number": 29,
+      "title": ""
+    },
+    {
+      "position": 4715,
+      "topic_offset": 3822,
+      "kind": 32,
+      "size": 144,
+      "data1_bytes": 19,
+      "data2_expected_bytes": 215,
+      "previous": 4666,
+      "next": 4859,
+      "data1_hex": "1e80af01008000003a009052989a80000082ff",
+      "decoded_text": "\u0000Click this to calibrate your game controller. Calibrating sets the range of motion for the axes of your game controller. If your game controller has a point-of-view (POV) hat, you can also calibrate that feature.\u0000\u0000",
+      "record_sha256": "893d80076d1021ec8b91cf8031b6496a5091e609de39bb6c0b1699af9ebf2807",
+      "topic_number": 29,
+      "offset_increment": 215,
+      "expanded_format_size": 15,
+      "commands": [
+        {
+          "topic_number": 29,
+          "position": 4715,
+          "topic_offset": 3822,
+          "format_offset": 14,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 29,
+          "position": 4715,
+          "topic_offset": 3822,
+          "format_offset": 17,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 29,
+          "position": 4715,
+          "topic_offset": 3822,
+          "format_offset": 18,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 4859,
+      "topic_offset": 4037,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 4715,
+      "next": 4908,
+      "data1_hex": "c1000000ffffffffffffffff1e000000ffffffff2c130000bc130000",
+      "decoded_text": "",
+      "record_sha256": "1235db0e8e8c01c2592dbb4274b37819ed85a2cc4520c2983f9700f9d187c480",
+      "topic_number": 30,
+      "title": ""
+    },
+    {
+      "position": 4908,
+      "topic_offset": 4037,
+      "kind": 32,
+      "size": 144,
+      "data1_bytes": 31,
+      "data2_expected_bytes": 198,
+      "previous": 4859,
+      "next": 5052,
+      "data1_hex": "36808d01008000003a009052989a80000080010080000080010080000082ff",
+      "decoded_text": "\u0000Shows the range of motion for axes 1 and 2. Follow the instructions in the \u0000Calibration\u0000 \u0000Information\u0000 area to calibrate your game controller’s range of motion for axes 1 and 2 (usually X and Y).\u0000\u0000",
+      "record_sha256": "969ecfdb38f0a5e2f5333a64082edffcf4ad34a0bd492ea4bc44c763f4d8e429",
+      "topic_number": 30,
+      "offset_increment": 198,
+      "expanded_format_size": 27,
+      "commands": [
+        {
+          "topic_number": 30,
+          "position": 4908,
+          "topic_offset": 4037,
+          "format_offset": 14,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 30,
+          "position": 4908,
+          "topic_offset": 4037,
+          "format_offset": 17,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 30,
+          "position": 4908,
+          "topic_offset": 4037,
+          "format_offset": 20,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 30,
+          "position": 4908,
+          "topic_offset": 4037,
+          "format_offset": 23,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 30,
+          "position": 4908,
+          "topic_offset": 4037,
+          "format_offset": 26,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 30,
+          "position": 4908,
+          "topic_offset": 4037,
+          "format_offset": 29,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 30,
+          "position": 4908,
+          "topic_offset": 4037,
+          "format_offset": 30,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 5052,
+      "topic_offset": 4235,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 4908,
+      "next": 5101,
+      "data1_hex": "aa000000ffffffffffffffff1f000000ffffffffed1300000c400000",
+      "decoded_text": "",
+      "record_sha256": "396d2dfc880e48b0a7b1ae782b33becb4aca4e43f0064b9099dbe583e1a52d2b",
+      "topic_number": 31,
+      "title": ""
+    },
+    {
+      "position": 5101,
+      "topic_offset": 4235,
+      "kind": 32,
+      "size": 121,
+      "data1_bytes": 31,
+      "data2_expected_bytes": 168,
+      "previous": 5052,
+      "next": 16396,
+      "data1_hex": "36805101008000003a009052989a80000080010080000080010080000082ff",
+      "decoded_text": "\u0000Shows the range of motion for axis 3. Follow the instructions in the \u0000Calibration\u0000 \u0000Information\u0000 area to calibrate your game controller’s range of motion for axis 3.\u0000\u0000",
+      "record_sha256": "9fb254a25fe4e5293742e23014ad76b5d9c5197c9d6887ba0fc264230f718467",
+      "topic_number": 31,
+      "offset_increment": 168,
+      "expanded_format_size": 27,
+      "commands": [
+        {
+          "topic_number": 31,
+          "position": 5101,
+          "topic_offset": 4235,
+          "format_offset": 14,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 31,
+          "position": 5101,
+          "topic_offset": 4235,
+          "format_offset": 17,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 31,
+          "position": 5101,
+          "topic_offset": 4235,
+          "format_offset": 20,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 31,
+          "position": 5101,
+          "topic_offset": 4235,
+          "format_offset": 23,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 31,
+          "position": 5101,
+          "topic_offset": 4235,
+          "format_offset": 26,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 31,
+          "position": 5101,
+          "topic_offset": 4235,
+          "format_offset": 29,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 31,
+          "position": 5101,
+          "topic_offset": 4235,
+          "format_offset": 30,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 16396,
+      "topic_offset": 32768,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 5101,
+      "next": 16445,
+      "data1_hex": "aa000000ffffffffffffffff20000000ffffffff3d400000b6400000",
+      "decoded_text": "",
+      "record_sha256": "56cade165dbbf220efce0991b232c84db415bca81cd3a089335c7cf73a7f4364",
+      "topic_number": 32,
+      "title": ""
+    },
+    {
+      "position": 16445,
+      "topic_offset": 32768,
+      "kind": 32,
+      "size": 121,
+      "data1_bytes": 31,
+      "data2_expected_bytes": 168,
+      "previous": 16396,
+      "next": 16566,
+      "data1_hex": "36805101008000003a009052989a80000080010080000080010080000082ff",
+      "decoded_text": "\u0000Shows the range of motion for axis 4. Follow the instructions in the \u0000Calibration\u0000 \u0000Information\u0000 area to calibrate your game controller’s range of motion for axis 4.\u0000\u0000",
+      "record_sha256": "1d16184528f266eeb53be63bb93be5bc20d2ed0c684d69b7736227b4e237be76",
+      "topic_number": 32,
+      "offset_increment": 168,
+      "expanded_format_size": 27,
+      "commands": [
+        {
+          "topic_number": 32,
+          "position": 16445,
+          "topic_offset": 32768,
+          "format_offset": 14,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 32,
+          "position": 16445,
+          "topic_offset": 32768,
+          "format_offset": 17,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 32,
+          "position": 16445,
+          "topic_offset": 32768,
+          "format_offset": 20,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 32,
+          "position": 16445,
+          "topic_offset": 32768,
+          "format_offset": 23,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 32,
+          "position": 16445,
+          "topic_offset": 32768,
+          "format_offset": 26,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 32,
+          "position": 16445,
+          "topic_offset": 32768,
+          "format_offset": 29,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 32,
+          "position": 16445,
+          "topic_offset": 32768,
+          "format_offset": 30,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 16566,
+      "topic_offset": 32936,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 16445,
+      "next": 16615,
+      "data1_hex": "79000000ffffffffffffffff21000000ffffffffe74000002f410000",
+      "decoded_text": "",
+      "record_sha256": "9f0b0bd4c0b01c5ff13c94fa6ccd17bc5f0915d9f9041876b93897b0eb3d1090",
+      "topic_number": 33,
+      "title": ""
+    },
+    {
+      "position": 16615,
+      "topic_offset": 32936,
+      "kind": 32,
+      "size": 72,
+      "data1_bytes": 20,
+      "data2_expected_bytes": 56,
+      "previous": 16566,
+      "next": 16687,
+      "data1_hex": "228070008000007a00905291809a0880000082ff",
+      "decoded_text": "\u0000This text gives each step of the calibration process.\u0000\u0000",
+      "record_sha256": "323c97835f7de7aca517aff51e478e4390ab00ec99258b7d91ce68f5dcf9b65b",
+      "topic_number": 33,
+      "offset_increment": 56,
+      "expanded_format_size": 17,
+      "commands": [
+        {
+          "topic_number": 33,
+          "position": 16615,
+          "topic_offset": 32936,
+          "format_offset": 15,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 33,
+          "position": 16615,
+          "topic_offset": 32936,
+          "format_offset": 18,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 33,
+          "position": 16615,
+          "topic_offset": 32936,
+          "format_offset": 19,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 16687,
+      "topic_offset": 32992,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 16615,
+      "next": 16736,
+      "data1_hex": "b9000000ffffffffffffffff22000000ffffffff60410000e8410000",
+      "decoded_text": "",
+      "record_sha256": "a2705456d222fb077425755684ac7a663d2ab0a6da9503f3ce6f5e34ce4cdf92",
+      "topic_number": 34,
+      "title": ""
+    },
+    {
+      "position": 16736,
+      "topic_offset": 32992,
+      "kind": 32,
+      "size": 136,
+      "data1_bytes": 19,
+      "data2_expected_bytes": 180,
+      "previous": 16687,
+      "next": 16872,
+      "data1_hex": "1e806901008000003a009052989a80000082ff",
+      "decoded_text": "\u0000Use to test the range of motion for axes 1 and 2. Try to reach all four corners of the test box. If axes 1 and 2 do not respond correctly, try recalibrating the game controller.\u0000\u0000",
+      "record_sha256": "d94f4b99e9a297430ba778b4f59861d00ea83ac27521e7c6c88a7b57c85edfaf",
+      "topic_number": 34,
+      "offset_increment": 180,
+      "expanded_format_size": 15,
+      "commands": [
+        {
+          "topic_number": 34,
+          "position": 16736,
+          "topic_offset": 32992,
+          "format_offset": 14,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 34,
+          "position": 16736,
+          "topic_offset": 32992,
+          "format_offset": 17,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 34,
+          "position": 16736,
+          "topic_offset": 32992,
+          "format_offset": 18,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 16872,
+      "topic_offset": 33172,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 16736,
+      "next": 16921,
+      "data1_hex": "a4000000ffffffffffffffff23000000ffffffff194200008c420000",
+      "decoded_text": "",
+      "record_sha256": "8cdb8a78802931bdb77e0c054cbe8d487e61918f96e3102de9f97c828189b795",
+      "topic_number": 35,
+      "title": ""
+    },
+    {
+      "position": 16921,
+      "topic_offset": 33172,
+      "kind": 32,
+      "size": 115,
+      "data1_bytes": 19,
+      "data2_expected_bytes": 172,
+      "previous": 16872,
+      "next": 17036,
+      "data1_hex": "1e805901008000003a009052989a80000082ff",
+      "decoded_text": "\u0000Use to test the range of motion for axis 3. Try to reach the top and bottom of the test box. If axis 3 does not respond correctly, try recalibrating the game controller.\u0000\u0000",
+      "record_sha256": "71f24f459f165f61ecfa7c6369b68c5539861d3076814a7c78f05a615d53bd68",
+      "topic_number": 35,
+      "offset_increment": 172,
+      "expanded_format_size": 15,
+      "commands": [
+        {
+          "topic_number": 35,
+          "position": 16921,
+          "topic_offset": 33172,
+          "format_offset": 14,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 35,
+          "position": 16921,
+          "topic_offset": 33172,
+          "format_offset": 17,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 35,
+          "position": 16921,
+          "topic_offset": 33172,
+          "format_offset": 18,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 17036,
+      "topic_offset": 33344,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 16921,
+      "next": 17085,
+      "data1_hex": "a4000000ffffffffffffffff24000000ffffffffbd42000030430000",
+      "decoded_text": "",
+      "record_sha256": "747480029b1f98e750d068ba9de8d5a65f300b3a0e6268d7ddff27034751df76",
+      "topic_number": 36,
+      "title": ""
+    },
+    {
+      "position": 17085,
+      "topic_offset": 33344,
+      "kind": 32,
+      "size": 115,
+      "data1_bytes": 19,
+      "data2_expected_bytes": 172,
+      "previous": 17036,
+      "next": 17200,
+      "data1_hex": "1e805901008000003a009052989a80000082ff",
+      "decoded_text": "\u0000Use to test the range of motion for axis 4. Try to reach the top and bottom of the test box. If axis 4 does not respond correctly, try recalibrating the game controller.\u0000\u0000",
+      "record_sha256": "b957f0fe7ffb67e9db028ab83b861e59456515059f342933b22695ad9555af92",
+      "topic_number": 36,
+      "offset_increment": 172,
+      "expanded_format_size": 15,
+      "commands": [
+        {
+          "topic_number": 36,
+          "position": 17085,
+          "topic_offset": 33344,
+          "format_offset": 14,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 36,
+          "position": 17085,
+          "topic_offset": 33344,
+          "format_offset": 17,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 36,
+          "position": 17085,
+          "topic_offset": 33344,
+          "format_offset": 18,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 17200,
+      "topic_offset": 33516,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 17085,
+      "next": 17249,
+      "data1_hex": "a4000000ffffffffffffffff25000000ffffffff61430000d4430000",
+      "decoded_text": "",
+      "record_sha256": "983c98e38266e78f756aa0ab1dcf3c7e1a1a9f68081c849d419353ac14bcde94",
+      "topic_number": 37,
+      "title": ""
+    },
+    {
+      "position": 17249,
+      "topic_offset": 33516,
+      "kind": 32,
+      "size": 115,
+      "data1_bytes": 19,
+      "data2_expected_bytes": 172,
+      "previous": 17200,
+      "next": 17364,
+      "data1_hex": "1e805901008000003a009052989a80000082ff",
+      "decoded_text": "\u0000Use to test the range of motion for axis 5. Try to reach the top and bottom of the test box. If axis 5 does not respond correctly, try recalibrating the game controller.\u0000\u0000",
+      "record_sha256": "5e3f43a072dd643a28faa11ac4c592f7c2c84532dc6e263f3e7e53339fb4fde7",
+      "topic_number": 37,
+      "offset_increment": 172,
+      "expanded_format_size": 15,
+      "commands": [
+        {
+          "topic_number": 37,
+          "position": 17249,
+          "topic_offset": 33516,
+          "format_offset": 14,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 37,
+          "position": 17249,
+          "topic_offset": 33516,
+          "format_offset": 17,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 37,
+          "position": 17249,
+          "topic_offset": 33516,
+          "format_offset": 18,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 17364,
+      "topic_offset": 33688,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 17249,
+      "next": 17413,
+      "data1_hex": "a4000000ffffffffffffffff26000000ffffffff0544000078440000",
+      "decoded_text": "",
+      "record_sha256": "13669af8a37d1667d82e8b64bf6ce44b6edef5fb1e4d64cafaeafae2ea2bd39f",
+      "topic_number": 38,
+      "title": ""
+    },
+    {
+      "position": 17413,
+      "topic_offset": 33688,
+      "kind": 32,
+      "size": 115,
+      "data1_bytes": 19,
+      "data2_expected_bytes": 172,
+      "previous": 17364,
+      "next": 17528,
+      "data1_hex": "1e805901008000003a009052989a80000082ff",
+      "decoded_text": "\u0000Use to test the range of motion for axis 6. Try to reach the top and bottom of the test box. If axis 6 does not respond correctly, try recalibrating the game controller.\u0000\u0000",
+      "record_sha256": "34e53284a1bfbf07f6548031032a84e5659cb8649fa0629016bb1bf39ee2e85e",
+      "topic_number": 38,
+      "offset_increment": 172,
+      "expanded_format_size": 15,
+      "commands": [
+        {
+          "topic_number": 38,
+          "position": 17413,
+          "topic_offset": 33688,
+          "format_offset": 14,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 38,
+          "position": 17413,
+          "topic_offset": 33688,
+          "format_offset": 17,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 38,
+          "position": 17413,
+          "topic_offset": 33688,
+          "format_offset": 18,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 17528,
+      "topic_offset": 33860,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 17413,
+      "next": 17577,
+      "data1_hex": "b7000000ffffffffffffffff27000000ffffffffa94400002f450000",
+      "decoded_text": "",
+      "record_sha256": "dc95de05599b69812fde8122c76d19c21d1139e41d7eaaebf73cb98d9e80ac73",
+      "topic_number": 39,
+      "title": ""
+    },
+    {
+      "position": 17577,
+      "topic_offset": 33860,
+      "kind": 32,
+      "size": 134,
+      "data1_bytes": 19,
+      "data2_expected_bytes": 207,
+      "previous": 17528,
+      "next": 17711,
+      "data1_hex": "1e809f01008000003a009052989a80000082ff",
+      "decoded_text": "\u0000Use to test your game controller's point-of-view (POV) hat, if it has one. To test the POV hat, move it up, left, right, and down. If it does not respond correctly, try recalibrating your game controller.\u0000\u0000",
+      "record_sha256": "8d31901ab40c94bade4b680b519240127b901fdbc103d5d57fd6d4099300821e",
+      "topic_number": 39,
+      "offset_increment": 207,
+      "expanded_format_size": 15,
+      "commands": [
+        {
+          "topic_number": 39,
+          "position": 17577,
+          "topic_offset": 33860,
+          "format_offset": 14,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 39,
+          "position": 17577,
+          "topic_offset": 33860,
+          "format_offset": 17,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 39,
+          "position": 17577,
+          "topic_offset": 33860,
+          "format_offset": 18,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 17711,
+      "topic_offset": 34067,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 17577,
+      "next": 17760,
+      "data1_hex": "c9000000ffffffffffffffff28000000ffffffff60450000f8450000",
+      "decoded_text": "",
+      "record_sha256": "2286973bfbbffbaf097723c742b5956f33492df0045f25c8130cb03727b56870",
+      "topic_number": 40,
+      "title": ""
+    },
+    {
+      "position": 17760,
+      "topic_offset": 34067,
+      "kind": 32,
+      "size": 152,
+      "data1_bytes": 19,
+      "data2_expected_bytes": 155,
+      "previous": 17711,
+      "next": 17912,
+      "data1_hex": "1e803701008000003a009052989a80000082ff",
+      "decoded_text": "\u0000Tests your game controller's buttons. Press each of them one at a time. Button number assignments are determined by your game controller's manufacturer.\u0000\u0000",
+      "record_sha256": "9de490f26d367575a86f1a1f6b5c80d9609a4ed58a6398513d5ab7bb9b86b5be",
+      "topic_number": 40,
+      "offset_increment": 155,
+      "expanded_format_size": 15,
+      "commands": [
+        {
+          "topic_number": 40,
+          "position": 17760,
+          "topic_offset": 34067,
+          "format_offset": 14,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 40,
+          "position": 17760,
+          "topic_offset": 34067,
+          "format_offset": 17,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 40,
+          "position": 17760,
+          "topic_offset": 34067,
+          "format_offset": 18,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 17912,
+      "topic_offset": 34222,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 17760,
+      "next": 17961,
+      "data1_hex": "81000000ffffffffffffffff29000000ffffffff2946000079460000",
+      "decoded_text": "",
+      "record_sha256": "1e63e0b5a7d1bfb5fadf682f0954db136acd2649018be507bf530073267c7c99",
+      "topic_number": 41,
+      "title": ""
+    },
+    {
+      "position": 17961,
+      "topic_offset": 34222,
+      "kind": 32,
+      "size": 80,
+      "data1_bytes": 24,
+      "data2_expected_bytes": 77,
+      "previous": 17912,
+      "next": 18041,
+      "data1_hex": "2a809a008000003a009052989a80000080020080000082ff",
+      "decoded_text": "\u0000Press this button, or \u0000ENTER, \u0000after each step of calibrating the POV hat.\u0000\u0000",
+      "record_sha256": "5166ba23044b6c191926954b726acea4dd9ed662f8a4b75aa99218837be368a6",
+      "topic_number": 41,
+      "offset_increment": 77,
+      "expanded_format_size": 21,
+      "commands": [
+        {
+          "topic_number": 41,
+          "position": 17961,
+          "topic_offset": 34222,
+          "format_offset": 13,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 41,
+          "position": 17961,
+          "topic_offset": 34222,
+          "format_offset": 16,
+          "opcode": "80",
+          "value": 2,
+          "original_bytes": "800200"
+        },
+        {
+          "topic_number": 41,
+          "position": 17961,
+          "topic_offset": 34222,
+          "format_offset": 19,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 41,
+          "position": 17961,
+          "topic_offset": 34222,
+          "format_offset": 22,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 41,
+          "position": 17961,
+          "topic_offset": 34222,
+          "format_offset": 23,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 18041,
+      "topic_offset": 34299,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 17961,
+      "next": 18090,
+      "data1_hex": "88000000ffffffffffffffff2a000000ffffffffaa46000001470000",
+      "decoded_text": "",
+      "record_sha256": "8d05b5b49e502efc4b4dc74dee7dcbc3a5512524fecc2ca0cc9feaf4c38979c1",
+      "topic_number": 42,
+      "title": ""
+    },
+    {
+      "position": 18090,
+      "topic_offset": 34299,
+      "kind": 32,
+      "size": 87,
+      "data1_bytes": 19,
+      "data2_expected_bytes": 143,
+      "previous": 18041,
+      "next": 18177,
+      "data1_hex": "1e801f01008000003a009052989a80000082ff",
+      "decoded_text": "\u0000Returns to the previous step in the calibration process. The current axis remains either uncalibrated or defaults to old calibration values.\u0000\u0000",
+      "record_sha256": "d39325b80d560025433e06518ff707cfcb395ee43bfdae986b496ba081672787",
+      "topic_number": 42,
+      "offset_increment": 143,
+      "expanded_format_size": 15,
+      "commands": [
+        {
+          "topic_number": 42,
+          "position": 18090,
+          "topic_offset": 34299,
+          "format_offset": 14,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 42,
+          "position": 18090,
+          "topic_offset": 34299,
+          "format_offset": 17,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 42,
+          "position": 18090,
+          "topic_offset": 34299,
+          "format_offset": 18,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 18177,
+      "topic_offset": 34442,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 18090,
+      "next": 18226,
+      "data1_hex": "91000000ffffffffffffffff2b000000ffffffff3247000092470000",
+      "decoded_text": "",
+      "record_sha256": "799667806604fc00eab6e0eaac874f0e143eec2042db192e2e35dc9f2a47f007",
+      "topic_number": 43,
+      "title": ""
+    },
+    {
+      "position": 18226,
+      "topic_offset": 34442,
+      "kind": 32,
+      "size": 96,
+      "data1_bytes": 19,
+      "data2_expected_bytes": 165,
+      "previous": 18177,
+      "next": 18322,
+      "data1_hex": "1e804b01008000003a009052989a80000082ff",
+      "decoded_text": "\u0000Moves to the next control to calibrate, skipping the current calibration step. The current axis remains either uncalibrated or defaults to old calibration values.\u0000\u0000",
+      "record_sha256": "05d2242a998e33dd9811201f06598fcfeb82ec62b081b763280f735b4c93317e",
+      "topic_number": 43,
+      "offset_increment": 165,
+      "expanded_format_size": 15,
+      "commands": [
+        {
+          "topic_number": 43,
+          "position": 18226,
+          "topic_offset": 34442,
+          "format_offset": 14,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 43,
+          "position": 18226,
+          "topic_offset": 34442,
+          "format_offset": 17,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 43,
+          "position": 18226,
+          "topic_offset": 34442,
+          "format_offset": 18,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 18322,
+      "topic_offset": 34607,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 18226,
+      "next": 18371,
+      "data1_hex": "82000000ffffffffffffffff2c000000ffffffffc347000014480000",
+      "decoded_text": "",
+      "record_sha256": "c59b546a7993cfb1441d5bbd0c75b8dea2407fef5a7d044803401185bef7da94",
+      "topic_number": 44,
+      "title": ""
+    },
+    {
+      "position": 18371,
+      "topic_offset": 34607,
+      "kind": 32,
+      "size": 81,
+      "data1_bytes": 24,
+      "data2_expected_bytes": 78,
+      "previous": 18322,
+      "next": 18452,
+      "data1_hex": "2a809c008000003a009052989a80000080020080000082ff",
+      "decoded_text": "\u0000 Press this button, or \u0000ENTER, \u0000after each step of calibrating the POV hat.\u0000\u0000",
+      "record_sha256": "296eb15addb3f106d58eade6aa4f261500fe20d349678e3d3be1ad3690c7db23",
+      "topic_number": 44,
+      "offset_increment": 78,
+      "expanded_format_size": 21,
+      "commands": [
+        {
+          "topic_number": 44,
+          "position": 18371,
+          "topic_offset": 34607,
+          "format_offset": 13,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 44,
+          "position": 18371,
+          "topic_offset": 34607,
+          "format_offset": 16,
+          "opcode": "80",
+          "value": 2,
+          "original_bytes": "800200"
+        },
+        {
+          "topic_number": 44,
+          "position": 18371,
+          "topic_offset": 34607,
+          "format_offset": 19,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 44,
+          "position": 18371,
+          "topic_offset": 34607,
+          "format_offset": 22,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 44,
+          "position": 18371,
+          "topic_offset": 34607,
+          "format_offset": 23,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 18452,
+      "topic_offset": 34685,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 18371,
+      "next": 18501,
+      "data1_hex": "88000000ffffffffffffffff2d000000ffffffff454800009c480000",
+      "decoded_text": "",
+      "record_sha256": "020ee129f6fe8698c8cb191516e6695539a34ab51f9973b37e9fdf2c026717e7",
+      "topic_number": 45,
+      "title": ""
+    },
+    {
+      "position": 18501,
+      "topic_offset": 34685,
+      "kind": 32,
+      "size": 87,
+      "data1_bytes": 19,
+      "data2_expected_bytes": 143,
+      "previous": 18452,
+      "next": 18588,
+      "data1_hex": "1e801f01008000003a009052989a80000082ff",
+      "decoded_text": "\u0000Returns to the previous step in the calibration process. The current axis remains either uncalibrated or defaults to old calibration values.\u0000\u0000",
+      "record_sha256": "d1ef4e6460d348d3883e85b9161de2e5bff5dd67512d4a98a4944f18647459f4",
+      "topic_number": 45,
+      "offset_increment": 143,
+      "expanded_format_size": 15,
+      "commands": [
+        {
+          "topic_number": 45,
+          "position": 18501,
+          "topic_offset": 34685,
+          "format_offset": 14,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 45,
+          "position": 18501,
+          "topic_offset": 34685,
+          "format_offset": 17,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 45,
+          "position": 18501,
+          "topic_offset": 34685,
+          "format_offset": 18,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 18588,
+      "topic_offset": 34828,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 18501,
+      "next": 18637,
+      "data1_hex": "92000000ffffffffffffffff2e000000ffffffffcd4800002e490000",
+      "decoded_text": "",
+      "record_sha256": "a02e1d5e7e786d72d8daccad7a046610f462b8878fc441d2f51d7c20b01db1a1",
+      "topic_number": 46,
+      "title": ""
+    },
+    {
+      "position": 18637,
+      "topic_offset": 34828,
+      "kind": 32,
+      "size": 97,
+      "data1_bytes": 19,
+      "data2_expected_bytes": 166,
+      "previous": 18588,
+      "next": 18734,
+      "data1_hex": "1e804d01008000003a009052989a80000082ff",
+      "decoded_text": "\u0000 Moves to the next control to calibrate, skipping the current calibration step. The current axis remains either uncalibrated or defaults to old calibration values.\u0000\u0000",
+      "record_sha256": "f83c7c1a3323e9c2b916536cc444a0bd16aafb1daeb031c338317f8527b612cd",
+      "topic_number": 46,
+      "offset_increment": 166,
+      "expanded_format_size": 15,
+      "commands": [
+        {
+          "topic_number": 46,
+          "position": 18637,
+          "topic_offset": 34828,
+          "format_offset": 14,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 46,
+          "position": 18637,
+          "topic_offset": 34828,
+          "format_offset": 17,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 46,
+          "position": 18637,
+          "topic_offset": 34828,
+          "format_offset": 18,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 18734,
+      "topic_offset": 34994,
+      "kind": 2,
+      "size": 57,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 26,
+      "previous": 18637,
+      "next": 18791,
+      "data1_hex": "e2030000ffffffffffffffff2f000000ffffffff67490000104d0000",
+      "decoded_text": "To calibrate your joystick",
+      "record_sha256": "7ffa64b4482b7d6ce7d14351d0ba65d9d75c01ef15d04109465c52f8af94946a",
+      "topic_number": 47,
+      "title": "To calibrate your joystick"
+    },
+    {
+      "position": 18791,
+      "topic_offset": 34994,
+      "kind": 32,
+      "size": 52,
+      "data1_bytes": 19,
+      "data2_expected_bytes": 36,
+      "previous": 18734,
+      "next": 18843,
+      "data1_hex": "208048008000003e00988852989a80010082ff",
+      "decoded_text": "\u0000To calibrate your game controller\u0000\u0000",
+      "record_sha256": "16f1f49cef8e18e2f10d396a402b2db4eacf80daf8d9c75c747ccbb887e75f48",
+      "topic_number": 47,
+      "offset_increment": 36,
+      "expanded_format_size": 16,
+      "commands": [
+        {
+          "topic_number": 47,
+          "position": 18791,
+          "topic_offset": 34994,
+          "format_offset": 14,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 47,
+          "position": 18791,
+          "topic_offset": 34994,
+          "format_offset": 17,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 47,
+          "position": 18791,
+          "topic_offset": 34994,
+          "format_offset": 18,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 18843,
+      "topic_offset": 35030,
+      "kind": 32,
+      "size": 130,
+      "data1_bytes": 80,
+      "data2_expected_bytes": 69,
+      "previous": 18791,
+      "next": 18973,
+      "data1_hex": "9a808c00800000720290bc9a5c823c80000083c82200454628606a6f792e63706c272c6047616d65436f6e74726f6c6c6572732c302729008003008622088002000000008980000080010080000082ff",
+      "decoded_text": "\u00001\u0000Click here  \u0000\u0000\u0000\u0000\u0000  to display the \u0000Game Controllers \u0000dialog box.\u0000\u0000",
+      "record_sha256": "3fd7e60642eec1cc4d7da8bc16c52173442dad7a31f5f678e8ad9673383fb811",
+      "topic_number": 47,
+      "offset_increment": 70,
+      "expanded_format_size": 77,
+      "commands": [
+        {
+          "topic_number": 47,
+          "position": 18843,
+          "topic_offset": 35030,
+          "format_offset": 15,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 47,
+          "position": 18843,
+          "topic_offset": 35030,
+          "format_offset": 18,
+          "opcode": "83",
+          "original_bytes": "83"
+        },
+        {
+          "topic_number": 47,
+          "position": 18843,
+          "topic_offset": 35030,
+          "format_offset": 19,
+          "opcode": "c8",
+          "payload_hex": "454628606a6f792e63706c272c6047616d65436f6e74726f6c6c6572732c30272900",
+          "macro": "EF(`joy.cpl',`GameControllers,0')",
+          "original_bytes": "c82200454628606a6f792e63706c272c6047616d65436f6e74726f6c6c6572732c30272900"
+        },
+        {
+          "topic_number": 47,
+          "position": 18843,
+          "topic_offset": 35030,
+          "format_offset": 56,
+          "opcode": "80",
+          "value": 3,
+          "original_bytes": "800300"
+        },
+        {
+          "topic_number": 47,
+          "position": 18843,
+          "topic_offset": 35030,
+          "format_offset": 59,
+          "opcode": "86",
+          "picture_type": 34,
+          "hotspot_count": 1,
+          "picture_payload_hex": "00000000",
+          "picture_number": 0,
+          "original_bytes": "862208800200000000"
+        },
+        {
+          "topic_number": 47,
+          "position": 18843,
+          "topic_offset": 35030,
+          "format_offset": 68,
+          "opcode": "89",
+          "original_bytes": "89"
+        },
+        {
+          "topic_number": 47,
+          "position": 18843,
+          "topic_offset": 35030,
+          "format_offset": 69,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 47,
+          "position": 18843,
+          "topic_offset": 35030,
+          "format_offset": 72,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 47,
+          "position": 18843,
+          "topic_offset": 35030,
+          "format_offset": 75,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 47,
+          "position": 18843,
+          "topic_offset": 35030,
+          "format_offset": 78,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 47,
+          "position": 18843,
+          "topic_offset": 35030,
+          "format_offset": 79,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 18973,
+      "topic_offset": 35100,
+      "kind": 32,
+      "size": 183,
+      "data1_bytes": 51,
+      "data2_expected_bytes": 241,
+      "previous": 18843,
+      "next": 19156,
+      "data1_hex": "5e80e301008000007a028a52bc9a5c823c800000838001008000008283800100800000800100800000828380010080000082ff",
+      "decoded_text": "\u00002\u0000If you have more than one game controller, select the one you want to configure in the \u0000Game Controllers\u0000 list.\u00003\u0000Click \u0000Properties\u0000, and then click the \u0000Settings \u0000tab.\u00004\u0000If your game controller has a rudder or pedals, select \u0000Rudder\u0000. \u0000\u0000",
+      "record_sha256": "fa1e850cfbc3a2b215264ffd54d45b6841ca9de1ff16c4f2bc3fa4ffc2cc8bef",
+      "topic_number": 47,
+      "offset_increment": 241,
+      "expanded_format_size": 47,
+      "commands": [
+        {
+          "topic_number": 47,
+          "position": 18973,
+          "topic_offset": 35100,
+          "format_offset": 17,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 47,
+          "position": 18973,
+          "topic_offset": 35100,
+          "format_offset": 20,
+          "opcode": "83",
+          "original_bytes": "83"
+        },
+        {
+          "topic_number": 47,
+          "position": 18973,
+          "topic_offset": 35100,
+          "format_offset": 21,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 47,
+          "position": 18973,
+          "topic_offset": 35100,
+          "format_offset": 24,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 47,
+          "position": 18973,
+          "topic_offset": 35100,
+          "format_offset": 27,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 47,
+          "position": 18973,
+          "topic_offset": 35100,
+          "format_offset": 28,
+          "opcode": "83",
+          "original_bytes": "83"
+        },
+        {
+          "topic_number": 47,
+          "position": 18973,
+          "topic_offset": 35100,
+          "format_offset": 29,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 47,
+          "position": 18973,
+          "topic_offset": 35100,
+          "format_offset": 32,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 47,
+          "position": 18973,
+          "topic_offset": 35100,
+          "format_offset": 35,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 47,
+          "position": 18973,
+          "topic_offset": 35100,
+          "format_offset": 38,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 47,
+          "position": 18973,
+          "topic_offset": 35100,
+          "format_offset": 41,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 47,
+          "position": 18973,
+          "topic_offset": 35100,
+          "format_offset": 42,
+          "opcode": "83",
+          "original_bytes": "83"
+        },
+        {
+          "topic_number": 47,
+          "position": 18973,
+          "topic_offset": 35100,
+          "format_offset": 43,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 47,
+          "position": 18973,
+          "topic_offset": 35100,
+          "format_offset": 46,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 47,
+          "position": 18973,
+          "topic_offset": 35100,
+          "format_offset": 49,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 47,
+          "position": 18973,
+          "topic_offset": 35100,
+          "format_offset": 50,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 19156,
+      "topic_offset": 35341,
+      "kind": 32,
+      "size": 93,
+      "data1_bytes": 20,
+      "data2_expected_bytes": 72,
+      "previous": 18973,
+      "next": 19249,
+      "data1_hex": "228090008000003a028c52bc9a823c80000082ff",
+      "decoded_text": "\u0000This ensures you will be able to use the extra control in your games.\u0000\u0000",
+      "record_sha256": "b62b0dbf35072f98b133829ed2f6c92d32866497352a1b3bd63d65d734512311",
+      "topic_number": 47,
+      "offset_increment": 72,
+      "expanded_format_size": 17,
+      "commands": [
+        {
+          "topic_number": 47,
+          "position": 19156,
+          "topic_offset": 35341,
+          "format_offset": 15,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 47,
+          "position": 19156,
+          "topic_offset": 35341,
+          "format_offset": 18,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 47,
+          "position": 19156,
+          "topic_offset": 35341,
+          "format_offset": 19,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 19249,
+      "topic_offset": 35413,
+      "kind": 32,
+      "size": 95,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 72,
+      "previous": 19156,
+      "next": 19344,
+      "data1_hex": "328090008000007a028a52bc9a5c823c8000008380010080000082ff",
+      "decoded_text": "\u00005\u0000Click \u0000Calibrate\u0000, and then follow the instructions on your screen.\u0000\u0000",
+      "record_sha256": "c7f332c553afe7cf65ec0b145c2ad4cb0b2b7121d76fc7daa7b1247f11e2ef9c",
+      "topic_number": 47,
+      "offset_increment": 72,
+      "expanded_format_size": 25,
+      "commands": [
+        {
+          "topic_number": 47,
+          "position": 19249,
+          "topic_offset": 35413,
+          "format_offset": 16,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 47,
+          "position": 19249,
+          "topic_offset": 35413,
+          "format_offset": 19,
+          "opcode": "83",
+          "original_bytes": "83"
+        },
+        {
+          "topic_number": 47,
+          "position": 19249,
+          "topic_offset": 35413,
+          "format_offset": 20,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 47,
+          "position": 19249,
+          "topic_offset": 35413,
+          "format_offset": 23,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 47,
+          "position": 19249,
+          "topic_offset": 35413,
+          "format_offset": 26,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 47,
+          "position": 19249,
+          "topic_offset": 35413,
+          "format_offset": 27,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 19344,
+      "topic_offset": 35485,
+      "kind": 32,
+      "size": 49,
+      "data1_bytes": 20,
+      "data2_expected_bytes": 8,
+      "previous": 19249,
+      "next": 19393,
+      "data1_hex": "228010008000003a029852989a823c80010082ff",
+      "decoded_text": "\u0000Notes\u0000\u0000",
+      "record_sha256": "ea94e736a628a619befc5583d24d7d9741cf16690e2b517341d582c46906a4ab",
+      "topic_number": 47,
+      "offset_increment": 8,
+      "expanded_format_size": 17,
+      "commands": [
+        {
+          "topic_number": 47,
+          "position": 19344,
+          "topic_offset": 35485,
+          "format_offset": 15,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 47,
+          "position": 19344,
+          "topic_offset": 35485,
+          "format_offset": 18,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 47,
+          "position": 19344,
+          "topic_offset": 35485,
+          "format_offset": 19,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 19393,
+      "topic_offset": 35493,
+      "kind": 32,
+      "size": 171,
+      "data1_bytes": 77,
+      "data2_expected_bytes": 165,
+      "previous": 19344,
+      "next": 19564,
+      "data1_hex": "92804d01008000007a029052bc9a5c823c8000008622088002000001008380040080000080010080000080040080050080040080050080040080050080040080050080040080010080000082ff",
+      "decoded_text": "\u0000\u0000\u0000\u0000You can also open \u0000the \u0000Game Controllers\u0000 dialog box \u0000by\u0000 \u0000clicking \u0000Start\u0000, pointing to \u0000Settings\u0000, clicking \u0000Control Panel\u0000, and clicking \u0000Game Controllers\u0000.\u0000\u0000",
+      "record_sha256": "66fe156b70ec487515587bc29c651669ebf90d39c0d5806855d86d9089680feb",
+      "topic_number": 47,
+      "offset_increment": 166,
+      "expanded_format_size": 73,
+      "commands": [
+        {
+          "topic_number": 47,
+          "position": 19393,
+          "topic_offset": 35493,
+          "format_offset": 17,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 47,
+          "position": 19393,
+          "topic_offset": 35493,
+          "format_offset": 20,
+          "opcode": "86",
+          "picture_type": 34,
+          "hotspot_count": 1,
+          "picture_payload_hex": "00000100",
+          "picture_number": 1,
+          "original_bytes": "862208800200000100"
+        },
+        {
+          "topic_number": 47,
+          "position": 19393,
+          "topic_offset": 35493,
+          "format_offset": 29,
+          "opcode": "83",
+          "original_bytes": "83"
+        },
+        {
+          "topic_number": 47,
+          "position": 19393,
+          "topic_offset": 35493,
+          "format_offset": 30,
+          "opcode": "80",
+          "value": 4,
+          "original_bytes": "800400"
+        },
+        {
+          "topic_number": 47,
+          "position": 19393,
+          "topic_offset": 35493,
+          "format_offset": 33,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 47,
+          "position": 19393,
+          "topic_offset": 35493,
+          "format_offset": 36,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 47,
+          "position": 19393,
+          "topic_offset": 35493,
+          "format_offset": 39,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 47,
+          "position": 19393,
+          "topic_offset": 35493,
+          "format_offset": 42,
+          "opcode": "80",
+          "value": 4,
+          "original_bytes": "800400"
+        },
+        {
+          "topic_number": 47,
+          "position": 19393,
+          "topic_offset": 35493,
+          "format_offset": 45,
+          "opcode": "80",
+          "value": 5,
+          "original_bytes": "800500"
+        },
+        {
+          "topic_number": 47,
+          "position": 19393,
+          "topic_offset": 35493,
+          "format_offset": 48,
+          "opcode": "80",
+          "value": 4,
+          "original_bytes": "800400"
+        },
+        {
+          "topic_number": 47,
+          "position": 19393,
+          "topic_offset": 35493,
+          "format_offset": 51,
+          "opcode": "80",
+          "value": 5,
+          "original_bytes": "800500"
+        },
+        {
+          "topic_number": 47,
+          "position": 19393,
+          "topic_offset": 35493,
+          "format_offset": 54,
+          "opcode": "80",
+          "value": 4,
+          "original_bytes": "800400"
+        },
+        {
+          "topic_number": 47,
+          "position": 19393,
+          "topic_offset": 35493,
+          "format_offset": 57,
+          "opcode": "80",
+          "value": 5,
+          "original_bytes": "800500"
+        },
+        {
+          "topic_number": 47,
+          "position": 19393,
+          "topic_offset": 35493,
+          "format_offset": 60,
+          "opcode": "80",
+          "value": 4,
+          "original_bytes": "800400"
+        },
+        {
+          "topic_number": 47,
+          "position": 19393,
+          "topic_offset": 35493,
+          "format_offset": 63,
+          "opcode": "80",
+          "value": 5,
+          "original_bytes": "800500"
+        },
+        {
+          "topic_number": 47,
+          "position": 19393,
+          "topic_offset": 35493,
+          "format_offset": 66,
+          "opcode": "80",
+          "value": 4,
+          "original_bytes": "800400"
+        },
+        {
+          "topic_number": 47,
+          "position": 19393,
+          "topic_offset": 35493,
+          "format_offset": 69,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 47,
+          "position": 19393,
+          "topic_offset": 35493,
+          "format_offset": 72,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 47,
+          "position": 19393,
+          "topic_offset": 35493,
+          "format_offset": 75,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 47,
+          "position": 19393,
+          "topic_offset": 35493,
+          "format_offset": 76,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 19564,
+      "topic_offset": 35659,
+      "kind": 32,
+      "size": 164,
+      "data1_bytes": 87,
+      "data2_expected_bytes": 105,
+      "previous": 19393,
+      "next": 19728,
+      "data1_hex": "a880d6008000007a028a52bc9a5c823c80000086220880020000010083c8250045462860737973646d2e63706c272c60416464204e65772048617264776172652c302729008003008622088002000000008980000082ff",
+      "decoded_text": "\u0000\u0000\u0000Click here  \u0000\u0000\u0000\u0000\u0000  to start the Add New Hardware wizard if you have not yet installed your joystick.\u0000\u0000",
+      "record_sha256": "e97ae00a07408cb6801152bdc861c0256e0046040739845fb2eea00742d59f96",
+      "topic_number": 47,
+      "offset_increment": 107,
+      "expanded_format_size": 84,
+      "commands": [
+        {
+          "topic_number": 47,
+          "position": 19564,
+          "topic_offset": 35659,
+          "format_offset": 16,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 47,
+          "position": 19564,
+          "topic_offset": 35659,
+          "format_offset": 19,
+          "opcode": "86",
+          "picture_type": 34,
+          "hotspot_count": 1,
+          "picture_payload_hex": "00000100",
+          "picture_number": 1,
+          "original_bytes": "862208800200000100"
+        },
+        {
+          "topic_number": 47,
+          "position": 19564,
+          "topic_offset": 35659,
+          "format_offset": 28,
+          "opcode": "83",
+          "original_bytes": "83"
+        },
+        {
+          "topic_number": 47,
+          "position": 19564,
+          "topic_offset": 35659,
+          "format_offset": 29,
+          "opcode": "c8",
+          "payload_hex": "45462860737973646d2e63706c272c60416464204e65772048617264776172652c30272900",
+          "macro": "EF(`sysdm.cpl',`Add New Hardware,0')",
+          "original_bytes": "c8250045462860737973646d2e63706c272c60416464204e65772048617264776172652c30272900"
+        },
+        {
+          "topic_number": 47,
+          "position": 19564,
+          "topic_offset": 35659,
+          "format_offset": 69,
+          "opcode": "80",
+          "value": 3,
+          "original_bytes": "800300"
+        },
+        {
+          "topic_number": 47,
+          "position": 19564,
+          "topic_offset": 35659,
+          "format_offset": 72,
+          "opcode": "86",
+          "picture_type": 34,
+          "hotspot_count": 1,
+          "picture_payload_hex": "00000000",
+          "picture_number": 0,
+          "original_bytes": "862208800200000000"
+        },
+        {
+          "topic_number": 47,
+          "position": 19564,
+          "topic_offset": 35659,
+          "format_offset": 81,
+          "opcode": "89",
+          "original_bytes": "89"
+        },
+        {
+          "topic_number": 47,
+          "position": 19564,
+          "topic_offset": 35659,
+          "format_offset": 82,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 47,
+          "position": 19564,
+          "topic_offset": 35659,
+          "format_offset": 85,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 47,
+          "position": 19564,
+          "topic_offset": 35659,
+          "format_offset": 86,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 19728,
+      "topic_offset": 35766,
+      "kind": 2,
+      "size": 79,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 56,
+      "previous": 19564,
+      "next": 19807,
+      "data1_hex": "0e030000ffffffffffffffff30000000ffffffff5f4d00001e500000",
+      "decoded_text": "To fix problems using your joystick to play games online",
+      "record_sha256": "0b73245d4fdc4fccbbadd459ef62713b294e0a92e7d8c4094c16f6034024c4a0",
+      "topic_number": 48,
+      "title": "To fix problems using your joystick to play games online"
+    },
+    {
+      "position": 19807,
+      "topic_offset": 35766,
+      "kind": 32,
+      "size": 60,
+      "data1_bytes": 19,
+      "data2_expected_bytes": 50,
+      "previous": 19728,
+      "next": 19867,
+      "data1_hex": "208064008000003e00988852989a80010082ff",
+      "decoded_text": "\u0000To fix online games problems with your joystick\u0000\u0000",
+      "record_sha256": "630f620058a020d0c858ee7e26425fd3b6189c000a9e648b5348479f83a7a236",
+      "topic_number": 48,
+      "offset_increment": 50,
+      "expanded_format_size": 16,
+      "commands": [
+        {
+          "topic_number": 48,
+          "position": 19807,
+          "topic_offset": 35766,
+          "format_offset": 14,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 48,
+          "position": 19807,
+          "topic_offset": 35766,
+          "format_offset": 17,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 48,
+          "position": 19807,
+          "topic_offset": 35766,
+          "format_offset": 18,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 19867,
+      "topic_offset": 35816,
+      "kind": 32,
+      "size": 100,
+      "data1_bytes": 21,
+      "data2_expected_bytes": 104,
+      "previous": 19807,
+      "next": 19967,
+      "data1_hex": "2480d0008000007a029052bc9a5c823c80000082ff",
+      "decoded_text": "\u0000If you have a Standard Gameport as your game driver, and you are having trouble playing games online:\u0000\u0000",
+      "record_sha256": "1c5c8e39f388a90fc8c0691da5ecc334356ef74c63837ec48ad25dbb8d1bfd6f",
+      "topic_number": 48,
+      "offset_increment": 104,
+      "expanded_format_size": 18,
+      "commands": [
+        {
+          "topic_number": 48,
+          "position": 19867,
+          "topic_offset": 35816,
+          "format_offset": 16,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 48,
+          "position": 19867,
+          "topic_offset": 35816,
+          "format_offset": 19,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 48,
+          "position": 19867,
+          "topic_offset": 35816,
+          "format_offset": 20,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 19967,
+      "topic_offset": 35920,
+      "kind": 32,
+      "size": 131,
+      "data1_bytes": 81,
+      "data2_expected_bytes": 69,
+      "previous": 19867,
+      "next": 20098,
+      "data1_hex": "9c808c00800000720290bc9a5c823c80000083c82300454628606a6f792e63706c272c6047616d6520436f6e74726f6c6c6572732c302729008003008622088002000000008980000080010080000082ff",
+      "decoded_text": "\u00001\u0000Click here  \u0000\u0000\u0000\u0000\u0000  to display the \u0000Game Controllers \u0000dialog box.\u0000\u0000",
+      "record_sha256": "4e2e44b97919a44181e93a59f5322c0c3106ecac3c781436592c4b80bca6cf2b",
+      "topic_number": 48,
+      "offset_increment": 70,
+      "expanded_format_size": 78,
+      "commands": [
+        {
+          "topic_number": 48,
+          "position": 19967,
+          "topic_offset": 35920,
+          "format_offset": 15,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 48,
+          "position": 19967,
+          "topic_offset": 35920,
+          "format_offset": 18,
+          "opcode": "83",
+          "original_bytes": "83"
+        },
+        {
+          "topic_number": 48,
+          "position": 19967,
+          "topic_offset": 35920,
+          "format_offset": 19,
+          "opcode": "c8",
+          "payload_hex": "454628606a6f792e63706c272c6047616d6520436f6e74726f6c6c6572732c30272900",
+          "macro": "EF(`joy.cpl',`Game Controllers,0')",
+          "original_bytes": "c82300454628606a6f792e63706c272c6047616d6520436f6e74726f6c6c6572732c30272900"
+        },
+        {
+          "topic_number": 48,
+          "position": 19967,
+          "topic_offset": 35920,
+          "format_offset": 57,
+          "opcode": "80",
+          "value": 3,
+          "original_bytes": "800300"
+        },
+        {
+          "topic_number": 48,
+          "position": 19967,
+          "topic_offset": 35920,
+          "format_offset": 60,
+          "opcode": "86",
+          "picture_type": 34,
+          "hotspot_count": 1,
+          "picture_payload_hex": "00000000",
+          "picture_number": 0,
+          "original_bytes": "862208800200000000"
+        },
+        {
+          "topic_number": 48,
+          "position": 19967,
+          "topic_offset": 35920,
+          "format_offset": 69,
+          "opcode": "89",
+          "original_bytes": "89"
+        },
+        {
+          "topic_number": 48,
+          "position": 19967,
+          "topic_offset": 35920,
+          "format_offset": 70,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 48,
+          "position": 19967,
+          "topic_offset": 35920,
+          "format_offset": 73,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 48,
+          "position": 19967,
+          "topic_offset": 35920,
+          "format_offset": 76,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 48,
+          "position": 19967,
+          "topic_offset": 35920,
+          "format_offset": 79,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 48,
+          "position": 19967,
+          "topic_offset": 35920,
+          "format_offset": 80,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 20098,
+      "topic_offset": 35990,
+      "kind": 32,
+      "size": 75,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 30,
+      "previous": 19967,
+      "next": 20173,
+      "data1_hex": "32803c008000007a029052bc9a5c823c8000008380010080000082ff",
+      "decoded_text": "\u00002\u0000Click the \u0000Advanced\u0000 tab.\u0000\u0000",
+      "record_sha256": "62f2d629902fe611a37bcbe43c91e979184084ce18f534741c54c8e7ff7b17f2",
+      "topic_number": 48,
+      "offset_increment": 30,
+      "expanded_format_size": 25,
+      "commands": [
+        {
+          "topic_number": 48,
+          "position": 20098,
+          "topic_offset": 35990,
+          "format_offset": 16,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 48,
+          "position": 20098,
+          "topic_offset": 35990,
+          "format_offset": 19,
+          "opcode": "83",
+          "original_bytes": "83"
+        },
+        {
+          "topic_number": 48,
+          "position": 20098,
+          "topic_offset": 35990,
+          "format_offset": 20,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 48,
+          "position": 20098,
+          "topic_offset": 35990,
+          "format_offset": 23,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 48,
+          "position": 20098,
+          "topic_offset": 35990,
+          "format_offset": 26,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 48,
+          "position": 20098,
+          "topic_offset": 35990,
+          "format_offset": 27,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 20173,
+      "topic_offset": 36020,
+      "kind": 32,
+      "size": 118,
+      "data1_bytes": 34,
+      "data2_expected_bytes": 73,
+      "previous": 20098,
+      "next": 20291,
+      "data1_hex": "3e8092008000007a028a52bc9a5c823c8000008380010080000080010080000082ff",
+      "decoded_text": "\u00003\u0000Select the \u0000Poll with interrupts enabled\u0000 check box, and click \u0000OK\u0000.\u0000\u0000",
+      "record_sha256": "261344be18187dc671a10a803cd47193bffa2a8b0534008aa8d0265879a7e912",
+      "topic_number": 48,
+      "offset_increment": 73,
+      "expanded_format_size": 31,
+      "commands": [
+        {
+          "topic_number": 48,
+          "position": 20173,
+          "topic_offset": 36020,
+          "format_offset": 16,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 48,
+          "position": 20173,
+          "topic_offset": 36020,
+          "format_offset": 19,
+          "opcode": "83",
+          "original_bytes": "83"
+        },
+        {
+          "topic_number": 48,
+          "position": 20173,
+          "topic_offset": 36020,
+          "format_offset": 20,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 48,
+          "position": 20173,
+          "topic_offset": 36020,
+          "format_offset": 23,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 48,
+          "position": 20173,
+          "topic_offset": 36020,
+          "format_offset": 26,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 48,
+          "position": 20173,
+          "topic_offset": 36020,
+          "format_offset": 29,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 48,
+          "position": 20173,
+          "topic_offset": 36020,
+          "format_offset": 32,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 48,
+          "position": 20173,
+          "topic_offset": 36020,
+          "format_offset": 33,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 20291,
+      "topic_offset": 36093,
+      "kind": 32,
+      "size": 48,
+      "data1_bytes": 20,
+      "data2_expected_bytes": 7,
+      "previous": 20173,
+      "next": 20339,
+      "data1_hex": "22800e008000003a029852989a823c80010082ff",
+      "decoded_text": "\u0000Note\u0000\u0000",
+      "record_sha256": "78b475edbcb7e8a9167a807763a70ba0a1465e9df215ac9bac331020da5a58b9",
+      "topic_number": 48,
+      "offset_increment": 7,
+      "expanded_format_size": 17,
+      "commands": [
+        {
+          "topic_number": 48,
+          "position": 20291,
+          "topic_offset": 36093,
+          "format_offset": 15,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 48,
+          "position": 20291,
+          "topic_offset": 36093,
+          "format_offset": 18,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 48,
+          "position": 20291,
+          "topic_offset": 36093,
+          "format_offset": 19,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 20339,
+      "topic_offset": 36100,
+      "kind": 32,
+      "size": 171,
+      "data1_bytes": 77,
+      "data2_expected_bytes": 165,
+      "previous": 20291,
+      "next": 20510,
+      "data1_hex": "92804d01008000007a029052bc9a5c823c8000008622088002000001008380040080000080010080000080040080050080040080050080040080050080040080050080040080010080000082ff",
+      "decoded_text": "\u0000\u0000\u0000\u0000You can also open \u0000the \u0000Game Controllers\u0000 dialog box \u0000by\u0000 \u0000clicking \u0000Start\u0000, pointing to \u0000Settings\u0000, clicking \u0000Control Panel\u0000, and clicking \u0000Game Controllers\u0000.\u0000\u0000",
+      "record_sha256": "92bf103a74d2fd94a228eb6fffdf08a09af8e35bc559e1ced319618ff94669b4",
+      "topic_number": 48,
+      "offset_increment": 166,
+      "expanded_format_size": 73,
+      "commands": [
+        {
+          "topic_number": 48,
+          "position": 20339,
+          "topic_offset": 36100,
+          "format_offset": 17,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 48,
+          "position": 20339,
+          "topic_offset": 36100,
+          "format_offset": 20,
+          "opcode": "86",
+          "picture_type": 34,
+          "hotspot_count": 1,
+          "picture_payload_hex": "00000100",
+          "picture_number": 1,
+          "original_bytes": "862208800200000100"
+        },
+        {
+          "topic_number": 48,
+          "position": 20339,
+          "topic_offset": 36100,
+          "format_offset": 29,
+          "opcode": "83",
+          "original_bytes": "83"
+        },
+        {
+          "topic_number": 48,
+          "position": 20339,
+          "topic_offset": 36100,
+          "format_offset": 30,
+          "opcode": "80",
+          "value": 4,
+          "original_bytes": "800400"
+        },
+        {
+          "topic_number": 48,
+          "position": 20339,
+          "topic_offset": 36100,
+          "format_offset": 33,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 48,
+          "position": 20339,
+          "topic_offset": 36100,
+          "format_offset": 36,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 48,
+          "position": 20339,
+          "topic_offset": 36100,
+          "format_offset": 39,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 48,
+          "position": 20339,
+          "topic_offset": 36100,
+          "format_offset": 42,
+          "opcode": "80",
+          "value": 4,
+          "original_bytes": "800400"
+        },
+        {
+          "topic_number": 48,
+          "position": 20339,
+          "topic_offset": 36100,
+          "format_offset": 45,
+          "opcode": "80",
+          "value": 5,
+          "original_bytes": "800500"
+        },
+        {
+          "topic_number": 48,
+          "position": 20339,
+          "topic_offset": 36100,
+          "format_offset": 48,
+          "opcode": "80",
+          "value": 4,
+          "original_bytes": "800400"
+        },
+        {
+          "topic_number": 48,
+          "position": 20339,
+          "topic_offset": 36100,
+          "format_offset": 51,
+          "opcode": "80",
+          "value": 5,
+          "original_bytes": "800500"
+        },
+        {
+          "topic_number": 48,
+          "position": 20339,
+          "topic_offset": 36100,
+          "format_offset": 54,
+          "opcode": "80",
+          "value": 4,
+          "original_bytes": "800400"
+        },
+        {
+          "topic_number": 48,
+          "position": 20339,
+          "topic_offset": 36100,
+          "format_offset": 57,
+          "opcode": "80",
+          "value": 5,
+          "original_bytes": "800500"
+        },
+        {
+          "topic_number": 48,
+          "position": 20339,
+          "topic_offset": 36100,
+          "format_offset": 60,
+          "opcode": "80",
+          "value": 4,
+          "original_bytes": "800400"
+        },
+        {
+          "topic_number": 48,
+          "position": 20339,
+          "topic_offset": 36100,
+          "format_offset": 63,
+          "opcode": "80",
+          "value": 5,
+          "original_bytes": "800500"
+        },
+        {
+          "topic_number": 48,
+          "position": 20339,
+          "topic_offset": 36100,
+          "format_offset": 66,
+          "opcode": "80",
+          "value": 4,
+          "original_bytes": "800400"
+        },
+        {
+          "topic_number": 48,
+          "position": 20339,
+          "topic_offset": 36100,
+          "format_offset": 69,
+          "opcode": "80",
+          "value": 1,
+          "original_bytes": "800100"
+        },
+        {
+          "topic_number": 48,
+          "position": 20339,
+          "topic_offset": 36100,
+          "format_offset": 72,
+          "opcode": "80",
+          "value": 0,
+          "original_bytes": "800000"
+        },
+        {
+          "topic_number": 48,
+          "position": 20339,
+          "topic_offset": 36100,
+          "format_offset": 75,
+          "opcode": "82",
+          "original_bytes": "82"
+        },
+        {
+          "topic_number": 48,
+          "position": 20339,
+          "topic_offset": 36100,
+          "format_offset": 76,
+          "opcode": "ff"
+        }
+      ]
+    },
+    {
+      "position": 20510,
+      "topic_offset": 36266,
+      "kind": 2,
+      "size": 49,
+      "data1_bytes": 28,
+      "data2_expected_bytes": 0,
+      "previous": 20339,
+      "next": 4294967295,
+      "data1_hex": "18000000ffffffffffffffff31000000ffffffffffffffffffffffff",
+      "decoded_text": "",
+      "record_sha256": "9ecb3401a185c1cb5868ae4ee0cebab60c9da535296744e46a1dd35fd4423c89",
+      "topic_number": 49,
+      "title": ""
+    }
+  ],
+  "topics": [
+    {
+      "number": 0,
+      "topic_offset": 0,
+      "position": 12,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 61,
+      "next_topic": 178,
+      "topic_size": 166
+    },
+    {
+      "number": 1,
+      "topic_offset": 156,
+      "position": 178,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 227,
+      "next_topic": 290,
+      "topic_size": 112
+    },
+    {
+      "number": 2,
+      "topic_offset": 194,
+      "position": 290,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 339,
+      "next_topic": 410,
+      "topic_size": 120
+    },
+    {
+      "number": 3,
+      "topic_offset": 242,
+      "position": 410,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 459,
+      "next_topic": 522,
+      "topic_size": 112
+    },
+    {
+      "number": 4,
+      "topic_offset": 305,
+      "position": 522,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 571,
+      "next_topic": 666,
+      "topic_size": 144
+    },
+    {
+      "number": 5,
+      "topic_offset": 441,
+      "position": 666,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 715,
+      "next_topic": 774,
+      "topic_size": 108
+    },
+    {
+      "number": 6,
+      "topic_offset": 496,
+      "position": 774,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 823,
+      "next_topic": 902,
+      "topic_size": 128
+    },
+    {
+      "number": 7,
+      "topic_offset": 580,
+      "position": 902,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 951,
+      "next_topic": 1027,
+      "topic_size": 125
+    },
+    {
+      "number": 8,
+      "topic_offset": 672,
+      "position": 1027,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 1076,
+      "next_topic": 1168,
+      "topic_size": 141
+    },
+    {
+      "number": 9,
+      "topic_offset": 760,
+      "position": 1168,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 1217,
+      "next_topic": 1299,
+      "topic_size": 131
+    },
+    {
+      "number": 10,
+      "topic_offset": 832,
+      "position": 1299,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 1348,
+      "next_topic": 1587,
+      "topic_size": 288
+    },
+    {
+      "number": 11,
+      "topic_offset": 1159,
+      "position": 1587,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 1636,
+      "next_topic": 1710,
+      "topic_size": 123
+    },
+    {
+      "number": 12,
+      "topic_offset": 1230,
+      "position": 1710,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 1759,
+      "next_topic": 1978,
+      "topic_size": 268
+    },
+    {
+      "number": 13,
+      "topic_offset": 1528,
+      "position": 1978,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 2027,
+      "next_topic": 2088,
+      "topic_size": 110
+    },
+    {
+      "number": 14,
+      "topic_offset": 1583,
+      "position": 2088,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 2137,
+      "next_topic": 2231,
+      "topic_size": 143
+    },
+    {
+      "number": 15,
+      "topic_offset": 1669,
+      "position": 2231,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 2280,
+      "next_topic": 2365,
+      "topic_size": 134
+    },
+    {
+      "number": 16,
+      "topic_offset": 1739,
+      "position": 2365,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 2414,
+      "next_topic": 2536,
+      "topic_size": 171
+    },
+    {
+      "number": 17,
+      "topic_offset": 1864,
+      "position": 2536,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 2585,
+      "next_topic": 2675,
+      "topic_size": 139
+    },
+    {
+      "number": 18,
+      "topic_offset": 1944,
+      "position": 2675,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 2724,
+      "next_topic": 2875,
+      "topic_size": 200
+    },
+    {
+      "number": 19,
+      "topic_offset": 2117,
+      "position": 2875,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 2924,
+      "next_topic": 3076,
+      "topic_size": 201
+    },
+    {
+      "number": 20,
+      "topic_offset": 2276,
+      "position": 3076,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 3125,
+      "next_topic": 3245,
+      "topic_size": 169
+    },
+    {
+      "number": 21,
+      "topic_offset": 2406,
+      "position": 3245,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 3294,
+      "next_topic": 3411,
+      "topic_size": 166
+    },
+    {
+      "number": 22,
+      "topic_offset": 2589,
+      "position": 3411,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 3460,
+      "next_topic": 3604,
+      "topic_size": 193
+    },
+    {
+      "number": 23,
+      "topic_offset": 2787,
+      "position": 3604,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 3653,
+      "next_topic": 3774,
+      "topic_size": 170
+    },
+    {
+      "number": 24,
+      "topic_offset": 2955,
+      "position": 3774,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 3823,
+      "next_topic": 3944,
+      "topic_size": 170
+    },
+    {
+      "number": 25,
+      "topic_offset": 3123,
+      "position": 3944,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 3993,
+      "next_topic": 4114,
+      "topic_size": 170
+    },
+    {
+      "number": 26,
+      "topic_offset": 3291,
+      "position": 4114,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 4163,
+      "next_topic": 4284,
+      "topic_size": 170
+    },
+    {
+      "number": 27,
+      "topic_offset": 3459,
+      "position": 4284,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 4333,
+      "next_topic": 4475,
+      "topic_size": 191
+    },
+    {
+      "number": 28,
+      "topic_offset": 3663,
+      "position": 4475,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 4524,
+      "next_topic": 4666,
+      "topic_size": 191
+    },
+    {
+      "number": 29,
+      "topic_offset": 3822,
+      "position": 4666,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 4715,
+      "next_topic": 4859,
+      "topic_size": 193
+    },
+    {
+      "number": 30,
+      "topic_offset": 4037,
+      "position": 4859,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 4908,
+      "next_topic": 5052,
+      "topic_size": 193
+    },
+    {
+      "number": 31,
+      "topic_offset": 4235,
+      "position": 5052,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 5101,
+      "next_topic": 16396,
+      "topic_size": 170
+    },
+    {
+      "number": 32,
+      "topic_offset": 32768,
+      "position": 16396,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 16445,
+      "next_topic": 16566,
+      "topic_size": 170
+    },
+    {
+      "number": 33,
+      "topic_offset": 32936,
+      "position": 16566,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 16615,
+      "next_topic": 16687,
+      "topic_size": 121
+    },
+    {
+      "number": 34,
+      "topic_offset": 32992,
+      "position": 16687,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 16736,
+      "next_topic": 16872,
+      "topic_size": 185
+    },
+    {
+      "number": 35,
+      "topic_offset": 33172,
+      "position": 16872,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 16921,
+      "next_topic": 17036,
+      "topic_size": 164
+    },
+    {
+      "number": 36,
+      "topic_offset": 33344,
+      "position": 17036,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 17085,
+      "next_topic": 17200,
+      "topic_size": 164
+    },
+    {
+      "number": 37,
+      "topic_offset": 33516,
+      "position": 17200,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 17249,
+      "next_topic": 17364,
+      "topic_size": 164
+    },
+    {
+      "number": 38,
+      "topic_offset": 33688,
+      "position": 17364,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 17413,
+      "next_topic": 17528,
+      "topic_size": 164
+    },
+    {
+      "number": 39,
+      "topic_offset": 33860,
+      "position": 17528,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 17577,
+      "next_topic": 17711,
+      "topic_size": 183
+    },
+    {
+      "number": 40,
+      "topic_offset": 34067,
+      "position": 17711,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 17760,
+      "next_topic": 17912,
+      "topic_size": 201
+    },
+    {
+      "number": 41,
+      "topic_offset": 34222,
+      "position": 17912,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 17961,
+      "next_topic": 18041,
+      "topic_size": 129
+    },
+    {
+      "number": 42,
+      "topic_offset": 34299,
+      "position": 18041,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 18090,
+      "next_topic": 18177,
+      "topic_size": 136
+    },
+    {
+      "number": 43,
+      "topic_offset": 34442,
+      "position": 18177,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 18226,
+      "next_topic": 18322,
+      "topic_size": 145
+    },
+    {
+      "number": 44,
+      "topic_offset": 34607,
+      "position": 18322,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 18371,
+      "next_topic": 18452,
+      "topic_size": 130
+    },
+    {
+      "number": 45,
+      "topic_offset": 34685,
+      "position": 18452,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 18501,
+      "next_topic": 18588,
+      "topic_size": 136
+    },
+    {
+      "number": 46,
+      "topic_offset": 34828,
+      "position": 18588,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 18637,
+      "next_topic": 18734,
+      "topic_size": 146
+    },
+    {
+      "number": 47,
+      "topic_offset": 34994,
+      "position": 18734,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 18791,
+      "next_topic": 19728,
+      "topic_size": 994
+    },
+    {
+      "number": 48,
+      "topic_offset": 35766,
+      "position": 19728,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 19807,
+      "next_topic": 20510,
+      "topic_size": 782
+    },
+    {
+      "number": 49,
+      "topic_offset": 36266,
+      "position": 20510,
+      "browse_back": 4294967295,
+      "browse_forward": 4294967295,
+      "non_scroll": 4294967295,
+      "scroll": 4294967295,
+      "next_topic": 4294967295,
+      "topic_size": 24
+    }
+  ]
+}

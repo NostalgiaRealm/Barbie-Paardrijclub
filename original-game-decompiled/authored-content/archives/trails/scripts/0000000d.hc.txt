@@ -1,0 +1,24 @@
+Reconstructed HC script 'feedapple' (analysis pseudocode)
+Source: original-game-decompiled/original/disc/Resources/trails.omt SCR/13; SHA-256 a2e990d7ef5b8f033fa53e0c207aece8ea7b032760ff4b872a44101aee9927b7
+Types/branch targets derive from original v5 bytecode. Actions link to native handlers.
+Reachability and playback are not established by this disassembly.
+
+  strvar['hTMoment2'] = ''  # opcode @0010, native 0x45a591
+  strvar['hEatApple'] = ''  # opcode @001c, native 0x45a591
+  var['fancy'] = 0  # opcode @002a, native 0x459f5f
+  send_event_to_owner(event='initTMoment2')  # opcode @0032, native 0x45b746
+  start_animation_sequence(wait=0, animation='bFeedApple', sequence=0)  # opcode @0044, native 0x45a88f
+  start_animation_sequence(wait=0, animation=symbol[2:'hEatApple'], sequence=0)  # opcode @0056, native 0x45a88f
+  if not (var['fancy']): goto L007a  # opcode @0060, native 0x459e72
+  start_animation_sequence(wait=0, animation='fTMoment2', sequence=0)  # opcode @0072, native 0x45a88f
+  goto L007a  # opcode @0078, native 0x459eaf
+L007a:
+  start_animation_sequence(wait=0, animation='sTMoment2', sequence=0)  # opcode @008a, native 0x45a88f
+  start_animation_sequence(wait=1, animation=symbol[0:'hTMoment2'], sequence=0)  # opcode @009c, native 0x45a88f
+  start_animation_sequence(wait=0, animation='sTMoment2', sequence=1)  # opcode @00ae, native 0x45a88f
+  start_animation_sequence(wait=1, animation=symbol[0:'hTMoment2'], sequence=1)  # opcode @00c0, native 0x45a88f
+  start_animation_sequence(wait=0, animation='sTMoment2', sequence=2)  # opcode @00d2, native 0x45a88f
+  start_animation_sequence(wait=1, animation=symbol[0:'hTMoment2'], sequence=2)  # opcode @00e4, native 0x45a88f
+  start_animation_sequence(wait=0, animation='sTMoment2', sequence=3)  # opcode @00f6, native 0x45a88f
+  start_animation_sequence(wait=1, animation=symbol[0:'hTMoment2'], sequence=3)  # opcode @0108, native 0x45a88f
+  END

@@ -1,0 +1,454 @@
+{
+  "summary": {
+    "scripts": 54,
+    "script_audio_calls": 49,
+    "owner_events_or_application_commands": 91,
+    "errors": [],
+    "source_anomalies": [
+      {
+        "path": "original-game-decompiled/authored-content/archives/trails/scripts/00000003.json",
+        "source_sha256": "10ce39de94cd9422386e468ac1c57d1bd414b5b6101dba286598cf86b8ba96f7",
+        "branch": {
+          "from": 114,
+          "to": 0
+        },
+        "status": "original-bytecode-anomaly; decoded exactly, not repaired",
+        "evidence": "At member offset 0x6e opcode 2 pushes int16 zero; opcode 9 at 0x72 jumps to member offset 0 (the v5 header), not code offset 8. Native 0x459cf0 uses member-base-relative jumps. The header then supplies opcode 5 and unknown opcode 0; its default branch terminates execution. Native 0x432880 and 0x4331e0 start this script with nonzero delay; detailed runtime reachability remains unobserved."
+      }
+    ]
+  },
+  "scripts": [
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/appleW.omt",
+      "id": 0,
+      "name": "appleestop",
+      "statements": 39,
+      "branches": 6,
+      "path": "original-game-decompiled/authored-content/archives/appleW/scripts/00000000.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/appleW.omt",
+      "id": 1,
+      "name": "slowdown",
+      "statements": 3,
+      "branches": 0,
+      "path": "original-game-decompiled/authored-content/archives/appleW/scripts/00000001.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/applesort.omt",
+      "id": 0,
+      "name": "flippers",
+      "statements": 22,
+      "branches": 0,
+      "path": "original-game-decompiled/authored-content/archives/applesort/scripts/00000000.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/carousel.omt",
+      "id": 0,
+      "name": "CarouselWalk",
+      "statements": 33,
+      "branches": 12,
+      "path": "original-game-decompiled/authored-content/archives/carousel/scripts/00000000.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/carousel.omt",
+      "id": 1,
+      "name": "Quilt",
+      "statements": 0,
+      "branches": 0,
+      "path": "original-game-decompiled/authored-content/archives/carousel/scripts/00000001.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/common.omt",
+      "id": 0,
+      "name": "Delay",
+      "statements": 3,
+      "branches": 0,
+      "path": "original-game-decompiled/authored-content/archives/common/scripts/00000000.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/common.omt",
+      "id": 1,
+      "name": "DelayVoice",
+      "statements": 3,
+      "branches": 0,
+      "path": "original-game-decompiled/authored-content/archives/common/scripts/00000001.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/common.omt",
+      "id": 2,
+      "name": "GameAmb",
+      "statements": 11,
+      "branches": 6,
+      "path": "original-game-decompiled/authored-content/archives/common/scripts/00000002.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/common.omt",
+      "id": 3,
+      "name": "preload",
+      "statements": 12,
+      "branches": 4,
+      "path": "original-game-decompiled/authored-content/archives/common/scripts/00000003.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/commonhd.omt",
+      "id": 0,
+      "name": "Delay",
+      "statements": 3,
+      "branches": 0,
+      "path": "original-game-decompiled/authored-content/archives/commonhd/scripts/00000000.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/commonhd.omt",
+      "id": 1,
+      "name": "DelayVoice",
+      "statements": 3,
+      "branches": 0,
+      "path": "original-game-decompiled/authored-content/archives/commonhd/scripts/00000001.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/commonhd.omt",
+      "id": 2,
+      "name": "GameAmb",
+      "statements": 11,
+      "branches": 6,
+      "path": "original-game-decompiled/authored-content/archives/commonhd/scripts/00000002.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/commonhd.omt",
+      "id": 3,
+      "name": "preload",
+      "statements": 12,
+      "branches": 4,
+      "path": "original-game-decompiled/authored-content/archives/commonhd/scripts/00000003.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/credits.omt",
+      "id": 0,
+      "name": "credits",
+      "statements": 21,
+      "branches": 9,
+      "path": "original-game-decompiled/authored-content/archives/credits/scripts/00000000.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/hclogonode.omt",
+      "id": 0,
+      "name": "music",
+      "statements": 6,
+      "branches": 2,
+      "path": "original-game-decompiled/authored-content/archives/hclogonode/scripts/00000000.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/leapfrog.omt",
+      "id": 0,
+      "name": "Croak",
+      "statements": 9,
+      "branches": 4,
+      "path": "original-game-decompiled/authored-content/archives/leapfrog/scripts/00000000.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/leapfrog.omt",
+      "id": 1,
+      "name": "Ducks",
+      "statements": 31,
+      "branches": 10,
+      "path": "original-game-decompiled/authored-content/archives/leapfrog/scripts/00000001.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/leapfrog.omt",
+      "id": 2,
+      "name": "delayJump",
+      "statements": 4,
+      "branches": 0,
+      "path": "original-game-decompiled/authored-content/archives/leapfrog/scripts/00000002.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/race.omt",
+      "id": 0,
+      "name": "raceabort",
+      "statements": 9,
+      "branches": 2,
+      "path": "original-game-decompiled/authored-content/archives/race/scripts/00000000.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/race.omt",
+      "id": 1,
+      "name": "raceabortgo",
+      "statements": 9,
+      "branches": 2,
+      "path": "original-game-decompiled/authored-content/archives/race/scripts/00000001.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/race.omt",
+      "id": 2,
+      "name": "racecjump",
+      "statements": 4,
+      "branches": 0,
+      "path": "original-game-decompiled/authored-content/archives/race/scripts/00000002.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/race.omt",
+      "id": 3,
+      "name": "racecrun",
+      "statements": 3,
+      "branches": 0,
+      "path": "original-game-decompiled/authored-content/archives/race/scripts/00000003.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/race.omt",
+      "id": 4,
+      "name": "racecstart",
+      "statements": 5,
+      "branches": 0,
+      "path": "original-game-decompiled/authored-content/archives/race/scripts/00000004.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/race.omt",
+      "id": 5,
+      "name": "racejump",
+      "statements": 9,
+      "branches": 2,
+      "path": "original-game-decompiled/authored-content/archives/race/scripts/00000005.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/race.omt",
+      "id": 6,
+      "name": "racerun",
+      "statements": 8,
+      "branches": 2,
+      "path": "original-game-decompiled/authored-content/archives/race/scripts/00000006.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/race.omt",
+      "id": 7,
+      "name": "racestart",
+      "statements": 18,
+      "branches": 4,
+      "path": "original-game-decompiled/authored-content/archives/race/scripts/00000007.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/tackroom.omt",
+      "id": 0,
+      "name": "TackRoom",
+      "statements": 4,
+      "branches": 0,
+      "path": "original-game-decompiled/authored-content/archives/tackroom/scripts/00000000.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/tackroom.omt",
+      "id": 1,
+      "name": "TackRoomHorseWalk",
+      "statements": 33,
+      "branches": 12,
+      "path": "original-game-decompiled/authored-content/archives/tackroom/scripts/00000001.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/tackroom.omt",
+      "id": 2,
+      "name": "TackRoomHorseWalkPal",
+      "statements": 5,
+      "branches": 0,
+      "path": "original-game-decompiled/authored-content/archives/tackroom/scripts/00000002.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/tackroom.omt",
+      "id": 3,
+      "name": "TackTour",
+      "statements": 22,
+      "branches": 0,
+      "path": "original-game-decompiled/authored-content/archives/tackroom/scripts/00000003.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 0,
+      "name": "ExcitedLook",
+      "statements": 15,
+      "branches": 4,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/00000000.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 1,
+      "name": "LookLeft",
+      "statements": 15,
+      "branches": 4,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/00000001.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 2,
+      "name": "M5Payoff",
+      "statements": 14,
+      "branches": 0,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/00000002.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 3,
+      "name": "PagerDelay",
+      "statements": 14,
+      "branches": 4,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/00000003.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 4,
+      "name": "RunRight",
+      "statements": 15,
+      "branches": 4,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/00000004.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 5,
+      "name": "TMoment2",
+      "statements": 18,
+      "branches": 2,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/00000005.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 6,
+      "name": "WalkBack",
+      "statements": 3,
+      "branches": 0,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/00000006.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 7,
+      "name": "WalkLookLeft",
+      "statements": 5,
+      "branches": 0,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/00000007.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 8,
+      "name": "WellSquirrel",
+      "statements": 8,
+      "branches": 4,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/00000008.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 9,
+      "name": "ambient",
+      "statements": 26,
+      "branches": 12,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/00000009.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 10,
+      "name": "ambientwait",
+      "statements": 1,
+      "branches": 0,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/0000000a.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 11,
+      "name": "bridgeFrog",
+      "statements": 4,
+      "branches": 0,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/0000000b.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 12,
+      "name": "dismount",
+      "statements": 13,
+      "branches": 2,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/0000000c.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 13,
+      "name": "feedapple",
+      "statements": 17,
+      "branches": 2,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/0000000d.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 14,
+      "name": "horseamb",
+      "statements": 22,
+      "branches": 8,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/0000000e.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 15,
+      "name": "loadwalk",
+      "statements": 2,
+      "branches": 0,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/0000000f.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 16,
+      "name": "m6_rabbit",
+      "statements": 2,
+      "branches": 0,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/00000010.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 17,
+      "name": "mount",
+      "statements": 13,
+      "branches": 2,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/00000011.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 18,
+      "name": "runleft",
+      "statements": 15,
+      "branches": 4,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/00000012.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 19,
+      "name": "runoff",
+      "statements": 28,
+      "branches": 12,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/00000013.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 20,
+      "name": "runon",
+      "statements": 11,
+      "branches": 2,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/00000014.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 21,
+      "name": "walk",
+      "statements": 32,
+      "branches": 12,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/00000015.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 22,
+      "name": "walkamb",
+      "statements": 13,
+      "branches": 6,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/00000016.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/yard.omt",
+      "id": 0,
+      "name": "intro",
+      "statements": 8,
+      "branches": 0,
+      "path": "original-game-decompiled/authored-content/archives/yard/scripts/00000000.hc.txt"
+    }
+  ]
+}

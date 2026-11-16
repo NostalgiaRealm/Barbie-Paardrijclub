@@ -1,0 +1,16 @@
+HC script v5: 'loadwalk'
+Source: original-game-decompiled/original/disc/Resources/trails.omt SCR / 15, offset 0x1a695
+SHA-256: 221a4af740fab26802174b5ecf79957e8852d6c9b069ae8264877d5605ef81e1
+Reconstructed bytecode disassembly. Native opcode names are analyst labels.
+
+0008: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+000e: PUSH_SYMBOL_INDEX 0 ('barbieWalkOutside', type 1) ; handler 0x459e1e in 0x459cf0
+0012: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0018: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+001a: PUSH_SYMBOL_INDEX 0 ('barbieWalkOutside', type 1) ; handler 0x459e1e in 0x459cf0
+001e: HIDE_ANIMATION ; handler 0x45add2 in 0x45a870
+
+SYMBOL TABLE
+  0: type=1 name='barbieWalkOutside'
+
+Bytes after parsed symbol table: 0; preserved in JSON/raw member, not executed as part of declared bytecode.

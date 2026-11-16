@@ -1,0 +1,248 @@
+{
+  "source": {
+    "archive": "original-game-decompiled/original/disc/Resources/yard.omt",
+    "archive_sha256": "ad78df3e16486e9416b7019c042e5a6b842c99584d07dc5d83264a82fe821703",
+    "type": "SCR-remnant",
+    "id": null,
+    "name": null,
+    "offset": 4339277,
+    "size": 220,
+    "sha256": "047fbe946fbcf4a2c7edd1bae818447e6255cca4821113c1b54aadca2320caff",
+    "extracted_path": "original-game-decompiled/authored-content/residual-scripts/yard/scripts/0042364d.bin",
+    "status": "unindexed-remnant; not a current directory member",
+    "containing_regions": [
+      {
+        "kind": "free-block",
+        "offset": 4339277,
+        "size": 544,
+        "sha256": "692db8ceb892e2dc9b2cec81cb92abcaee84bcc55d2043137830f7a9bd5f9dc6"
+      }
+    ]
+  },
+  "statements": [
+    {
+      "offset": 14,
+      "text": "delay_milliseconds(milliseconds=3400)",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "3400",
+            "literal": 3400.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 32,
+      "text": "start_animation_sequence(wait=1, animation='barbieIntro', sequence=2)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'barbieIntro'",
+            "literal": "barbieIntro",
+            "symbol": {
+              "index": 0,
+              "type": 1,
+              "name": "barbieIntro",
+              "offset": 159
+            }
+          },
+          "sequence": {
+            "text": "2",
+            "literal": 2.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 50,
+      "text": "start_animation_sequence(wait=1, animation='barbieIntro', sequence=1)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'barbieIntro'",
+            "literal": "barbieIntro",
+            "symbol": {
+              "index": 0,
+              "type": 1,
+              "name": "barbieIntro",
+              "offset": 159
+            }
+          },
+          "sequence": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 68,
+      "text": "start_animation_sequence(wait=0, animation='barbieIntro', sequence=2)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'barbieIntro'",
+            "literal": "barbieIntro",
+            "symbol": {
+              "index": 0,
+              "type": 1,
+              "name": "barbieIntro",
+              "offset": 159
+            }
+          },
+          "sequence": {
+            "text": "2",
+            "literal": 2.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 74,
+      "text": "wait_for_sound(sound='DB04072')",
+      "handler": "0x45b399",
+      "details": {
+        "call": "wait_for_sound",
+        "arguments": {
+          "sound": {
+            "text": "'DB04072'",
+            "literal": "DB04072",
+            "symbol": {
+              "index": 1,
+              "type": 1,
+              "name": "DB04072",
+              "offset": 140
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 110,
+      "text": "play_sound(wait=0, sound='dismount', channel=-1, volume=-1, queue=0, preempt=0)",
+      "handler": "0x45b2fd",
+      "details": {
+        "call": "play_sound",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "sound": {
+            "text": "'dismount'",
+            "literal": "dismount",
+            "symbol": {
+              "index": 2,
+              "type": 1,
+              "name": "dismount",
+              "offset": 182
+            }
+          },
+          "channel": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "volume": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "queue": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "preempt": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 128,
+      "text": "start_animation_sequence(wait=1, animation='barbieIntro', sequence=3)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'barbieIntro'",
+            "literal": "barbieIntro",
+            "symbol": {
+              "index": 0,
+              "type": 1,
+              "name": "barbieIntro",
+              "offset": 159
+            }
+          },
+          "sequence": {
+            "text": "3",
+            "literal": 3.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 134,
+      "text": "application_command_and_yield(name='stable')",
+      "handler": "0x45b7cc",
+      "details": {
+        "call": "application_command_and_yield",
+        "arguments": {
+          "name": {
+            "text": "'stable'",
+            "literal": "stable",
+            "symbol": {
+              "index": 3,
+              "type": 1,
+              "name": "stable",
+              "offset": 202
+            }
+          }
+        }
+      }
+    }
+  ],
+  "branches": [],
+  "source_anomalies": [],
+  "max_linear_expression_stack": 6,
+  "analysis_status": "static expression reconstruction; no runtime execution"
+}

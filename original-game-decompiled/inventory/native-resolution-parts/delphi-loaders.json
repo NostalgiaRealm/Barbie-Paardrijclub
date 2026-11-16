@@ -1,0 +1,134 @@
+[
+  {
+    "module": "setup_exe__843c7b1dfc22",
+    "kind": "analysis-bookmark",
+    "address": "0040be30",
+    "status": "resolved",
+    "explanation": "Original FF25 IAT thunk now fully disassembled0040be30..0040be35 and decompiled as AdjustTokenPrivileges; erroneous interior entry0040be33 removed.",
+    "evidence": [
+      "decompiled/setup_exe__843c7b1dfc22/disassembly.asm",
+      "inventory/delphi-setup-loader-evidence/combined-data-ranges.tsv",
+      "inventory/delphi-setup-loader-evidence/code-repairs.tsv"
+    ]
+  },
+  {
+    "module": "setup_exe__843c7b1dfc22",
+    "kind": "analysis-bookmark",
+    "address": "00401002",
+    "status": "resolved",
+    "explanation": "Inside parsed string type information00401000..00401007; false entry00401000 removed.",
+    "evidence": [
+      "decompiled/setup_exe__843c7b1dfc22/disassembly.asm",
+      "inventory/delphi-setup-loader-evidence/combined-data-ranges.tsv",
+      "inventory/delphi-setup-loader-evidence/code-repairs.tsv"
+    ]
+  },
+  {
+    "module": "setup_exe__843c7b1dfc22",
+    "kind": "analysis-bookmark",
+    "address": "0040cb58",
+    "status": "resolved",
+    "explanation": "Inside parsed class/handler pair in SEH dispatch record0040cb54..0040cb5f; false entry0040cb54 removed.",
+    "evidence": [
+      "decompiled/setup_exe__843c7b1dfc22/disassembly.asm",
+      "inventory/delphi-setup-loader-evidence/combined-data-ranges.tsv",
+      "inventory/delphi-setup-loader-evidence/code-repairs.tsv"
+    ]
+  },
+  {
+    "module": "00009204-unpacked_exe__0bd343e4e215",
+    "kind": "analysis-bookmark",
+    "address": "0040bb18",
+    "status": "resolved",
+    "explanation": "Original directly called function prologue now correctly disassembled and decompiled; preceding two resource-name strings no longer decoded as instructions.",
+    "evidence": [
+      "decompiled/00009204-unpacked_exe__0bd343e4e215/disassembly.asm",
+      "inventory/delphi-uninstaller-template-evidence/combined-data-ranges.tsv",
+      "inventory/delphi-uninstaller-template-evidence/code-repairs.tsv"
+    ]
+  },
+  {
+    "module": "00009204-unpacked_exe__0bd343e4e215",
+    "kind": "analysis-bookmark",
+    "address": "00401002",
+    "status": "resolved",
+    "explanation": "Inside parsed string type information00401000..00401007; false entry00401000 removed.",
+    "evidence": [
+      "decompiled/00009204-unpacked_exe__0bd343e4e215/disassembly.asm",
+      "inventory/delphi-uninstaller-template-evidence/combined-data-ranges.tsv",
+      "inventory/delphi-uninstaller-template-evidence/code-repairs.tsv"
+    ]
+  },
+  {
+    "module": "00009204-unpacked_exe__0bd343e4e215",
+    "kind": "analysis-bookmark",
+    "address": "00408418",
+    "status": "resolved",
+    "explanation": "First HKEY_CLASSES_ROOT string byte following exact8bc0 class-name alignment00408416..00408417; false alignment function removed.",
+    "evidence": [
+      "decompiled/00009204-unpacked_exe__0bd343e4e215/disassembly.asm",
+      "inventory/delphi-uninstaller-template-evidence/combined-data-ranges.tsv",
+      "inventory/delphi-uninstaller-template-evidence/code-repairs.tsv"
+    ]
+  },
+  {
+    "module": "00009204-unpacked_exe__0bd343e4e215",
+    "kind": "analysis-bookmark",
+    "address": "0040b20c",
+    "status": "resolved",
+    "explanation": "Start of fully parsed TDlgData managed-record RTTI; preceding8bc0 alignment0040b20a..0040b20b no longer a function.",
+    "evidence": [
+      "decompiled/00009204-unpacked_exe__0bd343e4e215/disassembly.asm",
+      "inventory/delphi-uninstaller-template-evidence/combined-data-ranges.tsv",
+      "inventory/delphi-uninstaller-template-evidence/code-repairs.tsv"
+    ]
+  },
+  {
+    "module": "unins000_exe__1644f90662a6",
+    "kind": "analysis-bookmark",
+    "address": "0040bb18",
+    "status": "resolved",
+    "explanation": "Original directly called function prologue now correctly disassembled and decompiled; preceding two resource-name strings no longer decoded as instructions.",
+    "evidence": [
+      "decompiled/unins000_exe__1644f90662a6/disassembly.asm",
+      "inventory/delphi-uninstaller-installed-evidence/combined-data-ranges.tsv",
+      "inventory/delphi-uninstaller-installed-evidence/code-repairs.tsv"
+    ]
+  },
+  {
+    "module": "unins000_exe__1644f90662a6",
+    "kind": "analysis-bookmark",
+    "address": "00401002",
+    "status": "resolved",
+    "explanation": "Inside parsed string type information00401000..00401007; false entry00401000 removed.",
+    "evidence": [
+      "decompiled/unins000_exe__1644f90662a6/disassembly.asm",
+      "inventory/delphi-uninstaller-installed-evidence/combined-data-ranges.tsv",
+      "inventory/delphi-uninstaller-installed-evidence/code-repairs.tsv"
+    ]
+  },
+  {
+    "module": "unins000_exe__1644f90662a6",
+    "kind": "analysis-bookmark",
+    "address": "00408418",
+    "status": "resolved",
+    "explanation": "First HKEY_CLASSES_ROOT string byte following exact8bc0 class-name alignment00408416..00408417; false alignment function removed.",
+    "evidence": [
+      "decompiled/unins000_exe__1644f90662a6/disassembly.asm",
+      "inventory/delphi-uninstaller-installed-evidence/combined-data-ranges.tsv",
+      "inventory/delphi-uninstaller-installed-evidence/code-repairs.tsv"
+    ]
+  },
+  {
+    "module": "unins000_exe__1644f90662a6",
+    "kind": "analysis-bookmark",
+    "address": "0040b20c",
+    "status": "resolved",
+    "explanation": "Start of fully parsed TDlgData managed-record RTTI; preceding8bc0 alignment0040b20a..0040b20b no longer a function.",
+    "evidence": [
+      "decompiled/unins000_exe__1644f90662a6/disassembly.asm",
+      "inventory/delphi-uninstaller-installed-evidence/combined-data-ranges.tsv",
+      "inventory/delphi-uninstaller-installed-evidence/code-repairs.tsv"
+    ]
+  }
+]

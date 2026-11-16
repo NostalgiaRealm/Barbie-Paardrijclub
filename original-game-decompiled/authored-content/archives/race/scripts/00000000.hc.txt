@@ -1,0 +1,16 @@
+Reconstructed HC script 'raceabort' (analysis pseudocode)
+Source: original-game-decompiled/original/disc/Resources/race.omt SCR/0; SHA-256 bd26293384dcb0edafbbb5ec0c95f8ac535bb88e9c4cfa93b8e08ca8150d4a20
+Types/branch targets derive from original v5 bytecode. Actions link to native handlers.
+Reachability and playback are not established by this disassembly.
+
+  strvar['horse'] = ''  # opcode @0010, native 0x45a591
+  var['fancy'] = 0  # opcode @001e, native 0x459f5f
+  send_event_to_owner(event='initRace')  # opcode @0026, native 0x45b746
+  play_sound(wait=0, sound='whinney2', channel=-1, volume=-1, queue=0, preempt=0)  # opcode @004a, native 0x45b2fd
+  start_animation_sequence(wait=0, animation='raceBarbie', sequence=6)  # opcode @005c, native 0x45a88f
+  if not (var['fancy']): goto L0080  # opcode @0066, native 0x459e72
+  start_animation_sequence(wait=0, animation='raceFancy', sequence=6)  # opcode @0078, native 0x45a88f
+  goto L0080  # opcode @007e, native 0x459eaf
+L0080:
+  start_animation_sequence(wait=1, animation=symbol[0:'horse'], sequence=6)  # opcode @0090, native 0x45a88f
+  END

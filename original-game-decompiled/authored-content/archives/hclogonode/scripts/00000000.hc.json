@@ -1,0 +1,124 @@
+{
+  "source": {
+    "type": "SCR ",
+    "id": 0,
+    "directory_type_order": 3,
+    "directory_member_order": 0,
+    "directory_entry_offset": 899184,
+    "offset": 328683,
+    "size": 136,
+    "sha256": "3431288ea836909e40b4df30541a321f2661adffe176db0ae11606acbd74f0f2",
+    "name": "music",
+    "extracted_path": "original-game-decompiled/authored-content/archives/hclogonode/members/SCR_00000000.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/hclogonode.omt",
+    "archive_sha256": "9416878fbb1b3f10cb3d5bc08b63fdc01d5c84a59e5112bccc2f13e4e9998428"
+  },
+  "statements": [
+    {
+      "offset": 18,
+      "text": "var['faded'] = 0",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 32,
+      "text": "if not (not(var['faded'])): goto L0030",
+      "handler": "0x459e72",
+      "details": null
+    },
+    {
+      "offset": 40,
+      "text": "delay_milliseconds(milliseconds=1)",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 46,
+      "text": "goto L0016",
+      "handler": "0x459eaf",
+      "details": null
+    },
+    {
+      "offset": 82,
+      "text": "play_sound(wait=1, sound='mystery1', channel=-1, volume=-1, queue=0, preempt=0)",
+      "handler": "0x45b2fd",
+      "details": {
+        "call": "play_sound",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "sound": {
+            "text": "'mystery1'",
+            "literal": "mystery1",
+            "symbol": {
+              "index": 1,
+              "type": 1,
+              "name": "mystery1",
+              "offset": 113
+            }
+          },
+          "channel": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "volume": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "queue": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "preempt": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 90,
+      "text": "delay_milliseconds(milliseconds=2000)",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "2000",
+            "literal": 2000.0,
+            "symbol": null
+          }
+        }
+      }
+    }
+  ],
+  "branches": [
+    {
+      "from": 32,
+      "to": 48
+    },
+    {
+      "from": 46,
+      "to": 22
+    }
+  ],
+  "source_anomalies": [],
+  "max_linear_expression_stack": 6,
+  "analysis_status": "static expression reconstruction; no runtime execution"
+}

@@ -1,0 +1,171 @@
+{
+  "module": "d3drm_dll__fc5da48d842b",
+  "source": "original/disc/DirectX/d3drm.dll",
+  "sha256": "fc5da48d842b259744e9b0921f7cc28a071aa023ab71f2f43e51ec2c0859f5a7",
+  "records": [
+    {
+      "address": 1342434557,
+      "kind": "entry",
+      "name": "SEH_filter_5003ecfd",
+      "reason": "MSVC SEH scope entry (-1, filter, handler) has original HIGHLOW relocations for both code addresses; filter returns1 and handler restores ESP from EBP-18h.",
+      "proof": {
+        "scope_address": 1342489248,
+        "record_hex": "fffffffffdec035003ed0350",
+        "filter": 1342434557,
+        "handler": 1342434563,
+        "code_hex": "b801000000c38b65e89bc745fcffffffffb857000780"
+      }
+    },
+    {
+      "address": 1342434563,
+      "kind": "entry",
+      "name": "SEH_handler_5003ed03",
+      "reason": "MSVC SEH scope entry (-1, filter, handler) has original HIGHLOW relocations for both code addresses; filter returns1 and handler restores ESP from EBP-18h.",
+      "proof": {
+        "scope_address": 1342489248,
+        "record_hex": "fffffffffdec035003ed0350",
+        "filter": 1342434557,
+        "handler": 1342434563,
+        "code_hex": "b801000000c38b65e89bc745fcffffffffb857000780"
+      }
+    },
+    {
+      "address": 1342436428,
+      "kind": "entry",
+      "name": "SEH_filter_5003f44c",
+      "reason": "MSVC SEH scope entry (-1, filter, handler) has original HIGHLOW relocations for both code addresses; filter returns1 and handler restores ESP from EBP-18h.",
+      "proof": {
+        "scope_address": 1342489280,
+        "record_hex": "ffffffff4cf4035052f40350",
+        "filter": 1342436428,
+        "handler": 1342436434,
+        "code_hex": "b801000000c38b65e89bc745fcffffffffb857000780"
+      }
+    },
+    {
+      "address": 1342436434,
+      "kind": "entry",
+      "name": "SEH_handler_5003f452",
+      "reason": "MSVC SEH scope entry (-1, filter, handler) has original HIGHLOW relocations for both code addresses; filter returns1 and handler restores ESP from EBP-18h.",
+      "proof": {
+        "scope_address": 1342489280,
+        "record_hex": "ffffffff4cf4035052f40350",
+        "filter": 1342436428,
+        "handler": 1342436434,
+        "code_hex": "b801000000c38b65e89bc745fcffffffffb857000780"
+      }
+    },
+    {
+      "address": 1342456488,
+      "kind": "entry",
+      "name": "CRT_retained_x87_500442a8",
+      "reason": "Retained x87 helper entry within the independently identified CRT arithmetic block. Complete original gap decodes to bounded x87/control instructions; inferred entry retained even without a known caller.",
+      "proof": {
+        "bytes": "ddd8ddd8db2d000b0550c68570ffffff02c3d9edd9c9d9e49bddbd60ffffff9bf68561ffffff4175d2d9f1c3",
+        "instructions": [
+          "500442a8 fstp st(0)",
+          "500442aa fstp st(0)",
+          "500442ac fld xword ptr [0x50050b00]",
+          "500442b2 mov byte ptr [ebp - 0x90], 2",
+          "500442b9 ret ",
+          "500442ba fldln2 ",
+          "500442bc fxch st(1)",
+          "500442be ftst ",
+          "500442c0 wait ",
+          "500442c1 fnstsw word ptr [ebp - 0xa0]",
+          "500442c7 wait ",
+          "500442c8 test byte ptr [ebp - 0x9f], 0x41",
+          "500442cf jne 0x500442a3",
+          "500442d1 fyl2x ",
+          "500442d3 ret "
+        ],
+        "descriptor_block_bounds": [
+          1342456368,
+          1342456837
+        ]
+      }
+    },
+    {
+      "address": 1342456506,
+      "kind": "entry",
+      "name": "CRT_retained_x87_500442ba",
+      "reason": "Retained x87 helper entry within the independently identified CRT arithmetic block. Complete original gap decodes to bounded x87/control instructions; inferred entry retained even without a known caller.",
+      "proof": {
+        "bytes": "ddd8ddd8db2d000b0550c68570ffffff02c3d9edd9c9d9e49bddbd60ffffff9bf68561ffffff4175d2d9f1c3",
+        "instructions": [
+          "500442a8 fstp st(0)",
+          "500442aa fstp st(0)",
+          "500442ac fld xword ptr [0x50050b00]",
+          "500442b2 mov byte ptr [ebp - 0x90], 2",
+          "500442b9 ret ",
+          "500442ba fldln2 ",
+          "500442bc fxch st(1)",
+          "500442be ftst ",
+          "500442c0 wait ",
+          "500442c1 fnstsw word ptr [ebp - 0xa0]",
+          "500442c7 wait ",
+          "500442c8 test byte ptr [ebp - 0x9f], 0x41",
+          "500442cf jne 0x500442a3",
+          "500442d1 fyl2x ",
+          "500442d3 ret "
+        ],
+        "descriptor_block_bounds": [
+          1342456368,
+          1342456837
+        ]
+      }
+    },
+    {
+      "address": 1342456626,
+      "kind": "entry",
+      "name": "CRT_retained_x87_50044332",
+      "reason": "Retained x87 helper entry within the independently identified CRT arithmetic block. Complete original gap decodes to bounded x87/control instructions; inferred entry retained even without a known caller.",
+      "proof": {
+        "bytes": "ddd8",
+        "instructions": [
+          "50044332 fstp st(0)"
+        ],
+        "descriptor_block_bounds": [
+          1342456368,
+          1342456837
+        ]
+      }
+    },
+    {
+      "address": 1342456633,
+      "kind": "entry",
+      "name": "CRT_retained_x87_50044339",
+      "reason": "Retained x87 helper entry within the independently identified CRT arithmetic block. Complete original gap decodes to bounded x87/control instructions; inferred entry retained even without a known caller.",
+      "proof": {
+        "bytes": "ddd8",
+        "instructions": [
+          "50044339 fstp st(0)"
+        ],
+        "descriptor_block_bounds": [
+          1342456368,
+          1342456837
+        ]
+      }
+    },
+    {
+      "address": 1342456687,
+      "kind": "entry",
+      "name": "CRT_retained_x87_5004436f",
+      "reason": "Retained x87 helper entry within the independently identified CRT arithmetic block. Complete original gap decodes to bounded x87/control instructions; inferred entry retained even without a known caller.",
+      "proof": {
+        "bytes": "ddd8ddd8db2d000b0550c68570ffffff03c3",
+        "instructions": [
+          "5004436f fstp st(0)",
+          "50044371 fstp st(0)",
+          "50044373 fld xword ptr [0x50050b00]",
+          "50044379 mov byte ptr [ebp - 0x90], 3",
+          "50044380 ret "
+        ],
+        "descriptor_block_bounds": [
+          1342456368,
+          1342456837
+        ]
+      }
+    }
+  ]
+}

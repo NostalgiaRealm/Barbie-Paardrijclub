@@ -1,0 +1,198 @@
+{
+  "summary": {
+    "scripts": 22,
+    "script_audio_calls": 6,
+    "owner_events_or_application_commands": 40,
+    "errors": [],
+    "source_anomalies": [
+      {
+        "path": "original-game-decompiled/authored-content/residual-scripts/trails/scripts/0022c1a5.json",
+        "source_sha256": "6345289b31efe7a25d972e2e7641f5629f5b0879a7fcfcb4a87f93d9a14fb8b7",
+        "branch": {
+          "from": 114,
+          "to": 0
+        },
+        "status": "original-bytecode-anomaly; decoded exactly, not repaired",
+        "evidence": "At member offset 0x6e opcode 2 pushes int16 zero; opcode 9 at 0x72 jumps to member offset 0 (the v5 header), not code offset 8. Native 0x459cf0 uses member-base-relative jumps. The header then supplies opcode 5 and unknown opcode 0; its default branch terminates execution. Native 0x432880 and 0x4331e0 start this script with nonzero delay; detailed runtime reachability remains unobserved."
+      }
+    ]
+  },
+  "scripts": [
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/common.omt",
+      "id": null,
+      "name": null,
+      "statements": 3,
+      "branches": 0,
+      "path": "original-game-decompiled/authored-content/residual-scripts/common/scripts/0024d97e.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/common.omt",
+      "id": null,
+      "name": null,
+      "statements": 12,
+      "branches": 4,
+      "path": "original-game-decompiled/authored-content/residual-scripts/common/scripts/00271cef.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/common.omt",
+      "id": null,
+      "name": null,
+      "statements": 3,
+      "branches": 0,
+      "path": "original-game-decompiled/authored-content/residual-scripts/common/scripts/002becd2.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/commonhd.omt",
+      "id": null,
+      "name": null,
+      "statements": 3,
+      "branches": 0,
+      "path": "original-game-decompiled/authored-content/residual-scripts/commonhd/scripts/00005846.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/commonhd.omt",
+      "id": null,
+      "name": null,
+      "statements": 11,
+      "branches": 6,
+      "path": "original-game-decompiled/authored-content/residual-scripts/commonhd/scripts/000061d5.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/commonhd.omt",
+      "id": null,
+      "name": null,
+      "statements": 12,
+      "branches": 4,
+      "path": "original-game-decompiled/authored-content/residual-scripts/commonhd/scripts/00006a25.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/commonhd.omt",
+      "id": null,
+      "name": null,
+      "statements": 12,
+      "branches": 4,
+      "path": "original-game-decompiled/authored-content/residual-scripts/commonhd/scripts/003e9e35.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/leapfrog.omt",
+      "id": null,
+      "name": null,
+      "statements": 31,
+      "branches": 10,
+      "path": "original-game-decompiled/authored-content/residual-scripts/leapfrog/scripts/000af981.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/race.omt",
+      "id": null,
+      "name": null,
+      "statements": 4,
+      "branches": 0,
+      "path": "original-game-decompiled/authored-content/residual-scripts/race/scripts/00043f7f.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/race.omt",
+      "id": null,
+      "name": null,
+      "statements": 5,
+      "branches": 0,
+      "path": "original-game-decompiled/authored-content/residual-scripts/race/scripts/0004db0b.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/race.omt",
+      "id": null,
+      "name": null,
+      "statements": 18,
+      "branches": 4,
+      "path": "original-game-decompiled/authored-content/residual-scripts/race/scripts/000b76e3.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/race.omt",
+      "id": null,
+      "name": null,
+      "statements": 9,
+      "branches": 2,
+      "path": "original-game-decompiled/authored-content/residual-scripts/race/scripts/000b98b4.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/tackroom.omt",
+      "id": null,
+      "name": null,
+      "statements": 22,
+      "branches": 0,
+      "path": "original-game-decompiled/authored-content/residual-scripts/tackroom/scripts/001e7293.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/tackroom.omt",
+      "id": null,
+      "name": null,
+      "statements": 33,
+      "branches": 12,
+      "path": "original-game-decompiled/authored-content/residual-scripts/tackroom/scripts/004b235a.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": null,
+      "name": null,
+      "statements": 3,
+      "branches": 0,
+      "path": "original-game-decompiled/authored-content/residual-scripts/trails/scripts/000ed78d.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": null,
+      "name": null,
+      "statements": 5,
+      "branches": 0,
+      "path": "original-game-decompiled/authored-content/residual-scripts/trails/scripts/000ed7eb.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": null,
+      "name": null,
+      "statements": 11,
+      "branches": 2,
+      "path": "original-game-decompiled/authored-content/residual-scripts/trails/scripts/0012ec98.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": null,
+      "name": null,
+      "statements": 13,
+      "branches": 6,
+      "path": "original-game-decompiled/authored-content/residual-scripts/trails/scripts/0014d5d1.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": null,
+      "name": null,
+      "statements": 14,
+      "branches": 4,
+      "path": "original-game-decompiled/authored-content/residual-scripts/trails/scripts/0022c1a5.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": null,
+      "name": null,
+      "statements": 26,
+      "branches": 12,
+      "path": "original-game-decompiled/authored-content/residual-scripts/trails/scripts/00273857.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/yard.omt",
+      "id": null,
+      "name": null,
+      "statements": 8,
+      "branches": 0,
+      "path": "original-game-decompiled/authored-content/residual-scripts/yard/scripts/000e4dc3.hc.txt"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/yard.omt",
+      "id": null,
+      "name": null,
+      "statements": 8,
+      "branches": 0,
+      "path": "original-game-decompiled/authored-content/residual-scripts/yard/scripts/0042364d.hc.txt"
+    }
+  ]
+}

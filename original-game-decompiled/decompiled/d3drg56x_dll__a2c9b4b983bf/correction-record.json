@@ -1,0 +1,49 @@
+{
+  "tag": "directx-residual-r7",
+  "input_snapshots": [
+    {
+      "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/directx-recovery/d3drg56x_dll__a2c9b4b983bf/residual-data.tsv",
+      "snapshot": "correction-inputs/data-0-residual-data.tsv",
+      "sha256": "99683cce097288a9702f1faed444b4732b1fd9a6fc36415036201693417f5865"
+    },
+    {
+      "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/directx-recovery/d3drg56x_dll__a2c9b4b983bf/residual-code.tsv",
+      "snapshot": "correction-inputs/code-0-residual-code.tsv",
+      "sha256": "66f586e173e0b6274ff33e3cd664b8141c4b2f53d883c560fa1ac52dd67d3cdc"
+    }
+  ],
+  "inputs": {
+    "data": [
+      "inventory/directx-recovery/d3drg56x_dll__a2c9b4b983bf/residual-data.tsv"
+    ],
+    "code": [
+      "inventory/directx-recovery/d3drg56x_dll__a2c9b4b983bf/residual-code.tsv"
+    ],
+    "seeds": null,
+    "dispatch": null
+  },
+  "log": "logs/ghidra/d3drg56x_dll__a2c9b4b983bf.directx-residual-r7.log",
+  "summary": {
+    "program": "d3drg56x.dll",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "windows",
+    "image_base": "54440000",
+    "ghidra_version": "12.1.4",
+    "functions": 597,
+    "decompiled": 597,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 119,
+    "instructions": 64449,
+    "executable_bytes": 246272,
+    "executable_bytes_without_instructions": 4213,
+    "gap_padding_bytes": 3014,
+    "gap_defined_data_bytes": 1199,
+    "gap_ambiguous_bytes": 0,
+    "instruction_bytes_outside_functions": 0,
+    "unreachable_after_noreturn_regions": 0,
+    "unreachable_after_noreturn_bytes": 0,
+    "error_bookmarks": 7
+  }
+}

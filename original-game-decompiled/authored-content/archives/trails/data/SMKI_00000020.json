@@ -1,0 +1,46 @@
+{
+  "source": {
+    "type": "SMKI",
+    "id": 32,
+    "directory_type_order": 3,
+    "directory_member_order": 24,
+    "directory_entry_offset": 26729372,
+    "offset": 128,
+    "size": 30,
+    "sha256": "e55354b716e9c28e16806a27444dd1f749a62b629f48572d0ec76b1ee3cd0703",
+    "name": "critter_redbird",
+    "extracted_path": "original-game-decompiled/authored-content/archives/trails/members/SMKI_00000020.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+    "archive_sha256": "6d6e226c4dfc4587f51ac497cc2114d9e91e4d8b43a16676319b84bc563e7ea1"
+  },
+  "format": "ordered image metadata triples; unsigned16, unsigned16, signed16; big-endian",
+  "native_parser": "0x00451d30",
+  "entries": [
+    {
+      "field_0": 30,
+      "field_1": 25,
+      "field_2": 8
+    },
+    {
+      "field_0": 33,
+      "field_1": 29,
+      "field_2": 8
+    },
+    {
+      "field_0": 34,
+      "field_1": 18,
+      "field_2": 8
+    },
+    {
+      "field_0": 33,
+      "field_1": 33,
+      "field_2": 8
+    },
+    {
+      "field_0": 34,
+      "field_1": 18,
+      "field_2": 8
+    }
+  ],
+  "semantics": "First two values copied to loaded frame +0x52/+0x54. Third value read by native parser and discarded. Exact numeric values retained without inventing additional actions."
+}

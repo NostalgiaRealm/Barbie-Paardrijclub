@@ -1,0 +1,178 @@
+{
+  "id": "dplay_dll__7f3978149dd4",
+  "input": "original/disc/DirectX/dplay.dll",
+  "sha256": "7f3978149dd401c33ab0cf34bf776d794005dccf8307cce5006710976c6df545",
+  "rc": 0,
+  "seconds": 10.0,
+  "command": [
+    "systemd-run",
+    "--user",
+    "--scope",
+    "-q",
+    "-p",
+    "MemoryMax=6G",
+    "-p",
+    "MemorySwapMax=0",
+    "env",
+    "GHIDRA_HEADLESS_MAXMEM=2G",
+    "/home/rick/.local/bin/ghidra-headless",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/analysis-projects/dplay_dll__7f3978149dd4",
+    "analysis",
+    "-import",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dplay.dll",
+    "-overwrite",
+    "-scriptPath",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra",
+    "-preScript",
+    "ConfigureAnalysis.java",
+    "standard",
+    "-max-cpu",
+    "4",
+    "-analysisTimeoutPerFile",
+    "7200",
+    "-postScript",
+    "RecoverGaps.java",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/dplay_dll__7f3978149dd4",
+    "1",
+    "-postScript",
+    "ExportModule.java",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/dplay_dll__7f3978149dd4",
+    "1",
+    "2"
+  ],
+  "signature": {
+    "sha256": "7f3978149dd401c33ab0cf34bf776d794005dccf8307cce5006710976c6df545",
+    "scripts": {
+      "ConfigureAnalysis.java": "42d2dfcbdefbe197bc5cc2b94389d141bc4e44e05ce9d9990e40dccfbeb87354",
+      "ExportModule.java": "716a24ffbf56b3fb191213a421dce052b82ddeaab2444b7adcec161f31487856",
+      "RecoverGaps.java": "fbb4836468c74472998d1b7e47ca33dfa348ab73c45d25def56c6301186fc4d6",
+      "SplitNonCode.java": "4c23c733ec9b0279b48c3a2aba0a7fb1a751653cad78d52b633bd51524c4020e"
+    },
+    "analysis_mode": "standard"
+  },
+  "complete_export": true,
+  "summary": {
+    "program": "dplay.dll",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "windows",
+    "image_base": "60000000",
+    "ghidra_version": "12.1.4",
+    "functions": 70,
+    "decompiled": 70,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 71,
+    "instructions": 2665,
+    "executable_bytes": 9216,
+    "executable_bytes_without_instructions": 1108,
+    "gap_padding_bytes": 328,
+    "gap_defined_data_bytes": 10,
+    "gap_ambiguous_bytes": 407,
+    "instruction_bytes_outside_functions": 0,
+    "unreachable_after_noreturn_regions": 0,
+    "unreachable_after_noreturn_bytes": 0,
+    "error_bookmarks": 0
+  },
+  "initial_summary": {
+    "program": "dplay.dll",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "windows",
+    "image_base": "60000000",
+    "ghidra_version": "12.1.4",
+    "functions": 70,
+    "decompiled": 70,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 71,
+    "instructions": 2665,
+    "executable_bytes": 9216,
+    "executable_bytes_without_instructions": 1108,
+    "gap_padding_bytes": 328,
+    "gap_defined_data_bytes": 0,
+    "gap_ambiguous_bytes": 473,
+    "instruction_bytes_outside_functions": 0,
+    "unreachable_after_noreturn_regions": 0,
+    "unreachable_after_noreturn_bytes": 0,
+    "error_bookmarks": 0
+  },
+  "post_corrections": [
+    {
+      "tag": "compiler-data",
+      "inputs": {
+        "data": [
+          "inventory/compiler-data/dplay_dll__7f3978149dd4/data-ranges.tsv"
+        ],
+        "code": [],
+        "seeds": null
+      },
+      "log": "logs/ghidra/dplay_dll__7f3978149dd4.compiler-data.log",
+      "summary": {
+        "program": "dplay.dll",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "60000000",
+        "ghidra_version": "12.1.4",
+        "functions": 70,
+        "decompiled": 70,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 71,
+        "instructions": 2665,
+        "executable_bytes": 9216,
+        "executable_bytes_without_instructions": 1108,
+        "gap_padding_bytes": 328,
+        "gap_defined_data_bytes": 10,
+        "gap_ambiguous_bytes": 463,
+        "instruction_bytes_outside_functions": 0,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 0
+      }
+    },
+    {
+      "tag": "exact-helper-tables",
+      "input_snapshots": [
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/helper-table-evidence/dplay_dll__7f3978149dd4/data.tsv",
+          "snapshot": "correction-inputs/data-0-data.tsv",
+          "sha256": "9c3dbdcc6315b1f025c5a4ecc24ece53c979cadd2d3006ffbfb4db369e284561"
+        }
+      ],
+      "inputs": {
+        "jumps": [],
+        "data": [
+          "inventory/helper-table-evidence/dplay_dll__7f3978149dd4/data.tsv"
+        ],
+        "code": [],
+        "seeds": null
+      },
+      "log": "logs/ghidra/dplay_dll__7f3978149dd4.exact-helper-tables.log",
+      "summary": {
+        "program": "dplay.dll",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "60000000",
+        "ghidra_version": "12.1.4",
+        "functions": 70,
+        "decompiled": 70,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 71,
+        "instructions": 2665,
+        "executable_bytes": 9216,
+        "executable_bytes_without_instructions": 1108,
+        "gap_padding_bytes": 328,
+        "gap_defined_data_bytes": 10,
+        "gap_ambiguous_bytes": 407,
+        "instruction_bytes_outside_functions": 0,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 0
+      }
+    }
+  ]
+}

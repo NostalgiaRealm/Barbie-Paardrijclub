@@ -1,0 +1,475 @@
+{
+  "id": "brc_exe__8ee045a38189",
+  "input": "original/disc/brc.exe",
+  "sha256": "8ee045a381892bb0d9777b55aacd5e5894ef8110fad609204d6450d70e604782",
+  "rc": 0,
+  "seconds": 250.9,
+  "command": [
+    "systemd-run",
+    "--user",
+    "--scope",
+    "-q",
+    "-p",
+    "MemoryMax=9G",
+    "-p",
+    "MemorySwapMax=0",
+    "env",
+    "GHIDRA_HEADLESS_MAXMEM=5G",
+    "/home/rick/.local/bin/ghidra-headless",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/analysis-projects/brc_exe__8ee045a38189",
+    "analysis",
+    "-import",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/brc.exe",
+    "-overwrite",
+    "-scriptPath",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra",
+    "-preScript",
+    "ConfigureAnalysis.java",
+    "deep",
+    "-max-cpu",
+    "4",
+    "-analysisTimeoutPerFile",
+    "7200",
+    "-postScript",
+    "RecoverGaps.java",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/brc_exe__8ee045a38189",
+    "1",
+    "-postScript",
+    "ExportModule.java",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/brc_exe__8ee045a38189",
+    "1",
+    "3"
+  ],
+  "signature": {
+    "sha256": "8ee045a381892bb0d9777b55aacd5e5894ef8110fad609204d6450d70e604782",
+    "scripts": {
+      "ConfigureAnalysis.java": "42d2dfcbdefbe197bc5cc2b94389d141bc4e44e05ce9d9990e40dccfbeb87354",
+      "ExportModule.java": "716a24ffbf56b3fb191213a421dce052b82ddeaab2444b7adcec161f31487856",
+      "RecoverGaps.java": "fbb4836468c74472998d1b7e47ca33dfa348ab73c45d25def56c6301186fc4d6",
+      "SplitNonCode.java": "4c23c733ec9b0279b48c3a2aba0a7fb1a751653cad78d52b633bd51524c4020e"
+    },
+    "analysis_mode": "deep"
+  },
+  "complete_export": true,
+  "summary": {
+    "program": "brc.exe",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "windows",
+    "image_base": "00400000",
+    "ghidra_version": "12.1.4",
+    "functions": 6823,
+    "decompiled": 6823,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 2213,
+    "instructions": 1181820,
+    "executable_bytes": 4124672,
+    "executable_bytes_without_instructions": 57572,
+    "gap_padding_bytes": 32289,
+    "gap_defined_data_bytes": 2685,
+    "gap_ambiguous_bytes": 4112,
+    "instruction_bytes_outside_functions": 4,
+    "unreachable_after_noreturn_regions": 0,
+    "unreachable_after_noreturn_bytes": 0,
+    "error_bookmarks": 334
+  },
+  "initial_summary": {
+    "program": "brc.exe",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "windows",
+    "image_base": "00400000",
+    "ghidra_version": "12.1.4",
+    "functions": 7149,
+    "decompiled": 7131,
+    "assembly_only": 18,
+    "retried": 18,
+    "decompiled_with_fallback_style": 0,
+    "strings": 2213,
+    "instructions": 1181992,
+    "executable_bytes": 4124672,
+    "executable_bytes_without_instructions": 57414,
+    "gap_padding_bytes": 32410,
+    "gap_defined_data_bytes": 3461,
+    "gap_ambiguous_bytes": 4571,
+    "instruction_bytes_outside_functions": 797,
+    "unreachable_after_noreturn_regions": 12,
+    "unreachable_after_noreturn_bytes": 1174,
+    "error_bookmarks": 334
+  },
+  "post_corrections": [
+    {
+      "input_sha256": "8ee045a381892bb0d9777b55aacd5e5894ef8110fad609204d6450d70e604782",
+      "initial_export": "analysis-history/brc_exe__8ee045a38189/initial-export",
+      "data_corrections": "inventory/brc-known-data.tsv",
+      "padding_evidence": "inventory/brc-padding-evidence.json",
+      "code_corrections": [
+        "inventory/brc-known-code.tsv",
+        "inventory/brc-known-code2.tsv"
+      ],
+      "metadata_corrections": "metadata-corrections.tsv",
+      "notes": "Original input unchanged; exact data/padding classifications, missing instruction ranges, whole-instruction function bodies and false noreturn correction. Historical exports retained separately.",
+      "crt_alternate_entry_corrections": "inventory/brc-crt-entries.tsv"
+    },
+    {
+      "tag": "bounded-switch-data",
+      "inputs": {
+        "data": [
+          "inventory/compiler-data/brc_exe__8ee045a38189/structural-data-ranges.tsv"
+        ],
+        "code": [],
+        "seeds": null
+      },
+      "log": "logs/ghidra/brc_exe__8ee045a38189.bounded-switch-data.log",
+      "summary": {
+        "program": "brc.exe",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "00400000",
+        "ghidra_version": "12.1.4",
+        "functions": 6845,
+        "decompiled": 6845,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 2213,
+        "instructions": 1181825,
+        "executable_bytes": 4124672,
+        "executable_bytes_without_instructions": 57567,
+        "gap_padding_bytes": 32289,
+        "gap_defined_data_bytes": 2680,
+        "gap_ambiguous_bytes": 4112,
+        "instruction_bytes_outside_functions": 9,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 334
+      }
+    },
+    {
+      "tag": "crt-functions-joined",
+      "input_snapshots": [
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/brc-switch-tail.tsv",
+          "snapshot": "correction-inputs/data-0-brc-switch-tail.tsv",
+          "sha256": "00bd9b85b67ffc8531b5124a14fbbe7e02b04d27a7a5bcc033f249d9552cb12f"
+        },
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/brc-crt-joined.tsv",
+          "snapshot": "correction-inputs/join-0-brc-crt-joined.tsv",
+          "sha256": "524278f4a3f4d93edf7aa8a41e33ca0faaef67da0d8a96a893ef640dd429f078"
+        }
+      ],
+      "inputs": {
+        "data": [
+          "inventory/brc-switch-tail.tsv"
+        ],
+        "code": [],
+        "seeds": null
+      },
+      "log": "logs/ghidra/brc_exe__8ee045a38189.crt-functions-joined.log",
+      "summary": {
+        "program": "brc.exe",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "00400000",
+        "ghidra_version": "12.1.4",
+        "functions": 6825,
+        "decompiled": 6825,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 2213,
+        "instructions": 1181820,
+        "executable_bytes": 4124672,
+        "executable_bytes_without_instructions": 57572,
+        "gap_padding_bytes": 32289,
+        "gap_defined_data_bytes": 2685,
+        "gap_ambiguous_bytes": 4112,
+        "instruction_bytes_outside_functions": 4,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 334
+      }
+    },
+    {
+      "tag": "raster-native-flow",
+      "input_snapshots": [
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/game-runtime-flow/brc-native-joins.tsv",
+          "snapshot": "correction-inputs/join-0-brc-native-joins.tsv",
+          "sha256": "c507d13990fa801fc5ae58b87d3fcde08449abdbce7c635c2662da4ce67532cd"
+        }
+      ],
+      "inputs": {
+        "graph": [],
+        "manual_calls": [],
+        "jumps": [],
+        "data": [],
+        "code": [],
+        "seeds": null
+      },
+      "log": "logs/ghidra/brc_exe__8ee045a38189.raster-native-flow.log",
+      "summary": {
+        "program": "brc.exe",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "00400000",
+        "ghidra_version": "12.1.4",
+        "functions": 6823,
+        "decompiled": 6823,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 2213,
+        "instructions": 1181820,
+        "executable_bytes": 4124672,
+        "executable_bytes_without_instructions": 57572,
+        "gap_padding_bytes": 32289,
+        "gap_defined_data_bytes": 2685,
+        "gap_ambiguous_bytes": 4112,
+        "instruction_bytes_outside_functions": 4,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 334
+      }
+    },
+    {
+      "tag": "surface-native-prototypes",
+      "input_snapshots": [
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/game-runtime-flow/brc-call-prototypes.tsv",
+          "snapshot": "correction-inputs/call-prototypes-0-brc-call-prototypes.tsv",
+          "sha256": "eb5b8edb672d465013a7f6030501ba988f88a10ba181a4fe3660554795262ce3"
+        },
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/game-runtime-flow/brc-native-joins.tsv",
+          "snapshot": "correction-inputs/join-0-brc-native-joins.tsv",
+          "sha256": "98a0e4e0ea8d75701a9c959e6aafcd2e8088c34e6fe94c596ee5417aca985b2b"
+        }
+      ],
+      "inputs": {
+        "call_prototypes": [
+          "inventory/game-runtime-flow/brc-call-prototypes.tsv"
+        ],
+        "graph": [],
+        "manual_calls": [],
+        "jumps": [],
+        "data": [],
+        "code": [],
+        "seeds": null
+      },
+      "log": "logs/ghidra/brc_exe__8ee045a38189.surface-native-prototypes.log",
+      "summary": {
+        "program": "brc.exe",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "00400000",
+        "ghidra_version": "12.1.4",
+        "functions": 6823,
+        "decompiled": 6823,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 2213,
+        "instructions": 1181820,
+        "executable_bytes": 4124672,
+        "executable_bytes_without_instructions": 57572,
+        "gap_padding_bytes": 32289,
+        "gap_defined_data_bytes": 2685,
+        "gap_ambiguous_bytes": 4112,
+        "instruction_bytes_outside_functions": 4,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 334
+      }
+    },
+    {
+      "tag": "surface-native-prototypes-corrected",
+      "input_snapshots": [
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/game-runtime-flow/brc-call-prototypes.tsv",
+          "snapshot": "correction-inputs/call-prototypes-0-brc-call-prototypes.tsv",
+          "sha256": "f0fc93a9df34a59a8f0ee050dcbd77cbca6a8b76d12fb377a22be2a6b590824d"
+        }
+      ],
+      "inputs": {
+        "call_prototypes": [
+          "inventory/game-runtime-flow/brc-call-prototypes.tsv"
+        ],
+        "graph": [],
+        "manual_calls": [],
+        "jumps": [],
+        "data": [],
+        "code": [],
+        "seeds": null
+      },
+      "log": "logs/ghidra/brc_exe__8ee045a38189.surface-native-prototypes-corrected.log",
+      "summary": {
+        "program": "brc.exe",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "00400000",
+        "ghidra_version": "12.1.4",
+        "functions": 6823,
+        "decompiled": 6823,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 2213,
+        "instructions": 1181820,
+        "executable_bytes": 4124672,
+        "executable_bytes_without_instructions": 57572,
+        "gap_padding_bytes": 32289,
+        "gap_defined_data_bytes": 2685,
+        "gap_ambiguous_bytes": 4112,
+        "instruction_bytes_outside_functions": 4,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 334
+      }
+    },
+    {
+      "tag": "virtual-call-native-abi",
+      "input_snapshots": [
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/game-runtime-flow/brc-call-prototypes.tsv",
+          "snapshot": "correction-inputs/call-prototypes-0-brc-call-prototypes.tsv",
+          "sha256": "5b952676728815df347966eaeb9543c863401daf36da4d3f6cd864be9781423e"
+        }
+      ],
+      "inputs": {
+        "call_prototypes": [
+          "inventory/game-runtime-flow/brc-call-prototypes.tsv"
+        ],
+        "graph": [],
+        "manual_calls": [],
+        "jumps": [],
+        "data": [],
+        "code": [],
+        "seeds": null
+      },
+      "log": "logs/ghidra/brc_exe__8ee045a38189.virtual-call-native-abi.log",
+      "summary": {
+        "program": "brc.exe",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "00400000",
+        "ghidra_version": "12.1.4",
+        "functions": 6823,
+        "decompiled": 6823,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 2213,
+        "instructions": 1181820,
+        "executable_bytes": 4124672,
+        "executable_bytes_without_instructions": 57572,
+        "gap_padding_bytes": 32289,
+        "gap_defined_data_bytes": 2685,
+        "gap_ambiguous_bytes": 4112,
+        "instruction_bytes_outside_functions": 4,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 334
+      }
+    },
+    {
+      "tag": "trail-constructor-native-abi",
+      "input_snapshots": [
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/game-runtime-flow/trail-constructor-prototype.tsv",
+          "snapshot": "correction-inputs/function-prototypes-0-trail-constructor-prototype.tsv",
+          "sha256": "20a0dbb1a541f83661895623e421c248c79193702733cc8df023f0e9987dc2bd"
+        }
+      ],
+      "inputs": {
+        "call_prototypes": [],
+        "graph": [],
+        "manual_calls": [],
+        "jumps": [],
+        "data": [],
+        "code": [],
+        "seeds": null
+      },
+      "log": "logs/ghidra/brc_exe__8ee045a38189.trail-constructor-native-abi.log",
+      "summary": {
+        "program": "brc.exe",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "00400000",
+        "ghidra_version": "12.1.4",
+        "functions": 6823,
+        "decompiled": 6823,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 2213,
+        "instructions": 1181820,
+        "executable_bytes": 4124672,
+        "executable_bytes_without_instructions": 57572,
+        "gap_padding_bytes": 32289,
+        "gap_defined_data_bytes": 2685,
+        "gap_ambiguous_bytes": 4112,
+        "instruction_bytes_outside_functions": 4,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 334
+      }
+    },
+    {
+      "tag": "toolbar-construction-native-abi",
+      "input_snapshots": [
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/game-runtime-flow/toolbar-construction-prototypes.tsv",
+          "snapshot": "correction-inputs/function-prototypes-0-toolbar-construction-prototypes.tsv",
+          "sha256": "d29e7ad061dc048238ea3129e11e30e45ad7a43aaa563333a3fe5f87af4c6079"
+        },
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/game-runtime-flow/toolbar-construction-call-prototypes.tsv",
+          "snapshot": "correction-inputs/call-prototypes-0-toolbar-construction-call-prototypes.tsv",
+          "sha256": "328095328ed8e5b5ff12a4e010f2ba8c0db4994645a3904c39d178bcd2402c2a"
+        }
+      ],
+      "inputs": {
+        "call_prototypes": [
+          "inventory/game-runtime-flow/toolbar-construction-call-prototypes.tsv"
+        ],
+        "graph": [],
+        "manual_calls": [],
+        "jumps": [],
+        "data": [],
+        "code": [],
+        "seeds": null
+      },
+      "log": "logs/ghidra/brc_exe__8ee045a38189.toolbar-construction-native-abi.log",
+      "summary": {
+        "program": "brc.exe",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "00400000",
+        "ghidra_version": "12.1.4",
+        "functions": 6823,
+        "decompiled": 6823,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 2213,
+        "instructions": 1181820,
+        "executable_bytes": 4124672,
+        "executable_bytes_without_instructions": 57572,
+        "gap_padding_bytes": 32289,
+        "gap_defined_data_bytes": 2685,
+        "gap_ambiguous_bytes": 4112,
+        "instruction_bytes_outside_functions": 4,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 334
+      }
+    }
+  ],
+  "correction_commands": [
+    "logs/ghidra/brc_exe__8ee045a38189.correction-command.json",
+    "logs/ghidra/brc_exe__8ee045a38189.final-correction-command.json",
+    "logs/ghidra/brc_exe__8ee045a38189.reconciled-command.json"
+  ]
+}

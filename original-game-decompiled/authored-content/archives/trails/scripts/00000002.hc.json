@@ -1,0 +1,503 @@
+{
+  "source": {
+    "type": "SCR ",
+    "id": 2,
+    "directory_type_order": 7,
+    "directory_member_order": 2,
+    "directory_entry_offset": 26733280,
+    "offset": 1062275,
+    "size": 588,
+    "sha256": "2f99f8f7921ef31322cb5848f521784f3fb12b3f4323a64c6dc5f981d88a7d89",
+    "name": "M5Payoff",
+    "extracted_path": "original-game-decompiled/authored-content/archives/trails/members/SCR_00000002.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+    "archive_sha256": "6d6e226c4dfc4587f51ac497cc2114d9e91e4d8b43a16676319b84bc563e7ea1"
+  },
+  "statements": [
+    {
+      "offset": 18,
+      "text": "var['delay'] = 0",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 26,
+      "text": "send_event_to_owner(event='initM5Payoff')",
+      "handler": "0x45b746",
+      "details": {
+        "call": "send_event_to_owner",
+        "arguments": {
+          "event": {
+            "text": "'initM5Payoff'",
+            "literal": "initM5Payoff",
+            "symbol": {
+              "index": 1,
+              "type": 1,
+              "name": "initM5Payoff",
+              "offset": 458
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 62,
+      "text": "play_sound(wait=0, sound='bridle', channel=-1, volume=-1, queue=0, preempt=0)",
+      "handler": "0x45b2fd",
+      "details": {
+        "call": "play_sound",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "sound": {
+            "text": "'bridle'",
+            "literal": "bridle",
+            "symbol": {
+              "index": 2,
+              "type": 1,
+              "name": "bridle",
+              "offset": 423
+            }
+          },
+          "channel": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "volume": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "queue": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "preempt": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 80,
+      "text": "start_animation_sequence(wait=0, animation='m5 myster horse', sequence=0)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'m5 myster horse'",
+            "literal": "m5 myster horse",
+            "symbol": {
+              "index": 3,
+              "type": 1,
+              "name": "m5 myster horse",
+              "offset": 482
+            }
+          },
+          "sequence": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 116,
+      "text": "play_sound(wait=0, sound='mystery2', channel=-1, volume=-1, queue=0, preempt=0)",
+      "handler": "0x45b2fd",
+      "details": {
+        "call": "play_sound",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "sound": {
+            "text": "'mystery2'",
+            "literal": "mystery2",
+            "symbol": {
+              "index": 4,
+              "type": 1,
+              "name": "mystery2",
+              "offset": 529
+            }
+          },
+          "channel": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "volume": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "queue": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "preempt": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 152,
+      "text": "play_sound(wait=0, sound='mysgrass', channel=-1, volume=-1, queue=0, preempt=0)",
+      "handler": "0x45b2fd",
+      "details": {
+        "call": "play_sound",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "sound": {
+            "text": "'mysgrass'",
+            "literal": "mysgrass",
+            "symbol": {
+              "index": 5,
+              "type": 1,
+              "name": "mysgrass",
+              "offset": 509
+            }
+          },
+          "channel": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "volume": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "queue": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "preempt": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 188,
+      "text": "play_sound(wait=1, sound='breath', channel=-1, volume=-1, queue=0, preempt=0)",
+      "handler": "0x45b2fd",
+      "details": {
+        "call": "play_sound",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "sound": {
+            "text": "'breath'",
+            "literal": "breath",
+            "symbol": {
+              "index": 6,
+              "type": 1,
+              "name": "breath",
+              "offset": 386
+            }
+          },
+          "channel": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "volume": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "queue": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "preempt": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 224,
+      "text": "play_sound(wait=1, sound='breath2', channel=-1, volume=-1, queue=0, preempt=0)",
+      "handler": "0x45b2fd",
+      "details": {
+        "call": "play_sound",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "sound": {
+            "text": "'breath2'",
+            "literal": "breath2",
+            "symbol": {
+              "index": 7,
+              "type": 1,
+              "name": "breath2",
+              "offset": 404
+            }
+          },
+          "channel": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "volume": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "queue": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "preempt": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 260,
+      "text": "play_sound(wait=1, sound='mystwhin', channel=-1, volume=-1, queue=0, preempt=0)",
+      "handler": "0x45b2fd",
+      "details": {
+        "call": "play_sound",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "sound": {
+            "text": "'mystwhin'",
+            "literal": "mystwhin",
+            "symbol": {
+              "index": 8,
+              "type": 1,
+              "name": "mystwhin",
+              "offset": 549
+            }
+          },
+          "channel": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "volume": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "queue": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "preempt": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 296,
+      "text": "play_sound(wait=0, sound='blow', channel=-1, volume=-1, queue=0, preempt=0)",
+      "handler": "0x45b2fd",
+      "details": {
+        "call": "play_sound",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "sound": {
+            "text": "'blow'",
+            "literal": "blow",
+            "symbol": {
+              "index": 9,
+              "type": 1,
+              "name": "blow",
+              "offset": 370
+            }
+          },
+          "channel": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "volume": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "queue": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "preempt": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 302,
+      "text": "delay_milliseconds(milliseconds=var['delay'])",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "var['delay']",
+            "literal": null,
+            "symbol": {
+              "index": 0,
+              "type": 0,
+              "name": "delay",
+              "offset": 441
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 320,
+      "text": "start_animation_sequence(wait=0, animation='m5 myster horse', sequence=1)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'m5 myster horse'",
+            "literal": "m5 myster horse",
+            "symbol": {
+              "index": 3,
+              "type": 1,
+              "name": "m5 myster horse",
+              "offset": 482
+            }
+          },
+          "sequence": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 356,
+      "text": "play_sound(wait=0, sound='trotoff', channel=-1, volume=-1, queue=0, preempt=0)",
+      "handler": "0x45b2fd",
+      "details": {
+        "call": "play_sound",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "sound": {
+            "text": "'trotoff'",
+            "literal": "trotoff",
+            "symbol": {
+              "index": 10,
+              "type": 1,
+              "name": "trotoff",
+              "offset": 569
+            }
+          },
+          "channel": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "volume": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "queue": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "preempt": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 364,
+      "text": "delay_milliseconds(milliseconds=250)",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "250",
+            "literal": 250.0,
+            "symbol": null
+          }
+        }
+      }
+    }
+  ],
+  "branches": [],
+  "source_anomalies": [],
+  "max_linear_expression_stack": 6,
+  "analysis_status": "static expression reconstruction; no runtime execution"
+}

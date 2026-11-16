@@ -1,0 +1,41 @@
+{
+  "source": {
+    "type": "SMKI",
+    "id": 26,
+    "directory_type_order": 3,
+    "directory_member_order": 18,
+    "directory_entry_offset": 26729300,
+    "offset": 175776,
+    "size": 24,
+    "sha256": "72109c5f795385023940b66c61272f4d68632a8e23d426ac7be8f2c504ad7c91",
+    "name": "critter_bluebird",
+    "extracted_path": "original-game-decompiled/authored-content/archives/trails/members/SMKI_0000001a.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+    "archive_sha256": "6d6e226c4dfc4587f51ac497cc2114d9e91e4d8b43a16676319b84bc563e7ea1"
+  },
+  "format": "ordered image metadata triples; unsigned16, unsigned16, signed16; big-endian",
+  "native_parser": "0x00451d30",
+  "entries": [
+    {
+      "field_0": 30,
+      "field_1": 22,
+      "field_2": 8
+    },
+    {
+      "field_0": 33,
+      "field_1": 28,
+      "field_2": 8
+    },
+    {
+      "field_0": 34,
+      "field_1": 17,
+      "field_2": 8
+    },
+    {
+      "field_0": 33,
+      "field_1": 33,
+      "field_2": 8
+    }
+  ],
+  "semantics": "First two values copied to loaded frame +0x52/+0x54. Third value read by native parser and discarded. Exact numeric values retained without inventing additional actions."
+}

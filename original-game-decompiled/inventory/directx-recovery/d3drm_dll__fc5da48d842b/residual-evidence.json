@@ -1,0 +1,22 @@
+{
+  "module": "d3drm_dll__fc5da48d842b",
+  "sha256": "fc5da48d842b259744e9b0921f7cc28a071aa023ab71f2f43e51ec2c0859f5a7",
+  "records": [
+    {
+      "kind": "complete-original-function-continuation",
+      "start": 1342430195,
+      "end": 1342430205,
+      "owner": "5003dae0",
+      "reason": "Complete native epilogue after the statically resolved virtual abort slot: ADD ESP,8; POP registers; ADD ESP,4; RET. Preserve full compiled continuation in original owner, without claiming the abort target returns.",
+      "bytes": "83c4085d5f5e5b83c404c3"
+    },
+    {
+      "kind": "complete-original-function-continuation",
+      "start": 1342451564,
+      "end": 1342451767,
+      "owner": "50042e90",
+      "reason": "Native signal-dispatch continuation after termination branch; JNZ at50042f55 reaches50042f6f directly. All original continuation instructions through final RET belong to the existing signal routine.",
+      "bytes": "83c40483ff08740a83ff0b740583ff0475218b455483ff08c745540000000089442414754b8b4558c745588c0000008944241883ff0875388b0dc00a0550a1c40a055003c13bc17e318d0449c1e0028b555083c00c41c74402fc000000008b15c40a05500315c00a05503bd17fe1eb0a8b442410c7000000000085db740a6a01e8ef04000083c40483ff08750d8b4558506a08ffd683c408eb0657ffd683c40483ff08740a83ff0b740583ff0475138b44241483ff0889455475078b44241889455833c05d5f5e5b83c40cc3"
+    }
+  ]
+}

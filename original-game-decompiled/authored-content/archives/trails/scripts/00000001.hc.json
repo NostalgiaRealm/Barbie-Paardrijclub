@@ -1,0 +1,301 @@
+{
+  "source": {
+    "type": "SCR ",
+    "id": 1,
+    "directory_type_order": 7,
+    "directory_member_order": 1,
+    "directory_entry_offset": 26733268,
+    "offset": 1020603,
+    "size": 338,
+    "sha256": "82716cc45a2b55e3901184a1e5e6ab2f09465c54909bda6728b59472a7a44dc3",
+    "name": "LookLeft",
+    "extracted_path": "original-game-decompiled/authored-content/archives/trails/members/SCR_00000001.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+    "archive_sha256": "6d6e226c4dfc4587f51ac497cc2114d9e91e4d8b43a16676319b84bc563e7ea1"
+  },
+  "statements": [
+    {
+      "offset": 16,
+      "text": "strvar['hLookLeft'] = ''",
+      "handler": "0x45a591",
+      "details": null
+    },
+    {
+      "offset": 30,
+      "text": "var['delay'] = 0",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 44,
+      "text": "var['fancy'] = 0",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 52,
+      "text": "send_event_to_owner(event='initHLookLeft')",
+      "handler": "0x45b746",
+      "details": {
+        "call": "send_event_to_owner",
+        "arguments": {
+          "event": {
+            "text": "'initHLookLeft'",
+            "literal": "initHLookLeft",
+            "symbol": {
+              "index": 4,
+              "type": 1,
+              "name": "initHLookLeft",
+              "offset": 313
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 70,
+      "text": "start_animation_sequence(wait=0, animation='bLookLeft', sequence=0)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'bLookLeft'",
+            "literal": "bLookLeft",
+            "symbol": {
+              "index": 5,
+              "type": 1,
+              "name": "bLookLeft",
+              "offset": 216
+            }
+          },
+          "sequence": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 80,
+      "text": "if not (var['fancy']): goto L006a",
+      "handler": "0x459e72",
+      "details": null
+    },
+    {
+      "offset": 98,
+      "text": "start_animation_sequence(wait=0, animation='fLookLeft', sequence=0)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'fLookLeft'",
+            "literal": "fLookLeft",
+            "symbol": {
+              "index": 6,
+              "type": 1,
+              "name": "fLookLeft",
+              "offset": 254
+            }
+          },
+          "sequence": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 104,
+      "text": "goto L006a",
+      "handler": "0x459eaf",
+      "details": null
+    },
+    {
+      "offset": 122,
+      "text": "start_animation_sequence(wait=1, animation=symbol[0:'hLookLeft'], sequence=0)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "symbol[0:'hLookLeft']",
+            "literal": null,
+            "symbol": {
+              "index": 0,
+              "type": 2,
+              "name": "hLookLeft",
+              "offset": 292
+            }
+          },
+          "sequence": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 128,
+      "text": "delay_milliseconds(milliseconds=var['delay'])",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "var['delay']",
+            "literal": null,
+            "symbol": {
+              "index": 2,
+              "type": 0,
+              "name": "delay",
+              "offset": 237
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 146,
+      "text": "start_animation_sequence(wait=0, animation='bLookLeft', sequence=1)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'bLookLeft'",
+            "literal": "bLookLeft",
+            "symbol": {
+              "index": 5,
+              "type": 1,
+              "name": "bLookLeft",
+              "offset": 216
+            }
+          },
+          "sequence": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 156,
+      "text": "if not (var['fancy']): goto L00b6",
+      "handler": "0x459e72",
+      "details": null
+    },
+    {
+      "offset": 174,
+      "text": "start_animation_sequence(wait=0, animation='fLookLeft', sequence=1)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'fLookLeft'",
+            "literal": "fLookLeft",
+            "symbol": {
+              "index": 6,
+              "type": 1,
+              "name": "fLookLeft",
+              "offset": 254
+            }
+          },
+          "sequence": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 180,
+      "text": "goto L00b6",
+      "handler": "0x459eaf",
+      "details": null
+    },
+    {
+      "offset": 198,
+      "text": "start_animation_sequence(wait=1, animation=symbol[0:'hLookLeft'], sequence=1)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "symbol[0:'hLookLeft']",
+            "literal": null,
+            "symbol": {
+              "index": 0,
+              "type": 2,
+              "name": "hLookLeft",
+              "offset": 292
+            }
+          },
+          "sequence": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          }
+        }
+      }
+    }
+  ],
+  "branches": [
+    {
+      "from": 80,
+      "to": 106
+    },
+    {
+      "from": 104,
+      "to": 106
+    },
+    {
+      "from": 156,
+      "to": 182
+    },
+    {
+      "from": 180,
+      "to": 182
+    }
+  ],
+  "source_anomalies": [],
+  "max_linear_expression_stack": 3,
+  "analysis_status": "static expression reconstruction; no runtime execution"
+}

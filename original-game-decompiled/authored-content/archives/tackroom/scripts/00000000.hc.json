@@ -1,0 +1,92 @@
+{
+  "source": {
+    "type": "SCR ",
+    "id": 0,
+    "directory_type_order": 8,
+    "directory_member_order": 0,
+    "directory_entry_offset": 7985687,
+    "offset": 339824,
+    "size": 88,
+    "sha256": "8682dae7ae8a5390ac60b5e133b3e69aaf6bb4dfa39426a372c550914ca8c64f",
+    "name": "TackRoom",
+    "extracted_path": "original-game-decompiled/authored-content/archives/tackroom/members/SCR_00000000.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/tackroom.omt",
+    "archive_sha256": "84dab297d42cd3c3750ecf92626f3f4eb2b75e9c4b7e03bfa20d2c6a1f1c4025"
+  },
+  "statements": [
+    {
+      "offset": 14,
+      "text": "delay_milliseconds(milliseconds=750)",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "750",
+            "literal": 750.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 20,
+      "text": "send_event_to_owner(event='ScrollRight')",
+      "handler": "0x45b746",
+      "details": {
+        "call": "send_event_to_owner",
+        "arguments": {
+          "event": {
+            "text": "'ScrollRight'",
+            "literal": "ScrollRight",
+            "symbol": {
+              "index": 0,
+              "type": 1,
+              "name": "ScrollRight",
+              "offset": 40
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 28,
+      "text": "delay_milliseconds(milliseconds=1250)",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "1250",
+            "literal": 1250.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 34,
+      "text": "send_event_to_owner(event='tackTourEnded')",
+      "handler": "0x45b746",
+      "details": {
+        "call": "send_event_to_owner",
+        "arguments": {
+          "event": {
+            "text": "'tackTourEnded'",
+            "literal": "tackTourEnded",
+            "symbol": {
+              "index": 1,
+              "type": 1,
+              "name": "tackTourEnded",
+              "offset": 63
+            }
+          }
+        }
+      }
+    }
+  ],
+  "branches": [],
+  "source_anomalies": [],
+  "max_linear_expression_stack": 1,
+  "analysis_status": "static expression reconstruction; no runtime execution"
+}

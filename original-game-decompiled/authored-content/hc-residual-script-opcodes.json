@@ -1,0 +1,1050 @@
+{
+  "summary": {
+    "script_count": 22,
+    "instruction_count": 908,
+    "opcode_counts": {
+      "1": 237,
+      "2": 70,
+      "3": 178,
+      "4": 53,
+      "5": 52,
+      "8": 34,
+      "9": 36,
+      "13": 41,
+      "14": 7,
+      "15": 8,
+      "21": 12,
+      "25": 13,
+      "27": 2,
+      "29": 3,
+      "30": 1,
+      "31": 2,
+      "32": 1,
+      "36": 10,
+      "40": 3,
+      "43": 58,
+      "50": 3,
+      "51": 1,
+      "56": 1,
+      "62": 6,
+      "63": 2,
+      "93": 38,
+      "95": 34,
+      "96": 2
+    },
+    "validation_errors": [],
+    "unnamed_reachable_opcodes": []
+  },
+  "handlers": [
+    {
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 2,
+      "label": "PUSH_INT16",
+      "handler_address": "0x459dda",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 3,
+      "label": "PUSH_SYMBOL_INDEX",
+      "handler_address": "0x459e1e",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 4,
+      "label": "LOAD_SYMBOL_FLOAT",
+      "handler_address": "0x459df4",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 5,
+      "label": "POP_FLOAT",
+      "handler_address": "0x459e3c",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 6,
+      "label": "NO_OPERATION_6",
+      "handler_address": "0x459ef2",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 7,
+      "label": "NO_OPERATION_7",
+      "handler_address": "0x459ef2",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 8,
+      "label": "JUMP_IF_ZERO_FROM_STACK",
+      "handler_address": "0x459e72",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 9,
+      "label": "JUMP_FROM_STACK",
+      "handler_address": "0x459eaf",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 10,
+      "label": "POP_FLOAT_10",
+      "handler_address": "0x459e4e",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 11,
+      "label": "POP_INT16",
+      "handler_address": "0x459e60",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 13,
+      "label": "ASSIGN_SYMBOL_FLOAT",
+      "handler_address": "0x459f5f",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 14,
+      "label": "ADD_FLOAT",
+      "handler_address": "0x459fa3",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 15,
+      "label": "SUBTRACT_FLOAT",
+      "handler_address": "0x459fd9",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 16,
+      "label": "MULTIPLY_FLOAT",
+      "handler_address": "0x45a00f",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 17,
+      "label": "DIVIDE_FLOAT",
+      "handler_address": "0x45a045",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 18,
+      "label": "INTEGER_REMAINDER",
+      "handler_address": "0x45a07b",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 19,
+      "label": "NEGATE_FLOAT",
+      "handler_address": "0x45a0c8",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 20,
+      "label": "NATIVE_MATH_007de960",
+      "handler_address": "0x45a0f0",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 21,
+      "label": "RANDOM_INTEGER_1_TO_N",
+      "handler_address": "0x45a12b",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 22,
+      "label": "SINE",
+      "handler_address": "0x45a172",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 23,
+      "label": "COSINE",
+      "handler_address": "0x45a19a",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 24,
+      "label": "SQRT",
+      "handler_address": "0x45a1c2",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 25,
+      "label": "EQUAL",
+      "handler_address": "0x45a1ea",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 26,
+      "label": "NOT_EQUAL",
+      "handler_address": "0x45a23b",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 27,
+      "label": "LOGICAL_OR",
+      "handler_address": "0x45a28c",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 28,
+      "label": "LOGICAL_AND",
+      "handler_address": "0x45a2f0",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 29,
+      "label": "LOGICAL_NOT",
+      "handler_address": "0x45a354",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 30,
+      "label": "GREATER_THAN",
+      "handler_address": "0x45a48e",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 31,
+      "label": "GREATER_OR_EQUAL",
+      "handler_address": "0x45a43d",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 32,
+      "label": "LESS_THAN",
+      "handler_address": "0x45a3ec",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 33,
+      "label": "LESS_OR_EQUAL",
+      "handler_address": "0x45a39b",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 36,
+      "label": "ASSIGN_STRING",
+      "handler_address": "0x45a591",
+      "dispatch_function": "0x45a570",
+      "table_address": "0x45a850",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 37,
+      "label": "CONCATENATE_STRINGS",
+      "handler_address": "0x45a5e7",
+      "dispatch_function": "0x45a570",
+      "table_address": "0x45a850",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 38,
+      "label": "FORMAT_NUMBER",
+      "handler_address": "0x45a68c",
+      "dispatch_function": "0x45a570",
+      "table_address": "0x45a850",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 39,
+      "label": "COMPARE_STRINGS",
+      "handler_address": "0x45a70f",
+      "dispatch_function": "0x45a570",
+      "table_address": "0x45a850",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 40,
+      "label": "COMPARE_STRINGS_IGNORE_CASE",
+      "handler_address": "0x45a7a6",
+      "dispatch_function": "0x45a570",
+      "table_address": "0x45a850",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 43,
+      "label": "START_ANIMATION_SEQUENCE",
+      "handler_address": "0x45a88f",
+      "dispatch_function": "0x45a870",
+      "table_address": "0x45aef4",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 44,
+      "label": "START_ANIMATION_AT_POSITION",
+      "handler_address": "0x45a8e9",
+      "dispatch_function": "0x45a870",
+      "table_address": "0x45aef4",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 45,
+      "label": "NATIVE_OP_45",
+      "handler_address": "0x45a96f",
+      "dispatch_function": "0x45a870",
+      "table_address": "0x45aef4",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 46,
+      "label": "NATIVE_OP_46",
+      "handler_address": "0x45aa7b",
+      "dispatch_function": "0x45a870",
+      "table_address": "0x45aef4",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 47,
+      "label": "NATIVE_OP_47",
+      "handler_address": "0x45a9f5",
+      "dispatch_function": "0x45a870",
+      "table_address": "0x45aef4",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 48,
+      "label": "NATIVE_OP_48",
+      "handler_address": "0x45aaea",
+      "dispatch_function": "0x45a870",
+      "table_address": "0x45aef4",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 49,
+      "label": "WAIT_FOR_ANIMATION",
+      "handler_address": "0x45ab85",
+      "dispatch_function": "0x45a870",
+      "table_address": "0x45aef4",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 50,
+      "label": "HIDE_ANIMATION",
+      "handler_address": "0x45add2",
+      "dispatch_function": "0x45a870",
+      "table_address": "0x45aef4",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 51,
+      "label": "REMOVE_ANIMATION",
+      "handler_address": "0x45ac03",
+      "dispatch_function": "0x45a870",
+      "table_address": "0x45aef4",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 52,
+      "label": "NATIVE_OP_52",
+      "handler_address": "0x45ac2f",
+      "dispatch_function": "0x45a870",
+      "table_address": "0x45aef4",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 53,
+      "label": "NATIVE_OP_53",
+      "handler_address": "0x45acca",
+      "dispatch_function": "0x45a870",
+      "table_address": "0x45aef4",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 54,
+      "label": "NATIVE_OP_54",
+      "handler_address": "0x45ad4f",
+      "dispatch_function": "0x45a870",
+      "table_address": "0x45aef4",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 55,
+      "label": "NATIVE_OP_55",
+      "handler_address": "0x45adbf",
+      "dispatch_function": "0x45a870",
+      "table_address": "0x45aef4",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 56,
+      "label": "ANIMATION_TRANSFORM_VTABLE_08",
+      "handler_address": "0x45adfe",
+      "dispatch_function": "0x45a870",
+      "table_address": "0x45aef4",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 57,
+      "label": "NATIVE_OP_57",
+      "handler_address": "0x45ae5f",
+      "dispatch_function": "0x45a870",
+      "table_address": "0x45aef4",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 60,
+      "label": "NATIVE_OP_60",
+      "handler_address": "0x45b21f",
+      "dispatch_function": "0x45b200",
+      "table_address": "0x45b534",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 61,
+      "label": "NATIVE_OP_61",
+      "handler_address": "0x45b2bb",
+      "dispatch_function": "0x45b200",
+      "table_address": "0x45b534",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 62,
+      "label": "PLAY_SOUND",
+      "handler_address": "0x45b2fd",
+      "dispatch_function": "0x45b200",
+      "table_address": "0x45b534",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 63,
+      "label": "WAIT_FOR_SOUND",
+      "handler_address": "0x45b399",
+      "dispatch_function": "0x45b200",
+      "table_address": "0x45b534",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 64,
+      "label": "NATIVE_OP_64",
+      "handler_address": "0x45b3c5",
+      "dispatch_function": "0x45b200",
+      "table_address": "0x45b534",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 65,
+      "label": "NATIVE_OP_65",
+      "handler_address": "0x45b3f1",
+      "dispatch_function": "0x45b200",
+      "table_address": "0x45b534",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 66,
+      "label": "NATIVE_OP_66",
+      "handler_address": "0x45b41b",
+      "dispatch_function": "0x45b200",
+      "table_address": "0x45b534",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 67,
+      "label": "NATIVE_OP_67",
+      "handler_address": "0x45b42e",
+      "dispatch_function": "0x45b200",
+      "table_address": "0x45b534",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 68,
+      "label": "NATIVE_OP_68",
+      "handler_address": "0x45b4c2",
+      "dispatch_function": "0x45b200",
+      "table_address": "0x45b534",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 69,
+      "label": "NATIVE_OP_69",
+      "handler_address": "0x45b4ee",
+      "dispatch_function": "0x45b200",
+      "table_address": "0x45b534",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 72,
+      "label": "NATIVE_OP_72",
+      "handler_address": "0x45af4f",
+      "dispatch_function": "0x45af30",
+      "table_address": "0x45b1d8",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 73,
+      "label": "NATIVE_OP_73",
+      "handler_address": "0x45af7b",
+      "dispatch_function": "0x45af30",
+      "table_address": "0x45b1d8",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 74,
+      "label": "NATIVE_OP_74",
+      "handler_address": "0x45afbf",
+      "dispatch_function": "0x45af30",
+      "table_address": "0x45b1d8",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 75,
+      "label": "NATIVE_OP_75",
+      "handler_address": "0x45b003",
+      "dispatch_function": "0x45af30",
+      "table_address": "0x45b1d8",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 76,
+      "label": "NATIVE_OP_76",
+      "handler_address": "0x45b047",
+      "dispatch_function": "0x45af30",
+      "table_address": "0x45b1d8",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 77,
+      "label": "NATIVE_OP_77",
+      "handler_address": "0x45b08b",
+      "dispatch_function": "0x45af30",
+      "table_address": "0x45b1d8",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 78,
+      "label": "NATIVE_OP_78",
+      "handler_address": "0x45b0cf",
+      "dispatch_function": "0x45af30",
+      "table_address": "0x45b1d8",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 79,
+      "label": "NATIVE_OP_79",
+      "handler_address": "0x45b0fb",
+      "dispatch_function": "0x45af30",
+      "table_address": "0x45b1d8",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 80,
+      "label": "NATIVE_OP_80",
+      "handler_address": "0x45b14d",
+      "dispatch_function": "0x45af30",
+      "table_address": "0x45b1d8",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 81,
+      "label": "NATIVE_OP_81",
+      "handler_address": "0x45b179",
+      "dispatch_function": "0x45af30",
+      "table_address": "0x45b1d8",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 84,
+      "label": "NATIVE_OP_84",
+      "handler_address": "0x45b581",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 85,
+      "label": "NATIVE_OP_85",
+      "handler_address": "0x45b5c5",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 86,
+      "label": "NATIVE_OP_86",
+      "handler_address": "0x45b5f1",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 87,
+      "label": "WAIT_FOR_SCRIPT",
+      "handler_address": "0x45b637",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 88,
+      "label": "NATIVE_OP_88",
+      "handler_address": "0x45b691",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 89,
+      "label": "NATIVE_OP_89",
+      "handler_address": "0x45b6bf",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 90,
+      "label": "NATIVE_OP_90",
+      "handler_address": "0x45b6d4",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 91,
+      "label": "NATIVE_OP_91",
+      "handler_address": "0x45b71a",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 92,
+      "label": "NATIVE_OP_92",
+      "handler_address": "0x45b665",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 93,
+      "label": "SEND_EVENT_TO_OWNER",
+      "handler_address": "0x45b746",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 94,
+      "label": "NATIVE_OP_94",
+      "handler_address": "0x45b774",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 95,
+      "label": "DELAY_MILLISECONDS",
+      "handler_address": "0x45b7a0",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 96,
+      "label": "APPLICATION_COMMAND_AND_YIELD",
+      "handler_address": "0x45b7cc",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 97,
+      "label": "NATIVE_OP_97",
+      "handler_address": "0x45b7fa",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 98,
+      "label": "NATIVE_OP_98",
+      "handler_address": "0x45b826",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 99,
+      "label": "NATIVE_OP_99",
+      "handler_address": "0x45b854",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 100,
+      "label": "NATIVE_OP_100",
+      "handler_address": "0x45b882",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 101,
+      "label": "NATIVE_OP_101",
+      "handler_address": "0x45b96c",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    }
+  ],
+  "scripts": [
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/common.omt",
+      "id": null,
+      "name": null,
+      "instructions": 8,
+      "parsed_bytes": 81,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/residual-scripts/common/scripts/0024d97e.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/common.omt",
+      "id": null,
+      "name": null,
+      "instructions": 37,
+      "parsed_bytes": 213,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/residual-scripts/common/scripts/00271cef.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/common.omt",
+      "id": null,
+      "name": null,
+      "instructions": 8,
+      "parsed_bytes": 81,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/residual-scripts/common/scripts/002becd2.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/commonhd.omt",
+      "id": null,
+      "name": null,
+      "instructions": 8,
+      "parsed_bytes": 81,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/residual-scripts/commonhd/scripts/00005846.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/commonhd.omt",
+      "id": null,
+      "name": null,
+      "instructions": 40,
+      "parsed_bytes": 199,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/residual-scripts/commonhd/scripts/000061d5.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/commonhd.omt",
+      "id": null,
+      "name": null,
+      "instructions": 37,
+      "parsed_bytes": 213,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/residual-scripts/commonhd/scripts/00006a25.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/commonhd.omt",
+      "id": null,
+      "name": null,
+      "instructions": 37,
+      "parsed_bytes": 213,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/residual-scripts/commonhd/scripts/003e9e35.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/leapfrog.omt",
+      "id": null,
+      "name": null,
+      "instructions": 109,
+      "parsed_bytes": 436,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/residual-scripts/leapfrog/scripts/000af981.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/race.omt",
+      "id": null,
+      "name": null,
+      "instructions": 14,
+      "parsed_bytes": 134,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/residual-scripts/race/scripts/00043f7f.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/race.omt",
+      "id": null,
+      "name": null,
+      "instructions": 16,
+      "parsed_bytes": 129,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/residual-scripts/race/scripts/0004db0b.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/race.omt",
+      "id": null,
+      "name": null,
+      "instructions": 63,
+      "parsed_bytes": 471,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/residual-scripts/race/scripts/000b76e3.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/race.omt",
+      "id": null,
+      "name": null,
+      "instructions": 31,
+      "parsed_bytes": 250,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/residual-scripts/race/scripts/000b98b4.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/tackroom.omt",
+      "id": null,
+      "name": null,
+      "instructions": 61,
+      "parsed_bytes": 337,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/residual-scripts/tackroom/scripts/001e7293.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/tackroom.omt",
+      "id": null,
+      "name": null,
+      "instructions": 115,
+      "parsed_bytes": 698,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/residual-scripts/tackroom/scripts/004b235a.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": null,
+      "name": null,
+      "instructions": 8,
+      "parsed_bytes": 94,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/residual-scripts/trails/scripts/000ed78d.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": null,
+      "name": null,
+      "instructions": 16,
+      "parsed_bytes": 141,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/residual-scripts/trails/scripts/000ed7eb.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": null,
+      "name": null,
+      "instructions": 43,
+      "parsed_bytes": 350,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/residual-scripts/trails/scripts/0012ec98.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": null,
+      "name": null,
+      "instructions": 53,
+      "parsed_bytes": 271,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/residual-scripts/trails/scripts/0014d5d1.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": null,
+      "name": null,
+      "instructions": 52,
+      "parsed_bytes": 328,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/residual-scripts/trails/scripts/0022c1a5.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": null,
+      "name": null,
+      "instructions": 94,
+      "parsed_bytes": 531,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/residual-scripts/trails/scripts/00273857.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/yard.omt",
+      "id": null,
+      "name": null,
+      "instructions": 29,
+      "parsed_bytes": 220,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/residual-scripts/yard/scripts/000e4dc3.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/yard.omt",
+      "id": null,
+      "name": null,
+      "instructions": 29,
+      "parsed_bytes": 220,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/residual-scripts/yard/scripts/0042364d.json"
+    }
+  ]
+}

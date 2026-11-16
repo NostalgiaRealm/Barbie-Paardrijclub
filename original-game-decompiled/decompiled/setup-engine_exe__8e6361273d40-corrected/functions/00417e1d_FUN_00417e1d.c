@@ -1,0 +1,34 @@
+
+/* ==== FUN_00417e1d @ 00417e1d ==== 
+ * signature: undefined __register FUN_00417e1d(int param_1, undefined4 param_2)
+ * body: 00417e1d-00417e1f
+ */
+
+void FUN_00417e1d(int param_1,undefined4 param_2)
+
+{
+  bool bVar1;
+  BOOL BVar2;
+  undefined2 uVar3;
+  undefined2 extraout_var;
+  undefined2 extraout_var_00;
+  undefined2 extraout_var_01;
+  
+  uVar3 = (undefined2)((uint)param_2 >> 0x10);
+  if (((*(byte *)(param_1 + 0x34) & 0x10) != 0) && (*(int *)(param_1 + 0x20) != 0)) {
+    bVar1 = FUN_0041884c(param_1);
+    uVar3 = extraout_var;
+    if (bVar1) {
+      BVar2 = IsWindowVisible(*(HWND *)(param_1 + 0xc0));
+      uVar3 = extraout_var_00;
+      if (BVar2 != 0) {
+        FUN_004185ec(param_1);
+        uVar3 = extraout_var_01;
+      }
+    }
+  }
+  FUN_00416778(param_1,CONCAT22(uVar3,0xb011));
+  return;
+}
+
+

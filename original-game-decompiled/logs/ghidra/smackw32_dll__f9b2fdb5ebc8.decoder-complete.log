@@ -1,0 +1,103 @@
+openjdk version "25.0.4.1" 2026-08-18
+OpenJDK Runtime Environment (Red_Hat-25.0.4.1.1-1) (build 25.0.4.1+1)
+OpenJDK 64-Bit Server VM (Red_Hat-25.0.4.1.1-1) (build 25.0.4.1+1, mixed mode)
+INFO  Using log config file: jar:file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (849 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (1636 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release
+INFO  HEADLESS Script Paths:
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/analysis-projects/smackw32_dll__f9b2fdb5ebc8/analysis (HeadlessAnalyzer)  
+INFO  Opening project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/analysis-projects/smackw32_dll__f9b2fdb5ebc8/analysis (HeadlessProject)  
+INFO  REPORT: Processing project file: /Smackw32.dll (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DefineKnownData.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/smackw32_dll__f9b2fdb5ebc8-decoder-complete/correction-inputs/data-0-data-ranges.tsv' '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/smackw32_dll__f9b2fdb5ebc8-decoder-complete/data-corrections-0.tsv'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/DefineKnownData.java (HeadlessAnalyzer)  
+INFO  DefineKnownData.java> DEFINED DATA 1000bc4b-1000bc4b compiler_data_1000bc4b (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 1000bc67-1000bc67 compiler_data_1000bc67 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 1000bd33-1000bd33 compiler_data_1000bd33 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 1000cba8-1000cbbb compiler_data_1000cba8 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 1000cbbc-1000cbce compiler_data_1000cbbc (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 1000f1d3-1000f1df compiler_data_1000f1d3 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 1000f44a-1000f44f compiler_data_1000f44a (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 1000f488-1000f48f compiler_data_1000f488 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 1000f4f8-1000f4ff compiler_data_1000f4f8 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 1000f70a-1000f70f compiler_data_1000f70a (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 1000f73a-1000f73f compiler_data_1000f73a (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 1000f778-1000f77f compiler_data_1000f778 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 1000f7e8-1000f7ef compiler_data_1000f7e8 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 1000f8cb-1000f8cf compiler_data_1000f8cb (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 1000f8fc-1000f8ff compiler_data_1000f8fc (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 1000f938-1000f93f compiler_data_1000f938 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 1000f9a8-1000f9af compiler_data_1000f9a8 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 1000fb96-1000fb9f compiler_data_1000fb96 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 1000fbca-1000fbcf compiler_data_1000fbca (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 1000fc08-1000fc0f compiler_data_1000fc08 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 1000fc78-1000fc7f compiler_data_1000fc78 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 1000fe2e-1000fe2f compiler_data_1000fe2e (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 1000fe5a-1000fe5f compiler_data_1000fe5a (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 1000fe98-1000fe9f compiler_data_1000fe98 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 1000ff08-1000ff0f compiler_data_1000ff08 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 1000ff77-1000ff7f compiler_data_1000ff77 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 1000ffa4-1000ffaf compiler_data_1000ffa4 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 1000ffe8-1000ffef compiler_data_1000ffe8 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 10010058-1001005f compiler_data_10010058 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 10010123-1001012f compiler_data_10010123 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 1001015c-1001015f compiler_data_1001015c (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 10010198-1001019f compiler_data_10010198 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 10010208-1001020f compiler_data_10010208 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 100102e4-100102ef compiler_data_100102e4 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 1001031a-1001031f compiler_data_1001031a (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 10010358-1001035f compiler_data_10010358 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 100103c8-100103cf compiler_data_100103c8 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 1001048e-1001048f compiler_data_1001048e (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 100104ba-100104bf compiler_data_100104ba (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 100104f8-100104ff compiler_data_100104f8 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 10010568-1001056f compiler_data_10010568 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 10010639-1001063f compiler_data_10010639 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 1001066c-1001066f compiler_data_1001066c (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 100106a8-100106af compiler_data_100106a8 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 10010718-1001071f compiler_data_10010718 (GhidraScript)  
+INFO  REPORT: Execute script: DefineKnownData.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/smackw32_dll__f9b2fdb5ebc8-decoder-complete/correction-inputs/data-1-data.tsv' '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/smackw32_dll__f9b2fdb5ebc8-decoder-complete/data-corrections-1.tsv'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/DefineKnownData.java (HeadlessAnalyzer)  
+INFO  DefineKnownData.java> DEFINED DATA 10012b51-10012bb7 smacker_assembler_copyright (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 10012bb8-10012bbf smacker_assembler_tail_alignment (GhidraScript)  
+INFO  REPORT: Execute script: CompleteInstructionBodies.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/smackw32_dll__f9b2fdb5ebc8-decoder-complete/instruction-body-corrections.tsv'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/CompleteInstructionBodies.java (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: ExportModule.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/smackw32_dll__f9b2fdb5ebc8-decoder-complete' '1' '3'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/ExportModule.java (HeadlessAnalyzer)  
+INFO  ExportModule.java> EXPORT COMPLETE functions=794 decompiled=794 assembly_only=0 out=/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/smackw32_dll__f9b2fdb5ebc8-decoder-complete (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /Smackw32.dll (HeadlessAnalyzer)  

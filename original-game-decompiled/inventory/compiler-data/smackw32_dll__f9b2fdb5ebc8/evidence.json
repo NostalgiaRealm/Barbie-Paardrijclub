@@ -1,0 +1,859 @@
+{
+  "module": "smackw32_dll__f9b2fdb5ebc8",
+  "input_sha256": "f9b2fdb5ebc8e659c7ac132c213fcfd2eb059a1195a129121bb68ca21699e5e1",
+  "source": "original/disc/Smackw32.dll",
+  "ranges": [
+    {
+      "start": 268483659,
+      "end_exclusive": 268483660,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "1000bc4a  c3                   RET",
+        "decoded": [
+          "nop "
+        ],
+        "next_instruction": "1000bc4c",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "bytes": "90"
+    },
+    {
+      "start": 268483687,
+      "end_exclusive": 268483688,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "1000bc66  c3                   RET",
+        "decoded": [
+          "nop "
+        ],
+        "next_instruction": "1000bc68",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "bytes": "90"
+    },
+    {
+      "start": 268483891,
+      "end_exclusive": 268483892,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "1000bd2c  ff2485c0bc0010       JMP dword ptr [EAX*0x4 + 0x1000bcc0]",
+        "decoded": [
+          "nop "
+        ],
+        "next_instruction": "1000bd34",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "bytes": "90"
+    },
+    {
+      "start": 268487592,
+      "end_exclusive": 268487612,
+      "kind": "pointer32",
+      "why": "bounded-indexed-jump-table",
+      "proof": {
+        "instructions": [
+          "1000cb79 83f812 cmp eax, 0x12",
+          "1000cb7c 770f ja 0x1000cb8d",
+          "1000cb7e 33c9 xor ecx, ecx",
+          "1000cb80 8a88bccb0010 mov cl, byte ptr [eax + 0x1000cbbc]",
+          "1000cb86 ff248da8cb0010 jmp dword ptr [ecx*4 + 0x1000cba8]"
+        ],
+        "map_count": 19,
+        "max_index": 4,
+        "targets": [
+          "1000cb90",
+          "1000cb96",
+          "1000cb9c",
+          "1000cba2",
+          "1000cb8d"
+        ]
+      },
+      "bytes_sha256": "ac7d28a6122eded7aee55e78a187cba5dd5d69a4959b76e8c2118c2901ffe6e1",
+      "bytes": "90cb001096cb00109ccb0010a2cb00108dcb0010"
+    },
+    {
+      "start": 268487612,
+      "end_exclusive": 268487631,
+      "kind": "bytes",
+      "why": "bounded-byte-index-map",
+      "proof": {
+        "instructions": [
+          "1000cb79 83f812 cmp eax, 0x12",
+          "1000cb7c 770f ja 0x1000cb8d",
+          "1000cb7e 33c9 xor ecx, ecx",
+          "1000cb80 8a88bccb0010 mov cl, byte ptr [eax + 0x1000cbbc]",
+          "1000cb86 ff248da8cb0010 jmp dword ptr [ecx*4 + 0x1000cba8]"
+        ],
+        "map_count": 19,
+        "max_index": 4,
+        "targets": [
+          "1000cb90",
+          "1000cb96",
+          "1000cb9c",
+          "1000cba2",
+          "1000cb8d"
+        ]
+      },
+      "bytes_sha256": "9fe3ac9f19f4dd8cbae5a186ecec7544f0fc13ed8ae184b691ba211ab3c5767b",
+      "bytes": "00040404010404040404040404040404040203"
+    },
+    {
+      "start": 268497363,
+      "end_exclusive": 268497376,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "1000f1d1  eb0d                 JMP 0x1000f1e0",
+        "decoded": [
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "nop "
+        ],
+        "next_instruction": "1000f1e0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "1657b19fd202150f0d3d54a4e4c96d955eb644138f314e30fc8e0bf0d889612d",
+      "bytes": "87db87c987db87c987db87c990"
+    },
+    {
+      "start": 268497994,
+      "end_exclusive": 268498000,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "1000f444  ff2520510110         JMP dword ptr [0x10015120]",
+        "decoded": [
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "xchg ebx, ebx"
+        ],
+        "next_instruction": "1000f450",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "1d70d3602867e01bed47ee0744654a26020d52e0edb6c79b1d0edcd6b5cd8556",
+      "bytes": "87db87c987db"
+    },
+    {
+      "start": 268498056,
+      "end_exclusive": 268498064,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "1000f486  eb08                 JMP 0x1000f490",
+        "decoded": [
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "xchg ebx, ebx",
+          "xchg ecx, ecx"
+        ],
+        "next_instruction": "1000f490",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "f632a2fc21e0334bcfb94be3b2a6bb502e13034ca0a31eb8173a01f7dbb1b798",
+      "bytes": "87db87c987db87c9"
+    },
+    {
+      "start": 268498168,
+      "end_exclusive": 268498176,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "1000f4f6  eb08                 JMP 0x1000f500",
+        "decoded": [
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "xchg ebx, ebx",
+          "xchg ecx, ecx"
+        ],
+        "next_instruction": "1000f500",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "f632a2fc21e0334bcfb94be3b2a6bb502e13034ca0a31eb8173a01f7dbb1b798",
+      "bytes": "87db87c987db87c9"
+    },
+    {
+      "start": 268498698,
+      "end_exclusive": 268498704,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "1000f704  ff2520510110         JMP dword ptr [0x10015120]",
+        "decoded": [
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "xchg ebx, ebx"
+        ],
+        "next_instruction": "1000f710",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "1d70d3602867e01bed47ee0744654a26020d52e0edb6c79b1d0edcd6b5cd8556",
+      "bytes": "87db87c987db"
+    },
+    {
+      "start": 268498746,
+      "end_exclusive": 268498752,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "1000f734  ff2520510110         JMP dword ptr [0x10015120]",
+        "decoded": [
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "xchg ebx, ebx"
+        ],
+        "next_instruction": "1000f740",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "1d70d3602867e01bed47ee0744654a26020d52e0edb6c79b1d0edcd6b5cd8556",
+      "bytes": "87db87c987db"
+    },
+    {
+      "start": 268498808,
+      "end_exclusive": 268498816,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "1000f776  eb08                 JMP 0x1000f780",
+        "decoded": [
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "xchg ebx, ebx",
+          "xchg ecx, ecx"
+        ],
+        "next_instruction": "1000f780",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "f632a2fc21e0334bcfb94be3b2a6bb502e13034ca0a31eb8173a01f7dbb1b798",
+      "bytes": "87db87c987db87c9"
+    },
+    {
+      "start": 268498920,
+      "end_exclusive": 268498928,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "1000f7e6  eb08                 JMP 0x1000f7f0",
+        "decoded": [
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "xchg ebx, ebx",
+          "xchg ecx, ecx"
+        ],
+        "next_instruction": "1000f7f0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "f632a2fc21e0334bcfb94be3b2a6bb502e13034ca0a31eb8173a01f7dbb1b798",
+      "bytes": "87db87c987db87c9"
+    },
+    {
+      "start": 268499147,
+      "end_exclusive": 268499152,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "1000f8c9  eb05                 JMP 0x1000f8d0",
+        "decoded": [
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "nop "
+        ],
+        "next_instruction": "1000f8d0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "0be19061c60c855922eb84c8022e954bbd5a4e140a04fca3d3e3bf996f43a7fb",
+      "bytes": "87db87c990"
+    },
+    {
+      "start": 268499196,
+      "end_exclusive": 268499200,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "1000f8f6  ff2520510110         JMP dword ptr [0x10015120]",
+        "decoded": [
+          "xchg ebx, ebx",
+          "xchg ecx, ecx"
+        ],
+        "next_instruction": "1000f900",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "f75a4368ae8014122bdfb9ca560ecaebd4495b6d179be028c8c0c53cd7cc794d",
+      "bytes": "87db87c9"
+    },
+    {
+      "start": 268499256,
+      "end_exclusive": 268499264,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "1000f936  eb08                 JMP 0x1000f940",
+        "decoded": [
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "xchg ebx, ebx",
+          "xchg ecx, ecx"
+        ],
+        "next_instruction": "1000f940",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "f632a2fc21e0334bcfb94be3b2a6bb502e13034ca0a31eb8173a01f7dbb1b798",
+      "bytes": "87db87c987db87c9"
+    },
+    {
+      "start": 268499368,
+      "end_exclusive": 268499376,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "1000f9a6  eb08                 JMP 0x1000f9b0",
+        "decoded": [
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "xchg ebx, ebx",
+          "xchg ecx, ecx"
+        ],
+        "next_instruction": "1000f9b0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "f632a2fc21e0334bcfb94be3b2a6bb502e13034ca0a31eb8173a01f7dbb1b798",
+      "bytes": "87db87c987db87c9"
+    },
+    {
+      "start": 268499862,
+      "end_exclusive": 268499872,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "1000fb94  eb0a                 JMP 0x1000fba0",
+        "decoded": [
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "xchg ebx, ebx"
+        ],
+        "next_instruction": "1000fba0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "0234847404e3c38b446569dd108052d70b3d9703e4078c6bb46f30bd671f012d",
+      "bytes": "87db87c987db87c987db"
+    },
+    {
+      "start": 268499914,
+      "end_exclusive": 268499920,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "1000fbc4  ff2520510110         JMP dword ptr [0x10015120]",
+        "decoded": [
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "xchg ebx, ebx"
+        ],
+        "next_instruction": "1000fbd0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "1d70d3602867e01bed47ee0744654a26020d52e0edb6c79b1d0edcd6b5cd8556",
+      "bytes": "87db87c987db"
+    },
+    {
+      "start": 268499976,
+      "end_exclusive": 268499984,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "1000fc06  eb08                 JMP 0x1000fc10",
+        "decoded": [
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "xchg ebx, ebx",
+          "xchg ecx, ecx"
+        ],
+        "next_instruction": "1000fc10",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "f632a2fc21e0334bcfb94be3b2a6bb502e13034ca0a31eb8173a01f7dbb1b798",
+      "bytes": "87db87c987db87c9"
+    },
+    {
+      "start": 268500088,
+      "end_exclusive": 268500096,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "1000fc76  eb08                 JMP 0x1000fc80",
+        "decoded": [
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "xchg ebx, ebx",
+          "xchg ecx, ecx"
+        ],
+        "next_instruction": "1000fc80",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "f632a2fc21e0334bcfb94be3b2a6bb502e13034ca0a31eb8173a01f7dbb1b798",
+      "bytes": "87db87c987db87c9"
+    },
+    {
+      "start": 268500526,
+      "end_exclusive": 268500528,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "1000fe28  ff2520510110         JMP dword ptr [0x10015120]",
+        "decoded": [
+          "xchg ebx, ebx"
+        ],
+        "next_instruction": "1000fe30",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "718f21988090ca026c0111ada95b71cecd7531a42daaab3adf60920c17b7087a",
+      "bytes": "87db"
+    },
+    {
+      "start": 268500570,
+      "end_exclusive": 268500576,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "1000fe54  ff2520510110         JMP dword ptr [0x10015120]",
+        "decoded": [
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "xchg ebx, ebx"
+        ],
+        "next_instruction": "1000fe60",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "1d70d3602867e01bed47ee0744654a26020d52e0edb6c79b1d0edcd6b5cd8556",
+      "bytes": "87db87c987db"
+    },
+    {
+      "start": 268500632,
+      "end_exclusive": 268500640,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "1000fe96  eb08                 JMP 0x1000fea0",
+        "decoded": [
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "xchg ebx, ebx",
+          "xchg ecx, ecx"
+        ],
+        "next_instruction": "1000fea0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "f632a2fc21e0334bcfb94be3b2a6bb502e13034ca0a31eb8173a01f7dbb1b798",
+      "bytes": "87db87c987db87c9"
+    },
+    {
+      "start": 268500744,
+      "end_exclusive": 268500752,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "1000ff06  eb08                 JMP 0x1000ff10",
+        "decoded": [
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "xchg ebx, ebx",
+          "xchg ecx, ecx"
+        ],
+        "next_instruction": "1000ff10",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "f632a2fc21e0334bcfb94be3b2a6bb502e13034ca0a31eb8173a01f7dbb1b798",
+      "bytes": "87db87c987db87c9"
+    },
+    {
+      "start": 268500855,
+      "end_exclusive": 268500864,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "1000ff75  eb09                 JMP 0x1000ff80",
+        "decoded": [
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "nop "
+        ],
+        "next_instruction": "1000ff80",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "027c678cd3e92a6e24dffa758198da48466ae365f6c72ed69a3d368c639a6eb6",
+      "bytes": "87db87c987db87c990"
+    },
+    {
+      "start": 268500900,
+      "end_exclusive": 268500912,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "1000ffa2  eb0c                 JMP 0x1000ffb0",
+        "decoded": [
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "xchg ebx, ebx",
+          "xchg ecx, ecx"
+        ],
+        "next_instruction": "1000ffb0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "83710a3522d242c22e8af1af23685f0f73a78a17cb47cd688af1eef9de363dcf",
+      "bytes": "87db87c987db87c987db87c9"
+    },
+    {
+      "start": 268500968,
+      "end_exclusive": 268500976,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "1000ffe6  eb08                 JMP 0x1000fff0",
+        "decoded": [
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "xchg ebx, ebx",
+          "xchg ecx, ecx"
+        ],
+        "next_instruction": "1000fff0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "f632a2fc21e0334bcfb94be3b2a6bb502e13034ca0a31eb8173a01f7dbb1b798",
+      "bytes": "87db87c987db87c9"
+    },
+    {
+      "start": 268501080,
+      "end_exclusive": 268501088,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "10010056  eb08                 JMP 0x10010060",
+        "decoded": [
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "xchg ebx, ebx",
+          "xchg ecx, ecx"
+        ],
+        "next_instruction": "10010060",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "f632a2fc21e0334bcfb94be3b2a6bb502e13034ca0a31eb8173a01f7dbb1b798",
+      "bytes": "87db87c987db87c9"
+    },
+    {
+      "start": 268501283,
+      "end_exclusive": 268501296,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "10010121  eb0d                 JMP 0x10010130",
+        "decoded": [
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "nop "
+        ],
+        "next_instruction": "10010130",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "1657b19fd202150f0d3d54a4e4c96d955eb644138f314e30fc8e0bf0d889612d",
+      "bytes": "87db87c987db87c987db87c990"
+    },
+    {
+      "start": 268501340,
+      "end_exclusive": 268501344,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "10010156  ff2520510110         JMP dword ptr [0x10015120]",
+        "decoded": [
+          "xchg ebx, ebx",
+          "xchg ecx, ecx"
+        ],
+        "next_instruction": "10010160",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "f75a4368ae8014122bdfb9ca560ecaebd4495b6d179be028c8c0c53cd7cc794d",
+      "bytes": "87db87c9"
+    },
+    {
+      "start": 268501400,
+      "end_exclusive": 268501408,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "10010196  eb08                 JMP 0x100101a0",
+        "decoded": [
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "xchg ebx, ebx",
+          "xchg ecx, ecx"
+        ],
+        "next_instruction": "100101a0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "f632a2fc21e0334bcfb94be3b2a6bb502e13034ca0a31eb8173a01f7dbb1b798",
+      "bytes": "87db87c987db87c9"
+    },
+    {
+      "start": 268501512,
+      "end_exclusive": 268501520,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "10010206  eb08                 JMP 0x10010210",
+        "decoded": [
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "xchg ebx, ebx",
+          "xchg ecx, ecx"
+        ],
+        "next_instruction": "10010210",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "f632a2fc21e0334bcfb94be3b2a6bb502e13034ca0a31eb8173a01f7dbb1b798",
+      "bytes": "87db87c987db87c9"
+    },
+    {
+      "start": 268501732,
+      "end_exclusive": 268501744,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "100102e2  eb0c                 JMP 0x100102f0",
+        "decoded": [
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "xchg ebx, ebx",
+          "xchg ecx, ecx"
+        ],
+        "next_instruction": "100102f0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "83710a3522d242c22e8af1af23685f0f73a78a17cb47cd688af1eef9de363dcf",
+      "bytes": "87db87c987db87c987db87c9"
+    },
+    {
+      "start": 268501786,
+      "end_exclusive": 268501792,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "10010314  ff2520510110         JMP dword ptr [0x10015120]",
+        "decoded": [
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "xchg ebx, ebx"
+        ],
+        "next_instruction": "10010320",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "1d70d3602867e01bed47ee0744654a26020d52e0edb6c79b1d0edcd6b5cd8556",
+      "bytes": "87db87c987db"
+    },
+    {
+      "start": 268501848,
+      "end_exclusive": 268501856,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "10010356  eb08                 JMP 0x10010360",
+        "decoded": [
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "xchg ebx, ebx",
+          "xchg ecx, ecx"
+        ],
+        "next_instruction": "10010360",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "f632a2fc21e0334bcfb94be3b2a6bb502e13034ca0a31eb8173a01f7dbb1b798",
+      "bytes": "87db87c987db87c9"
+    },
+    {
+      "start": 268501960,
+      "end_exclusive": 268501968,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "100103c6  eb08                 JMP 0x100103d0",
+        "decoded": [
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "xchg ebx, ebx",
+          "xchg ecx, ecx"
+        ],
+        "next_instruction": "100103d0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "f632a2fc21e0334bcfb94be3b2a6bb502e13034ca0a31eb8173a01f7dbb1b798",
+      "bytes": "87db87c987db87c9"
+    },
+    {
+      "start": 268502158,
+      "end_exclusive": 268502160,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "10010488  ff2520510110         JMP dword ptr [0x10015120]",
+        "decoded": [
+          "xchg ebx, ebx"
+        ],
+        "next_instruction": "10010490",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "718f21988090ca026c0111ada95b71cecd7531a42daaab3adf60920c17b7087a",
+      "bytes": "87db"
+    },
+    {
+      "start": 268502202,
+      "end_exclusive": 268502208,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "100104b4  ff2520510110         JMP dword ptr [0x10015120]",
+        "decoded": [
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "xchg ebx, ebx"
+        ],
+        "next_instruction": "100104c0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "1d70d3602867e01bed47ee0744654a26020d52e0edb6c79b1d0edcd6b5cd8556",
+      "bytes": "87db87c987db"
+    },
+    {
+      "start": 268502264,
+      "end_exclusive": 268502272,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "100104f6  eb08                 JMP 0x10010500",
+        "decoded": [
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "xchg ebx, ebx",
+          "xchg ecx, ecx"
+        ],
+        "next_instruction": "10010500",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "f632a2fc21e0334bcfb94be3b2a6bb502e13034ca0a31eb8173a01f7dbb1b798",
+      "bytes": "87db87c987db87c9"
+    },
+    {
+      "start": 268502376,
+      "end_exclusive": 268502384,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "10010566  eb08                 JMP 0x10010570",
+        "decoded": [
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "xchg ebx, ebx",
+          "xchg ecx, ecx"
+        ],
+        "next_instruction": "10010570",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "f632a2fc21e0334bcfb94be3b2a6bb502e13034ca0a31eb8173a01f7dbb1b798",
+      "bytes": "87db87c987db87c9"
+    },
+    {
+      "start": 268502585,
+      "end_exclusive": 268502592,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "10010637  eb07                 JMP 0x10010640",
+        "decoded": [
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "xchg ebx, ebx",
+          "nop "
+        ],
+        "next_instruction": "10010640",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "80a3dc35d001ba4eec0a256091dada68d12381eadba827a0f0d5467c70343ca4",
+      "bytes": "87db87c987db90"
+    },
+    {
+      "start": 268502636,
+      "end_exclusive": 268502640,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "10010666  ff2520510110         JMP dword ptr [0x10015120]",
+        "decoded": [
+          "xchg ebx, ebx",
+          "xchg ecx, ecx"
+        ],
+        "next_instruction": "10010670",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "f75a4368ae8014122bdfb9ca560ecaebd4495b6d179be028c8c0c53cd7cc794d",
+      "bytes": "87db87c9"
+    },
+    {
+      "start": 268502696,
+      "end_exclusive": 268502704,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "100106a6  eb08                 JMP 0x100106b0",
+        "decoded": [
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "xchg ebx, ebx",
+          "xchg ecx, ecx"
+        ],
+        "next_instruction": "100106b0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "f632a2fc21e0334bcfb94be3b2a6bb502e13034ca0a31eb8173a01f7dbb1b798",
+      "bytes": "87db87c987db87c9"
+    },
+    {
+      "start": 268502808,
+      "end_exclusive": 268502816,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "10010716  eb08                 JMP 0x10010720",
+        "decoded": [
+          "xchg ebx, ebx",
+          "xchg ecx, ecx",
+          "xchg ebx, ebx",
+          "xchg ecx, ecx"
+        ],
+        "next_instruction": "10010720",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "f632a2fc21e0334bcfb94be3b2a6bb502e13034ca0a31eb8173a01f7dbb1b798",
+      "bytes": "87db87c987db87c9"
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+Reconstructed HC script 'racecrun' (analysis pseudocode)
+Source: original-game-decompiled/original/disc/Resources/race.omt SCR/3; SHA-256 8d39ae5eecfe349535c570a33df7b69d81998dcee23276272e086331c833fbe0
+Types/branch targets derive from original v5 bytecode. Actions link to native handlers.
+Reachability and playback are not established by this disassembly.
+
+  strvar['competitor'] = ''  # opcode @0010, native 0x45a591
+  send_event_to_owner(event='initCRace')  # opcode @0018, native 0x45b746
+  start_animation_sequence(wait=0, animation=symbol[0:'competitor'], sequence=2)  # opcode @002a, native 0x45a88f
+  END

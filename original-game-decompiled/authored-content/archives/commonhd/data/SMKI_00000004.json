@@ -1,0 +1,36 @@
+{
+  "source": {
+    "type": "SMKI",
+    "id": 4,
+    "directory_type_order": 3,
+    "directory_member_order": 2,
+    "directory_entry_offset": 6236843,
+    "offset": 2227,
+    "size": 18,
+    "sha256": "e7cea50c1e09dddd4a804908063f41cb17c1fe3d1900b94b9fef1d8cc23a5094",
+    "name": "tbCameraIn",
+    "extracted_path": "original-game-decompiled/authored-content/archives/commonhd/members/SMKI_00000004.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/commonhd.omt",
+    "archive_sha256": "15849177b23a5a5ad31b93890ef4a9aad23a971ee2464b596737ae61875587f5"
+  },
+  "format": "ordered image metadata triples; unsigned16, unsigned16, signed16; big-endian",
+  "native_parser": "0x00451d30",
+  "entries": [
+    {
+      "field_0": 44,
+      "field_1": 32,
+      "field_2": 8
+    },
+    {
+      "field_0": 44,
+      "field_1": 32,
+      "field_2": 8
+    },
+    {
+      "field_0": 44,
+      "field_1": 32,
+      "field_2": 8
+    }
+  ],
+  "semantics": "First two values copied to loaded frame +0x52/+0x54. Third value read by native parser and discarded. Exact numeric values retained without inventing additional actions."
+}

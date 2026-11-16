@@ -1,0 +1,267 @@
+{
+  "id": "mss32_dll__accfc15fa592",
+  "input": "original/disc/Mss32.dll",
+  "sha256": "accfc15fa5924c5ddcc21025f35af908e4e7ed7576b664ab54d7137e45323e75",
+  "rc": 0,
+  "seconds": 57.9,
+  "command": [
+    "systemd-run",
+    "--user",
+    "--scope",
+    "-q",
+    "-p",
+    "MemoryMax=6G",
+    "-p",
+    "MemorySwapMax=0",
+    "env",
+    "GHIDRA_HEADLESS_MAXMEM=2G",
+    "/home/rick/.local/bin/ghidra-headless",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/analysis-projects/mss32_dll__accfc15fa592",
+    "analysis",
+    "-import",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/Mss32.dll",
+    "-overwrite",
+    "-scriptPath",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra",
+    "-preScript",
+    "ConfigureAnalysis.java",
+    "deep",
+    "-max-cpu",
+    "4",
+    "-analysisTimeoutPerFile",
+    "7200",
+    "-postScript",
+    "RecoverGaps.java",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/mss32_dll__accfc15fa592",
+    "1",
+    "-postScript",
+    "ExportModule.java",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/mss32_dll__accfc15fa592",
+    "1",
+    "2"
+  ],
+  "signature": {
+    "sha256": "accfc15fa5924c5ddcc21025f35af908e4e7ed7576b664ab54d7137e45323e75",
+    "scripts": {
+      "ConfigureAnalysis.java": "42d2dfcbdefbe197bc5cc2b94389d141bc4e44e05ce9d9990e40dccfbeb87354",
+      "ExportModule.java": "716a24ffbf56b3fb191213a421dce052b82ddeaab2444b7adcec161f31487856",
+      "RecoverGaps.java": "fbb4836468c74472998d1b7e47ca33dfa348ab73c45d25def56c6301186fc4d6",
+      "SplitNonCode.java": "4c23c733ec9b0279b48c3a2aba0a7fb1a751653cad78d52b633bd51524c4020e"
+    },
+    "analysis_mode": "deep"
+  },
+  "complete_export": true,
+  "summary": {
+    "program": "Mss32.dll",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "windows",
+    "image_base": "20000000",
+    "ghidra_version": "12.1.4",
+    "functions": 1455,
+    "decompiled": 1455,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 1392,
+    "instructions": 57317,
+    "executable_bytes": 189440,
+    "executable_bytes_without_instructions": 8927,
+    "gap_padding_bytes": 1650,
+    "gap_defined_data_bytes": 4883,
+    "gap_ambiguous_bytes": 15,
+    "instruction_bytes_outside_functions": 10,
+    "unreachable_after_noreturn_regions": 0,
+    "unreachable_after_noreturn_bytes": 0,
+    "error_bookmarks": 27
+  },
+  "initial_summary": {
+    "program": "Mss32.dll",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "windows",
+    "image_base": "20000000",
+    "ghidra_version": "12.1.4",
+    "functions": 1465,
+    "decompiled": 1465,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 1392,
+    "instructions": 57405,
+    "executable_bytes": 189440,
+    "executable_bytes_without_instructions": 8782,
+    "gap_padding_bytes": 1650,
+    "gap_defined_data_bytes": 733,
+    "gap_ambiguous_bytes": 3549,
+    "instruction_bytes_outside_functions": 387,
+    "unreachable_after_noreturn_regions": 3,
+    "unreachable_after_noreturn_bytes": 10,
+    "error_bookmarks": 27
+  },
+  "post_corrections": [
+    {
+      "original_sha256": "accfc15fa5924c5ddcc21025f35af908e4e7ed7576b664ab54d7137e45323e75",
+      "code": "inventory/miles-known-code.tsv",
+      "data": "inventory/miles-known-data.tsv",
+      "body_corrections": "instruction-body-corrections.tsv",
+      "notes": "Recovered assembly trampolines and CRT math entries, classified literal copyright data, repaired incomplete instruction ownership. Original input unchanged."
+    },
+    {
+      "tag": "compiler-data",
+      "inputs": {
+        "data": [
+          "inventory/compiler-data/mss32_dll__accfc15fa592/data-ranges.tsv"
+        ],
+        "code": [],
+        "seeds": null
+      },
+      "log": "logs/ghidra/mss32_dll__accfc15fa592.compiler-data.log",
+      "summary": {
+        "program": "Mss32.dll",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "20000000",
+        "ghidra_version": "12.1.4",
+        "functions": 1458,
+        "decompiled": 1458,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 1392,
+        "instructions": 57320,
+        "executable_bytes": 189440,
+        "executable_bytes_without_instructions": 8919,
+        "gap_padding_bytes": 1650,
+        "gap_defined_data_bytes": 3786,
+        "gap_ambiguous_bytes": 771,
+        "instruction_bytes_outside_functions": 10,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 27
+      }
+    },
+    {
+      "tag": "final-data",
+      "inputs": {
+        "data": [
+          "inventory/miles-final-data.tsv"
+        ],
+        "code": [],
+        "seeds": null
+      },
+      "log": "logs/ghidra/mss32_dll__accfc15fa592.final-data.log",
+      "summary": {
+        "program": "Mss32.dll",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "20000000",
+        "ghidra_version": "12.1.4",
+        "functions": 1458,
+        "decompiled": 1458,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 1392,
+        "instructions": 57320,
+        "executable_bytes": 189440,
+        "executable_bytes_without_instructions": 8919,
+        "gap_padding_bytes": 1650,
+        "gap_defined_data_bytes": 5033,
+        "gap_ambiguous_bytes": 15,
+        "instruction_bytes_outside_functions": 10,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 27
+      }
+    },
+    {
+      "tag": "false-alignment-entries",
+      "input_snapshots": [
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/game-runtime-flow/miles/data-ranges.tsv",
+          "snapshot": "correction-inputs/data-0-data-ranges.tsv",
+          "sha256": "9559273b6bc30b493480b56fd84486aa2c223951032a3137dd463ca7dc0e8366"
+        }
+      ],
+      "inputs": {
+        "call_prototypes": [],
+        "graph": [],
+        "manual_calls": [],
+        "jumps": [],
+        "data": [
+          "inventory/game-runtime-flow/miles/data-ranges.tsv"
+        ],
+        "code": [],
+        "seeds": null
+      },
+      "log": "logs/ghidra/mss32_dll__accfc15fa592.false-alignment-entries.log",
+      "summary": {
+        "program": "Mss32.dll",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "20000000",
+        "ghidra_version": "12.1.4",
+        "functions": 1456,
+        "decompiled": 1456,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 1392,
+        "instructions": 57318,
+        "executable_bytes": 189440,
+        "executable_bytes_without_instructions": 8924,
+        "gap_padding_bytes": 1650,
+        "gap_defined_data_bytes": 5035,
+        "gap_ambiguous_bytes": 15,
+        "instruction_bytes_outside_functions": 10,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 27
+      }
+    },
+    {
+      "tag": "midi-switch-alignment",
+      "input_snapshots": [
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/game-runtime-flow/miles/switch-alignment-data.tsv",
+          "snapshot": "correction-inputs/data-0-switch-alignment-data.tsv",
+          "sha256": "cdce6ffe2d7cdda8b8c392db736b6116854874771aafd27004b123fdea7039a4"
+        }
+      ],
+      "inputs": {
+        "call_prototypes": [],
+        "graph": [],
+        "manual_calls": [],
+        "jumps": [],
+        "data": [
+          "inventory/game-runtime-flow/miles/switch-alignment-data.tsv"
+        ],
+        "code": [],
+        "seeds": null
+      },
+      "log": "logs/ghidra/mss32_dll__accfc15fa592.midi-switch-alignment.log",
+      "summary": {
+        "program": "Mss32.dll",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "20000000",
+        "ghidra_version": "12.1.4",
+        "functions": 1455,
+        "decompiled": 1455,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 1392,
+        "instructions": 57317,
+        "executable_bytes": 189440,
+        "executable_bytes_without_instructions": 8927,
+        "gap_padding_bytes": 1650,
+        "gap_defined_data_bytes": 4883,
+        "gap_ambiguous_bytes": 15,
+        "instruction_bytes_outside_functions": 10,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 27
+      }
+    }
+  ]
+}

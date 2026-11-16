@@ -1,0 +1,57 @@
+{
+  "status": "complete; original native and authored-code coverage reconciled",
+  "counts": {
+    "native_inputs": 67,
+    "complete_native_export_sets": 67,
+    "native_entries": 45458,
+    "pseudocode": 45458,
+    "assembly_only": 0,
+    "unresolved_native_items": 0,
+    "installer_extracted_records": 13,
+    "original_files": 507,
+    "inf_files": 33,
+    "separately_recovered_dos_entries": 67,
+    "uninstall_actions": 59,
+    "help_topics": 50,
+    "help_macros": 10,
+    "archives": 56,
+    "members": 4124,
+    "explicit_native_scene_names": 27,
+    "active_scripts": 54,
+    "active_script_instructions": 2450,
+    "animation_objects": 734,
+    "animation_sequences": 1623,
+    "animation_frame_records": 14539,
+    "residual_scripts": 22,
+    "palette_members": 13,
+    "image_metadata_members": 364,
+    "source_media_items": 1844
+  },
+  "checks": {
+    "native_export_sets_complete": true,
+    "native_input_hashes_match": true,
+    "native_coverage_reconciled": true,
+    "authored_structural_checks_pass": true,
+    "all_dos_entry_programs_recovered": true,
+    "input_formats_and_embedded_native_payloads_accounted": true,
+    "declarative_support_content_recovered": true,
+    "winhelp_macros_and_streams_recovered": true,
+    "packed_runtime_layers_verified": true,
+    "installer_extraction_records_match": true,
+    "installer_ifps_reconstruction_present": true,
+    "native_flow_completion_evidence_current": true
+  },
+  "installer_mismatches": [],
+  "source_anomalies": [
+    {
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/00000003.json",
+      "source_sha256": "10ce39de94cd9422386e468ac1c57d1bd414b5b6101dba286598cf86b8ba96f7",
+      "branch": {
+        "from": 114,
+        "to": 0
+      },
+      "status": "original-bytecode-anomaly; decoded exactly, not repaired",
+      "evidence": "At member offset 0x6e opcode 2 pushes int16 zero; opcode 9 at 0x72 jumps to member offset 0 (the v5 header), not code offset 8. Native 0x459cf0 uses member-base-relative jumps. The header then supplies opcode 5 and unknown opcode 0; its default branch terminates execution. Native 0x432880 and 0x4331e0 start this script with nonzero delay; detailed runtime reachability remains unobserved."
+    }
+  ]
+}

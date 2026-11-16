@@ -1,0 +1,66 @@
+HC script v5: 'LookLeft'
+Source: original-game-decompiled/original/disc/Resources/trails.omt SCR / 1, offset 0xf92bb
+SHA-256: 82716cc45a2b55e3901184a1e5e6ab2f09465c54909bda6728b59472a7a44dc3
+Reconstructed bytecode disassembly. Native opcode names are analyst labels.
+
+0008: PUSH_SYMBOL_INDEX 1 ('', type 1) ; handler 0x459e1e in 0x459cf0
+000c: PUSH_SYMBOL_INDEX 0 ('hLookLeft', type 2) ; handler 0x459e1e in 0x459cf0
+0010: ASSIGN_STRING ; handler 0x45a591 in 0x45a570
+0012: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0014: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+001a: PUSH_SYMBOL_INDEX 2 ('delay', type 0) ; handler 0x459e1e in 0x459cf0
+001e: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+0020: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0022: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0028: PUSH_SYMBOL_INDEX 3 ('fancy', type 0) ; handler 0x459e1e in 0x459cf0
+002c: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+002e: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0030: PUSH_SYMBOL_INDEX 4 ('initHLookLeft', type 1) ; handler 0x459e1e in 0x459cf0
+0034: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+0036: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+003c: PUSH_SYMBOL_INDEX 5 ('bLookLeft', type 1) ; handler 0x459e1e in 0x459cf0
+0040: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0046: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+0048: LOAD_SYMBOL_FLOAT 3 ('fancy', type 0) ; handler 0x459df4 in 0x459cf0
+004c: PUSH_INT16 106 ; handler 0x459dda in 0x459cf0
+0050: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+0052: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0058: PUSH_SYMBOL_INDEX 6 ('fLookLeft', type 1) ; handler 0x459e1e in 0x459cf0
+005c: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0062: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+0064: PUSH_INT16 106 ; handler 0x459dda in 0x459cf0
+0068: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+006a: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0070: PUSH_SYMBOL_INDEX 0 ('hLookLeft', type 2) ; handler 0x459e1e in 0x459cf0
+0074: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+007a: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+007c: LOAD_SYMBOL_FLOAT 2 ('delay', type 0) ; handler 0x459df4 in 0x459cf0
+0080: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+0082: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0088: PUSH_SYMBOL_INDEX 5 ('bLookLeft', type 1) ; handler 0x459e1e in 0x459cf0
+008c: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0092: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+0094: LOAD_SYMBOL_FLOAT 3 ('fancy', type 0) ; handler 0x459df4 in 0x459cf0
+0098: PUSH_INT16 182 ; handler 0x459dda in 0x459cf0
+009c: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+009e: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00a4: PUSH_SYMBOL_INDEX 6 ('fLookLeft', type 1) ; handler 0x459e1e in 0x459cf0
+00a8: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+00ae: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+00b0: PUSH_INT16 182 ; handler 0x459dda in 0x459cf0
+00b4: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+00b6: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+00bc: PUSH_SYMBOL_INDEX 0 ('hLookLeft', type 2) ; handler 0x459e1e in 0x459cf0
+00c0: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+00c6: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+
+SYMBOL TABLE
+  0: type=2 name='hLookLeft'
+  1: type=1 name=''
+  2: type=0 name='delay'
+  3: type=0 name='fancy'
+  4: type=1 name='initHLookLeft'
+  5: type=1 name='bLookLeft'
+  6: type=1 name='fLookLeft'
+
+Bytes after parsed symbol table: 0; preserved in JSON/raw member, not executed as part of declared bytecode.

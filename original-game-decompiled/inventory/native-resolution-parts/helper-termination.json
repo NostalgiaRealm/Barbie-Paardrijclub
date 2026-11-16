@@ -1,0 +1,26 @@
+[
+  {
+    "module": "dplaysvr_exe__836862ad78fb",
+    "kind": "instructions-outside-functions",
+    "address": "004016cd",
+    "status": "resolved",
+    "evidence": "inventory/helper-termination-evidence.json: dplaysvr_exe__836862ad78fb / 004016cd",
+    "explanation": "Preserved native epilogue after an independently verified process/thread termination call. The proof follows original IAT or CRT argument/guard bytes; no incoming control/data reference reaches the epilogue."
+  },
+  {
+    "module": "dplaysvr_exe__836862ad78fb",
+    "kind": "instructions-outside-functions",
+    "address": "00401810",
+    "status": "resolved",
+    "evidence": "inventory/helper-termination-evidence.json: dplaysvr_exe__836862ad78fb / 00401810",
+    "explanation": "Preserved native epilogue after an independently verified process/thread termination call. The proof follows original IAT or CRT argument/guard bytes; no incoming control/data reference reaches the epilogue."
+  },
+  {
+    "module": "autorun_exe__8edfc091d2f0",
+    "kind": "instructions-outside-functions",
+    "address": "004072b8",
+    "status": "resolved",
+    "evidence": "inventory/helper-termination-evidence.json: autorun_exe__8edfc091d2f0 / 004072b8",
+    "explanation": "Preserved native epilogue after an independently verified process/thread termination call. The proof follows original IAT or CRT argument/guard bytes; no incoming control/data reference reaches the epilogue."
+  }
+]

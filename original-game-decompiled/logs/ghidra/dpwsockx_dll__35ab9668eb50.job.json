@@ -1,0 +1,188 @@
+{
+  "id": "dpwsockx_dll__35ab9668eb50",
+  "input": "original/disc/DirectX/dpwsockx.dll",
+  "sha256": "35ab9668eb501642bb2551a22dbd84a76f97d24a7fcc5ff8b8806af5fb52cd17",
+  "rc": 0,
+  "seconds": 9.4,
+  "command": [
+    "systemd-run",
+    "--user",
+    "--scope",
+    "-q",
+    "-p",
+    "MemoryMax=6G",
+    "-p",
+    "MemorySwapMax=0",
+    "env",
+    "GHIDRA_HEADLESS_MAXMEM=2G",
+    "/home/rick/.local/bin/ghidra-headless",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/analysis-projects/dpwsockx_dll__35ab9668eb50",
+    "analysis",
+    "-import",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dpwsockx.dll",
+    "-overwrite",
+    "-scriptPath",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra",
+    "-preScript",
+    "ConfigureAnalysis.java",
+    "standard",
+    "-max-cpu",
+    "4",
+    "-analysisTimeoutPerFile",
+    "7200",
+    "-postScript",
+    "RecoverGaps.java",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/dpwsockx_dll__35ab9668eb50",
+    "1",
+    "-postScript",
+    "ExportModule.java",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/dpwsockx_dll__35ab9668eb50",
+    "1",
+    "2"
+  ],
+  "signature": {
+    "sha256": "35ab9668eb501642bb2551a22dbd84a76f97d24a7fcc5ff8b8806af5fb52cd17",
+    "scripts": {
+      "ConfigureAnalysis.java": "42d2dfcbdefbe197bc5cc2b94389d141bc4e44e05ce9d9990e40dccfbeb87354",
+      "ExportModule.java": "716a24ffbf56b3fb191213a421dce052b82ddeaab2444b7adcec161f31487856",
+      "RecoverGaps.java": "fbb4836468c74472998d1b7e47ca33dfa348ab73c45d25def56c6301186fc4d6",
+      "SplitNonCode.java": "4c23c733ec9b0279b48c3a2aba0a7fb1a751653cad78d52b633bd51524c4020e"
+    },
+    "analysis_mode": "standard"
+  },
+  "complete_export": true,
+  "summary": {
+    "program": "dpwsockx.dll",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "windows",
+    "image_base": "70020000",
+    "ghidra_version": "12.1.4",
+    "functions": 99,
+    "decompiled": 99,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 372,
+    "instructions": 4623,
+    "executable_bytes": 13824,
+    "executable_bytes_without_instructions": 843,
+    "gap_padding_bytes": 843,
+    "gap_defined_data_bytes": 0,
+    "gap_ambiguous_bytes": 0,
+    "instruction_bytes_outside_functions": 96,
+    "unreachable_after_noreturn_regions": 0,
+    "unreachable_after_noreturn_bytes": 0,
+    "error_bookmarks": 0
+  },
+  "initial_summary": {
+    "program": "dpwsockx.dll",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "windows",
+    "image_base": "70020000",
+    "ghidra_version": "12.1.4",
+    "functions": 99,
+    "decompiled": 99,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 372,
+    "instructions": 4623,
+    "executable_bytes": 13824,
+    "executable_bytes_without_instructions": 843,
+    "gap_padding_bytes": 843,
+    "gap_defined_data_bytes": 0,
+    "gap_ambiguous_bytes": 0,
+    "instruction_bytes_outside_functions": 96,
+    "unreachable_after_noreturn_regions": 9,
+    "unreachable_after_noreturn_bytes": 96,
+    "error_bookmarks": 0
+  },
+  "post_corrections": [
+    {
+      "tag": "compiler-data",
+      "input_snapshots": [
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/compiler-data/dpwsockx_dll__35ab9668eb50/data-ranges.tsv",
+          "snapshot": "correction-inputs/data-0-data-ranges.tsv",
+          "sha256": "857a1fadd3163638e4e88ae9d76b83a4a52e65857d78dc7cf6e7314ea43915f8"
+        }
+      ],
+      "inputs": {
+        "data": [
+          "inventory/compiler-data/dpwsockx_dll__35ab9668eb50/data-ranges.tsv"
+        ],
+        "code": [],
+        "seeds": null
+      },
+      "log": "logs/ghidra/dpwsockx_dll__35ab9668eb50.compiler-data.log",
+      "summary": {
+        "program": "dpwsockx.dll",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "70020000",
+        "ghidra_version": "12.1.4",
+        "functions": 99,
+        "decompiled": 99,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 372,
+        "instructions": 4623,
+        "executable_bytes": 13824,
+        "executable_bytes_without_instructions": 843,
+        "gap_padding_bytes": 843,
+        "gap_defined_data_bytes": 0,
+        "gap_ambiguous_bytes": 0,
+        "instruction_bytes_outside_functions": 96,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 0
+      }
+    },
+    {
+      "tag": "native-output-abi",
+      "input_snapshots": [
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/auxiliary-output-abis/dpwsockx-calls.tsv",
+          "snapshot": "correction-inputs/call-prototypes-0-dpwsockx-calls.tsv",
+          "sha256": "d8d77e35f4fb1c9c4137bc3b7d07b489b01d997010a5e9e4ac02620af12c2333"
+        }
+      ],
+      "inputs": {
+        "call_prototypes": [
+          "inventory/auxiliary-output-abis/dpwsockx-calls.tsv"
+        ],
+        "graph": [],
+        "manual_calls": [],
+        "jumps": [],
+        "data": [],
+        "code": [],
+        "seeds": null
+      },
+      "log": "logs/ghidra/dpwsockx_dll__35ab9668eb50.native-output-abi.log",
+      "summary": {
+        "program": "dpwsockx.dll",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "70020000",
+        "ghidra_version": "12.1.4",
+        "functions": 99,
+        "decompiled": 99,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 372,
+        "instructions": 4623,
+        "executable_bytes": 13824,
+        "executable_bytes_without_instructions": 843,
+        "gap_padding_bytes": 843,
+        "gap_defined_data_bytes": 0,
+        "gap_ambiguous_bytes": 0,
+        "instruction_bytes_outside_functions": 96,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 0
+      }
+    }
+  ]
+}

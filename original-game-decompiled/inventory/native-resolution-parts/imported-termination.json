@@ -1,0 +1,290 @@
+[
+  {
+    "module": "horse_exe__acddd80e591e",
+    "kind": "instructions-outside-functions",
+    "address": "004066f5",
+    "status": "resolved",
+    "evidence": "inventory/native-imported-termination.json: horse_exe__acddd80e591e / 004066f5",
+    "explanation": "Exact original CALL through PE import KERNEL32.dll!ExitProcess immediately precedes the retained epilogue; API terminates current process/thread. No direct control or data reference enters this epilogue."
+  },
+  {
+    "module": "horsehook_dll__537fc2c2066e",
+    "kind": "instructions-outside-functions",
+    "address": "10001359",
+    "status": "resolved",
+    "evidence": "inventory/native-imported-termination.json: horsehook_dll__537fc2c2066e / 10001359",
+    "explanation": "Exact original CALL through PE import KERNEL32.dll!ExitProcess immediately precedes the retained epilogue; API terminates current process/thread. No direct control or data reference enters this epilogue."
+  },
+  {
+    "module": "brc_exe__8ee045a38189",
+    "kind": "instructions-outside-functions",
+    "address": "007de729",
+    "status": "resolved",
+    "evidence": "inventory/native-imported-termination.json: brc_exe__8ee045a38189 / 007de729",
+    "explanation": "Exact original CALL through PE import KERNEL32.dll!ExitProcess immediately precedes the retained epilogue; API terminates current process/thread. No direct control or data reference enters this epilogue."
+  },
+  {
+    "module": "autorun_exe__8edfc091d2f0",
+    "kind": "instructions-outside-functions",
+    "address": "004072de",
+    "status": "resolved",
+    "evidence": "inventory/native-imported-termination.json: autorun_exe__8edfc091d2f0 / 004072de",
+    "explanation": "Exact original CALL through PE import KERNEL32.dll!ExitProcess immediately precedes the retained epilogue; API terminates current process/thread. No direct control or data reference enters this epilogue."
+  },
+  {
+    "module": "ddhelp_exe__4456683d96b3",
+    "kind": "instructions-outside-functions",
+    "address": "004014ae",
+    "status": "resolved",
+    "evidence": "inventory/native-imported-termination.json: ddhelp_exe__4456683d96b3 / 004014ae",
+    "explanation": "Exact original CALL through PE import KERNEL32.dll!ExitThread immediately precedes the retained epilogue; API terminates current process/thread. No direct control or data reference enters this epilogue."
+  },
+  {
+    "module": "ddhelp_exe__4456683d96b3",
+    "kind": "instructions-outside-functions",
+    "address": "0040168d",
+    "status": "resolved",
+    "evidence": "inventory/native-imported-termination.json: ddhelp_exe__4456683d96b3 / 0040168d",
+    "explanation": "Exact original CALL through PE import KERNEL32.dll!ExitThread immediately precedes the retained epilogue; API terminates current process/thread. No direct control or data reference enters this epilogue."
+  },
+  {
+    "module": "ddhelp_exe__4456683d96b3",
+    "kind": "instructions-outside-functions",
+    "address": "004023e3",
+    "status": "resolved",
+    "evidence": "inventory/native-imported-termination.json: ddhelp_exe__4456683d96b3 / 004023e3",
+    "explanation": "Exact original CALL through PE import KERNEL32.dll!ExitThread immediately precedes the retained epilogue; API terminates current process/thread. No direct control or data reference enters this epilogue."
+  },
+  {
+    "module": "ddhelp_exe__4456683d96b3",
+    "kind": "instructions-outside-functions",
+    "address": "00403a6a",
+    "status": "resolved",
+    "evidence": "inventory/native-imported-termination.json: ddhelp_exe__4456683d96b3 / 00403a6a",
+    "explanation": "Exact original CALL through PE import KERNEL32.dll!ExitProcess immediately precedes the retained epilogue; API terminates current process/thread. No direct control or data reference enters this epilogue."
+  },
+  {
+    "module": "devnode1_dll__1d84578f26f9",
+    "kind": "instructions-outside-functions",
+    "address": "1000147d",
+    "status": "resolved",
+    "evidence": "inventory/native-imported-termination.json: devnode1_dll__1d84578f26f9 / 1000147d",
+    "explanation": "Exact original CALL through PE import KERNEL32.dll!ExitProcess immediately precedes the retained epilogue; API terminates current process/thread. No direct control or data reference enters this epilogue."
+  },
+  {
+    "module": "dinput_dll__5640f0652e2e",
+    "kind": "instructions-outside-functions",
+    "address": "700010ea",
+    "status": "resolved",
+    "evidence": "inventory/native-imported-termination.json: dinput_dll__5640f0652e2e / 700010ea",
+    "explanation": "Exact original CALL through PE import KERNEL32.dll!FreeLibraryAndExitThread immediately precedes the retained epilogue; API terminates current process/thread. No direct control or data reference enters this epilogue."
+  },
+  {
+    "module": "dplaysvr_exe__836862ad78fb",
+    "kind": "instructions-outside-functions",
+    "address": "0040124b",
+    "status": "resolved",
+    "evidence": "inventory/native-imported-termination.json: dplaysvr_exe__836862ad78fb / 0040124b",
+    "explanation": "Exact original CALL through PE import KERNEL32.dll!ExitThread immediately precedes the retained epilogue; API terminates current process/thread. No direct control or data reference enters this epilogue."
+  },
+  {
+    "module": "dplaysvr_exe__836862ad78fb",
+    "kind": "instructions-outside-functions",
+    "address": "004012eb",
+    "status": "resolved",
+    "evidence": "inventory/native-imported-termination.json: dplaysvr_exe__836862ad78fb / 004012eb",
+    "explanation": "Exact original CALL through PE import KERNEL32.dll!ExitThread immediately precedes the retained epilogue; API terminates current process/thread. No direct control or data reference enters this epilogue."
+  },
+  {
+    "module": "dplaysvr_exe__836862ad78fb",
+    "kind": "instructions-outside-functions",
+    "address": "00401e8a",
+    "status": "resolved",
+    "evidence": "inventory/native-imported-termination.json: dplaysvr_exe__836862ad78fb / 00401e8a",
+    "explanation": "Exact original CALL through PE import KERNEL32.dll!ExitProcess immediately precedes the retained epilogue; API terminates current process/thread. No direct control or data reference enters this epilogue."
+  },
+  {
+    "module": "dplayx_dll__d31af8884552",
+    "kind": "instructions-outside-functions",
+    "address": "7005f6a0",
+    "status": "resolved",
+    "evidence": "inventory/native-imported-termination.json: dplayx_dll__d31af8884552 / 7005f6a0",
+    "explanation": "Exact original CALL through PE import KERNEL32.dll!ExitThread immediately precedes the retained epilogue; API terminates current process/thread. No direct control or data reference enters this epilogue."
+  },
+  {
+    "module": "dplayx_dll__d31af8884552",
+    "kind": "instructions-outside-functions",
+    "address": "7005f762",
+    "status": "resolved",
+    "evidence": "inventory/native-imported-termination.json: dplayx_dll__d31af8884552 / 7005f762",
+    "explanation": "Exact original CALL through PE import KERNEL32.dll!ExitThread immediately precedes the retained epilogue; API terminates current process/thread. No direct control or data reference enters this epilogue."
+  },
+  {
+    "module": "dplayx_dll__d31af8884552",
+    "kind": "instructions-outside-functions",
+    "address": "7005f774",
+    "status": "resolved",
+    "evidence": "inventory/native-imported-termination.json: dplayx_dll__d31af8884552 / 7005f774",
+    "explanation": "Exact original CALL through PE import KERNEL32.dll!ExitThread immediately precedes the retained epilogue; API terminates current process/thread. No direct control or data reference enters this epilogue."
+  },
+  {
+    "module": "dplayx_dll__d31af8884552",
+    "kind": "instructions-outside-functions",
+    "address": "70060776",
+    "status": "resolved",
+    "evidence": "inventory/native-imported-termination.json: dplayx_dll__d31af8884552 / 70060776",
+    "explanation": "Exact original CALL through PE import KERNEL32.dll!ExitThread immediately precedes the retained epilogue; API terminates current process/thread. No direct control or data reference enters this epilogue."
+  },
+  {
+    "module": "dplayx_dll__d31af8884552",
+    "kind": "instructions-outside-functions",
+    "address": "70060787",
+    "status": "resolved",
+    "evidence": "inventory/native-imported-termination.json: dplayx_dll__d31af8884552 / 70060787",
+    "explanation": "Exact original CALL through PE import KERNEL32.dll!ExitThread immediately precedes the retained epilogue; API terminates current process/thread. No direct control or data reference enters this epilogue."
+  },
+  {
+    "module": "dpmodemx_dll__576dc305a96c",
+    "kind": "instructions-outside-functions",
+    "address": "70031ced",
+    "status": "resolved",
+    "evidence": "inventory/native-imported-termination.json: dpmodemx_dll__576dc305a96c / 70031ced",
+    "explanation": "Exact original CALL through PE import KERNEL32.dll!ExitThread immediately precedes the retained epilogue; API terminates current process/thread. No direct control or data reference enters this epilogue."
+  },
+  {
+    "module": "dpwsockx_dll__35ab9668eb50",
+    "kind": "instructions-outside-functions",
+    "address": "700210a3",
+    "status": "resolved",
+    "evidence": "inventory/native-imported-termination.json: dpwsockx_dll__35ab9668eb50 / 700210a3",
+    "explanation": "Exact original CALL through PE import KERNEL32.dll!ExitThread immediately precedes the retained epilogue; API terminates current process/thread. No direct control or data reference enters this epilogue."
+  },
+  {
+    "module": "dpwsockx_dll__35ab9668eb50",
+    "kind": "instructions-outside-functions",
+    "address": "7002114b",
+    "status": "resolved",
+    "evidence": "inventory/native-imported-termination.json: dpwsockx_dll__35ab9668eb50 / 7002114b",
+    "explanation": "Exact original CALL through PE import KERNEL32.dll!ExitThread immediately precedes the retained epilogue; API terminates current process/thread. No direct control or data reference enters this epilogue."
+  },
+  {
+    "module": "dpwsockx_dll__35ab9668eb50",
+    "kind": "instructions-outside-functions",
+    "address": "7002153e",
+    "status": "resolved",
+    "evidence": "inventory/native-imported-termination.json: dpwsockx_dll__35ab9668eb50 / 7002153e",
+    "explanation": "Exact original CALL through PE import KERNEL32.dll!ExitThread immediately precedes the retained epilogue; API terminates current process/thread. No direct control or data reference enters this epilogue."
+  },
+  {
+    "module": "dpwsockx_dll__35ab9668eb50",
+    "kind": "instructions-outside-functions",
+    "address": "70021622",
+    "status": "resolved",
+    "evidence": "inventory/native-imported-termination.json: dpwsockx_dll__35ab9668eb50 / 70021622",
+    "explanation": "Exact original CALL through PE import KERNEL32.dll!ExitThread immediately precedes the retained epilogue; API terminates current process/thread. No direct control or data reference enters this epilogue."
+  },
+  {
+    "module": "dpwsockx_dll__35ab9668eb50",
+    "kind": "instructions-outside-functions",
+    "address": "70021659",
+    "status": "resolved",
+    "evidence": "inventory/native-imported-termination.json: dpwsockx_dll__35ab9668eb50 / 70021659",
+    "explanation": "Exact original CALL through PE import KERNEL32.dll!ExitThread immediately precedes the retained epilogue; API terminates current process/thread. No direct control or data reference enters this epilogue."
+  },
+  {
+    "module": "dpwsockx_dll__35ab9668eb50",
+    "kind": "instructions-outside-functions",
+    "address": "7002166d",
+    "status": "resolved",
+    "evidence": "inventory/native-imported-termination.json: dpwsockx_dll__35ab9668eb50 / 7002166d",
+    "explanation": "Exact original CALL through PE import KERNEL32.dll!ExitThread immediately precedes the retained epilogue; API terminates current process/thread. No direct control or data reference enters this epilogue."
+  },
+  {
+    "module": "dpwsockx_dll__35ab9668eb50",
+    "kind": "instructions-outside-functions",
+    "address": "70021ff1",
+    "status": "resolved",
+    "evidence": "inventory/native-imported-termination.json: dpwsockx_dll__35ab9668eb50 / 70021ff1",
+    "explanation": "Exact original CALL through PE import KERNEL32.dll!ExitThread immediately precedes the retained epilogue; API terminates current process/thread. No direct control or data reference enters this epilogue."
+  },
+  {
+    "module": "dpwsockx_dll__35ab9668eb50",
+    "kind": "instructions-outside-functions",
+    "address": "70022004",
+    "status": "resolved",
+    "evidence": "inventory/native-imported-termination.json: dpwsockx_dll__35ab9668eb50 / 70022004",
+    "explanation": "Exact original CALL through PE import KERNEL32.dll!ExitThread immediately precedes the retained epilogue; API terminates current process/thread. No direct control or data reference enters this epilogue."
+  },
+  {
+    "module": "dpwsockx_dll__35ab9668eb50",
+    "kind": "instructions-outside-functions",
+    "address": "7002261d",
+    "status": "resolved",
+    "evidence": "inventory/native-imported-termination.json: dpwsockx_dll__35ab9668eb50 / 7002261d",
+    "explanation": "Exact original CALL through PE import KERNEL32.dll!ExitThread immediately precedes the retained epilogue; API terminates current process/thread. No direct control or data reference enters this epilogue."
+  },
+  {
+    "module": "dsetup_dll__cd0f1ac4d000",
+    "kind": "instructions-outside-functions",
+    "address": "1000334a",
+    "status": "resolved",
+    "evidence": "inventory/native-imported-termination.json: dsetup_dll__cd0f1ac4d000 / 1000334a",
+    "explanation": "Exact original CALL through PE import KERNEL32.dll!ExitProcess immediately precedes the retained epilogue; API terminates current process/thread. No direct control or data reference enters this epilogue."
+  },
+  {
+    "module": "dsetup32_dll__cdfeaf5ff77f",
+    "kind": "instructions-outside-functions",
+    "address": "10004d1a",
+    "status": "resolved",
+    "evidence": "inventory/native-imported-termination.json: dsetup32_dll__cdfeaf5ff77f / 10004d1a",
+    "explanation": "Exact original CALL through PE import KERNEL32.dll!ExitProcess immediately precedes the retained epilogue; API terminates current process/thread. No direct control or data reference enters this epilogue."
+  },
+  {
+    "module": "dsound_dll__1d535bcbbd64",
+    "kind": "instructions-outside-functions",
+    "address": "beb08b85",
+    "status": "resolved",
+    "evidence": "inventory/native-imported-termination.json: dsound_dll__1d535bcbbd64 / beb08b85",
+    "explanation": "Exact original CALL through PE import KERNEL32.dll!ExitThread immediately precedes the retained epilogue; API terminates current process/thread. No direct control or data reference enters this epilogue."
+  },
+  {
+    "module": "dxinfo_exe__ee824b89841c",
+    "kind": "instructions-outside-functions",
+    "address": "0040cc2d",
+    "status": "resolved",
+    "evidence": "inventory/native-imported-termination.json: dxinfo_exe__ee824b89841c / 0040cc2d",
+    "explanation": "Exact original CALL through PE import KERNEL32.dll!ExitProcess immediately precedes the retained epilogue; API terminates current process/thread. No direct control or data reference enters this epilogue."
+  },
+  {
+    "module": "dxsetup_exe__b898b864fea6",
+    "kind": "instructions-outside-functions",
+    "address": "00402f1a",
+    "status": "resolved",
+    "evidence": "inventory/native-imported-termination.json: dxsetup_exe__b898b864fea6 / 00402f1a",
+    "explanation": "Exact original CALL through PE import KERNEL32.dll!ExitProcess immediately precedes the retained epilogue; API terminates current process/thread. No direct control or data reference enters this epilogue."
+  },
+  {
+    "module": "gcdef_dll__e4dd917fc54c",
+    "kind": "instructions-outside-functions",
+    "address": "2bf6949a",
+    "status": "resolved",
+    "evidence": "inventory/native-imported-termination.json: gcdef_dll__e4dd917fc54c / 2bf6949a",
+    "explanation": "Exact original CALL through PE import KERNEL32.dll!ExitProcess immediately precedes the retained epilogue; API terminates current process/thread. No direct control or data reference enters this epilogue."
+  },
+  {
+    "module": "gchand_dll__4e6ee82c9c6d",
+    "kind": "instructions-outside-functions",
+    "address": "2bfa2d0a",
+    "status": "resolved",
+    "evidence": "inventory/native-imported-termination.json: gchand_dll__4e6ee82c9c6d / 2bfa2d0a",
+    "explanation": "Exact original CALL through PE import KERNEL32.dll!ExitProcess immediately precedes the retained epilogue; API terminates current process/thread. No direct control or data reference enters this epilogue."
+  },
+  {
+    "module": "joy_cpl__68bc171322bc",
+    "kind": "instructions-outside-functions",
+    "address": "2bfd7aca",
+    "status": "resolved",
+    "evidence": "inventory/native-imported-termination.json: joy_cpl__68bc171322bc / 2bfd7aca",
+    "explanation": "Exact original CALL through PE import KERNEL32.dll!ExitProcess immediately precedes the retained epilogue; API terminates current process/thread. No direct control or data reference enters this epilogue."
+  }
+]

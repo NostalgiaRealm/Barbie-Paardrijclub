@@ -1,0 +1,49 @@
+{
+  "tag": "directx-residual-r7",
+  "input_snapshots": [
+    {
+      "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/directx-recovery/d3drg55x_dll__b90d7b6ab6fe/residual-data.tsv",
+      "snapshot": "correction-inputs/data-0-residual-data.tsv",
+      "sha256": "84c4f5f1014b9899e33bb9e17fd60b00404e1e390d52838da55d5d9c7ada57d5"
+    },
+    {
+      "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/directx-recovery/d3drg55x_dll__b90d7b6ab6fe/residual-code.tsv",
+      "snapshot": "correction-inputs/code-0-residual-code.tsv",
+      "sha256": "0b435d0cae26a0d25f0756fb7e87b332e7968601828756f63ab9f70c1b14ca6b"
+    }
+  ],
+  "inputs": {
+    "data": [
+      "inventory/directx-recovery/d3drg55x_dll__b90d7b6ab6fe/residual-data.tsv"
+    ],
+    "code": [
+      "inventory/directx-recovery/d3drg55x_dll__b90d7b6ab6fe/residual-code.tsv"
+    ],
+    "seeds": null,
+    "dispatch": null
+  },
+  "log": "logs/ghidra/d3drg55x_dll__b90d7b6ab6fe.directx-residual-r7.log",
+  "summary": {
+    "program": "d3drg55x.dll",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "windows",
+    "image_base": "54440000",
+    "ghidra_version": "12.1.4",
+    "functions": 597,
+    "decompiled": 597,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 119,
+    "instructions": 64471,
+    "executable_bytes": 246272,
+    "executable_bytes_without_instructions": 4125,
+    "gap_padding_bytes": 2926,
+    "gap_defined_data_bytes": 1199,
+    "gap_ambiguous_bytes": 0,
+    "instruction_bytes_outside_functions": 0,
+    "unreachable_after_noreturn_regions": 0,
+    "unreachable_after_noreturn_bytes": 0,
+    "error_bookmarks": 7
+  }
+}

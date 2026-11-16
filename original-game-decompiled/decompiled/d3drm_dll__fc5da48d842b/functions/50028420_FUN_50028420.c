@@ -1,0 +1,29 @@
+
+/* ==== FUN_50028420 @ 50028420 ==== 
+ * signature: undefined __cdecl FUN_50028420(undefined4 * param_1, int param_2)
+ * body: 50028420-5002848b
+ */
+
+void __cdecl FUN_50028420(undefined4 *param_1,int param_2)
+
+{
+  *param_1 = *(undefined4 *)(param_2 + 4);
+  param_1[1] = *(undefined4 *)(param_2 + 8);
+  param_1[2] = *(undefined4 *)(param_2 + 0xc);
+  param_1[3] = *(undefined4 *)(param_2 + 0x10);
+  param_1[4] = *(undefined4 *)(param_2 + 0x14);
+  param_1[5] = *(undefined4 *)(param_2 + 0x18);
+  param_1[6] = *(undefined4 *)(param_2 + 0x1c);
+  param_1[7] = *(undefined4 *)(param_2 + 0x20);
+  param_1[8] = *(undefined4 *)(param_2 + 0x24);
+  param_1[9] = *(undefined4 *)(param_2 + 0x28);
+  param_1[10] = *(undefined4 *)(param_2 + 0x2c);
+  param_1[0xb] = *(undefined4 *)(param_2 + 0x30);
+  param_1[0xc] = *(undefined4 *)(param_2 + 0x34);
+  param_1[0xd] = *(undefined4 *)(param_2 + 0x38);
+  param_1[0xe] = *(undefined4 *)(param_2 + 0x3c);
+  param_1[0xf] = *(undefined4 *)(param_2 + 0x40);
+  return;
+}
+
+

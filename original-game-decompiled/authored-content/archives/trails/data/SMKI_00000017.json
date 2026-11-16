@@ -1,0 +1,41 @@
+{
+  "source": {
+    "type": "SMKI",
+    "id": 23,
+    "directory_type_order": 3,
+    "directory_member_order": 15,
+    "directory_entry_offset": 26729264,
+    "offset": 175800,
+    "size": 24,
+    "sha256": "61aad8ead81d946aa6d2f5d08b59d320b9e07cec4cecae7817d3f54bbd6f5e43",
+    "name": "critter_baton",
+    "extracted_path": "original-game-decompiled/authored-content/archives/trails/members/SMKI_00000017.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+    "archive_sha256": "6d6e226c4dfc4587f51ac497cc2114d9e91e4d8b43a16676319b84bc563e7ea1"
+  },
+  "format": "ordered image metadata triples; unsigned16, unsigned16, signed16; big-endian",
+  "native_parser": "0x00451d30",
+  "entries": [
+    {
+      "field_0": 9,
+      "field_1": 9,
+      "field_2": 8
+    },
+    {
+      "field_0": 10,
+      "field_1": 7,
+      "field_2": 8
+    },
+    {
+      "field_0": 22,
+      "field_1": 21,
+      "field_2": 8
+    },
+    {
+      "field_0": 24,
+      "field_1": 18,
+      "field_2": 8
+    }
+  ],
+  "semantics": "First two values copied to loaded frame +0x52/+0x54. Third value read by native parser and discarded. Exact numeric values retained without inventing additional actions."
+}

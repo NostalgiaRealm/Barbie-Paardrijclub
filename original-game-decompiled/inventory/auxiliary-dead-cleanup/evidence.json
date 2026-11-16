@@ -1,0 +1,44 @@
+[
+  {
+    "module": "dpserial_dll__cb1f629e92f4",
+    "owner": "61001b10",
+    "helper": "61006910",
+    "warning": "61001dce",
+    "bytes": {
+      "61001d36": "8be885ed",
+      "61001d3a": "0f843f010000",
+      "61001d7e": "33ed",
+      "61001dca": "85ed7407",
+      "61001e7f": "be0e000780e937ffffff"
+    },
+    "proof": "There are two predecessors to cleanup61001dc0. Exhausted-client-send path clears EBP at61001d7e after transferring the allocated packet to61006910. Allocation-failure path61001e7f is entered only byJE61001d3a afterMOV EBP,EAX andTEST EBP,EBP, thusEBP=0 there too. No instruction before cleanup changes this callee-saved register. TEST EBP,EBP/JE at61001dca always skipsLocalFree at61001dce. The separately guarded event-handle CloseHandle remains reachable and represented.",
+    "caveat": "This is an ordinary optional packet cleanup, not an SEH handler. Original code is retained even though the shown branch cannot execute.",
+    "source": "original/disc/DirectX/dpserial.dll",
+    "source_sha256": "cb1f629e92f41766ec3eae10779edbd122f5f636ebb4a835de8df28bbc81cdc8",
+    "assembly": [
+      "inventory/auxiliary-dead-cleanup/61001b10.asm",
+      "inventory/auxiliary-dead-cleanup/61006910.asm"
+    ],
+    "disposition": "Original known-zero condition; no missing reachable code. Preserve diagnostic and original assembly."
+  },
+  {
+    "module": "dpwsock_dll__90e28f9d5b7d",
+    "owner": "10002150",
+    "helper": "10002120",
+    "warning": "1000248e",
+    "bytes": {
+      "1000244c": "33ed",
+      "10002475": "ff442414837c24140172b9",
+      "1000248a": "85ed7407"
+    },
+    "proof": "Every path reaching cleanup1000248a passesXOR EBP,EBP at1000244c before the sender10002120. Subsequent waits/reset calls preserveEBP. ThusTEST EBP,EBP/JE skipsLocalFree at1000248e. The attempt counter starts0, increments at10002475 and is compared with1 at10002479; the one-attempt loop bound is an original instruction, not a decompiler omission. The event CloseHandle and successful-player paths remain represented.",
+    "caveat": "This is an ordinary optional packet cleanup, not an SEH handler. No native retry limit is changed.",
+    "source": "original/disc/DirectX/dpwsock.dll",
+    "source_sha256": "90e28f9d5b7d5f8c84b29b85b8ac94792524f31f0fbcfb93f4e9d1d9cc2f2a49",
+    "assembly": [
+      "inventory/auxiliary-dead-cleanup/10002150.asm",
+      "inventory/auxiliary-dead-cleanup/10002120.asm"
+    ],
+    "disposition": "Original known-zero condition; no missing reachable code. Preserve diagnostic and original assembly."
+  }
+]

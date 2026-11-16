@@ -1,0 +1,60 @@
+HC script v5: None
+Source: original-game-decompiled/original/disc/Resources/trails.omt SCR / None, offset 0x12ec98
+SHA-256: 1ee7d34b684d6dd5a27d0a72177ee9dbbbea5d481194270a06197d9338f9ffe9
+Reconstructed bytecode disassembly. Native opcode names are analyst labels.
+
+0008: PUSH_SYMBOL_INDEX 1 ('', type 1) ; handler 0x459e1e in 0x459cf0
+000c: PUSH_SYMBOL_INDEX 0 ('hMountRun', type 2) ; handler 0x459e1e in 0x459cf0
+0010: ASSIGN_STRING ; handler 0x45a591 in 0x45a570
+0012: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0014: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+001a: PUSH_SYMBOL_INDEX 2 ('fancy', type 0) ; handler 0x459e1e in 0x459cf0
+001e: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+0020: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0022: PUSH_FLOAT32 500 ; handler 0x459db5 in 0x459cf0
+0028: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+002a: PUSH_SYMBOL_INDEX 3 ('initHMountRun', type 1) ; handler 0x459e1e in 0x459cf0
+002e: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+0030: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0036: PUSH_SYMBOL_INDEX 4 ('bMountRun', type 1) ; handler 0x459e1e in 0x459cf0
+003a: PUSH_FLOAT32 3 ; handler 0x459db5 in 0x459cf0
+0040: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+0042: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0048: PUSH_SYMBOL_INDEX 0 ('hMountRun', type 2) ; handler 0x459e1e in 0x459cf0
+004c: PUSH_FLOAT32 3 ; handler 0x459db5 in 0x459cf0
+0052: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+0054: LOAD_SYMBOL_FLOAT 2 ('fancy', type 0) ; handler 0x459df4 in 0x459cf0
+0058: PUSH_INT16 118 ; handler 0x459dda in 0x459cf0
+005c: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+005e: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0064: PUSH_SYMBOL_INDEX 5 ('fancyMountRun', type 1) ; handler 0x459e1e in 0x459cf0
+0068: PUSH_FLOAT32 3 ; handler 0x459db5 in 0x459cf0
+006e: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+0070: PUSH_INT16 118 ; handler 0x459dda in 0x459cf0
+0074: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+0076: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+007c: PUSH_SYMBOL_INDEX 6 ('road10', type 1) ; handler 0x459e1e in 0x459cf0
+0080: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+0086: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+008c: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0092: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0098: PLAY_SOUND ; handler 0x45b2fd in 0x45b200
+009a: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+00a0: PUSH_SYMBOL_INDEX 7 ('road2', type 1) ; handler 0x459e1e in 0x459cf0
+00a4: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+00aa: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+00b0: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00b6: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00bc: PLAY_SOUND ; handler 0x45b2fd in 0x45b200
+
+SYMBOL TABLE
+  0: type=2 name='hMountRun'
+  1: type=1 name=''
+  2: type=0 name='fancy'
+  3: type=1 name='initHMountRun'
+  4: type=1 name='bMountRun'
+  5: type=1 name='fancyMountRun'
+  6: type=1 name='road10'
+  7: type=1 name='road2'
+
+Bytes after parsed symbol table: 0; preserved in JSON/raw member, not executed as part of declared bytecode.

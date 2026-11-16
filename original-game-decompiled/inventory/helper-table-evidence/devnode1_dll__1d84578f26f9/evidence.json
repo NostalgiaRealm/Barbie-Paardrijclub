@@ -1,0 +1,52 @@
+{
+  "module": "devnode1_dll__1d84578f26f9",
+  "input_sha256": "1d84578f26f9457fd9473a8fc7903de0fd4ba1889d28953daee644954d055a14",
+  "records": [
+    {
+      "start": "0x100010c1",
+      "end_exclusive": "0x100010c9",
+      "name": "thunk_patch_slots",
+      "bytes": "c8500010e8500010",
+      "sha256": "b81381c9a9d4f3f7d85777b841973866dc4639554297438ea73ed704352725dd",
+      "proof": "Two consecutive original HIGHLOW-relocated address cells after the NUL-terminated ThunkData16 export name, before the next instruction. The first is called indirectly by native thunk wrappers; both point inside the original writable thunk state.",
+      "original_targets": [
+        "0x100050c8",
+        "0x100050e8"
+      ],
+      "native_context": [
+        "100010a0  5a                   POP EDX",
+        "100010a1  68b1100010           PUSH 0x100010b1",
+        "100010a6  68a4500010           PUSH 0x100050a4",
+        "100010ab  52                   PUSH EDX",
+        "100010ac  e9552b0000           JMP 0x10003c06",
+        "100010b1  ds \"thk_ThunkData16\"",
+        "100010c1  addr 100050c8",
+        "100010c9  b100                 MOV CL,0x0",
+        "100010cb  eb02                 JMP 0x100010cf",
+        "100010cd  b101                 MOV CL,0x1",
+        "100010cf  55                   PUSH EBP",
+        "100010d0  8bec                 MOV EBP,ESP",
+        "100010d2  51                   PUSH ECX",
+        "100010d3  83ec3c               SUB ESP,0x3c",
+        "100010d6  ff7508               PUSH dword ptr [EBP + 0x8]",
+        "100010d9  e8042b0000           CALL 0x10003be2",
+        "100010de  50                   PUSH EAX",
+        "100010df  e80a2b0000           CALL 0x10003bee",
+        "100010e4  50                   PUSH EAX",
+        "100010e5  e8102b0000           CALL 0x10003bfa",
+        "100010ea  50                   PUSH EAX",
+        "100010eb  ff7518               PUSH dword ptr [EBP + 0x18]",
+        "100010ee  ff15c1100010         CALL dword ptr [0x100010c1]",
+        "100010f4  c1e010               SHL EAX,0x10",
+        "100010f7  0facd010             SHRD EAX,EDX,0x10",
+        "100010fb  e8e82a0000           CALL 0x10003be8",
+        "10001100  e8ef2a0000           CALL 0x10003bf4",
+        "10001105  e8f62a0000           CALL 0x10003c00",
+        "1000110a  c9                   LEAVE",
+        "1000110b  c21400               RET 0x14",
+        "1000110e  db[2] ",
+        "10001110  8b442408             MOV EAX,dword ptr [ESP + 0x8]"
+      ]
+    }
+  ]
+}

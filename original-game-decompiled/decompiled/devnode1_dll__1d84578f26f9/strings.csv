@@ -1,0 +1,142 @@
+address,length,type,value,referenced_from_functions
+100010b1,16,string,thk_ThunkData16,100010a0
+10004000,6,string,IsTNT,100000b0;100001ac;10001110
+10004008,13,string,kernel32.dll,10001110
+10004018,16,string,runtime error ,
+1000402c,16,string,"TLOSS error
+",
+1000403c,16,string,"SING error
+",
+1000404c,16,string,"DOMAIN error
+",
+1000405c,40,string,"R6028
+- unable to initialize heap
+",
+10004084,56,string,"R6027
+- not enough space for lowio initialization
+",
+100040bc,56,string,"R6026
+- not enough space for stdio initialization
+",
+100040f4,40,string,"R6025
+- pure virtual function call
+",
+1000411c,56,string,"R6024
+- not enough space for _onexit/atexit table
+",
+10004154,44,string,"R6019
+- unable to open console device
+",
+10004180,36,string,"R6018
+- unexpected heap error
+",
+100041a4,48,string,"R6017
+- unexpected multithread lock error
+",
+100041d4,44,string,"R6016
+- not enough space for thread data
+",
+10004200,36,string,"
+abnormal program termination
+",
+10004224,44,string,"R6009
+- not enough space for environment
+",100021c0;100053cc
+10004250,44,string,"R6008
+- not enough space for arguments
+",
+1000427c,40,string,"R6002
+- floating point not loaded
+",
+100042a4,37,string,Microsoft Visual C++ Runtime Library,100021c0
+100042d0,28,string,"Runtime Error!
+
+Program: ",100021c0
+100042f0,24,string,<program name unknown>,100021c0
+10004308,19,string,GetLastActivePopup,10002f20
+1000431c,16,string,GetActiveWindow,10002f20
+1000432c,12,string,MessageBoxA,10002f20
+10004338,11,string,user32.dll,10002f20
+10004350,40,string,DLL for 32-bit side of thunking layer,
+100043c6,13,TerminatedCString,DevNode1.dll,1000438c
+100043d3,21,TerminatedCString,GetDisplayInfo32Call,100043b4
+100043e8,21,TerminatedCString,GetMonitorInfo32Call,100043b8
+100043fd,16,TerminatedCString,thk_ThunkData32,100043bc
+10005030,13,string,DevNode1.dll,10001000
+10005040,13,string,DevNode2.dll,10001000
+10005050,82,string,"
+In 32-bit DllEntryPoint: thk_ThunkConnect32 ret FALSE - DLL names are wrong??
+",10001000
+100081f2,19,TerminatedCString,OutputDebugStringA,
+10008206,13,TerminatedCString,KERNEL32.dll,
+10008216,17,TerminatedCString,SMapLS_IP_EBP_12,
+1000822a,19,TerminatedCString,SUnMapLS_IP_EBP_12,
+10008240,17,TerminatedCString,SMapLS_IP_EBP_16,
+10008254,19,TerminatedCString,SUnMapLS_IP_EBP_16,
+1000826a,17,TerminatedCString,SMapLS_IP_EBP_20,
+1000827e,19,TerminatedCString,SUnMapLS_IP_EBP_20,
+10008294,15,TerminatedCString,ThunkConnect32,
+100082a4,13,TerminatedCString,KERNEL32.dll,
+100082b4,16,TerminatedCString,GetCommandLineA,
+100082c6,15,TerminatedCString,GetProcAddress,
+100082d8,17,TerminatedCString,GetModuleHandleA,
+100082ec,11,TerminatedCString,GetVersion,
+100082fa,12,TerminatedCString,ExitProcess,
+10008308,17,TerminatedCString,TerminateProcess,
+1000831c,18,TerminatedCString,GetCurrentProcess,
+10008330,19,TerminatedCString,GetCurrentThreadId,
+10008346,12,TerminatedCString,TlsSetValue,
+10008354,9,TerminatedCString,TlsAlloc,
+10008360,8,TerminatedCString,TlsFree,
+1000836a,13,TerminatedCString,SetLastError,
+1000837a,12,TerminatedCString,TlsGetValue,
+10008388,13,TerminatedCString,GetLastError,
+10008398,12,TerminatedCString,HeapDestroy,
+100083a6,11,TerminatedCString,HeapCreate,
+100083b4,12,TerminatedCString,VirtualFree,
+100083c2,15,TerminatedCString,SetHandleCount,
+100083d4,12,TerminatedCString,GetFileType,
+100083e2,13,TerminatedCString,GetStdHandle,
+100083f2,16,TerminatedCString,GetStartupInfoA,
+10008404,22,TerminatedCString,DeleteCriticalSection,
+1000841c,19,TerminatedCString,GetModuleFileNameA,
+10008432,10,TerminatedCString,GetCPInfo,
+1000843e,7,TerminatedCString,GetACP,
+10008448,9,TerminatedCString,GetOEMCP,
+10008454,24,TerminatedCString,FreeEnvironmentStringsA,
+1000846e,22,TerminatedCString,GetEnvironmentStrings,
+10008486,24,TerminatedCString,FreeEnvironmentStringsW,
+100084a0,23,TerminatedCString,GetEnvironmentStringsW,
+100084ba,20,TerminatedCString,WideCharToMultiByte,
+100084d0,10,TerminatedCString,WriteFile,
+100084dc,26,TerminatedCString,InitializeCriticalSection,
+100084f8,21,TerminatedCString,EnterCriticalSection,
+10008510,21,TerminatedCString,LeaveCriticalSection,
+10008528,10,TerminatedCString,HeapAlloc,
+10008534,9,TerminatedCString,HeapFree,
+10008540,13,TerminatedCString,VirtualAlloc,
+10008550,13,TerminatedCString,LoadLibraryA,
+10008560,17,TerminatedCString,FlushFileBuffers,
+10008574,12,TerminatedCString,CloseHandle,
+10008582,13,TerminatedCString,SetStdHandle,
+10008592,15,TerminatedCString,SetFilePointer,
+100090c2,30,TerminatedUnicode,StringFileInfo,
+100090e6,18,TerminatedUnicode,040904E4,
+100090fe,24,TerminatedUnicode,CompanyName,
+10009118,44,TerminatedUnicode,Microsoft Corporation,
+1000914a,32,TerminatedUnicode,FileDescription,
+1000916c,62,TerminatedUnicode,Microsoft DirectX DXBug/DXInfo,
+100091b2,24,TerminatedUnicode,FileVersion,
+100091cc,26,TerminatedUnicode,4.05.00.0155,
+100091ee,26,TerminatedUnicode,InternalName,
+10009208,26,TerminatedUnicode,devnode1.dll,
+1000922a,30,TerminatedUnicode,LegalCopyright,
+10009248,76,TerminatedUnicode,Copyright © Microsoft Corp. 1994-1997,
+1000929a,34,TerminatedUnicode,OriginalFilename,
+100092bc,26,TerminatedUnicode,devnode1.dll,
+100092de,24,TerminatedUnicode,ProductName,
+100092f8,72,TerminatedUnicode,Microsoft® DirectX for Windows®  95,
+10009346,30,TerminatedUnicode,ProductVersion,
+10009364,26,TerminatedUnicode,4.05.00.0155,
+10009386,24,TerminatedUnicode,VarFileInfo,
+100093a6,24,TerminatedUnicode,Translation,

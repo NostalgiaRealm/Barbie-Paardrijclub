@@ -1,0 +1,186 @@
+{
+  "source": {
+    "type": "SCR ",
+    "id": 5,
+    "directory_type_order": 5,
+    "directory_member_order": 5,
+    "directory_entry_offset": 12457870,
+    "offset": 234307,
+    "size": 250,
+    "sha256": "bce864df85c2391125b9741e6f6a24a1b390828b7a1468e2fba0ee6e99ef7346",
+    "name": "racejump",
+    "extracted_path": "original-game-decompiled/authored-content/archives/race/members/SCR_00000005.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/race.omt",
+    "archive_sha256": "ceaae003045d107cb10d69d9992363e7f56b97edc7a361f28706cd2a59e94c95"
+  },
+  "statements": [
+    {
+      "offset": 16,
+      "text": "strvar['horse'] = ''",
+      "handler": "0x45a591",
+      "details": null
+    },
+    {
+      "offset": 30,
+      "text": "var['fancy'] = 0",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 44,
+      "text": "var['jumpseq'] = 0",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 52,
+      "text": "send_event_to_owner(event='initRace')",
+      "handler": "0x45b746",
+      "details": {
+        "call": "send_event_to_owner",
+        "arguments": {
+          "event": {
+            "text": "'initRace'",
+            "literal": "initRace",
+            "symbol": {
+              "index": 4,
+              "type": 1,
+              "name": "initRace",
+              "offset": 168
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 68,
+      "text": "start_animation_sequence(wait=0, animation='raceBarbie', sequence=var['jumpseq'])",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'raceBarbie'",
+            "literal": "raceBarbie",
+            "symbol": {
+              "index": 5,
+              "type": 1,
+              "name": "raceBarbie",
+              "offset": 207
+            }
+          },
+          "sequence": {
+            "text": "var['jumpseq']",
+            "literal": null,
+            "symbol": {
+              "index": 3,
+              "type": 0,
+              "name": "jumpseq",
+              "offset": 188
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 78,
+      "text": "if not (var['fancy']): goto L0066",
+      "handler": "0x459e72",
+      "details": null
+    },
+    {
+      "offset": 94,
+      "text": "start_animation_sequence(wait=0, animation='raceFancy', sequence=var['jumpseq'])",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'raceFancy'",
+            "literal": "raceFancy",
+            "symbol": {
+              "index": 6,
+              "type": 1,
+              "name": "raceFancy",
+              "offset": 229
+            }
+          },
+          "sequence": {
+            "text": "var['jumpseq']",
+            "literal": null,
+            "symbol": {
+              "index": 3,
+              "type": 0,
+              "name": "jumpseq",
+              "offset": 188
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 100,
+      "text": "goto L0066",
+      "handler": "0x459eaf",
+      "details": null
+    },
+    {
+      "offset": 116,
+      "text": "start_animation_sequence(wait=1, animation=symbol[0:'horse'], sequence=var['jumpseq'])",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "symbol[0:'horse']",
+            "literal": null,
+            "symbol": {
+              "index": 0,
+              "type": 2,
+              "name": "horse",
+              "offset": 151
+            }
+          },
+          "sequence": {
+            "text": "var['jumpseq']",
+            "literal": null,
+            "symbol": {
+              "index": 3,
+              "type": 0,
+              "name": "jumpseq",
+              "offset": 188
+            }
+          }
+        }
+      }
+    }
+  ],
+  "branches": [
+    {
+      "from": 78,
+      "to": 102
+    },
+    {
+      "from": 100,
+      "to": 102
+    }
+  ],
+  "source_anomalies": [],
+  "max_linear_expression_stack": 3,
+  "analysis_status": "static expression reconstruction; no runtime execution"
+}

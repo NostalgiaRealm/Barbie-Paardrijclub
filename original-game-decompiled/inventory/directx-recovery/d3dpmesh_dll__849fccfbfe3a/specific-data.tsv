@@ -1,0 +1,4 @@
+start	end	kind	label	evidence
+5a016b15	5a016bff	bytes	exact_data_5a016b15	inventory/directx-recovery/d3dpmesh_dll__849fccfbfe3a/specific-evidence.json; All-zero bytes beyond original executable section VirtualSize up to FileAlignment-rounded SizeOfRawData are file padding.
+5a00b049	5a00b0b9	bytes	exact_data_5a00b049	inventory/directx-recovery/d3dpmesh_dll__849fccfbfe3a/specific-evidence.json; Unsigned CMP stack_index,70h; JA default; same stack_index loaded into EAX; zeroed ECX receives byte map[EAX], proving exactly113 entries.
+5a00b025	5a00b048	pointer32	exact_data_5a00b025	inventory/directx-recovery/d3dpmesh_dll__849fccfbfe3a/specific-evidence.json; Nine-slot native switch table: maximum of exact113-entry byte map is8; final slot is default case.

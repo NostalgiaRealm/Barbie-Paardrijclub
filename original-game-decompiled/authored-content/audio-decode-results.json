@@ -1,0 +1,164 @@
+{
+  "summary": {
+    "smacker_audio_sources": 14,
+    "complete_decode_passes": 14,
+    "failures": [],
+    "scope": "source audio decodability only; cue placement, playback, sync and browser dispatch not verified"
+  },
+  "results": [
+    {
+      "source": "original-game-decompiled/original/disc/Resources/SMK/ApplePickAnim.smk",
+      "source_sha256": "6e4e4fc6048b968aba2da3291124c6d63459b05f3d309ade39f5c6944cbb84d0",
+      "decoder": "ffmpeg -v error -xerror -i SOURCE -map 0:a -vn -c:a pcm_s16le -f framemd5 -",
+      "exit_code": 0,
+      "decoded_audio_frames": 66,
+      "frame_manifest_path": "original-game-decompiled/authored-content/audio-decode/ApplePickAnim.framemd5",
+      "frame_manifest_sha256": "8272346cc5694753b54703ba2d5155ee17cfb9b165c3945d96d2fcdd18655250",
+      "errors": "",
+      "success": true
+    },
+    {
+      "source": "original-game-decompiled/original/disc/Resources/SMK/BellMH1.smk",
+      "source_sha256": "f3f1ddf18f958a5de8215865e04dd46467959a585e2ee39f7e41215c59308118",
+      "decoder": "ffmpeg -v error -xerror -i SOURCE -map 0:a -vn -c:a pcm_s16le -f framemd5 -",
+      "exit_code": 0,
+      "decoded_audio_frames": 323,
+      "frame_manifest_path": "original-game-decompiled/authored-content/audio-decode/BellMH1.framemd5",
+      "frame_manifest_sha256": "bcc1b914a41c1f34b9c950960ee8c54acf923c546295844fa4cf0f012d8ec0b6",
+      "errors": "",
+      "success": true
+    },
+    {
+      "source": "original-game-decompiled/original/disc/Resources/SMK/BellMH2.smk",
+      "source_sha256": "ce2dec57a4acd3ca3b815bbd9ec02f8d0d0b979890195c6bac1e9926df0790e9",
+      "decoder": "ffmpeg -v error -xerror -i SOURCE -map 0:a -vn -c:a pcm_s16le -f framemd5 -",
+      "exit_code": 0,
+      "decoded_audio_frames": 261,
+      "frame_manifest_path": "original-game-decompiled/authored-content/audio-decode/BellMH2.framemd5",
+      "frame_manifest_sha256": "09612fc8fc525d7712901837aca6c9f852fb4422cfacc360bfbd910639a04c5f",
+      "errors": "",
+      "success": true
+    },
+    {
+      "source": "original-game-decompiled/original/disc/Resources/SMK/BellMh3.smk",
+      "source_sha256": "3997c780ec7dd494c1ecae47b666c4ef2149030e44c0527711811b81f807af8e",
+      "decoder": "ffmpeg -v error -xerror -i SOURCE -map 0:a -vn -c:a pcm_s16le -f framemd5 -",
+      "exit_code": 0,
+      "decoded_audio_frames": 168,
+      "frame_manifest_path": "original-game-decompiled/authored-content/audio-decode/BellMh3.framemd5",
+      "frame_manifest_sha256": "d3f030dc5a9d13144b1fb6248d8529a0cd6c5b91d1071d551c16a355f383b649",
+      "errors": "",
+      "success": true
+    },
+    {
+      "source": "original-game-decompiled/original/disc/Resources/SMK/Intro.smk",
+      "source_sha256": "791f57ff68c0ed11f934cba3d919fd3af029ed747976f70eef16547684e45d82",
+      "decoder": "ffmpeg -v error -xerror -i SOURCE -map 0:a -vn -c:a pcm_s16le -f framemd5 -",
+      "exit_code": 0,
+      "decoded_audio_frames": 410,
+      "frame_manifest_path": "original-game-decompiled/authored-content/audio-decode/Intro.framemd5",
+      "frame_manifest_sha256": "0b75bee0fda1964e85d1e2b7041c6bbd3338f4f6c7a8cdcb1f27cced92a4de63",
+      "errors": "",
+      "success": true
+    },
+    {
+      "source": "original-game-decompiled/original/disc/Resources/SMK/MH1.smk",
+      "source_sha256": "bb84db0d0f508a04f6a06078c99690d6a90200ff7bb50c23f05d901aa06fd185",
+      "decoder": "ffmpeg -v error -xerror -i SOURCE -map 0:a -vn -c:a pcm_s16le -f framemd5 -",
+      "exit_code": 0,
+      "decoded_audio_frames": 80,
+      "frame_manifest_path": "original-game-decompiled/authored-content/audio-decode/MH1.framemd5",
+      "frame_manifest_sha256": "c4dc3aa611e848bb01ae20818ec9cce4f119a6ccbb40e633778b2226c88a9d6b",
+      "errors": "",
+      "success": true
+    },
+    {
+      "source": "original-game-decompiled/original/disc/Resources/SMK/MH2.smk",
+      "source_sha256": "efef6e3c32c7eb9688f40b7635f6d9760176205c716202be87f3a4b92d6d7d83",
+      "decoder": "ffmpeg -v error -xerror -i SOURCE -map 0:a -vn -c:a pcm_s16le -f framemd5 -",
+      "exit_code": 0,
+      "decoded_audio_frames": 78,
+      "frame_manifest_path": "original-game-decompiled/authored-content/audio-decode/MH2.framemd5",
+      "frame_manifest_sha256": "b394eada9dea36a5b99fa18144a65bf5646a10062523130ff1725835e42570e5",
+      "errors": "",
+      "success": true
+    },
+    {
+      "source": "original-game-decompiled/original/disc/Resources/SMK/MH3.smk",
+      "source_sha256": "ab09573f8cc229ad40c6831e0250bc6639f4bb8b89bcad143837fb2f8791aa24",
+      "decoder": "ffmpeg -v error -xerror -i SOURCE -map 0:a -vn -c:a pcm_s16le -f framemd5 -",
+      "exit_code": 0,
+      "decoded_audio_frames": 106,
+      "frame_manifest_path": "original-game-decompiled/authored-content/audio-decode/MH3.framemd5",
+      "frame_manifest_sha256": "63774a4cec38058be41334d13ef3c775cbd28cb9ba3e6f82c76dc0d3550b1744",
+      "errors": "",
+      "success": true
+    },
+    {
+      "source": "original-game-decompiled/original/disc/Resources/SMK/MH4.smk",
+      "source_sha256": "bee364c39569ff1c81286f1fde81c63ed375d52f5b77828568d885cbcecaf39a",
+      "decoder": "ffmpeg -v error -xerror -i SOURCE -map 0:a -vn -c:a pcm_s16le -f framemd5 -",
+      "exit_code": 0,
+      "decoded_audio_frames": 15,
+      "frame_manifest_path": "original-game-decompiled/authored-content/audio-decode/MH4.framemd5",
+      "frame_manifest_sha256": "6efb53da59eb353bd0af1dc271d8204026c3330fea7b212d88705dc495dbf958",
+      "errors": "",
+      "success": true
+    },
+    {
+      "source": "original-game-decompiled/original/disc/Resources/SMK/MH5.smk",
+      "source_sha256": "0af53a9738f7a9a7b9c1cd4d573d749e81c1d9ce10616ca6806349059f5842f8",
+      "decoder": "ffmpeg -v error -xerror -i SOURCE -map 0:a -vn -c:a pcm_s16le -f framemd5 -",
+      "exit_code": 0,
+      "decoded_audio_frames": 67,
+      "frame_manifest_path": "original-game-decompiled/authored-content/audio-decode/MH5.framemd5",
+      "frame_manifest_sha256": "40f7ce6207206b02002490ddd7c261d64d8f4c17d9a4cd787219f7b9f7bb70b2",
+      "errors": "",
+      "success": true
+    },
+    {
+      "source": "original-game-decompiled/original/disc/Resources/SMK/MH6.smk",
+      "source_sha256": "07d48710f46e0d5bfe2b13879dc6b88d4c2cf6a6a0659671c126ac3a94268cae",
+      "decoder": "ffmpeg -v error -xerror -i SOURCE -map 0:a -vn -c:a pcm_s16le -f framemd5 -",
+      "exit_code": 0,
+      "decoded_audio_frames": 55,
+      "frame_manifest_path": "original-game-decompiled/authored-content/audio-decode/MH6.framemd5",
+      "frame_manifest_sha256": "34b0a2ff838c8adbbcb235dc8b46a2e55258f0cce9ad1b5a1fc229310cc79a37",
+      "errors": "",
+      "success": true
+    },
+    {
+      "source": "original-game-decompiled/original/disc/Resources/SMK/MH7.smk",
+      "source_sha256": "1b62108a77a4e2a5293b43afabd313df4d56cca5879c41b0dbecf8230987927b",
+      "decoder": "ffmpeg -v error -xerror -i SOURCE -map 0:a -vn -c:a pcm_s16le -f framemd5 -",
+      "exit_code": 0,
+      "decoded_audio_frames": 103,
+      "frame_manifest_path": "original-game-decompiled/authored-content/audio-decode/MH7.framemd5",
+      "frame_manifest_sha256": "319c456ebb8fdae189ee9267763f4b55bd851a6972736ba19538eeebe5ff4eb8",
+      "errors": "",
+      "success": true
+    },
+    {
+      "source": "original-game-decompiled/original/disc/Resources/SMK/MHP.smk",
+      "source_sha256": "9e22d7afecba77646b1816e2a1d4d37f1bd99464e45b4c5e694bc26ec4c7adab",
+      "decoder": "ffmpeg -v error -xerror -i SOURCE -map 0:a -vn -c:a pcm_s16le -f framemd5 -",
+      "exit_code": 0,
+      "decoded_audio_frames": 747,
+      "frame_manifest_path": "original-game-decompiled/authored-content/audio-decode/MHP.framemd5",
+      "frame_manifest_sha256": "9ef6799eeec20cfda56010510a7c3e8fa73b265c22d1e2dca727567b52faef81",
+      "errors": "",
+      "success": true
+    },
+    {
+      "source": "original-game-decompiled/original/disc/Resources/SMK/OpenDoor.smk",
+      "source_sha256": "63584a4442011a93df07d18b7fd60124aadb2982fb7181a1e8188fdae2274508",
+      "decoder": "ffmpeg -v error -xerror -i SOURCE -map 0:a -vn -c:a pcm_s16le -f framemd5 -",
+      "exit_code": 0,
+      "decoded_audio_frames": 57,
+      "frame_manifest_path": "original-game-decompiled/authored-content/audio-decode/OpenDoor.framemd5",
+      "frame_manifest_sha256": "bfefa3c036bdb1f996fc3005d9711b4824da1afb449e757bc44dd08adc265f13",
+      "errors": "",
+      "success": true
+    }
+  ]
+}

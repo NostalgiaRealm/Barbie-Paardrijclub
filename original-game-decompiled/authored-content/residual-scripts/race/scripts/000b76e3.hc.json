@@ -1,0 +1,383 @@
+{
+  "source": {
+    "archive": "original-game-decompiled/original/disc/Resources/race.omt",
+    "archive_sha256": "ceaae003045d107cb10d69d9992363e7f56b97edc7a361f28706cd2a59e94c95",
+    "type": "SCR-remnant",
+    "id": null,
+    "name": null,
+    "offset": 751331,
+    "size": 471,
+    "sha256": "f1a1e96f45ef4d0c6fb12e61b5be97e113d43e344133739a8b65d87843d2e47f",
+    "extracted_path": "original-game-decompiled/authored-content/residual-scripts/race/scripts/000b76e3.bin",
+    "status": "unindexed-remnant; not a current directory member",
+    "containing_regions": [
+      {
+        "kind": "free-block",
+        "offset": 751303,
+        "size": 3613,
+        "sha256": "17e54df248eb7906dc7044f84af0e73fe927db18d03985fdd56c58d3efe05654"
+      }
+    ]
+  },
+  "statements": [
+    {
+      "offset": 16,
+      "text": "strvar['horse'] = ''",
+      "handler": "0x45a591",
+      "details": null
+    },
+    {
+      "offset": 30,
+      "text": "var['fancy'] = 0",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 42,
+      "text": "strvar['startSound'] = ''",
+      "handler": "0x45a591",
+      "details": null
+    },
+    {
+      "offset": 56,
+      "text": "var['startSeq'] = 0",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 64,
+      "text": "send_event_to_owner(event='initRace')",
+      "handler": "0x45b746",
+      "details": {
+        "call": "send_event_to_owner",
+        "arguments": {
+          "event": {
+            "text": "'initRace'",
+            "literal": "initRace",
+            "symbol": {
+              "index": 5,
+              "type": 1,
+              "name": "initRace",
+              "offset": 324
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 72,
+      "text": "delay_milliseconds(milliseconds=500)",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "500",
+            "literal": 500.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 88,
+      "text": "start_animation_sequence(wait=0, animation='startBarbie', sequence=var['startSeq'])",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'startBarbie'",
+            "literal": "startBarbie",
+            "symbol": {
+              "index": 6,
+              "type": 1,
+              "name": "startBarbie",
+              "offset": 387
+            }
+          },
+          "sequence": {
+            "text": "var['startSeq']",
+            "literal": null,
+            "symbol": {
+              "index": 4,
+              "type": 0,
+              "name": "startSeq",
+              "offset": 410
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 98,
+      "text": "if not (var['fancy']): goto L007a",
+      "handler": "0x459e72",
+      "details": null
+    },
+    {
+      "offset": 114,
+      "text": "start_animation_sequence(wait=0, animation='hRaceFancy', sequence=var['startSeq'])",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'hRaceFancy'",
+            "literal": "hRaceFancy",
+            "symbol": {
+              "index": 7,
+              "type": 1,
+              "name": "hRaceFancy",
+              "offset": 285
+            }
+          },
+          "sequence": {
+            "text": "var['startSeq']",
+            "literal": null,
+            "symbol": {
+              "index": 4,
+              "type": 0,
+              "name": "startSeq",
+              "offset": 410
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 120,
+      "text": "goto L007a",
+      "handler": "0x459eaf",
+      "details": null
+    },
+    {
+      "offset": 156,
+      "text": "play_sound(wait=0, sound=symbol[3:'startSound'], channel=-1, volume=-1, queue=0, preempt=0)",
+      "handler": "0x45b2fd",
+      "details": {
+        "call": "play_sound",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "sound": {
+            "text": "symbol[3:'startSound']",
+            "literal": null,
+            "symbol": {
+              "index": 3,
+              "type": 2,
+              "name": "startSound",
+              "offset": 430
+            }
+          },
+          "channel": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "volume": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "queue": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "preempt": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 174,
+      "text": "start_animation_sequence(wait=1, animation=symbol[0:'horse'], sequence=0)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "symbol[0:'horse']",
+            "literal": null,
+            "symbol": {
+              "index": 0,
+              "type": 2,
+              "name": "horse",
+              "offset": 307
+            }
+          },
+          "sequence": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 180,
+      "text": "send_event_to_owner(event='startUp')",
+      "handler": "0x45b746",
+      "details": {
+        "call": "send_event_to_owner",
+        "arguments": {
+          "event": {
+            "text": "'startUp'",
+            "literal": "startUp",
+            "symbol": {
+              "index": 8,
+              "type": 1,
+              "name": "startUp",
+              "offset": 452
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 198,
+      "text": "start_animation_sequence(wait=0, animation='raceBarbie', sequence=1)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'raceBarbie'",
+            "literal": "raceBarbie",
+            "symbol": {
+              "index": 9,
+              "type": 1,
+              "name": "raceBarbie",
+              "offset": 344
+            }
+          },
+          "sequence": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 208,
+      "text": "if not (var['fancy']): goto L00ea",
+      "handler": "0x459e72",
+      "details": null
+    },
+    {
+      "offset": 226,
+      "text": "start_animation_sequence(wait=0, animation='raceFancy', sequence=1)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'raceFancy'",
+            "literal": "raceFancy",
+            "symbol": {
+              "index": 10,
+              "type": 1,
+              "name": "raceFancy",
+              "offset": 366
+            }
+          },
+          "sequence": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 232,
+      "text": "goto L00ea",
+      "handler": "0x459eaf",
+      "details": null
+    },
+    {
+      "offset": 250,
+      "text": "start_animation_sequence(wait=1, animation=symbol[0:'horse'], sequence=1)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "symbol[0:'horse']",
+            "literal": null,
+            "symbol": {
+              "index": 0,
+              "type": 2,
+              "name": "horse",
+              "offset": 307
+            }
+          },
+          "sequence": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          }
+        }
+      }
+    }
+  ],
+  "branches": [
+    {
+      "from": 98,
+      "to": 122
+    },
+    {
+      "from": 120,
+      "to": 122
+    },
+    {
+      "from": 208,
+      "to": 234
+    },
+    {
+      "from": 232,
+      "to": 234
+    }
+  ],
+  "source_anomalies": [],
+  "max_linear_expression_stack": 6,
+  "analysis_status": "static expression reconstruction; no runtime execution"
+}

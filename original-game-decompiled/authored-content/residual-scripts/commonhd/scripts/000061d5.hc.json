@@ -1,0 +1,200 @@
+{
+  "source": {
+    "archive": "original-game-decompiled/original/disc/Resources/commonhd.omt",
+    "archive_sha256": "15849177b23a5a5ad31b93890ef4a9aad23a971ee2464b596737ae61875587f5",
+    "type": "SCR-remnant",
+    "id": null,
+    "name": null,
+    "offset": 25045,
+    "size": 199,
+    "sha256": "db19a82015c9c384f927eaf5c3341e90863de8dde51c2bbf5eb5ba799176d485",
+    "extracted_path": "original-game-decompiled/authored-content/residual-scripts/commonhd/scripts/000061d5.bin",
+    "status": "unindexed-remnant; not a current directory member",
+    "containing_regions": [
+      {
+        "kind": "free-block",
+        "offset": 25045,
+        "size": 364,
+        "sha256": "1adf61d7ef6e5877bed72f57230c02960332a337fa7b95a739ba4a1999c6c2ed"
+      }
+    ]
+  },
+  "statements": [
+    {
+      "offset": 18,
+      "text": "if not (1): goto L00a0",
+      "handler": "0x459e72",
+      "details": null
+    },
+    {
+      "offset": 40,
+      "text": "var['r'] = (random_integer_1_to_n(6) - 1)",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 60,
+      "text": "if not ((var['r'] == 0)): goto L0056",
+      "handler": "0x459e72",
+      "details": null
+    },
+    {
+      "offset": 78,
+      "text": "start_animation_sequence(wait=1, animation='gameBarbie', sequence=2)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'gameBarbie'",
+            "literal": "gameBarbie",
+            "symbol": {
+              "index": 1,
+              "type": 1,
+              "name": "gameBarbie",
+              "offset": 164
+            }
+          },
+          "sequence": {
+            "text": "2",
+            "literal": 2.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 84,
+      "text": "goto L0092",
+      "handler": "0x459eaf",
+      "details": null
+    },
+    {
+      "offset": 102,
+      "text": "if not ((var['r'] == 1)): goto L0080",
+      "handler": "0x459e72",
+      "details": null
+    },
+    {
+      "offset": 120,
+      "text": "start_animation_sequence(wait=1, animation='gameBarbie', sequence=1)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'gameBarbie'",
+            "literal": "gameBarbie",
+            "symbol": {
+              "index": 1,
+              "type": 1,
+              "name": "gameBarbie",
+              "offset": 164
+            }
+          },
+          "sequence": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 126,
+      "text": "goto L0092",
+      "handler": "0x459eaf",
+      "details": null
+    },
+    {
+      "offset": 144,
+      "text": "start_animation_sequence(wait=1, animation='gameBarbie', sequence=0)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'gameBarbie'",
+            "literal": "gameBarbie",
+            "symbol": {
+              "index": 1,
+              "type": 1,
+              "name": "gameBarbie",
+              "offset": 164
+            }
+          },
+          "sequence": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 152,
+      "text": "delay_milliseconds(milliseconds=1)",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 158,
+      "text": "goto L0008",
+      "handler": "0x459eaf",
+      "details": null
+    }
+  ],
+  "branches": [
+    {
+      "from": 18,
+      "to": 160
+    },
+    {
+      "from": 60,
+      "to": 86
+    },
+    {
+      "from": 84,
+      "to": 146
+    },
+    {
+      "from": 102,
+      "to": 128
+    },
+    {
+      "from": 126,
+      "to": 146
+    },
+    {
+      "from": 158,
+      "to": 8
+    }
+  ],
+  "source_anomalies": [],
+  "max_linear_expression_stack": 3,
+  "analysis_status": "static expression reconstruction; no runtime execution"
+}

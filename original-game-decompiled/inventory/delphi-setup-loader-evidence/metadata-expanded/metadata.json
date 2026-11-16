@@ -1,0 +1,1052 @@
+{
+  "input": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/extracted/setup-unpacked/Setup.exe",
+  "input_sha256": "843c7b1dfc2296abea88ca8c4b73e01601f86adfeb56134bfee7965fe6c4c667",
+  "classes": [
+    {
+      "vmt": "0040103c",
+      "name": "TObject",
+      "parent": "00000000",
+      "instance_size": 4,
+      "methods": [
+        {
+          "name": "Free",
+          "address": "00402908"
+        },
+        {
+          "name": "InitInstance",
+          "address": "00402914"
+        },
+        {
+          "name": "CleanupInstance",
+          "address": "00402930"
+        },
+        {
+          "name": "ClassType",
+          "address": "00402868"
+        },
+        {
+          "name": "ClassName",
+          "address": "0040286c"
+        },
+        {
+          "name": "ClassNameIs",
+          "address": "00402880"
+        },
+        {
+          "name": "ClassParent",
+          "address": "004028a8"
+        },
+        {
+          "name": "ClassInfo",
+          "address": "004029a4"
+        },
+        {
+          "name": "InstanceSize",
+          "address": "004028f8"
+        },
+        {
+          "name": "InheritsFrom",
+          "address": "00402994"
+        },
+        {
+          "name": "Dispatch",
+          "address": "004029ac"
+        },
+        {
+          "name": "MethodAddress",
+          "address": "004029d4"
+        },
+        {
+          "name": "MethodName",
+          "address": "00402a20"
+        },
+        {
+          "name": "FieldAddress",
+          "address": "00402a5c"
+        },
+        {
+          "name": "DefaultHandler",
+          "address": "004029a8"
+        },
+        {
+          "name": "NewInstance",
+          "address": "004028ac"
+        },
+        {
+          "name": "FreeInstance",
+          "address": "004028d4"
+        }
+      ]
+    },
+    {
+      "vmt": "00404808",
+      "name": "Exception",
+      "parent": "0040103c",
+      "instance_size": 12
+    },
+    {
+      "vmt": "00404858",
+      "name": "EAbort",
+      "parent": "00404808",
+      "instance_size": 12
+    },
+    {
+      "vmt": "00404894",
+      "name": "EOutOfMemory",
+      "parent": "00404808",
+      "instance_size": 12
+    },
+    {
+      "vmt": "004048d8",
+      "name": "EInOutError",
+      "parent": "00404808",
+      "instance_size": 16
+    },
+    {
+      "vmt": "00404918",
+      "name": "EIntError",
+      "parent": "00404808",
+      "instance_size": 12
+    },
+    {
+      "vmt": "00404958",
+      "name": "EDivByZero",
+      "parent": "00404918",
+      "instance_size": 12
+    },
+    {
+      "vmt": "00404998",
+      "name": "ERangeError",
+      "parent": "00404918",
+      "instance_size": 12
+    },
+    {
+      "vmt": "004049d8",
+      "name": "EIntOverflow",
+      "parent": "00404918",
+      "instance_size": 12
+    },
+    {
+      "vmt": "00404a1c",
+      "name": "EMathError",
+      "parent": "00404808",
+      "instance_size": 12
+    },
+    {
+      "vmt": "00404a5c",
+      "name": "EInvalidOp",
+      "parent": "00404a1c",
+      "instance_size": 12
+    },
+    {
+      "vmt": "00404a9c",
+      "name": "EZeroDivide",
+      "parent": "00404a1c",
+      "instance_size": 12
+    },
+    {
+      "vmt": "00404adc",
+      "name": "EOverflow",
+      "parent": "00404a1c",
+      "instance_size": 12
+    },
+    {
+      "vmt": "00404b1c",
+      "name": "EUnderflow",
+      "parent": "00404a1c",
+      "instance_size": 12
+    },
+    {
+      "vmt": "00404b5c",
+      "name": "EInvalidPointer",
+      "parent": "00404808",
+      "instance_size": 12
+    },
+    {
+      "vmt": "00404ba0",
+      "name": "EInvalidCast",
+      "parent": "00404808",
+      "instance_size": 12
+    },
+    {
+      "vmt": "00404be4",
+      "name": "EConvertError",
+      "parent": "00404808",
+      "instance_size": 12
+    },
+    {
+      "vmt": "00404c28",
+      "name": "EAccessViolation",
+      "parent": "00404808",
+      "instance_size": 12
+    },
+    {
+      "vmt": "00404c70",
+      "name": "EPrivilege",
+      "parent": "00404808",
+      "instance_size": 12
+    },
+    {
+      "vmt": "00404cb0",
+      "name": "EStackOverflow",
+      "parent": "00404808",
+      "instance_size": 12
+    },
+    {
+      "vmt": "00404cf4",
+      "name": "EControlC",
+      "parent": "00404808",
+      "instance_size": 12
+    },
+    {
+      "vmt": "00404d34",
+      "name": "EVariantError",
+      "parent": "00404808",
+      "instance_size": 12
+    },
+    {
+      "vmt": "00404d78",
+      "name": "EExternalException",
+      "parent": "00404808",
+      "instance_size": 16
+    },
+    {
+      "vmt": "004069a4",
+      "name": "EZlibError",
+      "parent": "00404808",
+      "instance_size": 12
+    },
+    {
+      "vmt": "004069e4",
+      "name": "EZlibDataError",
+      "parent": "004069a4",
+      "instance_size": 12
+    },
+    {
+      "vmt": "00406a28",
+      "name": "EZlibInternalError",
+      "parent": "004069a4",
+      "instance_size": 12
+    }
+  ],
+  "types": [
+    {
+      "address": "00404808",
+      "kind": 14,
+      "name": "",
+      "size": 0,
+      "managed_fields": [
+        {
+          "type": "00401000",
+          "offset": 4
+        }
+      ],
+      "end_exclusive": "0040481a",
+      "status": "parsed"
+    },
+    {
+      "address": "00401000",
+      "kind": 10,
+      "name": "string",
+      "end_exclusive": "00401008",
+      "status": "parsed"
+    },
+    {
+      "address": "0040b98c",
+      "kind": 14,
+      "name": "TSetupLanguageEntry",
+      "size": 60,
+      "managed_fields": [
+        {
+          "type": "00401000",
+          "offset": 0
+        },
+        {
+          "type": "00401000",
+          "offset": 4
+        },
+        {
+          "type": "00401000",
+          "offset": 8
+        },
+        {
+          "type": "00401000",
+          "offset": 12
+        },
+        {
+          "type": "00401000",
+          "offset": 16
+        },
+        {
+          "type": "00401000",
+          "offset": 20
+        },
+        {
+          "type": "00401000",
+          "offset": 24
+        },
+        {
+          "type": "00401000",
+          "offset": 28
+        },
+        {
+          "type": "00401000",
+          "offset": 32
+        },
+        {
+          "type": "00401000",
+          "offset": 36
+        }
+      ],
+      "end_exclusive": "0040b9f9",
+      "status": "parsed"
+    }
+  ],
+  "spans": [
+    {
+      "start": "0040100c",
+      "end_exclusive": "0040103c",
+      "length": 48,
+      "kind": "delphi_vmt_header",
+      "owner": "TObject",
+      "sha256": "91f002fefbfaf9fda8cfa402444968820f9fcd3c3fd5291df8f99daea92a0141"
+    },
+    {
+      "start": "0040116d",
+      "end_exclusive": "00401175",
+      "length": 8,
+      "kind": "delphi_class_name",
+      "owner": "TObject",
+      "sha256": "73dd4abf4dab6009f7ed65e82199e872a381aba1ae8c610af49f39de86a1db61"
+    },
+    {
+      "start": "0040103c",
+      "end_exclusive": "0040116d",
+      "length": 305,
+      "kind": "delphi_method_table",
+      "owner": "TObject",
+      "sha256": "00b335a860326b646e0e7af776c2dfee705d5c6866736f87d55689d22fe9f90f"
+    },
+    {
+      "start": "004047d8",
+      "end_exclusive": "00404808",
+      "length": 48,
+      "kind": "delphi_vmt_header",
+      "owner": "Exception",
+      "sha256": "20219da09b461cd172d1d37156a745aa5ee9e684fc931b59440ac6c84a0f2c97"
+    },
+    {
+      "start": "0040481a",
+      "end_exclusive": "00404824",
+      "length": 10,
+      "kind": "delphi_class_name",
+      "owner": "Exception",
+      "sha256": "69312ab91a1782969eab14fbe58a4e50755c467f15bd0de90fe1c978ba51a779"
+    },
+    {
+      "start": "00404808",
+      "end_exclusive": "0040481a",
+      "length": 18,
+      "kind": "delphi_typeinfo",
+      "owner": "",
+      "sha256": "5e0e75f9f7b6231192ff4a625c0d84cf786c4e41922a54f0b024364f46e0e1c6"
+    },
+    {
+      "start": "00401000",
+      "end_exclusive": "00401008",
+      "length": 8,
+      "kind": "delphi_typeinfo",
+      "owner": "string",
+      "sha256": "8327bc9e2c1102184a963f5479d5a15c79ee3bd4e4295c70e5309615c5dbd51f"
+    },
+    {
+      "start": "00404828",
+      "end_exclusive": "00404858",
+      "length": 48,
+      "kind": "delphi_vmt_header",
+      "owner": "EAbort",
+      "sha256": "13ae6d4e2880ab599355c2045415bee3e9d6734364676116b7c048171315b89d"
+    },
+    {
+      "start": "00404858",
+      "end_exclusive": "0040485f",
+      "length": 7,
+      "kind": "delphi_class_name",
+      "owner": "EAbort",
+      "sha256": "b2c865d1795c677a70dc6f2f06dbc228cef9a1972b5be0e2fc87c8b37e1c025f"
+    },
+    {
+      "start": "00404864",
+      "end_exclusive": "00404894",
+      "length": 48,
+      "kind": "delphi_vmt_header",
+      "owner": "EOutOfMemory",
+      "sha256": "d34ca0506a5ad90fd512f2a1a3dd1a657aa08049a94db3957da2e5367365eaa0"
+    },
+    {
+      "start": "00404894",
+      "end_exclusive": "004048a1",
+      "length": 13,
+      "kind": "delphi_class_name",
+      "owner": "EOutOfMemory",
+      "sha256": "2b147eec1db11de319b23d1b3f730e89cdb993e97f2952889240f2a374580514"
+    },
+    {
+      "start": "004048a8",
+      "end_exclusive": "004048d8",
+      "length": 48,
+      "kind": "delphi_vmt_header",
+      "owner": "EInOutError",
+      "sha256": "3b0062d0a5f17f4e5bdfe5a5e96ad5cdfcbb9e608b6f392923754715b5ddb441"
+    },
+    {
+      "start": "004048d8",
+      "end_exclusive": "004048e4",
+      "length": 12,
+      "kind": "delphi_class_name",
+      "owner": "EInOutError",
+      "sha256": "a9b1a3a44666a15d73e321be5a19907f64fd34264ebe2ce0fb88c6840d8423bb"
+    },
+    {
+      "start": "004048e8",
+      "end_exclusive": "00404918",
+      "length": 48,
+      "kind": "delphi_vmt_header",
+      "owner": "EIntError",
+      "sha256": "b47252854825c56b4ee93c23b652a9f2fb71e7938433c49df611554c3ae554f9"
+    },
+    {
+      "start": "00404918",
+      "end_exclusive": "00404922",
+      "length": 10,
+      "kind": "delphi_class_name",
+      "owner": "EIntError",
+      "sha256": "98c39d82fc009125162491a24c25ce528f3f61fb2753b27223f8dc3978b24ade"
+    },
+    {
+      "start": "00404928",
+      "end_exclusive": "00404958",
+      "length": 48,
+      "kind": "delphi_vmt_header",
+      "owner": "EDivByZero",
+      "sha256": "4e5610df0db87f3240ed40f085106cb81683ac8db87563c648989c5249412c9f"
+    },
+    {
+      "start": "00404958",
+      "end_exclusive": "00404963",
+      "length": 11,
+      "kind": "delphi_class_name",
+      "owner": "EDivByZero",
+      "sha256": "c2f9268978f477b28eb56cac4ef1ed6b00c0e4ba4f485214d8c31819b525f6d2"
+    },
+    {
+      "start": "00404968",
+      "end_exclusive": "00404998",
+      "length": 48,
+      "kind": "delphi_vmt_header",
+      "owner": "ERangeError",
+      "sha256": "9dd875ee6e2b89be688ea4d594a427f8e8a375dbc86378f7f8043ccfbe1dfae8"
+    },
+    {
+      "start": "00404998",
+      "end_exclusive": "004049a4",
+      "length": 12,
+      "kind": "delphi_class_name",
+      "owner": "ERangeError",
+      "sha256": "5add86b52fddaf77f4177360e185b4a87a1abb4873c9d9b423b860877f634dc6"
+    },
+    {
+      "start": "004049a8",
+      "end_exclusive": "004049d8",
+      "length": 48,
+      "kind": "delphi_vmt_header",
+      "owner": "EIntOverflow",
+      "sha256": "a3b5d929e02dc44d5484d38a6d53792201b18dcc546cf4c31ce8f2b568a8b40c"
+    },
+    {
+      "start": "004049d8",
+      "end_exclusive": "004049e5",
+      "length": 13,
+      "kind": "delphi_class_name",
+      "owner": "EIntOverflow",
+      "sha256": "3eddaae8540f191fe70c411ffc0f9c3855ccb41ac655e05d9da6b62ba3b8375c"
+    },
+    {
+      "start": "004049ec",
+      "end_exclusive": "00404a1c",
+      "length": 48,
+      "kind": "delphi_vmt_header",
+      "owner": "EMathError",
+      "sha256": "e1ab8758ef06c98d48f5f8ea7c59f65ff31edea83bed15c7742e97efa6ca5277"
+    },
+    {
+      "start": "00404a1c",
+      "end_exclusive": "00404a27",
+      "length": 11,
+      "kind": "delphi_class_name",
+      "owner": "EMathError",
+      "sha256": "9d30d846b5a0dc43c4bbaeb8b389aaf9d8bc928eebb584d8bfd57b2efc68f9b8"
+    },
+    {
+      "start": "00404a2c",
+      "end_exclusive": "00404a5c",
+      "length": 48,
+      "kind": "delphi_vmt_header",
+      "owner": "EInvalidOp",
+      "sha256": "f38e2a072fda738b5998bfd4e91bb20a748077e6946df5d3e5f16ca64fdd24b4"
+    },
+    {
+      "start": "00404a5c",
+      "end_exclusive": "00404a67",
+      "length": 11,
+      "kind": "delphi_class_name",
+      "owner": "EInvalidOp",
+      "sha256": "dfc7ce3b0d4c6a7b7214957a17d7d4fe5b0462ad0257429ced4605778032cb8a"
+    },
+    {
+      "start": "00404a6c",
+      "end_exclusive": "00404a9c",
+      "length": 48,
+      "kind": "delphi_vmt_header",
+      "owner": "EZeroDivide",
+      "sha256": "e3b61f3c64964203854f1c8c70b203a33868ad0993c5ac2b7dd414f109143166"
+    },
+    {
+      "start": "00404a9c",
+      "end_exclusive": "00404aa8",
+      "length": 12,
+      "kind": "delphi_class_name",
+      "owner": "EZeroDivide",
+      "sha256": "a9cb0cf24a7826eac8913a418096681267ccf2387b8b0eb4952bb56aa605dc72"
+    },
+    {
+      "start": "00404aac",
+      "end_exclusive": "00404adc",
+      "length": 48,
+      "kind": "delphi_vmt_header",
+      "owner": "EOverflow",
+      "sha256": "21bc4d9c32e7a6d22a6a32bea6388696cb4cbaa7211d6d6d0d14648e2e30623d"
+    },
+    {
+      "start": "00404adc",
+      "end_exclusive": "00404ae6",
+      "length": 10,
+      "kind": "delphi_class_name",
+      "owner": "EOverflow",
+      "sha256": "fce3f83b23de69f29e762f888635176ad4925ca60177c26fba1782c06acbdb02"
+    },
+    {
+      "start": "00404aec",
+      "end_exclusive": "00404b1c",
+      "length": 48,
+      "kind": "delphi_vmt_header",
+      "owner": "EUnderflow",
+      "sha256": "504935b0ca0b1b63da29edfb5eeadf7b043c068b3b91ed9a4b21c0d075b5b0f5"
+    },
+    {
+      "start": "00404b1c",
+      "end_exclusive": "00404b27",
+      "length": 11,
+      "kind": "delphi_class_name",
+      "owner": "EUnderflow",
+      "sha256": "6e4fa618a8c0bd589d1ea63475f9a971ceac4a472339cc882f0750a9d19a1b02"
+    },
+    {
+      "start": "00404b2c",
+      "end_exclusive": "00404b5c",
+      "length": 48,
+      "kind": "delphi_vmt_header",
+      "owner": "EInvalidPointer",
+      "sha256": "948cdf41295fa01cbd8b3f72c9760b0274606904d9d4a28458ebe1cf57f79523"
+    },
+    {
+      "start": "00404b5c",
+      "end_exclusive": "00404b6c",
+      "length": 16,
+      "kind": "delphi_class_name",
+      "owner": "EInvalidPointer",
+      "sha256": "9917e8f5a35750a84fd5a3385e0d988b76e6e2c8b04231ad70e14dbc7bc58285"
+    },
+    {
+      "start": "00404b70",
+      "end_exclusive": "00404ba0",
+      "length": 48,
+      "kind": "delphi_vmt_header",
+      "owner": "EInvalidCast",
+      "sha256": "140929ada35b97e27ba4c1adcc8ed14c731a893c01b2e3dfdcffbae8c5146c71"
+    },
+    {
+      "start": "00404ba0",
+      "end_exclusive": "00404bad",
+      "length": 13,
+      "kind": "delphi_class_name",
+      "owner": "EInvalidCast",
+      "sha256": "faaf320a3948875f235371753d3114e03c177b34dca4a7d44363336aec1d84a7"
+    },
+    {
+      "start": "00404bb4",
+      "end_exclusive": "00404be4",
+      "length": 48,
+      "kind": "delphi_vmt_header",
+      "owner": "EConvertError",
+      "sha256": "e926a0f08cff6ad8931fb7b8edbf4e54ac62d4978949cc871efcaaecf099dda9"
+    },
+    {
+      "start": "00404be4",
+      "end_exclusive": "00404bf2",
+      "length": 14,
+      "kind": "delphi_class_name",
+      "owner": "EConvertError",
+      "sha256": "684d9fe82d0c3712b2f55495c7593c4ec2669dccf3bc7e37fa8c713cb9d093d8"
+    },
+    {
+      "start": "00404bf8",
+      "end_exclusive": "00404c28",
+      "length": 48,
+      "kind": "delphi_vmt_header",
+      "owner": "EAccessViolation",
+      "sha256": "bd3cc5a48672f0cc101f1390ddd77ad680f91e28dbd35e368942faee43aa32de"
+    },
+    {
+      "start": "00404c28",
+      "end_exclusive": "00404c39",
+      "length": 17,
+      "kind": "delphi_class_name",
+      "owner": "EAccessViolation",
+      "sha256": "f0858dc16a47ee42f32259913804114541084b36f4fcae39b32eef4272061bc3"
+    },
+    {
+      "start": "00404c40",
+      "end_exclusive": "00404c70",
+      "length": 48,
+      "kind": "delphi_vmt_header",
+      "owner": "EPrivilege",
+      "sha256": "4788f182ce84a6478e74af7dcc37560eab2f8ee7011efaaf5f270e2366f66aec"
+    },
+    {
+      "start": "00404c70",
+      "end_exclusive": "00404c7b",
+      "length": 11,
+      "kind": "delphi_class_name",
+      "owner": "EPrivilege",
+      "sha256": "0a02344850bc7fd62e28b9faa8590bebcea3afb04726ef1ca8b785a7b852ea27"
+    },
+    {
+      "start": "00404c80",
+      "end_exclusive": "00404cb0",
+      "length": 48,
+      "kind": "delphi_vmt_header",
+      "owner": "EStackOverflow",
+      "sha256": "8984023d8c584dc9ebfee2f1feeaf413cf1a4a4d06c19e74e1c1ad9ca2b83fb1"
+    },
+    {
+      "start": "00404cb0",
+      "end_exclusive": "00404cbf",
+      "length": 15,
+      "kind": "delphi_class_name",
+      "owner": "EStackOverflow",
+      "sha256": "35a1fdb0fed3a55103c892a9bc6a869f806c605dcfa703a7e480763012ed2443"
+    },
+    {
+      "start": "00404cc4",
+      "end_exclusive": "00404cf4",
+      "length": 48,
+      "kind": "delphi_vmt_header",
+      "owner": "EControlC",
+      "sha256": "cb10dfc35cc2b96eee2e92fea5278590fb3d4d1e77a78346bcd7f4fb56f77ac0"
+    },
+    {
+      "start": "00404cf4",
+      "end_exclusive": "00404cfe",
+      "length": 10,
+      "kind": "delphi_class_name",
+      "owner": "EControlC",
+      "sha256": "5113b0a79166f89dcd6e5458f2d028a13b07ba04258e663f77262e17e63d242c"
+    },
+    {
+      "start": "00404d04",
+      "end_exclusive": "00404d34",
+      "length": 48,
+      "kind": "delphi_vmt_header",
+      "owner": "EVariantError",
+      "sha256": "b557129bb044fadf55d3f4acd5cdaf5a2c5a4c1bc059d91c55f0048c14511631"
+    },
+    {
+      "start": "00404d34",
+      "end_exclusive": "00404d42",
+      "length": 14,
+      "kind": "delphi_class_name",
+      "owner": "EVariantError",
+      "sha256": "2058a4476901308f805688b8ab8337145c0a60de15f1da671af76cb3399a14f7"
+    },
+    {
+      "start": "00404d48",
+      "end_exclusive": "00404d78",
+      "length": 48,
+      "kind": "delphi_vmt_header",
+      "owner": "EExternalException",
+      "sha256": "545bb3b8fb4f9c5ccdba7749ba72bf6a750332984d82137b55b9354fbf9d135f"
+    },
+    {
+      "start": "00404d78",
+      "end_exclusive": "00404d8b",
+      "length": 19,
+      "kind": "delphi_class_name",
+      "owner": "EExternalException",
+      "sha256": "e738cc5c8a296069b517356677e58dbd02d8ccbbffede0d26f7a41cbe34a08e6"
+    },
+    {
+      "start": "00406974",
+      "end_exclusive": "004069a4",
+      "length": 48,
+      "kind": "delphi_vmt_header",
+      "owner": "EZlibError",
+      "sha256": "0e523e77ce106ac79d1915ecad5688936c42788541991e020bf5258cf153f269"
+    },
+    {
+      "start": "004069a4",
+      "end_exclusive": "004069af",
+      "length": 11,
+      "kind": "delphi_class_name",
+      "owner": "EZlibError",
+      "sha256": "61b58731c35e9765b47a390440d02b259d3f942190fc71bbe124a81b17c6cac8"
+    },
+    {
+      "start": "004069b4",
+      "end_exclusive": "004069e4",
+      "length": 48,
+      "kind": "delphi_vmt_header",
+      "owner": "EZlibDataError",
+      "sha256": "2f7dad6e39d110c8c046ea44fd37fbf06d220a45f99de3175887b65001d86cd6"
+    },
+    {
+      "start": "004069e4",
+      "end_exclusive": "004069f3",
+      "length": 15,
+      "kind": "delphi_class_name",
+      "owner": "EZlibDataError",
+      "sha256": "8eae9909ad42e54a6190e1d2a60077d6d9379c8892a550b1fe11464ea658de3f"
+    },
+    {
+      "start": "004069f8",
+      "end_exclusive": "00406a28",
+      "length": 48,
+      "kind": "delphi_vmt_header",
+      "owner": "EZlibInternalError",
+      "sha256": "626ee5ecbd1cd33204c600b92e547fd0c5f3c46342942cea5483d2dc9e529d75"
+    },
+    {
+      "start": "00406a28",
+      "end_exclusive": "00406a3b",
+      "length": 19,
+      "kind": "delphi_class_name",
+      "owner": "EZlibInternalError",
+      "sha256": "7e19cb5dcd47a7f22873a29cc192152f72c0191fadadb3b0f3a1156a9e28d860"
+    },
+    {
+      "start": "00404eb0",
+      "end_exclusive": "00404ebb",
+      "length": 11,
+      "kind": "delphi_immutable_ansi_string",
+      "owner": "%d",
+      "sha256": "d4d171af6cf28b4e803eb5d73ff1114ca3c9370d656d8d4f4c50ece5bf924583"
+    },
+    {
+      "start": "0040589c",
+      "end_exclusive": "004058a6",
+      "length": 10,
+      "kind": "delphi_immutable_ansi_string",
+      "owner": "0",
+      "sha256": "88d0134e45e18652f473f9134999aacf87bb6fc80c3a531e2d635a5dfcb002aa"
+    },
+    {
+      "start": "004058a8",
+      "end_exclusive": "004058b7",
+      "length": 15,
+      "kind": "delphi_immutable_ansi_string",
+      "owner": "m/d/yy",
+      "sha256": "d2a92add14c1346525d98111b74e54cc116546907130f411dbeee138003a518f"
+    },
+    {
+      "start": "004058b8",
+      "end_exclusive": "004058cd",
+      "length": 21,
+      "kind": "delphi_immutable_ansi_string",
+      "owner": "mmmm d, yyyy",
+      "sha256": "04c7438fb901562cc220fdd5e2287a5144d283ad30a45bbc239de5275c8be628"
+    },
+    {
+      "start": "004058d0",
+      "end_exclusive": "004058db",
+      "length": 11,
+      "kind": "delphi_immutable_ansi_string",
+      "owner": "am",
+      "sha256": "a5e90433217ded2638e92f8ce82b70bf8a42fa475608f9d5b8b47bd601c46040"
+    },
+    {
+      "start": "004058dc",
+      "end_exclusive": "004058e7",
+      "length": 11,
+      "kind": "delphi_immutable_ansi_string",
+      "owner": "pm",
+      "sha256": "62ec140cb6298a1c490794911ee55d3cc8f183949d5f63664282c8d39e25f8c6"
+    },
+    {
+      "start": "004058e8",
+      "end_exclusive": "004058f2",
+      "length": 10,
+      "kind": "delphi_immutable_ansi_string",
+      "owner": "h",
+      "sha256": "e1f0deabca3d00edbb2f9ee68e039c4bd0ede4341a48e05ddb7e84daafbb296b"
+    },
+    {
+      "start": "004058f4",
+      "end_exclusive": "004058ff",
+      "length": 11,
+      "kind": "delphi_immutable_ansi_string",
+      "owner": "hh",
+      "sha256": "47ad6cb6f96e0e6aae503311e28af305a2f18ce8d2f702ca3ef5d8b57871c291"
+    },
+    {
+      "start": "00405900",
+      "end_exclusive": "0040590e",
+      "length": 14,
+      "kind": "delphi_immutable_ansi_string",
+      "owner": " AMPM",
+      "sha256": "a5afa4d745826e6f71551cd7299b81bb368faddd88cb94af4be8bc86a0f15fbf"
+    },
+    {
+      "start": "00405910",
+      "end_exclusive": "0040591c",
+      "length": 12,
+      "kind": "delphi_immutable_ansi_string",
+      "owner": ":mm",
+      "sha256": "7ef33cb2904ff25d36eb3d2861bed57bd75cb789c3090587d7c6cd194a2e6a2b"
+    },
+    {
+      "start": "0040591c",
+      "end_exclusive": "0040592b",
+      "length": 15,
+      "kind": "delphi_immutable_ansi_string",
+      "owner": ":mm:ss",
+      "sha256": "950cadebcc58cf8fae62a4fe68855f6c03030c161a50ceb7a2c5bbf9ded2a762"
+    },
+    {
+      "start": "00406cfc",
+      "end_exclusive": "00406d22",
+      "length": 38,
+      "kind": "delphi_immutable_ansi_string",
+      "owner": "zlib: Internal error. Code %d",
+      "sha256": "8416a1690ba24fdc7c58b5139dc36531a8e25eaa117a0c60410a9f6ce4549ddf"
+    },
+    {
+      "start": "00406d24",
+      "end_exclusive": "00406d4f",
+      "length": 43,
+      "kind": "delphi_immutable_ansi_string",
+      "owner": "zlib: Compressed data is corrupted",
+      "sha256": "54c84e718e3e80f1c87c2a8c1933eab92945373149047c534969620cded09395"
+    },
+    {
+      "start": "00406fa0",
+      "end_exclusive": "00406fcb",
+      "length": 43,
+      "kind": "delphi_immutable_ansi_string",
+      "owner": "zlib: Compressed data is corrupted",
+      "sha256": "54c84e718e3e80f1c87c2a8c1933eab92945373149047c534969620cded09395"
+    },
+    {
+      "start": "00406fd4",
+      "end_exclusive": "00406ffa",
+      "length": 38,
+      "kind": "delphi_immutable_ansi_string",
+      "owner": "zlib: Internal error. Code %d",
+      "sha256": "8416a1690ba24fdc7c58b5139dc36531a8e25eaa117a0c60410a9f6ce4549ddf"
+    },
+    {
+      "start": "0040724c",
+      "end_exclusive": "00407277",
+      "length": 43,
+      "kind": "delphi_immutable_ansi_string",
+      "owner": "zlib: Compressed data is corrupted",
+      "sha256": "54c84e718e3e80f1c87c2a8c1933eab92945373149047c534969620cded09395"
+    },
+    {
+      "start": "00407278",
+      "end_exclusive": "0040729e",
+      "length": 38,
+      "kind": "delphi_immutable_ansi_string",
+      "owner": "zlib: Internal error. Code %d",
+      "sha256": "8416a1690ba24fdc7c58b5139dc36531a8e25eaa117a0c60410a9f6ce4549ddf"
+    },
+    {
+      "start": "0040b4e8",
+      "end_exclusive": "0040b4f2",
+      "length": 10,
+      "kind": "delphi_immutable_ansi_string",
+      "owner": "\\",
+      "sha256": "c102330877d5a20f6004bcb5d29f9b6b56d94926de7ec7e97afc2942146efad2"
+    },
+    {
+      "start": "0040b58c",
+      "end_exclusive": "0040b596",
+      "length": 10,
+      "kind": "delphi_immutable_ansi_string",
+      "owner": "\"",
+      "sha256": "dce9fe8d3998fc0ea21285c88467731dd3d5ca580113532e3cb1d895322331e2"
+    },
+    {
+      "start": "0040b68c",
+      "end_exclusive": "0040b698",
+      "length": 12,
+      "kind": "delphi_immutable_ansi_string",
+      "owner": "TMP",
+      "sha256": "97eb6b2966d83db9c9a28a5a3e02fcca30d6887bfe5ff375f3b0d523adfd18b7"
+    },
+    {
+      "start": "0040b698",
+      "end_exclusive": "0040b6a5",
+      "length": 13,
+      "kind": "delphi_immutable_ansi_string",
+      "owner": "TEMP",
+      "sha256": "86905c00b3a107ccb64fbc0db1516d520ae748f981606be8b38cab1d6e69f278"
+    },
+    {
+      "start": "0040b6a8",
+      "end_exclusive": "0040b6bc",
+      "length": 20,
+      "kind": "delphi_immutable_ansi_string",
+      "owner": "USERPROFILE",
+      "sha256": "d399fb7e25eb34a206a7286605b01a8c442511a4b78b568b6859c18d464fd814"
+    },
+    {
+      "start": "0040b944",
+      "end_exclusive": "0040b94e",
+      "length": 10,
+      "kind": "delphi_immutable_ansi_string",
+      "owner": "$",
+      "sha256": "de5e4af692e1abed568f39cc096056ee687ff1bbfcc7991541c1c958dbdb6403"
+    },
+    {
+      "start": "0040b980",
+      "end_exclusive": "0040b98a",
+      "length": 10,
+      "kind": "delphi_immutable_ansi_string",
+      "owner": ".",
+      "sha256": "7fba24cb2368ba8703158a716c44e380f9f719fb8f3b834d74b036a33d1de1ff"
+    },
+    {
+      "start": "0040baf0",
+      "end_exclusive": "0040bafa",
+      "length": 10,
+      "kind": "delphi_immutable_ansi_string",
+      "owner": "%",
+      "sha256": "2115c59ea8f9910a9933123c647be0504e00dfc4c3a6c8e3a66687c8b27121dc"
+    },
+    {
+      "start": "0040bb84",
+      "end_exclusive": "0040bbd4",
+      "length": 80,
+      "kind": "delphi_immutable_ansi_string",
+      "owner": "The setup files are corrupted. Please obtain a new copy of the program.",
+      "sha256": "642136d8faae2bb27467db75b8f0499ea6c13e00a03ad051f7b2ba5340b777a8"
+    },
+    {
+      "start": "0040be24",
+      "end_exclusive": "0040be30",
+      "length": 12,
+      "kind": "delphi_immutable_ansi_string",
+      "owner": "is-",
+      "sha256": "1496b49ec3fe04baecefdb020826ecfdea0d39dabe89b4f9271043f2c4293806"
+    },
+    {
+      "start": "0040c108",
+      "end_exclusive": "0040c115",
+      "length": 13,
+      "kind": "delphi_immutable_ansi_string",
+      "owner": "/SP-",
+      "sha256": "2b4f8ac68f6869d28ffaed3cbe5f0b207258d3b3846589e95e5719224ed036ea"
+    },
+    {
+      "start": "0040c118",
+      "end_exclusive": "0040c127",
+      "length": 15,
+      "kind": "delphi_immutable_ansi_string",
+      "owner": "/Lang=",
+      "sha256": "9a9050689e5ff22f134b9ebde4b75f48ad7e407ed31cf2c3c406b0dde5e140c9"
+    },
+    {
+      "start": "0040c3ec",
+      "end_exclusive": "0040c3f6",
+      "length": 10,
+      "kind": "delphi_immutable_ansi_string",
+      "owner": "\"",
+      "sha256": "dce9fe8d3998fc0ea21285c88467731dd3d5ca580113532e3cb1d895322331e2"
+    },
+    {
+      "start": "0040c3f8",
+      "end_exclusive": "0040c403",
+      "length": 11,
+      "kind": "delphi_immutable_ansi_string",
+      "owner": "\" ",
+      "sha256": "b60cbf5ab3a8db9962e27f80d777ccf7b9d8a41487d03f557c28bc7944b6dc60"
+    },
+    {
+      "start": "0040c43c",
+      "end_exclusive": "0040c48c",
+      "length": 80,
+      "kind": "delphi_immutable_ansi_string",
+      "owner": "The setup files are corrupted. Please obtain a new copy of the program.",
+      "sha256": "642136d8faae2bb27467db75b8f0499ea6c13e00a03ad051f7b2ba5340b777a8"
+    },
+    {
+      "start": "0040c57c",
+      "end_exclusive": "0040c589",
+      "length": 13,
+      "kind": "delphi_immutable_ansi_string",
+      "owner": ".tmp",
+      "sha256": "7ac9739edfbf4e7fffc7a2d6be77f86c9e54475962f2a8ffb6fc57ea5c58b1bf"
+    },
+    {
+      "start": "0040cd84",
+      "end_exclusive": "0040cd99",
+      "length": 21,
+      "kind": "delphi_immutable_ansi_string",
+      "owner": "rDlPtS06\u2021eVx",
+      "sha256": "eabe2c631792fbb7e42a77fe02dd3a1ef63410bf85c85f4bb4eec714b08586e7"
+    },
+    {
+      "start": "0040cd9c",
+      "end_exclusive": "0040cdab",
+      "length": 15,
+      "kind": "delphi_immutable_ansi_string",
+      "owner": "Win32s",
+      "sha256": "0ea8a1d2a0a451bf41b91d51297615cb29bcdbea27667ad8257923b832bbbffa"
+    },
+    {
+      "start": "0040cdac",
+      "end_exclusive": "0040cdb9",
+      "length": 13,
+      "kind": "delphi_immutable_ansi_string",
+      "owner": ".tmp",
+      "sha256": "7ac9739edfbf4e7fffc7a2d6be77f86c9e54475962f2a8ffb6fc57ea5c58b1bf"
+    },
+    {
+      "start": "0040cdd8",
+      "end_exclusive": "0040cdf5",
+      "length": 29,
+      "kind": "delphi_immutable_ansi_string",
+      "owner": "/SL4 $%x %s %d %d %s",
+      "sha256": "8d15d5bd498f64d871d066160d4fd900500233d44b7178162ecdfd0045d6b780"
+    },
+    {
+      "start": "0040b98c",
+      "end_exclusive": "0040b9f9",
+      "length": 109,
+      "kind": "delphi_typeinfo",
+      "owner": "TSetupLanguageEntry",
+      "sha256": "3aec12ed43dffe1a155c23794f1ae345b9f256390f10064333891fe2682fc031"
+    }
+  ],
+  "errors": []
+}

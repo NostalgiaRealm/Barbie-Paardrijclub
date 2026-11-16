@@ -1,0 +1,273 @@
+{
+  "module": "d3drm_dll__fc5da48d842b",
+  "source": "original/disc/DirectX/d3drm.dll",
+  "input_sha256": "fc5da48d842b259744e9b0921f7cc28a071aa023ab71f2f43e51ec2c0859f5a7",
+  "descriptors": [
+    {
+      "descriptor": 1342506864,
+      "name": "asin",
+      "arity": 1,
+      "table": 1342506880,
+      "count": 4,
+      "targets": [
+        1342451888,
+        1342456156,
+        1342456178,
+        1342456328
+      ],
+      "wrapper": 1342442048,
+      "dispatcher": 1342452571,
+      "dispatcher_name": "__ctrandisp1",
+      "header_hex": "046173696e0000000000000000010e00",
+      "proof": "MOV EDX selects Pascal-name/arity CRT descriptor then tail-jumps to named CRT trandisp helper; each 4**arity dispatch slot has an original HIGHLOW relocation to native executable bytes."
+    },
+    {
+      "descriptor": 1342506896,
+      "name": "acos",
+      "arity": 1,
+      "table": 1342506912,
+      "count": 4,
+      "targets": [
+        1342451897,
+        1342451996,
+        1342456178,
+        1342456328
+      ],
+      "wrapper": 1342442058,
+      "dispatcher": 1342452571,
+      "dispatcher_name": "__ctrandisp1",
+      "header_hex": "0461636f730000000000000000010d00",
+      "proof": "MOV EDX selects Pascal-name/arity CRT descriptor then tail-jumps to named CRT trandisp helper; each 4**arity dispatch slot has an original HIGHLOW relocation to native executable bytes."
+    },
+    {
+      "descriptor": 1342506928,
+      "name": "atan",
+      "arity": 1,
+      "table": 1342506944,
+      "count": 4,
+      "targets": [
+        1342451906,
+        1342456156,
+        1342456178,
+        1342452040
+      ],
+      "wrapper": 1342442065,
+      "dispatcher": 1342452571,
+      "dispatcher_name": "__ctrandisp1",
+      "header_hex": "046174616e0000000000000000010f00",
+      "proof": "MOV EDX selects Pascal-name/arity CRT descriptor then tail-jumps to named CRT trandisp helper; each 4**arity dispatch slot has an original HIGHLOW relocation to native executable bytes."
+    },
+    {
+      "descriptor": 1342506960,
+      "name": "atan2",
+      "arity": 2,
+      "table": 1342506976,
+      "count": 16,
+      "targets": [
+        1342451916,
+        1342452034,
+        1342456223,
+        1342452005,
+        1342452005,
+        1342452027,
+        1342456223,
+        1342452005,
+        1342456221,
+        1342456221,
+        1342456263,
+        1342456221,
+        1342452034,
+        1342452034,
+        1342456223,
+        1342456326
+      ],
+      "wrapper": 1342442072,
+      "dispatcher": 1342452187,
+      "dispatcher_name": "__ctrandisp2",
+      "header_hex": "056174616e3200000000000000021000",
+      "proof": "MOV EDX selects Pascal-name/arity CRT descriptor then tail-jumps to named CRT trandisp helper; each 4**arity dispatch slot has an original HIGHLOW relocation to native executable bytes."
+    },
+    {
+      "descriptor": 1342504560,
+      "name": "fmod",
+      "arity": 2,
+      "table": 1342504576,
+      "count": 16,
+      "targets": [
+        1342443604,
+        1342456326,
+        1342456223,
+        1342456326,
+        1342456164,
+        1342456326,
+        1342456223,
+        1342456326,
+        1342456221,
+        1342456221,
+        1342456263,
+        1342456221,
+        1342456326,
+        1342456326,
+        1342456223,
+        1342456326
+      ],
+      "wrapper": 1342443584,
+      "dispatcher": 1342452187,
+      "dispatcher_name": "__ctrandisp2",
+      "header_hex": "04666d6f640000000000000000021600",
+      "proof": "MOV EDX selects Pascal-name/arity CRT descriptor then tail-jumps to named CRT trandisp helper; each 4**arity dispatch slot has an original HIGHLOW relocation to native executable bytes."
+    },
+    {
+      "descriptor": 1342507834,
+      "name": "pow",
+      "arity": 2,
+      "table": 1342507850,
+      "count": 16,
+      "targets": [
+        1342456368,
+        1342456568,
+        1342456223,
+        1342456837,
+        1342456573,
+        1342456478,
+        1342456223,
+        1342456837,
+        1342456221,
+        1342456221,
+        1342456263,
+        1342456221,
+        1342456837,
+        1342456837,
+        1342456223,
+        1342456837
+      ],
+      "wrapper": 1342443648,
+      "dispatcher": 1342452187,
+      "dispatcher_name": "__ctrandisp2",
+      "header_hex": "03706f77000000000000000000021d00",
+      "proof": "MOV EDX selects Pascal-name/arity CRT descriptor then tail-jumps to named CRT trandisp helper; each 4**arity dispatch slot has an original HIGHLOW relocation to native executable bytes."
+    },
+    {
+      "descriptor": 1342507946,
+      "name": "log",
+      "arity": 1,
+      "table": 1342507962,
+      "count": 4,
+      "targets": [
+        1342456557,
+        1342456532,
+        1342456178,
+        1342456548
+      ],
+      "wrapper": 1342443658,
+      "dispatcher": 1342452571,
+      "dispatcher_name": "__ctrandisp1",
+      "header_hex": "036c6f67000000000000000000011a00",
+      "proof": "MOV EDX selects Pascal-name/arity CRT descriptor then tail-jumps to named CRT trandisp helper; each 4**arity dispatch slot has an original HIGHLOW relocation to native executable bytes."
+    },
+    {
+      "descriptor": 1342507914,
+      "name": "log10",
+      "arity": 1,
+      "table": 1342507930,
+      "count": 4,
+      "targets": [
+        1342456553,
+        1342456532,
+        1342456178,
+        1342456548
+      ],
+      "wrapper": 1342443668,
+      "dispatcher": 1342452571,
+      "dispatcher_name": "__ctrandisp1",
+      "header_hex": "056c6f67313000000000000000011b00",
+      "proof": "MOV EDX selects Pascal-name/arity CRT descriptor then tail-jumps to named CRT trandisp helper; each 4**arity dispatch slot has an original HIGHLOW relocation to native executable bytes."
+    },
+    {
+      "descriptor": 1342507978,
+      "name": "exp",
+      "arity": 1,
+      "table": 1342507994,
+      "count": 4,
+      "targets": [
+        1342456385,
+        1342456173,
+        1342456178,
+        1342456705
+      ],
+      "wrapper": 1342443675,
+      "dispatcher": 1342452571,
+      "dispatcher_name": "__ctrandisp1",
+      "header_hex": "03657870000000000000000000011400",
+      "proof": "MOV EDX selects Pascal-name/arity CRT descriptor then tail-jumps to named CRT trandisp helper; each 4**arity dispatch slot has an original HIGHLOW relocation to native executable bytes."
+    }
+  ],
+  "seeds": [
+    {
+      "address": 1342456368,
+      "name": "CRT_pow_case_0",
+      "descriptor": 1342507834,
+      "index": 0
+    },
+    {
+      "address": 1342456568,
+      "name": "CRT_pow_case_1",
+      "descriptor": 1342507834,
+      "index": 1
+    },
+    {
+      "address": 1342456837,
+      "name": "CRT_pow_case_15",
+      "descriptor": 1342507834,
+      "index": 15
+    },
+    {
+      "address": 1342456573,
+      "name": "CRT_pow_case_4",
+      "descriptor": 1342507834,
+      "index": 4
+    },
+    {
+      "address": 1342456478,
+      "name": "CRT_pow_case_5",
+      "descriptor": 1342507834,
+      "index": 5
+    },
+    {
+      "address": 1342456557,
+      "name": "CRT_log_case_0",
+      "descriptor": 1342507946,
+      "index": 0
+    },
+    {
+      "address": 1342456532,
+      "name": "CRT_log10_case_1",
+      "descriptor": 1342507914,
+      "index": 1
+    },
+    {
+      "address": 1342456548,
+      "name": "CRT_log10_case_3",
+      "descriptor": 1342507914,
+      "index": 3
+    },
+    {
+      "address": 1342456553,
+      "name": "CRT_log10_case_0",
+      "descriptor": 1342507914,
+      "index": 0
+    },
+    {
+      "address": 1342456385,
+      "name": "CRT_exp_case_0",
+      "descriptor": 1342507978,
+      "index": 0
+    },
+    {
+      "address": 1342456705,
+      "name": "CRT_exp_case_3",
+      "descriptor": 1342507978,
+      "index": 3
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+
+/* ==== FUN_00407998 @ 00407998 ==== 
+ * signature: undefined __stdcall FUN_00407998(void)
+ * body: 00407998-004079dd
+ */
+
+void FUN_00407998(void)
+
+{
+  int unaff_EBX;
+  int unaff_EBP;
+  int unaff_ESI;
+  int *unaff_EDI;
+  
+  *(undefined4 *)(unaff_ESI + -4) = *(undefined4 *)(unaff_EBP + -0x28);
+  DAT_0040fd4c = *(undefined4 *)(unaff_EBP + -0x1c);
+  DAT_0040fd50 = *(undefined4 *)(unaff_EBP + -0x20);
+  if ((((*unaff_EDI == -0x1f928c9d) && (unaff_EDI[4] == 3)) && (unaff_EDI[5] == 0x19930520)) &&
+     ((*(int *)(unaff_EBP + -0x24) == unaff_EBX && (*(int *)(unaff_EBP + -0x2c) != unaff_EBX)))) {
+    __abnormal_termination();
+    FUN_00407bcc((int)unaff_EDI);
+  }
+  return;
+}
+
+

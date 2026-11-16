@@ -1,0 +1,162 @@
+{
+  "module": "dplay_dll__7f3978149dd4",
+  "input_sha256": "7f3978149dd401c33ab0cf34bf776d794005dccf8307cce5006710976c6df545",
+  "records": [
+    {
+      "start": "0x60001078",
+      "end_exclusive": "0x60001084",
+      "name": "seh_scope_1078",
+      "bytes": "ffffffff8117006087170060",
+      "sha256": "e8cde339c185d1f6f15fe225284492ea7ce870b56a9b6ea9fd23c87195353189",
+      "proof": "Original MSVC scope-table record: previous try level -1, executable filter pointer, executable handler pointer. Native SEH registration pushes this exact table base; the second dpwsock record is the next level in its two-record table.",
+      "fields": [
+        "0xffffffff",
+        "0x60001781",
+        "0x60001787"
+      ],
+      "registration": [
+        "600016ab  6878100060           PUSH 0x60001078"
+      ]
+    },
+    {
+      "start": "0x60001088",
+      "end_exclusive": "0x60001094",
+      "name": "seh_scope_1088",
+      "bytes": "ffffffff0f1c0060151c0060",
+      "sha256": "26e4a12c8a6f968a2ce4ff328d493caeb2c973802a77fb1fcbfcdf3699c4cdd6",
+      "proof": "Original MSVC scope-table record: previous try level -1, executable filter pointer, executable handler pointer. Native SEH registration pushes this exact table base; the second dpwsock record is the next level in its two-record table.",
+      "fields": [
+        "0xffffffff",
+        "0x60001c0f",
+        "0x60001c15"
+      ],
+      "registration": [
+        "60001b8b  6888100060           PUSH 0x60001088"
+      ]
+    },
+    {
+      "start": "0x60001098",
+      "end_exclusive": "0x600010a4",
+      "name": "seh_scope_1098",
+      "bytes": "ffffffff272100602d210060",
+      "sha256": "b76b68c8cd883d35e7ecf96b853e169d6784701d0eaa97f008b1433119199749",
+      "proof": "Original MSVC scope-table record: previous try level -1, executable filter pointer, executable handler pointer. Native SEH registration pushes this exact table base; the second dpwsock record is the next level in its two-record table.",
+      "fields": [
+        "0xffffffff",
+        "0x60002127",
+        "0x6000212d"
+      ],
+      "registration": [
+        "6000208b  6898100060           PUSH 0x60001098"
+      ]
+    },
+    {
+      "start": "0x600010a8",
+      "end_exclusive": "0x600010b4",
+      "name": "seh_scope_10a8",
+      "bytes": "ffffffff862500608c250060",
+      "sha256": "7ba12cfb4661776ccd5fbb900df6ef4bb8c6028d09f3a3358fc89be28959cd93",
+      "proof": "Original MSVC scope-table record: previous try level -1, executable filter pointer, executable handler pointer. Native SEH registration pushes this exact table base; the second dpwsock record is the next level in its two-record table.",
+      "fields": [
+        "0xffffffff",
+        "0x60002586",
+        "0x6000258c"
+      ],
+      "registration": [
+        "600024eb  68a8100060           PUSH 0x600010a8"
+      ]
+    },
+    {
+      "start": "0x600010b8",
+      "end_exclusive": "0x600010c4",
+      "name": "seh_scope_10b8",
+      "bytes": "ffffffff122b0060182b0060",
+      "sha256": "93fb6149b8c178c130f47ec5cdeb6f6fcf8accf4ee499702a05e22e0fe13f0bb",
+      "proof": "Original MSVC scope-table record: previous try level -1, executable filter pointer, executable handler pointer. Native SEH registration pushes this exact table base; the second dpwsock record is the next level in its two-record table.",
+      "fields": [
+        "0xffffffff",
+        "0x60002b12",
+        "0x60002b18"
+      ],
+      "registration": [
+        "60002a7b  68b8100060           PUSH 0x600010b8"
+      ]
+    },
+    {
+      "start": "0x600010c8",
+      "end_exclusive": "0x600010d4",
+      "name": "seh_scope_10c8",
+      "bytes": "ffffffff812c0060872c0060",
+      "sha256": "f762ef67c3cc7815c8321cc802ed906ec1d522381525fe39e09e8930f6f0bc23",
+      "proof": "Original MSVC scope-table record: previous try level -1, executable filter pointer, executable handler pointer. Native SEH registration pushes this exact table base; the second dpwsock record is the next level in its two-record table.",
+      "fields": [
+        "0xffffffff",
+        "0x60002c81",
+        "0x60002c87"
+      ],
+      "registration": [
+        "60002bab  68c8100060           PUSH 0x600010c8"
+      ]
+    },
+    {
+      "start": "0x600010d8",
+      "end_exclusive": "0x600010e4",
+      "name": "seh_scope_10d8",
+      "bytes": "ffffffffd42f0060da2f0060",
+      "sha256": "215b3af6233442ee2a3f1e85771a640b69b365e4cbb10ad6689ec9e376cd5b0d",
+      "proof": "Original MSVC scope-table record: previous try level -1, executable filter pointer, executable handler pointer. Native SEH registration pushes this exact table base; the second dpwsock record is the next level in its two-record table.",
+      "fields": [
+        "0xffffffff",
+        "0x60002fd4",
+        "0x60002fda"
+      ],
+      "registration": [
+        "60002dbb  68d8100060           PUSH 0x600010d8"
+      ]
+    },
+    {
+      "start": "0x60001000",
+      "end_exclusive": "0x60001010",
+      "name": "interface_guid_1000",
+      "bytes": "a0e9545465dbce11921c00aa006c4972",
+      "sha256": "8646b0e98a5d97c3a3d3c04559fec52217a2a3954722d9ff33175f86d2f8d282",
+      "proof": "QueryInterface compares exactly 16 bytes at this address using MOV ECX,0x10 and REPE CMPSB.",
+      "guid": "5454e9a0-db65-11ce-921c-00aa006c4972",
+      "native_consumer": [
+        "60001356  bfe4100060           MOV EDI,0x600010e4",
+        "6000135b  b910000000           MOV ECX,0x10",
+        "60001360  8b442418             MOV EAX,dword ptr [ESP + 0x18]",
+        "60001364  8bf0                 MOV ESI,EAX",
+        "60001366  f3a6                 CMPSB.REPE ES:EDI,ESI",
+        "60001368  7427                 JZ 0x60001391",
+        "6000136a  bf00100060           MOV EDI,0x60001000",
+        "6000136f  b910000000           MOV ECX,0x10",
+        "60001374  8bf0                 MOV ESI,EAX",
+        "60001376  f3a6                 CMPSB.REPE ES:EDI,ESI",
+        "60001378  7417                 JZ 0x60001391"
+      ]
+    },
+    {
+      "start": "0x600010e4",
+      "end_exclusive": "0x600010f4",
+      "name": "interface_guid_10e4",
+      "bytes": "0000000000000000c000000000000046",
+      "sha256": "c0b8112a8998b72d19d314c4b80a0734cdd386cb917d2627cd68cc17d6080b65",
+      "proof": "QueryInterface compares exactly 16 bytes at this address using MOV ECX,0x10 and REPE CMPSB.",
+      "guid": "00000000-0000-0000-c000-000000000046",
+      "native_consumer": [
+        "60001356  bfe4100060           MOV EDI,0x600010e4",
+        "6000135b  b910000000           MOV ECX,0x10",
+        "60001360  8b442418             MOV EAX,dword ptr [ESP + 0x18]",
+        "60001364  8bf0                 MOV ESI,EAX",
+        "60001366  f3a6                 CMPSB.REPE ES:EDI,ESI",
+        "60001368  7427                 JZ 0x60001391",
+        "6000136a  bf00100060           MOV EDI,0x60001000",
+        "6000136f  b910000000           MOV ECX,0x10",
+        "60001374  8bf0                 MOV ESI,EAX",
+        "60001376  f3a6                 CMPSB.REPE ES:EDI,ESI",
+        "60001378  7417                 JZ 0x60001391"
+      ]
+    }
+  ]
+}

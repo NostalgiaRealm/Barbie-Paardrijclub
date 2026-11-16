@@ -1,0 +1,36 @@
+{
+  "source": {
+    "type": "SMKI",
+    "id": 24,
+    "directory_type_order": 3,
+    "directory_member_order": 20,
+    "directory_entry_offset": 4198412,
+    "offset": 10963,
+    "size": 18,
+    "sha256": "bb34770516de3d1ca917b9ecc15ad3dcfb15464f7bec5b87f8a4fa8629f9fb55",
+    "name": "Lilly7",
+    "extracted_path": "original-game-decompiled/authored-content/archives/leapfrog/members/SMKI_00000018.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/leapfrog.omt",
+    "archive_sha256": "3b62f2dc8e59774984218735c2b2d1ee5c084c6ce9101ce719bd696e95d44595"
+  },
+  "format": "ordered image metadata triples; unsigned16, unsigned16, signed16; big-endian",
+  "native_parser": "0x00451d30",
+  "entries": [
+    {
+      "field_0": 70,
+      "field_1": 67,
+      "field_2": 8
+    },
+    {
+      "field_0": 68,
+      "field_1": 65,
+      "field_2": 8
+    },
+    {
+      "field_0": 72,
+      "field_1": 69,
+      "field_2": 8
+    }
+  ],
+  "semantics": "First two values copied to loaded frame +0x52/+0x54. Third value read by native parser and discarded. Exact numeric values retained without inventing additional actions."
+}

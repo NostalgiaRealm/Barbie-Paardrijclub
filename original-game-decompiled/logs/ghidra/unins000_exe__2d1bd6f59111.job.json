@@ -1,0 +1,148 @@
+{
+  "id": "unins000_exe__2d1bd6f59111",
+  "input": "original/installed/unins000.exe",
+  "sha256": "2d1bd6f59111be067ebcf14b618bebcd97da627004d8b67bc33a1c70ae875116",
+  "rc": 0,
+  "seconds": 6.2,
+  "command": [
+    "systemd-run",
+    "--user",
+    "--scope",
+    "-q",
+    "-p",
+    "MemoryMax=6G",
+    "-p",
+    "MemorySwapMax=0",
+    "env",
+    "GHIDRA_HEADLESS_MAXMEM=2G",
+    "/home/rick/.local/bin/ghidra-headless",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/analysis-projects/unins000_exe__2d1bd6f59111",
+    "analysis",
+    "-import",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/installed/unins000.exe",
+    "-overwrite",
+    "-scriptPath",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra",
+    "-preScript",
+    "ConfigureAnalysis.java",
+    "standard",
+    "-max-cpu",
+    "4",
+    "-analysisTimeoutPerFile",
+    "7200",
+    "-postScript",
+    "RecoverGaps.java",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/unins000_exe__2d1bd6f59111",
+    "1",
+    "-postScript",
+    "ExportModule.java",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/unins000_exe__2d1bd6f59111",
+    "1",
+    "2"
+  ],
+  "signature": {
+    "sha256": "2d1bd6f59111be067ebcf14b618bebcd97da627004d8b67bc33a1c70ae875116",
+    "scripts": {
+      "ConfigureAnalysis.java": "42d2dfcbdefbe197bc5cc2b94389d141bc4e44e05ce9d9990e40dccfbeb87354",
+      "ExportModule.java": "716a24ffbf56b3fb191213a421dce052b82ddeaab2444b7adcec161f31487856",
+      "RecoverGaps.java": "fbb4836468c74472998d1b7e47ca33dfa348ab73c45d25def56c6301186fc4d6",
+      "SplitNonCode.java": "4c23c733ec9b0279b48c3a2aba0a7fb1a751653cad78d52b633bd51524c4020e"
+    },
+    "analysis_mode": "standard"
+  },
+  "complete_export": true,
+  "summary": {
+    "program": "unins000.exe",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "borlanddelphi",
+    "image_base": "00400000",
+    "ghidra_version": "12.1.4",
+    "functions": 1,
+    "decompiled": 1,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 43,
+    "instructions": 138,
+    "executable_bytes": 32768,
+    "executable_bytes_without_instructions": 32435,
+    "gap_padding_bytes": 7,
+    "gap_defined_data_bytes": 32428,
+    "gap_ambiguous_bytes": 0,
+    "instruction_bytes_outside_functions": 0,
+    "unreachable_after_noreturn_regions": 0,
+    "unreachable_after_noreturn_bytes": 0,
+    "error_bookmarks": 1
+  },
+  "initial_summary": {
+    "program": "unins000.exe",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "borlanddelphi",
+    "image_base": "00400000",
+    "ghidra_version": "12.1.4",
+    "functions": 1,
+    "decompiled": 1,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 45,
+    "instructions": 138,
+    "executable_bytes": 32768,
+    "executable_bytes_without_instructions": 32435,
+    "gap_padding_bytes": 7,
+    "gap_defined_data_bytes": 0,
+    "gap_ambiguous_bytes": 19666,
+    "instruction_bytes_outside_functions": 0,
+    "unreachable_after_noreturn_regions": 0,
+    "unreachable_after_noreturn_bytes": 0,
+    "error_bookmarks": 1
+  },
+  "post_corrections": [
+    {
+      "tag": "upx-verified-layers",
+      "input_snapshots": [
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/upx-layer-evidence/unins000_exe__2d1bd6f59111/data-ranges.tsv",
+          "snapshot": "correction-inputs/data-0-data-ranges.tsv",
+          "sha256": "5ae393baef58ae84e7ec7b9dfbf645f90ff712e0df873923a9ba0f59b868c317"
+        },
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/upx-layer-evidence/unins000_exe__2d1bd6f59111/seeds.tsv",
+          "snapshot": "correction-inputs/seeds-0-seeds.tsv",
+          "sha256": "08fd8c54e560315efdcf64283af388b453a2b83044e61a4a4d6d91d4ebd9cb04"
+        }
+      ],
+      "inputs": {
+        "data": [
+          "inventory/upx-layer-evidence/unins000_exe__2d1bd6f59111/data-ranges.tsv"
+        ],
+        "code": [],
+        "seeds": "inventory/upx-layer-evidence/unins000_exe__2d1bd6f59111/seeds.tsv"
+      },
+      "log": "logs/ghidra/unins000_exe__2d1bd6f59111.upx-verified-layers.log",
+      "summary": {
+        "program": "unins000.exe",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "borlanddelphi",
+        "image_base": "00400000",
+        "ghidra_version": "12.1.4",
+        "functions": 1,
+        "decompiled": 1,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 43,
+        "instructions": 138,
+        "executable_bytes": 32768,
+        "executable_bytes_without_instructions": 32435,
+        "gap_padding_bytes": 7,
+        "gap_defined_data_bytes": 32428,
+        "gap_ambiguous_bytes": 0,
+        "instruction_bytes_outside_functions": 0,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 1
+      }
+    }
+  ]
+}

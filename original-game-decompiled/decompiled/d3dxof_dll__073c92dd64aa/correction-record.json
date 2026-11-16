@@ -1,0 +1,58 @@
+{
+  "tag": "directx-final-r6",
+  "input_snapshots": [
+    {
+      "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/directx-recovery/d3dxof_dll__073c92dd64aa/specific-data.tsv",
+      "snapshot": "correction-inputs/data-0-specific-data.tsv",
+      "sha256": "d25a7ff649f9ae42709bcfd782b873193d534b5e67e6aef60024ee57b2a64d3c"
+    },
+    {
+      "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/directx-recovery/d3dxof_dll__073c92dd64aa/final-alignment.tsv",
+      "snapshot": "correction-inputs/data-1-final-alignment.tsv",
+      "sha256": "20a57b77ecd871a762c0f4d5bf88fd102183e1f555b8b81b631e913361c20ef3"
+    },
+    {
+      "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/directx-recovery/d3dxof_dll__073c92dd64aa/termination-joins.tsv",
+      "snapshot": "correction-inputs/join-0-termination-joins.tsv",
+      "sha256": "9f3c5e6b9e0a99da4f7851aae584f91ec0cf66b5479d8f114d80cbcc18e41f52"
+    },
+    {
+      "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/directx-recovery/d3dxof_dll__073c92dd64aa/specific-join.tsv",
+      "snapshot": "correction-inputs/join-1-specific-join.tsv",
+      "sha256": "4179080744b5e9ae884db956b70c01f585bd652a5a77a49f2825840ba8d759dd"
+    }
+  ],
+  "inputs": {
+    "data": [
+      "inventory/directx-recovery/d3dxof_dll__073c92dd64aa/specific-data.tsv",
+      "inventory/directx-recovery/d3dxof_dll__073c92dd64aa/final-alignment.tsv"
+    ],
+    "code": [],
+    "seeds": null,
+    "dispatch": null
+  },
+  "log": "logs/ghidra/d3dxof_dll__073c92dd64aa.directx-final-r6.log",
+  "summary": {
+    "program": "d3dxof.dll",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "windows",
+    "image_base": "58880000",
+    "ghidra_version": "12.1.4",
+    "functions": 458,
+    "decompiled": 458,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 285,
+    "instructions": 28272,
+    "executable_bytes": 84992,
+    "executable_bytes_without_instructions": 5608,
+    "gap_padding_bytes": 3361,
+    "gap_defined_data_bytes": 2247,
+    "gap_ambiguous_bytes": 0,
+    "instruction_bytes_outside_functions": 0,
+    "unreachable_after_noreturn_regions": 0,
+    "unreachable_after_noreturn_bytes": 0,
+    "error_bookmarks": 13
+  }
+}

@@ -1,0 +1,28 @@
+HC script v5: None
+Source: original-game-decompiled/original/disc/Resources/race.omt SCR / None, offset 0x4db0b
+SHA-256: 7f797150ad11e4787b145ce7c8bcb705c085ee8257be42ad482457627e07dbe1
+Reconstructed bytecode disassembly. Native opcode names are analyst labels.
+
+0008: PUSH_SYMBOL_INDEX 1 ('', type 1) ; handler 0x459e1e in 0x459cf0
+000c: PUSH_SYMBOL_INDEX 0 ('competitor', type 2) ; handler 0x459e1e in 0x459cf0
+0010: ASSIGN_STRING ; handler 0x45a591 in 0x45a570
+0012: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0014: PUSH_SYMBOL_INDEX 2 ('initCRace', type 1) ; handler 0x459e1e in 0x459cf0
+0018: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+001a: PUSH_FLOAT32 500 ; handler 0x459db5 in 0x459cf0
+0020: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+0022: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0028: PUSH_SYMBOL_INDEX 0 ('competitor', type 2) ; handler 0x459e1e in 0x459cf0
+002c: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0032: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+0034: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+003a: PUSH_SYMBOL_INDEX 0 ('competitor', type 2) ; handler 0x459e1e in 0x459cf0
+003e: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0044: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+
+SYMBOL TABLE
+  0: type=2 name='competitor'
+  1: type=1 name=''
+  2: type=1 name='initCRace'
+
+Bytes after parsed symbol table: 0; preserved in JSON/raw member, not executed as part of declared bytecode.

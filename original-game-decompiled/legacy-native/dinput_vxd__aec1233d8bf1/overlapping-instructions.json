@@ -1,0 +1,22 @@
+[
+  {
+    "instruction": {
+      "address": 1049491,
+      "size": 1,
+      "bytes": "f9",
+      "mnemonic": "stc",
+      "operands": "",
+      "bits": 32
+    },
+    "overlaps": [
+      {
+        "address": 1049490,
+        "size": 2,
+        "bytes": "a8f9",
+        "mnemonic": "test",
+        "operands": "al, 0xf9",
+        "bits": 32
+      }
+    ]
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "module": "setup-engine-packed_exe__044c41ce4e03",
+  "packed_sha256": "044c41ce4e03bc0a45c9b5361e8a4b47a317a65b9491fe91db96880ae73db122",
+  "entry": "004a0390",
+  "native_transfer_instruction": "004a04fb",
+  "restored_entry": "00479e34",
+  "corresponding_unpacked_module": "setup-engine_exe__8e6361273d40",
+  "unpacked_sha256": "8e6361273d4023693458b7d722633f243ad16f1efc0ee2c7e02f17a54794bb0a",
+  "target_export": "decompiled/setup-engine_exe__8e6361273d40/functions/00479e34_entry.c",
+  "decoder_emulation_proof": "inventory/upx-layer-evidence/setup-engine-packed_exe__044c41ce4e03/proof.json",
+  "boundary": "The packed-file analysis contains compressed bytes at the future entry address. Original stub decompresses and filters the bytes before its final JMP. The one halt_baddata in generated C is this runtime-restored-code boundary, not an unexported native stub instruction. Decoder/filter checksums and restored executable section byte identity are verified independently. Both original states remain separately indexed.",
+  "bookmark_dispositions": [
+    {
+      "address": "0048eb95",
+      "category": "Bad Instruction",
+      "comment": "Could not follow disassembly flow into non-existing memory at 9feca991 (flow from 0048eb95)",
+      "reason": "Obsolete attempt to decode compressed bytes, or future restored entry in packed-address state; exact compressed-range data definition and unpacked-peer export supersede it."
+    },
+    {
+      "address": "0048fc31",
+      "category": "Bad Instruction",
+      "comment": "Could not follow disassembly flow into non-existing memory at 8c451321 (flow from 0048fc31)",
+      "reason": "Obsolete attempt to decode compressed bytes, or future restored entry in packed-address state; exact compressed-range data definition and unpacked-peer export supersede it."
+    },
+    {
+      "address": "0049c8ab",
+      "category": "Bad Instruction",
+      "comment": "Failed to disassemble at 0049c8ab due to conflicting data at 0049c8ab (flow from 0049c8a5)",
+      "reason": "Obsolete attempt to decode compressed bytes, or future restored entry in packed-address state; exact compressed-range data definition and unpacked-peer export supersede it."
+    },
+    {
+      "address": "0049d97c",
+      "category": "Bad Instruction",
+      "comment": "Failed to disassemble at 0049d97c due to conflicting data at 0049d97c (flow from 0049d97b)",
+      "reason": "Obsolete attempt to decode compressed bytes, or future restored entry in packed-address state; exact compressed-range data definition and unpacked-peer export supersede it."
+    },
+    {
+      "address": "00479e34",
+      "category": "Bad Instruction",
+      "comment": "Failed to disassemble at 00479e34 due to conflicting data at 0046d000 (flow from 004a04fb)",
+      "reason": "Obsolete attempt to decode compressed bytes, or future restored entry in packed-address state; exact compressed-range data definition and unpacked-peer export supersede it."
+    },
+    {
+      "address": "00479f13",
+      "category": "Bad Instruction",
+      "comment": "Unable to resolve constructor at 00479f13 (flow from 00479eb0)",
+      "reason": "Obsolete attempt to decode compressed bytes, or future restored entry in packed-address state; exact compressed-range data definition and unpacked-peer export supersede it."
+    }
+  ]
+}

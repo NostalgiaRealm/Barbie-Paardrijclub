@@ -1,0 +1,25 @@
+Reconstructed HC script 'TMoment2' (analysis pseudocode)
+Source: original-game-decompiled/original/disc/Resources/trails.omt SCR/5; SHA-256 381086606d566cbf1b12bd6f8b8135614e6b976eb11df18a4f10a072408bac60
+Types/branch targets derive from original v5 bytecode. Actions link to native handlers.
+Reachability and playback are not established by this disassembly.
+
+  strvar['hTMoment2'] = ''  # opcode @0010, native 0x45a591
+  var['fancy'] = 0  # opcode @001e, native 0x459f5f
+  send_event_to_owner(event='initTMoment2')  # opcode @0026, native 0x45b746
+  if not (var['fancy']): goto L004a  # opcode @0030, native 0x459e72
+  start_animation_sequence(wait=0, animation='fTMoment2', sequence=0)  # opcode @0042, native 0x45a88f
+  goto L004a  # opcode @0048, native 0x459eaf
+L004a:
+  start_animation_sequence(wait=0, animation='bTMoment2', sequence=0)  # opcode @005a, native 0x45a88f
+  start_animation_sequence(wait=0, animation='sTMoment2', sequence=0)  # opcode @006c, native 0x45a88f
+  start_animation_sequence(wait=1, animation=symbol[0:'hTMoment2'], sequence=0)  # opcode @007e, native 0x45a88f
+  start_animation_sequence(wait=0, animation='bTMoment2', sequence=1)  # opcode @0090, native 0x45a88f
+  start_animation_sequence(wait=0, animation='sTMoment2', sequence=1)  # opcode @00a2, native 0x45a88f
+  start_animation_sequence(wait=1, animation=symbol[0:'hTMoment2'], sequence=1)  # opcode @00b4, native 0x45a88f
+  start_animation_sequence(wait=0, animation='bTMoment2', sequence=2)  # opcode @00c6, native 0x45a88f
+  start_animation_sequence(wait=0, animation='sTMoment2', sequence=2)  # opcode @00d8, native 0x45a88f
+  start_animation_sequence(wait=1, animation=symbol[0:'hTMoment2'], sequence=2)  # opcode @00ea, native 0x45a88f
+  start_animation_sequence(wait=0, animation='bTMoment2', sequence=3)  # opcode @00fc, native 0x45a88f
+  start_animation_sequence(wait=0, animation='sTMoment2', sequence=3)  # opcode @010e, native 0x45a88f
+  start_animation_sequence(wait=1, animation=symbol[0:'hTMoment2'], sequence=3)  # opcode @0120, native 0x45a88f
+  END

@@ -1,0 +1,164 @@
+address,length,type,value,referenced_from_functions
+00404070,40,string,DirectPlay Server (C) Microsoft 1997,
+004040c8,13,TerminatedCString,DPLAYSVR.EXE,004040ac;004040bc;004040c0;004040c4
+00405038,7,string,socket,00401300
+00405048,11,string,setsockopt,00401300
+00405054,12,string,closesocket,00401300
+00405060,10,string,inet_ntoa,00401300
+0040506c,9,string,recvfrom,00401300
+00405078,7,string,sendto,00401300
+00405080,12,string,gethostname,00401300
+0040508c,14,string,gethostbyname,00401300
+0040509c,16,string,WSAGetLastError,00401300
+004050ac,11,string,WSAStartup,00401300
+004050b8,12,string,wsock32.dll,00401300
+004050c8,18,string,DPlayHelpWndClass,00401730;00401797
+004050dc,23,string,RegisterServiceProcess,004018b0
+004050f4,13,string,kernel32.dll,004018b0
+00405104,19,string,__DPHelpAckEvent__,004018f0
+00405118,16,string,__DPHelpEvent__,004018f0
+00405128,16,string,__DPHelpMutex__,004018f0
+00405138,17,string,__DPHelpShared__,004018f0
+0040514c,23,string,__DPHelpStartupEvent__,004018f0
+004054a4,16,string,runtime error ,
+004054b8,16,string,"TLOSS error
+",
+004054c8,16,string,"SING error
+",
+004054d8,16,string,"DOMAIN error
+",
+004054e8,56,string,"R6027
+- not enough space for lowio initialization
+",
+00405520,56,string,"R6026
+- not enough space for stdio initialization
+",
+00405558,40,string,"R6025
+- pure virtual function call
+",
+00405580,56,string,"R6024
+- not enough space for _onexit/atexit table
+",
+004055b8,44,string,"R6019
+- unable to open console device
+",
+004055e4,36,string,"R6018
+- unexpected heap error
+",
+00405608,48,string,"R6017
+- unexpected multithread lock error
+",
+00405638,44,string,"R6016
+- not enough space for thread data
+",
+00405664,36,string,"
+abnormal program termination
+",
+00405688,44,string,"R6009
+- not enough space for environment
+",00402dd0;0040571c
+004056b4,44,string,"R6008
+- not enough space for arguments
+",
+004056e0,40,string,"R6002
+- floating point not loaded
+",
+00405794,37,string,Microsoft Visual C++ Runtime Library,00402dd0
+004057c0,28,string,"Runtime Error!
+
+Program: ",00402dd0
+004057e0,24,string,<program name unknown>,00402dd0
+00405af0,19,string,GetLastActivePopup,00403260
+00405b04,16,string,GetActiveWindow,00403260
+00405b14,12,string,MessageBoxA,00403260
+00405b20,11,string,user32.dll,00403260
+00405dc0,40,string,"Assertion failed: %s, file %s, line %d
+",
+00405f78,14,unicode,(null),00405f94
+00405f88,7,string,(null),00405f90
+00408262,11,TerminatedCString,ExitThread,
+00408270,21,TerminatedCString,LeaveCriticalSection,
+00408288,21,TerminatedCString,EnterCriticalSection,
+004082a0,12,TerminatedCString,FreeLibrary,
+004082ae,15,TerminatedCString,GetProcAddress,
+004082c0,13,TerminatedCString,LoadLibraryA,
+004082d0,13,TerminatedCString,CreateThread,
+004082e0,12,TerminatedCString,CloseHandle,
+004082ee,20,TerminatedCString,WaitForSingleObject,
+00408304,12,TerminatedCString,OpenProcess,
+00408312,9,TerminatedCString,SetEvent,
+0040831e,16,TerminatedCString,UnmapViewOfFile,
+00408330,20,TerminatedCString,GetCurrentProcessId,
+00408346,17,TerminatedCString,TerminateProcess,
+0040835a,18,TerminatedCString,GetCurrentProcess,
+0040836e,14,TerminatedCString,MapViewOfFile,
+0040837e,26,TerminatedCString,InitializeCriticalSection,
+0040839a,13,TerminatedCString,CreateMutexA,
+004083aa,19,TerminatedCString,CreateFileMappingA,
+004083c0,13,TerminatedCString,CreateEventA,
+004083d0,21,TerminatedCString,SetCurrentDirectoryA,
+004083e8,20,TerminatedCString,GetSystemDirectoryA,
+004083fe,10,TerminatedCString,HeapAlloc,
+0040840a,9,TerminatedCString,HeapFree,
+00408416,12,TerminatedCString,HeapReAlloc,
+00408424,11,TerminatedCString,HeapCreate,
+00408430,13,TerminatedCString,KERNEL32.dll,
+00408440,15,TerminatedCString,DefWindowProcA,
+00408452,17,TerminatedCString,DispatchMessageA,
+00408466,17,TerminatedCString,TranslateMessage,
+0040847a,12,TerminatedCString,GetMessageA,
+00408488,16,TerminatedCString,CreateWindowExA,
+0040849a,15,TerminatedCString,RegisterClassA,
+004084aa,11,TerminatedCString,USER32.dll,
+004084b8,15,TerminatedCString,GetStockObject,
+004084c8,10,TerminatedCString,GDI32.dll,
+004084d4,17,TerminatedCString,GetModuleHandleA,
+004084e8,16,TerminatedCString,GetStartupInfoA,
+004084fa,16,TerminatedCString,GetCommandLineA,
+0040850c,11,TerminatedCString,GetVersion,
+0040851a,12,TerminatedCString,ExitProcess,
+00408528,10,TerminatedCString,RtlUnwind,
+00408534,25,TerminatedCString,UnhandledExceptionFilter,
+00408550,19,TerminatedCString,GetModuleFileNameA,
+00408566,24,TerminatedCString,FreeEnvironmentStringsA,
+00408580,22,TerminatedCString,GetEnvironmentStrings,
+00408598,24,TerminatedCString,FreeEnvironmentStringsW,
+004085b2,23,TerminatedCString,GetEnvironmentStringsW,
+004085cc,20,TerminatedCString,WideCharToMultiByte,
+004085e2,10,TerminatedCString,GetCPInfo,
+004085ee,7,TerminatedCString,GetACP,
+004085f8,9,TerminatedCString,GetOEMCP,
+00408604,15,TerminatedCString,SetHandleCount,
+00408616,12,TerminatedCString,GetFileType,
+00408624,13,TerminatedCString,GetStdHandle,
+00408634,22,TerminatedCString,DeleteCriticalSection,
+0040864c,19,TerminatedCString,GetCurrentThreadId,
+00408662,12,TerminatedCString,TlsSetValue,
+00408670,9,TerminatedCString,TlsAlloc,
+0040867c,13,TerminatedCString,SetLastError,
+0040868c,12,TerminatedCString,TlsGetValue,
+0040869a,13,TerminatedCString,GetLastError,
+004086aa,10,TerminatedCString,WriteFile,
+004086b6,17,TerminatedCString,FlushFileBuffers,
+004086ca,13,TerminatedCString,SetStdHandle,
+004086da,15,TerminatedCString,SetFilePointer,
+004090c2,30,TerminatedUnicode,StringFileInfo,
+004090e6,18,TerminatedUnicode,040904E4,
+004090fe,24,TerminatedUnicode,CompanyName,
+00409118,44,TerminatedUnicode,Microsoft Corporation,
+0040914a,32,TerminatedUnicode,FileDescription,
+0040916c,58,TerminatedUnicode,Microsoft DirectPlay Server ,
+004091ae,24,TerminatedUnicode,FileVersion,
+004091c8,26,TerminatedUnicode,4.05.00.0155,
+004091ea,26,TerminatedUnicode,InternalName,
+00409204,26,TerminatedUnicode,dplaysvr.exe,
+00409226,30,TerminatedUnicode,LegalCopyright,
+00409244,76,TerminatedUnicode,Copyright © Microsoft Corp. 1994-1997,
+00409296,34,TerminatedUnicode,OriginalFilename,
+004092b8,26,TerminatedUnicode,dplaysvr.exe,
+004092da,24,TerminatedUnicode,ProductName,
+004092f4,72,TerminatedUnicode,Microsoft® DirectX for Windows®  95,
+00409342,30,TerminatedUnicode,ProductVersion,
+00409360,26,TerminatedUnicode,4.05.00.0155,
+00409382,24,TerminatedUnicode,VarFileInfo,
+004093a2,24,TerminatedUnicode,Translation,

@@ -1,0 +1,108 @@
+{
+  "cases": [
+    {
+      "module": "dplay_dll__7f3978149dd4",
+      "input_sha256": "7f3978149dd401c33ab0cf34bf776d794005dccf8307cce5006710976c6df545",
+      "owner": "600024e0",
+      "warning_address": "600025a3",
+      "status": "resolved",
+      "disposition": "covered-in-original-SEH-handler-context",
+      "evidence": "inventory/auxiliary-flow-evidence/directplay/README.md",
+      "canonical_export_files": [
+        {
+          "address": "600024e0",
+          "path": "decompiled/dplay_dll__7f3978149dd4/functions/600024e0_FUN_600024e0.c",
+          "sha256": "bbc8c68b4a8fcdea2d2024b54f471ee84f0730e1a2b43de1d31f4df646007a91"
+        },
+        {
+          "address": "60002586",
+          "path": "decompiled/dplay_dll__7f3978149dd4/functions/60002586_FUN_60002586.c",
+          "sha256": "24bfea9b9099348590c0e83932806a120a82b2a4558654d7e1d77bdc9ab81e34"
+        },
+        {
+          "address": "6000258c",
+          "path": "decompiled/dplay_dll__7f3978149dd4/functions/6000258c_FUN_6000258c.c",
+          "sha256": "13de937de262abc5e200c69f8988fdb5ec60e6b46c85d73022260f91f743586e"
+        }
+      ],
+      "checks": {
+        "filter_returns_one": true,
+        "handler_retains_unlock": true,
+        "handler_retains_invalid_argument_return": true
+      }
+    },
+    {
+      "module": "dplayx_dll__d31af8884552",
+      "input_sha256": "d31af8884552fd839661df03b16c0205d35ecdc610e278c2c12c616f28f38924",
+      "owner": "7004ea70",
+      "warning_address": "7004ec97",
+      "status": "resolved",
+      "disposition": "recovered-original-output-argument-and-cleanup",
+      "evidence": "inventory/auxiliary-flow-evidence/directplay/README.md",
+      "canonical_export_files": [
+        {
+          "address": "7004ea70",
+          "path": "decompiled/dplayx_dll__d31af8884552/functions/7004ea70_FUN_7004ea70.c",
+          "sha256": "631633879c1336a651c40feb7b67826515772ac4c3329842d30a2bff0ed170c1"
+        },
+        {
+          "address": "7004ea96",
+          "path": "decompiled/dplayx_dll__d31af8884552/functions/7004ea96_FUN_7004ea96.c",
+          "sha256": "9c1581f1a6dec8c709bd5992077b4e4c8ddcf720df8b84ba6fb14e42f0ecaeac"
+        },
+        {
+          "address": "7005a110",
+          "path": "decompiled/dplayx_dll__d31af8884552/functions/7005a110_FUN_7005a110.c",
+          "sha256": "871e1e1ef6f05ef92a4edb7b049739e72e6cd5b58d457f432c10925ea718dab3"
+        },
+        {
+          "address": "7005a000",
+          "path": "decompiled/dplayx_dll__d31af8884552/functions/7005a000_FUN_7005a000.c",
+          "sha256": "9329aea0854422eb8d7d658b7024b55cbdb748af706c15d6bd271e6d46ff0816"
+        }
+      ],
+      "checks": {
+        "owner_passes_output_local": true,
+        "owner_conditionally_frees_output": true,
+        "fragment_retains_free": true,
+        "removed_block_diagnostic_absent": true,
+        "helper_two_argument_cdecl": true,
+        "helper_forwards_output": true,
+        "wrapper_keeps_result_and_three_args": true
+      }
+    },
+    {
+      "module": "dplayx_dll__d31af8884552",
+      "input_sha256": "d31af8884552fd839661df03b16c0205d35ecdc610e278c2c12c616f28f38924",
+      "owner": "70055fe0",
+      "warning_address": "7005608d",
+      "status": "resolved",
+      "disposition": "proven-infeasible-in-owner-context-zero-EBP",
+      "evidence": "inventory/auxiliary-flow-evidence/directplay/README.md",
+      "canonical_export_files": [
+        {
+          "address": "70055fe0",
+          "path": "decompiled/dplayx_dll__d31af8884552/functions/70055fe0_FUN_70055fe0.c",
+          "sha256": "53cafafbe7917f5788bcc0cd3ff09c5a42093011c7dd8deca1dcfa2f0b59f12c"
+        },
+        {
+          "address": "70057c00",
+          "path": "decompiled/dplayx_dll__d31af8884552/functions/70057c00_FUN_70057c00.c",
+          "sha256": "1a6b7c12deb083329becb72a88f70cadbe4b65b1a06b700c98fd5b34e1cf89b1"
+        },
+        {
+          "address": "700488a0",
+          "path": "decompiled/dplayx_dll__d31af8884552/functions/700488a0_FUN_700488a0.c",
+          "sha256": "16d6552565c8a7b21e63f6637a7b64f43452bdeb6d03f59588efb275140b3bdf"
+        }
+      ],
+      "checks": {
+        "raw_source_and_CFG_proof_retained": true,
+        "only_specific_context_is_dispositioned": true
+      }
+    }
+  ],
+  "correction_owner": "reference_recomp",
+  "promoted_tag": "native-allocation-abi-verified",
+  "project_writes_by_this_analysis": false
+}

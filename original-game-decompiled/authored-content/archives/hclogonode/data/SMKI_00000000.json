@@ -1,0 +1,31 @@
+{
+  "source": {
+    "type": "SMKI",
+    "id": 0,
+    "directory_type_order": 6,
+    "directory_member_order": 0,
+    "directory_entry_offset": 899244,
+    "offset": 32345,
+    "size": 12,
+    "sha256": "2ea707b285ef04da62552459de6623230e80761b37ee3ed4fa733eaf305b0ac7",
+    "name": "splash",
+    "extracted_path": "original-game-decompiled/authored-content/archives/hclogonode/members/SMKI_00000000.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/hclogonode.omt",
+    "archive_sha256": "9416878fbb1b3f10cb3d5bc08b63fdc01d5c84a59e5112bccc2f13e4e9998428"
+  },
+  "format": "ordered image metadata triples; unsigned16, unsigned16, signed16; big-endian",
+  "native_parser": "0x00451d30",
+  "entries": [
+    {
+      "field_0": 640,
+      "field_1": 480,
+      "field_2": 8
+    },
+    {
+      "field_0": 640,
+      "field_1": 480,
+      "field_2": 8
+    }
+  ],
+  "semantics": "First two values copied to loaded frame +0x52/+0x54. Third value read by native parser and discarded. Exact numeric values retained without inventing additional actions."
+}

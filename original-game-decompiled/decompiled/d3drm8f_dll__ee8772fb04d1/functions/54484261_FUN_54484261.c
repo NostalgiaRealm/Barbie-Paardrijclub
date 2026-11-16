@@ -1,0 +1,15 @@
+
+/* ==== FUN_54484261 @ 54484261 ==== 
+ * signature: uint __fastcall FUN_54484261(undefined4 param_1, undefined2 param_2)
+ * body: 54484261-5448426a
+ */
+
+uint __fastcall FUN_54484261(undefined4 param_1,undefined2 param_2)
+
+{
+  undefined4 in_EAX;
+  
+  return CONCAT22((ushort)((uint)in_EAX >> 0x1b),param_2) >> 6;
+}
+
+

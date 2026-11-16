@@ -1,0 +1,50 @@
+{
+  "tag": "native-allocation-abi-verified",
+  "input_snapshots": [
+    {
+      "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/auxiliary-output-abis/dplayx-functions.tsv",
+      "snapshot": "correction-inputs/function-prototypes-0-dplayx-functions.tsv",
+      "sha256": "d6f6b08cf71f3150da4b4dc148afbf2f10d733f55041abf3dda71619da1141fc"
+    },
+    {
+      "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/auxiliary-output-abis/dplayx-calls.tsv",
+      "snapshot": "correction-inputs/call-prototypes-0-dplayx-calls.tsv",
+      "sha256": "92d2cef93ad727908ca2d9ad9c61f5de77b0fba85f2e13b58d2346c02d13a1f0"
+    }
+  ],
+  "inputs": {
+    "call_prototypes": [
+      "inventory/auxiliary-output-abis/dplayx-calls.tsv"
+    ],
+    "graph": [],
+    "manual_calls": [],
+    "jumps": [],
+    "data": [],
+    "code": [],
+    "seeds": null
+  },
+  "log": "logs/ghidra/dplayx_dll__d31af8884552.native-allocation-abi-verified.log",
+  "summary": {
+    "program": "dplayx.dll",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "windows",
+    "image_base": "70040000",
+    "ghidra_version": "12.1.4",
+    "functions": 899,
+    "decompiled": 899,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 178,
+    "instructions": 50107,
+    "executable_bytes": 150016,
+    "executable_bytes_without_instructions": 5218,
+    "gap_padding_bytes": 4502,
+    "gap_defined_data_bytes": 418,
+    "gap_ambiguous_bytes": 2,
+    "instruction_bytes_outside_functions": 48,
+    "unreachable_after_noreturn_regions": 0,
+    "unreachable_after_noreturn_bytes": 0,
+    "error_bookmarks": 3
+  }
+}

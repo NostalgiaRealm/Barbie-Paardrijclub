@@ -1,0 +1,36 @@
+{
+  "source": {
+    "type": "SMKI",
+    "id": 7,
+    "directory_type_order": 4,
+    "directory_member_order": 7,
+    "directory_entry_offset": 8556868,
+    "offset": 108139,
+    "size": 18,
+    "sha256": "afa321bf41bbacff3ec9bde32e4215f975076e1bf36859419c9c8dbc0bcb4e46",
+    "name": "buttonok",
+    "extracted_path": "original-game-decompiled/authored-content/archives/stable/members/SMKI_00000007.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/stable.omt",
+    "archive_sha256": "ec9f49d14f2bd5e9b371d724a4b0ba6d67c81b8692482de7b5f31043cc36459a"
+  },
+  "format": "ordered image metadata triples; unsigned16, unsigned16, signed16; big-endian",
+  "native_parser": "0x00451d30",
+  "entries": [
+    {
+      "field_0": 34,
+      "field_1": 18,
+      "field_2": 8
+    },
+    {
+      "field_0": 35,
+      "field_1": 18,
+      "field_2": 8
+    },
+    {
+      "field_0": 35,
+      "field_1": 18,
+      "field_2": 8
+    }
+  ],
+  "semantics": "First two values copied to loaded frame +0x52/+0x54. Third value read by native parser and discarded. Exact numeric values retained without inventing additional actions."
+}

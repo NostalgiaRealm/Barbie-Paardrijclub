@@ -1,0 +1,82 @@
+openjdk version "25.0.4.1" 2026-08-18
+OpenJDK Runtime Environment (Red_Hat-25.0.4.1.1-1) (build 25.0.4.1+1)
+OpenJDK 64-Bit Server VM (Red_Hat-25.0.4.1.1-1) (build 25.0.4.1+1, mixed mode)
+INFO  Using log config file: jar:file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (752 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (1539 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release
+INFO  HEADLESS Script Paths:
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/analysis-projects/mss32_dll__accfc15fa592/analysis (HeadlessAnalyzer)  
+INFO  Opening project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/analysis-projects/mss32_dll__accfc15fa592/analysis (HeadlessProject)  
+INFO  REPORT: Processing project file: /Mss32.dll (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DefineKnownData.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/miles-known-data.tsv' '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/mss32_dll__accfc15fa592-corrected/data-corrections.tsv'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/DefineKnownData.java (HeadlessAnalyzer)  
+INFO  DefineKnownData.java> DEFINED DATA 20017379-200173bf miles_copyright_20017379 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 2001e9c4-2001ea0f miles_copyright_2001e9c4 (GhidraScript)  
+INFO  REPORT: Execute script: RepairKnownCode.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/miles-known-code.tsv' '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/mss32_dll__accfc15fa592-corrected/code-corrections.tsv'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/RepairKnownCode.java (HeadlessAnalyzer)  
+INFO  RepairKnownCode.java> RECOVERED CODE 2001735d-2001736a owner=2001735d (GhidraScript)  
+INFO  RepairKnownCode.java> RECOVERED CODE 2001736b-20017378 owner=2001736b (GhidraScript)  
+INFO  RepairKnownCode.java> RECOVERED CODE 20028408-20028419 owner=20028408 (GhidraScript)  
+INFO  RepairKnownCode.java> RECOVERED CODE 2002841a-20028433 owner=2002841a (GhidraScript)  
+INFO  RepairKnownCode.java> RECOVERED CODE 2002b493-2002b497 owner=2002b493 (GhidraScript)  
+INFO  RepairKnownCode.java> RECOVERED CODE 2002be43-2002be5f owner=2002be1c (GhidraScript)  
+INFO  RepairKnownCode.java> RECOVERED CODE 2002be60-2002be67 owner=2002be60 (GhidraScript)  
+INFO  RepairKnownCode.java> RECOVERED CODE 2002be8f-2002beab owner=2002be68 (GhidraScript)  
+INFO  RepairKnownCode.java> RECOVERED CODE 2002beac-2002beb3 owner=2002beac (GhidraScript)  
+INFO  RepairKnownCode.java> RECOVERED CODE 2002beb4-2002beca owner=2002beb4 (GhidraScript)  
+INFO  RepairKnownCode.java> RECOVERED CODE 2002becb-2002bee7 owner=2002becb (GhidraScript)  
+INFO  RepairKnownCode.java> RECOVERED CODE 2002bee8-2002befe owner=2002bee8 (GhidraScript)  
+INFO  RepairKnownCode.java> RECOVERED CODE 2002beff-2002bf1b owner=2002beff (GhidraScript)  
+INFO  RepairKnownCode.java> RECOVERED CODE 2002bf43-2002bf5f owner=2002bf1c (GhidraScript)  
+INFO  RepairKnownCode.java> RECOVERED CODE 2002bf60-2002bf67 owner=2002bf60 (GhidraScript)  
+INFO  RepairKnownCode.java> RECOVERED CODE 2002bf8f-2002bfab owner=2002bf68 (GhidraScript)  
+INFO  RepairKnownCode.java> RECOVERED CODE 2002bfac-2002bfb3 owner=2002bfac (GhidraScript)  
+INFO  RepairKnownCode.java> RECOVERED CODE 2002bfb4-2002bfca owner=2002bfb4 (GhidraScript)  
+INFO  RepairKnownCode.java> RECOVERED CODE 2002bfcb-2002bfe7 owner=2002bfcb (GhidraScript)  
+INFO  RepairKnownCode.java> RECOVERED CODE 2002bfe8-2002bffe owner=2002bfe8 (GhidraScript)  
+INFO  RepairKnownCode.java> RECOVERED CODE 2002bfff-2002c01b owner=2002bfff (GhidraScript)  
+INFO  RepairKnownCode.java> RECOVERED CODE 2002c01c-2002c030 owner=2002c01c (GhidraScript)  
+INFO  REPORT: Execute script: CompleteInstructionBodies.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/mss32_dll__accfc15fa592-corrected/instruction-body-corrections.tsv'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/CompleteInstructionBodies.java (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: ExportModule.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/mss32_dll__accfc15fa592-corrected' '1' '2'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/ExportModule.java (HeadlessAnalyzer)  
+INFO  ExportModule.java> exported 1000/1483 (GhidraScript)  
+WARN  Decompiling 20023439, pcode error at 2002352c: Unable to resolve constructor at 2002352c (DecompileCallback)  
+INFO  ExportModule.java> EXPORT COMPLETE functions=1483 decompiled=1483 assembly_only=0 out=/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/mss32_dll__accfc15fa592-corrected (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /Mss32.dll (HeadlessAnalyzer)  

@@ -1,0 +1,223 @@
+{
+  "source": {
+    "type": "SCR ",
+    "id": 0,
+    "directory_type_order": 3,
+    "directory_member_order": 0,
+    "directory_entry_offset": 8381664,
+    "offset": 534,
+    "size": 756,
+    "sha256": "257defc8b9a85b2176616ada557c2e6b80dc5ddc9a3542f3669050b054e51485",
+    "name": "credits",
+    "extracted_path": "original-game-decompiled/authored-content/archives/credits/members/SCR_00000000.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/credits.omt",
+    "archive_sha256": "e4278ef37372edafd7db29ff8068d3aa4417ff3b784f5369cb3662686dba38d2"
+  },
+  "statements": [
+    {
+      "offset": 18,
+      "text": "var['done'] = 0",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 32,
+      "text": "var['nextPage'] = 0",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 54,
+      "text": "var['timeToWait'] = (54000 / 10)",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 68,
+      "text": "var['theSeq'] = 0",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 76,
+      "text": "goto L0062",
+      "handler": "0x459eaf",
+      "details": null
+    },
+    {
+      "offset": 94,
+      "text": "var['theSeq'] = (1 + var['theSeq'])",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 114,
+      "text": "if not ((9 >= var['theSeq'])): goto L0118",
+      "handler": "0x459e72",
+      "details": null
+    },
+    {
+      "offset": 130,
+      "text": "start_animation_sequence(wait=0, animation='credits', sequence=var['theSeq'])",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'credits'",
+            "literal": "credits",
+            "symbol": {
+              "index": 4,
+              "type": 1,
+              "name": "credits",
+              "offset": 284
+            }
+          },
+          "sequence": {
+            "text": "var['theSeq']",
+            "literal": null,
+            "symbol": {
+              "index": 3,
+              "type": 0,
+              "name": "theSeq",
+              "offset": 339
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 142,
+      "text": "var['nextPage'] = 0",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 156,
+      "text": "var['waitTime'] = 0",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 174,
+      "text": "if not ((var['waitTime'] < var['timeToWait'])): goto L00f4",
+      "handler": "0x459e72",
+      "details": null
+    },
+    {
+      "offset": 182,
+      "text": "delay_milliseconds(milliseconds=100)",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "100",
+            "literal": 100.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 200,
+      "text": "var['waitTime'] = (var['waitTime'] + 100)",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 218,
+      "text": "if not ((var['nextPage'] or var['done'])): goto L00ee",
+      "handler": "0x459e72",
+      "details": null
+    },
+    {
+      "offset": 228,
+      "text": "var['waitTime'] = var['timeToWait']",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 236,
+      "text": "goto L00ee",
+      "handler": "0x459eaf",
+      "details": null
+    },
+    {
+      "offset": 242,
+      "text": "goto L00a0",
+      "handler": "0x459eaf",
+      "details": null
+    },
+    {
+      "offset": 252,
+      "text": "if not (var['done']): goto L0112",
+      "handler": "0x459e72",
+      "details": null
+    },
+    {
+      "offset": 264,
+      "text": "var['theSeq'] = 10",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 272,
+      "text": "goto L0112",
+      "handler": "0x459eaf",
+      "details": null
+    },
+    {
+      "offset": 278,
+      "text": "goto L004e",
+      "handler": "0x459eaf",
+      "details": null
+    }
+  ],
+  "branches": [
+    {
+      "from": 76,
+      "to": 98
+    },
+    {
+      "from": 114,
+      "to": 280
+    },
+    {
+      "from": 174,
+      "to": 244
+    },
+    {
+      "from": 218,
+      "to": 238
+    },
+    {
+      "from": 236,
+      "to": 238
+    },
+    {
+      "from": 242,
+      "to": 160
+    },
+    {
+      "from": 252,
+      "to": 274
+    },
+    {
+      "from": 272,
+      "to": 274
+    },
+    {
+      "from": 278,
+      "to": 78
+    }
+  ],
+  "source_anomalies": [],
+  "max_linear_expression_stack": 3,
+  "analysis_status": "static expression reconstruction; no runtime execution"
+}

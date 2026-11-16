@@ -1,0 +1,489 @@
+{
+  "module": "horsehook_dll__537fc2c2066e",
+  "input_sha256": "537fc2c2066e835f5f09aa175912452052466677816e3d83f7f2e247770afe58",
+  "reference_module": "brc_exe__8ee045a38189",
+  "reference_input_sha256": "8ee045a381892bb0d9777b55aacd5e5894ef8110fad609204d6450d70e604782",
+  "reference_function": "007deb80-007deeb4",
+  "reference_evidence": "inventory/brc-crt-joined-evidence.json",
+  "proof": "Byte-identical complete native CRT forward/backward copy control graph after the46 local pointer/address operands are expressed relative to function start. Native TEST EDI,3 and branch ensure table index0 is not selected in the unaligned path; isolated analysis fragments lost that guard. No independent CALL targets an interior fragment.",
+  "records": [
+    {
+      "start": "0x10002500",
+      "end_exclusive": "0x10002835",
+      "original_sha256": "48563bd1853c3468f0cbd6faafed5d41b1d347571b9e3a5cdde27387cf9cd7ab",
+      "normalized_sha256": "70cbf2c0f3c116b7a4efd112311c7a77258977870c93e8cecef69cf27180825a",
+      "normalization": "Only original little-endian32-bit values targeting this same335-hex-byte function are replaced by their function-relative offsets. Every other byte remains identical.",
+      "address_cells": [
+        {
+          "offset": "0x38",
+          "original": "0x10002648",
+          "relative_to_function": "0x148"
+        },
+        {
+          "offset": "0x50",
+          "original": "0x10002560",
+          "relative_to_function": "0x60"
+        },
+        {
+          "offset": "0x57",
+          "original": "0x10002658",
+          "relative_to_function": "0x158"
+        },
+        {
+          "offset": "0x5f",
+          "original": "0x100025dc",
+          "relative_to_function": "0xdc"
+        },
+        {
+          "offset": "0x64",
+          "original": "0x10002570",
+          "relative_to_function": "0x70"
+        },
+        {
+          "offset": "0x68",
+          "original": "0x1000259c",
+          "relative_to_function": "0x9c"
+        },
+        {
+          "offset": "0x6c",
+          "original": "0x100025c0",
+          "relative_to_function": "0xc0"
+        },
+        {
+          "offset": "0x95",
+          "original": "0x10002648",
+          "relative_to_function": "0x148"
+        },
+        {
+          "offset": "0xbb",
+          "original": "0x10002648",
+          "relative_to_function": "0x148"
+        },
+        {
+          "offset": "0xd5",
+          "original": "0x10002648",
+          "relative_to_function": "0x148"
+        },
+        {
+          "offset": "0xdc",
+          "original": "0x1000263f",
+          "relative_to_function": "0x13f"
+        },
+        {
+          "offset": "0xe0",
+          "original": "0x1000262c",
+          "relative_to_function": "0x12c"
+        },
+        {
+          "offset": "0xe4",
+          "original": "0x10002624",
+          "relative_to_function": "0x124"
+        },
+        {
+          "offset": "0xe8",
+          "original": "0x1000261c",
+          "relative_to_function": "0x11c"
+        },
+        {
+          "offset": "0xec",
+          "original": "0x10002614",
+          "relative_to_function": "0x114"
+        },
+        {
+          "offset": "0xf0",
+          "original": "0x1000260c",
+          "relative_to_function": "0x10c"
+        },
+        {
+          "offset": "0xf4",
+          "original": "0x10002604",
+          "relative_to_function": "0x104"
+        },
+        {
+          "offset": "0xf8",
+          "original": "0x100025fc",
+          "relative_to_function": "0xfc"
+        },
+        {
+          "offset": "0x142",
+          "original": "0x10002648",
+          "relative_to_function": "0x148"
+        },
+        {
+          "offset": "0x148",
+          "original": "0x10002658",
+          "relative_to_function": "0x158"
+        },
+        {
+          "offset": "0x14c",
+          "original": "0x10002660",
+          "relative_to_function": "0x160"
+        },
+        {
+          "offset": "0x150",
+          "original": "0x1000266c",
+          "relative_to_function": "0x16c"
+        },
+        {
+          "offset": "0x154",
+          "original": "0x10002680",
+          "relative_to_function": "0x180"
+        },
+        {
+          "offset": "0x1ba",
+          "original": "0x100027e0",
+          "relative_to_function": "0x2e0"
+        },
+        {
+          "offset": "0x1c5",
+          "original": "0x10002790",
+          "relative_to_function": "0x290"
+        },
+        {
+          "offset": "0x1e0",
+          "original": "0x100026e8",
+          "relative_to_function": "0x1e8"
+        },
+        {
+          "offset": "0x1e7",
+          "original": "0x100027e0",
+          "relative_to_function": "0x2e0"
+        },
+        {
+          "offset": "0x1ec",
+          "original": "0x100026f8",
+          "relative_to_function": "0x1f8"
+        },
+        {
+          "offset": "0x1f0",
+          "original": "0x10002718",
+          "relative_to_function": "0x218"
+        },
+        {
+          "offset": "0x1f4",
+          "original": "0x10002740",
+          "relative_to_function": "0x240"
+        },
+        {
+          "offset": "0x211",
+          "original": "0x100027e0",
+          "relative_to_function": "0x2e0"
+        },
+        {
+          "offset": "0x23b",
+          "original": "0x100027e0",
+          "relative_to_function": "0x2e0"
+        },
+        {
+          "offset": "0x26d",
+          "original": "0x100027e0",
+          "relative_to_function": "0x2e0"
+        },
+        {
+          "offset": "0x274",
+          "original": "0x10002794",
+          "relative_to_function": "0x294"
+        },
+        {
+          "offset": "0x278",
+          "original": "0x1000279c",
+          "relative_to_function": "0x29c"
+        },
+        {
+          "offset": "0x27c",
+          "original": "0x100027a4",
+          "relative_to_function": "0x2a4"
+        },
+        {
+          "offset": "0x280",
+          "original": "0x100027ac",
+          "relative_to_function": "0x2ac"
+        },
+        {
+          "offset": "0x284",
+          "original": "0x100027b4",
+          "relative_to_function": "0x2b4"
+        },
+        {
+          "offset": "0x288",
+          "original": "0x100027bc",
+          "relative_to_function": "0x2bc"
+        },
+        {
+          "offset": "0x28c",
+          "original": "0x100027c4",
+          "relative_to_function": "0x2c4"
+        },
+        {
+          "offset": "0x290",
+          "original": "0x100027d7",
+          "relative_to_function": "0x2d7"
+        },
+        {
+          "offset": "0x2da",
+          "original": "0x100027e0",
+          "relative_to_function": "0x2e0"
+        },
+        {
+          "offset": "0x2e0",
+          "original": "0x100027f0",
+          "relative_to_function": "0x2f0"
+        },
+        {
+          "offset": "0x2e4",
+          "original": "0x100027f8",
+          "relative_to_function": "0x2f8"
+        },
+        {
+          "offset": "0x2e8",
+          "original": "0x10002808",
+          "relative_to_function": "0x308"
+        },
+        {
+          "offset": "0x2ec",
+          "original": "0x1000281c",
+          "relative_to_function": "0x31c"
+        }
+      ]
+    },
+    {
+      "start": "0x10003620",
+      "end_exclusive": "0x10003955",
+      "original_sha256": "11e3f5f6a8c2c686c2743b4471ec1e30c3c9552e4c835c690e9fe2b95dc3d994",
+      "normalized_sha256": "70cbf2c0f3c116b7a4efd112311c7a77258977870c93e8cecef69cf27180825a",
+      "normalization": "Only original little-endian32-bit values targeting this same335-hex-byte function are replaced by their function-relative offsets. Every other byte remains identical.",
+      "address_cells": [
+        {
+          "offset": "0x38",
+          "original": "0x10003768",
+          "relative_to_function": "0x148"
+        },
+        {
+          "offset": "0x50",
+          "original": "0x10003680",
+          "relative_to_function": "0x60"
+        },
+        {
+          "offset": "0x57",
+          "original": "0x10003778",
+          "relative_to_function": "0x158"
+        },
+        {
+          "offset": "0x5f",
+          "original": "0x100036fc",
+          "relative_to_function": "0xdc"
+        },
+        {
+          "offset": "0x64",
+          "original": "0x10003690",
+          "relative_to_function": "0x70"
+        },
+        {
+          "offset": "0x68",
+          "original": "0x100036bc",
+          "relative_to_function": "0x9c"
+        },
+        {
+          "offset": "0x6c",
+          "original": "0x100036e0",
+          "relative_to_function": "0xc0"
+        },
+        {
+          "offset": "0x95",
+          "original": "0x10003768",
+          "relative_to_function": "0x148"
+        },
+        {
+          "offset": "0xbb",
+          "original": "0x10003768",
+          "relative_to_function": "0x148"
+        },
+        {
+          "offset": "0xd5",
+          "original": "0x10003768",
+          "relative_to_function": "0x148"
+        },
+        {
+          "offset": "0xdc",
+          "original": "0x1000375f",
+          "relative_to_function": "0x13f"
+        },
+        {
+          "offset": "0xe0",
+          "original": "0x1000374c",
+          "relative_to_function": "0x12c"
+        },
+        {
+          "offset": "0xe4",
+          "original": "0x10003744",
+          "relative_to_function": "0x124"
+        },
+        {
+          "offset": "0xe8",
+          "original": "0x1000373c",
+          "relative_to_function": "0x11c"
+        },
+        {
+          "offset": "0xec",
+          "original": "0x10003734",
+          "relative_to_function": "0x114"
+        },
+        {
+          "offset": "0xf0",
+          "original": "0x1000372c",
+          "relative_to_function": "0x10c"
+        },
+        {
+          "offset": "0xf4",
+          "original": "0x10003724",
+          "relative_to_function": "0x104"
+        },
+        {
+          "offset": "0xf8",
+          "original": "0x1000371c",
+          "relative_to_function": "0xfc"
+        },
+        {
+          "offset": "0x142",
+          "original": "0x10003768",
+          "relative_to_function": "0x148"
+        },
+        {
+          "offset": "0x148",
+          "original": "0x10003778",
+          "relative_to_function": "0x158"
+        },
+        {
+          "offset": "0x14c",
+          "original": "0x10003780",
+          "relative_to_function": "0x160"
+        },
+        {
+          "offset": "0x150",
+          "original": "0x1000378c",
+          "relative_to_function": "0x16c"
+        },
+        {
+          "offset": "0x154",
+          "original": "0x100037a0",
+          "relative_to_function": "0x180"
+        },
+        {
+          "offset": "0x1ba",
+          "original": "0x10003900",
+          "relative_to_function": "0x2e0"
+        },
+        {
+          "offset": "0x1c5",
+          "original": "0x100038b0",
+          "relative_to_function": "0x290"
+        },
+        {
+          "offset": "0x1e0",
+          "original": "0x10003808",
+          "relative_to_function": "0x1e8"
+        },
+        {
+          "offset": "0x1e7",
+          "original": "0x10003900",
+          "relative_to_function": "0x2e0"
+        },
+        {
+          "offset": "0x1ec",
+          "original": "0x10003818",
+          "relative_to_function": "0x1f8"
+        },
+        {
+          "offset": "0x1f0",
+          "original": "0x10003838",
+          "relative_to_function": "0x218"
+        },
+        {
+          "offset": "0x1f4",
+          "original": "0x10003860",
+          "relative_to_function": "0x240"
+        },
+        {
+          "offset": "0x211",
+          "original": "0x10003900",
+          "relative_to_function": "0x2e0"
+        },
+        {
+          "offset": "0x23b",
+          "original": "0x10003900",
+          "relative_to_function": "0x2e0"
+        },
+        {
+          "offset": "0x26d",
+          "original": "0x10003900",
+          "relative_to_function": "0x2e0"
+        },
+        {
+          "offset": "0x274",
+          "original": "0x100038b4",
+          "relative_to_function": "0x294"
+        },
+        {
+          "offset": "0x278",
+          "original": "0x100038bc",
+          "relative_to_function": "0x29c"
+        },
+        {
+          "offset": "0x27c",
+          "original": "0x100038c4",
+          "relative_to_function": "0x2a4"
+        },
+        {
+          "offset": "0x280",
+          "original": "0x100038cc",
+          "relative_to_function": "0x2ac"
+        },
+        {
+          "offset": "0x284",
+          "original": "0x100038d4",
+          "relative_to_function": "0x2b4"
+        },
+        {
+          "offset": "0x288",
+          "original": "0x100038dc",
+          "relative_to_function": "0x2bc"
+        },
+        {
+          "offset": "0x28c",
+          "original": "0x100038e4",
+          "relative_to_function": "0x2c4"
+        },
+        {
+          "offset": "0x290",
+          "original": "0x100038f7",
+          "relative_to_function": "0x2d7"
+        },
+        {
+          "offset": "0x2da",
+          "original": "0x10003900",
+          "relative_to_function": "0x2e0"
+        },
+        {
+          "offset": "0x2e0",
+          "original": "0x10003910",
+          "relative_to_function": "0x2f0"
+        },
+        {
+          "offset": "0x2e4",
+          "original": "0x10003918",
+          "relative_to_function": "0x2f8"
+        },
+        {
+          "offset": "0x2e8",
+          "original": "0x10003928",
+          "relative_to_function": "0x308"
+        },
+        {
+          "offset": "0x2ec",
+          "original": "0x1000393c",
+          "relative_to_function": "0x31c"
+        }
+      ]
+    }
+  ]
+}

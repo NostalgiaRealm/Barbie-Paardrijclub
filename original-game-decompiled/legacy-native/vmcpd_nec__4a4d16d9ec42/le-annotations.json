@@ -1,0 +1,252 @@
+{
+  "source_functions_sha256": "398c9d7f43acbe5e55cb91152cbe8699522abd42ff54276be82b840d47412cb6",
+  "data": [
+    {
+      "start": 1049633,
+      "size": 8,
+      "evidence": "x86 prefix-byte lookup table used by decoder at001004a2"
+    },
+    {
+      "start": 5242913,
+      "size": 18,
+      "evidence": "Real-mode numeric coprocessor test constants"
+    },
+    {
+      "start": 1050662,
+      "size": 218,
+      "evidence": "Service pointer table, DDB, version metadata and zero-initialized coprocessor state"
+    },
+    {
+      "start": 2097563,
+      "size": 26,
+      "evidence": "MathCoprocessor and FPUFlags null-terminated registry names and alignment"
+    }
+  ],
+  "code": [
+    {
+      "address": 1048576,
+      "name": "VxD_control",
+      "evidence": "Ghidra recovered entry from prior analysis; corroborated with Capstone"
+    },
+    {
+      "address": 1048659,
+      "name": "VxD_protected_api",
+      "evidence": "Ghidra recovered entry from prior analysis; corroborated with Capstone"
+    },
+    {
+      "address": 1048733,
+      "name": "VxD_service_0000",
+      "evidence": "Ghidra recovered entry from prior analysis; corroborated with Capstone"
+    },
+    {
+      "address": 1048782,
+      "name": "VxD_service_0001",
+      "evidence": "Ghidra recovered entry from prior analysis; corroborated with Capstone"
+    },
+    {
+      "address": 1048802,
+      "name": "VxD_service_0002",
+      "evidence": "Ghidra recovered entry from prior analysis; corroborated with Capstone"
+    },
+    {
+      "address": 1048826,
+      "name": "VxD_service_0003",
+      "evidence": "Ghidra recovered entry from prior analysis; corroborated with Capstone"
+    },
+    {
+      "address": 1048875,
+      "name": "VxD_service_0004",
+      "evidence": "Ghidra recovered entry from prior analysis; corroborated with Capstone"
+    },
+    {
+      "address": 1048961,
+      "name": "VxD_service_0005",
+      "evidence": "Ghidra recovered entry from prior analysis; corroborated with Capstone"
+    },
+    {
+      "address": 1049049,
+      "name": "VxD_service_0006",
+      "evidence": "Ghidra recovered entry from prior analysis; corroborated with Capstone"
+    },
+    {
+      "address": 1049131,
+      "name": "VxD_service_0008",
+      "evidence": "Ghidra recovered entry from prior analysis; corroborated with Capstone"
+    },
+    {
+      "address": 1049179,
+      "name": "sub_0010025b",
+      "evidence": "Ghidra recovered entry from prior analysis; corroborated with Capstone"
+    },
+    {
+      "address": 1049216,
+      "name": "relocation_candidate_00100280",
+      "evidence": "Ghidra recovered entry from prior analysis; corroborated with Capstone"
+    },
+    {
+      "address": 1049309,
+      "name": "relocation_candidate_001002dd",
+      "evidence": "Ghidra recovered entry from prior analysis; corroborated with Capstone"
+    },
+    {
+      "address": 1049357,
+      "name": "relocation_candidate_0010030d",
+      "evidence": "Ghidra recovered entry from prior analysis; corroborated with Capstone"
+    },
+    {
+      "address": 1049585,
+      "name": "FUN_001003f1",
+      "evidence": "Ghidra recovered entry from prior analysis; corroborated with Capstone"
+    },
+    {
+      "address": 1049629,
+      "name": "sub_0010041d",
+      "evidence": "Ghidra recovered entry from prior analysis; corroborated with Capstone"
+    },
+    {
+      "address": 1049630,
+      "name": "relocation_candidate_0010041e",
+      "evidence": "Ghidra recovered entry from prior analysis; corroborated with Capstone"
+    },
+    {
+      "address": 1049631,
+      "name": "relocation_candidate_0010041f",
+      "evidence": "Ghidra recovered entry from prior analysis; corroborated with Capstone"
+    },
+    {
+      "address": 1049632,
+      "name": "relocation_candidate_00100420",
+      "evidence": "Ghidra recovered entry from prior analysis; corroborated with Capstone"
+    },
+    {
+      "address": 1049641,
+      "name": "VxD_service_0007",
+      "evidence": "Ghidra recovered entry from prior analysis; corroborated with Capstone"
+    },
+    {
+      "address": 1049913,
+      "name": "relocation_candidate_00100539",
+      "evidence": "Ghidra recovered entry from prior analysis; corroborated with Capstone"
+    },
+    {
+      "address": 1049935,
+      "name": "relocation_candidate_0010054f",
+      "evidence": "Ghidra recovered entry from prior analysis; corroborated with Capstone"
+    },
+    {
+      "address": 1049989,
+      "name": "relocation_candidate_00100585",
+      "evidence": "Ghidra recovered entry from prior analysis; corroborated with Capstone"
+    },
+    {
+      "address": 1050003,
+      "name": "sub_00100593",
+      "evidence": "Ghidra recovered entry from prior analysis; corroborated with Capstone"
+    },
+    {
+      "address": 1050137,
+      "name": "sub_00100619",
+      "evidence": "Ghidra recovered entry from prior analysis; corroborated with Capstone"
+    },
+    {
+      "address": 1050211,
+      "name": "relocation_candidate_00100663",
+      "evidence": "Ghidra recovered entry from prior analysis; corroborated with Capstone"
+    },
+    {
+      "address": 1050249,
+      "name": "relocation_candidate_00100689",
+      "evidence": "Ghidra recovered entry from prior analysis; corroborated with Capstone"
+    },
+    {
+      "address": 1050267,
+      "name": "relocation_candidate_0010069b",
+      "evidence": "Ghidra recovered entry from prior analysis; corroborated with Capstone"
+    },
+    {
+      "address": 1050305,
+      "name": "relocation_candidate_001006c1",
+      "evidence": "Ghidra recovered entry from prior analysis; corroborated with Capstone"
+    },
+    {
+      "address": 1050358,
+      "name": "relocation_candidate_001006f6",
+      "evidence": "Ghidra recovered entry from prior analysis; corroborated with Capstone"
+    },
+    {
+      "address": 1050536,
+      "name": "VxD_service_0009",
+      "evidence": "Ghidra recovered entry from prior analysis; corroborated with Capstone"
+    },
+    {
+      "address": 2097152,
+      "name": "relocation_candidate_00200000",
+      "evidence": "Ghidra recovered entry from prior analysis; corroborated with Capstone"
+    },
+    {
+      "address": 2097325,
+      "name": "relocation_candidate_002000ad",
+      "evidence": "Ghidra recovered entry from prior analysis; corroborated with Capstone"
+    },
+    {
+      "address": 2097503,
+      "name": "relocation_candidate_0020015f",
+      "evidence": "Ghidra recovered entry from prior analysis; corroborated with Capstone"
+    },
+    {
+      "address": 3145728,
+      "name": "VxD_service_000a",
+      "evidence": "Ghidra recovered entry from prior analysis; corroborated with Capstone"
+    },
+    {
+      "address": 3145863,
+      "name": "VxD_service_000b",
+      "evidence": "Ghidra recovered entry from prior analysis; corroborated with Capstone"
+    },
+    {
+      "address": 5242880,
+      "name": "LE_header_entry",
+      "evidence": "Ghidra recovered entry from prior analysis; corroborated with Capstone"
+    },
+    {
+      "address": 5242931,
+      "name": "sub_00500033",
+      "evidence": "Ghidra recovered entry from prior analysis; corroborated with Capstone"
+    },
+    {
+      "address": 1049905,
+      "name": "gap_code_00100531",
+      "evidence": "Reviewed executable gap: direct jump or indirect dispatch stub; entry identity inferred"
+    },
+    {
+      "address": 1049907,
+      "name": "gap_code_00100533",
+      "evidence": "Reviewed executable gap: direct jump or indirect dispatch stub; entry identity inferred"
+    },
+    {
+      "address": 1049927,
+      "name": "gap_code_00100547",
+      "evidence": "Reviewed executable gap: direct jump or indirect dispatch stub; entry identity inferred"
+    },
+    {
+      "address": 1049929,
+      "name": "gap_code_00100549",
+      "evidence": "Reviewed executable gap: direct jump or indirect dispatch stub; entry identity inferred"
+    },
+    {
+      "address": 1049981,
+      "name": "gap_code_0010057d",
+      "evidence": "Reviewed executable gap: direct jump or indirect dispatch stub; entry identity inferred"
+    },
+    {
+      "address": 1049983,
+      "name": "gap_code_0010057f",
+      "evidence": "Reviewed executable gap: direct jump or indirect dispatch stub; entry identity inferred"
+    },
+    {
+      "address": 2097494,
+      "name": "gap_code_00200156",
+      "evidence": "Reviewed executable gap: direct jump or indirect dispatch stub; entry identity inferred"
+    }
+  ]
+}

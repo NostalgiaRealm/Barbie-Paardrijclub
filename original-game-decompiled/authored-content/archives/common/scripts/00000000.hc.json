@@ -1,0 +1,68 @@
+{
+  "source": {
+    "type": "SCR ",
+    "id": 0,
+    "directory_type_order": 8,
+    "directory_member_order": 0,
+    "directory_entry_offset": 26088348,
+    "offset": 468288,
+    "size": 76,
+    "sha256": "8db54322ad8a8962462f4f874a724642cfd36903097b17c64afee80024b96d88",
+    "name": "Delay",
+    "extracted_path": "original-game-decompiled/authored-content/archives/common/members/SCR_00000000.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/common.omt",
+    "archive_sha256": "48b421b878fc69d7dc81ee5fbf643cf8e61883f97c78bcfb2d91c6198b668ae5"
+  },
+  "statements": [
+    {
+      "offset": 18,
+      "text": "var['delay'] = 0",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 26,
+      "text": "send_event_to_owner(event='initDelay')",
+      "handler": "0x45b746",
+      "details": {
+        "call": "send_event_to_owner",
+        "arguments": {
+          "event": {
+            "text": "'initDelay'",
+            "literal": "initDelay",
+            "symbol": {
+              "index": 1,
+              "type": 1,
+              "name": "initDelay",
+              "offset": 55
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 32,
+      "text": "delay_milliseconds(milliseconds=var['delay'])",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "var['delay']",
+            "literal": null,
+            "symbol": {
+              "index": 0,
+              "type": 0,
+              "name": "delay",
+              "offset": 38
+            }
+          }
+        }
+      }
+    }
+  ],
+  "branches": [],
+  "source_anomalies": [],
+  "max_linear_expression_stack": 2,
+  "analysis_status": "static expression reconstruction; no runtime execution"
+}

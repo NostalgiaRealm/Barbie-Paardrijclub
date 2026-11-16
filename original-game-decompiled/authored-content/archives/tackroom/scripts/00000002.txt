@@ -1,0 +1,42 @@
+HC script v5: 'TackRoomHorseWalkPal'
+Source: original-game-decompiled/original/disc/Resources/tackroom.omt SCR / 2, offset 0xdff83
+SHA-256: d30642dd6929f1d5b253152dac3841f13e0b8669c55604c14d126b5a97293e25
+Reconstructed bytecode disassembly. Native opcode names are analyst labels.
+
+0008: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+000e: PUSH_SYMBOL_INDEX 0 ('StableHorseWalkDap', type 1) ; handler 0x459e1e in 0x459cf0
+0012: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0018: PUSH_FLOAT32 100 ; handler 0x459db5 in 0x459cf0
+001e: NEGATE_FLOAT ; handler 0x45a0c8 in 0x459f40
+0020: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0026: START_ANIMATION_AT_POSITION ; handler 0x45a8e9 in 0x45a870
+0028: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+002e: PUSH_SYMBOL_INDEX 0 ('StableHorseWalkDap', type 1) ; handler 0x459e1e in 0x459cf0
+0032: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0038: PUSH_FLOAT32 55 ; handler 0x459db5 in 0x459cf0
+003e: NEGATE_FLOAT ; handler 0x45a0c8 in 0x459f40
+0040: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0046: START_ANIMATION_AT_POSITION ; handler 0x45a8e9 in 0x45a870
+0048: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+004e: PUSH_SYMBOL_INDEX 0 ('StableHorseWalkDap', type 1) ; handler 0x459e1e in 0x459cf0
+0052: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0058: PUSH_FLOAT32 90 ; handler 0x459db5 in 0x459cf0
+005e: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0064: START_ANIMATION_AT_POSITION ; handler 0x45a8e9 in 0x45a870
+0066: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+006c: PUSH_SYMBOL_INDEX 0 ('StableHorseWalkDap', type 1) ; handler 0x459e1e in 0x459cf0
+0070: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0076: PUSH_FLOAT32 235 ; handler 0x459db5 in 0x459cf0
+007c: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0082: START_ANIMATION_AT_POSITION ; handler 0x45a8e9 in 0x45a870
+0084: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+008a: PUSH_SYMBOL_INDEX 0 ('StableHorseWalkDap', type 1) ; handler 0x459e1e in 0x459cf0
+008e: PUSH_FLOAT32 2 ; handler 0x459db5 in 0x459cf0
+0094: PUSH_FLOAT32 235 ; handler 0x459db5 in 0x459cf0
+009a: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00a0: START_ANIMATION_AT_POSITION ; handler 0x45a8e9 in 0x45a870
+
+SYMBOL TABLE
+  0: type=1 name='StableHorseWalkDap'
+
+Bytes after parsed symbol table: 0; preserved in JSON/raw member, not executed as part of declared bytecode.

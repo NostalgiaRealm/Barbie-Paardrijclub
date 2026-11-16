@@ -1,0 +1,57 @@
+{
+  "module": "d3drg16f_dll__914b5b4d5007",
+  "source": "original/disc/DirectX/d3drg16f.dll",
+  "input_sha256": "914b5b4d500716cea2ee91cc49b0409941e897801144624dff2ce6b2370f606b",
+  "entries": [
+    {
+      "address": 1413902660,
+      "name": "unreferenced_rasterizer_54467144",
+      "flag_address": 1413972620,
+      "previous_byte": "c3",
+      "start_bytes": "f7058c824754010000007452ddd8ddd8ddd8ddd8d90550834754d90538834754d90568834754d80570834754d9c9d80548834754d9cad80560834754d9c9d915",
+      "initial_instructions": [
+        "54467144 test dword ptr [0x5447828c], 1",
+        "5446714e je 0x544671a2",
+        "54467150 fstp st(0)",
+        "54467152 fstp st(0)",
+        "54467154 fstp st(0)",
+        "54467156 fstp st(0)",
+        "54467158 fld dword ptr [0x54478350]",
+        "5446715e fld dword ptr [0x54478338]",
+        "54467164 fld dword ptr [0x54478368]",
+        "5446716a fadd dword ptr [0x54478370]",
+        "54467170 fxch st(1)",
+        "54467172 fadd dword ptr [0x54478348]",
+        "54467178 fxch st(2)",
+        "5446717a fadd dword ptr [0x54478360]",
+        "54467180 fxch st(1)"
+      ],
+      "evidence": "After native RET, exact TEST mapped_global,1; JE+52; FSTP ST0; FSTP ST0 rasterizer entry signature. This is explicit native code, not data; lack of known callers is retained as a limitation."
+    },
+    {
+      "address": 1413924952,
+      "name": "unreferenced_rasterizer_5446c858",
+      "flag_address": 1413973900,
+      "previous_byte": "c3",
+      "start_bytes": "f7058c874754010000007452ddd8ddd8ddd8ddd8d90530884754d90518884754d90548884754d80550884754d9c9d80528884754d9cad80540884754d9c9d915",
+      "initial_instructions": [
+        "5446c858 test dword ptr [0x5447878c], 1",
+        "5446c862 je 0x5446c8b6",
+        "5446c864 fstp st(0)",
+        "5446c866 fstp st(0)",
+        "5446c868 fstp st(0)",
+        "5446c86a fstp st(0)",
+        "5446c86c fld dword ptr [0x54478830]",
+        "5446c872 fld dword ptr [0x54478818]",
+        "5446c878 fld dword ptr [0x54478848]",
+        "5446c87e fadd dword ptr [0x54478850]",
+        "5446c884 fxch st(1)",
+        "5446c886 fadd dword ptr [0x54478828]",
+        "5446c88c fxch st(2)",
+        "5446c88e fadd dword ptr [0x54478840]",
+        "5446c894 fxch st(1)"
+      ],
+      "evidence": "After native RET, exact TEST mapped_global,1; JE+52; FSTP ST0; FSTP ST0 rasterizer entry signature. This is explicit native code, not data; lack of known callers is retained as a limitation."
+    }
+  ]
+}

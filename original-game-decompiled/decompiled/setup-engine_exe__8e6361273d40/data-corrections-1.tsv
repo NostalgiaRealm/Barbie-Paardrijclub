@@ -1,0 +1,2 @@
+start	end	kind	label	removed_functions	trimmed_functions	evidence
+0042548f	0042548f	bytes	CallTargetAlignment_0042548f	0042548f		Direct CALL00476e76 targets00425490. Original zero at0042548f follows parsed constant at00425484..48e and was incorrectly used as a function entry. See metadata-boundary-repairs.json and instruction-boundary-audit.json.

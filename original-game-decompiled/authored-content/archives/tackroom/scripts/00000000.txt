@@ -1,0 +1,19 @@
+HC script v5: 'TackRoom'
+Source: original-game-decompiled/original/disc/Resources/tackroom.omt SCR / 0, offset 0x52f70
+SHA-256: 8682dae7ae8a5390ac60b5e133b3e69aaf6bb4dfa39426a372c550914ca8c64f
+Reconstructed bytecode disassembly. Native opcode names are analyst labels.
+
+0008: PUSH_FLOAT32 750 ; handler 0x459db5 in 0x459cf0
+000e: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+0010: PUSH_SYMBOL_INDEX 0 ('ScrollRight', type 1) ; handler 0x459e1e in 0x459cf0
+0014: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+0016: PUSH_FLOAT32 1250 ; handler 0x459db5 in 0x459cf0
+001c: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+001e: PUSH_SYMBOL_INDEX 1 ('tackTourEnded', type 1) ; handler 0x459e1e in 0x459cf0
+0022: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+
+SYMBOL TABLE
+  0: type=1 name='ScrollRight'
+  1: type=1 name='tackTourEnded'
+
+Bytes after parsed symbol table: 0; preserved in JSON/raw member, not executed as part of declared bytecode.

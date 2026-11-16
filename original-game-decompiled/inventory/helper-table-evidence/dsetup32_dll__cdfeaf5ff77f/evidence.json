@@ -1,0 +1,51 @@
+{
+  "module": "dsetup32_dll__cdfeaf5ff77f",
+  "input_sha256": "cdfeaf5ff77f4f0fa7460614e4fa6e74ab201694570f92fd7c20d3b155093895",
+  "records": [
+    {
+      "start": "0x1000355d",
+      "end_exclusive": "0x10003565",
+      "name": "thunk_patch_slots",
+      "bytes": "2086001040860010",
+      "sha256": "77e8116707ed9e1bbfba4e5eb682445abb408f7aa4aa8653f47459925f10ebc8",
+      "proof": "Two consecutive original HIGHLOW-relocated address cells after the NUL-terminated ThunkData16 export name, before the next instruction. The first is called indirectly by native thunk wrappers; both point inside the original writable thunk state.",
+      "original_targets": [
+        "0x10008620",
+        "0x10008640"
+      ],
+      "native_context": [
+        "1000353e  68fc850010           PUSH 0x100085fc",
+        "10003543  52                   PUSH EDX",
+        "10003544  e9cb480000           JMP 0x10007e14",
+        "10003549  ds \"thk3216_ThunkData16\"",
+        "1000355d  addr 10008620",
+        "10003565  b102                 MOV CL,0x2",
+        "10003567  55                   PUSH EBP",
+        "10003568  8bec                 MOV EBP,ESP",
+        "1000356a  51                   PUSH ECX",
+        "1000356b  83ec3c               SUB ESP,0x3c",
+        "1000356e  e889480000           CALL 0x10007dfc",
+        "10003573  50                   PUSH EAX",
+        "10003574  e88f480000           CALL 0x10007e08",
+        "10003579  50                   PUSH EAX",
+        "1000357a  ff7510               PUSH dword ptr [EBP + 0x10]",
+        "1000357d  ff155d350010         CALL dword ptr [0x1000355d]",
+        "10003583  98                   CWDE",
+        "10003584  e879480000           CALL 0x10007e02",
+        "10003589  e880480000           CALL 0x10007e0e",
+        "1000358e  c9                   LEAVE",
+        "1000358f  c20c00               RET 0xc",
+        "10003592  b101                 MOV CL,0x1",
+        "10003594  55                   PUSH EBP",
+        "10003595  8bec                 MOV EBP,ESP",
+        "10003597  51                   PUSH ECX",
+        "10003598  83ec3c               SUB ESP,0x3c",
+        "1000359b  e85c480000           CALL 0x10007dfc",
+        "100035a0  50                   PUSH EAX",
+        "100035a1  ff155d350010         CALL dword ptr [0x1000355d]",
+        "100035a7  98                   CWDE",
+        "100035a8  e855480000           CALL 0x10007e02"
+      ]
+    }
+  ]
+}

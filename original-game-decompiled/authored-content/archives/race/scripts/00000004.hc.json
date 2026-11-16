@@ -1,0 +1,123 @@
+{
+  "source": {
+    "type": "SCR ",
+    "id": 4,
+    "directory_type_order": 5,
+    "directory_member_order": 4,
+    "directory_entry_offset": 12457858,
+    "offset": 22412,
+    "size": 129,
+    "sha256": "7f797150ad11e4787b145ce7c8bcb705c085ee8257be42ad482457627e07dbe1",
+    "name": "racecstart",
+    "extracted_path": "original-game-decompiled/authored-content/archives/race/members/SCR_00000004.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/race.omt",
+    "archive_sha256": "ceaae003045d107cb10d69d9992363e7f56b97edc7a361f28706cd2a59e94c95"
+  },
+  "statements": [
+    {
+      "offset": 16,
+      "text": "strvar['competitor'] = ''",
+      "handler": "0x45a591",
+      "details": null
+    },
+    {
+      "offset": 24,
+      "text": "send_event_to_owner(event='initCRace')",
+      "handler": "0x45b746",
+      "details": {
+        "call": "send_event_to_owner",
+        "arguments": {
+          "event": {
+            "text": "'initCRace'",
+            "literal": "initCRace",
+            "symbol": {
+              "index": 2,
+              "type": 1,
+              "name": "initCRace",
+              "offset": 108
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 32,
+      "text": "delay_milliseconds(milliseconds=500)",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "500",
+            "literal": 500.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 50,
+      "text": "start_animation_sequence(wait=1, animation=symbol[0:'competitor'], sequence=0)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "symbol[0:'competitor']",
+            "literal": null,
+            "symbol": {
+              "index": 0,
+              "type": 2,
+              "name": "competitor",
+              "offset": 86
+            }
+          },
+          "sequence": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 68,
+      "text": "start_animation_sequence(wait=1, animation=symbol[0:'competitor'], sequence=1)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "symbol[0:'competitor']",
+            "literal": null,
+            "symbol": {
+              "index": 0,
+              "type": 2,
+              "name": "competitor",
+              "offset": 86
+            }
+          },
+          "sequence": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          }
+        }
+      }
+    }
+  ],
+  "branches": [],
+  "source_anomalies": [],
+  "max_linear_expression_stack": 3,
+  "analysis_status": "static expression reconstruction; no runtime execution"
+}

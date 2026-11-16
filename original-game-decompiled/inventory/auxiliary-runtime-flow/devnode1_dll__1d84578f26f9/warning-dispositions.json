@@ -1,0 +1,273 @@
+{
+  "module": "devnode1_dll__1d84578f26f9",
+  "input_sha256": "1d84578f26f9457fd9473a8fc7903de0fd4ba1889d28953daee644954d055a14",
+  "canonical_c_sha256": "758dcb9b55106ca270b5290005c3a624e073c7e336faf150987cbe83ef5ceb28",
+  "original_assembly_sha256": "aea833567df180f0e334b1a22d4c1e292cd70bcda83d6e6e61e15886d1706150",
+  "diagnostics": [
+    {
+      "function": "10001110",
+      "address": null,
+      "warning": "Globals starting with '_' overlap smaller symbols at the same address",
+      "classification": "type-alias-warning",
+      "status": "preserved-diagnostic",
+      "evidence": "Overlapping symbolic names for mapped storage; original bytes and accesses retained. C types are inferred, not authored source.",
+      "original_function": "inventory/auxiliary-runtime-flow/devnode1_dll__1d84578f26f9/original-warning-functions.asm#10001110",
+      "c_file": "functions/10001110___CRT_INIT_12.c",
+      "c_sha256": "4c4d353c2b9bc2850717f55878677b9f6be4c44051af3a14a6c6147707183a4d"
+    },
+    {
+      "function": "100013d0",
+      "address": null,
+      "warning": "Subroutine does not return",
+      "classification": "termination-or-nonlocal-transfer",
+      "status": "preserved-diagnostic",
+      "evidence": "Native terminal/control-transfer site retained. Byte coverage and independent instruction boundary ledger separately check continuations; no source omitted solely due to this diagnostic.",
+      "original_function": "inventory/auxiliary-runtime-flow/devnode1_dll__1d84578f26f9/original-warning-functions.asm#100013d0",
+      "c_file": "functions/100013d0_doexit.c",
+      "c_sha256": "468a255e6f9d442acfb7922b80e618018ac2ce66d70145c458b9d941d61c8f18"
+    },
+    {
+      "function": "10001960",
+      "address": null,
+      "warning": "Globals starting with '_' overlap smaller symbols at the same address",
+      "classification": "type-alias-warning",
+      "status": "preserved-diagnostic",
+      "evidence": "Overlapping symbolic names for mapped storage; original bytes and accesses retained. C types are inferred, not authored source.",
+      "original_function": "inventory/auxiliary-runtime-flow/devnode1_dll__1d84578f26f9/original-warning-functions.asm#10001960",
+      "c_file": "functions/10001960___setenvp.c",
+      "c_sha256": "9eb6519e9ad08fc2e452c2f335c649ff80df4cb91017e1a6d882c23b02a213e9"
+    },
+    {
+      "function": "10001a50",
+      "address": null,
+      "warning": "Globals starting with '_' overlap smaller symbols at the same address",
+      "classification": "type-alias-warning",
+      "status": "preserved-diagnostic",
+      "evidence": "Overlapping symbolic names for mapped storage; original bytes and accesses retained. C types are inferred, not authored source.",
+      "original_function": "inventory/auxiliary-runtime-flow/devnode1_dll__1d84578f26f9/original-warning-functions.asm#10001a50",
+      "c_file": "functions/10001a50___setargv.c",
+      "c_sha256": "80d48cfd5b71529946361750d8e98d9497d366d1c0c7d2a340006d0deb7a3f94"
+    },
+    {
+      "function": "10001cc0",
+      "address": null,
+      "warning": "Globals starting with '_' overlap smaller symbols at the same address",
+      "classification": "type-alias-warning",
+      "status": "preserved-diagnostic",
+      "evidence": "Overlapping symbolic names for mapped storage; original bytes and accesses retained. C types are inferred, not authored source.",
+      "original_function": "inventory/auxiliary-runtime-flow/devnode1_dll__1d84578f26f9/original-warning-functions.asm#10001cc0",
+      "c_file": "functions/10001cc0___setmbcp.c",
+      "c_sha256": "887a2da441b3e6bbcee12ba697abbc186ae3501e48cadc8618c26a12951ce175"
+    },
+    {
+      "function": "10001ef0",
+      "address": "10001f0d",
+      "warning": "Could not recover jumptable at 0x10001f0d. Too many branches",
+      "classification": "original-PE-import-tailcall",
+      "status": "preserved-diagnostic",
+      "evidence": "Original FF25 jump through the named PE IAT slot; imported behavior remains an external dependency.",
+      "original_function": "inventory/auxiliary-runtime-flow/devnode1_dll__1d84578f26f9/original-warning-functions.asm#10001ef0",
+      "c_file": "functions/10001ef0_getSystemCP.c",
+      "c_sha256": "76f555445b1569b8ba03534d44e6dc2feca136ff4861376fbe97f77c45060d08"
+    },
+    {
+      "function": "10001ef0",
+      "address": null,
+      "warning": "Treating indirect jump as call",
+      "classification": "decompiler-rendering",
+      "status": "preserved-diagnostic",
+      "evidence": "C rendering of native JMP; paired computed-jump record identifies original imported, virtual or stack continuation semantics. Assembly retains actual jump/stack behavior.",
+      "original_function": "inventory/auxiliary-runtime-flow/devnode1_dll__1d84578f26f9/original-warning-functions.asm#10001ef0",
+      "c_file": "functions/10001ef0_getSystemCP.c",
+      "c_sha256": "76f555445b1569b8ba03534d44e6dc2feca136ff4861376fbe97f77c45060d08"
+    },
+    {
+      "function": "10001ef0",
+      "address": "10001f22",
+      "warning": "Could not recover jumptable at 0x10001f22. Too many branches",
+      "classification": "original-PE-import-tailcall",
+      "status": "preserved-diagnostic",
+      "evidence": "Original FF25 jump through the named PE IAT slot; imported behavior remains an external dependency.",
+      "original_function": "inventory/auxiliary-runtime-flow/devnode1_dll__1d84578f26f9/original-warning-functions.asm#10001ef0",
+      "c_file": "functions/10001ef0_getSystemCP.c",
+      "c_sha256": "76f555445b1569b8ba03534d44e6dc2feca136ff4861376fbe97f77c45060d08"
+    },
+    {
+      "function": "10001ef0",
+      "address": null,
+      "warning": "Treating indirect jump as call",
+      "classification": "decompiler-rendering",
+      "status": "preserved-diagnostic",
+      "evidence": "C rendering of native JMP; paired computed-jump record identifies original imported, virtual or stack continuation semantics. Assembly retains actual jump/stack behavior.",
+      "original_function": "inventory/auxiliary-runtime-flow/devnode1_dll__1d84578f26f9/original-warning-functions.asm#10001ef0",
+      "c_file": "functions/10001ef0_getSystemCP.c",
+      "c_sha256": "76f555445b1569b8ba03534d44e6dc2feca136ff4861376fbe97f77c45060d08"
+    },
+    {
+      "function": "10001fa0",
+      "address": null,
+      "warning": "Globals starting with '_' overlap smaller symbols at the same address",
+      "classification": "type-alias-warning",
+      "status": "preserved-diagnostic",
+      "evidence": "Overlapping symbolic names for mapped storage; original bytes and accesses retained. C types are inferred, not authored source.",
+      "original_function": "inventory/auxiliary-runtime-flow/devnode1_dll__1d84578f26f9/original-warning-functions.asm#10001fa0",
+      "c_file": "functions/10001fa0_setSBCS.c",
+      "c_sha256": "c258cd7b1114e9521f73182786fa304511f90c5af8562f5688b49d49b310736d"
+    },
+    {
+      "function": "10003be2",
+      "address": "10003be2",
+      "warning": "Could not recover jumptable at 0x10003be2. Too many branches",
+      "classification": "original-PE-import-tailcall",
+      "status": "preserved-diagnostic",
+      "evidence": "Original FF25 jump through the named PE IAT slot; imported behavior remains an external dependency.",
+      "original_function": "inventory/auxiliary-runtime-flow/devnode1_dll__1d84578f26f9/original-warning-functions.asm#10003be2",
+      "c_file": "functions/10003be2_SMapLS_IP_EBP_12.c",
+      "c_sha256": "b62bebda38a8c8b6e416ffb77f80b0c70d5533fe423ac7c077d3009541acc35d"
+    },
+    {
+      "function": "10003be2",
+      "address": null,
+      "warning": "Treating indirect jump as call",
+      "classification": "decompiler-rendering",
+      "status": "preserved-diagnostic",
+      "evidence": "C rendering of native JMP; paired computed-jump record identifies original imported, virtual or stack continuation semantics. Assembly retains actual jump/stack behavior.",
+      "original_function": "inventory/auxiliary-runtime-flow/devnode1_dll__1d84578f26f9/original-warning-functions.asm#10003be2",
+      "c_file": "functions/10003be2_SMapLS_IP_EBP_12.c",
+      "c_sha256": "b62bebda38a8c8b6e416ffb77f80b0c70d5533fe423ac7c077d3009541acc35d"
+    },
+    {
+      "function": "10003be8",
+      "address": "10003be8",
+      "warning": "Could not recover jumptable at 0x10003be8. Too many branches",
+      "classification": "original-PE-import-tailcall",
+      "status": "preserved-diagnostic",
+      "evidence": "Original FF25 jump through the named PE IAT slot; imported behavior remains an external dependency.",
+      "original_function": "inventory/auxiliary-runtime-flow/devnode1_dll__1d84578f26f9/original-warning-functions.asm#10003be8",
+      "c_file": "functions/10003be8_SUnMapLS_IP_EBP_12.c",
+      "c_sha256": "d6652b146d21cd26c535e5952bc1ad94e29fde8b78590343f4e6dbfda228d7f2"
+    },
+    {
+      "function": "10003be8",
+      "address": null,
+      "warning": "Treating indirect jump as call",
+      "classification": "decompiler-rendering",
+      "status": "preserved-diagnostic",
+      "evidence": "C rendering of native JMP; paired computed-jump record identifies original imported, virtual or stack continuation semantics. Assembly retains actual jump/stack behavior.",
+      "original_function": "inventory/auxiliary-runtime-flow/devnode1_dll__1d84578f26f9/original-warning-functions.asm#10003be8",
+      "c_file": "functions/10003be8_SUnMapLS_IP_EBP_12.c",
+      "c_sha256": "d6652b146d21cd26c535e5952bc1ad94e29fde8b78590343f4e6dbfda228d7f2"
+    },
+    {
+      "function": "10003bee",
+      "address": "10003bee",
+      "warning": "Could not recover jumptable at 0x10003bee. Too many branches",
+      "classification": "original-PE-import-tailcall",
+      "status": "preserved-diagnostic",
+      "evidence": "Original FF25 jump through the named PE IAT slot; imported behavior remains an external dependency.",
+      "original_function": "inventory/auxiliary-runtime-flow/devnode1_dll__1d84578f26f9/original-warning-functions.asm#10003bee",
+      "c_file": "functions/10003bee_SMapLS_IP_EBP_16.c",
+      "c_sha256": "5c76d8992e8d9080d5a65a037e99079a3afe93957bd911fffafb57400bc398f3"
+    },
+    {
+      "function": "10003bee",
+      "address": null,
+      "warning": "Treating indirect jump as call",
+      "classification": "decompiler-rendering",
+      "status": "preserved-diagnostic",
+      "evidence": "C rendering of native JMP; paired computed-jump record identifies original imported, virtual or stack continuation semantics. Assembly retains actual jump/stack behavior.",
+      "original_function": "inventory/auxiliary-runtime-flow/devnode1_dll__1d84578f26f9/original-warning-functions.asm#10003bee",
+      "c_file": "functions/10003bee_SMapLS_IP_EBP_16.c",
+      "c_sha256": "5c76d8992e8d9080d5a65a037e99079a3afe93957bd911fffafb57400bc398f3"
+    },
+    {
+      "function": "10003bf4",
+      "address": "10003bf4",
+      "warning": "Could not recover jumptable at 0x10003bf4. Too many branches",
+      "classification": "original-PE-import-tailcall",
+      "status": "preserved-diagnostic",
+      "evidence": "Original FF25 jump through the named PE IAT slot; imported behavior remains an external dependency.",
+      "original_function": "inventory/auxiliary-runtime-flow/devnode1_dll__1d84578f26f9/original-warning-functions.asm#10003bf4",
+      "c_file": "functions/10003bf4_SUnMapLS_IP_EBP_16.c",
+      "c_sha256": "bf424fa0e84c3cd5c346a8d0376a73489512d4864df3f5ab962c95ec0315b301"
+    },
+    {
+      "function": "10003bf4",
+      "address": null,
+      "warning": "Treating indirect jump as call",
+      "classification": "decompiler-rendering",
+      "status": "preserved-diagnostic",
+      "evidence": "C rendering of native JMP; paired computed-jump record identifies original imported, virtual or stack continuation semantics. Assembly retains actual jump/stack behavior.",
+      "original_function": "inventory/auxiliary-runtime-flow/devnode1_dll__1d84578f26f9/original-warning-functions.asm#10003bf4",
+      "c_file": "functions/10003bf4_SUnMapLS_IP_EBP_16.c",
+      "c_sha256": "bf424fa0e84c3cd5c346a8d0376a73489512d4864df3f5ab962c95ec0315b301"
+    },
+    {
+      "function": "10003bfa",
+      "address": "10003bfa",
+      "warning": "Could not recover jumptable at 0x10003bfa. Too many branches",
+      "classification": "original-PE-import-tailcall",
+      "status": "preserved-diagnostic",
+      "evidence": "Original FF25 jump through the named PE IAT slot; imported behavior remains an external dependency.",
+      "original_function": "inventory/auxiliary-runtime-flow/devnode1_dll__1d84578f26f9/original-warning-functions.asm#10003bfa",
+      "c_file": "functions/10003bfa_SMapLS_IP_EBP_20.c",
+      "c_sha256": "d65927b340dc263c67455b962862df7ce29d0f046b586eebb13fad04019841c3"
+    },
+    {
+      "function": "10003bfa",
+      "address": null,
+      "warning": "Treating indirect jump as call",
+      "classification": "decompiler-rendering",
+      "status": "preserved-diagnostic",
+      "evidence": "C rendering of native JMP; paired computed-jump record identifies original imported, virtual or stack continuation semantics. Assembly retains actual jump/stack behavior.",
+      "original_function": "inventory/auxiliary-runtime-flow/devnode1_dll__1d84578f26f9/original-warning-functions.asm#10003bfa",
+      "c_file": "functions/10003bfa_SMapLS_IP_EBP_20.c",
+      "c_sha256": "d65927b340dc263c67455b962862df7ce29d0f046b586eebb13fad04019841c3"
+    },
+    {
+      "function": "10003c00",
+      "address": "10003c00",
+      "warning": "Could not recover jumptable at 0x10003c00. Too many branches",
+      "classification": "original-PE-import-tailcall",
+      "status": "preserved-diagnostic",
+      "evidence": "Original FF25 jump through the named PE IAT slot; imported behavior remains an external dependency.",
+      "original_function": "inventory/auxiliary-runtime-flow/devnode1_dll__1d84578f26f9/original-warning-functions.asm#10003c00",
+      "c_file": "functions/10003c00_SUnMapLS_IP_EBP_20.c",
+      "c_sha256": "4c99ad33d1c6b6e6b0b449db1ad30e404220d3acc4f61675c3de7a00283ca795"
+    },
+    {
+      "function": "10003c00",
+      "address": null,
+      "warning": "Treating indirect jump as call",
+      "classification": "decompiler-rendering",
+      "status": "preserved-diagnostic",
+      "evidence": "C rendering of native JMP; paired computed-jump record identifies original imported, virtual or stack continuation semantics. Assembly retains actual jump/stack behavior.",
+      "original_function": "inventory/auxiliary-runtime-flow/devnode1_dll__1d84578f26f9/original-warning-functions.asm#10003c00",
+      "c_file": "functions/10003c00_SUnMapLS_IP_EBP_20.c",
+      "c_sha256": "4c99ad33d1c6b6e6b0b449db1ad30e404220d3acc4f61675c3de7a00283ca795"
+    },
+    {
+      "function": "10003c06",
+      "address": "10003c06",
+      "warning": "Could not recover jumptable at 0x10003c06. Too many branches",
+      "classification": "original-PE-import-tailcall",
+      "status": "preserved-diagnostic",
+      "evidence": "Original FF25 jump through the named PE IAT slot; imported behavior remains an external dependency.",
+      "original_function": "inventory/auxiliary-runtime-flow/devnode1_dll__1d84578f26f9/original-warning-functions.asm#10003c06",
+      "c_file": "functions/10003c06_ThunkConnect32.c",
+      "c_sha256": "b17ef1003fe8b9d3ad6fb488aff54b03541ab361c664f5a31e152710ab80b484"
+    },
+    {
+      "function": "10003c06",
+      "address": null,
+      "warning": "Treating indirect jump as call",
+      "classification": "decompiler-rendering",
+      "status": "preserved-diagnostic",
+      "evidence": "C rendering of native JMP; paired computed-jump record identifies original imported, virtual or stack continuation semantics. Assembly retains actual jump/stack behavior.",
+      "original_function": "inventory/auxiliary-runtime-flow/devnode1_dll__1d84578f26f9/original-warning-functions.asm#10003c06",
+      "c_file": "functions/10003c06_ThunkConnect32.c",
+      "c_sha256": "b17ef1003fe8b9d3ad6fb488aff54b03541ab361c664f5a31e152710ab80b484"
+    }
+  ],
+  "open": []
+}

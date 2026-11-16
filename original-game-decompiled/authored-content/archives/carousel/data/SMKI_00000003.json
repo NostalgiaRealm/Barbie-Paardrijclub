@@ -1,0 +1,31 @@
+{
+  "source": {
+    "type": "SMKI",
+    "id": 3,
+    "directory_type_order": 4,
+    "directory_member_order": 3,
+    "directory_entry_offset": 5271730,
+    "offset": 141280,
+    "size": 12,
+    "sha256": "62a0a8227ec24faf7e8667fcffe01f484c2939b43aff7e5aaec987bdcc3c7f75",
+    "name": "Chest",
+    "extracted_path": "original-game-decompiled/authored-content/archives/carousel/members/SMKI_00000003.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/carousel.omt",
+    "archive_sha256": "a872bf275f5886da8fedb2a59179528a83a24ff680f800a94625e884d6706ccc"
+  },
+  "format": "ordered image metadata triples; unsigned16, unsigned16, signed16; big-endian",
+  "native_parser": "0x00451d30",
+  "entries": [
+    {
+      "field_0": 111,
+      "field_1": 72,
+      "field_2": 8
+    },
+    {
+      "field_0": 127,
+      "field_1": 135,
+      "field_2": 8
+    }
+  ],
+  "semantics": "First two values copied to loaded frame +0x52/+0x54. Third value read by native parser and discarded. Exact numeric values retained without inventing additional actions."
+}

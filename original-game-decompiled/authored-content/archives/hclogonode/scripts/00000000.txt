@@ -1,0 +1,32 @@
+HC script v5: 'music'
+Source: original-game-decompiled/original/disc/Resources/hclogonode.omt SCR / 0, offset 0x503eb
+SHA-256: 3431288ea836909e40b4df30541a321f2661adffe176db0ae11606acbd74f0f2
+Reconstructed bytecode disassembly. Native opcode names are analyst labels.
+
+0008: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+000e: PUSH_SYMBOL_INDEX 0 ('faded', type 0) ; handler 0x459e1e in 0x459cf0
+0012: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+0014: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0016: LOAD_SYMBOL_FLOAT 0 ('faded', type 0) ; handler 0x459df4 in 0x459cf0
+001a: LOGICAL_NOT ; handler 0x45a354 in 0x459f40
+001c: PUSH_INT16 48 ; handler 0x459dda in 0x459cf0
+0020: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+0022: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0028: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+002a: PUSH_INT16 22 ; handler 0x459dda in 0x459cf0
+002e: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+0030: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0036: PUSH_SYMBOL_INDEX 1 ('mystery1', type 1) ; handler 0x459e1e in 0x459cf0
+003a: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+0040: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+0046: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+004c: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0052: PLAY_SOUND ; handler 0x45b2fd in 0x45b200
+0054: PUSH_FLOAT32 2000 ; handler 0x459db5 in 0x459cf0
+005a: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+
+SYMBOL TABLE
+  0: type=0 name='faded'
+  1: type=1 name='mystery1'
+
+Bytes after parsed symbol table: 3; preserved in JSON/raw member, not executed as part of declared bytecode.

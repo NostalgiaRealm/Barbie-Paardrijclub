@@ -1,0 +1,99 @@
+HC script v5: 'horseamb'
+Source: original-game-decompiled/original/disc/Resources/trails.omt SCR / 14, offset 0x172c10
+SHA-256: bfd8514d4d65cd37edcb82d08a5b03fc02fa8461d623797a018777436584966e
+Reconstructed bytecode disassembly. Native opcode names are analyst labels.
+
+0008: PUSH_SYMBOL_INDEX 1 ('', type 1) ; handler 0x459e1e in 0x459cf0
+000c: PUSH_SYMBOL_INDEX 0 ('generalHorseAmb', type 2) ; handler 0x459e1e in 0x459cf0
+0010: ASSIGN_STRING ; handler 0x45a591 in 0x45a570
+0012: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0014: PUSH_SYMBOL_INDEX 1 ('', type 1) ; handler 0x459e1e in 0x459cf0
+0018: PUSH_SYMBOL_INDEX 2 ('subtleHorseAmb', type 2) ; handler 0x459e1e in 0x459cf0
+001c: ASSIGN_STRING ; handler 0x45a591 in 0x45a570
+001e: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0020: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0026: PUSH_SYMBOL_INDEX 3 ('fancy', type 0) ; handler 0x459e1e in 0x459cf0
+002a: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+002c: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+002e: PUSH_SYMBOL_INDEX 4 ('initHorseAmb', type 1) ; handler 0x459e1e in 0x459cf0
+0032: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+0034: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+003a: PUSH_INT16 282 ; handler 0x459dda in 0x459cf0
+003e: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+0040: PUSH_FLOAT32 5 ; handler 0x459db5 in 0x459cf0
+0046: RANDOM_INTEGER_1_TO_N ; handler 0x45a12b in 0x459f40
+0048: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+004e: SUBTRACT_FLOAT ; handler 0x459fd9 in 0x459f40
+0050: PUSH_SYMBOL_INDEX 5 ('r', type 0) ; handler 0x459e1e in 0x459cf0
+0054: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+0056: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0058: LOAD_SYMBOL_FLOAT 5 ('r', type 0) ; handler 0x459df4 in 0x459cf0
+005c: PUSH_FLOAT32 4 ; handler 0x459db5 in 0x459cf0
+0062: LESS_THAN ; handler 0x45a3ec in 0x459f40
+0064: PUSH_INT16 182 ; handler 0x459dda in 0x459cf0
+0068: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+006a: PUSH_SYMBOL_INDEX 6 ('hideHorseForSubtle', type 1) ; handler 0x459e1e in 0x459cf0
+006e: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+0070: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0076: PUSH_SYMBOL_INDEX 7 ('SubtleAmbSdl', type 1) ; handler 0x459e1e in 0x459cf0
+007a: LOAD_SYMBOL_FLOAT 5 ('r', type 0) ; handler 0x459df4 in 0x459cf0
+007e: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+0080: LOAD_SYMBOL_FLOAT 3 ('fancy', type 0) ; handler 0x459df4 in 0x459cf0
+0084: PUSH_INT16 160 ; handler 0x459dda in 0x459cf0
+0088: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+008a: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0090: PUSH_SYMBOL_INDEX 8 ('SubtleAmbFancy', type 1) ; handler 0x459e1e in 0x459cf0
+0094: LOAD_SYMBOL_FLOAT 5 ('r', type 0) ; handler 0x459df4 in 0x459cf0
+0098: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+009a: PUSH_INT16 160 ; handler 0x459dda in 0x459cf0
+009e: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+00a0: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+00a6: PUSH_SYMBOL_INDEX 2 ('subtleHorseAmb', type 2) ; handler 0x459e1e in 0x459cf0
+00aa: LOAD_SYMBOL_FLOAT 5 ('r', type 0) ; handler 0x459df4 in 0x459cf0
+00ae: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+00b0: PUSH_INT16 276 ; handler 0x459dda in 0x459cf0
+00b4: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+00b6: PUSH_FLOAT32 5 ; handler 0x459db5 in 0x459cf0
+00bc: RANDOM_INTEGER_1_TO_N ; handler 0x45a12b in 0x459f40
+00be: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+00c4: SUBTRACT_FLOAT ; handler 0x459fd9 in 0x459f40
+00c6: PUSH_SYMBOL_INDEX 5 ('r', type 0) ; handler 0x459e1e in 0x459cf0
+00ca: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+00cc: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+00ce: PUSH_SYMBOL_INDEX 9 ('hideHorseForGeneral', type 1) ; handler 0x459e1e in 0x459cf0
+00d2: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+00d4: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00da: PUSH_SYMBOL_INDEX 10 ('GeneralAmbSdl', type 1) ; handler 0x459e1e in 0x459cf0
+00de: LOAD_SYMBOL_FLOAT 5 ('r', type 0) ; handler 0x459df4 in 0x459cf0
+00e2: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+00e4: LOAD_SYMBOL_FLOAT 3 ('fancy', type 0) ; handler 0x459df4 in 0x459cf0
+00e8: PUSH_INT16 260 ; handler 0x459dda in 0x459cf0
+00ec: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+00ee: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00f4: PUSH_SYMBOL_INDEX 11 ('GeneralAmbFancy', type 1) ; handler 0x459e1e in 0x459cf0
+00f8: LOAD_SYMBOL_FLOAT 5 ('r', type 0) ; handler 0x459df4 in 0x459cf0
+00fc: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+00fe: PUSH_INT16 260 ; handler 0x459dda in 0x459cf0
+0102: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+0104: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+010a: PUSH_SYMBOL_INDEX 0 ('generalHorseAmb', type 2) ; handler 0x459e1e in 0x459cf0
+010e: LOAD_SYMBOL_FLOAT 5 ('r', type 0) ; handler 0x459df4 in 0x459cf0
+0112: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+0114: PUSH_INT16 52 ; handler 0x459dda in 0x459cf0
+0118: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+
+SYMBOL TABLE
+  0: type=2 name='generalHorseAmb'
+  1: type=1 name=''
+  2: type=2 name='subtleHorseAmb'
+  3: type=0 name='fancy'
+  4: type=1 name='initHorseAmb'
+  5: type=0 name='r'
+  6: type=1 name='hideHorseForSubtle'
+  7: type=1 name='SubtleAmbSdl'
+  8: type=1 name='SubtleAmbFancy'
+  9: type=1 name='hideHorseForGeneral'
+ 10: type=1 name='GeneralAmbSdl'
+ 11: type=1 name='GeneralAmbFancy'
+
+Bytes after parsed symbol table: 0; preserved in JSON/raw member, not executed as part of declared bytecode.

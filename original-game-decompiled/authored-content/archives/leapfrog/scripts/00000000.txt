@@ -1,0 +1,57 @@
+HC script v5: 'Croak'
+Source: original-game-decompiled/original/disc/Resources/leapfrog.omt SCR / 0, offset 0x2bd50
+SHA-256: fba5f60f1b37ad83f2f7eb04f3501c8f1c1bb18ff2077076757fb0ac09043381
+Reconstructed bytecode disassembly. Native opcode names are analyst labels.
+
+0008: PUSH_FLOAT32 3 ; handler 0x459db5 in 0x459cf0
+000e: RANDOM_INTEGER_1_TO_N ; handler 0x45a12b in 0x459f40
+0010: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0016: SUBTRACT_FLOAT ; handler 0x459fd9 in 0x459f40
+0018: PUSH_SYMBOL_INDEX 0 ('r', type 0) ; handler 0x459e1e in 0x459cf0
+001c: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+001e: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0020: PUSH_FLOAT32 900 ; handler 0x459db5 in 0x459cf0
+0026: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+0028: LOAD_SYMBOL_FLOAT 0 ('r', type 0) ; handler 0x459df4 in 0x459cf0
+002c: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0032: EQUAL ; handler 0x45a1ea in 0x459f40
+0034: PUSH_INT16 100 ; handler 0x459dda in 0x459cf0
+0038: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+003a: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0040: PUSH_SYMBOL_INDEX 1 ('smsplash', type 1) ; handler 0x459e1e in 0x459cf0
+0044: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+004a: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+0050: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0056: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+005c: PLAY_SOUND ; handler 0x45b2fd in 0x45b200
+005e: PUSH_INT16 196 ; handler 0x459dda in 0x459cf0
+0062: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+0064: LOAD_SYMBOL_FLOAT 0 ('r', type 0) ; handler 0x459df4 in 0x459cf0
+0068: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+006e: EQUAL ; handler 0x45a1ea in 0x459f40
+0070: PUSH_INT16 160 ; handler 0x459dda in 0x459cf0
+0074: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+0076: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+007c: PUSH_SYMBOL_INDEX 2 ('splash', type 1) ; handler 0x459e1e in 0x459cf0
+0080: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+0086: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+008c: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0092: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0098: PLAY_SOUND ; handler 0x45b2fd in 0x45b200
+009a: PUSH_INT16 196 ; handler 0x459dda in 0x459cf0
+009e: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+00a0: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00a6: PUSH_SYMBOL_INDEX 3 ('splash2', type 1) ; handler 0x459e1e in 0x459cf0
+00aa: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+00b0: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+00b6: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00bc: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00c2: PLAY_SOUND ; handler 0x45b2fd in 0x45b200
+
+SYMBOL TABLE
+  0: type=0 name='r'
+  1: type=1 name='smsplash'
+  2: type=1 name='splash'
+  3: type=1 name='splash2'
+
+Bytes after parsed symbol table: 0; preserved in JSON/raw member, not executed as part of declared bytecode.

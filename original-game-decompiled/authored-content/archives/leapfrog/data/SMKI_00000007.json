@@ -1,0 +1,51 @@
+{
+  "source": {
+    "type": "SMKI",
+    "id": 7,
+    "directory_type_order": 3,
+    "directory_member_order": 3,
+    "directory_entry_offset": 4198208,
+    "offset": 31050,
+    "size": 36,
+    "sha256": "6c2f737db55a35b6dd6da8cf8bf62b17437383872f7957ac73477f86def5a174",
+    "name": "CoinlessFrog",
+    "extracted_path": "original-game-decompiled/authored-content/archives/leapfrog/members/SMKI_00000007.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/leapfrog.omt",
+    "archive_sha256": "3b62f2dc8e59774984218735c2b2d1ee5c084c6ce9101ce719bd696e95d44595"
+  },
+  "format": "ordered image metadata triples; unsigned16, unsigned16, signed16; big-endian",
+  "native_parser": "0x00451d30",
+  "entries": [
+    {
+      "field_0": 68,
+      "field_1": 48,
+      "field_2": 8
+    },
+    {
+      "field_0": 68,
+      "field_1": 49,
+      "field_2": 8
+    },
+    {
+      "field_0": 63,
+      "field_1": 52,
+      "field_2": 8
+    },
+    {
+      "field_0": 70,
+      "field_1": 85,
+      "field_2": 8
+    },
+    {
+      "field_0": 79,
+      "field_1": 110,
+      "field_2": 8
+    },
+    {
+      "field_0": 84,
+      "field_1": 93,
+      "field_2": 8
+    }
+  ],
+  "semantics": "First two values copied to loaded frame +0x52/+0x54. Third value read by native parser and discarded. Exact numeric values retained without inventing additional actions."
+}

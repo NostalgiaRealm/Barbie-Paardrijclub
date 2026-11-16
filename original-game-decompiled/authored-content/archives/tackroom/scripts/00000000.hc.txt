@@ -1,0 +1,10 @@
+Reconstructed HC script 'TackRoom' (analysis pseudocode)
+Source: original-game-decompiled/original/disc/Resources/tackroom.omt SCR/0; SHA-256 8682dae7ae8a5390ac60b5e133b3e69aaf6bb4dfa39426a372c550914ca8c64f
+Types/branch targets derive from original v5 bytecode. Actions link to native handlers.
+Reachability and playback are not established by this disassembly.
+
+  delay_milliseconds(milliseconds=750)  # opcode @000e, native 0x45b7a0
+  send_event_to_owner(event='ScrollRight')  # opcode @0014, native 0x45b746
+  delay_milliseconds(milliseconds=1250)  # opcode @001c, native 0x45b7a0
+  send_event_to_owner(event='tackTourEnded')  # opcode @0022, native 0x45b746
+  END

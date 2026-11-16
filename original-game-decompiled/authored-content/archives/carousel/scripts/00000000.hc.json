@@ -1,0 +1,615 @@
+{
+  "source": {
+    "type": "SCR ",
+    "id": 0,
+    "directory_type_order": 5,
+    "directory_member_order": 0,
+    "directory_entry_offset": 5271798,
+    "offset": 1478521,
+    "size": 714,
+    "sha256": "277c00d05f8d60f921fe96e887304a03fa855cfa4bbef52c214b42d48fe4b933",
+    "name": "CarouselWalk",
+    "extracted_path": "original-game-decompiled/authored-content/archives/carousel/members/SCR_00000000.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/carousel.omt",
+    "archive_sha256": "a872bf275f5886da8fedb2a59179528a83a24ff680f800a94625e884d6706ccc"
+  },
+  "statements": [
+    {
+      "offset": 18,
+      "text": "var['cycles'] = 0",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 32,
+      "text": "var['direction'] = 0",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 46,
+      "text": "var['lastDirection'] = 0",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 54,
+      "text": "send_event_to_owner(event='initWalk')",
+      "handler": "0x45b746",
+      "details": {
+        "call": "send_event_to_owner",
+        "arguments": {
+          "event": {
+            "text": "'initWalk'",
+            "literal": "initWalk",
+            "symbol": {
+              "index": 3,
+              "type": 1,
+              "name": "initWalk",
+              "offset": 669
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 72,
+      "text": "if not ((var['lastDirection'] == 0)): goto L006a",
+      "handler": "0x459e72",
+      "details": null
+    },
+    {
+      "offset": 98,
+      "text": "animation_transform_vtable_08(animation='barbieWalkOutSide', x=negate(66), y=0, z=-1)",
+      "handler": "0x45adfe",
+      "details": {
+        "call": "animation_transform_vtable_08",
+        "arguments": {
+          "animation": {
+            "text": "'barbieWalkOutSide'",
+            "literal": "barbieWalkOutSide",
+            "symbol": {
+              "index": 4,
+              "type": 1,
+              "name": "barbieWalkOutSide",
+              "offset": 536
+            }
+          },
+          "x": {
+            "text": "negate(66)",
+            "literal": null,
+            "symbol": null
+          },
+          "y": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "z": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 104,
+      "text": "goto L009a",
+      "handler": "0x459eaf",
+      "details": null
+    },
+    {
+      "offset": 122,
+      "text": "if not ((var['lastDirection'] == 1)): goto L009a",
+      "handler": "0x459e72",
+      "details": null
+    },
+    {
+      "offset": 146,
+      "text": "animation_transform_vtable_08(animation='barbieWalkOutSide', x=34, y=0, z=-1)",
+      "handler": "0x45adfe",
+      "details": {
+        "call": "animation_transform_vtable_08",
+        "arguments": {
+          "animation": {
+            "text": "'barbieWalkOutSide'",
+            "literal": "barbieWalkOutSide",
+            "symbol": {
+              "index": 4,
+              "type": 1,
+              "name": "barbieWalkOutSide",
+              "offset": 536
+            }
+          },
+          "x": {
+            "text": "34",
+            "literal": 34.0,
+            "symbol": null
+          },
+          "y": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "z": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 152,
+      "text": "goto L009a",
+      "handler": "0x459eaf",
+      "details": null
+    },
+    {
+      "offset": 158,
+      "text": "send_event_to_owner(event='hideWalkAmb')",
+      "handler": "0x45b746",
+      "details": {
+        "call": "send_event_to_owner",
+        "arguments": {
+          "event": {
+            "text": "'hideWalkAmb'",
+            "literal": "hideWalkAmb",
+            "symbol": {
+              "index": 5,
+              "type": 1,
+              "name": "hideWalkAmb",
+              "offset": 633
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 176,
+      "text": "if not ((var['direction'] == 0)): goto L0168",
+      "handler": "0x459e72",
+      "details": null
+    },
+    {
+      "offset": 194,
+      "text": "start_animation_sequence(wait=1, animation='barbieWalkOutside', sequence=3)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'barbieWalkOutside'",
+            "literal": "barbieWalkOutside",
+            "symbol": {
+              "index": 6,
+              "type": 1,
+              "name": "barbieWalkOutside",
+              "offset": 565
+            }
+          },
+          "sequence": {
+            "text": "3",
+            "literal": 3.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 220,
+      "text": "animation_transform_vtable_08(animation='barbieWalkOutSide', x=negate(66), y=0, z=-1)",
+      "handler": "0x45adfe",
+      "details": {
+        "call": "animation_transform_vtable_08",
+        "arguments": {
+          "animation": {
+            "text": "'barbieWalkOutSide'",
+            "literal": "barbieWalkOutSide",
+            "symbol": {
+              "index": 4,
+              "type": 1,
+              "name": "barbieWalkOutSide",
+              "offset": 536
+            }
+          },
+          "x": {
+            "text": "negate(66)",
+            "literal": null,
+            "symbol": null
+          },
+          "y": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "z": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 232,
+      "text": "var['i'] = 0",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 240,
+      "text": "goto L0106",
+      "handler": "0x459eaf",
+      "details": null
+    },
+    {
+      "offset": 258,
+      "text": "var['i'] = (1 + var['i'])",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 284,
+      "text": "if not (((var['cycles'] - 1) >= var['i'])): goto L0150",
+      "handler": "0x459e72",
+      "details": null
+    },
+    {
+      "offset": 302,
+      "text": "start_animation_sequence(wait=1, animation='barbieWalkOutside', sequence=4)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'barbieWalkOutside'",
+            "literal": "barbieWalkOutside",
+            "symbol": {
+              "index": 6,
+              "type": 1,
+              "name": "barbieWalkOutside",
+              "offset": 565
+            }
+          },
+          "sequence": {
+            "text": "4",
+            "literal": 4.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 328,
+      "text": "animation_transform_vtable_08(animation='barbieWalkOutSide', x=negate(132), y=0, z=-1)",
+      "handler": "0x45adfe",
+      "details": {
+        "call": "animation_transform_vtable_08",
+        "arguments": {
+          "animation": {
+            "text": "'barbieWalkOutSide'",
+            "literal": "barbieWalkOutSide",
+            "symbol": {
+              "index": 4,
+              "type": 1,
+              "name": "barbieWalkOutSide",
+              "offset": 536
+            }
+          },
+          "x": {
+            "text": "negate(132)",
+            "literal": null,
+            "symbol": null
+          },
+          "y": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "z": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 334,
+      "text": "goto L00f2",
+      "handler": "0x459eaf",
+      "details": null
+    },
+    {
+      "offset": 352,
+      "text": "start_animation_sequence(wait=1, animation='barbieWalkOutside', sequence=5)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'barbieWalkOutside'",
+            "literal": "barbieWalkOutside",
+            "symbol": {
+              "index": 6,
+              "type": 1,
+              "name": "barbieWalkOutside",
+              "offset": 565
+            }
+          },
+          "sequence": {
+            "text": "5",
+            "literal": 5.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 358,
+      "text": "goto L0214",
+      "handler": "0x459eaf",
+      "details": null
+    },
+    {
+      "offset": 376,
+      "text": "start_animation_sequence(wait=1, animation='barbieWalkOutside', sequence=0)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'barbieWalkOutside'",
+            "literal": "barbieWalkOutside",
+            "symbol": {
+              "index": 6,
+              "type": 1,
+              "name": "barbieWalkOutside",
+              "offset": 565
+            }
+          },
+          "sequence": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 400,
+      "text": "animation_transform_vtable_08(animation='barbieWalkOutSide', x=98, y=0, z=-1)",
+      "handler": "0x45adfe",
+      "details": {
+        "call": "animation_transform_vtable_08",
+        "arguments": {
+          "animation": {
+            "text": "'barbieWalkOutSide'",
+            "literal": "barbieWalkOutSide",
+            "symbol": {
+              "index": 4,
+              "type": 1,
+              "name": "barbieWalkOutSide",
+              "offset": 536
+            }
+          },
+          "x": {
+            "text": "98",
+            "literal": 98.0,
+            "symbol": null
+          },
+          "y": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "z": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 412,
+      "text": "var['i'] = 0",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 420,
+      "text": "goto L01ba",
+      "handler": "0x459eaf",
+      "details": null
+    },
+    {
+      "offset": 438,
+      "text": "var['i'] = (1 + var['i'])",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 464,
+      "text": "if not (((var['cycles'] - 1) >= var['i'])): goto L0202",
+      "handler": "0x459e72",
+      "details": null
+    },
+    {
+      "offset": 482,
+      "text": "start_animation_sequence(wait=1, animation='barbieWalkOutside', sequence=1)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'barbieWalkOutside'",
+            "literal": "barbieWalkOutside",
+            "symbol": {
+              "index": 6,
+              "type": 1,
+              "name": "barbieWalkOutside",
+              "offset": 565
+            }
+          },
+          "sequence": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 506,
+      "text": "animation_transform_vtable_08(animation='barbieWalkOutSide', x=132, y=0, z=-1)",
+      "handler": "0x45adfe",
+      "details": {
+        "call": "animation_transform_vtable_08",
+        "arguments": {
+          "animation": {
+            "text": "'barbieWalkOutSide'",
+            "literal": "barbieWalkOutSide",
+            "symbol": {
+              "index": 4,
+              "type": 1,
+              "name": "barbieWalkOutSide",
+              "offset": 536
+            }
+          },
+          "x": {
+            "text": "132",
+            "literal": 132.0,
+            "symbol": null
+          },
+          "y": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "z": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 512,
+      "text": "goto L01a6",
+      "handler": "0x459eaf",
+      "details": null
+    },
+    {
+      "offset": 530,
+      "text": "start_animation_sequence(wait=1, animation='barbieWalkOutside', sequence=2)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'barbieWalkOutside'",
+            "literal": "barbieWalkOutside",
+            "symbol": {
+              "index": 6,
+              "type": 1,
+              "name": "barbieWalkOutside",
+              "offset": 565
+            }
+          },
+          "sequence": {
+            "text": "2",
+            "literal": 2.0,
+            "symbol": null
+          }
+        }
+      }
+    }
+  ],
+  "branches": [
+    {
+      "from": 72,
+      "to": 106
+    },
+    {
+      "from": 104,
+      "to": 154
+    },
+    {
+      "from": 122,
+      "to": 154
+    },
+    {
+      "from": 152,
+      "to": 154
+    },
+    {
+      "from": 176,
+      "to": 360
+    },
+    {
+      "from": 240,
+      "to": 262
+    },
+    {
+      "from": 284,
+      "to": 336
+    },
+    {
+      "from": 334,
+      "to": 242
+    },
+    {
+      "from": 358,
+      "to": 532
+    },
+    {
+      "from": 420,
+      "to": 442
+    },
+    {
+      "from": 464,
+      "to": 514
+    },
+    {
+      "from": 512,
+      "to": 422
+    }
+  ],
+  "source_anomalies": [],
+  "max_linear_expression_stack": 4,
+  "analysis_status": "static expression reconstruction; no runtime execution"
+}

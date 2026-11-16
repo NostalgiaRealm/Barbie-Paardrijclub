@@ -1,0 +1,255 @@
+{
+  "scope": "Three loader/uninstaller inputs only; not full-game prerequisite certification.",
+  "modules": [
+    {
+      "module": "setup_exe__843c7b1dfc22",
+      "source_copies": [
+        {
+          "path": "extracted/setup-unpacked/Setup.exe",
+          "sha256": "843c7b1dfc2296abea88ca8c4b73e01601f86adfeb56134bfee7965fe6c4c667"
+        }
+      ],
+      "summary": {
+        "program": "Setup.exe",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "borlanddelphi",
+        "image_base": "00400000",
+        "ghidra_version": "12.1.4",
+        "functions": 577,
+        "decompiled": 577,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 235,
+        "instructions": 14834,
+        "executable_bytes": 48640,
+        "executable_bytes_without_instructions": 4835,
+        "gap_padding_bytes": 78,
+        "gap_defined_data_bytes": 4757,
+        "gap_ambiguous_bytes": 0,
+        "instruction_bytes_outside_functions": 0,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 3
+      },
+      "mapped_entries": 577,
+      "synthetic_external_entries": 0,
+      "all_exported_entries_have_C": true,
+      "all_executable_bytes_accounted": true,
+      "all_resource_hashes_match": true,
+      "retained_project": "analysis-projects/setup_exe__843c7b1dfc22/analysis.gpr",
+      "evidence_directory": "inventory/delphi-setup-loader-evidence",
+      "historical_bookmarks": [
+        {
+          "address": "0040be30",
+          "category": "Bad Instruction",
+          "comment": "Failed to disassemble at 0040be30 due to conflicting instruction at 0040be33"
+        },
+        {
+          "address": "00401002",
+          "category": "Bad Instruction",
+          "comment": "Failed to disassemble at 00401002 due to conflicting data at 00401002 (flow from 00401000)"
+        },
+        {
+          "address": "0040cb58",
+          "category": "Bad Instruction",
+          "comment": "Failed to disassemble at 0040cb58 due to conflicting data at 0040cb58 (flow from 0040cb56)"
+        }
+      ],
+      "format_switch": {
+        "function": "004051ae",
+        "branch": "004051ce",
+        "table": "004051d5",
+        "end_exclusive": "0040520d",
+        "targets": [
+          "0040521c",
+          "0040520d",
+          "0040527f",
+          "00405316",
+          "004052ab",
+          "004052f8",
+          "004052d8",
+          "0040520d",
+          "0040520d",
+          "0040520d",
+          "0040520d",
+          "004052bc",
+          "00405312",
+          "0040528a"
+        ],
+        "following_original_bytes": "31c08b55",
+        "warning": "Ghidra speculative fifteenth switch entry reads following code bytes as address558bc031.14 actual pointer cells and every target remain exported; native type-byte index has no explicit local bounds check."
+      }
+    },
+    {
+      "module": "00009204-unpacked_exe__0bd343e4e215",
+      "source_copies": [
+        {
+          "path": "extracted/inno-streams/00009204-unpacked.exe",
+          "sha256": "0bd343e4e215273edd6764ef415f2f564110c1adaaa2d4b64d85f3f23892ae37"
+        }
+      ],
+      "summary": {
+        "program": "00009204-unpacked.exe",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "borlanddelphi",
+        "image_base": "00400000",
+        "ghidra_version": "12.1.4",
+        "functions": 857,
+        "decompiled": 857,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 311,
+        "instructions": 15135,
+        "executable_bytes": 48640,
+        "executable_bytes_without_instructions": 6080,
+        "gap_padding_bytes": 87,
+        "gap_defined_data_bytes": 5993,
+        "gap_ambiguous_bytes": 0,
+        "instruction_bytes_outside_functions": 0,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 4
+      },
+      "mapped_entries": 857,
+      "synthetic_external_entries": 0,
+      "all_exported_entries_have_C": true,
+      "all_executable_bytes_accounted": true,
+      "all_resource_hashes_match": true,
+      "retained_project": "analysis-projects/00009204-unpacked_exe__0bd343e4e215/analysis.gpr",
+      "evidence_directory": "inventory/delphi-uninstaller-template-evidence",
+      "historical_bookmarks": [
+        {
+          "address": "0040bb18",
+          "category": "Bad Instruction",
+          "comment": "Failed to disassemble at 0040bb18 due to conflicting instruction (flow from 0040bb18)"
+        },
+        {
+          "address": "00401002",
+          "category": "Bad Instruction",
+          "comment": "Failed to disassemble at 00401002 due to conflicting data at 00401002 (flow from 00401000)"
+        },
+        {
+          "address": "00408418",
+          "category": "Bad Instruction",
+          "comment": "Failed to disassemble at 00408418 due to conflicting data at 00408418 (flow from 00408416)"
+        },
+        {
+          "address": "0040b20c",
+          "category": "Bad Instruction",
+          "comment": "Failed to disassemble at 0040b20c due to conflicting data at 0040b20c (flow from 0040b20a)"
+        }
+      ],
+      "format_switch": {
+        "function": "0040588a",
+        "branch": "004058aa",
+        "table": "004058b1",
+        "end_exclusive": "004058e9",
+        "targets": [
+          "004058f8",
+          "004058e9",
+          "0040595b",
+          "004059f2",
+          "00405987",
+          "004059d4",
+          "004059b4",
+          "004058e9",
+          "004058e9",
+          "004058e9",
+          "004058e9",
+          "00405998",
+          "004059ee",
+          "00405966"
+        ],
+        "following_original_bytes": "31c08b55",
+        "warning": "Ghidra speculative fifteenth switch entry reads following code bytes as address558bc031.14 actual pointer cells and every target remain exported; native type-byte index has no explicit local bounds check."
+      }
+    },
+    {
+      "module": "unins000_exe__1644f90662a6",
+      "source_copies": [
+        {
+          "path": "extracted/installer-unpacked/unins000.exe",
+          "sha256": "1644f90662a659b5a2be6a18ff3127a79ee4463b7906d2ece1b37586788e66ee"
+        }
+      ],
+      "summary": {
+        "program": "unins000.exe",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "borlanddelphi",
+        "image_base": "00400000",
+        "ghidra_version": "12.1.4",
+        "functions": 857,
+        "decompiled": 857,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 311,
+        "instructions": 15135,
+        "executable_bytes": 48640,
+        "executable_bytes_without_instructions": 6080,
+        "gap_padding_bytes": 87,
+        "gap_defined_data_bytes": 5993,
+        "gap_ambiguous_bytes": 0,
+        "instruction_bytes_outside_functions": 0,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 4
+      },
+      "mapped_entries": 857,
+      "synthetic_external_entries": 0,
+      "all_exported_entries_have_C": true,
+      "all_executable_bytes_accounted": true,
+      "all_resource_hashes_match": true,
+      "retained_project": "analysis-projects/unins000_exe__1644f90662a6/analysis.gpr",
+      "evidence_directory": "inventory/delphi-uninstaller-installed-evidence",
+      "historical_bookmarks": [
+        {
+          "address": "0040bb18",
+          "category": "Bad Instruction",
+          "comment": "Failed to disassemble at 0040bb18 due to conflicting instruction (flow from 0040bb18)"
+        },
+        {
+          "address": "00401002",
+          "category": "Bad Instruction",
+          "comment": "Failed to disassemble at 00401002 due to conflicting data at 00401002 (flow from 00401000)"
+        },
+        {
+          "address": "00408418",
+          "category": "Bad Instruction",
+          "comment": "Failed to disassemble at 00408418 due to conflicting data at 00408418 (flow from 00408416)"
+        },
+        {
+          "address": "0040b20c",
+          "category": "Bad Instruction",
+          "comment": "Failed to disassemble at 0040b20c due to conflicting data at 0040b20c (flow from 0040b20a)"
+        }
+      ],
+      "format_switch": {
+        "function": "0040588a",
+        "branch": "004058aa",
+        "table": "004058b1",
+        "end_exclusive": "004058e9",
+        "targets": [
+          "004058f8",
+          "004058e9",
+          "0040595b",
+          "004059f2",
+          "00405987",
+          "004059d4",
+          "004059b4",
+          "004058e9",
+          "004058e9",
+          "004058e9",
+          "004058e9",
+          "00405998",
+          "004059ee",
+          "00405966"
+        ],
+        "following_original_bytes": "31c08b55",
+        "warning": "Ghidra speculative fifteenth switch entry reads following code bytes as address558bc031.14 actual pointer cells and every target remain exported; native type-byte index has no explicit local bounds check."
+      }
+    }
+  ]
+}

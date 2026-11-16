@@ -1,0 +1,510 @@
+{
+  "sections": [
+    {
+      "name": "Code1",
+      "start": "1000:0000",
+      "end": "1000:04ad",
+      "size": 1198,
+      "initialized": true,
+      "executable": true,
+      "synthetic_external": false,
+      "file": "mapped-Code1.bin"
+    },
+    {
+      "name": "Code2",
+      "start": "1008:0000",
+      "end": "1008:002d",
+      "size": 46,
+      "initialized": true,
+      "executable": true,
+      "synthetic_external": false,
+      "file": "mapped-Code2.bin"
+    },
+    {
+      "name": "Code3",
+      "start": "1010:0000",
+      "end": "1010:05f5",
+      "size": 1526,
+      "initialized": true,
+      "executable": true,
+      "synthetic_external": false,
+      "file": "mapped-Code3.bin"
+    },
+    {
+      "name": "Code4",
+      "start": "1018:0000",
+      "end": "1018:0053",
+      "size": 84,
+      "initialized": true,
+      "executable": true,
+      "synthetic_external": false,
+      "file": "mapped-Code4.bin"
+    },
+    {
+      "name": "Data5",
+      "start": "1020:0000",
+      "end": "1020:01d7",
+      "size": 472,
+      "initialized": true,
+      "executable": false,
+      "synthetic_external": false,
+      "file": "mapped-Data5.bin"
+    },
+    {
+      "name": "Rsrc0",
+      "start": "1028:0000",
+      "end": "1028:01ff",
+      "size": 512,
+      "initialized": true,
+      "executable": false,
+      "synthetic_external": false,
+      "file": "mapped-Rsrc0.bin"
+    },
+    {
+      "name": "EXTERNAL",
+      "start": "1030:0000",
+      "end": "1030:004f",
+      "size": 80,
+      "initialized": false,
+      "executable": false,
+      "synthetic_external": true
+    }
+  ],
+  "functions": [
+    {
+      "address": "1000:0000",
+      "name": "FUN_1000_0000",
+      "block": "Code1",
+      "synthetic_external": false,
+      "body_bytes": 91
+    },
+    {
+      "address": "1000:005c",
+      "name": "FUN_1000_005c",
+      "block": "Code1",
+      "synthetic_external": false,
+      "body_bytes": 68
+    },
+    {
+      "address": "1000:00a0",
+      "name": "FUN_1000_00a0",
+      "block": "Code1",
+      "synthetic_external": false,
+      "body_bytes": 49
+    },
+    {
+      "address": "1000:00d2",
+      "name": "FUN_1000_00d2",
+      "block": "Code1",
+      "synthetic_external": false,
+      "body_bytes": 106
+    },
+    {
+      "address": "1000:013c",
+      "name": "GETDISPLAYINFO16CALL",
+      "block": "Code1",
+      "synthetic_external": false,
+      "body_bytes": 392
+    },
+    {
+      "address": "1000:02c4",
+      "name": "GETMONITORINFO16CALL",
+      "block": "Code1",
+      "synthetic_external": false,
+      "body_bytes": 392
+    },
+    {
+      "address": "1000:044c",
+      "name": "DLLENTRYPOINT",
+      "block": "Code1",
+      "synthetic_external": false,
+      "body_bytes": 98
+    },
+    {
+      "address": "1008:0008",
+      "name": "FUN_1008_0008",
+      "block": "Code2",
+      "synthetic_external": false,
+      "body_bytes": 22
+    },
+    {
+      "address": "1010:0012",
+      "name": "recovered_runtime_gate_0012",
+      "block": "Code3",
+      "synthetic_external": false,
+      "body_bytes": 28
+    },
+    {
+      "address": "1010:002b",
+      "name": "recovered_runtime_gate_002b",
+      "block": "Code3",
+      "synthetic_external": false,
+      "body_bytes": 3
+    },
+    {
+      "address": "1010:002e",
+      "name": "entry",
+      "block": "Code3",
+      "synthetic_external": false,
+      "body_bytes": 2
+    },
+    {
+      "address": "1010:0034",
+      "name": "recovered_runtime_gate_0034",
+      "block": "Code3",
+      "synthetic_external": false,
+      "body_bytes": 14
+    },
+    {
+      "address": "1010:0042",
+      "name": "FUN_1010_0042",
+      "block": "Code3",
+      "synthetic_external": false,
+      "body_bytes": 7
+    },
+    {
+      "address": "1010:0054",
+      "name": "entry",
+      "block": "Code3",
+      "synthetic_external": false,
+      "body_bytes": 145
+    },
+    {
+      "address": "1010:00e5",
+      "name": "FUN_1010_00e5",
+      "block": "Code3",
+      "synthetic_external": false,
+      "body_bytes": 24
+    },
+    {
+      "address": "1010:00fe",
+      "name": "FUN_1010_00fe",
+      "block": "Code3",
+      "synthetic_external": false,
+      "body_bytes": 72
+    },
+    {
+      "address": "1010:0146",
+      "name": "FUN_1010_0146",
+      "block": "Code3",
+      "synthetic_external": false,
+      "body_bytes": 44
+    },
+    {
+      "address": "1010:0172",
+      "name": "FUN_1010_0172",
+      "block": "Code3",
+      "synthetic_external": false,
+      "body_bytes": 72
+    },
+    {
+      "address": "1010:01ba",
+      "name": "FUN_1010_01ba",
+      "block": "Code3",
+      "synthetic_external": false,
+      "body_bytes": 17
+    },
+    {
+      "address": "1010:01cb",
+      "name": "recovered_runtime_entry_01cb",
+      "block": "Code3",
+      "synthetic_external": false,
+      "body_bytes": 78
+    },
+    {
+      "address": "1010:0219",
+      "name": "recovered_runtime_cleanup_0219",
+      "block": "Code3",
+      "synthetic_external": false,
+      "body_bytes": 41
+    },
+    {
+      "address": "1010:0242",
+      "name": "FUN_1010_0242",
+      "block": "Code3",
+      "synthetic_external": false,
+      "body_bytes": 19
+    },
+    {
+      "address": "1010:0256",
+      "name": "FUN_1010_0256",
+      "block": "Code3",
+      "synthetic_external": false,
+      "body_bytes": 35
+    },
+    {
+      "address": "1010:027a",
+      "name": "FUN_1010_027a",
+      "block": "Code3",
+      "synthetic_external": false,
+      "body_bytes": 119
+    },
+    {
+      "address": "1010:02f2",
+      "name": "FUN_1010_02f2",
+      "block": "Code3",
+      "synthetic_external": false,
+      "body_bytes": 55
+    },
+    {
+      "address": "1010:0329",
+      "name": "FUN_1010_0329",
+      "block": "Code3",
+      "synthetic_external": false,
+      "body_bytes": 23
+    },
+    {
+      "address": "1010:0340",
+      "name": "FUN_1010_0340",
+      "block": "Code3",
+      "synthetic_external": false,
+      "body_bytes": 6
+    },
+    {
+      "address": "1010:0346",
+      "name": "FUN_1010_0346",
+      "block": "Code3",
+      "synthetic_external": false,
+      "body_bytes": 45
+    },
+    {
+      "address": "1010:0374",
+      "name": "FUN_1010_0374",
+      "block": "Code3",
+      "synthetic_external": false,
+      "body_bytes": 1
+    },
+    {
+      "address": "1010:0376",
+      "name": "recovered_runtime_error_0376",
+      "block": "Code3",
+      "synthetic_external": false,
+      "body_bytes": 10
+    },
+    {
+      "address": "1010:0380",
+      "name": "FUN_1010_0380",
+      "block": "Code3",
+      "synthetic_external": false,
+      "body_bytes": 211
+    },
+    {
+      "address": "1010:0453",
+      "name": "FUN_1010_0453",
+      "block": "Code3",
+      "synthetic_external": false,
+      "body_bytes": 102
+    },
+    {
+      "address": "1010:04b9",
+      "name": "FUN_1010_04b9",
+      "block": "Code3",
+      "synthetic_external": false,
+      "body_bytes": 32
+    },
+    {
+      "address": "1010:04da",
+      "name": "FUN_1010_04da",
+      "block": "Code3",
+      "synthetic_external": false,
+      "body_bytes": 16
+    },
+    {
+      "address": "1010:04ea",
+      "name": "FUN_1010_04ea",
+      "block": "Code3",
+      "synthetic_external": false,
+      "body_bytes": 91
+    },
+    {
+      "address": "1010:0546",
+      "name": "FUN_1010_0546",
+      "block": "Code3",
+      "synthetic_external": false,
+      "body_bytes": 26
+    },
+    {
+      "address": "1010:0560",
+      "name": "FUN_1010_0560",
+      "block": "Code3",
+      "synthetic_external": false,
+      "body_bytes": 106
+    },
+    {
+      "address": "1010:05ce",
+      "name": "FUN_1010_05ce",
+      "block": "Code3",
+      "synthetic_external": false,
+      "body_bytes": 20
+    },
+    {
+      "address": "1010:05e2",
+      "name": "___EXPORTEDSTUB",
+      "block": "Code3",
+      "synthetic_external": false,
+      "body_bytes": 19
+    },
+    {
+      "address": "1018:0000",
+      "name": "WEP",
+      "block": "Code4",
+      "synthetic_external": false,
+      "body_bytes": 60
+    },
+    {
+      "address": "1018:003c",
+      "name": "FUN_1018_003c",
+      "block": "Code4",
+      "synthetic_external": false,
+      "body_bytes": 24
+    },
+    {
+      "address": "1030:0000",
+      "name": "FATALEXIT",
+      "block": "EXTERNAL",
+      "synthetic_external": true,
+      "body_bytes": 4
+    },
+    {
+      "address": "1030:0004",
+      "name": "GETVERSION",
+      "block": "EXTERNAL",
+      "synthetic_external": true,
+      "body_bytes": 4
+    },
+    {
+      "address": "1030:0008",
+      "name": "LOCALINIT",
+      "block": "EXTERNAL",
+      "synthetic_external": true,
+      "body_bytes": 4
+    },
+    {
+      "address": "1030:000c",
+      "name": "LOCALALLOC",
+      "block": "EXTERNAL",
+      "synthetic_external": true,
+      "body_bytes": 4
+    },
+    {
+      "address": "1030:0010",
+      "name": "LOCALREALLOC",
+      "block": "EXTERNAL",
+      "synthetic_external": true,
+      "body_bytes": 4
+    },
+    {
+      "address": "1030:0014",
+      "name": "LOCALFREE",
+      "block": "EXTERNAL",
+      "synthetic_external": true,
+      "body_bytes": 4
+    },
+    {
+      "address": "1030:0018",
+      "name": "LOCALSIZE",
+      "block": "EXTERNAL",
+      "synthetic_external": true,
+      "body_bytes": 4
+    },
+    {
+      "address": "1030:001c",
+      "name": "GLOBALREALLOC",
+      "block": "EXTERNAL",
+      "synthetic_external": true,
+      "body_bytes": 4
+    },
+    {
+      "address": "1030:0020",
+      "name": "GLOBALSIZE",
+      "block": "EXTERNAL",
+      "synthetic_external": true,
+      "body_bytes": 4
+    },
+    {
+      "address": "1030:0024",
+      "name": "LOCKSEGMENT",
+      "block": "EXTERNAL",
+      "synthetic_external": true,
+      "body_bytes": 4
+    },
+    {
+      "address": "1030:0028",
+      "name": "UNLOCKSEGMENT",
+      "block": "EXTERNAL",
+      "synthetic_external": true,
+      "body_bytes": 4
+    },
+    {
+      "address": "1030:002c",
+      "name": "GETMODULEUSAGE",
+      "block": "EXTERNAL",
+      "synthetic_external": true,
+      "body_bytes": 4
+    },
+    {
+      "address": "1030:0030",
+      "name": "INITTASK",
+      "block": "EXTERNAL",
+      "synthetic_external": true,
+      "body_bytes": 4
+    },
+    {
+      "address": "1030:0034",
+      "name": "DOS3CALL",
+      "block": "EXTERNAL",
+      "synthetic_external": true,
+      "body_bytes": 4
+    },
+    {
+      "address": "1030:0038",
+      "name": "__AHINCR",
+      "block": "EXTERNAL",
+      "synthetic_external": true,
+      "body_bytes": 4
+    },
+    {
+      "address": "1030:003c",
+      "name": "GETDOSENVIRONMENT",
+      "block": "EXTERNAL",
+      "synthetic_external": true,
+      "body_bytes": 4
+    },
+    {
+      "address": "1030:0040",
+      "name": "FATALAPPEXIT",
+      "block": "EXTERNAL",
+      "synthetic_external": true,
+      "body_bytes": 4
+    },
+    {
+      "address": "1030:0044",
+      "name": "__WINFLAGS",
+      "block": "EXTERNAL",
+      "synthetic_external": true,
+      "body_bytes": 4
+    },
+    {
+      "address": "1030:0048",
+      "name": "Ordinal_651",
+      "block": "EXTERNAL",
+      "synthetic_external": true,
+      "body_bytes": 4
+    },
+    {
+      "address": "1030:004c",
+      "name": "MESSAGEBOX",
+      "block": "EXTERNAL",
+      "synthetic_external": true,
+      "body_bytes": 4
+    }
+  ],
+  "error_bookmarks": [
+    {
+      "address": "1010:0023",
+      "category": "Bad Instruction",
+      "comment": "Could not follow disassembly flow into non-existing memory at 1031:002b (flow from 1010:0023)",
+      "current_instruction": "CALLF 0x1031:002b"
+    }
+  ]
+}

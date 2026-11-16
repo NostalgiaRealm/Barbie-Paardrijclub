@@ -1,0 +1,4 @@
+start	end	kind	label	removed_functions	trimmed_functions	evidence
+54463010	544631ff	bytes	exact_data_54463010			inventory/directx-recovery/d3drg8f_dll__adbaa936be7b/specific-evidence.json; All-zero bytes beyond original executable section VirtualSize up to FileAlignment-rounded SizeOfRawData are file padding.
+5446ec8c	5446edff	bytes	exact_data_5446ec8c			inventory/directx-recovery/d3drg8f_dll__adbaa936be7b/specific-evidence.json; All-zero bytes beyond original executable section VirtualSize up to FileAlignment-rounded SizeOfRawData are file padding.
+54469964	544699a3	pointer32	exact_data_54469964			inventory/directx-recovery/d3drg8f_dll__adbaa936be7b/specific-evidence.json; Sixteen original HIGHLOW-relocated native pointers, selected by MOV table-address constants and indexed read at5446a7fe; erroneous JMP at5446998c was decoded from pointer bytes.

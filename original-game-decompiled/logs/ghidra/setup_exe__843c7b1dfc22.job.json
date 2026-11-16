@@ -1,0 +1,302 @@
+{
+  "id": "setup_exe__843c7b1dfc22",
+  "input": "extracted/setup-unpacked/Setup.exe",
+  "sha256": "843c7b1dfc2296abea88ca8c4b73e01601f86adfeb56134bfee7965fe6c4c667",
+  "rc": 0,
+  "seconds": 33.8,
+  "command": [
+    "systemd-run",
+    "--user",
+    "--scope",
+    "-q",
+    "-p",
+    "MemoryMax=6G",
+    "-p",
+    "MemorySwapMax=0",
+    "env",
+    "GHIDRA_HEADLESS_MAXMEM=2G",
+    "/home/rick/.local/bin/ghidra-headless",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/analysis-projects/setup_exe__843c7b1dfc22",
+    "analysis",
+    "-import",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/extracted/setup-unpacked/Setup.exe",
+    "-overwrite",
+    "-scriptPath",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra",
+    "-preScript",
+    "ConfigureAnalysis.java",
+    "standard",
+    "-max-cpu",
+    "4",
+    "-analysisTimeoutPerFile",
+    "7200",
+    "-postScript",
+    "RecoverGaps.java",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/setup_exe__843c7b1dfc22",
+    "1",
+    "-postScript",
+    "ExportModule.java",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/setup_exe__843c7b1dfc22",
+    "1",
+    "2"
+  ],
+  "signature": {
+    "sha256": "843c7b1dfc2296abea88ca8c4b73e01601f86adfeb56134bfee7965fe6c4c667",
+    "scripts": {
+      "ConfigureAnalysis.java": "42d2dfcbdefbe197bc5cc2b94389d141bc4e44e05ce9d9990e40dccfbeb87354",
+      "ExportModule.java": "716a24ffbf56b3fb191213a421dce052b82ddeaab2444b7adcec161f31487856",
+      "RecoverGaps.java": "fbb4836468c74472998d1b7e47ca33dfa348ab73c45d25def56c6301186fc4d6",
+      "SplitNonCode.java": "4c23c733ec9b0279b48c3a2aba0a7fb1a751653cad78d52b633bd51524c4020e"
+    },
+    "analysis_mode": "standard"
+  },
+  "complete_export": true,
+  "summary": {
+    "program": "Setup.exe",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "borlanddelphi",
+    "image_base": "00400000",
+    "ghidra_version": "12.1.4",
+    "functions": 578,
+    "decompiled": 578,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 235,
+    "instructions": 14834,
+    "executable_bytes": 48640,
+    "executable_bytes_without_instructions": 4835,
+    "gap_padding_bytes": 78,
+    "gap_defined_data_bytes": 4757,
+    "gap_ambiguous_bytes": 0,
+    "instruction_bytes_outside_functions": 0,
+    "unreachable_after_noreturn_regions": 0,
+    "unreachable_after_noreturn_bytes": 0,
+    "error_bookmarks": 3
+  },
+  "initial_summary": {
+    "program": "Setup.exe",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "borlanddelphi",
+    "image_base": "00400000",
+    "ghidra_version": "12.1.4",
+    "functions": 772,
+    "decompiled": 772,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 268,
+    "instructions": 14742,
+    "executable_bytes": 48640,
+    "executable_bytes_without_instructions": 5104,
+    "gap_padding_bytes": 70,
+    "gap_defined_data_bytes": 220,
+    "gap_ambiguous_bytes": 3572,
+    "instruction_bytes_outside_functions": 2,
+    "unreachable_after_noreturn_regions": 0,
+    "unreachable_after_noreturn_bytes": 0,
+    "error_bookmarks": 3
+  },
+  "post_corrections": [
+    {
+      "tag": "delphi-complete",
+      "input_snapshots": [
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/delphi-setup-loader-evidence/data-ranges.tsv",
+          "snapshot": "correction-inputs/data-0-data-ranges.tsv",
+          "sha256": "efe6ac1a0b50a45f2596bfc9fde2d7db21428f4ce9f87b54fa6a9efb8861948a"
+        },
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/delphi-setup-loader-evidence/padding-ranges.tsv",
+          "snapshot": "correction-inputs/data-1-padding-ranges.tsv",
+          "sha256": "dacbcebace302edddc2e9667aee693515d94eb6beb6765d950422db7359d7638"
+        },
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/delphi-setup-loader-evidence/seeds.tsv",
+          "snapshot": "correction-inputs/seeds-0-seeds.tsv",
+          "sha256": "edb598ff413009dc26cc00d2e78dff264bc2ed9316f1a37caa73e1281ff86ae2"
+        }
+      ],
+      "inputs": {
+        "data": [
+          "inventory/delphi-setup-loader-evidence/data-ranges.tsv",
+          "inventory/delphi-setup-loader-evidence/padding-ranges.tsv"
+        ],
+        "code": [],
+        "seeds": "inventory/delphi-setup-loader-evidence/seeds.tsv"
+      },
+      "log": "logs/ghidra/setup_exe__843c7b1dfc22.delphi-complete.log",
+      "summary": {
+        "program": "Setup.exe",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "borlanddelphi",
+        "image_base": "00400000",
+        "ghidra_version": "12.1.4",
+        "functions": 575,
+        "decompiled": 575,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 246,
+        "instructions": 14536,
+        "executable_bytes": 48640,
+        "executable_bytes_without_instructions": 5566,
+        "gap_padding_bytes": 78,
+        "gap_defined_data_bytes": 750,
+        "gap_ambiguous_bytes": 1904,
+        "instruction_bytes_outside_functions": 0,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 3
+      }
+    },
+    {
+      "tag": "delphi-native-readers",
+      "input_snapshots": [
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/delphi-setup-loader-evidence/metadata-expanded/data-ranges.tsv",
+          "snapshot": "correction-inputs/data-0-data-ranges.tsv",
+          "sha256": "2118376fcf2095e9c44d262fa03ef97f365a9d675d61f518eeac85ac4a931174"
+        },
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/delphi-setup-loader-evidence/extra-data-ranges.tsv",
+          "snapshot": "correction-inputs/data-1-extra-data-ranges.tsv",
+          "sha256": "09d991d058edd958ce055ad37e5f03138b94fa1ac5ad0047d3a67ed5eeccd043"
+        },
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/delphi-setup-loader-evidence/extra-seeds.tsv",
+          "snapshot": "correction-inputs/seeds-0-extra-seeds.tsv",
+          "sha256": "ba08d9b374392bd97de11a5c94489a289e8e9989d6510297a21025a669aa6299"
+        }
+      ],
+      "inputs": {
+        "data": [
+          "inventory/delphi-setup-loader-evidence/metadata-expanded/data-ranges.tsv",
+          "inventory/delphi-setup-loader-evidence/extra-data-ranges.tsv"
+        ],
+        "code": [],
+        "seeds": "inventory/delphi-setup-loader-evidence/extra-seeds.tsv"
+      },
+      "log": "logs/ghidra/setup_exe__843c7b1dfc22.delphi-native-readers.log",
+      "summary": {
+        "program": "Setup.exe",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "borlanddelphi",
+        "image_base": "00400000",
+        "ghidra_version": "12.1.4",
+        "functions": 585,
+        "decompiled": 585,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 235,
+        "instructions": 14843,
+        "executable_bytes": 48640,
+        "executable_bytes_without_instructions": 4816,
+        "gap_padding_bytes": 78,
+        "gap_defined_data_bytes": 1528,
+        "gap_ambiguous_bytes": 271,
+        "instruction_bytes_outside_functions": 0,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 3
+      }
+    },
+    {
+      "tag": "delphi-exact-final",
+      "input_snapshots": [
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/delphi-setup-loader-evidence/combined-data-ranges.tsv",
+          "snapshot": "correction-inputs/data-0-combined-data-ranges.tsv",
+          "sha256": "50a88879b346d1ab072cc74a1f0822e5b850940b69495cf196194195495f17e1"
+        },
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/delphi-setup-loader-evidence/code-repairs.tsv",
+          "snapshot": "correction-inputs/code-0-code-repairs.tsv",
+          "sha256": "8b6a3cfe66742c4f5834ad23830ca1d431b154326ff405da6f5eaba492a07baa"
+        },
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/delphi-setup-loader-evidence/extra-seeds.tsv",
+          "snapshot": "correction-inputs/seeds-0-extra-seeds.tsv",
+          "sha256": "ba08d9b374392bd97de11a5c94489a289e8e9989d6510297a21025a669aa6299"
+        }
+      ],
+      "inputs": {
+        "data": [
+          "inventory/delphi-setup-loader-evidence/combined-data-ranges.tsv"
+        ],
+        "code": [
+          "inventory/delphi-setup-loader-evidence/code-repairs.tsv"
+        ],
+        "seeds": "inventory/delphi-setup-loader-evidence/extra-seeds.tsv"
+      },
+      "log": "logs/ghidra/setup_exe__843c7b1dfc22.delphi-exact-final.log",
+      "summary": {
+        "program": "Setup.exe",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "borlanddelphi",
+        "image_base": "00400000",
+        "ghidra_version": "12.1.4",
+        "functions": 577,
+        "decompiled": 577,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 235,
+        "instructions": 14834,
+        "executable_bytes": 48640,
+        "executable_bytes_without_instructions": 4835,
+        "gap_padding_bytes": 78,
+        "gap_defined_data_bytes": 4757,
+        "gap_ambiguous_bytes": 0,
+        "instruction_bytes_outside_functions": 0,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 3
+      }
+    },
+    {
+      "tag": "native-digit-loop",
+      "input_snapshots": [
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/auxiliary-delphi-calls/setup_exe__843c7b1dfc22/split.tsv",
+          "snapshot": "correction-inputs/split-returning-0-split.tsv",
+          "sha256": "fdd0b29906330777d2bf27ae5ab14afd77c4438f4fc24c6aa0c096678fb54295"
+        }
+      ],
+      "inputs": {
+        "call_prototypes": [],
+        "graph": [],
+        "manual_calls": [],
+        "jumps": [],
+        "data": [],
+        "code": [],
+        "seeds": null
+      },
+      "log": "logs/ghidra/setup_exe__843c7b1dfc22.native-digit-loop.log",
+      "summary": {
+        "program": "Setup.exe",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "borlanddelphi",
+        "image_base": "00400000",
+        "ghidra_version": "12.1.4",
+        "functions": 578,
+        "decompiled": 578,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 235,
+        "instructions": 14834,
+        "executable_bytes": 48640,
+        "executable_bytes_without_instructions": 4835,
+        "gap_padding_bytes": 78,
+        "gap_defined_data_bytes": 4757,
+        "gap_ambiguous_bytes": 0,
+        "instruction_bytes_outside_functions": 0,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 3
+      }
+    }
+  ]
+}

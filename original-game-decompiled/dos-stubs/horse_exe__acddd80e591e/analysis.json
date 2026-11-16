@@ -1,0 +1,23 @@
+{
+  "module_id": "horse_exe__acddd80e591e",
+  "source": "original/disc/Resources/DesktopHorse/Horse.exe",
+  "source_sha256": "acddd80e591e81fa316461511f9795001d7ab938929f588cea3ec2fa6a5e9d59",
+  "dos_image_file_offset": 64,
+  "dos_entry_file_offset": 64,
+  "native_header_offset": 232,
+  "relocation_count": 0,
+  "header_cs": 0,
+  "header_ip": 0,
+  "header_ss": 0,
+  "header_sp": 184,
+  "code_size": 14,
+  "instruction_count": 7,
+  "code_sha256": "9aa2d7dfd1aababa3338bc0b1ddc0c68c9c1c5b94e32ab192f0b8dbb64827ece",
+  "preserved_stub_sha256": "28276f70af55cbe9a0c69680dceb8f909be942d08e191bf8402b81ec14d1d4ab",
+  "message_segment_offset": 14,
+  "message": "This program cannot be run in DOS mode.\r\r\n",
+  "message_terminator_segment_offset": 56,
+  "terminal_instruction": "INT21 AX=4c01",
+  "unresolved_code_paths": 0,
+  "reconstruction": "dos-stubs/horse_exe__acddd80e591e/reconstructed.c"
+}

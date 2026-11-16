@@ -1,0 +1,177 @@
+HC script v5: 'appleestop'
+Source: original-game-decompiled/original/disc/Resources/appleW.omt SCR / 0, offset 0x9709e
+SHA-256: dea95f2f44f64a7753a84d352ce9ee014f2743b2d8d9dc7d1405b34ec506934b
+Reconstructed bytecode disassembly. Native opcode names are analyst labels.
+
+0008: PUSH_SYMBOL_INDEX 0 ('slowdown', type 1) ; handler 0x459e1e in 0x459cf0
+000c: WAIT_FOR_SCRIPT ; handler 0x45b637 in 0x45b560
+000e: PUSH_SYMBOL_INDEX 1 ('BRidesIn', type 1) ; handler 0x459e1e in 0x459cf0
+0012: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0018: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+001e: PUSH_SYMBOL_INDEX -1 ('NULL (optional callback; native 0x45abb8)', type null-sentinel) ; handler 0x459e1e in 0x459cf0
+0022: WAIT_FOR_ANIMATION ; handler 0x45ab85 in 0x45a870
+0024: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+002a: PUSH_SYMBOL_INDEX 2 ('pants', type 1) ; handler 0x459e1e in 0x459cf0
+002e: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+0034: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+003a: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0040: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0046: PLAY_SOUND ; handler 0x45b2fd in 0x45b200
+0048: PUSH_SYMBOL_INDEX 3 ('barbieAmbient', type 1) ; handler 0x459e1e in 0x459cf0
+004c: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+004e: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0054: PUSH_SYMBOL_INDEX 4 ('i', type 0) ; handler 0x459e1e in 0x459cf0
+0058: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+005a: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+005c: PUSH_INT16 118 ; handler 0x459dda in 0x459cf0
+0060: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+0062: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0068: LOAD_SYMBOL_FLOAT 4 ('i', type 0) ; handler 0x459df4 in 0x459cf0
+006c: ADD_FLOAT ; handler 0x459fa3 in 0x459f40
+006e: PUSH_SYMBOL_INDEX 4 ('i', type 0) ; handler 0x459e1e in 0x459cf0
+0072: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+0074: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0076: PUSH_FLOAT32 20 ; handler 0x459db5 in 0x459cf0
+007c: LOAD_SYMBOL_FLOAT 4 ('i', type 0) ; handler 0x459df4 in 0x459cf0
+0080: GREATER_OR_EQUAL ; handler 0x45a43d in 0x459f40
+0082: PUSH_INT16 156 ; handler 0x459dda in 0x459cf0
+0086: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+0088: PUSH_SYMBOL_INDEX 5 ('stepapplefade', type 1) ; handler 0x459e1e in 0x459cf0
+008c: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+008e: PUSH_FLOAT32 100 ; handler 0x459db5 in 0x459cf0
+0094: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+0096: PUSH_INT16 98 ; handler 0x459dda in 0x459cf0
+009a: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+009c: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00a2: PUSH_SYMBOL_INDEX 6 ('bridle', type 1) ; handler 0x459e1e in 0x459cf0
+00a6: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+00ac: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+00b2: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00b8: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00be: PLAY_SOUND ; handler 0x45b2fd in 0x45b200
+00c0: PUSH_SYMBOL_INDEX 7 ('voice dbe3036', type 1) ; handler 0x459e1e in 0x459cf0
+00c4: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+00c6: PUSH_SYMBOL_INDEX 8 ('dbe3036', type 1) ; handler 0x459e1e in 0x459cf0
+00ca: WAIT_FOR_SOUND ; handler 0x45b399 in 0x45b200
+00cc: PUSH_SYMBOL_INDEX 9 ('startmystery', type 1) ; handler 0x459e1e in 0x459cf0
+00d0: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+00d2: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00d8: PUSH_SYMBOL_INDEX 10 ('mysgrass', type 1) ; handler 0x459e1e in 0x459cf0
+00dc: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+00e2: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+00e8: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00ee: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00f4: PLAY_SOUND ; handler 0x45b2fd in 0x45b200
+00f6: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+00fc: PUSH_SYMBOL_INDEX 11 ('breath', type 1) ; handler 0x459e1e in 0x459cf0
+0100: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+0106: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+010c: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0112: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0118: PLAY_SOUND ; handler 0x45b2fd in 0x45b200
+011a: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0120: PUSH_SYMBOL_INDEX 12 ('breath2', type 1) ; handler 0x459e1e in 0x459cf0
+0124: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+012a: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+0130: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0136: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+013c: PLAY_SOUND ; handler 0x45b2fd in 0x45b200
+013e: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0144: PUSH_SYMBOL_INDEX 13 ('mystwhin', type 1) ; handler 0x459e1e in 0x459cf0
+0148: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+014e: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+0154: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+015a: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0160: PLAY_SOUND ; handler 0x45b2fd in 0x45b200
+0162: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0168: PUSH_SYMBOL_INDEX 14 ('blow', type 1) ; handler 0x459e1e in 0x459cf0
+016c: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+0172: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+0178: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+017e: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0184: PLAY_SOUND ; handler 0x45b2fd in 0x45b200
+0186: PUSH_SYMBOL_INDEX 15 ('barbieReact', type 1) ; handler 0x459e1e in 0x459cf0
+018a: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+018c: PUSH_SYMBOL_INDEX 16 ('voice dbe3038', type 1) ; handler 0x459e1e in 0x459cf0
+0190: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+0192: PUSH_FLOAT32 2000 ; handler 0x459db5 in 0x459cf0
+0198: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+019a: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+01a0: PUSH_SYMBOL_INDEX 17 ('trotoff', type 1) ; handler 0x459e1e in 0x459cf0
+01a4: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+01aa: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+01b0: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+01b6: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+01bc: PLAY_SOUND ; handler 0x45b2fd in 0x45b200
+01be: PUSH_SYMBOL_INDEX 18 ('dbe3038', type 1) ; handler 0x459e1e in 0x459cf0
+01c2: WAIT_FOR_SOUND ; handler 0x45b399 in 0x45b200
+01c4: PUSH_FLOAT32 250 ; handler 0x459db5 in 0x459cf0
+01ca: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+01cc: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+01d2: PUSH_SYMBOL_INDEX 19 ('whinney2', type 1) ; handler 0x459e1e in 0x459cf0
+01d6: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+01dc: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+01e2: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+01e8: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+01ee: PLAY_SOUND ; handler 0x45b2fd in 0x45b200
+01f0: PUSH_SYMBOL_INDEX 20 ('restartapplemusic', type 1) ; handler 0x459e1e in 0x459cf0
+01f4: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+01f6: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+01fc: PUSH_SYMBOL_INDEX 4 ('i', type 0) ; handler 0x459e1e in 0x459cf0
+0200: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+0202: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0204: PUSH_INT16 542 ; handler 0x459dda in 0x459cf0
+0208: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+020a: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0210: LOAD_SYMBOL_FLOAT 4 ('i', type 0) ; handler 0x459df4 in 0x459cf0
+0214: ADD_FLOAT ; handler 0x459fa3 in 0x459f40
+0216: PUSH_SYMBOL_INDEX 4 ('i', type 0) ; handler 0x459e1e in 0x459cf0
+021a: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+021c: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+021e: PUSH_FLOAT32 10 ; handler 0x459db5 in 0x459cf0
+0224: LOAD_SYMBOL_FLOAT 4 ('i', type 0) ; handler 0x459df4 in 0x459cf0
+0228: GREATER_OR_EQUAL ; handler 0x45a43d in 0x459f40
+022a: PUSH_INT16 580 ; handler 0x459dda in 0x459cf0
+022e: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+0230: PUSH_SYMBOL_INDEX 21 ('stepapplefade2', type 1) ; handler 0x459e1e in 0x459cf0
+0234: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+0236: PUSH_FLOAT32 100 ; handler 0x459db5 in 0x459cf0
+023c: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+023e: PUSH_INT16 522 ; handler 0x459dda in 0x459cf0
+0242: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+0244: PUSH_SYMBOL_INDEX 22 ('voice dbe3039', type 1) ; handler 0x459e1e in 0x459cf0
+0248: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+024a: PUSH_SYMBOL_INDEX 23 ('dbe3039', type 1) ; handler 0x459e1e in 0x459cf0
+024e: WAIT_FOR_SOUND ; handler 0x45b399 in 0x45b200
+0250: PUSH_SYMBOL_INDEX 3 ('barbieAmbient', type 1) ; handler 0x459e1e in 0x459cf0
+0254: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+0256: PUSH_FLOAT32 1000 ; handler 0x459db5 in 0x459cf0
+025c: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+
+SYMBOL TABLE
+  0: type=1 name='slowdown'
+  1: type=1 name='BRidesIn'
+  2: type=1 name='pants'
+  3: type=1 name='barbieAmbient'
+  4: type=0 name='i'
+  5: type=1 name='stepapplefade'
+  6: type=1 name='bridle'
+  7: type=1 name='voice dbe3036'
+  8: type=1 name='dbe3036'
+  9: type=1 name='startmystery'
+ 10: type=1 name='mysgrass'
+ 11: type=1 name='breath'
+ 12: type=1 name='breath2'
+ 13: type=1 name='mystwhin'
+ 14: type=1 name='blow'
+ 15: type=1 name='barbieReact'
+ 16: type=1 name='voice dbe3038'
+ 17: type=1 name='trotoff'
+ 18: type=1 name='dbe3038'
+ 19: type=1 name='whinney2'
+ 20: type=1 name='restartapplemusic'
+ 21: type=1 name='stepapplefade2'
+ 22: type=1 name='voice dbe3039'
+ 23: type=1 name='dbe3039'
+
+Bytes after parsed symbol table: 0; preserved in JSON/raw member, not executed as part of declared bytecode.

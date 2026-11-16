@@ -1,0 +1,45 @@
+{
+  "tag": "native-zero-memory-abi",
+  "input_snapshots": [
+    {
+      "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/zero-memory-abi/dpmodemx_dll__576dc305a96c.tsv",
+      "snapshot": "correction-inputs/call-prototypes-0-dpmodemx_dll__576dc305a96c.tsv",
+      "sha256": "237d9c2cc7b91aede009b04fa407dea6b7cfd2e8e5e5ff076b08e14fb26d20d9"
+    }
+  ],
+  "inputs": {
+    "call_prototypes": [
+      "inventory/zero-memory-abi/dpmodemx_dll__576dc305a96c.tsv"
+    ],
+    "graph": [],
+    "manual_calls": [],
+    "jumps": [],
+    "data": [],
+    "code": [],
+    "seeds": null
+  },
+  "log": "logs/ghidra/dpmodemx_dll__576dc305a96c.native-zero-memory-abi.log",
+  "summary": {
+    "program": "dpmodemx.dll",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "windows",
+    "image_base": "70030000",
+    "ghidra_version": "12.1.4",
+    "functions": 100,
+    "decompiled": 100,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 1169,
+    "instructions": 4361,
+    "executable_bytes": 12800,
+    "executable_bytes_without_instructions": 893,
+    "gap_padding_bytes": 791,
+    "gap_defined_data_bytes": 53,
+    "gap_ambiguous_bytes": 1,
+    "instruction_bytes_outside_functions": 12,
+    "unreachable_after_noreturn_regions": 0,
+    "unreachable_after_noreturn_bytes": 0,
+    "error_bookmarks": 2
+  }
+}

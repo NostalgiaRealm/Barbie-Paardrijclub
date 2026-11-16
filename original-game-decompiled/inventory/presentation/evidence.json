@@ -1,0 +1,1658 @@
+{
+  "scope": "Static source presentation evidence. No activity execution or measured FPS; no project or original mutation.",
+  "original": {
+    "path": "original-game-decompiled/original/disc/brc.exe",
+    "sha256": "8ee045a381892bb0d9777b55aacd5e5894ef8110fad609204d6450d70e604782",
+    "image_base": "00400000"
+  },
+  "header_reference": {
+    "path": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/ddraw.h",
+    "sha256": "61d08b3a5c0d4d424eabca772f4704eb6536a6c23ca2b798f2fab345a4d76066",
+    "purpose": "Public DirectDraw COM slot order, DDSURFACEDESC layout, flags and HRESULT constants; not shipped runtime code."
+  },
+  "tables": {
+    "directdraw_manager": {
+      "address": "007f6360",
+      "slots": [
+        {
+          "offset": "00",
+          "target": "0049fb50"
+        },
+        {
+          "offset": "04",
+          "target": "0045c800"
+        },
+        {
+          "offset": "08",
+          "target": "0045c790"
+        },
+        {
+          "offset": "0c",
+          "target": "0045c6f0"
+        },
+        {
+          "offset": "10",
+          "target": "0049fc10"
+        },
+        {
+          "offset": "14",
+          "target": "0049fd40"
+        },
+        {
+          "offset": "18",
+          "target": "0049fff0"
+        },
+        {
+          "offset": "1c",
+          "target": "0049ffa0"
+        },
+        {
+          "offset": "20",
+          "target": "004a06a0"
+        },
+        {
+          "offset": "24",
+          "target": "004a06c0"
+        },
+        {
+          "offset": "28",
+          "target": "004a06d0"
+        },
+        {
+          "offset": "2c",
+          "target": "004a06e0"
+        },
+        {
+          "offset": "30",
+          "target": "0046c2a0"
+        },
+        {
+          "offset": "34",
+          "target": "004a08b0"
+        },
+        {
+          "offset": "38",
+          "target": "0049fdf0"
+        },
+        {
+          "offset": "3c",
+          "target": "004a0810"
+        },
+        {
+          "offset": "40",
+          "target": "0049fe60"
+        },
+        {
+          "offset": "44",
+          "target": "0046c2a0"
+        },
+        {
+          "offset": "48",
+          "target": "004a06f0"
+        },
+        {
+          "offset": "4c",
+          "target": "004a0d80"
+        },
+        {
+          "offset": "50",
+          "target": "004a0ec0"
+        },
+        {
+          "offset": "54",
+          "target": "0049fd60"
+        },
+        {
+          "offset": "58",
+          "target": "004a1200"
+        },
+        {
+          "offset": "5c",
+          "target": "0049feb0"
+        }
+      ]
+    },
+    "directdraw_surface": {
+      "address": "007f5620",
+      "slots": [
+        {
+          "offset": "00",
+          "target": "0046f1b0"
+        },
+        {
+          "offset": "04",
+          "target": "004740f0"
+        },
+        {
+          "offset": "08",
+          "target": "0045bfe0"
+        },
+        {
+          "offset": "0c",
+          "target": "004744c0"
+        },
+        {
+          "offset": "10",
+          "target": "004743d0"
+        },
+        {
+          "offset": "14",
+          "target": "004753d0"
+        },
+        {
+          "offset": "18",
+          "target": "00494480"
+        },
+        {
+          "offset": "1c",
+          "target": "004757f0"
+        },
+        {
+          "offset": "20",
+          "target": "00475620"
+        },
+        {
+          "offset": "24",
+          "target": "00475ac0"
+        },
+        {
+          "offset": "28",
+          "target": "00474b60"
+        },
+        {
+          "offset": "2c",
+          "target": "00474b70"
+        },
+        {
+          "offset": "30",
+          "target": "00474b80"
+        },
+        {
+          "offset": "34",
+          "target": "004744b0"
+        },
+        {
+          "offset": "38",
+          "target": "0046f710"
+        },
+        {
+          "offset": "3c",
+          "target": "0046d8a0"
+        },
+        {
+          "offset": "40",
+          "target": "0046c2a0"
+        },
+        {
+          "offset": "44",
+          "target": "0046c2a0"
+        },
+        {
+          "offset": "48",
+          "target": "00474be0"
+        },
+        {
+          "offset": "4c",
+          "target": "00474d70"
+        },
+        {
+          "offset": "50",
+          "target": "00474e10"
+        },
+        {
+          "offset": "54",
+          "target": "00474f90"
+        },
+        {
+          "offset": "58",
+          "target": "0046d9b0"
+        },
+        {
+          "offset": "5c",
+          "target": "004ad820"
+        },
+        {
+          "offset": "60",
+          "target": "00475a20"
+        },
+        {
+          "offset": "64",
+          "target": "00474b90"
+        },
+        {
+          "offset": "68",
+          "target": "004760c0"
+        },
+        {
+          "offset": "6c",
+          "target": "00474480"
+        },
+        {
+          "offset": "70",
+          "target": "0046f160"
+        },
+        {
+          "offset": "74",
+          "target": "00498300"
+        },
+        {
+          "offset": "78",
+          "target": "00475da0"
+        },
+        {
+          "offset": "7c",
+          "target": "00475dc0"
+        },
+        {
+          "offset": "80",
+          "target": "00475e70"
+        },
+        {
+          "offset": "84",
+          "target": "00475f00"
+        },
+        {
+          "offset": "88",
+          "target": "00475f10"
+        },
+        {
+          "offset": "8c",
+          "target": "00474470"
+        },
+        {
+          "offset": "90",
+          "target": "0046c2a0"
+        },
+        {
+          "offset": "94",
+          "target": "00475ef0"
+        },
+        {
+          "offset": "98",
+          "target": "0046d9d0"
+        },
+        {
+          "offset": "9c",
+          "target": "00475330"
+        },
+        {
+          "offset": "a0",
+          "target": "0046f1f0"
+        },
+        {
+          "offset": "a4",
+          "target": "004760b0"
+        },
+        {
+          "offset": "a8",
+          "target": "00494990"
+        },
+        {
+          "offset": "ac",
+          "target": "004945c0"
+        },
+        {
+          "offset": "b0",
+          "target": "00475d80"
+        },
+        {
+          "offset": "b4",
+          "target": "00475a90"
+        },
+        {
+          "offset": "b8",
+          "target": "004741b0"
+        },
+        {
+          "offset": "bc",
+          "target": "004742b0"
+        }
+      ]
+    },
+    "buffered_presenter": {
+      "address": "007f5bf0",
+      "slots": [
+        {
+          "offset": "00",
+          "target": "0045fd60"
+        },
+        {
+          "offset": "04",
+          "target": "004811e0"
+        },
+        {
+          "offset": "08",
+          "target": "00481370"
+        },
+        {
+          "offset": "0c",
+          "target": "004813a0"
+        },
+        {
+          "offset": "10",
+          "target": "0045fad0"
+        },
+        {
+          "offset": "14",
+          "target": "0045fa40"
+        },
+        {
+          "offset": "18",
+          "target": "0045fde0"
+        },
+        {
+          "offset": "1c",
+          "target": "0045fd80"
+        },
+        {
+          "offset": "20",
+          "target": "0045fdb0"
+        },
+        {
+          "offset": "24",
+          "target": "0047ca00"
+        },
+        {
+          "offset": "28",
+          "target": "0047ceb0"
+        },
+        {
+          "offset": "2c",
+          "target": "004a2300"
+        },
+        {
+          "offset": "30",
+          "target": "0045fe10"
+        },
+        {
+          "offset": "34",
+          "target": "0047ced0"
+        },
+        {
+          "offset": "38",
+          "target": "0047c740"
+        },
+        {
+          "offset": "3c",
+          "target": "0047c840"
+        },
+        {
+          "offset": "40",
+          "target": "0047c990"
+        },
+        {
+          "offset": "44",
+          "target": "0047cb50"
+        },
+        {
+          "offset": "48",
+          "target": "0047c960"
+        }
+      ]
+    },
+    "scene_view": {
+      "address": "007f5928",
+      "slots": [
+        {
+          "offset": "00",
+          "target": "0047a630"
+        },
+        {
+          "offset": "04",
+          "target": "004674b0"
+        },
+        {
+          "offset": "08",
+          "target": "00467510"
+        },
+        {
+          "offset": "0c",
+          "target": "00467590"
+        },
+        {
+          "offset": "10",
+          "target": "0047a760"
+        },
+        {
+          "offset": "14",
+          "target": "0047a8a0"
+        },
+        {
+          "offset": "18",
+          "target": "0047a840"
+        },
+        {
+          "offset": "1c",
+          "target": "0047aa80"
+        },
+        {
+          "offset": "20",
+          "target": "0047aad0"
+        },
+        {
+          "offset": "24",
+          "target": "0047ab10"
+        },
+        {
+          "offset": "28",
+          "target": "0047ab50"
+        }
+      ]
+    },
+    "scene_draw_observer": {
+      "address": "007f5f50",
+      "slots": [
+        {
+          "offset": "00",
+          "target": "00494ff0"
+        },
+        {
+          "offset": "04",
+          "target": "00495070"
+        },
+        {
+          "offset": "08",
+          "target": "004961c0"
+        },
+        {
+          "offset": "0c",
+          "target": "004ad7f0"
+        },
+        {
+          "offset": "10",
+          "target": "004961a0"
+        },
+        {
+          "offset": "14",
+          "target": "004961b0"
+        },
+        {
+          "offset": "18",
+          "target": "004961d0"
+        },
+        {
+          "offset": "1c",
+          "target": "00495160"
+        },
+        {
+          "offset": "20",
+          "target": "004954e0"
+        },
+        {
+          "offset": "24",
+          "target": "00495300"
+        }
+      ]
+    },
+    "gdi_manager": {
+      "address": "007f5178",
+      "slots": [
+        {
+          "offset": "00",
+          "target": "0046c110"
+        },
+        {
+          "offset": "04",
+          "target": "0045c800"
+        },
+        {
+          "offset": "08",
+          "target": "0045c790"
+        },
+        {
+          "offset": "0c",
+          "target": "0045c6f0"
+        },
+        {
+          "offset": "10",
+          "target": "0046cf80"
+        },
+        {
+          "offset": "14",
+          "target": "0046c290"
+        },
+        {
+          "offset": "18",
+          "target": "0046d0b0"
+        },
+        {
+          "offset": "1c",
+          "target": "0046c2c0"
+        },
+        {
+          "offset": "20",
+          "target": "004a06a0"
+        },
+        {
+          "offset": "24",
+          "target": "0046c8b0"
+        },
+        {
+          "offset": "28",
+          "target": "0046c8c0"
+        },
+        {
+          "offset": "2c",
+          "target": "0046c8d0"
+        },
+        {
+          "offset": "30",
+          "target": "0046c2a0"
+        },
+        {
+          "offset": "34",
+          "target": "0046c440"
+        },
+        {
+          "offset": "38",
+          "target": "0046c2a0"
+        },
+        {
+          "offset": "3c",
+          "target": "0046c2b0"
+        },
+        {
+          "offset": "40",
+          "target": "0046c2a0"
+        },
+        {
+          "offset": "44",
+          "target": "0046c2a0"
+        }
+      ]
+    },
+    "gdi_surface": {
+      "address": "007f5468",
+      "slots": [
+        {
+          "offset": "00",
+          "target": "0046f1b0"
+        },
+        {
+          "offset": "04",
+          "target": "004713a0"
+        },
+        {
+          "offset": "08",
+          "target": "0045bfe0"
+        },
+        {
+          "offset": "0c",
+          "target": "00471400"
+        },
+        {
+          "offset": "10",
+          "target": "004703c0"
+        },
+        {
+          "offset": "14",
+          "target": "004716a0"
+        },
+        {
+          "offset": "18",
+          "target": "00494480"
+        },
+        {
+          "offset": "1c",
+          "target": "00471750"
+        },
+        {
+          "offset": "20",
+          "target": "004716f0"
+        },
+        {
+          "offset": "24",
+          "target": "00471830"
+        },
+        {
+          "offset": "28",
+          "target": "004944f0"
+        },
+        {
+          "offset": "2c",
+          "target": "00494510"
+        },
+        {
+          "offset": "30",
+          "target": "00494af0"
+        },
+        {
+          "offset": "34",
+          "target": "0046d990"
+        },
+        {
+          "offset": "38",
+          "target": "0046f710"
+        },
+        {
+          "offset": "3c",
+          "target": "0046d8a0"
+        },
+        {
+          "offset": "40",
+          "target": "00494530"
+        },
+        {
+          "offset": "44",
+          "target": "00494540"
+        },
+        {
+          "offset": "48",
+          "target": "0046d960"
+        },
+        {
+          "offset": "4c",
+          "target": "0046d970"
+        },
+        {
+          "offset": "50",
+          "target": "0046d980"
+        },
+        {
+          "offset": "54",
+          "target": "0046d970"
+        },
+        {
+          "offset": "58",
+          "target": "0046d9b0"
+        },
+        {
+          "offset": "5c",
+          "target": "004a16b0"
+        },
+        {
+          "offset": "60",
+          "target": "004717c0"
+        },
+        {
+          "offset": "64",
+          "target": "00494550"
+        },
+        {
+          "offset": "68",
+          "target": "00471bf0"
+        },
+        {
+          "offset": "6c",
+          "target": "00471670"
+        },
+        {
+          "offset": "70",
+          "target": "0046f160"
+        },
+        {
+          "offset": "74",
+          "target": "00498300"
+        },
+        {
+          "offset": "78",
+          "target": "004ada40"
+        },
+        {
+          "offset": "7c",
+          "target": "004ae000"
+        },
+        {
+          "offset": "80",
+          "target": "004a2300"
+        },
+        {
+          "offset": "84",
+          "target": "004ada40"
+        },
+        {
+          "offset": "88",
+          "target": "004ae000"
+        },
+        {
+          "offset": "8c",
+          "target": "004ada40"
+        },
+        {
+          "offset": "90",
+          "target": "0046c2a0"
+        },
+        {
+          "offset": "94",
+          "target": "004ad820"
+        },
+        {
+          "offset": "98",
+          "target": "0046d9d0"
+        },
+        {
+          "offset": "9c",
+          "target": "004944d0"
+        },
+        {
+          "offset": "a0",
+          "target": "0046f1f0"
+        },
+        {
+          "offset": "a4",
+          "target": "004ada40"
+        },
+        {
+          "offset": "a8",
+          "target": "00494990"
+        },
+        {
+          "offset": "ac",
+          "target": "004945c0"
+        },
+        {
+          "offset": "b0",
+          "target": "00471140"
+        }
+      ]
+    },
+    "directdraw_palette_driver": {
+      "address": "007f6900",
+      "slots": [
+        {
+          "offset": "00",
+          "target": "004c4a00"
+        },
+        {
+          "offset": "04",
+          "target": "004c4a30"
+        },
+        {
+          "offset": "08",
+          "target": "004c4c30"
+        },
+        {
+          "offset": "0c",
+          "target": "00499c60"
+        },
+        {
+          "offset": "10",
+          "target": "00499310"
+        },
+        {
+          "offset": "14",
+          "target": "00499700"
+        },
+        {
+          "offset": "18",
+          "target": "004c4d40"
+        }
+      ]
+    }
+  },
+  "export_sources": [
+    {
+      "address": "0044a910",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0044a910_FUN_0044a910.c",
+      "c_sha256": "1b62a03005e0ae5cbdd143d192c02bce828df81298e71ca987300f2ce6b5f1c8",
+      "original_ranges": [
+        {
+          "start": "0044a910",
+          "end": "0044ae50",
+          "sha256": "1a16f6c8ada2418c0f4013ffabe6e76b9318032900007a691b1d8a31b2a07892",
+          "bytes": 1345
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/0044a910.asm",
+      "disassembly_sha256": "12b3d623b6685eebc0114c623380516bddda6f670f40081914b1133802f7cf6e"
+    },
+    {
+      "address": "0044b8e0",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0044b8e0_FUN_0044b8e0.c",
+      "c_sha256": "b735ab83e168e7278d5a189543ab167f2a4b77b663d791b5f6da5f0afcf60ad2",
+      "original_ranges": [
+        {
+          "start": "0044b8e0",
+          "end": "0044bd20",
+          "sha256": "c081eb13a5d0da935e9e87355cb34d80cf74d19bd70951d28a67f46c23aedee9",
+          "bytes": 1089
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/0044b8e0.asm",
+      "disassembly_sha256": "6d0a3e69390a4b2083253a2dc13de98748ec2b59aa31349bffa264c63f08a5b7"
+    },
+    {
+      "address": "00445fb0",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/00445fb0_FUN_00445fb0.c",
+      "c_sha256": "53bbc75cb39c0eb1a893436c64012ff7ba9e6cebe2684329f367348ce19e0fe8",
+      "original_ranges": [
+        {
+          "start": "00445fb0",
+          "end": "004464e0",
+          "sha256": "a067c2fc5c3939c14a828abef6890f2dac3d806d92fc4c343176ff1fce6c2292",
+          "bytes": 1329
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/00445fb0.asm",
+      "disassembly_sha256": "c9ccead1843fc70037c240c14f3b77d6d213fce8203f9a060c2b84049c9176d0"
+    },
+    {
+      "address": "0044b320",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0044b320_FUN_0044b320.c",
+      "c_sha256": "3987fd7026ddb07da3f49d19f90bc5265b215d1eaef0bf0100b537d76a9f7b25",
+      "original_ranges": [
+        {
+          "start": "0044b320",
+          "end": "0044b38a",
+          "sha256": "12c2187271c8f1fc6eb4cfd11f787c941200f3157aa89d4d6078ad01b7fec38f",
+          "bytes": 107
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/0044b320.asm",
+      "disassembly_sha256": "287daeaa2980b5ed240b1fb12171289ab792e31ea997f57a598a50998e71d8be"
+    },
+    {
+      "address": "0044dcc0",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0044dcc0_FUN_0044dcc0.c",
+      "c_sha256": "cfc4afa63c2d289ecc574642daafb60317b32286c6e4860670593e7e61c85998",
+      "original_ranges": [
+        {
+          "start": "0044dcc0",
+          "end": "0044e5c2",
+          "sha256": "e7d7b785df139399a639dff7d765c7b0639891929d573c92cd971d39615de88b",
+          "bytes": 2307
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/0044dcc0.asm",
+      "disassembly_sha256": "d7d099d6418f504356b0714bc0c2f02f1aed7b6e1169370ffd95ab6df19ddd50"
+    },
+    {
+      "address": "0045d270",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0045d270_FUN_0045d270.c",
+      "c_sha256": "1fada631c9c8ed7c7a2a08592766d3b16d894069bf4142638b52cfc6ff7d9cef",
+      "original_ranges": [
+        {
+          "start": "0045d270",
+          "end": "0045d2f1",
+          "sha256": "27fed1b858dff8be4de35cda0b315a55a7a79ae3ad42327929033d8f103ea572",
+          "bytes": 130
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/0045d270.asm",
+      "disassembly_sha256": "e5341294d2559c664d6ccadcf21d3fcee32c1faf4100f364cbf37cd6daffd211"
+    },
+    {
+      "address": "0045d360",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0045d360_FUN_0045d360.c",
+      "c_sha256": "d4ca42b4aba200ef6d935054c3ce86ef21a6509688748e5406abee0e3210c172",
+      "original_ranges": [
+        {
+          "start": "0045d360",
+          "end": "0045d443",
+          "sha256": "68a2244899e5d4da279e9c552cfb4f33d485a91b054c16daa66f82926ed82418",
+          "bytes": 228
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/0045d360.asm",
+      "disassembly_sha256": "e81f2c8f3f25ed2d71f81e47698f1eff0eedb2acd525745b5127c89607fc62ed"
+    },
+    {
+      "address": "0045d450",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0045d450_FUN_0045d450.c",
+      "c_sha256": "445ffa5ad8ddb43fb8cdcaf2a5cf017732f9e505a8036b4e6d96bc809db614a1",
+      "original_ranges": [
+        {
+          "start": "0045d450",
+          "end": "0045d569",
+          "sha256": "fceed9074aca101264fc3d89c23e5fa8da8b1ece35feaa271bca49be22b25900",
+          "bytes": 282
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/0045d450.asm",
+      "disassembly_sha256": "3bb3fd29342947e794b94908e619aca798d0bce7574445f1cbe5058606d306e4"
+    },
+    {
+      "address": "0045ca90",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0045ca90_FUN_0045ca90.c",
+      "c_sha256": "3346f6ac8172a82f23f50de3efefcb93b404c206d1f4ff45a489cc9d8deeb56f",
+      "original_ranges": [
+        {
+          "start": "0045ca90",
+          "end": "0045caf5",
+          "sha256": "a537de87a50d5ad5f0061573cfd7c464dc3846f347aa72ae89591e6862b96453",
+          "bytes": 102
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/0045ca90.asm",
+      "disassembly_sha256": "3cab3cede9214e49223afab9ccdc830512677a2cb60adba5a8727908ec0aa93e"
+    },
+    {
+      "address": "0047a4d0",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0047a4d0_FUN_0047a4d0.c",
+      "c_sha256": "31aed145112879b51423003a430b8c77aeddc4ef9570d6a49af9be3ff7b5d0d6",
+      "original_ranges": [
+        {
+          "start": "0047a4d0",
+          "end": "0047a62c",
+          "sha256": "d4b8813d9097a05aa2a7358be3655e9222d641093a1a0959385b97068a5139cb",
+          "bytes": 349
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/0047a4d0.asm",
+      "disassembly_sha256": "cade51a57ae5f418e1abc86991241e22f5d6c8027f7649ad5b38c2dcc94bc4af"
+    },
+    {
+      "address": "0047a840",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0047a840_FUN_0047a840.c",
+      "c_sha256": "7e038f7d745fff087d1d2c8caf67b69fae7c6870b1a5a430b7f22dc2ff1c7b37",
+      "original_ranges": [
+        {
+          "start": "0047a840",
+          "end": "0047a855",
+          "sha256": "557df2b8e5f4266c55147484149639abf814ddad9fda578f2ed00484591258d6",
+          "bytes": 22
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/0047a840.asm",
+      "disassembly_sha256": "c3497aa18dfabdbd8aaa8ca2f7b97ab76bb690dbf78fd344ad942caef8f05d98"
+    },
+    {
+      "address": "00494f70",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/00494f70_FUN_00494f70.c",
+      "c_sha256": "7cad3cd4852b606b5116f0622bb4a3a87cde669e773e129f9a6507df7364db28",
+      "original_ranges": [
+        {
+          "start": "00494f70",
+          "end": "00494fe8",
+          "sha256": "c7e905711a34762d8020aa099a66a93fd0e25cefd67e3d7ed6e5e9c433586be5",
+          "bytes": 121
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/00494f70.asm",
+      "disassembly_sha256": "d5abe40748d329a6c7bc689cd25c84e940ecbb385577423c5b37a76895e9b4de"
+    },
+    {
+      "address": "00495070",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/00495070_FUN_00495070.c",
+      "c_sha256": "3b46fd1285e4707fd914436b318c39193e705d9b4699efc6569cbf59bb12b3b3",
+      "original_ranges": [
+        {
+          "start": "00495070",
+          "end": "00495155",
+          "sha256": "0383f387f1eb7928031c0ba3899fa24ec5ac7db38b1d142d2e7c23492e8ee8aa",
+          "bytes": 230
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/00495070.asm",
+      "disassembly_sha256": "43fc0f9093329ad21252ce22db9c09f6d0cb4c24c4e72d9f915a38182bae45e1"
+    },
+    {
+      "address": "00495160",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/00495160_FUN_00495160.c",
+      "c_sha256": "60c02297be1f178b701d615d00fa5753e1428913aa1eb0464e496f3cf798d0e7",
+      "original_ranges": [
+        {
+          "start": "00495160",
+          "end": "004952f0",
+          "sha256": "2ccd36d39b0ede6f6c06ad6b46cd28d0c932b194a1b6909ee1470c7a94e8e1ac",
+          "bytes": 401
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/00495160.asm",
+      "disassembly_sha256": "ebe45fa36aecf009ea82deebbee421e7e321d767658e9d85d6a1d434ba6d8039"
+    },
+    {
+      "address": "0047c5f0",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0047c5f0_FUN_0047c5f0.c",
+      "c_sha256": "0e03ce191c2454f03e8752a094ad2af40bd692f43545d8b608783a2f2239f280",
+      "original_ranges": [
+        {
+          "start": "0047c5f0",
+          "end": "0047c6b0",
+          "sha256": "6bb8712d980621d6961fe64f530c61555dc4679a7d981fcea643653f94f6fc91",
+          "bytes": 193
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/0047c5f0.asm",
+      "disassembly_sha256": "87193f1a80ecf2da8d848749d246eff47bce2dd83e37e1b75315af4171e0c6f0"
+    },
+    {
+      "address": "0047cb50",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0047cb50_FUN_0047cb50.c",
+      "c_sha256": "8ee20c220c53372e54603b704345935bae736061d54dc654cf6cc047efad9e15",
+      "original_ranges": [
+        {
+          "start": "0047cb50",
+          "end": "0047ceab",
+          "sha256": "12c0b84afe52f9c893524f32e9653e113beb3db876afb96a7e13aba15c2d5817",
+          "bytes": 860
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/0047cb50.asm",
+      "disassembly_sha256": "0d880fd7393d10207491b1289b3158bde5b00db53e13bf12fbbe2fbf0137d3bb"
+    },
+    {
+      "address": "0047ceb0",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0047ceb0_FUN_0047ceb0.c",
+      "c_sha256": "fda7de964266ba4c776b25f2fafdef4e761778ba38d2fb4575e7961a8b4470d6",
+      "original_ranges": [
+        {
+          "start": "0047ceb0",
+          "end": "0047cece",
+          "sha256": "747f06278f09b90364abb68a01f240238514574d04caec4a87376c7a8392e7e1",
+          "bytes": 31
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/0047ceb0.asm",
+      "disassembly_sha256": "900600a8cd1d35dddda1da3f5db037caeed3dcb7037cfbdec1c2c132d34e3009"
+    },
+    {
+      "address": "0047ced0",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0047ced0_FUN_0047ced0.c",
+      "c_sha256": "0fbb564580e0ff6022c06e6f8ba2e3512e51596adfb106f81e5c9e7126d30c88",
+      "original_ranges": [
+        {
+          "start": "0047ced0",
+          "end": "0047cee9",
+          "sha256": "e0a73c0d807469b77fb38e2d9f16763c4d78ae77f884da860714fd18cd5980f0",
+          "bytes": 26
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/0047ced0.asm",
+      "disassembly_sha256": "1720f5d11365c43cfa29a6805e856e42374008a950d58d4bd9a463ea21da23e4"
+    },
+    {
+      "address": "0046c780",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0046c780_FUN_0046c780.c",
+      "c_sha256": "083f98585178ce3392b552080cfb018c136cef3db7f7d9af30c0b4c8554c4f6f",
+      "original_ranges": [
+        {
+          "start": "0046c780",
+          "end": "0046c8ab",
+          "sha256": "60c7ffea23de7b7c613c620524f65cdb82a9627dc6ebb89a83d6107c9bfb52cc",
+          "bytes": 300
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/0046c780.asm",
+      "disassembly_sha256": "bc0631f3750b84e3ec4a1c6062b8e9ef6616450972fcae81ac8b58d94b316c9f"
+    },
+    {
+      "address": "0046bef0",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0046bef0_FUN_0046bef0.c",
+      "c_sha256": "a239ad5fa9e538962199be59a113ff265bbbadc4abe469e9eed3d571fd70d602",
+      "original_ranges": [
+        {
+          "start": "0046bef0",
+          "end": "0046c101",
+          "sha256": "e6ad51b6db4b4229ee423a500eb952cb7f530b71464f8a7addd85d8956bc54ce",
+          "bytes": 530
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/0046bef0.asm",
+      "disassembly_sha256": "e4f2b7f03ebbcfd4eeae730d15096e5409a429a70912f558e8b7cbbdcec173cf"
+    },
+    {
+      "address": "0047bb30",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0047bb30_FUN_0047bb30.c",
+      "c_sha256": "59d24b4ea1a1b7c8587d5b63bc875036474998f7ca1f2b00d2004bd93d7f4210",
+      "original_ranges": [
+        {
+          "start": "0047bb30",
+          "end": "0047be0d",
+          "sha256": "4262aab3bb6744bf8894ec5b925eed2d9e4b25fd7fdf60ef1a29a19a5a8a5fe0",
+          "bytes": 734
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/0047bb30.asm",
+      "disassembly_sha256": "f5584f8d5e7bf85d3790bc64e124621447d048fb66a861d3825738a7dc156aba"
+    },
+    {
+      "address": "0049f760",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0049f760_FUN_0049f760.c",
+      "c_sha256": "7bd676e16aa82cd2e846be58b33a899a58846bae395cfb6f413885693f2dcb0a",
+      "original_ranges": [
+        {
+          "start": "0049f760",
+          "end": "0049fb4f",
+          "sha256": "b342ac3784e8c89e474079ea1fbef3a5afc5b8b03f50759cc922af083a3e92cb",
+          "bytes": 1008
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/0049f760.asm",
+      "disassembly_sha256": "aee830e252089b1bd0b3a6385dbe4697695c24d1c58daae605aaf041aa592ec3"
+    },
+    {
+      "address": "0049fff0",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0049fff0_FUN_0049fff0.c",
+      "c_sha256": "c226fa02d1d97a528a4aeed2037d28f55b4e1c3621bc42c961673a9f406b0c78",
+      "original_ranges": [
+        {
+          "start": "0049fff0",
+          "end": "004a05d7",
+          "sha256": "d94b8944d5c96f033f8cfce4cc7ee3a016805f4f12735e602f718f21084173b8",
+          "bytes": 1512
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/0049fff0.asm",
+      "disassembly_sha256": "0cb989b41757d4c151ce1fd67228f17751f91115a36a5a5b755c415d327d483b"
+    },
+    {
+      "address": "0049fd40",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0049fd40_FUN_0049fd40.c",
+      "c_sha256": "3edf0e2a08ccd21c3d436fca41ada14f1dbde120de1d8d1cf1ee957cf880f10b",
+      "original_ranges": [
+        {
+          "start": "0049fd40",
+          "end": "0049fd58",
+          "sha256": "8d8db542753ef89597aa4db4993ac7194b286d3bd416df0c1b4afb9c78387f4c",
+          "bytes": 25
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/0049fd40.asm",
+      "disassembly_sha256": "8713cb8c5500982aaaae53019bfb4d0dd86b6f33420d63ea754748a51660055a"
+    },
+    {
+      "address": "0049fd60",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0049fd60_FUN_0049fd60.c",
+      "c_sha256": "f615bab3425cd750b5473df458ce76ee38de1c0f2a5a8c7fd8b677e6944e7323",
+      "original_ranges": [
+        {
+          "start": "0049fd60",
+          "end": "0049fde3",
+          "sha256": "ff89649d7f3ae14e7ef29f7cd01350818237fa11ddbb7c505c1fdf631b4d5844",
+          "bytes": 132
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/0049fd60.asm",
+      "disassembly_sha256": "99050c0aacd0b0ad40e812b6df2d0e2e125ac8d13c5416cf77f58047623b9b5a"
+    },
+    {
+      "address": "0049fdf0",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0049fdf0_FUN_0049fdf0.c",
+      "c_sha256": "b02630484006794b4753e7ec64e24be12844d106e05deace93ac6bb6e13feafc",
+      "original_ranges": [
+        {
+          "start": "0049fdf0",
+          "end": "0049fe58",
+          "sha256": "bfb4e45d746f57e359d0fea01a1ae6d39018973393a13b39c7a1571725ca198b",
+          "bytes": 105
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/0049fdf0.asm",
+      "disassembly_sha256": "41f946886d82e646d59be25f9cedc77461fbea03fad7539c2fc57b41ace54179"
+    },
+    {
+      "address": "004a0810",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/004a0810_FUN_004a0810.c",
+      "c_sha256": "5b1c42b57b74303932e8cd8fe8f0b7280d5ac55071b191654c110f02dd0132fb",
+      "original_ranges": [
+        {
+          "start": "004a0810",
+          "end": "004a08a0",
+          "sha256": "6463480df929642134a4002fb5f3ffa6a7710608c855293b0e62dd59122e99ea",
+          "bytes": 145
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/004a0810.asm",
+      "disassembly_sha256": "c4c73f1dcd95316d7fabfcf970efddd4a33a769168153228f4c66118daafc7ff"
+    },
+    {
+      "address": "004a08b0",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/004a08b0_FUN_004a08b0.c",
+      "c_sha256": "dd99e5e218c7957f40682a9757a5b5580a47f1314790ada55461feba79ee1d3f",
+      "original_ranges": [
+        {
+          "start": "004a08b0",
+          "end": "004a090d",
+          "sha256": "5481006aa6d574d14c10c77f890d4313ded51a52b5706ac8e0b241617ee4fb1e",
+          "bytes": 94
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/004a08b0.asm",
+      "disassembly_sha256": "7976124faf196ab76a466cc002304ba9670ba70ed658957f1de20aae0ba2aede"
+    },
+    {
+      "address": "00474000",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/00474000_FUN_00474000.c",
+      "c_sha256": "4703551242092b7e78ca6388ad2d2df99090e32dfd4865dadaed0794b9c33dfb",
+      "original_ranges": [
+        {
+          "start": "00474000",
+          "end": "004740ec",
+          "sha256": "9286d3f8cdbe342caedf36481a720032f34ce52b5eecba7096d897d5ec71d470",
+          "bytes": 237
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/00474000.asm",
+      "disassembly_sha256": "88d11093af0d9d01e7432a04a0000fc5e24553467fc329b3cd378a4e6d77a171"
+    },
+    {
+      "address": "004744c0",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/004744c0_FUN_004744c0.c",
+      "c_sha256": "0fd1b24e93e6350873ce9241ec60c4aa6071c7120a06d0cbe82843af65fd2f34",
+      "original_ranges": [
+        {
+          "start": "004744c0",
+          "end": "00474af0",
+          "sha256": "b42ad7b03a2527af4dddff66621e9cdf984466949b6dcbc64f2f73d425ab3191",
+          "bytes": 1585
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/004744c0.asm",
+      "disassembly_sha256": "e410fdd1f9ed79879b953cd25bac11dec2ea5a9075856e789a01617487bb2fbb"
+    },
+    {
+      "address": "004753d0",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/004753d0_FUN_004753d0.c",
+      "c_sha256": "0d020c3249edf367091256e6d48be86a2ed2e9b2ad44db225ec798ae90b4f2ea",
+      "original_ranges": [
+        {
+          "start": "004753d0",
+          "end": "00475613",
+          "sha256": "88d223bea291872fc2a05cb8c724b756b9ba32d08df8d8e3e84fee865f65ee72",
+          "bytes": 580
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/004753d0.asm",
+      "disassembly_sha256": "3fdb35f96035c188b08053a278f1d2b4759b60b9cfb8a6626af5f488af1c7419"
+    },
+    {
+      "address": "00475620",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/00475620_FUN_00475620.c",
+      "c_sha256": "a2454189cb8f761e3cc53198aba81e4829e600e519ca1c48d09dee3ae8a26d23",
+      "original_ranges": [
+        {
+          "start": "00475620",
+          "end": "004757eb",
+          "sha256": "62a6930a7be9519488da126f4e7350d061e4a3177a120c08dc0e228a53d92ccc",
+          "bytes": 460
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/00475620.asm",
+      "disassembly_sha256": "1c5a1756a7badc4ed5ba44d96693da82fa3b038ae04f8d02ed776191979222fc"
+    },
+    {
+      "address": "004757f0",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/004757f0_FUN_004757f0.c",
+      "c_sha256": "2c4b7dea77f6a9bbb5b82becd99346a3ff9c7b5c81c82a1b428ccb753cbfab46",
+      "original_ranges": [
+        {
+          "start": "004757f0",
+          "end": "00475a14",
+          "sha256": "262674b45f19cbdc5fdd008c9e3feb2b3e9b04e22af435aa3f096df70a93ce90",
+          "bytes": 549
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/004757f0.asm",
+      "disassembly_sha256": "a29860ee0ff6c927dc3cf43fbbe871c8c84290bc82d525632deb6dd796df8e03"
+    },
+    {
+      "address": "00475ac0",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/00475ac0_FUN_00475ac0.c",
+      "c_sha256": "225f168283a414755aa2da1c62347feefa591ad8793168c2fa08bfdf30cd7222",
+      "original_ranges": [
+        {
+          "start": "00475ac0",
+          "end": "00475d73",
+          "sha256": "bc4776d2e7130ba40ab418892db973a6514b9693fce69535ec7a3161ed8ebde5",
+          "bytes": 692
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/00475ac0.asm",
+      "disassembly_sha256": "0703631c1c11b30e5f18c886120672e7afd9dea7bbb63dfa91706469b49ae052"
+    },
+    {
+      "address": "00475d80",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/00475d80_FUN_00475d80.c",
+      "c_sha256": "4ebab04b5033529fed972c0a09ace7bfef2b4c837c6a8a43c9785d719be53cf2",
+      "original_ranges": [
+        {
+          "start": "00475d80",
+          "end": "00475d92",
+          "sha256": "add28b5a2a772183f97d62820e37d21d4005ed9a0ff17da11f07821ccbea1466",
+          "bytes": 19
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/00475d80.asm",
+      "disassembly_sha256": "a66cbccc9a1fcfa02b25295aa5ff2efc2c9ef0ef6cd4732004bb862bda276c50"
+    },
+    {
+      "address": "00475da0",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/00475da0_FUN_00475da0.c",
+      "c_sha256": "71b8632f374d7c8759f0fc92454b36085f517b0bcf0bf2bd4d9fbd03f0d988da",
+      "original_ranges": [
+        {
+          "start": "00475da0",
+          "end": "00475db6",
+          "sha256": "2d0fdd1c355724afcec416e94a64464040db6e6ae5a9e2fb315aeac79c27f953",
+          "bytes": 23
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/00475da0.asm",
+      "disassembly_sha256": "10e508a29105f3d384070bb1bcf90b4adf2979d8d7ec7dbd4b21d8c7789b29b7"
+    },
+    {
+      "address": "00475dc0",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/00475dc0_FUN_00475dc0.c",
+      "c_sha256": "3d7dc154ddde42f5bfc7aa4ac93c2171a9f687c0df0bc243cb183c53016bb6d1",
+      "original_ranges": [
+        {
+          "start": "00475dc0",
+          "end": "00475e69",
+          "sha256": "b5158fdc87f07014b034c0d80fabfea1520210cf6efec9d50b60fc243cf5d756",
+          "bytes": 170
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/00475dc0.asm",
+      "disassembly_sha256": "b1f99c95c687726dc84bc1e72658a5ca047b2a6775b277f25d27c001db039c49"
+    },
+    {
+      "address": "00475e70",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/00475e70_FUN_00475e70.c",
+      "c_sha256": "9d547d6b6b5f8c2100b95795f9f54043bb5cfaf511c0827f1fc45a657b940e4a",
+      "original_ranges": [
+        {
+          "start": "00475e70",
+          "end": "00475eef",
+          "sha256": "a50c10626ac95b482617c0d13589c35ddff4f67cc894d5d5ade648c3c9a2628b",
+          "bytes": 128
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/00475e70.asm",
+      "disassembly_sha256": "e36cf3c07dfdbc594d9151cf7796418234e1918d04bdc58074c50c868c74cb04"
+    },
+    {
+      "address": "00475f00",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/00475f00_FUN_00475f00.c",
+      "c_sha256": "a3181cc5c531ab2b53c3925989f302e8a6f285f64e7e8ed14c9456600c205d39",
+      "original_ranges": [
+        {
+          "start": "00475f00",
+          "end": "00475f04",
+          "sha256": "02a919ebce01fbbb8de7a9142c518c55b2612e37538a0a60c5f4fe3d52c38250",
+          "bytes": 5
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/00475f00.asm",
+      "disassembly_sha256": "6137a1dcd75a9c76850c78ed5fae4c2c2c16409b90a3271194c3c432d842f034"
+    },
+    {
+      "address": "00475f10",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/00475f10_FUN_00475f10.c",
+      "c_sha256": "6ce8cc71e64826b60f8c8c0036ef9bda7049e98ffca453b3ceca5251c35d605a",
+      "original_ranges": [
+        {
+          "start": "00475f10",
+          "end": "004760a1",
+          "sha256": "cc0080df4873cd68cb49f07bffdb745ce608ac41e9f16f1e70619c4f463d856f",
+          "bytes": 402
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/00475f10.asm",
+      "disassembly_sha256": "11054d0ea33ee55422aa7d0dbec24e46bbc0b8c1a871391a894d9f746695bcca"
+    },
+    {
+      "address": "00476180",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/00476180_FUN_00476180.c",
+      "c_sha256": "0b93c1f1ed988d02414ff329fb68f12829fce53966b66ac1069f9c048e34b253",
+      "original_ranges": [
+        {
+          "start": "00476180",
+          "end": "00476271",
+          "sha256": "39e052b8156fe81cfc68a71100a344fe751e2c3152c43d236c1b75f320a26a1b",
+          "bytes": 242
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/00476180.asm",
+      "disassembly_sha256": "8fd359f76c213d2691b035cfa9e029ed89c0f9d570308b8382d480c40aee046f"
+    },
+    {
+      "address": "00474be0",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/00474be0_FUN_00474be0.c",
+      "c_sha256": "2a5412443a315b005d02a19da466d9618fdc5e292e37b24c690de39c012e421d",
+      "original_ranges": [
+        {
+          "start": "00474be0",
+          "end": "00474d62",
+          "sha256": "356f8188a45565804a35ca54a7c026adbdcef4200b5a59225a4c586029b09c42",
+          "bytes": 387
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/00474be0.asm",
+      "disassembly_sha256": "0c96bd144b9480cfa0e19cef7e498fab55b4900a403d4d968827c937ac6a7096"
+    },
+    {
+      "address": "00474d70",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/00474d70_FUN_00474d70.c",
+      "c_sha256": "76124f7ecc178f7a3282191b1eb8fbeda736740d2296a5c32a4960d589b7ab4e",
+      "original_ranges": [
+        {
+          "start": "00474d70",
+          "end": "00474e0a",
+          "sha256": "5cfdaa07613b575ac6234b0a7e802ee5bf3b20914b0f64f2736e699f06095bff",
+          "bytes": 155
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/00474d70.asm",
+      "disassembly_sha256": "bfd8d45539eb16cb307a7ccad08143625489513fb3a3ee13fd2fa506602ce2ee"
+    },
+    {
+      "address": "00474e10",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/00474e10_FUN_00474e10.c",
+      "c_sha256": "810d3cb514e299a0487b508f0618c455c0b4c0748b3bea6a1f8a4dc4106f438f",
+      "original_ranges": [
+        {
+          "start": "00474e10",
+          "end": "00474f8c",
+          "sha256": "e7de92437cbd3ed11cbdc38b5111a6c83772bf7391a771fb7165e7da389714c0",
+          "bytes": 381
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/00474e10.asm",
+      "disassembly_sha256": "34d19542d65cda6d9f4f88859d38fd6bfe8c0737258da0902afb7f4e2b9e86ba"
+    },
+    {
+      "address": "00474f90",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/00474f90_FUN_00474f90.c",
+      "c_sha256": "a70b5623f7b17e34dfe82e89ffc13a3ef8fbc9ce888c9bc64a8ab44e27b6e18f",
+      "original_ranges": [
+        {
+          "start": "00474f90",
+          "end": "0047501e",
+          "sha256": "9a602640a463b5f2d2f49f150712a2d0100f91ea0b8ff24ec8295216b012ed0f",
+          "bytes": 143
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/00474f90.asm",
+      "disassembly_sha256": "5ab24e0e4b3aba534b4f4498da0924ceff290c1c981c83c046895baa3caa2210"
+    },
+    {
+      "address": "00475340",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/00475340_FUN_00475340.c",
+      "c_sha256": "a4422b1f7faab47c20baf1435f12c46f4b18372d9f1f1b6a801595de3618fa6b",
+      "original_ranges": [
+        {
+          "start": "00475340",
+          "end": "00475383",
+          "sha256": "875b3bdde02f2d7c4543e053126dcc4c87971aabdd7aba4a44847a8cf93eff41",
+          "bytes": 68
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/00475340.asm",
+      "disassembly_sha256": "c846531e63f5e5301d09da64b5a5bfcabc5daa281a3175b41bdd6a1330f74234"
+    },
+    {
+      "address": "00475390",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/00475390_FUN_00475390.c",
+      "c_sha256": "c794a6168c0aee67874a467a156abe5eda350a21101a1585a3c6bc402afc0ccc",
+      "original_ranges": [
+        {
+          "start": "00475390",
+          "end": "004753ca",
+          "sha256": "1d8f3e40d4ab0cfbb94d42001f677bdf61d97999915e2d5feb6cae8c3e6b15a0",
+          "bytes": 59
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/00475390.asm",
+      "disassembly_sha256": "f5e0de9cc8914c54bc43c8ec98b7e82f8728b3287ecdf3e303ddbc8d51d48eab"
+    },
+    {
+      "address": "00471300",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/00471300_FUN_00471300.c",
+      "c_sha256": "75252cb385b5dc0a46158fc1f63fb1d20316a39017c4ed19ca418d8b1d24712c",
+      "original_ranges": [
+        {
+          "start": "00471300",
+          "end": "00471398",
+          "sha256": "857f13c60f3e097c01e768f762c5eea7de4e685261261f447643bb2c06d4ac7f",
+          "bytes": 153
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/00471300.asm",
+      "disassembly_sha256": "2ad5d4fff31043ac75f6145036420bc19b76c3ba051d145ca3a6ad6209ab4840"
+    },
+    {
+      "address": "004716a0",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/004716a0_FUN_004716a0.c",
+      "c_sha256": "71017ab86fc61c19b6d54f420e5443bc9168c677cf8d68550c094d420ef471bc",
+      "original_ranges": [
+        {
+          "start": "004716a0",
+          "end": "004716e8",
+          "sha256": "6c0fe23b5a75d57a5903de934550f178caabf70c5b7f2e071339fff6410465a9",
+          "bytes": 73
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/004716a0.asm",
+      "disassembly_sha256": "11eea3603bb9d5659459bbbcad5a3a3ee83f8a039f6c103bd29a3c2e385a8706"
+    },
+    {
+      "address": "004716f0",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/004716f0_FUN_004716f0.c",
+      "c_sha256": "3a1f5c11eaa6c33a8773ca55f4f37624d810d9b059b647528b7e36534e13c354",
+      "original_ranges": [
+        {
+          "start": "004716f0",
+          "end": "00471742",
+          "sha256": "1532c080c63dcc1da8931add0103e3888ed88c2e296e918eabd96a96c9e08ee2",
+          "bytes": 83
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/004716f0.asm",
+      "disassembly_sha256": "63eb89f5d5d89f7bc13bf7919b7d283a401e7a1bb9f3bb827647393d831815cb"
+    },
+    {
+      "address": "00493b90",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/00493b90_FUN_00493b90.c",
+      "c_sha256": "606e219e61d0390cd2ea41cf892fc7e30771f807c0831025fd2937ff12aab1cd",
+      "original_ranges": [
+        {
+          "start": "00493b90",
+          "end": "00493ec2",
+          "sha256": "bee6cd1841e642274f2ae08565c11732083a6998819c713c3c9eb9f9995e178c",
+          "bytes": 819
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/00493b90.asm",
+      "disassembly_sha256": "c635cc7e66859bc5ab2a1ceec0fecd900d125cdde563543aca5e692e31fbc9b2"
+    },
+    {
+      "address": "00493ed0",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/00493ed0_FUN_00493ed0.c",
+      "c_sha256": "c83ebdb147e24528c480dd6deeaab8cba0791162e2eeff30a5cf425a037f9750",
+      "original_ranges": [
+        {
+          "start": "00493ed0",
+          "end": "00494164",
+          "sha256": "fcfa8af5483aabc366547dd2a34a33461c7eb03745458bd5facadfa216247df1",
+          "bytes": 661
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/00493ed0.asm",
+      "disassembly_sha256": "74db04ef57f2fc30074542f7e25df7468e8e5aca8ba87d27ccbc415d8536d8ee"
+    },
+    {
+      "address": "00494170",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/00494170_FUN_00494170.c",
+      "c_sha256": "bedabf7a59eca68bf5c7ca4da61d613961b74ead8ad2645c5725a66bbf7c72d0",
+      "original_ranges": [
+        {
+          "start": "00494170",
+          "end": "0049447c",
+          "sha256": "c12b43bbab17cf7040d7f390bf004f7fc94accaae6c19653b329c2be003ef29c",
+          "bytes": 781
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/00494170.asm",
+      "disassembly_sha256": "73598e02401cdc4854ea2809ae0376eb0ae3fba43b48302def6a7c41382d270d"
+    },
+    {
+      "address": "004c49e0",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/004c49e0_FUN_004c49e0.c",
+      "c_sha256": "681b9e9bb8c3fdbec0397f524db236c4264e2580fc9ff13eab0df7d1151fa82f",
+      "original_ranges": [
+        {
+          "start": "004c49e0",
+          "end": "004c49f7",
+          "sha256": "93441a773283b5fe95486a82349a94edf236f0fcc08aef49929628a51d85a362",
+          "bytes": 24
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/004c49e0.asm",
+      "disassembly_sha256": "e079a8b4e0ee46377a03c8f0083cba365b7fc44520eaea4e2dda6d905afcaba3"
+    },
+    {
+      "address": "004c4a30",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/004c4a30_FUN_004c4a30.c",
+      "c_sha256": "ab70005748e4f7558d1b8629f3e187585bde503a73c9ccd490e869254b3ffafe",
+      "original_ranges": [
+        {
+          "start": "004c4a30",
+          "end": "004c4c26",
+          "sha256": "6c3c437ad27ac6e6826d6aaba062ac12facf36aa44c5d462847dabdf2074c1f4",
+          "bytes": 503
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/004c4a30.asm",
+      "disassembly_sha256": "d0c64f9fc744dd76d8f7daa13660221f4d8c6f7642639d1f228378eac83cb5a9"
+    },
+    {
+      "address": "004c4c30",
+      "c_path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/004c4c30_FUN_004c4c30.c",
+      "c_sha256": "0415fa272c57d5cfbddfa6619ef75bb103b8aae179a8dcb7db94510aa34edb86",
+      "original_ranges": [
+        {
+          "start": "004c4c30",
+          "end": "004c4d14",
+          "sha256": "095a12c18c26d622621ab75e7687c303fecf5e2b5e7af66f12af8c958a90f3b7",
+          "bytes": 229
+        }
+      ],
+      "disassembly_path": "original-game-decompiled/inventory/presentation/original-disassembly/004c4c30.asm",
+      "disassembly_sha256": "0778341492994e49bb8dcf2a5469fbcd9ace997b2d511ecc8984fc5ba40ee97c"
+    }
+  ],
+  "bounded_slot58_scan": {
+    "function_entry_range": [
+      "0046b000",
+      "004a1500"
+    ],
+    "candidates": [
+      {
+        "owner": "004741b0",
+        "site": "004741f1",
+        "instruction": "call dword ptr [edx + 0x58]"
+      },
+      {
+        "owner": "00476ab0",
+        "site": "00476b25",
+        "instruction": "call dword ptr [ebx + 0x58]"
+      },
+      {
+        "owner": "0047c840",
+        "site": "0047c86c",
+        "instruction": "call dword ptr [eax + 0x58]"
+      }
+    ],
+    "disposition": {
+      "004741f1": "engine manager +58 creates a Direct3D device; receiver from 0046c780, not DirectDraw COM",
+      "00476b25": "engine palette-object destructor method; VMT007f57f8",
+      "0047c86c": "engine drawing-surface +58 method; no vertical-blank call"
+    }
+  },
+  "verification": {
+    "original_hash_unchanged": true,
+    "functions_snapshotted": 56,
+    "slot58_candidates": 3
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "module": "uninstaller-template-packed_exe__c87759b9242e",
+  "input_sha256": "c87759b9242eb0f17b3c9a659a87a2125566f214aeffb0eae72500fa02f8c7a0",
+  "canonical_c_sha256": "9d4cdc9f952454d585ca6dc5c608c80c080397da0abde01ff79c0bb0acf68749",
+  "original_assembly_sha256": "e7fd9c2e797a5a713a73ac75bda93ecda06b67357fc4e9f6cb475a017918de72",
+  "diagnostics": [
+    {
+      "function": "00418fa0",
+      "address": null,
+      "warning": "Control flow encountered bad instruction data",
+      "classification": "packed-state-boundary",
+      "status": "preserved-diagnostic",
+      "evidence": "Original unpacking stub transfers into dynamically restored code. Exact emulation/checksums and byte-equal unpacked peer establish this boundary; packed bytes cannot describe post-unpack instructions. See canonical upx-state-boundary.json.",
+      "original_function": "inventory/auxiliary-runtime-flow/uninstaller-template-packed_exe__c87759b9242e/original-warning-functions.asm#00418fa0",
+      "c_file": "functions/00418fa0_entry.c",
+      "c_sha256": "b59b616fb72daa9404617b8b3b6a46acceadea019b1ae587d81648bbf1fadfb5"
+    },
+    {
+      "function": "00418fa0",
+      "address": null,
+      "warning": "Bad instruction - Truncating control flow here",
+      "classification": "packed-state-boundary",
+      "status": "preserved-diagnostic",
+      "evidence": "Original unpacking stub transfers into dynamically restored code. Exact emulation/checksums and byte-equal unpacked peer establish this boundary; packed bytes cannot describe post-unpack instructions. See canonical upx-state-boundary.json.",
+      "original_function": "inventory/auxiliary-runtime-flow/uninstaller-template-packed_exe__c87759b9242e/original-warning-functions.asm#00418fa0",
+      "c_file": "functions/00418fa0_entry.c",
+      "c_sha256": "b59b616fb72daa9404617b8b3b6a46acceadea019b1ae587d81648bbf1fadfb5"
+    },
+    {
+      "function": "00418fa0",
+      "address": null,
+      "warning": "Subroutine does not return",
+      "classification": "termination-or-nonlocal-transfer",
+      "status": "preserved-diagnostic",
+      "evidence": "Native terminal/control-transfer site retained. Byte coverage and independent instruction boundary ledger separately check continuations; no source omitted solely due to this diagnostic.",
+      "original_function": "inventory/auxiliary-runtime-flow/uninstaller-template-packed_exe__c87759b9242e/original-warning-functions.asm#00418fa0",
+      "c_file": "functions/00418fa0_entry.c",
+      "c_sha256": "b59b616fb72daa9404617b8b3b6a46acceadea019b1ae587d81648bbf1fadfb5"
+    },
+    {
+      "function": "00418fa0",
+      "address": null,
+      "warning": "halt-baddata-needs-disposition",
+      "classification": "packed-state-boundary",
+      "status": "preserved-diagnostic",
+      "evidence": "Original unpacking stub transfers into dynamically restored code. Exact emulation/checksums and byte-equal unpacked peer establish this boundary; packed bytes cannot describe post-unpack instructions. See canonical upx-state-boundary.json.",
+      "original_function": "inventory/auxiliary-runtime-flow/uninstaller-template-packed_exe__c87759b9242e/original-warning-functions.asm#00418fa0",
+      "c_file": "functions/00418fa0_entry.c",
+      "c_sha256": "b59b616fb72daa9404617b8b3b6a46acceadea019b1ae587d81648bbf1fadfb5"
+    }
+  ],
+  "open": []
+}

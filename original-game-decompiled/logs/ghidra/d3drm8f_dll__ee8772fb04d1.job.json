@@ -1,0 +1,316 @@
+{
+  "id": "d3drm8f_dll__ee8772fb04d1",
+  "input": "original/disc/DirectX/d3drm8f.dll",
+  "sha256": "ee8772fb04d1985def26181c4851e555ebc90fac6bc15ab07e851486864913c5",
+  "rc": 0,
+  "seconds": 58.6,
+  "command": [
+    "systemd-run",
+    "--user",
+    "--scope",
+    "-q",
+    "-p",
+    "MemoryMax=6G",
+    "-p",
+    "MemorySwapMax=0",
+    "env",
+    "GHIDRA_HEADLESS_MAXMEM=2G",
+    "/home/rick/.local/bin/ghidra-headless",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/analysis-projects/d3drm8f_dll__ee8772fb04d1",
+    "analysis",
+    "-import",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/d3drm8f.dll",
+    "-overwrite",
+    "-scriptPath",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra",
+    "-preScript",
+    "ConfigureAnalysis.java",
+    "standard",
+    "-max-cpu",
+    "4",
+    "-analysisTimeoutPerFile",
+    "7200",
+    "-postScript",
+    "RecoverGaps.java",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/d3drm8f_dll__ee8772fb04d1",
+    "1",
+    "-postScript",
+    "ExportModule.java",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/d3drm8f_dll__ee8772fb04d1",
+    "1",
+    "2"
+  ],
+  "signature": {
+    "sha256": "ee8772fb04d1985def26181c4851e555ebc90fac6bc15ab07e851486864913c5",
+    "scripts": {
+      "ConfigureAnalysis.java": "42d2dfcbdefbe197bc5cc2b94389d141bc4e44e05ce9d9990e40dccfbeb87354",
+      "ExportModule.java": "716a24ffbf56b3fb191213a421dce052b82ddeaab2444b7adcec161f31487856",
+      "RecoverGaps.java": "fbb4836468c74472998d1b7e47ca33dfa348ab73c45d25def56c6301186fc4d6",
+      "SplitNonCode.java": "4c23c733ec9b0279b48c3a2aba0a7fb1a751653cad78d52b633bd51524c4020e"
+    },
+    "analysis_mode": "standard"
+  },
+  "complete_export": true,
+  "summary": {
+    "program": "d3drm8f.dll",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "windows",
+    "image_base": "54440000",
+    "ghidra_version": "12.1.4",
+    "functions": 3025,
+    "decompiled": 3025,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 113,
+    "instructions": 98287,
+    "executable_bytes": 349696,
+    "executable_bytes_without_instructions": 3545,
+    "gap_padding_bytes": 2761,
+    "gap_defined_data_bytes": 784,
+    "gap_ambiguous_bytes": 0,
+    "instruction_bytes_outside_functions": 0,
+    "unreachable_after_noreturn_regions": 0,
+    "unreachable_after_noreturn_bytes": 0,
+    "error_bookmarks": 2
+  },
+  "initial_summary": {
+    "program": "d3drm8f.dll",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "windows",
+    "image_base": "54440000",
+    "ghidra_version": "12.1.4",
+    "functions": 3105,
+    "decompiled": 3105,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 113,
+    "instructions": 92819,
+    "executable_bytes": 349696,
+    "executable_bytes_without_instructions": 25517,
+    "gap_padding_bytes": 2650,
+    "gap_defined_data_bytes": 32,
+    "gap_ambiguous_bytes": 22261,
+    "instruction_bytes_outside_functions": 30,
+    "unreachable_after_noreturn_regions": 2,
+    "unreachable_after_noreturn_bytes": 7,
+    "error_bookmarks": 2
+  },
+  "post_corrections": [
+    {
+      "tag": "directx-compiler-data-v1",
+      "input_snapshots": [
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/directx-recovery/d3drm8f_dll__ee8772fb04d1/initial-data.tsv",
+          "snapshot": "correction-inputs/data-0-initial-data.tsv",
+          "sha256": "ce9a7bfd484a375d110e9cac5d8ba1653bf22307f8e3fd6bc4e02edbb77fa77d"
+        }
+      ],
+      "inputs": {
+        "data": [
+          "inventory/directx-recovery/d3drm8f_dll__ee8772fb04d1/initial-data.tsv"
+        ],
+        "code": [],
+        "seeds": null
+      },
+      "log": "logs/ghidra/d3drm8f_dll__ee8772fb04d1.directx-compiler-data-v1.log",
+      "summary": {
+        "program": "d3drm8f.dll",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "54440000",
+        "ghidra_version": "12.1.4",
+        "functions": 3111,
+        "decompiled": 3111,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 113,
+        "instructions": 92817,
+        "executable_bytes": 349696,
+        "executable_bytes_without_instructions": 25521,
+        "gap_padding_bytes": 2650,
+        "gap_defined_data_bytes": 262,
+        "gap_ambiguous_bytes": 22253,
+        "instruction_bytes_outside_functions": 7,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 2
+      }
+    },
+    {
+      "tag": "directx-dispatch-r2",
+      "input_snapshots": [
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/directx-recovery/d3drm8f_dll__ee8772fb04d1/dispatch-r2.json",
+          "snapshot": "correction-inputs/dispatch-0-dispatch-r2.json",
+          "sha256": "f1a357127c177b580962e523cc3f17eddbb985b425ce6226250322fb04d0feca"
+        }
+      ],
+      "inputs": {
+        "data": [],
+        "code": [],
+        "seeds": null,
+        "dispatch": "inventory/directx-recovery/d3drm8f_dll__ee8772fb04d1/dispatch-r2.json"
+      },
+      "log": "logs/ghidra/d3drm8f_dll__ee8772fb04d1.directx-dispatch-r2.log",
+      "summary": {
+        "program": "d3drm8f.dll",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "54440000",
+        "ghidra_version": "12.1.4",
+        "functions": 3019,
+        "decompiled": 3019,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 113,
+        "instructions": 98121,
+        "executable_bytes": 349696,
+        "executable_bytes_without_instructions": 4031,
+        "gap_padding_bytes": 2744,
+        "gap_defined_data_bytes": 374,
+        "gap_ambiguous_bytes": 557,
+        "instruction_bytes_outside_functions": 0,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 2
+      }
+    },
+    {
+      "tag": "directx-native-entries-r3",
+      "input_snapshots": [
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/directx-recovery/d3drm8f_dll__ee8772fb04d1/combined-native-seeds-r3.tsv",
+          "snapshot": "correction-inputs/seeds-0-combined-native-seeds-r3.tsv",
+          "sha256": "f5801eb2fae1fcd385d488ab476352ead49d48dd771a40a86c59bf6a9d9b91fd"
+        }
+      ],
+      "inputs": {
+        "data": [],
+        "code": [],
+        "seeds": "inventory/directx-recovery/d3drm8f_dll__ee8772fb04d1/combined-native-seeds-r3.tsv",
+        "dispatch": null
+      },
+      "log": "logs/ghidra/d3drm8f_dll__ee8772fb04d1.directx-native-entries-r3.log",
+      "summary": {
+        "program": "d3drm8f.dll",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "54440000",
+        "ghidra_version": "12.1.4",
+        "functions": 3034,
+        "decompiled": 3034,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 113,
+        "instructions": 98278,
+        "executable_bytes": 349696,
+        "executable_bytes_without_instructions": 3578,
+        "gap_padding_bytes": 2761,
+        "gap_defined_data_bytes": 374,
+        "gap_ambiguous_bytes": 87,
+        "instruction_bytes_outside_functions": 0,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 2
+      }
+    },
+    {
+      "tag": "directx-code-r4",
+      "input_snapshots": [
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/directx-recovery/d3drm8f_dll__ee8772fb04d1/combined-r4-seeds.tsv",
+          "snapshot": "correction-inputs/seeds-0-combined-r4-seeds.tsv",
+          "sha256": "e859c9aa1e511bdbc43bb9aa6c43d488e00c227dee17c19014f9e87339ed18e6"
+        }
+      ],
+      "inputs": {
+        "data": [],
+        "code": [],
+        "seeds": "inventory/directx-recovery/d3drm8f_dll__ee8772fb04d1/combined-r4-seeds.tsv",
+        "dispatch": null
+      },
+      "log": "logs/ghidra/d3drm8f_dll__ee8772fb04d1.directx-code-r4.log",
+      "summary": {
+        "program": "d3drm8f.dll",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "54440000",
+        "ghidra_version": "12.1.4",
+        "functions": 3039,
+        "decompiled": 3039,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 113,
+        "instructions": 98299,
+        "executable_bytes": 349696,
+        "executable_bytes_without_instructions": 3512,
+        "gap_padding_bytes": 2761,
+        "gap_defined_data_bytes": 374,
+        "gap_ambiguous_bytes": 21,
+        "instruction_bytes_outside_functions": 0,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 2
+      }
+    },
+    {
+      "tag": "directx-final-r6",
+      "input_snapshots": [
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/directx-recovery/d3drm8f_dll__ee8772fb04d1/specific-data.tsv",
+          "snapshot": "correction-inputs/data-0-specific-data.tsv",
+          "sha256": "30cb0a324476be6ac9aaac1b5a0bdbef32724cb33f6ccd84113ffb5c9d8941a1"
+        },
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/directx-recovery/d3drm8f_dll__ee8772fb04d1/final-alignment.tsv",
+          "snapshot": "correction-inputs/data-1-final-alignment.tsv",
+          "sha256": "c14a0366649d43c57f7a84360d196b147b10011f89ed8c425bec6a3de9d923d0"
+        },
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/directx-recovery/d3drm8f_dll__ee8772fb04d1/termination-joins.tsv",
+          "snapshot": "correction-inputs/join-0-termination-joins.tsv",
+          "sha256": "c1772e8d4bcef607e1ba63554ae2a0e80e771be1a5a35cba063418bece38976a"
+        }
+      ],
+      "inputs": {
+        "data": [
+          "inventory/directx-recovery/d3drm8f_dll__ee8772fb04d1/specific-data.tsv",
+          "inventory/directx-recovery/d3drm8f_dll__ee8772fb04d1/final-alignment.tsv"
+        ],
+        "code": [],
+        "seeds": null,
+        "dispatch": null
+      },
+      "log": "logs/ghidra/d3drm8f_dll__ee8772fb04d1.directx-final-r6.log",
+      "summary": {
+        "program": "d3drm8f.dll",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "54440000",
+        "ghidra_version": "12.1.4",
+        "functions": 3025,
+        "decompiled": 3025,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 113,
+        "instructions": 98287,
+        "executable_bytes": 349696,
+        "executable_bytes_without_instructions": 3545,
+        "gap_padding_bytes": 2761,
+        "gap_defined_data_bytes": 784,
+        "gap_ambiguous_bytes": 0,
+        "instruction_bytes_outside_functions": 0,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 2
+      }
+    }
+  ]
+}

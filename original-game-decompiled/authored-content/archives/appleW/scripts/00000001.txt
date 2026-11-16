@@ -1,0 +1,23 @@
+HC script v5: 'slowdown'
+Source: original-game-decompiled/original/disc/Resources/appleW.omt SCR / 1, offset 0x9756c
+SHA-256: d9a1a46d3ebad0f78c5cf203d8b8ce75dc7da706f82da2be0146d52f2e689c68
+Reconstructed bytecode disassembly. Native opcode names are analyst labels.
+
+0008: PUSH_SYMBOL_INDEX 0 ('voice dbe3035', type 1) ; handler 0x459e1e in 0x459cf0
+000c: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+000e: PUSH_SYMBOL_INDEX 1 ('dbe3035', type 1) ; handler 0x459e1e in 0x459cf0
+0012: WAIT_FOR_SOUND ; handler 0x45b399 in 0x45b200
+0014: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+001a: PUSH_SYMBOL_INDEX 2 ('mysteryf', type 1) ; handler 0x459e1e in 0x459cf0
+001e: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+0024: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+002a: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0030: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0036: PLAY_SOUND ; handler 0x45b2fd in 0x45b200
+
+SYMBOL TABLE
+  0: type=1 name='voice dbe3035'
+  1: type=1 name='dbe3035'
+  2: type=1 name='mysteryf'
+
+Bytes after parsed symbol table: 0; preserved in JSON/raw member, not executed as part of declared bytecode.

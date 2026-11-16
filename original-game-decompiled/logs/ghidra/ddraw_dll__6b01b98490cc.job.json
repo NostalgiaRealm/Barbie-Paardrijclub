@@ -1,0 +1,466 @@
+{
+  "id": "ddraw_dll__6b01b98490cc",
+  "input": "original/disc/DirectX/ddraw.dll",
+  "sha256": "6b01b98490ccbd9614e6ac45f0ca86241c4588b9a2786026d271a731ab82009f",
+  "rc": 0,
+  "seconds": 113.1,
+  "command": [
+    "systemd-run",
+    "--user",
+    "--scope",
+    "-q",
+    "-p",
+    "MemoryMax=6G",
+    "-p",
+    "MemorySwapMax=0",
+    "env",
+    "GHIDRA_HEADLESS_MAXMEM=2G",
+    "/home/rick/.local/bin/ghidra-headless",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/analysis-projects/ddraw_dll__6b01b98490cc",
+    "analysis",
+    "-import",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/ddraw.dll",
+    "-overwrite",
+    "-scriptPath",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra",
+    "-preScript",
+    "ConfigureAnalysis.java",
+    "standard",
+    "-max-cpu",
+    "4",
+    "-analysisTimeoutPerFile",
+    "7200",
+    "-postScript",
+    "RecoverGaps.java",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/ddraw_dll__6b01b98490cc",
+    "1",
+    "-postScript",
+    "ExportModule.java",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/ddraw_dll__6b01b98490cc",
+    "1",
+    "2"
+  ],
+  "signature": {
+    "sha256": "6b01b98490ccbd9614e6ac45f0ca86241c4588b9a2786026d271a731ab82009f",
+    "scripts": {
+      "ConfigureAnalysis.java": "42d2dfcbdefbe197bc5cc2b94389d141bc4e44e05ce9d9990e40dccfbeb87354",
+      "ExportModule.java": "716a24ffbf56b3fb191213a421dce052b82ddeaab2444b7adcec161f31487856",
+      "RecoverGaps.java": "fbb4836468c74472998d1b7e47ca33dfa348ab73c45d25def56c6301186fc4d6",
+      "SplitNonCode.java": "4c23c733ec9b0279b48c3a2aba0a7fb1a751653cad78d52b633bd51524c4020e"
+    },
+    "analysis_mode": "standard"
+  },
+  "complete_export": true,
+  "summary": {
+    "program": "ddraw.dll",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "windows",
+    "image_base": "baaa0000",
+    "ghidra_version": "12.1.4",
+    "functions": 1185,
+    "decompiled": 1185,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 824,
+    "instructions": 69953,
+    "executable_bytes": 221696,
+    "executable_bytes_without_instructions": 6312,
+    "gap_padding_bytes": 4318,
+    "gap_defined_data_bytes": 1917,
+    "gap_ambiguous_bytes": 1,
+    "instruction_bytes_outside_functions": 0,
+    "unreachable_after_noreturn_regions": 0,
+    "unreachable_after_noreturn_bytes": 0,
+    "error_bookmarks": 4
+  },
+  "initial_summary": {
+    "program": "ddraw.dll",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "windows",
+    "image_base": "baaa0000",
+    "ghidra_version": "12.1.4",
+    "functions": 1287,
+    "decompiled": 1287,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 825,
+    "instructions": 69238,
+    "executable_bytes": 221696,
+    "executable_bytes_without_instructions": 8765,
+    "gap_padding_bytes": 4317,
+    "gap_defined_data_bytes": 92,
+    "gap_ambiguous_bytes": 3733,
+    "instruction_bytes_outside_functions": 1,
+    "unreachable_after_noreturn_regions": 0,
+    "unreachable_after_noreturn_bytes": 0,
+    "error_bookmarks": 4
+  },
+  "post_corrections": [
+    {
+      "tag": "compiler-data",
+      "inputs": {
+        "data": [
+          "inventory/compiler-data/ddraw_dll__6b01b98490cc/data-ranges.tsv"
+        ],
+        "code": [],
+        "seeds": null
+      },
+      "log": "logs/ghidra/ddraw_dll__6b01b98490cc.compiler-data.log",
+      "summary": {
+        "program": "ddraw.dll",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "baaa0000",
+        "ghidra_version": "12.1.4",
+        "functions": 1284,
+        "decompiled": 1284,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 825,
+        "instructions": 69234,
+        "executable_bytes": 221696,
+        "executable_bytes_without_instructions": 8774,
+        "gap_padding_bytes": 4317,
+        "gap_defined_data_bytes": 607,
+        "gap_ambiguous_bytes": 3634,
+        "instruction_bytes_outside_functions": 0,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 4
+      }
+    },
+    {
+      "tag": "raster-bodies",
+      "input_snapshots": [
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/ddraw-native-evidence/data-ranges.tsv",
+          "snapshot": "correction-inputs/data-0-data-ranges.tsv",
+          "sha256": "4900d031ea298fa90f2f671f12f3657065d3051f4af99e43d56b429556c61cc1"
+        },
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/ddraw-native-evidence/code-ranges.tsv",
+          "snapshot": "correction-inputs/code-0-code-ranges.tsv",
+          "sha256": "2cc6279edda8ae99e5becd952b603d39336eddd849599acca88c662fcda5e67d"
+        }
+      ],
+      "inputs": {
+        "data": [
+          "inventory/ddraw-native-evidence/data-ranges.tsv"
+        ],
+        "code": [
+          "inventory/ddraw-native-evidence/code-ranges.tsv"
+        ],
+        "seeds": null
+      },
+      "log": "logs/ghidra/ddraw_dll__6b01b98490cc.raster-bodies.log",
+      "summary": {
+        "program": "ddraw.dll",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "baaa0000",
+        "ghidra_version": "12.1.4",
+        "functions": 1284,
+        "decompiled": 1284,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 824,
+        "instructions": 70001,
+        "executable_bytes": 221696,
+        "executable_bytes_without_instructions": 6167,
+        "gap_padding_bytes": 4318,
+        "gap_defined_data_bytes": 1636,
+        "gap_ambiguous_bytes": 17,
+        "instruction_bytes_outside_functions": 0,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 4
+      }
+    },
+    {
+      "tag": "raster-jump-targets",
+      "input_snapshots": [
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/ddraw-native-evidence/jump-targets.tsv",
+          "snapshot": "correction-inputs/jumps-0-jump-targets.tsv",
+          "sha256": "32486a001f61127df8661b609724efa8662e34393e8c69075e196950943ae30b"
+        }
+      ],
+      "inputs": {
+        "jumps": [
+          "inventory/ddraw-native-evidence/jump-targets.tsv"
+        ],
+        "data": [],
+        "code": [],
+        "seeds": null
+      },
+      "log": "logs/ghidra/ddraw_dll__6b01b98490cc.raster-jump-targets.log",
+      "summary": {
+        "program": "ddraw.dll",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "baaa0000",
+        "ghidra_version": "12.1.4",
+        "functions": 1284,
+        "decompiled": 1284,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 824,
+        "instructions": 70001,
+        "executable_bytes": 221696,
+        "executable_bytes_without_instructions": 6167,
+        "gap_padding_bytes": 4318,
+        "gap_defined_data_bytes": 1636,
+        "gap_ambiguous_bytes": 17,
+        "instruction_bytes_outside_functions": 0,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 4
+      }
+    },
+    {
+      "tag": "remaining-raster-graphs-complete",
+      "input_snapshots": [
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/ddraw-remaining-graphs/data.tsv",
+          "snapshot": "correction-inputs/data-0-data.tsv",
+          "sha256": "6449301d5e5043d3a50c07848748ca42efef718573f37b9dec6d4ab6b7dd4a52"
+        },
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/ddraw-remaining-graphs/graphs.tsv",
+          "snapshot": "correction-inputs/graph-0-graphs.tsv",
+          "sha256": "ff674e865aea83f75ae2ec01437ad0b94c8e28be81bf8c2d714dffc4eb28fa35"
+        },
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/ddraw-remaining-graphs/jumps.tsv",
+          "snapshot": "correction-inputs/jumps-0-jumps.tsv",
+          "sha256": "69066a379e93c4310b95c8e1d42608b5d21156149d454394173927277fd5666d"
+        }
+      ],
+      "inputs": {
+        "call_prototypes": [],
+        "graph": [
+          "inventory/ddraw-remaining-graphs/graphs.tsv"
+        ],
+        "manual_calls": [],
+        "jumps": [
+          "inventory/ddraw-remaining-graphs/jumps.tsv"
+        ],
+        "data": [
+          "inventory/ddraw-remaining-graphs/data.tsv"
+        ],
+        "code": [],
+        "seeds": null
+      },
+      "log": "logs/ghidra/ddraw_dll__6b01b98490cc.remaining-raster-graphs-complete.log",
+      "summary": {
+        "program": "ddraw.dll",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "baaa0000",
+        "ghidra_version": "12.1.4",
+        "functions": 1185,
+        "decompiled": 1185,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 824,
+        "instructions": 69953,
+        "executable_bytes": 221696,
+        "executable_bytes_without_instructions": 6312,
+        "gap_padding_bytes": 4318,
+        "gap_defined_data_bytes": 1917,
+        "gap_ambiguous_bytes": 1,
+        "instruction_bytes_outside_functions": 0,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 4
+      }
+    },
+    {
+      "tag": "native-zero-memory-abi",
+      "input_snapshots": [
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/zero-memory-abi/ddraw_dll__6b01b98490cc.tsv",
+          "snapshot": "correction-inputs/call-prototypes-0-ddraw_dll__6b01b98490cc.tsv",
+          "sha256": "da6ad10552a80ff9269268a4842b0a42c95dd46a9ba1b4cde6c1f1eb4955f141"
+        }
+      ],
+      "inputs": {
+        "call_prototypes": [
+          "inventory/zero-memory-abi/ddraw_dll__6b01b98490cc.tsv"
+        ],
+        "graph": [],
+        "manual_calls": [],
+        "jumps": [],
+        "data": [],
+        "code": [],
+        "seeds": null
+      },
+      "log": "logs/ghidra/ddraw_dll__6b01b98490cc.native-zero-memory-abi.log",
+      "summary": {
+        "program": "ddraw.dll",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "baaa0000",
+        "ghidra_version": "12.1.4",
+        "functions": 1185,
+        "decompiled": 1185,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 824,
+        "instructions": 69953,
+        "executable_bytes": 221696,
+        "executable_bytes_without_instructions": 6312,
+        "gap_padding_bytes": 4318,
+        "gap_defined_data_bytes": 1917,
+        "gap_ambiguous_bytes": 1,
+        "instruction_bytes_outside_functions": 0,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 4
+      }
+    },
+    {
+      "tag": "native-raster-jumps",
+      "input_snapshots": [
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/auxiliary-output-abis/ddraw-native-jumps.tsv",
+          "snapshot": "correction-inputs/native-jumps-0-ddraw-native-jumps.tsv",
+          "sha256": "f0f32528be8982e023fa19a601df06528e3b66ca82607c1e0620d8e4f22caf65"
+        }
+      ],
+      "inputs": {
+        "call_prototypes": [],
+        "graph": [],
+        "manual_calls": [],
+        "jumps": [],
+        "data": [],
+        "code": [],
+        "seeds": null
+      },
+      "log": "logs/ghidra/ddraw_dll__6b01b98490cc.native-raster-jumps.log",
+      "summary": {
+        "program": "ddraw.dll",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "baaa0000",
+        "ghidra_version": "12.1.4",
+        "functions": 1185,
+        "decompiled": 1185,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 824,
+        "instructions": 69953,
+        "executable_bytes": 221696,
+        "executable_bytes_without_instructions": 6312,
+        "gap_padding_bytes": 4318,
+        "gap_defined_data_bytes": 1917,
+        "gap_ambiguous_bytes": 1,
+        "instruction_bytes_outside_functions": 0,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 4
+      }
+    },
+    {
+      "tag": "native-all-raster-jumps",
+      "input_snapshots": [
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/auxiliary-output-abis/ddraw-all-internal-jumps.tsv",
+          "snapshot": "correction-inputs/native-jumps-0-ddraw-all-internal-jumps.tsv",
+          "sha256": "6a299faf37c2c54b613cf4d894fddda19dadff6a9d69e35f9a78791bb0afbdba"
+        }
+      ],
+      "inputs": {
+        "call_prototypes": [],
+        "graph": [],
+        "manual_calls": [],
+        "jumps": [],
+        "data": [],
+        "code": [],
+        "seeds": null
+      },
+      "log": "logs/ghidra/ddraw_dll__6b01b98490cc.native-all-raster-jumps.log",
+      "summary": {
+        "program": "ddraw.dll",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "baaa0000",
+        "ghidra_version": "12.1.4",
+        "functions": 1185,
+        "decompiled": 1185,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 824,
+        "instructions": 69953,
+        "executable_bytes": 221696,
+        "executable_bytes_without_instructions": 6312,
+        "gap_padding_bytes": 4318,
+        "gap_defined_data_bytes": 1917,
+        "gap_ambiguous_bytes": 1,
+        "instruction_bytes_outside_functions": 0,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 4
+      }
+    },
+    {
+      "tag": "native-output-struct-abi",
+      "input_snapshots": [
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/auxiliary-output-abis/ddraw-functions.tsv",
+          "snapshot": "correction-inputs/function-prototypes-0-ddraw-functions.tsv",
+          "sha256": "20c58c151deac8019f8e47e6eba8e516983e880890cfe59a49ce9b0e86b09948"
+        },
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/auxiliary-output-abis/ddraw-calls.tsv",
+          "snapshot": "correction-inputs/call-prototypes-0-ddraw-calls.tsv",
+          "sha256": "d2e5a33050a83f14a2600301f33662d5c2cbf6e3fa2dc2c875d308bb0f7d0507"
+        }
+      ],
+      "inputs": {
+        "call_prototypes": [
+          "inventory/auxiliary-output-abis/ddraw-calls.tsv"
+        ],
+        "graph": [],
+        "manual_calls": [],
+        "jumps": [],
+        "data": [],
+        "code": [],
+        "seeds": null
+      },
+      "log": "logs/ghidra/ddraw_dll__6b01b98490cc.native-output-struct-abi.log",
+      "summary": {
+        "program": "ddraw.dll",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "baaa0000",
+        "ghidra_version": "12.1.4",
+        "functions": 1185,
+        "decompiled": 1185,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 824,
+        "instructions": 69953,
+        "executable_bytes": 221696,
+        "executable_bytes_without_instructions": 6312,
+        "gap_padding_bytes": 4318,
+        "gap_defined_data_bytes": 1917,
+        "gap_ambiguous_bytes": 1,
+        "instruction_bytes_outside_functions": 0,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 4
+      }
+    }
+  ]
+}

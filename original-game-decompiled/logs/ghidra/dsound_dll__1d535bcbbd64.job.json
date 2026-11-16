@@ -1,0 +1,238 @@
+{
+  "id": "dsound_dll__1d535bcbbd64",
+  "input": "original/disc/DirectX/dsound.dll",
+  "sha256": "1d535bcbbd643534f5d5b7118fae69621ec31e270398ced1adaa782b59731c29",
+  "rc": 0,
+  "seconds": 17.1,
+  "command": [
+    "systemd-run",
+    "--user",
+    "--scope",
+    "-q",
+    "-p",
+    "MemoryMax=6G",
+    "-p",
+    "MemorySwapMax=0",
+    "env",
+    "GHIDRA_HEADLESS_MAXMEM=2G",
+    "/home/rick/.local/bin/ghidra-headless",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/analysis-projects/dsound_dll__1d535bcbbd64",
+    "analysis",
+    "-import",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dsound.dll",
+    "-overwrite",
+    "-scriptPath",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra",
+    "-preScript",
+    "ConfigureAnalysis.java",
+    "standard",
+    "-max-cpu",
+    "4",
+    "-analysisTimeoutPerFile",
+    "7200",
+    "-postScript",
+    "RecoverGaps.java",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/dsound_dll__1d535bcbbd64",
+    "1",
+    "-postScript",
+    "ExportModule.java",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/dsound_dll__1d535bcbbd64",
+    "1",
+    "2"
+  ],
+  "signature": {
+    "sha256": "1d535bcbbd643534f5d5b7118fae69621ec31e270398ced1adaa782b59731c29",
+    "scripts": {
+      "ConfigureAnalysis.java": "42d2dfcbdefbe197bc5cc2b94389d141bc4e44e05ce9d9990e40dccfbeb87354",
+      "ExportModule.java": "716a24ffbf56b3fb191213a421dce052b82ddeaab2444b7adcec161f31487856",
+      "RecoverGaps.java": "fbb4836468c74472998d1b7e47ca33dfa348ab73c45d25def56c6301186fc4d6",
+      "SplitNonCode.java": "4c23c733ec9b0279b48c3a2aba0a7fb1a751653cad78d52b633bd51524c4020e"
+    },
+    "analysis_mode": "standard"
+  },
+  "complete_export": true,
+  "summary": {
+    "program": "dsound.dll",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "windows",
+    "image_base": "beaf0000",
+    "ghidra_version": "12.1.4",
+    "functions": 666,
+    "decompiled": 666,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 731,
+    "instructions": 36491,
+    "executable_bytes": 108032,
+    "executable_bytes_without_instructions": 4827,
+    "gap_padding_bytes": 4699,
+    "gap_defined_data_bytes": 63,
+    "gap_ambiguous_bytes": 1,
+    "instruction_bytes_outside_functions": 10,
+    "unreachable_after_noreturn_regions": 0,
+    "unreachable_after_noreturn_bytes": 0,
+    "error_bookmarks": 1
+  },
+  "initial_summary": {
+    "program": "dsound.dll",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "windows",
+    "image_base": "beaf0000",
+    "ghidra_version": "12.1.4",
+    "functions": 667,
+    "decompiled": 667,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 731,
+    "instructions": 36492,
+    "executable_bytes": 108032,
+    "executable_bytes_without_instructions": 4824,
+    "gap_padding_bytes": 4699,
+    "gap_defined_data_bytes": 36,
+    "gap_ambiguous_bytes": 8,
+    "instruction_bytes_outside_functions": 10,
+    "unreachable_after_noreturn_regions": 1,
+    "unreachable_after_noreturn_bytes": 10,
+    "error_bookmarks": 1
+  },
+  "post_corrections": [
+    {
+      "tag": "compiler-data",
+      "input_snapshots": [
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/compiler-data/dsound_dll__1d535bcbbd64/data-ranges.tsv",
+          "snapshot": "correction-inputs/data-0-data-ranges.tsv",
+          "sha256": "c31c95138f45b294f87df737a13cf7baf79831a282a1a0d4466b2f474afa3c5a"
+        }
+      ],
+      "inputs": {
+        "data": [
+          "inventory/compiler-data/dsound_dll__1d535bcbbd64/data-ranges.tsv"
+        ],
+        "code": [],
+        "seeds": null
+      },
+      "log": "logs/ghidra/dsound_dll__1d535bcbbd64.compiler-data.log",
+      "summary": {
+        "program": "dsound.dll",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "beaf0000",
+        "ghidra_version": "12.1.4",
+        "functions": 666,
+        "decompiled": 666,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 731,
+        "instructions": 36491,
+        "executable_bytes": 108032,
+        "executable_bytes_without_instructions": 4827,
+        "gap_padding_bytes": 4699,
+        "gap_defined_data_bytes": 63,
+        "gap_ambiguous_bytes": 1,
+        "instruction_bytes_outside_functions": 10,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 1
+      }
+    },
+    {
+      "tag": "native-output-abi",
+      "input_snapshots": [
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/auxiliary-output-abis/dsound-functions.tsv",
+          "snapshot": "correction-inputs/function-prototypes-0-dsound-functions.tsv",
+          "sha256": "e4de896fdd56e513eb0dea5ba078bb44fc3d207c11c5739f2df9ee455483acd4"
+        },
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/auxiliary-output-abis/dsound-calls.tsv",
+          "snapshot": "correction-inputs/call-prototypes-0-dsound-calls.tsv",
+          "sha256": "14e0aac2a50372b2af0542fe9a70ff0c97170e720d7d6956333510899df31808"
+        }
+      ],
+      "inputs": {
+        "call_prototypes": [
+          "inventory/auxiliary-output-abis/dsound-calls.tsv"
+        ],
+        "graph": [],
+        "manual_calls": [],
+        "jumps": [],
+        "data": [],
+        "code": [],
+        "seeds": null
+      },
+      "log": "logs/ghidra/dsound_dll__1d535bcbbd64.native-output-abi.log",
+      "summary": {
+        "program": "dsound.dll",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "beaf0000",
+        "ghidra_version": "12.1.4",
+        "functions": 666,
+        "decompiled": 666,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 731,
+        "instructions": 36491,
+        "executable_bytes": 108032,
+        "executable_bytes_without_instructions": 4827,
+        "gap_padding_bytes": 4699,
+        "gap_defined_data_bytes": 63,
+        "gap_ambiguous_bytes": 1,
+        "instruction_bytes_outside_functions": 10,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 1
+      }
+    },
+    {
+      "tag": "native-zero-memory-abi",
+      "input_snapshots": [
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/zero-memory-abi/dsound_dll__1d535bcbbd64.tsv",
+          "snapshot": "correction-inputs/call-prototypes-0-dsound_dll__1d535bcbbd64.tsv",
+          "sha256": "2c0330c9b5939a2d35957fe578c7148f1a41ca86f95182c70ed1a42858b0cefb"
+        }
+      ],
+      "inputs": {
+        "call_prototypes": [
+          "inventory/zero-memory-abi/dsound_dll__1d535bcbbd64.tsv"
+        ],
+        "graph": [],
+        "manual_calls": [],
+        "jumps": [],
+        "data": [],
+        "code": [],
+        "seeds": null
+      },
+      "log": "logs/ghidra/dsound_dll__1d535bcbbd64.native-zero-memory-abi.log",
+      "summary": {
+        "program": "dsound.dll",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "beaf0000",
+        "ghidra_version": "12.1.4",
+        "functions": 666,
+        "decompiled": 666,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 731,
+        "instructions": 36491,
+        "executable_bytes": 108032,
+        "executable_bytes_without_instructions": 4827,
+        "gap_padding_bytes": 4699,
+        "gap_defined_data_bytes": 63,
+        "gap_ambiguous_bytes": 1,
+        "instruction_bytes_outside_functions": 10,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 1
+      }
+    }
+  ]
+}

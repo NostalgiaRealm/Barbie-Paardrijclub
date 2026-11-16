@@ -1,0 +1,45 @@
+{
+  "tag": "native-zero-memory-abi",
+  "input_snapshots": [
+    {
+      "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/zero-memory-abi/dsetup_dll__cd0f1ac4d000.tsv",
+      "snapshot": "correction-inputs/call-prototypes-0-dsetup_dll__cd0f1ac4d000.tsv",
+      "sha256": "f1ed693a7ac69f44f2ee179a5324c2aa6163606396ad784ab887e351509eefb2"
+    }
+  ],
+  "inputs": {
+    "call_prototypes": [
+      "inventory/zero-memory-abi/dsetup_dll__cd0f1ac4d000.tsv"
+    ],
+    "graph": [],
+    "manual_calls": [],
+    "jumps": [],
+    "data": [],
+    "code": [],
+    "seeds": null
+  },
+  "log": "logs/ghidra/dsetup_dll__cd0f1ac4d000.native-zero-memory-abi.log",
+  "summary": {
+    "program": "dsetup.dll",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "windows",
+    "image_base": "10000000",
+    "ghidra_version": "12.1.4",
+    "functions": 165,
+    "decompiled": 165,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 2014,
+    "instructions": 5527,
+    "executable_bytes": 18432,
+    "executable_bytes_without_instructions": 2393,
+    "gap_padding_bytes": 761,
+    "gap_defined_data_bytes": 108,
+    "gap_ambiguous_bytes": 121,
+    "instruction_bytes_outside_functions": 7,
+    "unreachable_after_noreturn_regions": 0,
+    "unreachable_after_noreturn_bytes": 0,
+    "error_bookmarks": 0
+  }
+}

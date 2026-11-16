@@ -1,0 +1,60 @@
+{
+  "descriptors": [
+    {
+      "address": "00808e04",
+      "name": "exp",
+      "arity": 1,
+      "operation_id": 20,
+      "raw_header": "03657870000000000000000000011400",
+      "cells": [
+        {
+          "cell": "00808e14",
+          "target": "007e23f1",
+          "owner": "007e23f1",
+          "is_function_entry": true
+        },
+        {
+          "cell": "00808e18",
+          "target": "007e26fd",
+          "owner": "007e26fd",
+          "is_function_entry": true
+        },
+        {
+          "cell": "00808e1c",
+          "target": "007e2702",
+          "owner": "007e2702",
+          "is_function_entry": true
+        },
+        {
+          "cell": "00808e20",
+          "target": "007e2531",
+          "owner": "007e2531",
+          "is_function_entry": true
+        }
+      ]
+    }
+  ],
+  "classification_lookup": {
+    "address": "00808e4d",
+    "bytes": [
+      8,
+      4,
+      8,
+      8,
+      8,
+      4,
+      8,
+      8,
+      0,
+      4,
+      12,
+      8,
+      0,
+      4,
+      12,
+      8
+    ]
+  },
+  "formula": "One argument: descriptor + 16 + lookup[FXAM-derived nibble]. Two arguments: descriptor + 16 + (lookup[first] OR (lookup[second] << 2)); lookup values 0,4,8,12 bound the 4/16 pointer cells.",
+  "main_usage": "Only exp descriptor remains in brc; no native direct caller or static pointer to generic 007e25f0/007e2657 was discovered. Retained unreferenced CRT helpers are parameterized dispatch routines, not missing authored switch bodies."
+}

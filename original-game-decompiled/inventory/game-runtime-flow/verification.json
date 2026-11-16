@@ -1,0 +1,158 @@
+{
+  "scope": "Static native evidence only; no browser implementation or runtime-parity claim.",
+  "decoder": {
+    "instructions": 1919,
+    "bytes": 8072,
+    "intervals": 63,
+    "finite_jumps": 32,
+    "manual_calls": 15,
+    "absorbed_false_entries": 78,
+    "padding_islands_without_graph_overlap": 182
+  },
+  "modules": [
+    {
+      "module": "brc_exe__8ee045a38189",
+      "input_sha256": "8ee045a381892bb0d9777b55aacd5e5894ef8110fad609204d6450d70e604782",
+      "listing_sha256": "e841833dac7747b5f12c159a6fac850bc43a33d93305771ea7b3c0076d86802f",
+      "boundary_audit": "inventory/instruction-boundary-audit-brc_exe.json",
+      "boundary_findings": 0,
+      "byte_or_decoder_mismatches": 0,
+      "uncovered_gap_or_outside_dispositions": 0,
+      "functions_with_C": 6823,
+      "classified_computed_jump_sites": 30,
+      "supplemental_C": 33,
+      "allocation_calls": [
+        {
+          "site": "007e414e",
+          "api": "VirtualAlloc",
+          "flags": 4,
+          "native_context": [
+            "007e4131  8d3481               LEA ESI,[ECX + EAX*0x4]",
+            "007e4134  ff157c017f00         CALL dword ptr [0x007f017c]",
+            "007e413a  3bc7                 CMP EAX,EDI",
+            "007e413c  894610               MOV dword ptr [ESI + 0x10],EAX",
+            "007e413f  742a                 JZ 0x007e416b",
+            "007e4141  6a04                 PUSH 0x4",
+            "007e4143  6800200000           PUSH 0x2000",
+            "007e4148  6800001000           PUSH 0x100000",
+            "007e414d  57                   PUSH EDI",
+            "007e414e  ff15c4017f00         CALL dword ptr [0x007f01c4]"
+          ]
+        },
+        {
+          "site": "007e41da",
+          "api": "VirtualAlloc",
+          "flags": 4,
+          "native_context": [
+            "007e41c2  4a                   DEC EDX",
+            "007e41c3  75f4                 JNZ 0x007e41b9",
+            "007e41c5  8bfb                 MOV EDI,EBX",
+            "007e41c7  6a04                 PUSH 0x4",
+            "007e41c9  c1e70f               SHL EDI,0xf",
+            "007e41cc  03790c               ADD EDI,dword ptr [ECX + 0xc]",
+            "007e41cf  6800100000           PUSH 0x1000",
+            "007e41d4  6800800000           PUSH 0x8000",
+            "007e41d9  57                   PUSH EDI",
+            "007e41da  ff15c4017f00         CALL dword ptr [0x007f01c4]"
+          ]
+        },
+        {
+          "site": "007e20e4",
+          "api": "HeapCreate",
+          "flags": "0 or 1",
+          "native_context": [
+            "007e20d2  c3                   RET",
+            "",
+            "; ==== FUNCTION FUN_007e20d3 entry=007e20d3 sig=undefined4 __cdecl FUN_007e20d3(int param_1)",
+            "007e20d3  33c0                 XOR EAX,EAX",
+            "007e20d5  6a00                 PUSH 0x0",
+            "007e20d7  39442408             CMP dword ptr [ESP + 0x8],EAX",
+            "007e20db  6800100000           PUSH 0x1000",
+            "007e20e0  0f94c0               SETZ AL",
+            "007e20e3  50                   PUSH EAX",
+            "007e20e4  ff15b8017f00         CALL dword ptr [0x007f01b8]"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "mss32_dll__accfc15fa592",
+      "input_sha256": "accfc15fa5924c5ddcc21025f35af908e4e7ed7576b664ab54d7137e45323e75",
+      "listing_sha256": "bfe6b27298e56a9283f39d737329897b973b93589f664f855a35e39f30dc35a5",
+      "boundary_audit": "inventory/instruction-boundary-audit-mss32_dll.json",
+      "boundary_findings": 0,
+      "byte_or_decoder_mismatches": 0,
+      "uncovered_gap_or_outside_dispositions": 0,
+      "functions_with_C": 1455,
+      "classified_computed_jump_sites": 8,
+      "supplemental_C": 6,
+      "allocation_calls": [
+        {
+          "site": "20028a99",
+          "api": "HeapCreate",
+          "flags": 1,
+          "native_context": [
+            "20028a8b  77f1                 JA 0x20028a7e",
+            "20028a8d  5f                   POP EDI",
+            "20028a8e  5e                   POP ESI",
+            "20028a8f  c3                   RET",
+            "",
+            "; ==== FUNCTION FUN_20028a90 entry=20028a90 sig=undefined __stdcall FUN_20028a90(void)",
+            "20028a90  6a00                 PUSH 0x0",
+            "20028a92  6800100000           PUSH 0x1000",
+            "20028a97  6a01                 PUSH 0x1",
+            "20028a99  ff15e8020420         CALL dword ptr [0x200402e8]"
+          ]
+        },
+        {
+          "site": "2000b465",
+          "api": "GlobalAlloc",
+          "flags": 64,
+          "native_context": [
+            "2000b450  53                   PUSH EBX",
+            "2000b451  a1f8640320           MOV EAX,[0x200364f8]",
+            "2000b456  56                   PUSH ESI",
+            "2000b457  40                   INC EAX",
+            "2000b458  8b4c240c             MOV ECX,dword ptr [ESP + 0xc]",
+            "2000b45c  55                   PUSH EBP",
+            "2000b45d  51                   PUSH ECX",
+            "2000b45e  a3f8640320           MOV [0x200364f8],EAX",
+            "2000b463  6a40                 PUSH 0x40",
+            "2000b465  ff1570020420         CALL dword ptr [0x20040270]"
+          ]
+        }
+      ]
+    },
+    {
+      "module": "smackw32_dll__f9b2fdb5ebc8",
+      "input_sha256": "f9b2fdb5ebc8e659c7ac132c213fcfd2eb059a1195a129121bb68ca21699e5e1",
+      "listing_sha256": "2bfc8688960b424f1e9ba0430e539d69b7e8c8f26bdd4e15ea9a1c0957bbed0d",
+      "boundary_audit": "inventory/instruction-boundary-audit-smackw32_dll.json",
+      "boundary_findings": 0,
+      "byte_or_decoder_mismatches": 0,
+      "uncovered_gap_or_outside_dispositions": 0,
+      "functions_with_C": 502,
+      "classified_computed_jump_sites": 3,
+      "supplemental_C": 5,
+      "allocation_calls": [
+        {
+          "site": "1000c189",
+          "api": "HeapCreate",
+          "flags": 1,
+          "native_context": [
+            "1000c177  b801000000           MOV EAX,0x1",
+            "1000c17c  c3                   RET",
+            "1000c17d  33c0                 XOR EAX,EAX",
+            "1000c17f  c3                   RET",
+            "",
+            "; ==== FUNCTION FUN_1000c180 entry=1000c180 sig=undefined __stdcall FUN_1000c180(void)",
+            "1000c180  6a00                 PUSH 0x0",
+            "1000c182  6800100000           PUSH 0x1000",
+            "1000c187  6a01                 PUSH 0x1",
+            "1000c189  ff15c8720110         CALL dword ptr [0x100172c8]"
+          ]
+        }
+      ]
+    }
+  ]
+}

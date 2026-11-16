@@ -1,0 +1,50 @@
+{
+  "tag": "whole-crt-copy-graphs",
+  "input_snapshots": [
+    {
+      "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/auxiliary-crt-copies/autorun_exe__8edfc091d2f0/data.tsv",
+      "snapshot": "correction-inputs/data-0-data.tsv",
+      "sha256": "4daa4d31dac42922e5ca736e1a672ab02725cfb56216314d8f0d6e410005cbda"
+    },
+    {
+      "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/auxiliary-crt-copies/autorun_exe__8edfc091d2f0/join.tsv",
+      "snapshot": "correction-inputs/join-0-join.tsv",
+      "sha256": "071a1767ea17fac7bad23eef7859375618f6bd05ab1c69a6de1fb0ff4bbd98f6"
+    }
+  ],
+  "inputs": {
+    "call_prototypes": [],
+    "graph": [],
+    "manual_calls": [],
+    "jumps": [],
+    "data": [
+      "inventory/auxiliary-crt-copies/autorun_exe__8edfc091d2f0/data.tsv"
+    ],
+    "code": [],
+    "seeds": null
+  },
+  "log": "logs/ghidra/autorun_exe__8edfc091d2f0.whole-crt-copy-graphs.log",
+  "summary": {
+    "program": "Autorun.exe",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "windows",
+    "image_base": "00400000",
+    "ghidra_version": "12.1.4",
+    "functions": 303,
+    "decompiled": 303,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 156,
+    "instructions": 15888,
+    "executable_bytes": 49152,
+    "executable_bytes_without_instructions": 1264,
+    "gap_padding_bytes": 379,
+    "gap_defined_data_bytes": 833,
+    "gap_ambiguous_bytes": 4,
+    "instruction_bytes_outside_functions": 4,
+    "unreachable_after_noreturn_regions": 0,
+    "unreachable_after_noreturn_bytes": 0,
+    "error_bookmarks": 8
+  }
+}

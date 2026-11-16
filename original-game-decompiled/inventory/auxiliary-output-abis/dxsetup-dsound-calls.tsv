@@ -1,0 +1,4 @@
+owner	site	convention	result	args	evidence
+00401770	00401788	__stdcall	u32	p8,p32,p8	original three pushes; pointer 407138 loaded by GetProcAddress DirectSoundCreate; output ppDS
+00401770	004017b7	__stdcall	u32	p8,p8	original two pushes; IDirectSound GetCaps slot 0x10, caller no stack adjustment
+00401770	004017c1	__stdcall	u32	p8	original one push; IDirectSound Release slot8

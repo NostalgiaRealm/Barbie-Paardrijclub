@@ -1,0 +1,23 @@
+{
+  "module": "autorun_exe__8edfc091d2f0",
+  "input_sha256": "8edfc091d2f004fc402bffa72170d500302252b1daea7c5b931e03f58548fc1e",
+  "source": "original/disc/Autorun.exe",
+  "ranges": [
+    {
+      "start": 4213530,
+      "end_exclusive": 4213536,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "00404b15  e9e7feffff           JMP 0x00404a01",
+        "decoded": [
+          "lea esi, [esi]"
+        ],
+        "next_entry": "00404b20",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "a977190732ffb60694e1bbaedcc140c498df7f343cd2cf93166ab5ddb0b51bb7",
+      "bytes": "8db600000000"
+    }
+  ]
+}

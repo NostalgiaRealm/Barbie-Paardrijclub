@@ -1,0 +1,119 @@
+{
+  "module": "d3drg56x_dll__a2c9b4b983bf",
+  "source": "original/disc/DirectX/d3drg56x.dll",
+  "sha256": "a2c9b4b983bf8ed7d69818adff16877b62b2d536290a812fc7bf5f7d0678d527",
+  "records": [
+    {
+      "address": 1413867832,
+      "kind": "entry",
+      "name": "CRT_retained_x87_5445e938",
+      "reason": "Retained x87 helper entry within the independently identified CRT arithmetic block. Complete original gap decodes to bounded x87/control instructions; inferred entry retained even without a known caller.",
+      "proof": {
+        "bytes": "ddd8ddd8db2d302e4854c68570ffffff02c3d9edd9c9d9e49bddbd60ffffff9bf68561ffffff4175d2d9f1c3",
+        "instructions": [
+          "5445e938 fstp st(0)",
+          "5445e93a fstp st(0)",
+          "5445e93c fld xword ptr [0x54482e30]",
+          "5445e942 mov byte ptr [ebp - 0x90], 2",
+          "5445e949 ret ",
+          "5445e94a fldln2 ",
+          "5445e94c fxch st(1)",
+          "5445e94e ftst ",
+          "5445e950 wait ",
+          "5445e951 fnstsw word ptr [ebp - 0xa0]",
+          "5445e957 wait ",
+          "5445e958 test byte ptr [ebp - 0x9f], 0x41",
+          "5445e95f jne 0x5445e933",
+          "5445e961 fyl2x ",
+          "5445e963 ret "
+        ],
+        "descriptor_block_bounds": [
+          1413867712,
+          1413868181
+        ]
+      }
+    },
+    {
+      "address": 1413867850,
+      "kind": "entry",
+      "name": "CRT_retained_x87_5445e94a",
+      "reason": "Retained x87 helper entry within the independently identified CRT arithmetic block. Complete original gap decodes to bounded x87/control instructions; inferred entry retained even without a known caller.",
+      "proof": {
+        "bytes": "ddd8ddd8db2d302e4854c68570ffffff02c3d9edd9c9d9e49bddbd60ffffff9bf68561ffffff4175d2d9f1c3",
+        "instructions": [
+          "5445e938 fstp st(0)",
+          "5445e93a fstp st(0)",
+          "5445e93c fld xword ptr [0x54482e30]",
+          "5445e942 mov byte ptr [ebp - 0x90], 2",
+          "5445e949 ret ",
+          "5445e94a fldln2 ",
+          "5445e94c fxch st(1)",
+          "5445e94e ftst ",
+          "5445e950 wait ",
+          "5445e951 fnstsw word ptr [ebp - 0xa0]",
+          "5445e957 wait ",
+          "5445e958 test byte ptr [ebp - 0x9f], 0x41",
+          "5445e95f jne 0x5445e933",
+          "5445e961 fyl2x ",
+          "5445e963 ret "
+        ],
+        "descriptor_block_bounds": [
+          1413867712,
+          1413868181
+        ]
+      }
+    },
+    {
+      "address": 1413867970,
+      "kind": "entry",
+      "name": "CRT_retained_x87_5445e9c2",
+      "reason": "Retained x87 helper entry within the independently identified CRT arithmetic block. Complete original gap decodes to bounded x87/control instructions; inferred entry retained even without a known caller.",
+      "proof": {
+        "bytes": "ddd8",
+        "instructions": [
+          "5445e9c2 fstp st(0)"
+        ],
+        "descriptor_block_bounds": [
+          1413867712,
+          1413868181
+        ]
+      }
+    },
+    {
+      "address": 1413867977,
+      "kind": "entry",
+      "name": "CRT_retained_x87_5445e9c9",
+      "reason": "Retained x87 helper entry within the independently identified CRT arithmetic block. Complete original gap decodes to bounded x87/control instructions; inferred entry retained even without a known caller.",
+      "proof": {
+        "bytes": "ddd8",
+        "instructions": [
+          "5445e9c9 fstp st(0)"
+        ],
+        "descriptor_block_bounds": [
+          1413867712,
+          1413868181
+        ]
+      }
+    },
+    {
+      "address": 1413868031,
+      "kind": "entry",
+      "name": "CRT_retained_x87_5445e9ff",
+      "reason": "Retained x87 helper entry within the independently identified CRT arithmetic block. Complete original gap decodes to bounded x87/control instructions; inferred entry retained even without a known caller.",
+      "proof": {
+        "bytes": "ddd8ddd8db2d302e4854c68570ffffff03c3",
+        "instructions": [
+          "5445e9ff fstp st(0)",
+          "5445ea01 fstp st(0)",
+          "5445ea03 fld xword ptr [0x54482e30]",
+          "5445ea09 mov byte ptr [ebp - 0x90], 3",
+          "5445ea10 ret "
+        ],
+        "descriptor_block_bounds": [
+          1413867712,
+          1413868181
+        ]
+      }
+    }
+  ]
+}

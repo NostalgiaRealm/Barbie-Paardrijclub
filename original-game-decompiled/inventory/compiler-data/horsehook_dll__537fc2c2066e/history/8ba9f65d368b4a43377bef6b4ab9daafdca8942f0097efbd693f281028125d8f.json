@@ -1,0 +1,406 @@
+{
+  "module": "horsehook_dll__537fc2c2066e",
+  "input_sha256": "537fc2c2066e835f5f09aa175912452052466677816e3d83f7f2e247770afe58",
+  "source": "original/disc/Resources/DesktopHorse/HorseHook.dll",
+  "ranges": [
+    {
+      "start": 268439617,
+      "end_exclusive": 268439632,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "1000103e  c20c00               RET 0xc",
+        "decoded": [
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop "
+        ],
+        "next_entry": "10001050",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "40f0d021fa824f3b40dc646f67479997734d273d9121690b6f042c512df3a838",
+      "bytes": "909090909090909090909090909090"
+    },
+    {
+      "start": 268439729,
+      "end_exclusive": 268439744,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "100010ae  c20c00               RET 0xc",
+        "decoded": [
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop ",
+          "nop "
+        ],
+        "next_entry": "100010c0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "40f0d021fa824f3b40dc646f67479997734d273d9121690b6f042c512df3a838",
+      "bytes": "909090909090909090909090909090"
+    },
+    {
+      "start": 268443549,
+      "end_exclusive": 268443552,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "10001f9c  c3                   RET",
+        "decoded": [
+          "int3 ",
+          "int3 ",
+          "int3 "
+        ],
+        "next_entry": "10001fa0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "e668f0a1b72560ced14c54488a25335d11336448950bb6485267ebc5eb3fecee",
+      "bytes": "cccccc"
+    },
+    {
+      "start": 268444927,
+      "end_exclusive": 268444928,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "100024fe  c3                   RET",
+        "decoded": [
+          "int3 "
+        ],
+        "next_entry": "10002500",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "1dd8312636f6a0bf3d21fa2855e63072507453e93a5ced4301b364e91c9d87d6",
+      "bytes": "cc"
+    },
+    {
+      "start": 268445119,
+      "end_exclusive": 268445120,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "100025b8  ff249548260010       JMP dword ptr [EDX*0x4 + 0x10002648]",
+        "decoded": [
+          "nop "
+        ],
+        "next_entry": "100025c0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "bytes": "90"
+    },
+    {
+      "start": 268445145,
+      "end_exclusive": 268445148,
+      "kind": "bytes",
+      "why": "identity-alignment-after-terminator-before-table",
+      "proof": {
+        "before": "100025d2  ff249548260010       JMP dword ptr [EDX*0x4 + 0x10002648]",
+        "instruction": "100025d9  8d4900               LEA ECX,[ECX]",
+        "after": "100025dc  addr 1000263f",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "53e090edb4fca0626d458dbefa0ae1bcbffc511ed159f1a70641610ad0d9a200",
+      "bytes": "8d4900"
+    },
+    {
+      "start": 268445254,
+      "end_exclusive": 268445256,
+      "kind": "bytes",
+      "why": "identity-alignment-after-terminator-before-table",
+      "proof": {
+        "before": "1000263f  ff249548260010       JMP dword ptr [EDX*0x4 + 0x10002648]",
+        "instruction": "10002646  8bff                 MOV EDI,EDI",
+        "after": "10002648  addr 10002658",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "a904529e1b089420ec3656cc6483691fb43d23dd29a47f2fb7602832df5f2489",
+      "bytes": "8bff"
+    },
+    {
+      "start": 268445503,
+      "end_exclusive": 268445504,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "10002738  ff2495e0270010       JMP dword ptr [EDX*0x4 + 0x100027e0]",
+        "decoded": [
+          "nop "
+        ],
+        "next_entry": "10002740",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "bytes": "90"
+    },
+    {
+      "start": 268445553,
+      "end_exclusive": 268445556,
+      "kind": "bytes",
+      "why": "identity-alignment-after-terminator-before-table",
+      "proof": {
+        "before": "1000276a  ff2495e0270010       JMP dword ptr [EDX*0x4 + 0x100027e0]",
+        "instruction": "10002771  8d4900               LEA ECX,[ECX]",
+        "after": "10002774  addr 10002794",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "53e090edb4fca0626d458dbefa0ae1bcbffc511ed159f1a70641610ad0d9a200",
+      "bytes": "8d4900"
+    },
+    {
+      "start": 268445662,
+      "end_exclusive": 268445664,
+      "kind": "bytes",
+      "why": "identity-alignment-after-terminator-before-table",
+      "proof": {
+        "before": "100027d7  ff2495e0270010       JMP dword ptr [EDX*0x4 + 0x100027e0]",
+        "instruction": "100027de  8bff                 MOV EDI,EDI",
+        "after": "100027e0  addr 100027f0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "a904529e1b089420ec3656cc6483691fb43d23dd29a47f2fb7602832df5f2489",
+      "bytes": "8bff"
+    },
+    {
+      "start": 268448007,
+      "end_exclusive": 268448016,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "10003105  ebf8                 JMP 0x100030ff",
+        "decoded": [
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 "
+        ],
+        "next_entry": "10003110",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "57c1d0aaef1222fc7f655f011049271d3a843395335212156e61d3850beb51ce",
+      "bytes": "cccccccccccccccccc"
+    },
+    {
+      "start": 268448270,
+      "end_exclusive": 268448272,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "1000320d  c3                   RET",
+        "decoded": [
+          "int3 ",
+          "int3 "
+        ],
+        "next_entry": "10003210",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "e3966e3275be536a16092ec0cadf1638f718218e616fbbe8ff1c5e67fff4def2",
+      "bytes": "cccc"
+    },
+    {
+      "start": 268449307,
+      "end_exclusive": 268449312,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "1000361a  c3                   RET",
+        "decoded": [
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 "
+        ],
+        "next_entry": "10003620",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "992cf51486f901aa1aa7d1f63e18c150c9156166e08e0b9e59cc3faf98177329",
+      "bytes": "cccccccccc"
+    },
+    {
+      "start": 268449503,
+      "end_exclusive": 268449504,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "100036d8  ff249568370010       JMP dword ptr [EDX*0x4 + 0x10003768]",
+        "decoded": [
+          "nop "
+        ],
+        "next_entry": "100036e0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "bytes": "90"
+    },
+    {
+      "start": 268449529,
+      "end_exclusive": 268449532,
+      "kind": "bytes",
+      "why": "identity-alignment-after-terminator-before-table",
+      "proof": {
+        "before": "100036f2  ff249568370010       JMP dword ptr [EDX*0x4 + 0x10003768]",
+        "instruction": "100036f9  8d4900               LEA ECX,[ECX]",
+        "after": "100036fc  addr 1000375f",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "53e090edb4fca0626d458dbefa0ae1bcbffc511ed159f1a70641610ad0d9a200",
+      "bytes": "8d4900"
+    },
+    {
+      "start": 268449638,
+      "end_exclusive": 268449640,
+      "kind": "bytes",
+      "why": "identity-alignment-after-terminator-before-table",
+      "proof": {
+        "before": "1000375f  ff249568370010       JMP dword ptr [EDX*0x4 + 0x10003768]",
+        "instruction": "10003766  8bff                 MOV EDI,EDI",
+        "after": "10003768  addr 10003778",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "a904529e1b089420ec3656cc6483691fb43d23dd29a47f2fb7602832df5f2489",
+      "bytes": "8bff"
+    },
+    {
+      "start": 268449887,
+      "end_exclusive": 268449888,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "10003858  ff249500390010       JMP dword ptr [EDX*0x4 + 0x10003900]",
+        "decoded": [
+          "nop "
+        ],
+        "next_entry": "10003860",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "bytes": "90"
+    },
+    {
+      "start": 268449937,
+      "end_exclusive": 268449940,
+      "kind": "bytes",
+      "why": "identity-alignment-after-terminator-before-table",
+      "proof": {
+        "before": "1000388a  ff249500390010       JMP dword ptr [EDX*0x4 + 0x10003900]",
+        "instruction": "10003891  8d4900               LEA ECX,[ECX]",
+        "after": "10003894  addr 100038b4",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "53e090edb4fca0626d458dbefa0ae1bcbffc511ed159f1a70641610ad0d9a200",
+      "bytes": "8d4900"
+    },
+    {
+      "start": 268450046,
+      "end_exclusive": 268450048,
+      "kind": "bytes",
+      "why": "identity-alignment-after-terminator-before-table",
+      "proof": {
+        "before": "100038f7  ff249500390010       JMP dword ptr [EDX*0x4 + 0x10003900]",
+        "instruction": "100038fe  8bff                 MOV EDI,EDI",
+        "after": "10003900  addr 10003910",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "a904529e1b089420ec3656cc6483691fb43d23dd29a47f2fb7602832df5f2489",
+      "bytes": "8bff"
+    },
+    {
+      "start": 268450133,
+      "end_exclusive": 268450136,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "10003954  c3                   RET",
+        "decoded": [
+          "int3 ",
+          "int3 ",
+          "int3 "
+        ],
+        "next_entry": "10003958",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "e668f0a1b72560ced14c54488a25335d11336448950bb6485267ebc5eb3fecee",
+      "bytes": "cccccc"
+    },
+    {
+      "start": 268450374,
+      "end_exclusive": 268450384,
+      "kind": "bytes",
+      "why": "literal-MSVC-exception-compiler-marker",
+      "proof": {
+        "literal": "VC20XC00"
+      },
+      "bytes_sha256": "f35c48a3ae631a27c55f55fe78b5305639495a72a964c42e4815c63fdd274022",
+      "bytes": "cccc5643323058433030"
+    },
+    {
+      "start": 268450600,
+      "end_exclusive": 268450608,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "10003b25  c20400               RET 0x4",
+        "decoded": [
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 "
+        ],
+        "next_entry": "10003b30",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "3d2f424783df5853c8d7121b1371650c04241f318e1b0cd46bedbc805b9164c3",
+      "bytes": "cccccccccccccccc"
+    },
+    {
+      "start": 268450655,
+      "end_exclusive": 268450656,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "10003b5e  c3                   RET",
+        "decoded": [
+          "int3 "
+        ],
+        "next_entry": "10003b60",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "1dd8312636f6a0bf3d21fa2855e63072507453e93a5ced4301b364e91c9d87d6",
+      "bytes": "cc"
+    }
+  ]
+}

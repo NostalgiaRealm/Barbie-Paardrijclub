@@ -1,0 +1,51 @@
+HC script v5: 'GameAmb'
+Source: original-game-decompiled/original/disc/Resources/commonhd.omt SCR / 2, offset 0x595
+SHA-256: db19a82015c9c384f927eaf5c3341e90863de8dde51c2bbf5eb5ba799176d485
+Reconstructed bytecode disassembly. Native opcode names are analyst labels.
+
+0008: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+000e: PUSH_INT16 160 ; handler 0x459dda in 0x459cf0
+0012: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+0014: PUSH_FLOAT32 6 ; handler 0x459db5 in 0x459cf0
+001a: RANDOM_INTEGER_1_TO_N ; handler 0x45a12b in 0x459f40
+001c: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0022: SUBTRACT_FLOAT ; handler 0x459fd9 in 0x459f40
+0024: PUSH_SYMBOL_INDEX 0 ('r', type 0) ; handler 0x459e1e in 0x459cf0
+0028: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+002a: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+002c: LOAD_SYMBOL_FLOAT 0 ('r', type 0) ; handler 0x459df4 in 0x459cf0
+0030: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0036: EQUAL ; handler 0x45a1ea in 0x459f40
+0038: PUSH_INT16 86 ; handler 0x459dda in 0x459cf0
+003c: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+003e: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0044: PUSH_SYMBOL_INDEX 1 ('gameBarbie', type 1) ; handler 0x459e1e in 0x459cf0
+0048: PUSH_FLOAT32 2 ; handler 0x459db5 in 0x459cf0
+004e: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+0050: PUSH_INT16 146 ; handler 0x459dda in 0x459cf0
+0054: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+0056: LOAD_SYMBOL_FLOAT 0 ('r', type 0) ; handler 0x459df4 in 0x459cf0
+005a: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0060: EQUAL ; handler 0x45a1ea in 0x459f40
+0062: PUSH_INT16 128 ; handler 0x459dda in 0x459cf0
+0066: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+0068: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+006e: PUSH_SYMBOL_INDEX 1 ('gameBarbie', type 1) ; handler 0x459e1e in 0x459cf0
+0072: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0078: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+007a: PUSH_INT16 146 ; handler 0x459dda in 0x459cf0
+007e: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+0080: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0086: PUSH_SYMBOL_INDEX 1 ('gameBarbie', type 1) ; handler 0x459e1e in 0x459cf0
+008a: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0090: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+0092: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0098: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+009a: PUSH_INT16 8 ; handler 0x459dda in 0x459cf0
+009e: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+
+SYMBOL TABLE
+  0: type=0 name='r'
+  1: type=1 name='gameBarbie'
+
+Bytes after parsed symbol table: 0; preserved in JSON/raw member, not executed as part of declared bytecode.

@@ -1,0 +1,32 @@
+{
+  "module": "d3drg8f_dll__adbaa936be7b",
+  "source": "original/disc/DirectX/d3drg8f.dll",
+  "input_sha256": "adbaa936be7b50edbd5920d7817b43d93b634f25d5f855551230c34b4ef734ab",
+  "entries": [
+    {
+      "address": 1413927992,
+      "name": "unreferenced_rasterizer_5446d438",
+      "flag_address": 1413973900,
+      "previous_byte": "c3",
+      "start_bytes": "f7058c874754010000007452ddd8ddd8ddd8ddd8d90530884754d90518884754d90548884754d80550884754d9c9d80528884754d9cad80540884754d9c9d915",
+      "initial_instructions": [
+        "5446d438 test dword ptr [0x5447878c], 1",
+        "5446d442 je 0x5446d496",
+        "5446d444 fstp st(0)",
+        "5446d446 fstp st(0)",
+        "5446d448 fstp st(0)",
+        "5446d44a fstp st(0)",
+        "5446d44c fld dword ptr [0x54478830]",
+        "5446d452 fld dword ptr [0x54478818]",
+        "5446d458 fld dword ptr [0x54478848]",
+        "5446d45e fadd dword ptr [0x54478850]",
+        "5446d464 fxch st(1)",
+        "5446d466 fadd dword ptr [0x54478828]",
+        "5446d46c fxch st(2)",
+        "5446d46e fadd dword ptr [0x54478840]",
+        "5446d474 fxch st(1)"
+      ],
+      "evidence": "After native RET, exact TEST mapped_global,1; JE+52; FSTP ST0; FSTP ST0 rasterizer entry signature. This is explicit native code, not data; lack of known callers is retained as a limitation."
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+HC script v5: None
+Source: original-game-decompiled/original/disc/Resources/yard.omt SCR / None, offset 0xe4dc3
+SHA-256: 047fbe946fbcf4a2c7edd1bae818447e6255cca4821113c1b54aadca2320caff
+Reconstructed bytecode disassembly. Native opcode names are analyst labels.
+
+0008: PUSH_FLOAT32 3400 ; handler 0x459db5 in 0x459cf0
+000e: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+0010: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0016: PUSH_SYMBOL_INDEX 0 ('barbieIntro', type 1) ; handler 0x459e1e in 0x459cf0
+001a: PUSH_FLOAT32 2 ; handler 0x459db5 in 0x459cf0
+0020: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+0022: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0028: PUSH_SYMBOL_INDEX 0 ('barbieIntro', type 1) ; handler 0x459e1e in 0x459cf0
+002c: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0032: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+0034: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+003a: PUSH_SYMBOL_INDEX 0 ('barbieIntro', type 1) ; handler 0x459e1e in 0x459cf0
+003e: PUSH_FLOAT32 2 ; handler 0x459db5 in 0x459cf0
+0044: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+0046: PUSH_SYMBOL_INDEX 1 ('DB04072', type 1) ; handler 0x459e1e in 0x459cf0
+004a: WAIT_FOR_SOUND ; handler 0x45b399 in 0x45b200
+004c: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0052: PUSH_SYMBOL_INDEX 2 ('dismount', type 1) ; handler 0x459e1e in 0x459cf0
+0056: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+005c: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+0062: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0068: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+006e: PLAY_SOUND ; handler 0x45b2fd in 0x45b200
+0070: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0076: PUSH_SYMBOL_INDEX 0 ('barbieIntro', type 1) ; handler 0x459e1e in 0x459cf0
+007a: PUSH_FLOAT32 3 ; handler 0x459db5 in 0x459cf0
+0080: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+0082: PUSH_SYMBOL_INDEX 3 ('stable', type 1) ; handler 0x459e1e in 0x459cf0
+0086: APPLICATION_COMMAND_AND_YIELD ; handler 0x45b7cc in 0x45b560
+
+SYMBOL TABLE
+  0: type=1 name='barbieIntro'
+  1: type=1 name='DB04072'
+  2: type=1 name='dismount'
+  3: type=1 name='stable'
+
+Bytes after parsed symbol table: 0; preserved in JSON/raw member, not executed as part of declared bytecode.

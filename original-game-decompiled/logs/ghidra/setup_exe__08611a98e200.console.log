@@ -1,0 +1,247 @@
+openjdk version "25.0.4.1" 2026-08-18
+OpenJDK Runtime Environment (Red_Hat-25.0.4.1.1-1) (build 25.0.4.1+1)
+OpenJDK 64-Bit Server VM (Red_Hat-25.0.4.1.1-1) (build 25.0.4.1+1, mixed mode)
+INFO  Using log config file: jar:file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (706 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (1457 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release
+INFO  HEADLESS Script Paths:
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/analysis-projects/setup_exe__08611a98e200/analysis (HeadlessAnalyzer)  
+INFO  Creating project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/analysis-projects/setup_exe__08611a98e200/analysis (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/analysis-projects/setup_exe__08611a98e200/analysis (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/Setup.exe (HeadlessAnalyzer)  
+INFO  Using Loader: Portable Executable (PE) (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:32:default:borlanddelphi (ProgramLoader)  
+INFO  Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64] (ProgramLoader)  
+INFO  TLS callbacks at 0 (TLSDirectory)  
+INFO  Additional info:
+Loading file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/Setup.exe?MD5=857d89d9a8fc3ec377533d7fccf0852e...
+[Setup.exe]: failed to create word at 0041bcb0: Conflicting data exists at address 0041bca4 to 0041bcb0
+[Setup.exe]: failed to create word at 0041bcc0: Conflicting data exists at address 0041bcb2 to 0041bcc0
+[Setup.exe]: failed to create word at 0041bcf0: Conflicting data exists at address 0041bcde to 0041bcf0
+[Setup.exe]: failed to create TerminatedCString at 0041bc98: Conflicting data exists at address 0041bca2 to 0041bca3
+[Setup.exe]: failed to create word at 0041bcfe: Conflicting data exists at address 0041bcf2 to 0041bcfe
+[Setup.exe]: failed to create PascalUnicode at 0041652c: Insufficent memory at address 0041652c (length: 129938 bytes)
+[Setup.exe]: failed to create PascalUnicode at 0041652d: Insufficent memory at address 0041652d (length: 36860 bytes)
+[Setup.exe]: failed to create PascalUnicode at 0041652e: Insufficent memory at address 0041652e (length: 47760 bytes)
+[Setup.exe]: failed to create PascalUnicode at 00416deb: Insufficent memory at address 00416deb (length: 40448 bytes)
+[Setup.exe]: failed to create PascalUnicode at 00416dec: Insufficent memory at address 00416dec (length: 110750 bytes)
+[Setup.exe]: failed to create PascalUnicode at 00416ded: Insufficent memory at address 00416ded (length: 113074 bytes)
+[Setup.exe]: failed to create PascalUnicode at 00416dee: Insufficent memory at address 00416dee (length: 122298 bytes)
+[Setup.exe]: failed to create PascalUnicode at 00416def: Insufficent memory at address 00416def (length: 97246 bytes)
+[Setup.exe]: failed to create PascalUnicode at 00416df0: Conflicting data exists at address 0041a310 to 0041a437
+[Setup.exe]: failed to create PascalUnicode at 00417c29: Insufficent memory at address 00417c29 (length: 100012 bytes)
+[Setup.exe]: failed to create PascalUnicode at 00417c2a: Insufficent memory at address 00417c2a (length: 63368 bytes)
+[Setup.exe]: failed to create PascalUnicode at 00417c2b: Insufficent memory at address 00417c2b (length: 102136 bytes)
+[Setup.exe]: failed to create PascalUnicode at 00417c2c: Insufficent memory at address 00417c2c (length: 88464 bytes)
+[Setup.exe]: failed to create PascalUnicode at 00417c2d: Insufficent memory at address 00417c2d (length: 49498 bytes)
+[Setup.exe]: failed to create PascalUnicode at 00416820: Conflicting data exists at address 00416df1 to 00417c28
+[Setup.exe]: failed to create PascalUnicode at 00416820: Conflicting data exists at address 00416df1 to 00417c28
+[Setup.exe]: failed to create PascalUnicode at 00416820: Conflicting data exists at address 00416df1 to 00417c28
+[Setup.exe]: failed to create PascalUnicode at 00416820: Conflicting data exists at address 00416df1 to 00417c28
+[Setup.exe]: failed to create PascalUnicode at 00416820: Conflicting data exists at address 00416df1 to 00417c28
+[Setup.exe]: failed to create PascalUnicode at 00416820: Conflicting data exists at address 00416df1 to 00417c28
+[Setup.exe]: failed to create PascalUnicode at 00416820: Conflicting data exists at address 00416df1 to 00417c28
+[Setup.exe]: failed to create PascalUnicode at 00416820: Conflicting data exists at address 00416df1 to 00417c28
+[Setup.exe]: failed to create PascalUnicode at 00416820: Conflicting data exists at address 00416df1 to 00417c28
+[Setup.exe]: failed to create PascalUnicode at 00416820: Conflicting data exists at address 00416df1 to 00417c28
+[Setup.exe]: failed to create PascalUnicode at 00416820: Conflicting data exists at address 00416df1 to 00417c28
+[Setup.exe]: failed to create PascalUnicode at 00416820: Conflicting data exists at address 00416df1 to 00417c28
+[Setup.exe]: failed to create PascalUnicode at 00416820: Conflicting data exists at address 00416df1 to 00417c28
+[Setup.exe]: failed to create PascalUnicode at 00416820: Conflicting data exists at address 00416df1 to 00417c28
+[Setup.exe]: failed to create PascalUnicode at 00416820: Conflicting data exists at address 00416df1 to 00417c28
+[Setup.exe]: failed to create PascalUnicode at 00416820: Conflicting data exists at address 00416df1 to 00417c28
+[Setup.exe]: failed to create PascalUnicode at 00416b2c: Insufficent memory at address 00416b2c (length: 61292 bytes)
+[Setup.exe]: failed to create PascalUnicode at 00416b2c: Insufficent memory at address 00416b2c (length: 61292 bytes)
+[Setup.exe]: failed to create PascalUnicode at 00416b2c: Insufficent memory at address 00416b2c (length: 61292 bytes)
+[Setup.exe]: failed to create PascalUnicode at 00416b2c: Insufficent memory at address 00416b2c (length: 61292 bytes)
+[Setup.exe]: failed to create PascalUnicode at 00416b2c: Insufficent memory at address 00416b2c (length: 61292 bytes)
+[Setup.exe]: failed to create PascalUnicode at 00416b2c: Insufficent memory at address 00416b2c (length: 61292 bytes)
+[Setup.exe]: failed to create PascalUnicode at 00416b2c: Insufficent memory at address 00416b2c (length: 61292 bytes)
+[Setup.exe]: failed to create PascalUnicode at 00416b2c: Insufficent memory at address 00416b2c (length: 61292 bytes)
+[Setup.exe]: failed to create PascalUnicode at 00416b2c: Insufficent memory at address 00416b2c (length: 61292 bytes)
+[Setup.exe]: failed to create PascalUnicode at 00416b2c: Insufficent memory at address 00416b2c (length: 61292 bytes)
+[Setup.exe]: failed to create PascalUnicode at 00416b2c: Insufficent memory at address 00416b2c (length: 61292 bytes)
+[Setup.exe]: failed to create PascalUnicode at 00416b2c: Insufficent memory at address 00416b2c (length: 61292 bytes)
+[Setup.exe]: failed to create PascalUnicode at 00416b2c: Insufficent memory at address 00416b2c (length: 61292 bytes)
+[Setup.exe]: failed to create PascalUnicode at 00416b2c: Insufficent memory at address 00416b2c (length: 61292 bytes)
+[Setup.exe]: failed to create PascalUnicode at 00416b2c: Insufficent memory at address 00416b2c (length: 61292 bytes)
+[Setup.exe]: failed to create PascalUnicode at 00416b2c: Insufficent memory at address 00416b2c (length: 61292 bytes)
+[Setup.exe]: failed to create PascalUnicode at 00416dfc: Conflicting data exists at address 00416df1 to 00417c28
+[Setup.exe]: failed to create PascalUnicode at 00416dfc: Conflicting data exists at address 00416df1 to 00417c28
+[Setup.exe]: failed to create PascalUnicode at 00416dfc: Conflicting data exists at address 00416df1 to 00417c28
+[Setup.exe]: failed to create PascalUnicode at 00416dfc: Conflicting data exists at address 00416df1 to 00417c28
+[Setup.exe]: failed to create PascalUnicode at 00416dfc: Conflicting data exists at address 00416df1 to 00417c28
+[Setup.exe]: failed to create PascalUnicode at 00416dfc: Conflicting data exists at address 00416df1 to 00417c28
+[Setup.exe]: failed to create PascalUnicode at 00416dfc: Conflicting data exists at address 00416df1 to 00417c28
+[Setup.exe]: failed to create PascalUnicode at 00416dfc: Conflicting data exists at address 00416df1 to 00417c28
+[Setup.exe]: failed to create PascalUnicode at 00416dfc: Conflicting data exists at address 00416df1 to 00417c28
+[Setup.exe]: failed to create PascalUnicode at 00416dfc: Conflicting data exists at address 00416df1 to 00417c28
+[Setup.exe]: failed to create PascalUnicode at 00416dfc: Conflicting data exists at address 00416df1 to 00417c28
+[Setup.exe]: failed to create PascalUnicode at 00416dfc: Conflicting data exists at address 00416df1 to 00417c28
+[Setup.exe]: failed to create PascalUnicode at 00416dfc: Conflicting data exists at address 00416df1 to 00417c28
+[Setup.exe]: failed to create PascalUnicode at 00416dfc: Conflicting data exists at address 00416df1 to 00417c28
+[Setup.exe]: failed to create PascalUnicode at 00416dfc: Conflicting data exists at address 00416df1 to 00417c28
+[Setup.exe]: failed to create PascalUnicode at 00416dfc: Conflicting data exists at address 00416df1 to 00417c28
+[Setup.exe]: failed to create PascalUnicode at 00416e64: Conflicting data exists at address 0041a310 to 0041a437
+[Setup.exe]: failed to create PascalUnicode at 00416e64: Conflicting data exists at address 0041a310 to 0041a437
+[Setup.exe]: failed to create PascalUnicode at 00416e64: Conflicting data exists at address 0041a310 to 0041a437
+[Setup.exe]: failed to create PascalUnicode at 00416e64: Conflicting data exists at address 0041a310 to 0041a437
+[Setup.exe]: failed to create PascalUnicode at 00416e64: Conflicting data exists at address 0041a310 to 0041a437
+[Setup.exe]: failed to create PascalUnicode at 00416e64: Conflicting data exists at address 0041a310 to 0041a437
+[Setup.exe]: failed to create PascalUnicode at 00416e64: Conflicting data exists at address 0041a310 to 0041a437
+[Setup.exe]: failed to create PascalUnicode at 00416e64: Conflicting data exists at address 0041a310 to 0041a437
+[Setup.exe]: failed to create PascalUnicode at 00416e64: Conflicting data exists at address 0041a310 to 0041a437
+[Setup.exe]: failed to create PascalUnicode at 00416e64: Conflicting data exists at address 0041a310 to 0041a437
+[Setup.exe]: failed to create PascalUnicode at 00416e64: Conflicting data exists at address 0041a310 to 0041a437
+[Setup.exe]: failed to create PascalUnicode at 00416e64: Conflicting data exists at address 0041a310 to 0041a437
+[Setup.exe]: failed to create PascalUnicode at 00416e64: Conflicting data exists at address 0041a310 to 0041a437
+[Setup.exe]: failed to create PascalUnicode at 00416e64: Conflicting data exists at address 0041a310 to 0041a437
+[Setup.exe]: failed to create PascalUnicode at 00416e64: Conflicting data exists at address 0041a310 to 0041a437
+[Setup.exe]: failed to create PascalUnicode at 00416e64: Conflicting data exists at address 0041a310 to 0041a437
+[Setup.exe]: failed to create PascalUnicode at 00416f18: Insufficent memory at address 00416f18 (length: 52148 bytes)
+[Setup.exe]: failed to create PascalUnicode at 00416f18: Insufficent memory at address 00416f18 (length: 52148 bytes)
+[Setup.exe]: failed to create PascalUnicode at 00416f18: Insufficent memory at address 00416f18 (length: 52148 bytes)
+[Setup.exe]: failed to create PascalUnicode at 00416f18: Insufficent memory at address 00416f18 (length: 52148 bytes)
+[Setup.exe]: failed to create PascalUnicode at 00416f18: Insufficent memory at address 00416f18 (length: 52148 bytes)
+[Setup.exe]: failed to create PascalUnicode at 00416f18: Insufficent memory at address 00416f18 (length: 52148 bytes)
+[Setup.exe]: failed to create PascalUnicode at 00416f18: Insufficent memory at address 00416f18 (length: 52148 bytes)
+[Setup.exe]: failed to create PascalUnicode at 00416f18: Insufficent memory at address 00416f18 (length: 52148 bytes)
+[Setup.exe]: failed to create PascalUnicode at 00416f18: Insufficent memory at address 00416f18 (length: 52148 bytes)
+[Setup.exe]: failed to create PascalUnicode at 00416f18: Insufficent memory at address 00416f18 (length: 52148 bytes)
+[Setup.exe]: failed to create PascalUnicode at 00416f18: Insufficent memory at address 00416f18 (length: 52148 bytes)
+[Setup.exe]: failed to create PascalUnicode at 00416f18: Insufficent memory at address 00416f18 (length: 52148 bytes)
+[Setup.exe]: failed to create PascalUnicode at 00416f18: Insufficent memory at address 00416f18 (length: 52148 bytes)
+[Setup.exe]: failed to create PascalUnicode at 00416f18: Insufficent memory at address 00416f18 (length: 52148 bytes)
+[Setup.exe]: failed to create PascalUnicode at 00416f18: Insufficent memory at address 00416f18 (length: 52148 bytes)
+[Setup.exe]: failed to create PascalUnicode at 00416f18: Insufficent memory at address 00416f18 (length: 52148 bytes)
+------------------------------------------------
+
+Searching 7 paths for library ADVAPI32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library COMCTL32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library KERNEL32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library OLEAUT32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library USER32.DLL...
+Library not found.
+------------------------------------------------
+
+Applying /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/symbols/win32/oleaut32.exports
+Linking the External Programs of 'Setup.exe' to imported libraries...
+  [KERNEL32.DLL] -> not found in project
+  [ADVAPI32.DLL] -> not found in project
+  [COMCTL32.DLL] -> not found in project
+  [OLEAUT32.DLL] -> not found in project
+  [USER32.DLL] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: ConfigureAnalysis.java 'standard'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/ConfigureAnalysis.java (HeadlessAnalyzer)  
+INFO  ConfigureAnalysis.java> CONFIGURED analysis mode=standard (GhidraScript)  
+INFO  ANALYZING all memory and code: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/Setup.exe (HeadlessAnalyzer)  
+WARN  Ignoring leading '_' chars on no-return name '___raise_securityfailure' specified in file: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
+WARN  Ignoring leading '_' chars on no-return name '___report_rangecheckfailure' specified in file: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
+INFO  Skipping PDB processing: missing PDB information in program metadata (PdbUniversalAnalyzer)  
+INFO  Packed database cache: /var/tmp/rick-ghidra/packed-db-cache (PackedDatabaseCache)  
+INFO  Applied data type archive: windows_vs12_32 (ApplyDataArchiveAnalyzer)  
+INFO  Applied data type archive: windows_vs12_32 (ApplyDataArchiveAnalyzer)  
+WARN  Decompiling 00419ca0, pcode error at 0040c650: Disassembly not permitted within uninitialized memory block (DecompileCallback)  
+WARN  Decompiling 00419ca0, pcode error at 0040c650: Disassembly not permitted within uninitialized memory block (DecompileCallback)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.274 secs
+    Apply Data Archives                        0.484 secs
+    Call Convention ID                         0.000 secs
+    Call-Fixup Installer                       0.001 secs
+    Create Address Tables                      0.011 secs
+    Create Function                            0.001 secs
+    Data Reference                             0.001 secs
+    Decompiler Parameter ID                    0.250 secs
+    Decompiler Switch Analysis                 0.001 secs
+    Demangler GNU                              0.008 secs
+    Demangler Microsoft                        0.004 secs
+    Disassemble Entry Points                   0.049 secs
+    Embedded Media                             0.009 secs
+    External Entry References                  0.000 secs
+    Function ID                                0.015 secs
+    Function Start Search                      0.008 secs
+    Function Start Search After Code           0.001 secs
+    Non-Returning Functions - Discovered       0.001 secs
+    Non-Returning Functions - Known            0.001 secs
+    PDB Universal                              0.001 secs
+    Reference                                  0.001 secs
+    Scalar Operand References                  0.002 secs
+    Shared Return Calls                        0.002 secs
+    Stack                                      0.010 secs
+    Subroutine References                      0.001 secs
+    Subroutine References - One Time           0.000 secs
+    WindowsResourceReference                   0.242 secs
+    X86 Function Callee Purge                  0.001 secs
+    x86 Constant Reference Analyzer            0.056 secs
+-----------------------------------------------------
+     Total Time   1 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/Setup.exe (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: RecoverGaps.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/setup_exe__08611a98e200' '1'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/RecoverGaps.java (HeadlessAnalyzer)  
+INFO  RecoverGaps.java> RECOVERGAPS prepass removed_padding=0 switch_parents_fixed=0 unreachable_regions=0 (GhidraScript)  
+INFO  RecoverGaps.java> RECOVERGAPS seeds=0 orphan=0 prologue=0 fragment=0 (GhidraScript)  
+INFO  REPORT: Execute script: ExportModule.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/setup_exe__08611a98e200' '1' '2'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/ExportModule.java (HeadlessAnalyzer)  
+WARN  Decompiling 00419ca0, pcode error at 0040c650: Disassembly not permitted within uninitialized memory block (DecompileCallback)  
+WARN  Decompiling 00419ca0, pcode error at 0040c650: Disassembly not permitted within uninitialized memory block (DecompileCallback)  
+INFO  ExportModule.java> EXPORT COMPLETE functions=1 decompiled=1 assembly_only=0 out=/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/setup_exe__08611a98e200 (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/Setup.exe (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/Setup.exe (HeadlessAnalyzer)  
+INFO  /Setup.exe: file created (rick) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /Setup.exe (analysis:/Setup.exe) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

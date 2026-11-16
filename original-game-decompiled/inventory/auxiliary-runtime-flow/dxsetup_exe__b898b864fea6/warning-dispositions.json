@@ -1,0 +1,251 @@
+{
+  "module": "dxsetup_exe__b898b864fea6",
+  "input_sha256": "b898b864fea6b4e3abf0f0bd994b2f02269b7eba9ae6322b2dd0da23cd253404",
+  "canonical_c_sha256": "5978b391fd6ae248a45757937bbf14f34f3b8f0ec71023d01031873a0fd254ac",
+  "original_assembly_sha256": "ad3b47b6baa0c70b07fbb9a7a417f1241562bf396c3dea7d093854d801fa6e4c",
+  "diagnostics": [
+    {
+      "function": "004028d0",
+      "address": null,
+      "warning": "Globals starting with '_' overlap smaller symbols at the same address",
+      "classification": "type-alias-warning",
+      "status": "preserved-diagnostic",
+      "evidence": "Overlapping symbolic names for mapped storage; original bytes and accesses retained. C types are inferred, not authored source.",
+      "original_function": "inventory/auxiliary-runtime-flow/dxsetup_exe__b898b864fea6/original-warning-functions.asm#004028d0",
+      "c_file": "functions/004028d0_FUN_004028d0.c",
+      "c_sha256": "1b29dd881a9a9cca6af5a1da14921b9b21365b188f60cd68d6a3b79c9040d2aa"
+    },
+    {
+      "function": "00402bb0",
+      "address": null,
+      "warning": "Globals starting with '_' overlap smaller symbols at the same address",
+      "classification": "type-alias-warning",
+      "status": "preserved-diagnostic",
+      "evidence": "Overlapping symbolic names for mapped storage; original bytes and accesses retained. C types are inferred, not authored source.",
+      "original_function": "inventory/auxiliary-runtime-flow/dxsetup_exe__b898b864fea6/original-warning-functions.asm#00402bb0",
+      "c_file": "functions/00402bb0_entry.c",
+      "c_sha256": "192f3b3af333d0b14d3ba2e0addd2865dedbb825fe2fe6cdf2383023cbbc9ec9"
+    },
+    {
+      "function": "00402d23",
+      "address": null,
+      "warning": "Stack frame is not setup normally: Input value of stackpointer is not used",
+      "classification": "decompiler-type-or-stack-limit",
+      "status": "preserved-diagnostic",
+      "evidence": "Original function assembly and supplementary C retained for nonstandard stack/type propagation. This diagnostic is not treated as proof that inferred types are exact or recovered C is buildable.",
+      "original_function": "inventory/auxiliary-runtime-flow/dxsetup_exe__b898b864fea6/original-warning-functions.asm#00402d23",
+      "c_file": "functions/00402d23_FUN_00402d23.c",
+      "c_sha256": "1de82a07c57f199fc5bda4f0d54bc8b479460521f750c597049eb42f09a13a76"
+    },
+    {
+      "function": "00402d23",
+      "address": null,
+      "warning": "Subroutine does not return",
+      "classification": "termination-or-nonlocal-transfer",
+      "status": "preserved-diagnostic",
+      "evidence": "Native terminal/control-transfer site retained. Byte coverage and independent instruction boundary ledger separately check continuations; no source omitted solely due to this diagnostic.",
+      "original_function": "inventory/auxiliary-runtime-flow/dxsetup_exe__b898b864fea6/original-warning-functions.asm#00402d23",
+      "c_file": "functions/00402d23_FUN_00402d23.c",
+      "c_sha256": "1de82a07c57f199fc5bda4f0d54bc8b479460521f750c597049eb42f09a13a76"
+    },
+    {
+      "function": "00402e90",
+      "address": null,
+      "warning": "Globals starting with '_' overlap smaller symbols at the same address",
+      "classification": "type-alias-warning",
+      "status": "preserved-diagnostic",
+      "evidence": "Overlapping symbolic names for mapped storage; original bytes and accesses retained. C types are inferred, not authored source.",
+      "original_function": "inventory/auxiliary-runtime-flow/dxsetup_exe__b898b864fea6/original-warning-functions.asm#00402e90",
+      "c_file": "functions/00402e90_FUN_00402e90.c",
+      "c_sha256": "ff238221cbeeeb83961c22f40b2a05d52cdb968ce349b49eb71af326ea4b4df4"
+    },
+    {
+      "function": "00402e90",
+      "address": null,
+      "warning": "Subroutine does not return",
+      "classification": "termination-or-nonlocal-transfer",
+      "status": "preserved-diagnostic",
+      "evidence": "Native terminal/control-transfer site retained. Byte coverage and independent instruction boundary ledger separately check continuations; no source omitted solely due to this diagnostic.",
+      "original_function": "inventory/auxiliary-runtime-flow/dxsetup_exe__b898b864fea6/original-warning-functions.asm#00402e90",
+      "c_file": "functions/00402e90_FUN_00402e90.c",
+      "c_sha256": "ff238221cbeeeb83961c22f40b2a05d52cdb968ce349b49eb71af326ea4b4df4"
+    },
+    {
+      "function": "00403230",
+      "address": null,
+      "warning": "Globals starting with '_' overlap smaller symbols at the same address",
+      "classification": "type-alias-warning",
+      "status": "preserved-diagnostic",
+      "evidence": "Overlapping symbolic names for mapped storage; original bytes and accesses retained. C types are inferred, not authored source.",
+      "original_function": "inventory/auxiliary-runtime-flow/dxsetup_exe__b898b864fea6/original-warning-functions.asm#00403230",
+      "c_file": "functions/00403230_FUN_00403230.c",
+      "c_sha256": "5b9b49ba0fde656f40784d6f758b85a2ef9fc26790173f57b14b6bfaac4b1a3e"
+    },
+    {
+      "function": "00403310",
+      "address": null,
+      "warning": "Globals starting with '_' overlap smaller symbols at the same address",
+      "classification": "type-alias-warning",
+      "status": "preserved-diagnostic",
+      "evidence": "Overlapping symbolic names for mapped storage; original bytes and accesses retained. C types are inferred, not authored source.",
+      "original_function": "inventory/auxiliary-runtime-flow/dxsetup_exe__b898b864fea6/original-warning-functions.asm#00403310",
+      "c_file": "functions/00403310___setargv.c",
+      "c_sha256": "e346faeb85827087fdfbc4e38bde5cc452422de09a1daed40761e061d250e976"
+    },
+    {
+      "function": "00403730",
+      "address": null,
+      "warning": "Globals starting with '_' overlap smaller symbols at the same address",
+      "classification": "type-alias-warning",
+      "status": "preserved-diagnostic",
+      "evidence": "Overlapping symbolic names for mapped storage; original bytes and accesses retained. C types are inferred, not authored source.",
+      "original_function": "inventory/auxiliary-runtime-flow/dxsetup_exe__b898b864fea6/original-warning-functions.asm#00403730",
+      "c_file": "functions/00403730_FUN_00403730.c",
+      "c_sha256": "c73f74e387f96e8f2f125e6601d30477cd4fa0c3d3c2c14e8fe85e9e3d159033"
+    },
+    {
+      "function": "00403960",
+      "address": "0040397d",
+      "warning": "Could not recover jumptable at 0x0040397d. Too many branches",
+      "classification": "original-PE-import-tailcall",
+      "status": "preserved-diagnostic",
+      "evidence": "Original FF25 jump through the named PE IAT slot; imported behavior remains an external dependency.",
+      "original_function": "inventory/auxiliary-runtime-flow/dxsetup_exe__b898b864fea6/original-warning-functions.asm#00403960",
+      "c_file": "functions/00403960_getSystemCP.c",
+      "c_sha256": "e429da9d2fce7101f0d91481eed70f42361bcbd3b26a3a38f01cedabd615d021"
+    },
+    {
+      "function": "00403960",
+      "address": null,
+      "warning": "Treating indirect jump as call",
+      "classification": "decompiler-rendering",
+      "status": "preserved-diagnostic",
+      "evidence": "C rendering of native JMP; paired computed-jump record identifies original imported, virtual or stack continuation semantics. Assembly retains actual jump/stack behavior.",
+      "original_function": "inventory/auxiliary-runtime-flow/dxsetup_exe__b898b864fea6/original-warning-functions.asm#00403960",
+      "c_file": "functions/00403960_getSystemCP.c",
+      "c_sha256": "e429da9d2fce7101f0d91481eed70f42361bcbd3b26a3a38f01cedabd615d021"
+    },
+    {
+      "function": "00403960",
+      "address": "00403992",
+      "warning": "Could not recover jumptable at 0x00403992. Too many branches",
+      "classification": "original-PE-import-tailcall",
+      "status": "preserved-diagnostic",
+      "evidence": "Original FF25 jump through the named PE IAT slot; imported behavior remains an external dependency.",
+      "original_function": "inventory/auxiliary-runtime-flow/dxsetup_exe__b898b864fea6/original-warning-functions.asm#00403960",
+      "c_file": "functions/00403960_getSystemCP.c",
+      "c_sha256": "e429da9d2fce7101f0d91481eed70f42361bcbd3b26a3a38f01cedabd615d021"
+    },
+    {
+      "function": "00403960",
+      "address": null,
+      "warning": "Treating indirect jump as call",
+      "classification": "decompiler-rendering",
+      "status": "preserved-diagnostic",
+      "evidence": "C rendering of native JMP; paired computed-jump record identifies original imported, virtual or stack continuation semantics. Assembly retains actual jump/stack behavior.",
+      "original_function": "inventory/auxiliary-runtime-flow/dxsetup_exe__b898b864fea6/original-warning-functions.asm#00403960",
+      "c_file": "functions/00403960_getSystemCP.c",
+      "c_sha256": "e429da9d2fce7101f0d91481eed70f42361bcbd3b26a3a38f01cedabd615d021"
+    },
+    {
+      "function": "00403a10",
+      "address": null,
+      "warning": "Globals starting with '_' overlap smaller symbols at the same address",
+      "classification": "type-alias-warning",
+      "status": "preserved-diagnostic",
+      "evidence": "Overlapping symbolic names for mapped storage; original bytes and accesses retained. C types are inferred, not authored source.",
+      "original_function": "inventory/auxiliary-runtime-flow/dxsetup_exe__b898b864fea6/original-warning-functions.asm#00403a10",
+      "c_file": "functions/00403a10_setSBCS.c",
+      "c_sha256": "0a601958ae573cf12a5cd476d2674a9d223725ff3e191edcae6562497f35d9b3"
+    },
+    {
+      "function": "00404f7b",
+      "address": "00404f7b",
+      "warning": "Could not recover jumptable at 0x00404f7b. Too many branches",
+      "classification": "original-PE-import-tailcall",
+      "status": "preserved-diagnostic",
+      "evidence": "Original FF25 jump through the named PE IAT slot; imported behavior remains an external dependency.",
+      "original_function": "inventory/auxiliary-runtime-flow/dxsetup_exe__b898b864fea6/original-warning-functions.asm#00404f7b",
+      "c_file": "functions/00404f7b_VerQueryValueA.c",
+      "c_sha256": "5a092a13030029096fe5e4c9c9694e93ea05020bbc6b3c824597fd3b01fdf291"
+    },
+    {
+      "function": "00404f7b",
+      "address": null,
+      "warning": "Treating indirect jump as call",
+      "classification": "decompiler-rendering",
+      "status": "preserved-diagnostic",
+      "evidence": "C rendering of native JMP; paired computed-jump record identifies original imported, virtual or stack continuation semantics. Assembly retains actual jump/stack behavior.",
+      "original_function": "inventory/auxiliary-runtime-flow/dxsetup_exe__b898b864fea6/original-warning-functions.asm#00404f7b",
+      "c_file": "functions/00404f7b_VerQueryValueA.c",
+      "c_sha256": "5a092a13030029096fe5e4c9c9694e93ea05020bbc6b3c824597fd3b01fdf291"
+    },
+    {
+      "function": "00404f81",
+      "address": "00404f81",
+      "warning": "Could not recover jumptable at 0x00404f81. Too many branches",
+      "classification": "original-PE-import-tailcall",
+      "status": "preserved-diagnostic",
+      "evidence": "Original FF25 jump through the named PE IAT slot; imported behavior remains an external dependency.",
+      "original_function": "inventory/auxiliary-runtime-flow/dxsetup_exe__b898b864fea6/original-warning-functions.asm#00404f81",
+      "c_file": "functions/00404f81_GetFileVersionInfoA.c",
+      "c_sha256": "9939153f4b89f9d4e861074cb79dce228d93f7d8905e7dfd9fe1f025de193739"
+    },
+    {
+      "function": "00404f81",
+      "address": null,
+      "warning": "Treating indirect jump as call",
+      "classification": "decompiler-rendering",
+      "status": "preserved-diagnostic",
+      "evidence": "C rendering of native JMP; paired computed-jump record identifies original imported, virtual or stack continuation semantics. Assembly retains actual jump/stack behavior.",
+      "original_function": "inventory/auxiliary-runtime-flow/dxsetup_exe__b898b864fea6/original-warning-functions.asm#00404f81",
+      "c_file": "functions/00404f81_GetFileVersionInfoA.c",
+      "c_sha256": "9939153f4b89f9d4e861074cb79dce228d93f7d8905e7dfd9fe1f025de193739"
+    },
+    {
+      "function": "00404f87",
+      "address": "00404f87",
+      "warning": "Could not recover jumptable at 0x00404f87. Too many branches",
+      "classification": "original-PE-import-tailcall",
+      "status": "preserved-diagnostic",
+      "evidence": "Original FF25 jump through the named PE IAT slot; imported behavior remains an external dependency.",
+      "original_function": "inventory/auxiliary-runtime-flow/dxsetup_exe__b898b864fea6/original-warning-functions.asm#00404f87",
+      "c_file": "functions/00404f87_GetFileVersionInfoSizeA.c",
+      "c_sha256": "786d3c24a00ababcdaf4da9b92bb7c87b0852a9fa0ba078af1f22d2205fcaff8"
+    },
+    {
+      "function": "00404f87",
+      "address": null,
+      "warning": "Treating indirect jump as call",
+      "classification": "decompiler-rendering",
+      "status": "preserved-diagnostic",
+      "evidence": "C rendering of native JMP; paired computed-jump record identifies original imported, virtual or stack continuation semantics. Assembly retains actual jump/stack behavior.",
+      "original_function": "inventory/auxiliary-runtime-flow/dxsetup_exe__b898b864fea6/original-warning-functions.asm#00404f87",
+      "c_file": "functions/00404f87_GetFileVersionInfoSizeA.c",
+      "c_sha256": "786d3c24a00ababcdaf4da9b92bb7c87b0852a9fa0ba078af1f22d2205fcaff8"
+    },
+    {
+      "function": "00404f8e",
+      "address": "00404f8e",
+      "warning": "Could not recover jumptable at 0x00404f8e. Too many branches",
+      "classification": "original-PE-import-tailcall",
+      "status": "preserved-diagnostic",
+      "evidence": "Original FF25 jump through the named PE IAT slot; imported behavior remains an external dependency.",
+      "original_function": "inventory/auxiliary-runtime-flow/dxsetup_exe__b898b864fea6/original-warning-functions.asm#00404f8e",
+      "c_file": "functions/00404f8e_RtlUnwind.c",
+      "c_sha256": "6294c59e4c1418a904399223dbaf0d46d74fe946e8613f965f4c6435adbea4fe"
+    },
+    {
+      "function": "00404f8e",
+      "address": null,
+      "warning": "Treating indirect jump as call",
+      "classification": "decompiler-rendering",
+      "status": "preserved-diagnostic",
+      "evidence": "C rendering of native JMP; paired computed-jump record identifies original imported, virtual or stack continuation semantics. Assembly retains actual jump/stack behavior.",
+      "original_function": "inventory/auxiliary-runtime-flow/dxsetup_exe__b898b864fea6/original-warning-functions.asm#00404f8e",
+      "c_file": "functions/00404f8e_RtlUnwind.c",
+      "c_sha256": "6294c59e4c1418a904399223dbaf0d46d74fe946e8613f965f4c6435adbea4fe"
+    }
+  ],
+  "open": []
+}

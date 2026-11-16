@@ -1,0 +1,73 @@
+HC script v5: 'TackTour'
+Source: original-game-decompiled/original/disc/Resources/tackroom.omt SCR / 3, offset 0x5b57c
+SHA-256: 41c950d6e6843b6257b118b2baf1cd32df804c2a1cd02d7c1912bcd9a0d35c2d
+Reconstructed bytecode disassembly. Native opcode names are analyst labels.
+
+0008: PUSH_FLOAT32 2500 ; handler 0x459db5 in 0x459cf0
+000e: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+0010: PUSH_SYMBOL_INDEX 0 ('toolbartour', type 1) ; handler 0x459e1e in 0x459cf0
+0014: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+0016: PUSH_FLOAT32 5500 ; handler 0x459db5 in 0x459cf0
+001c: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+001e: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0024: PUSH_SYMBOL_INDEX 0 ('toolbartour', type 1) ; handler 0x459e1e in 0x459cf0
+0028: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+002e: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+0030: PUSH_SYMBOL_INDEX 0 ('toolbartour', type 1) ; handler 0x459e1e in 0x459cf0
+0034: PUSH_FLOAT32 46 ; handler 0x459db5 in 0x459cf0
+003a: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0040: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0046: ANIMATION_TRANSFORM_VTABLE_08 ; handler 0x45adfe in 0x45a870
+0048: PUSH_FLOAT32 3000 ; handler 0x459db5 in 0x459cf0
+004e: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+0050: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0056: PUSH_SYMBOL_INDEX 0 ('toolbartour', type 1) ; handler 0x459e1e in 0x459cf0
+005a: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0060: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+0062: PUSH_FLOAT32 5000 ; handler 0x459db5 in 0x459cf0
+0068: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+006a: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0070: PUSH_SYMBOL_INDEX 0 ('toolbartour', type 1) ; handler 0x459e1e in 0x459cf0
+0074: PUSH_FLOAT32 2 ; handler 0x459db5 in 0x459cf0
+007a: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+007c: PUSH_FLOAT32 5000 ; handler 0x459db5 in 0x459cf0
+0082: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+0084: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+008a: PUSH_SYMBOL_INDEX 0 ('toolbartour', type 1) ; handler 0x459e1e in 0x459cf0
+008e: PUSH_FLOAT32 3 ; handler 0x459db5 in 0x459cf0
+0094: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+0096: PUSH_FLOAT32 3000 ; handler 0x459db5 in 0x459cf0
+009c: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+009e: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00a4: PUSH_SYMBOL_INDEX 0 ('toolbartour', type 1) ; handler 0x459e1e in 0x459cf0
+00a8: PUSH_FLOAT32 4 ; handler 0x459db5 in 0x459cf0
+00ae: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+00b0: PUSH_FLOAT32 3000 ; handler 0x459db5 in 0x459cf0
+00b6: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+00b8: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00be: PUSH_SYMBOL_INDEX 0 ('toolbartour', type 1) ; handler 0x459e1e in 0x459cf0
+00c2: PUSH_FLOAT32 5 ; handler 0x459db5 in 0x459cf0
+00c8: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+00ca: PUSH_FLOAT32 5000 ; handler 0x459db5 in 0x459cf0
+00d0: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+00d2: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00d8: PUSH_SYMBOL_INDEX 0 ('toolbartour', type 1) ; handler 0x459e1e in 0x459cf0
+00dc: PUSH_FLOAT32 6 ; handler 0x459db5 in 0x459cf0
+00e2: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+00e4: PUSH_FLOAT32 5000 ; handler 0x459db5 in 0x459cf0
+00ea: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+00ec: PUSH_SYMBOL_INDEX 0 ('toolbartour', type 1) ; handler 0x459e1e in 0x459cf0
+00f0: REMOVE_ANIMATION ; handler 0x45ac03 in 0x45a870
+00f2: PUSH_SYMBOL_INDEX 1 ('ScrollRight', type 1) ; handler 0x459e1e in 0x459cf0
+00f6: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+00f8: PUSH_FLOAT32 1250 ; handler 0x459db5 in 0x459cf0
+00fe: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+0100: PUSH_SYMBOL_INDEX 2 ('tackTourEnded', type 1) ; handler 0x459e1e in 0x459cf0
+0104: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+
+SYMBOL TABLE
+  0: type=1 name='toolbartour'
+  1: type=1 name='ScrollRight'
+  2: type=1 name='tackTourEnded'
+
+Bytes after parsed symbol table: 0; preserved in JSON/raw member, not executed as part of declared bytecode.

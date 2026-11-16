@@ -1,0 +1,63 @@
+[
+  {
+    "start": 1413772717,
+    "end_exclusive": 1413772720,
+    "kind": "bytes",
+    "why": "identity-alignment-between-proven-switch-map-and-table",
+    "bytes": "8d4900",
+    "instruction": "lea ecx, [ecx]",
+    "before": {
+      "start": 1413772688,
+      "end_exclusive": 1413772717,
+      "kind": "bytes",
+      "why": "bounded-byte-index-map",
+      "proof": {
+        "instructions": [
+          "5444710d 83f91c cmp ecx, 0x1c",
+          "54447110 0f8741040000 ja 0x54447557",
+          "54447116 33c0 xor eax, eax",
+          "54447118 8a8190754454 mov al, byte ptr [ecx + 0x54447590]",
+          "5444711e ff24857c754454 jmp dword ptr [eax*4 + 0x5444757c]"
+        ],
+        "map_count": 29,
+        "max_index": 4,
+        "targets": [
+          "54447125",
+          "544471a0",
+          "5444720c",
+          "54447274",
+          "54447557"
+        ]
+      },
+      "bytes_sha256": "da94cbb84ad1e64f847cf625024d7e72bf08e9d328107b0afddc1752eee834c4",
+      "bytes": "0004040401040404040404040204040404040404040404040404040403"
+    },
+    "after": {
+      "start": 1413772720,
+      "end_exclusive": 1413772740,
+      "kind": "pointer32",
+      "why": "bounded-indexed-jump-table",
+      "proof": {
+        "instructions": [
+          "54447374 83fa1c cmp edx, 0x1c",
+          "54447377 0f87bb010000 ja 0x54447538",
+          "5444737d 33c9 xor ecx, ecx",
+          "5444737f 8a8ac4754454 mov cl, byte ptr [edx + 0x544475c4]",
+          "54447385 ff248db0754454 jmp dword ptr [ecx*4 + 0x544475b0]"
+        ],
+        "map_count": 29,
+        "max_index": 4,
+        "targets": [
+          "5444738c",
+          "54447401",
+          "54447463",
+          "544474d1",
+          "54447538"
+        ]
+      },
+      "bytes_sha256": "c4a1fc2255d047aa61112ccebd5f0008d158897f885b84ec03f28f08efad8b65",
+      "bytes": "8c7344540174445463744454d174445438754454"
+    },
+    "incoming_refs": 0
+  }
+]

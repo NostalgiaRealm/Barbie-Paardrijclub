@@ -1,0 +1,119 @@
+{
+  "module": "dinput_dll__5640f0652e2e",
+  "input_sha256": "5640f0652e2e76f0546244d10ab09fabfc56928e3748068acc0941194c71c46e",
+  "canonical_c_sha256": "27ebae1bc05c519b822e302d59a5c3f168aa6283c961c83a2d0b4e6e4204e36e",
+  "original_assembly_sha256": "d13eed8366c10d425364e024a203b61b3a494b38edafb0a2e7333d362b31d57f",
+  "diagnostics": [
+    {
+      "function": "700010d0",
+      "address": null,
+      "warning": "Subroutine does not return",
+      "classification": "termination-or-nonlocal-transfer",
+      "status": "preserved-diagnostic",
+      "evidence": "Native terminal/control-transfer site retained. Byte coverage and independent instruction boundary ledger separately check continuations; no source omitted solely due to this diagnostic.",
+      "original_function": "inventory/auxiliary-runtime-flow/dinput_dll__5640f0652e2e/original-warning-functions.asm#700010d0",
+      "c_file": "functions/700010d0_FUN_700010d0.c",
+      "c_sha256": "86f90c74b3c389b34ca4cbc3835768f0d408c898d56987ec72fea71d941222fe"
+    },
+    {
+      "function": "70002bb0",
+      "address": null,
+      "warning": "Globals starting with '_' overlap smaller symbols at the same address",
+      "classification": "type-alias-warning",
+      "status": "preserved-diagnostic",
+      "evidence": "Overlapping symbolic names for mapped storage; original bytes and accesses retained. C types are inferred, not authored source.",
+      "original_function": "inventory/auxiliary-runtime-flow/dinput_dll__5640f0652e2e/original-warning-functions.asm#70002bb0",
+      "c_file": "functions/70002bb0_FUN_70002bb0.c",
+      "c_sha256": "7ba1561985f37206647e48522775f5dfa7e5d352087c228c92539a0035807c81"
+    },
+    {
+      "function": "70002d90",
+      "address": null,
+      "warning": "Globals starting with '_' overlap smaller symbols at the same address",
+      "classification": "type-alias-warning",
+      "status": "preserved-diagnostic",
+      "evidence": "Overlapping symbolic names for mapped storage; original bytes and accesses retained. C types are inferred, not authored source.",
+      "original_function": "inventory/auxiliary-runtime-flow/dinput_dll__5640f0652e2e/original-warning-functions.asm#70002d90",
+      "c_file": "functions/70002d90_FUN_70002d90.c",
+      "c_sha256": "3f730abe37a5c7358ea842716ce480b0d31e3e8c9cda4f7b8d3944e4aecacea9"
+    },
+    {
+      "function": "70009300",
+      "address": null,
+      "warning": "Globals starting with '_' overlap smaller symbols at the same address",
+      "classification": "type-alias-warning",
+      "status": "preserved-diagnostic",
+      "evidence": "Overlapping symbolic names for mapped storage; original bytes and accesses retained. C types are inferred, not authored source.",
+      "original_function": "inventory/auxiliary-runtime-flow/dinput_dll__5640f0652e2e/original-warning-functions.asm#70009300",
+      "c_file": "functions/70009300_FUN_70009300.c",
+      "c_sha256": "d57ee190e4c877296f5919fac95770e1f86b4dd34d634c9feee4ac4008369492"
+    },
+    {
+      "function": "700095a0",
+      "address": null,
+      "warning": "Globals starting with '_' overlap smaller symbols at the same address",
+      "classification": "type-alias-warning",
+      "status": "preserved-diagnostic",
+      "evidence": "Overlapping symbolic names for mapped storage; original bytes and accesses retained. C types are inferred, not authored source.",
+      "original_function": "inventory/auxiliary-runtime-flow/dinput_dll__5640f0652e2e/original-warning-functions.asm#700095a0",
+      "c_file": "functions/700095a0_FUN_700095a0.c",
+      "c_sha256": "7ac6430f57089126440b175aa361f9f2e1fa88ddce34208621e723eb626f6b3a"
+    },
+    {
+      "function": "70009860",
+      "address": null,
+      "warning": "Globals starting with '_' overlap smaller symbols at the same address",
+      "classification": "type-alias-warning",
+      "status": "preserved-diagnostic",
+      "evidence": "Overlapping symbolic names for mapped storage; original bytes and accesses retained. C types are inferred, not authored source.",
+      "original_function": "inventory/auxiliary-runtime-flow/dinput_dll__5640f0652e2e/original-warning-functions.asm#70009860",
+      "c_file": "functions/70009860_FUN_70009860.c",
+      "c_sha256": "0538d5b5b2a4197575b1eef967eeb90dc7345cfb0ed5e5c12333c7d95a22ae6a"
+    },
+    {
+      "function": "7000eaf6",
+      "address": "7000eaf6",
+      "warning": "Could not recover jumptable at 0x7000eaf6. Too many branches",
+      "classification": "original-PE-import-tailcall",
+      "status": "preserved-diagnostic",
+      "evidence": "Original FF25 jump through the named PE IAT slot; imported behavior remains an external dependency.",
+      "original_function": "inventory/auxiliary-runtime-flow/dinput_dll__5640f0652e2e/original-warning-functions.asm#7000eaf6",
+      "c_file": "functions/7000eaf6_RegOpenKeyA.c",
+      "c_sha256": "4efbf4dd676f1a2f54a1cd64b9395aa54dbd1ee00652e49a2231a2c65f9138f8"
+    },
+    {
+      "function": "7000eaf6",
+      "address": null,
+      "warning": "Treating indirect jump as call",
+      "classification": "decompiler-rendering",
+      "status": "preserved-diagnostic",
+      "evidence": "C rendering of native JMP; paired computed-jump record identifies original imported, virtual or stack continuation semantics. Assembly retains actual jump/stack behavior.",
+      "original_function": "inventory/auxiliary-runtime-flow/dinput_dll__5640f0652e2e/original-warning-functions.asm#7000eaf6",
+      "c_file": "functions/7000eaf6_RegOpenKeyA.c",
+      "c_sha256": "4efbf4dd676f1a2f54a1cd64b9395aa54dbd1ee00652e49a2231a2c65f9138f8"
+    },
+    {
+      "function": "7000eafc",
+      "address": "7000eafc",
+      "warning": "Could not recover jumptable at 0x7000eafc. Too many branches",
+      "classification": "original-PE-import-tailcall",
+      "status": "preserved-diagnostic",
+      "evidence": "Original FF25 jump through the named PE IAT slot; imported behavior remains an external dependency.",
+      "original_function": "inventory/auxiliary-runtime-flow/dinput_dll__5640f0652e2e/original-warning-functions.asm#7000eafc",
+      "c_file": "functions/7000eafc_RegCreateKeyA.c",
+      "c_sha256": "b0a3b7719808ec43a705e09305bdfc47b0eae7fc5de2f340374a4f7d39df2a4d"
+    },
+    {
+      "function": "7000eafc",
+      "address": null,
+      "warning": "Treating indirect jump as call",
+      "classification": "decompiler-rendering",
+      "status": "preserved-diagnostic",
+      "evidence": "C rendering of native JMP; paired computed-jump record identifies original imported, virtual or stack continuation semantics. Assembly retains actual jump/stack behavior.",
+      "original_function": "inventory/auxiliary-runtime-flow/dinput_dll__5640f0652e2e/original-warning-functions.asm#7000eafc",
+      "c_file": "functions/7000eafc_RegCreateKeyA.c",
+      "c_sha256": "b0a3b7719808ec43a705e09305bdfc47b0eae7fc5de2f340374a4f7d39df2a4d"
+    }
+  ],
+  "open": []
+}

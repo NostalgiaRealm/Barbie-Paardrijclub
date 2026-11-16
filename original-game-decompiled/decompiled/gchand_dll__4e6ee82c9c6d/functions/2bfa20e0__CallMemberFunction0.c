@@ -1,0 +1,24 @@
+
+/* ==== _CallMemberFunction0 @ 2bfa20e0 ==== 
+ * signature: void __stdcall _CallMemberFunction0(void * param_1, void * param_2)
+ * body: 2bfa20e0-2bfa20e6
+ * note: Library Function - Single Match  void __stdcall _CallMemberFunction0(void *,void *)  Library: Visual Studio 1998 Release
+ */
+
+/* Library Function - Single Match
+    void __stdcall _CallMemberFunction0(void *,void *)
+   
+   Library: Visual Studio 1998 Release */
+
+void _CallMemberFunction0(void *param_1,void *param_2)
+
+{
+  LOCK();
+  UNLOCK();
+                    /* WARNING: Could not recover jumptable at 0x2bfa20e5. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (*param_2)();
+  return;
+}
+
+

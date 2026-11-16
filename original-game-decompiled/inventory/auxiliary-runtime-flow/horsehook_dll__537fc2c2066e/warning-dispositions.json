@@ -1,0 +1,273 @@
+{
+  "module": "horsehook_dll__537fc2c2066e",
+  "input_sha256": "537fc2c2066e835f5f09aa175912452052466677816e3d83f7f2e247770afe58",
+  "canonical_c_sha256": "a9e736f20fc67cd24ea33e44424f86b685d354b52c5c826c6e22888adcb100f6",
+  "original_assembly_sha256": "b3300089837cee20f32566eabe373028fc42892b94b63aa175d13ea32aed7b5c",
+  "diagnostics": [
+    {
+      "function": "100010c0",
+      "address": null,
+      "warning": "Globals starting with '_' overlap smaller symbols at the same address",
+      "classification": "type-alias-warning",
+      "status": "preserved-diagnostic",
+      "evidence": "Overlapping symbolic names for mapped storage; original bytes and accesses retained. C types are inferred, not authored source.",
+      "original_function": "inventory/auxiliary-runtime-flow/horsehook_dll__537fc2c2066e/original-warning-functions.asm#100010c0",
+      "c_file": "functions/100010c0_FUN_100010c0.c",
+      "c_sha256": "4ba05dfbf456fea784258470cb361b94962b297620cd8e26a4ba6aa7686bef2f"
+    },
+    {
+      "function": "100012b6",
+      "address": null,
+      "warning": "Subroutine does not return",
+      "classification": "termination-or-nonlocal-transfer",
+      "status": "preserved-diagnostic",
+      "evidence": "Native terminal/control-transfer site retained. Byte coverage and independent instruction boundary ledger separately check continuations; no source omitted solely due to this diagnostic.",
+      "original_function": "inventory/auxiliary-runtime-flow/horsehook_dll__537fc2c2066e/original-warning-functions.asm#100012b6",
+      "c_file": "functions/100012b6_FUN_100012b6.c",
+      "c_sha256": "7ac940bad5e482e72b5763685495d4aaaccedfffcb5a3b16d0a024cbaa0d7367"
+    },
+    {
+      "function": "100016bc",
+      "address": null,
+      "warning": "Globals starting with '_' overlap smaller symbols at the same address",
+      "classification": "type-alias-warning",
+      "status": "preserved-diagnostic",
+      "evidence": "Overlapping symbolic names for mapped storage; original bytes and accesses retained. C types are inferred, not authored source.",
+      "original_function": "inventory/auxiliary-runtime-flow/horsehook_dll__537fc2c2066e/original-warning-functions.asm#100016bc",
+      "c_file": "functions/100016bc_FUN_100016bc.c",
+      "c_sha256": "39a8221820aa7232fb4e8fd86ae63d35a954726530b915f58de5da5cff9b60fa"
+    },
+    {
+      "function": "10001775",
+      "address": null,
+      "warning": "Globals starting with '_' overlap smaller symbols at the same address",
+      "classification": "type-alias-warning",
+      "status": "preserved-diagnostic",
+      "evidence": "Overlapping symbolic names for mapped storage; original bytes and accesses retained. C types are inferred, not authored source.",
+      "original_function": "inventory/auxiliary-runtime-flow/horsehook_dll__537fc2c2066e/original-warning-functions.asm#10001775",
+      "c_file": "functions/10001775_FUN_10001775.c",
+      "c_sha256": "4180ea4a1febae4ed955fff4f70b2dc3e0197a6b2e026dcc45eda996e5ed5c17"
+    },
+    {
+      "function": "1000210b",
+      "address": null,
+      "warning": "Globals starting with '_' overlap smaller symbols at the same address",
+      "classification": "type-alias-warning",
+      "status": "preserved-diagnostic",
+      "evidence": "Overlapping symbolic names for mapped storage; original bytes and accesses retained. C types are inferred, not authored source.",
+      "original_function": "inventory/auxiliary-runtime-flow/horsehook_dll__537fc2c2066e/original-warning-functions.asm#1000210b",
+      "c_file": "functions/1000210b_FUN_1000210b.c",
+      "c_sha256": "3b998f245642bc135ac6c1d09d00220fad767aaad9850acaf1327c772df37039"
+    },
+    {
+      "function": "100022b8",
+      "address": "100022d2",
+      "warning": "Could not recover jumptable at 0x100022d2. Too many branches",
+      "classification": "original-PE-import-tailcall",
+      "status": "preserved-diagnostic",
+      "evidence": "Original FF25 jump through the named PE IAT slot; imported behavior remains an external dependency.",
+      "original_function": "inventory/auxiliary-runtime-flow/horsehook_dll__537fc2c2066e/original-warning-functions.asm#100022b8",
+      "c_file": "functions/100022b8_FUN_100022b8.c",
+      "c_sha256": "45c699c454b4dacec5b29e07c3480786495803a4a3adae081636e5a578e0506e"
+    },
+    {
+      "function": "100022b8",
+      "address": null,
+      "warning": "Treating indirect jump as call",
+      "classification": "decompiler-rendering",
+      "status": "preserved-diagnostic",
+      "evidence": "C rendering of native JMP; paired computed-jump record identifies original imported, virtual or stack continuation semantics. Assembly retains actual jump/stack behavior.",
+      "original_function": "inventory/auxiliary-runtime-flow/horsehook_dll__537fc2c2066e/original-warning-functions.asm#100022b8",
+      "c_file": "functions/100022b8_FUN_100022b8.c",
+      "c_sha256": "45c699c454b4dacec5b29e07c3480786495803a4a3adae081636e5a578e0506e"
+    },
+    {
+      "function": "100022b8",
+      "address": "100022e7",
+      "warning": "Could not recover jumptable at 0x100022e7. Too many branches",
+      "classification": "original-PE-import-tailcall",
+      "status": "preserved-diagnostic",
+      "evidence": "Original FF25 jump through the named PE IAT slot; imported behavior remains an external dependency.",
+      "original_function": "inventory/auxiliary-runtime-flow/horsehook_dll__537fc2c2066e/original-warning-functions.asm#100022b8",
+      "c_file": "functions/100022b8_FUN_100022b8.c",
+      "c_sha256": "45c699c454b4dacec5b29e07c3480786495803a4a3adae081636e5a578e0506e"
+    },
+    {
+      "function": "100022b8",
+      "address": null,
+      "warning": "Treating indirect jump as call",
+      "classification": "decompiler-rendering",
+      "status": "preserved-diagnostic",
+      "evidence": "C rendering of native JMP; paired computed-jump record identifies original imported, virtual or stack continuation semantics. Assembly retains actual jump/stack behavior.",
+      "original_function": "inventory/auxiliary-runtime-flow/horsehook_dll__537fc2c2066e/original-warning-functions.asm#100022b8",
+      "c_file": "functions/100022b8_FUN_100022b8.c",
+      "c_sha256": "45c699c454b4dacec5b29e07c3480786495803a4a3adae081636e5a578e0506e"
+    },
+    {
+      "function": "10002335",
+      "address": null,
+      "warning": "Globals starting with '_' overlap smaller symbols at the same address",
+      "classification": "type-alias-warning",
+      "status": "preserved-diagnostic",
+      "evidence": "Overlapping symbolic names for mapped storage; original bytes and accesses retained. C types are inferred, not authored source.",
+      "original_function": "inventory/auxiliary-runtime-flow/horsehook_dll__537fc2c2066e/original-warning-functions.asm#10002335",
+      "c_file": "functions/10002335_FUN_10002335.c",
+      "c_sha256": "63ede717b48bb566712b8c9033fc850dac43b6621962ffe08487f3076a585afd"
+    },
+    {
+      "function": "10003397",
+      "address": null,
+      "warning": "Stack frame is not setup normally: Input value of stackpointer is not used",
+      "classification": "decompiler-type-or-stack-limit",
+      "status": "preserved-diagnostic",
+      "evidence": "Original function assembly and supplementary C retained for nonstandard stack/type propagation. This diagnostic is not treated as proof that inferred types are exact or recovered C is buildable.",
+      "original_function": "inventory/auxiliary-runtime-flow/horsehook_dll__537fc2c2066e/original-warning-functions.asm#10003397",
+      "c_file": "functions/10003397_FUN_10003397.c",
+      "c_sha256": "a5cd82f921bcedc0ac9a7886b458c5fc64e5cdee8917d58ac4628bcf2cafc1f1"
+    },
+    {
+      "function": "1000344b",
+      "address": null,
+      "warning": "Stack frame is not setup normally: Input value of stackpointer is not used",
+      "classification": "decompiler-type-or-stack-limit",
+      "status": "preserved-diagnostic",
+      "evidence": "Original function assembly and supplementary C retained for nonstandard stack/type propagation. This diagnostic is not treated as proof that inferred types are exact or recovered C is buildable.",
+      "original_function": "inventory/auxiliary-runtime-flow/horsehook_dll__537fc2c2066e/original-warning-functions.asm#1000344b",
+      "c_file": "functions/1000344b_FUN_1000344b.c",
+      "c_sha256": "f80548832414c82cf0b51b470a7e06ade7ae8c58a39db89f18779c123e685daa"
+    },
+    {
+      "function": "1000344b",
+      "address": "1000345d",
+      "warning": "Removing unreachable block (ram,0x1000345d)",
+      "classification": "native-context-fold",
+      "status": "preserved-diagnostic",
+      "evidence": "This exception-entry context explicitly clears both compared registers after restoring ESP. Its first CMP/JE is therefore taken; following ordinary-path blocks are represented by other native entries and retained assembly/supplement. No original code is removed.",
+      "original_function": "inventory/auxiliary-runtime-flow/horsehook_dll__537fc2c2066e/original-warning-functions.asm#1000344b",
+      "c_file": "functions/1000344b_FUN_1000344b.c",
+      "c_sha256": "f80548832414c82cf0b51b470a7e06ade7ae8c58a39db89f18779c123e685daa"
+    },
+    {
+      "function": "1000344b",
+      "address": "10003475",
+      "warning": "Removing unreachable block (ram,0x10003475)",
+      "classification": "native-context-fold",
+      "status": "preserved-diagnostic",
+      "evidence": "This exception-entry context explicitly clears both compared registers after restoring ESP. Its first CMP/JE is therefore taken; following ordinary-path blocks are represented by other native entries and retained assembly/supplement. No original code is removed.",
+      "original_function": "inventory/auxiliary-runtime-flow/horsehook_dll__537fc2c2066e/original-warning-functions.asm#1000344b",
+      "c_file": "functions/1000344b_FUN_1000344b.c",
+      "c_sha256": "f80548832414c82cf0b51b470a7e06ade7ae8c58a39db89f18779c123e685daa"
+    },
+    {
+      "function": "1000344b",
+      "address": "10003480",
+      "warning": "Removing unreachable block (ram,0x10003480)",
+      "classification": "native-context-fold",
+      "status": "preserved-diagnostic",
+      "evidence": "This exception-entry context explicitly clears both compared registers after restoring ESP. Its first CMP/JE is therefore taken; following ordinary-path blocks are represented by other native entries and retained assembly/supplement. No original code is removed.",
+      "original_function": "inventory/auxiliary-runtime-flow/horsehook_dll__537fc2c2066e/original-warning-functions.asm#1000344b",
+      "c_file": "functions/1000344b_FUN_1000344b.c",
+      "c_sha256": "f80548832414c82cf0b51b470a7e06ade7ae8c58a39db89f18779c123e685daa"
+    },
+    {
+      "function": "1000344b",
+      "address": "1000347c",
+      "warning": "Removing unreachable block (ram,0x1000347c)",
+      "classification": "native-context-fold",
+      "status": "preserved-diagnostic",
+      "evidence": "This exception-entry context explicitly clears both compared registers after restoring ESP. Its first CMP/JE is therefore taken; following ordinary-path blocks are represented by other native entries and retained assembly/supplement. No original code is removed.",
+      "original_function": "inventory/auxiliary-runtime-flow/horsehook_dll__537fc2c2066e/original-warning-functions.asm#1000344b",
+      "c_file": "functions/1000344b_FUN_1000344b.c",
+      "c_sha256": "f80548832414c82cf0b51b470a7e06ade7ae8c58a39db89f18779c123e685daa"
+    },
+    {
+      "function": "1000344b",
+      "address": "10003486",
+      "warning": "Removing unreachable block (ram,0x10003486)",
+      "classification": "native-context-fold",
+      "status": "preserved-diagnostic",
+      "evidence": "This exception-entry context explicitly clears both compared registers after restoring ESP. Its first CMP/JE is therefore taken; following ordinary-path blocks are represented by other native entries and retained assembly/supplement. No original code is removed.",
+      "original_function": "inventory/auxiliary-runtime-flow/horsehook_dll__537fc2c2066e/original-warning-functions.asm#1000344b",
+      "c_file": "functions/1000344b_FUN_1000344b.c",
+      "c_sha256": "f80548832414c82cf0b51b470a7e06ade7ae8c58a39db89f18779c123e685daa"
+    },
+    {
+      "function": "1000344b",
+      "address": "100034a0",
+      "warning": "Removing unreachable block (ram,0x100034a0)",
+      "classification": "native-context-fold",
+      "status": "preserved-diagnostic",
+      "evidence": "This exception-entry context explicitly clears both compared registers after restoring ESP. Its first CMP/JE is therefore taken; following ordinary-path blocks are represented by other native entries and retained assembly/supplement. No original code is removed.",
+      "original_function": "inventory/auxiliary-runtime-flow/horsehook_dll__537fc2c2066e/original-warning-functions.asm#1000344b",
+      "c_file": "functions/1000344b_FUN_1000344b.c",
+      "c_sha256": "f80548832414c82cf0b51b470a7e06ade7ae8c58a39db89f18779c123e685daa"
+    },
+    {
+      "function": "100035cf",
+      "address": null,
+      "warning": "Stack frame is not setup normally: Input value of stackpointer is not used",
+      "classification": "decompiler-type-or-stack-limit",
+      "status": "preserved-diagnostic",
+      "evidence": "Original function assembly and supplementary C retained for nonstandard stack/type propagation. This diagnostic is not treated as proof that inferred types are exact or recovered C is buildable.",
+      "original_function": "inventory/auxiliary-runtime-flow/horsehook_dll__537fc2c2066e/original-warning-functions.asm#100035cf",
+      "c_file": "functions/100035cf_FUN_100035cf.c",
+      "c_sha256": "f49fc06b49821fdaff61588483b9e80c2a73db3a926ec6c0c90ec713704dc0f2"
+    },
+    {
+      "function": "100035cf",
+      "address": "100035de",
+      "warning": "Removing unreachable block (ram,0x100035de)",
+      "classification": "native-context-fold",
+      "status": "preserved-diagnostic",
+      "evidence": "This exception-entry context explicitly clears both compared registers after restoring ESP. Its first CMP/JE is therefore taken; following ordinary-path blocks are represented by other native entries and retained assembly/supplement. No original code is removed.",
+      "original_function": "inventory/auxiliary-runtime-flow/horsehook_dll__537fc2c2066e/original-warning-functions.asm#100035cf",
+      "c_file": "functions/100035cf_FUN_100035cf.c",
+      "c_sha256": "f49fc06b49821fdaff61588483b9e80c2a73db3a926ec6c0c90ec713704dc0f2"
+    },
+    {
+      "function": "100035cf",
+      "address": "100035f7",
+      "warning": "Removing unreachable block (ram,0x100035f7)",
+      "classification": "native-context-fold",
+      "status": "preserved-diagnostic",
+      "evidence": "This exception-entry context explicitly clears both compared registers after restoring ESP. Its first CMP/JE is therefore taken; following ordinary-path blocks are represented by other native entries and retained assembly/supplement. No original code is removed.",
+      "original_function": "inventory/auxiliary-runtime-flow/horsehook_dll__537fc2c2066e/original-warning-functions.asm#100035cf",
+      "c_file": "functions/100035cf_FUN_100035cf.c",
+      "c_sha256": "f49fc06b49821fdaff61588483b9e80c2a73db3a926ec6c0c90ec713704dc0f2"
+    },
+    {
+      "function": "10003b30",
+      "address": null,
+      "warning": "Unable to track spacebase fully for stack",
+      "classification": "decompiler-type-or-stack-limit",
+      "status": "preserved-diagnostic",
+      "evidence": "Original function assembly and supplementary C retained for nonstandard stack/type propagation. This diagnostic is not treated as proof that inferred types are exact or recovered C is buildable.",
+      "original_function": "inventory/auxiliary-runtime-flow/horsehook_dll__537fc2c2066e/original-warning-functions.asm#10003b30",
+      "c_file": "functions/10003b30_FUN_10003b30.c",
+      "c_sha256": "ae1bea82f9878b1c40aeb080cab744a45cb809ebddd94a93211883af29fa0d64"
+    },
+    {
+      "function": "10003b60",
+      "address": "10003b60",
+      "warning": "Could not recover jumptable at 0x10003b60. Too many branches",
+      "classification": "original-PE-import-tailcall",
+      "status": "preserved-diagnostic",
+      "evidence": "Original FF25 jump through the named PE IAT slot; imported behavior remains an external dependency.",
+      "original_function": "inventory/auxiliary-runtime-flow/horsehook_dll__537fc2c2066e/original-warning-functions.asm#10003b60",
+      "c_file": "functions/10003b60_RtlUnwind.c",
+      "c_sha256": "85c47624f742884d4fd7ef5c79f0defa966111ccde22c9e0125d23c9affcf0f8"
+    },
+    {
+      "function": "10003b60",
+      "address": null,
+      "warning": "Treating indirect jump as call",
+      "classification": "decompiler-rendering",
+      "status": "preserved-diagnostic",
+      "evidence": "C rendering of native JMP; paired computed-jump record identifies original imported, virtual or stack continuation semantics. Assembly retains actual jump/stack behavior.",
+      "original_function": "inventory/auxiliary-runtime-flow/horsehook_dll__537fc2c2066e/original-warning-functions.asm#10003b60",
+      "c_file": "functions/10003b60_RtlUnwind.c",
+      "c_sha256": "85c47624f742884d4fd7ef5c79f0defa966111ccde22c9e0125d23c9affcf0f8"
+    }
+  ],
+  "open": []
+}

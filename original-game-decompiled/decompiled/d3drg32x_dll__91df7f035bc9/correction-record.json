@@ -1,0 +1,53 @@
+{
+  "tag": "directx-final-r6",
+  "input_snapshots": [
+    {
+      "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/directx-recovery/d3drg32x_dll__91df7f035bc9/specific-data.tsv",
+      "snapshot": "correction-inputs/data-0-specific-data.tsv",
+      "sha256": "58d21923b82089787dec94b26162137acb56fa4b29bc819952c532bedb586af8"
+    },
+    {
+      "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/directx-recovery/d3drg32x_dll__91df7f035bc9/final-alignment.tsv",
+      "snapshot": "correction-inputs/data-1-final-alignment.tsv",
+      "sha256": "98d6749641d545785831b25e8396eb1f4f3d59863e283367b710a59ea3d484b0"
+    },
+    {
+      "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/directx-recovery/d3drg32x_dll__91df7f035bc9/termination-joins.tsv",
+      "snapshot": "correction-inputs/join-0-termination-joins.tsv",
+      "sha256": "03abe33dcdca362280317ce13666c70cb102accd50e548993918970d4670f795"
+    }
+  ],
+  "inputs": {
+    "data": [
+      "inventory/directx-recovery/d3drg32x_dll__91df7f035bc9/specific-data.tsv",
+      "inventory/directx-recovery/d3drg32x_dll__91df7f035bc9/final-alignment.tsv"
+    ],
+    "code": [],
+    "seeds": null,
+    "dispatch": null
+  },
+  "log": "logs/ghidra/d3drg32x_dll__91df7f035bc9.directx-final-r6.log",
+  "summary": {
+    "program": "d3drg32x.dll",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "windows",
+    "image_base": "54440000",
+    "ghidra_version": "12.1.4",
+    "functions": 376,
+    "decompiled": 376,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 118,
+    "instructions": 37882,
+    "executable_bytes": 138752,
+    "executable_bytes_without_instructions": 3284,
+    "gap_padding_bytes": 2452,
+    "gap_defined_data_bytes": 832,
+    "gap_ambiguous_bytes": 0,
+    "instruction_bytes_outside_functions": 0,
+    "unreachable_after_noreturn_regions": 0,
+    "unreachable_after_noreturn_bytes": 0,
+    "error_bookmarks": 6
+  }
+}

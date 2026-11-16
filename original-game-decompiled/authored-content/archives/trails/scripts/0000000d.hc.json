@@ -1,0 +1,411 @@
+{
+  "source": {
+    "type": "SCR ",
+    "id": 13,
+    "directory_type_order": 7,
+    "directory_member_order": 13,
+    "directory_entry_offset": 26733412,
+    "offset": 1365028,
+    "size": 429,
+    "sha256": "a2e990d7ef5b8f033fa53e0c207aece8ea7b032760ff4b872a44101aee9927b7",
+    "name": "feedapple",
+    "extracted_path": "original-game-decompiled/authored-content/archives/trails/members/SCR_0000000d.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+    "archive_sha256": "6d6e226c4dfc4587f51ac497cc2114d9e91e4d8b43a16676319b84bc563e7ea1"
+  },
+  "statements": [
+    {
+      "offset": 16,
+      "text": "strvar['hTMoment2'] = ''",
+      "handler": "0x45a591",
+      "details": null
+    },
+    {
+      "offset": 28,
+      "text": "strvar['hEatApple'] = ''",
+      "handler": "0x45a591",
+      "details": null
+    },
+    {
+      "offset": 42,
+      "text": "var['fancy'] = 0",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 50,
+      "text": "send_event_to_owner(event='initTMoment2')",
+      "handler": "0x45b746",
+      "details": {
+        "call": "send_event_to_owner",
+        "arguments": {
+          "event": {
+            "text": "'initTMoment2'",
+            "literal": "initTMoment2",
+            "symbol": {
+              "index": 4,
+              "type": 1,
+              "name": "initTMoment2",
+              "offset": 384
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 68,
+      "text": "start_animation_sequence(wait=0, animation='bFeedApple', sequence=0)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'bFeedApple'",
+            "literal": "bFeedApple",
+            "symbol": {
+              "index": 5,
+              "type": 1,
+              "name": "bFeedApple",
+              "offset": 282
+            }
+          },
+          "sequence": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 86,
+      "text": "start_animation_sequence(wait=0, animation=symbol[2:'hEatApple'], sequence=0)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "symbol[2:'hEatApple']",
+            "literal": null,
+            "symbol": {
+              "index": 2,
+              "type": 2,
+              "name": "hEatApple",
+              "offset": 342
+            }
+          },
+          "sequence": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 96,
+      "text": "if not (var['fancy']): goto L007a",
+      "handler": "0x459e72",
+      "details": null
+    },
+    {
+      "offset": 114,
+      "text": "start_animation_sequence(wait=0, animation='fTMoment2', sequence=0)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'fTMoment2'",
+            "literal": "fTMoment2",
+            "symbol": {
+              "index": 6,
+              "type": 1,
+              "name": "fTMoment2",
+              "offset": 304
+            }
+          },
+          "sequence": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 120,
+      "text": "goto L007a",
+      "handler": "0x459eaf",
+      "details": null
+    },
+    {
+      "offset": 138,
+      "text": "start_animation_sequence(wait=0, animation='sTMoment2', sequence=0)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'sTMoment2'",
+            "literal": "sTMoment2",
+            "symbol": {
+              "index": 7,
+              "type": 1,
+              "name": "sTMoment2",
+              "offset": 408
+            }
+          },
+          "sequence": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 156,
+      "text": "start_animation_sequence(wait=1, animation=symbol[0:'hTMoment2'], sequence=0)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "symbol[0:'hTMoment2']",
+            "literal": null,
+            "symbol": {
+              "index": 0,
+              "type": 2,
+              "name": "hTMoment2",
+              "offset": 363
+            }
+          },
+          "sequence": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 174,
+      "text": "start_animation_sequence(wait=0, animation='sTMoment2', sequence=1)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'sTMoment2'",
+            "literal": "sTMoment2",
+            "symbol": {
+              "index": 7,
+              "type": 1,
+              "name": "sTMoment2",
+              "offset": 408
+            }
+          },
+          "sequence": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 192,
+      "text": "start_animation_sequence(wait=1, animation=symbol[0:'hTMoment2'], sequence=1)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "symbol[0:'hTMoment2']",
+            "literal": null,
+            "symbol": {
+              "index": 0,
+              "type": 2,
+              "name": "hTMoment2",
+              "offset": 363
+            }
+          },
+          "sequence": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 210,
+      "text": "start_animation_sequence(wait=0, animation='sTMoment2', sequence=2)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'sTMoment2'",
+            "literal": "sTMoment2",
+            "symbol": {
+              "index": 7,
+              "type": 1,
+              "name": "sTMoment2",
+              "offset": 408
+            }
+          },
+          "sequence": {
+            "text": "2",
+            "literal": 2.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 228,
+      "text": "start_animation_sequence(wait=1, animation=symbol[0:'hTMoment2'], sequence=2)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "symbol[0:'hTMoment2']",
+            "literal": null,
+            "symbol": {
+              "index": 0,
+              "type": 2,
+              "name": "hTMoment2",
+              "offset": 363
+            }
+          },
+          "sequence": {
+            "text": "2",
+            "literal": 2.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 246,
+      "text": "start_animation_sequence(wait=0, animation='sTMoment2', sequence=3)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'sTMoment2'",
+            "literal": "sTMoment2",
+            "symbol": {
+              "index": 7,
+              "type": 1,
+              "name": "sTMoment2",
+              "offset": 408
+            }
+          },
+          "sequence": {
+            "text": "3",
+            "literal": 3.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 264,
+      "text": "start_animation_sequence(wait=1, animation=symbol[0:'hTMoment2'], sequence=3)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "symbol[0:'hTMoment2']",
+            "literal": null,
+            "symbol": {
+              "index": 0,
+              "type": 2,
+              "name": "hTMoment2",
+              "offset": 363
+            }
+          },
+          "sequence": {
+            "text": "3",
+            "literal": 3.0,
+            "symbol": null
+          }
+        }
+      }
+    }
+  ],
+  "branches": [
+    {
+      "from": 96,
+      "to": 122
+    },
+    {
+      "from": 120,
+      "to": 122
+    }
+  ],
+  "source_anomalies": [],
+  "max_linear_expression_stack": 3,
+  "analysis_status": "static expression reconstruction; no runtime execution"
+}

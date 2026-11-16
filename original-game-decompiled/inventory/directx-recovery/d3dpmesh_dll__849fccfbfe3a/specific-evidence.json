@@ -1,0 +1,52 @@
+{
+  "module": "d3dpmesh_dll__849fccfbfe3a",
+  "source": "original/disc/DirectX/d3dpmesh.dll",
+  "sha256": "849fccfbfe3a1fdb7d9dbe89d558853a5ac5a0980237ce2e61f7b195be45eb5a",
+  "records": [
+    {
+      "kind": "bytes",
+      "start": 1510042389,
+      "end_exclusive": 1510042624,
+      "bytes": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "reason": "All-zero bytes beyond original executable section VirtualSize up to FileAlignment-rounded SizeOfRawData are file padding.",
+      "proof": {
+        "section": ".text",
+        "virtual_size": 88853,
+        "raw_size": 89088
+      }
+    },
+    {
+      "kind": "bytes",
+      "start": 1509994569,
+      "end_exclusive": 1509994682,
+      "bytes": "0008080808080808080808080808080801080808080808080808080808080808020808080808080808080808080808080308080808080808080808080808080804080808080808080808080808080808050808080808080808080808080808080608080808080808080808080808080807",
+      "reason": "Unsigned CMP stack_index,70h; JA default; same stack_index loaded into EAX; zeroed ECX receives byte map[EAX], proving exactly113 entries.",
+      "proof": {
+        "guard": "5a00b003",
+        "map_count": 113,
+        "max_index": 8,
+        "dispatch": "5a00b01e"
+      }
+    },
+    {
+      "kind": "pointer32",
+      "start": 1509994533,
+      "end_exclusive": 1509994569,
+      "bytes": "f1ae005a11ad005ab2ad005abdac005a50ae005ad8ac005af6ac005abdac005adeaf005a",
+      "reason": "Nine-slot native switch table: maximum of exact113-entry byte map is8; final slot is default case.",
+      "proof": {
+        "targets": [
+          "0x5a00aef1",
+          "0x5a00ad11",
+          "0x5a00adb2",
+          "0x5a00acbd",
+          "0x5a00ae50",
+          "0x5a00acd8",
+          "0x5a00acf6",
+          "0x5a00acbd",
+          "0x5a00afde"
+        ]
+      }
+    }
+  ]
+}

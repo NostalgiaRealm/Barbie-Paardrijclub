@@ -1,0 +1,8 @@
+{
+  "sha256": "e4dd917fc54c334b0e336d13a9ae581c8c566fbd6adaf18c230da17dcc49179f",
+  "start": "2bf62218",
+  "end_exclusive": "2bf6222c",
+  "bytes": "8bb4241002000085f6751b0fbf050891f72b4050",
+  "decoded": "MOV ESI,[ESP+210];TEST ESI,ESI;JNE2bf6223e;MOVSX EAX,word[2bf79108];INC EAX;PUSH EAX",
+  "false_entry": "2bf6221a lies inside7-byteMOV; proper callerentry2bf62210. Two existing boundaries resynchronize at2bf6222c/2bf62231."
+}

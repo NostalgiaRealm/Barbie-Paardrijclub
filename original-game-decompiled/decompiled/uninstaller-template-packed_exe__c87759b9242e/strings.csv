@@ -1,0 +1,65 @@
+address,length,type,value,referenced_from_functions
+00400406,7,string,string,
+0041b70a,30,TerminatedUnicode,StringFileInfo,
+0041b72e,18,TerminatedUnicode,040904E4,
+0041b746,24,TerminatedUnicode,CompanyName,
+0041b760,2,TerminatedUnicode,,
+0041b76a,32,TerminatedUnicode,FileDescription,
+0041b78c,24,TerminatedUnicode,Uninstaller,
+0041b7aa,24,TerminatedUnicode,FileVersion,
+0041b7c4,20,TerminatedUnicode,51.11.0.0,
+0041b7de,26,TerminatedUnicode,InternalName,
+0041b7f8,2,TerminatedUnicode,,
+0041b802,30,TerminatedUnicode,LegalCopyright,
+0041b820,78,TerminatedUnicode,Copyright (C) 1997-2004 Jordan Russell,
+0041b876,32,TerminatedUnicode,LegalTrademarks,
+0041b898,2,TerminatedUnicode,,
+0041b8a2,34,TerminatedUnicode,OriginalFilename,
+0041b8c4,2,TerminatedUnicode,,
+0041b8ce,24,TerminatedUnicode,ProductName,
+0041b8e8,22,TerminatedUnicode,Inno Setup,
+0041b906,30,TerminatedUnicode,ProductVersion,
+0041b924,4,TerminatedUnicode, ,
+0041b92e,18,TerminatedUnicode,Comments,
+0041b940,94,TerminatedUnicode,Inno Setup home page: http://www.innosetup.com,
+0041b9a6,24,TerminatedUnicode,VarFileInfo,
+0041b9c6,24,TerminatedUnicode,Translation,
+0041b9e8,650,TerminatedCString,"<?xml version=""1.0"" encoding=""UTF-8"" standalone=""yes""?>
+<assembly xmlns=""urn:schemas-microsoft-com:asm.v1"" manifestVersion=""1.0"">
+<assemblyIdentity
+    name=""JR.Inno.Setup""
+    processorArchitecture=""x86""
+    version=""1.0.0.0""
+    type=""win32""/>
+<description>Inno Setup</description>
+<dependency>
+    <dependentAssembly>
+        <assemblyIdentity
+            type=""win32""
+            name=""Microsoft.Windows.Common-Controls""
+            version=""6.0.0.0""
+            processorArchitecture=""x86""
+            publicKeyToken=""6595b64144ccf1df""
+            language=""*""
+        />
+    </dependentAssembly>
+</dependency>
+</assembly>
+",
+0041bd70,13,TerminatedCString,KERNEL32.DLL,
+0041bd7d,13,TerminatedCString,advapi32.dll,
+0041bd8a,13,TerminatedCString,comctl32.dll,
+0041bd97,10,TerminatedCString,gdi32.dll,
+0041bda1,10,TerminatedCString,ole32.dll,
+0041bdab,13,TerminatedCString,oleaut32.dll,
+0041bdb8,12,TerminatedCString,shell32.dll,
+0041bdd0,13,TerminatedCString,LoadLibraryA,
+0041bdde,15,TerminatedCString,GetProcAddress,
+0041bdee,12,TerminatedCString,ExitProcess,
+0041bdfc,8,TerminatedCString,FreeSid,
+0041be06,19,TerminatedCString,InitCommonControls,
+0041be1a,11,TerminatedCString,SetBkColor,
+0041be26,13,TerminatedCString,CoInitialize,
+0041be34,12,TerminatedCString,LoadTypeLib,
+0041be42,14,TerminatedCString,ShellExecuteA,
+0041be52,6,TerminatedCString,GetDC,

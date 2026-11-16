@@ -1,0 +1,26 @@
+{
+  "module": "d3dpmesh_dll__849fccfbfe3a",
+  "source": "original/disc/DirectX/d3dpmesh.dll",
+  "input_sha256": "849fccfbfe3a1fdb7d9dbe89d558853a5ac5a0980237ce2e61f7b195be45eb5a",
+  "descriptors": [
+    {
+      "descriptor": 1510049936,
+      "name": "sqrt",
+      "arity": 1,
+      "table": 1510049952,
+      "count": 4,
+      "targets": [
+        1510025904,
+        1510025916,
+        1510033698,
+        1510025911
+      ],
+      "wrapper": 1510019824,
+      "dispatcher": 1510026443,
+      "dispatcher_name": "__ctrandisp1",
+      "header_hex": "04737172740000000000000000010500",
+      "proof": "MOV EDX selects Pascal-name/arity CRT descriptor then tail-jumps to named CRT trandisp helper; each 4**arity dispatch slot has an original HIGHLOW relocation to native executable bytes."
+    }
+  ],
+  "seeds": []
+}

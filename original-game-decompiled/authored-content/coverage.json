@@ -1,0 +1,48 @@
+{
+  "counts": {
+    "archives": 56,
+    "members": 4124,
+    "explicit_native_scene_names": 27,
+    "active_scripts": 54,
+    "active_script_instructions": 2450,
+    "animation_objects": 734,
+    "animation_sequences": 1623,
+    "animation_frame_records": 14539,
+    "residual_scripts": 22,
+    "palette_members": 13,
+    "image_metadata_members": 364,
+    "source_media_items": 1844
+  },
+  "checks": {
+    "all_active_members_have_exact_raw_exports": true,
+    "all_archive_byte_intervals_reconciled": true,
+    "all_script_instruction_boundaries_decoded": true,
+    "all_script_expressions_reconstructed": true,
+    "all_animation_members_parsed_exactly": true,
+    "all_active_scripts_confirmed_by_full_archive_scan": true,
+    "all_residual_scripts_decoded": true,
+    "all_residual_script_expressions_reconstructed": true,
+    "all_source_audio_structurally_readable": true,
+    "all_video_audio_sources_completely_decoded": true
+  },
+  "source_anomalies": [
+    {
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/00000003.json",
+      "source_sha256": "10ce39de94cd9422386e468ac1c57d1bd414b5b6101dba286598cf86b8ba96f7",
+      "branch": {
+        "from": 114,
+        "to": 0
+      },
+      "status": "original-bytecode-anomaly; decoded exactly, not repaired",
+      "evidence": "At member offset 0x6e opcode 2 pushes int16 zero; opcode 9 at 0x72 jumps to member offset 0 (the v5 header), not code offset 8. Native 0x459cf0 uses member-base-relative jumps. The header then supplies opcode 5 and unknown opcode 0; its default branch terminates execution. Native 0x432880 and 0x4331e0 start this script with nonzero delay; detailed runtime reachability remains unobserved."
+    }
+  ],
+  "status": "complete structural recovery of discovered active authored code-bearing formats, with exact residual exports; this is not complete game behavior, playback or browser parity verification",
+  "remaining_semantic_limits": [
+    "Unindexed complete residual scripts are separately decoded; partial overwritten data remains byte-preserved in source archives.",
+    "Native conditional scene/event reachability is not inferred from metadata names. Archive/cache lookup rules are documented separately in native-evidence/native-cue-semantics.json; live list state is not observed.",
+    "Original mysteryf and all four native race/startSound variants lack same-name current WAVE members. Exact original name selections/failure policy are recovered; runtime impact is unobserved.",
+    "No active scripts or animations were executed in a browser. Source audio checks do not prove placement or playback.",
+    "All native module decompilation coverage is reported separately by the project-wide coverage report."
+  ]
+}

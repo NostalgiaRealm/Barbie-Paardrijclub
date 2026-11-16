@@ -1,0 +1,21 @@
+{
+  "module": "mss32_dll__accfc15fa592",
+  "source_sha256": "accfc15fa5924c5ddcc21025f35af908e4e7ed7576b664ab54d7137e45323e75",
+  "range": [
+    "20014045",
+    "20014047"
+  ],
+  "bytes": "8d4900",
+  "classification": "three-byte identity alignment between finite switch-data arrays",
+  "preceding_byte_map": [
+    "20013fe4",
+    "20014044"
+  ],
+  "following_pointer_table": [
+    "20014048",
+    "2001405b"
+  ],
+  "original_call_or_data_targets": [],
+  "old_function_sha256": "ee7e02274d2d7e8b3632cc1db223e3ea24962f6e522b8612d6e45fc937951378",
+  "reason": "The only defined instruction is LEA ECX,[ECX]; it has no incoming call/data target. Its fall-through enters the already bounded five-cell pointer table; decompiler previously fabricated additional behavior through table bytes. Remove this false function while preserving all original bytes."
+}

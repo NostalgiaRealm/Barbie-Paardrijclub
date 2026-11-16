@@ -1,0 +1,3 @@
+address	convention	result	args	evidence
+7005a110	__cdecl	u32	u32,p32	Original7005a126 reads entrySP+4,7005a143 reads entrySP+8; plain RET7005a185 and caller7004ebff ADD ESP,8. Arg2 is passed to output-writing70044940/70045430.
+7005a000	__cdecl	u32	u32,u32,p32	Original forwards three stack arguments to function-table+2c, returns EAX unchanged; caller7005a136 tests signed result. Both indirect targets pop12 before wrapper plainRET.

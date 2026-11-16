@@ -1,0 +1,31 @@
+{
+  "source": {
+    "type": "SMKI",
+    "id": 17,
+    "directory_type_order": 3,
+    "directory_member_order": 10,
+    "directory_entry_offset": 26729204,
+    "offset": 108463,
+    "size": 12,
+    "sha256": "b8eca68e826439dee575b03ac41f1b7cc741eaf78cf94983c17c248d60755930",
+    "name": "swallowtail",
+    "extracted_path": "original-game-decompiled/authored-content/archives/trails/members/SMKI_00000011.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+    "archive_sha256": "6d6e226c4dfc4587f51ac497cc2114d9e91e4d8b43a16676319b84bc563e7ea1"
+  },
+  "format": "ordered image metadata triples; unsigned16, unsigned16, signed16; big-endian",
+  "native_parser": "0x00451d30",
+  "entries": [
+    {
+      "field_0": 43,
+      "field_1": 39,
+      "field_2": 8
+    },
+    {
+      "field_0": 44,
+      "field_1": 35,
+      "field_2": 8
+    }
+  ],
+  "semantics": "First two values copied to loaded frame +0x52/+0x54. Third value read by native parser and discarded. Exact numeric values retained without inventing additional actions."
+}

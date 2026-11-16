@@ -1,0 +1,165 @@
+address,length,type,value,referenced_from_functions
+61007ea2,13,TerminatedCString,DPSERIAL.dll,61007e7c
+61007eaf,20,TerminatedCString,CreateNewDirectPlay,61007e9c
+61008464,16,string,DPSERIAL_UNIQUE,61001390
+61008474,48,string,Press OK when you are ready to continue dialing,61008734
+610084a8,34,string,Wait for the remote end to answer,61008724
+610084d4,30,string,Wait for the second dial tone,61004170;61008704;61008714
+610084f8,35,string,Wait for the credit card bong tone,61004170;610086f4
+61008cdc,10,string,DPlayComm,610039a0
+61008ce8,15,string,comm/datamodem,61003eb0;61004a10;61005290;61005e40
+61008cfc,19,string,CreateCallParams: ,61004580
+61008d10,12,string,lineGetID: ,61004a10
+61008d1c,13,string,lineCallInfo,61004d40
+61008d2c,15,string,lineGetDevCaps,61004da0
+61008d3c,21,string,lineGetAddressStatus,61004e20
+61008d54,18,string,lineGetCallStatus,61004e90
+61008d68,20,string,lineTranslateOutput,61004f00
+61008d7c,19,string,lineGetAddressCaps,61005010
+61008d90,27,string,"CONTROL.EXE MODEM.CPL,,ADD",610051c0
+61008dac,29,string,VerifyUsableLine:lineGetID: ,61005290
+61008dcc,20,string,Line Name is Empty,61005440
+61008de0,16,string,Line Unnamed,61005440
+61008df0,20,string,Line Unavailable,61005440
+61008e04,9,string,TapiComm,610055f0
+61008e18,9,string,%s (%lu),61005730
+61008e24,20,string,FillCountryCodeList,61005730
+61008e38,17,string,FillLocationInfo,61005830
+61008e4c,6,string, (%s),61005bb0
+61008e54,48,string,PreConfigureDevice - Reallocate device config: ,61005e40
+61008e84,44,string,PreConfigureDevice - lineConfigDialogEdit: ,61005e40
+61008eb0,46,string,PreConfigureDevice - Allocate device config: ,61005e40
+61008ee0,40,string,PreConfigureDevice - lineGetDevConfig: ,61005e40
+61008f44,23,string,EV_ERR Unknown EvtMask,610075e0
+61008f5c,12,string,CE_RXPARITY,610075e0
+61008f68,11,string,CE_OVERRUN,610075e0
+61008f74,9,string,CE_FRAME,610075e0
+61008f80,6,string, and ,610075e0
+61008f88,11,string,NULL Error,610075e0
+6100933e,9,TerminatedCString,SetEvent,
+6100934a,11,TerminatedCString,LocalAlloc,
+61009358,10,TerminatedCString,LocalFree,
+61009364,6,TerminatedCString,Sleep,
+6100936c,16,TerminatedCString,TerminateThread,
+6100937e,20,TerminatedCString,WaitForSingleObject,
+61009394,12,TerminatedCString,CloseHandle,
+610093a2,13,TerminatedCString,CreateThread,
+610093b2,13,TerminatedCString,CreateEventA,
+610093c2,13,TerminatedCString,GetLastError,
+610093d2,14,TerminatedCString,IsBadWritePtr,
+610093e2,22,TerminatedCString,DeleteCriticalSection,
+610093fa,26,TerminatedCString,InitializeCriticalSection,
+61009416,21,TerminatedCString,EnterCriticalSection,
+6100942e,21,TerminatedCString,LeaveCriticalSection,
+61009446,9,TerminatedCString,lstrcpyA,
+61009452,11,TerminatedCString,ResetEvent,
+61009460,9,TerminatedCString,lstrlenA,
+6100946c,10,TerminatedCString,lstrcpynA,
+61009478,13,TerminatedCString,GetTickCount,
+61009488,20,TerminatedCString,GetCurrentProcessId,
+6100949e,10,TerminatedCString,LocalSize,
+610094aa,15,TerminatedCString,CreateProcessA,
+610094bc,18,TerminatedCString,SetThreadPriority,
+610094d0,13,TerminatedCString,SetCommState,
+610094e0,16,TerminatedCString,SetCommTimeouts,
+610094f2,16,TerminatedCString,GetCommTimeouts,
+61009504,12,TerminatedCString,GetCommMask,
+61009512,18,TerminatedCString,GetCommProperties,
+61009526,13,TerminatedCString,GetCommState,
+61009536,12,TerminatedCString,GetFileType,
+61009544,10,TerminatedCString,PurgeComm,
+61009550,21,TerminatedCString,InterlockedIncrement,
+61009568,10,TerminatedCString,WriteFile,
+61009574,21,TerminatedCString,InterlockedDecrement,
+6100958c,20,TerminatedCString,GetOverlappedResult,
+610095a2,9,TerminatedCString,ReadFile,
+610095ae,23,TerminatedCString,WaitForMultipleObjects,
+610095c8,12,TerminatedCString,SetCommMask,
+610095d6,14,TerminatedCString,WaitCommEvent,
+610095e6,9,TerminatedCString,lstrcatA,
+610095f2,15,TerminatedCString,ClearCommError,
+61009602,13,TerminatedCString,KERNEL32.dll,
+61009612,17,TerminatedCString,DispatchMessageA,
+61009626,17,TerminatedCString,TranslateMessage,
+6100963a,12,TerminatedCString,GetMessageA,
+61009648,19,TerminatedCString,PostThreadMessageA,
+6100965e,12,TerminatedCString,LoadStringA,
+6100966c,13,TerminatedCString,PeekMessageA,
+6100967c,13,TerminatedCString,PostMessageA,
+6100968c,25,TerminatedCString,GetWindowThreadProcessId,
+610096a8,13,TerminatedCString,GetTopWindow,
+610096b8,16,TerminatedCString,GetActiveWindow,
+610096ca,12,TerminatedCString,MessageBoxA,
+610096d8,20,TerminatedCString,SendDlgItemMessageA,
+610096ee,11,TerminatedCString,GetDlgItem,
+610096fc,13,TerminatedCString,EnableWindow,
+6100970c,10,TerminatedCString,wsprintfA,
+61009718,16,TerminatedCString,IsWindowEnabled,
+6100972a,16,TerminatedCString,DialogBoxParamA,
+6100973c,10,TerminatedCString,EndDialog,
+61009748,26,TerminatedCString,MsgWaitForMultipleObjects,
+61009762,11,TerminatedCString,USER32.dll,
+61009770,15,TerminatedCString,lineInitialize,
+61009782,13,TerminatedCString,lineShutdown,
+61009792,10,TerminatedCString,lineClose,
+6100979e,19,TerminatedCString,lineDeallocateCall,
+610097b4,9,TerminatedCString,lineDrop,
+610097c0,22,TerminatedCString,lineSetStatusMessages,
+610097d8,9,TerminatedCString,lineOpen,
+610097e4,17,TerminatedCString,lineSetDevConfig,
+610097f8,9,TerminatedCString,lineDial,
+61009804,13,TerminatedCString,lineMakeCall,
+61009814,10,TerminatedCString,lineGetID,
+61009820,11,TerminatedCString,lineAnswer,
+6100982e,11,TerminatedCString,lineAccept,
+6100983c,24,TerminatedCString,lineNegotiateAPIVersion,
+61009856,16,TerminatedCString,lineGetCallInfo,
+61009868,15,TerminatedCString,lineGetDevCaps,
+6100987a,21,TerminatedCString,lineGetAddressStatus,
+61009892,18,TerminatedCString,lineGetCallStatus,
+610098a6,21,TerminatedCString,lineTranslateAddress,
+610098be,19,TerminatedCString,lineGetAddressCaps,
+610098d4,20,TerminatedCString,lineTranslateDialog,
+610098ea,12,TerminatedCString,lineGetIcon,
+610098f8,15,TerminatedCString,lineGetCountry,
+6100990a,23,TerminatedCString,lineSetCurrentLocation,
+61009924,21,TerminatedCString,lineGetTranslateCaps,
+6100993c,21,TerminatedCString,lineConfigDialogEdit,
+61009954,17,TerminatedCString,lineGetDevConfig,
+61009966,11,TerminatedCString,TAPI32.dll,
+6100a566,30,TerminatedUnicode,StringFileInfo,
+6100a58a,18,TerminatedUnicode,040904E4,
+6100a5a2,24,TerminatedUnicode,CompanyName,
+6100a5bc,44,TerminatedUnicode,Microsoft Corporation,
+6100a5ee,32,TerminatedUnicode,FileDescription,
+6100a610,88,TerminatedUnicode,Microsoft DirectPlay Modem Service Provider,
+6100a66e,24,TerminatedUnicode,FileVersion,
+6100a688,26,TerminatedUnicode,4.03.00.1096,
+6100a6aa,26,TerminatedUnicode,InternalName,
+6100a6c4,26,TerminatedUnicode,dpserial.dll,
+6100a6e6,30,TerminatedUnicode,LegalCopyright,
+6100a704,76,TerminatedUnicode,Copyright © Microsoft Corp. 1994-1996,
+6100a756,34,TerminatedUnicode,OriginalFilename,
+6100a778,26,TerminatedUnicode,dpserial.dll,
+6100a79a,24,TerminatedUnicode,ProductName,
+6100a7b4,72,TerminatedUnicode,Microsoft® DirectX for Windows®  95,
+6100a802,30,TerminatedUnicode,ProductVersion,
+6100a820,26,TerminatedUnicode,4.03.00.1096,
+6100a842,24,TerminatedUnicode,VarFileInfo,
+6100a862,24,TerminatedUnicode,Translation,
+6100a880,2,PascalUnicode,,
+6100a882,24,PascalUnicode,Dial Dialog,61004170
+6100a89a,16,PascalUnicode,Warning,61004f00
+6100a8aa,68,PascalUnicode,Unable to translate phone number.,61004f00
+6100a8ee,22,PascalUnicode,Not Valid.,
+6100a904,54,PascalUnicode,Invalid Location Selected.,61005830
+6100a93a,38,PascalUnicode,Dial a New Number.,61002230
+6100a960,2,PascalUnicode,,
+6100a962,2,PascalUnicode,,
+6100a964,2,PascalUnicode,,
+6100a966,2,PascalUnicode,,
+6100a968,2,PascalUnicode,,
+6100a96a,2,PascalUnicode,,
+6100a96c,2,PascalUnicode,,
+6100a96e,2,PascalUnicode,,
+6100a970,2,PascalUnicode,,

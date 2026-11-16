@@ -1,0 +1,31 @@
+{
+  "source": {
+    "type": "SMKI",
+    "id": 18,
+    "directory_type_order": 5,
+    "directory_member_order": 2,
+    "directory_entry_offset": 26085084,
+    "offset": 786268,
+    "size": 12,
+    "sha256": "3150d21fa1adc7f2bda0f204039595419478959a5ba6d3979a3e1742a4dd2fa3",
+    "name": "horseshoeIn",
+    "extracted_path": "original-game-decompiled/authored-content/archives/common/members/SMKI_00000012.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/common.omt",
+    "archive_sha256": "48b421b878fc69d7dc81ee5fbf643cf8e61883f97c78bcfb2d91c6198b668ae5"
+  },
+  "format": "ordered image metadata triples; unsigned16, unsigned16, signed16; big-endian",
+  "native_parser": "0x00451d30",
+  "entries": [
+    {
+      "field_0": 70,
+      "field_1": 63,
+      "field_2": 8
+    },
+    {
+      "field_0": 299,
+      "field_1": 332,
+      "field_2": 8
+    }
+  ],
+  "semantics": "First two values copied to loaded frame +0x52/+0x54. Third value read by native parser and discarded. Exact numeric values retained without inventing additional actions."
+}

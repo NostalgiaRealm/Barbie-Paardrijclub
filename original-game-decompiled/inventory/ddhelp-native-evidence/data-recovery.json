@@ -1,0 +1,2212 @@
+{
+  "input_sha256": "4456683d96b3de93268b99c223908136644c9bd6aa09f4cf83831b48f8443dac",
+  "ranges": [
+    {
+      "start": "00401000",
+      "end_exclusive": "00401010",
+      "kind": "exception_scope_record_and_zero_alignment",
+      "evidence": "Original code00401356 registers scope pointer; record has enclosing-level-1 and two native code pointers.",
+      "details": {
+        "filter": "0040145e",
+        "handler": "00401464"
+      },
+      "sha256": "f8bdc8419bbcd2c837cf8bf5d7ae6fc6fe4c482eb67389af5ba20a12104ba07b"
+    },
+    {
+      "start": "00401010",
+      "end_exclusive": "00401020",
+      "kind": "exception_scope_record_and_zero_alignment",
+      "evidence": "Original code00401778 registers scope pointer; record has enclosing-level-1 and two native code pointers.",
+      "details": {
+        "filter": "00401e05",
+        "handler": "00401e0b"
+      },
+      "sha256": "5ec4ae2bf71412b798d785dff932e985fe85f294627bc953d6b19f2c1fed542a"
+    },
+    {
+      "start": "00401020",
+      "end_exclusive": "00401030",
+      "kind": "exception_scope_record_and_zero_alignment",
+      "evidence": "Original code0040351b registers scope pointer; record has enclosing-level-1 and two native code pointers.",
+      "details": {
+        "filter": "00403668",
+        "handler": "00403683"
+      },
+      "sha256": "b971107f81a55426ea70e724db8d4d10ea414355a44e4f2c8e1b58056bb40356"
+    },
+    {
+      "start": "00401030",
+      "end_exclusive": "00401089",
+      "kind": "format_character_and_state_table",
+      "evidence": "Exact89-byte match to mss32 original20030fd8. Native20025f40 bounds character32..120, reads low nibble atchar-32 and high nibble at[type*8+state] for formatted output.",
+      "details": {
+        "consumer": "decompiled/mss32_dll__accfc15fa592/functions/20025f40_FUN_20025f40.c",
+        "classes": [
+          {
+            "character": " ",
+            "class_nibble": 6
+          },
+          {
+            "character": "!",
+            "class_nibble": 0
+          },
+          {
+            "character": "\"",
+            "class_nibble": 0
+          },
+          {
+            "character": "#",
+            "class_nibble": 6
+          },
+          {
+            "character": "$",
+            "class_nibble": 0
+          },
+          {
+            "character": "%",
+            "class_nibble": 1
+          },
+          {
+            "character": "&",
+            "class_nibble": 0
+          },
+          {
+            "character": "'",
+            "class_nibble": 0
+          },
+          {
+            "character": "(",
+            "class_nibble": 0
+          },
+          {
+            "character": ")",
+            "class_nibble": 0
+          },
+          {
+            "character": "*",
+            "class_nibble": 3
+          },
+          {
+            "character": "+",
+            "class_nibble": 6
+          },
+          {
+            "character": ",",
+            "class_nibble": 0
+          },
+          {
+            "character": "-",
+            "class_nibble": 6
+          },
+          {
+            "character": ".",
+            "class_nibble": 2
+          },
+          {
+            "character": "/",
+            "class_nibble": 0
+          },
+          {
+            "character": "0",
+            "class_nibble": 4
+          },
+          {
+            "character": "1",
+            "class_nibble": 5
+          },
+          {
+            "character": "2",
+            "class_nibble": 5
+          },
+          {
+            "character": "3",
+            "class_nibble": 5
+          },
+          {
+            "character": "4",
+            "class_nibble": 5
+          },
+          {
+            "character": "5",
+            "class_nibble": 5
+          },
+          {
+            "character": "6",
+            "class_nibble": 5
+          },
+          {
+            "character": "7",
+            "class_nibble": 5
+          },
+          {
+            "character": "8",
+            "class_nibble": 5
+          },
+          {
+            "character": "9",
+            "class_nibble": 5
+          },
+          {
+            "character": ":",
+            "class_nibble": 0
+          },
+          {
+            "character": ";",
+            "class_nibble": 0
+          },
+          {
+            "character": "<",
+            "class_nibble": 0
+          },
+          {
+            "character": "=",
+            "class_nibble": 0
+          },
+          {
+            "character": ">",
+            "class_nibble": 0
+          },
+          {
+            "character": "?",
+            "class_nibble": 0
+          },
+          {
+            "character": "@",
+            "class_nibble": 0
+          },
+          {
+            "character": "A",
+            "class_nibble": 0
+          },
+          {
+            "character": "B",
+            "class_nibble": 8
+          },
+          {
+            "character": "C",
+            "class_nibble": 8
+          },
+          {
+            "character": "D",
+            "class_nibble": 0
+          },
+          {
+            "character": "E",
+            "class_nibble": 8
+          },
+          {
+            "character": "F",
+            "class_nibble": 7
+          },
+          {
+            "character": "G",
+            "class_nibble": 8
+          },
+          {
+            "character": "H",
+            "class_nibble": 0
+          },
+          {
+            "character": "I",
+            "class_nibble": 7
+          },
+          {
+            "character": "J",
+            "class_nibble": 0
+          },
+          {
+            "character": "K",
+            "class_nibble": 0
+          },
+          {
+            "character": "L",
+            "class_nibble": 7
+          },
+          {
+            "character": "M",
+            "class_nibble": 0
+          },
+          {
+            "character": "N",
+            "class_nibble": 7
+          },
+          {
+            "character": "O",
+            "class_nibble": 0
+          },
+          {
+            "character": "P",
+            "class_nibble": 0
+          },
+          {
+            "character": "Q",
+            "class_nibble": 0
+          },
+          {
+            "character": "R",
+            "class_nibble": 0
+          },
+          {
+            "character": "S",
+            "class_nibble": 8
+          },
+          {
+            "character": "T",
+            "class_nibble": 0
+          },
+          {
+            "character": "U",
+            "class_nibble": 0
+          },
+          {
+            "character": "V",
+            "class_nibble": 0
+          },
+          {
+            "character": "W",
+            "class_nibble": 0
+          },
+          {
+            "character": "X",
+            "class_nibble": 8
+          },
+          {
+            "character": "Y",
+            "class_nibble": 0
+          },
+          {
+            "character": "Z",
+            "class_nibble": 0
+          },
+          {
+            "character": "[",
+            "class_nibble": 0
+          },
+          {
+            "character": "\\",
+            "class_nibble": 0
+          },
+          {
+            "character": "]",
+            "class_nibble": 0
+          },
+          {
+            "character": "^",
+            "class_nibble": 0
+          },
+          {
+            "character": "_",
+            "class_nibble": 0
+          },
+          {
+            "character": "`",
+            "class_nibble": 0
+          },
+          {
+            "character": "a",
+            "class_nibble": 0
+          },
+          {
+            "character": "b",
+            "class_nibble": 0
+          },
+          {
+            "character": "c",
+            "class_nibble": 8
+          },
+          {
+            "character": "d",
+            "class_nibble": 8
+          },
+          {
+            "character": "e",
+            "class_nibble": 8
+          },
+          {
+            "character": "f",
+            "class_nibble": 8
+          },
+          {
+            "character": "g",
+            "class_nibble": 8
+          },
+          {
+            "character": "h",
+            "class_nibble": 7
+          },
+          {
+            "character": "i",
+            "class_nibble": 8
+          },
+          {
+            "character": "j",
+            "class_nibble": 0
+          },
+          {
+            "character": "k",
+            "class_nibble": 0
+          },
+          {
+            "character": "l",
+            "class_nibble": 7
+          },
+          {
+            "character": "m",
+            "class_nibble": 0
+          },
+          {
+            "character": "n",
+            "class_nibble": 8
+          },
+          {
+            "character": "o",
+            "class_nibble": 8
+          },
+          {
+            "character": "p",
+            "class_nibble": 8
+          },
+          {
+            "character": "q",
+            "class_nibble": 0
+          },
+          {
+            "character": "r",
+            "class_nibble": 0
+          },
+          {
+            "character": "s",
+            "class_nibble": 8
+          },
+          {
+            "character": "t",
+            "class_nibble": 0
+          },
+          {
+            "character": "u",
+            "class_nibble": 8
+          },
+          {
+            "character": "v",
+            "class_nibble": 0
+          },
+          {
+            "character": "w",
+            "class_nibble": 0
+          },
+          {
+            "character": "x",
+            "class_nibble": 8
+          }
+        ],
+        "state_nibbles": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          4,
+          4,
+          4,
+          0,
+          0,
+          0,
+          0,
+          0,
+          3,
+          3,
+          0,
+          5,
+          0,
+          0,
+          0,
+          0,
+          2,
+          2,
+          3,
+          5,
+          5,
+          0,
+          0,
+          0,
+          3,
+          3,
+          3,
+          5,
+          5,
+          0,
+          0,
+          0,
+          2,
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          0,
+          0,
+          7,
+          7,
+          7,
+          7,
+          7,
+          7,
+          0
+        ]
+      },
+      "sha256": "ab51d209e43820b9f78ef69821e7123f123a32b905c29c86cb996d40b0bf949d"
+    },
+    {
+      "start": "00401089",
+      "end_exclusive": "00401090",
+      "kind": "zero_alignment",
+      "evidence": "Seven exact zero bytes after complete89-byte compiler table.",
+      "details": null,
+      "sha256": "837885c8f8091aeaeb9ec3c3f85a6ff470a415e610b8ba3e49f9b33c9cf9d619"
+    },
+    {
+      "start": "00401090",
+      "end_exclusive": "004010b6",
+      "kind": "copyright_zstring",
+      "evidence": "Complete original ASCII NUL-terminated copyright literal.",
+      "details": "Direct Draw Helper (C) Microsoft 1995",
+      "sha256": "7631fe715513de06d5a983c208744483be92a68d9057fe866690832791a8b226"
+    },
+    {
+      "start": "004010b6",
+      "end_exclusive": "004010c0",
+      "kind": "zero_alignment",
+      "evidence": "All-zero alignment before first native function4010c0.",
+      "details": null,
+      "sha256": "01d448afd928065458cf670b60f5a594d735af0172c8d67f22a81680132681ca"
+    },
+    {
+      "start": "004024a0",
+      "end_exclusive": "00402a01",
+      "kind": "xor42_length_strings",
+      "evidence": "Native401f5f signed length + XOR42 loop; all original bytes parse exactly.",
+      "details": [
+        {
+          "address": "004024a0",
+          "length": 10,
+          "encoded": "062b302721361adb6277",
+          "text": "DirectX\u2122 5"
+        },
+        {
+          "address": "004024ab",
+          "length": 3,
+          "encoded": "242d30",
+          "text": "for"
+        },
+        {
+          "address": "004024af",
+          "length": 10,
+          "encoded": "152b2c262d3531627b77",
+          "text": "Windows 95"
+        },
+        {
+          "address": "004024ba",
+          "length": 9,
+          "encoded": "0427233637302b2c25",
+          "text": "Featuring"
+        },
+        {
+          "address": "004024c4",
+          "length": 11,
+          "encoded": "062b3027213671060b0fdb",
+          "text": "Direct3DIM\u2122"
+        },
+        {
+          "address": "004024d0",
+          "length": 11,
+          "encoded": "062b3027213606302335db",
+          "text": "DirectDraw\u2122"
+        },
+        {
+          "address": "004024dc",
+          "length": 12,
+          "encoded": "062b30272136112d372c26db",
+          "text": "DirectSound\u2122"
+        },
+        {
+          "address": "004024e9",
+          "length": 12,
+          "encoded": "062b302721360b2c323736db",
+          "text": "DirectInput\u2122"
+        },
+        {
+          "address": "004024f6",
+          "length": 11,
+          "encoded": "062b302721367106100fdb",
+          "text": "Direct3DRM\u2122"
+        },
+        {
+          "address": "00402502",
+          "length": 11,
+          "encoded": "062b30272136122e233bdb",
+          "text": "DirectPlay\u2122"
+        },
+        {
+          "address": "0040250e",
+          "length": 11,
+          "encoded": "062b3027213671060b0fdb",
+          "text": "Direct3DIM\u2122"
+        },
+        {
+          "address": "0040251a",
+          "length": 9,
+          "encoded": "0c2b212962152b2e36",
+          "text": "Nick Wilt"
+        },
+        {
+          "address": "00402524",
+          "length": 9,
+          "encoded": "012a233162002d3b26",
+          "text": "Chas Boyd"
+        },
+        {
+          "address": "0040252e",
+          "length": 11,
+          "encoded": "113627322a272c62012d3b",
+          "text": "Stephen Coy"
+        },
+        {
+          "address": "0040253a",
+          "length": 12,
+          "encoded": "032c372862052d31232e2b23",
+          "text": "Anuj Gosalia"
+        },
+        {
+          "address": "00402547",
+          "length": 12,
+          "encoded": "1a3727322b2c256206272c25",
+          "text": "Xueping Deng"
+        },
+        {
+          "address": "00402554",
+          "length": 11,
+          "encoded": "102b212a6206232e362d2c",
+          "text": "Rich Dalton"
+        },
+        {
+          "address": "00402560",
+          "length": 12,
+          "encoded": "0f2330362b2c620e2d262527",
+          "text": "Martin Lodge"
+        },
+        {
+          "address": "0040256d",
+          "length": 14,
+          "encoded": "07302d2c620a272c2c273131273b",
+          "text": "Eron Hennessey"
+        },
+        {
+          "address": "0040257c",
+          "length": 10,
+          "encoded": "012e2b2424620d35272c",
+          "text": "Cliff Owen"
+        },
+        {
+          "address": "00402587",
+          "length": 16,
+          "encoded": "102b212a233026620530232c312a2335",
+          "text": "Richard Granshaw"
+        },
+        {
+          "address": "00402598",
+          "length": 9,
+          "encoded": "082b2f62002d252330",
+          "text": "Jim Bogar"
+        },
+        {
+          "address": "004025a2",
+          "length": 11,
+          "encoded": "062b3027213606302335db",
+          "text": "DirectDraw\u2122"
+        },
+        {
+          "address": "004025ae",
+          "length": 15,
+          "encoded": "012d2e2b2c620f21012330362c273b",
+          "text": "Colin McCartney"
+        },
+        {
+          "address": "004025be",
+          "length": 10,
+          "encoded": "082d2c620f233020303b",
+          "text": "Jon Marbry"
+        },
+        {
+          "address": "004025c9",
+          "length": 10,
+          "encoded": "08272424620c2d3b2e27",
+          "text": "Jeff Noyle"
+        },
+        {
+          "address": "004025d4",
+          "length": 11,
+          "encoded": "092736232c6206232e232e",
+          "text": "Ketan Dalal"
+        },
+        {
+          "address": "004025e0",
+          "length": 15,
+          "encoded": "11212d3636620f2321062d2c232e26",
+          "text": "Scott MacDonald"
+        },
+        {
+          "address": "004025f0",
+          "length": 11,
+          "encoded": "08272424620c2d30302b31",
+          "text": "Jeff Norris"
+        },
+        {
+          "address": "004025fc",
+          "length": 11,
+          "encoded": "0d2e232c620a232c2e273b",
+          "text": "Olan Hanley"
+        },
+        {
+          "address": "00402608",
+          "length": 17,
+          "encoded": "082d3127322a62012d37342b2e2e2b2d2c",
+          "text": "Joseph Couvillion"
+        },
+        {
+          "address": "0040261a",
+          "length": 11,
+          "encoded": "112a232c27620734232c31",
+          "text": "Shane Evans"
+        },
+        {
+          "address": "00402626",
+          "length": 17,
+          "encoded": "062d372562092e2d3224272c3136272b2c",
+          "text": "Doug Klopfenstein"
+        },
+        {
+          "address": "00402638",
+          "length": 12,
+          "encoded": "062b30272136112d372c26db",
+          "text": "DirectSound\u2122"
+        },
+        {
+          "address": "00402645",
+          "length": 13,
+          "encoded": "0430232c29621b273030232127",
+          "text": "Frank Yerrace"
+        },
+        {
+          "address": "00402653",
+          "length": 14,
+          "encoded": "00302b232c620f21062d35272e2e",
+          "text": "Brian McDowell"
+        },
+        {
+          "address": "00402662",
+          "length": 11,
+          "encoded": "062730272962112f2b362a",
+          "text": "Derek Smith"
+        },
+        {
+          "address": "0040266e",
+          "length": 10,
+          "encoded": "08233b6211362d292731",
+          "text": "Jay Stokes"
+        },
+        {
+          "address": "00402679",
+          "length": 12,
+          "encoded": "06232c2c3b620f2b2e2e2730",
+          "text": "Danny Miller"
+        },
+        {
+          "address": "00402686",
+          "length": 10,
+          "encoded": "082d2a2c2c3b620e2727",
+          "text": "Johnny Lee"
+        },
+        {
+          "address": "00402691",
+          "length": 11,
+          "encoded": "0823312d2c621732362d2c",
+          "text": "Jason Upton"
+        },
+        {
+          "address": "0040269d",
+          "length": 12,
+          "encoded": "0f2b36212a6210372c262e27",
+          "text": "Mitch Rundle"
+        },
+        {
+          "address": "004026aa",
+          "length": 12,
+          "encoded": "1136273427620e2d2735272c",
+          "text": "Steve Loewen"
+        },
+        {
+          "address": "004026b7",
+          "length": 11,
+          "encoded": "162d2626620a3731362726",
+          "text": "Todd Husted"
+        },
+        {
+          "address": "004026c3",
+          "length": 12,
+          "encoded": "0e2330303b62042b272e2631",
+          "text": "Larry Fields"
+        },
+        {
+          "address": "004026d0",
+          "length": 13,
+          "encoded": "0f2b212a23272e62052d372e26",
+          "text": "Michael Gould"
+        },
+        {
+          "address": "004026de",
+          "length": 12,
+          "encoded": "062b302721360b2c323736db",
+          "text": "DirectInput\u2122"
+        },
+        {
+          "address": "004026eb",
+          "length": 12,
+          "encoded": "10233b2f2d2c2662012a272c",
+          "text": "Raymond Chen"
+        },
+        {
+          "address": "004026f8",
+          "length": 14,
+          "encoded": "163037263b6201372e203027362a",
+          "text": "Trudy Culbreth"
+        },
+        {
+          "address": "00402707",
+          "length": 14,
+          "encoded": "0f233021373162032c2630273531",
+          "text": "Marcus Andrews"
+        },
+        {
+          "address": "00402716",
+          "length": 11,
+          "encoded": "0623342b2662092e2b2c27",
+          "text": "David Kline"
+        },
+        {
+          "address": "00402722",
+          "length": 14,
+          "encoded": "00303b212762082d2c2331312d2c",
+          "text": "Bryce Jonasson"
+        },
+        {
+          "address": "00402731",
+          "length": 11,
+          "encoded": "062b302721367106100fdb",
+          "text": "Direct3DRM\u2122"
+        },
+        {
+          "address": "0040273d",
+          "length": 16,
+          "encoded": "11273034232c6209272d2c26282b232c",
+          "text": "Servan Keondjian"
+        },
+        {
+          "address": "0040274e",
+          "length": 11,
+          "encoded": "1136273427620e2321273b",
+          "text": "Steve Lacey"
+        },
+        {
+          "address": "0040275a",
+          "length": 11,
+          "encoded": "062d372562102320312d2c",
+          "text": "Doug Rabson"
+        },
+        {
+          "address": "00402766",
+          "length": 13,
+          "encoded": "052b2e27316200373025273131",
+          "text": "Giles Burgess"
+        },
+        {
+          "address": "00402774",
+          "length": 16,
+          "encoded": "0b232c62122b273023252d31362b2c2b",
+          "text": "Ian Pieragostini"
+        },
+        {
+          "address": "00402785",
+          "length": 11,
+          "encoded": "062b30272136122e233bdb",
+          "text": "DirectPlay\u2122"
+        },
+        {
+          "address": "00402791",
+          "length": 9,
+          "encoded": "092b32620d2e312d2c",
+          "text": "Kip Olson"
+        },
+        {
+          "address": "0040279b",
+          "length": 10,
+          "encoded": "032c263b62012d2a272c",
+          "text": "Andy Cohen"
+        },
+        {
+          "address": "004027a6",
+          "length": 12,
+          "encoded": "0f3b302d2c62162a2d2f2331",
+          "text": "Myron Thomas"
+        },
+        {
+          "address": "004027b3",
+          "length": 15,
+          "encoded": "112d2a232b2e620f2d2a232f2f2726",
+          "text": "Sohail Mohammed"
+        },
+        {
+          "address": "004027c3",
+          "length": 10,
+          "encoded": "0323302d2c620d253731",
+          "text": "Aaron Ogus"
+        },
+        {
+          "address": "004027ce",
+          "length": 10,
+          "encoded": "0623342762112f2b362a",
+          "text": "Dave Smith"
+        },
+        {
+          "address": "004027d9",
+          "length": 12,
+          "encoded": "032e2e272c621523252c2730",
+          "text": "Allen Wagner"
+        },
+        {
+          "address": "004027e6",
+          "length": 11,
+          "encoded": "0328233b62082b2c26232e",
+          "text": "Ajay Jindal"
+        },
+        {
+          "address": "004027f2",
+          "length": 13,
+          "encoded": "15232e26272c62002330213731",
+          "text": "Walden Barcus"
+        },
+        {
+          "address": "00402800",
+          "length": 11,
+          "encoded": "062b302721361127363732",
+          "text": "DirectSetup"
+        },
+        {
+          "address": "0040280c",
+          "length": 12,
+          "encoded": "032c263b62102324242f232c",
+          "text": "Andy Raffman"
+        },
+        {
+          "address": "00402819",
+          "length": 13,
+          "encoded": "062b3027213606302b34273031",
+          "text": "DirectDrivers"
+        },
+        {
+          "address": "00402827",
+          "length": 10,
+          "encoded": "073725272c27620e2b2c",
+          "text": "Eugene Lin"
+        },
+        {
+          "address": "00402832",
+          "length": 11,
+          "encoded": "082d27620a3724242f232c",
+          "text": "Joe Huffman"
+        },
+        {
+          "address": "0040283e",
+          "length": 7,
+          "encoded": "09232c62132b37",
+          "text": "Kan Qiu"
+        },
+        {
+          "address": "00402846",
+          "length": 11,
+          "encoded": "112a23352c6200302d352c",
+          "text": "Shawn Brown"
+        },
+        {
+          "address": "00402852",
+          "length": 12,
+          "encoded": "113627342762122d35273031",
+          "text": "Steve Powers"
+        },
+        {
+          "address": "0040285f",
+          "length": 10,
+          "encoded": "0c2d272e6201302d3131",
+          "text": "Noel Cross"
+        },
+        {
+          "address": "0040286a",
+          "length": 10,
+          "encoded": "082d2762012d322e272c",
+          "text": "Joe Coplen"
+        },
+        {
+          "address": "00402875",
+          "length": 14,
+          "encoded": "0f2b212a23272e6205232f202e27",
+          "text": "Michael Gamble"
+        },
+        {
+          "address": "00402884",
+          "length": 8,
+          "encoded": "082d2c62102d3131",
+          "text": "Jon Ross"
+        },
+        {
+          "address": "0040288d",
+          "length": 12,
+          "encoded": "15233b2c276215302b252a36",
+          "text": "Wayne Wright"
+        },
+        {
+          "address": "0040289a",
+          "length": 9,
+          "encoded": "062b30272136052d26",
+          "text": "DirectGod"
+        },
+        {
+          "address": "004028a4",
+          "length": 10,
+          "encoded": "162d2626620e232c273b",
+          "text": "Todd Laney"
+        },
+        {
+          "address": "004028af",
+          "length": 19,
+          "encoded": "062b30272136012d2f3223362b202b2e2b363b",
+          "text": "DirectCompatibility"
+        },
+        {
+          "address": "004028c3",
+          "length": 13,
+          "encoded": "1527312e273b620e23362a232c",
+          "text": "Wesley Lathan"
+        },
+        {
+          "address": "004028d1",
+          "length": 16,
+          "encoded": "032e2b312d2c62112a2d35232e362730",
+          "text": "Alison Showalter"
+        },
+        {
+          "address": "004028e2",
+          "length": 13,
+          "encoded": "0030273662012a232f2c273131",
+          "text": "Bret Chamness"
+        },
+        {
+          "address": "004028f0",
+          "length": 12,
+          "encoded": "05302725620e2d2a302f232c",
+          "text": "Greg Lohrman"
+        },
+        {
+          "address": "004028fd",
+          "length": 14,
+          "encoded": "0323302d2c6201372e203027362a",
+          "text": "Aaron Culbreth"
+        },
+        {
+          "address": "0040290c",
+          "length": 18,
+          "encoded": "062b302721360e2d21232e2b3823362b2d2c",
+          "text": "DirectLocalization"
+        },
+        {
+          "address": "0040291f",
+          "length": 16,
+          "encoded": "1b37292b2c2d302b620b2c2325233523",
+          "text": "Yukinori Inagawa"
+        },
+        {
+          "address": "00402930",
+          "length": 13,
+          "encoded": "0927342b2c6205302b24242b2c",
+          "text": "Kevin Griffin"
+        },
+        {
+          "address": "0040293e",
+          "length": 17,
+          "encoded": "062b302721360b2c3627253023362b2d2c",
+          "text": "DirectIntegration"
+        },
+        {
+          "address": "00402950",
+          "length": 15,
+          "encoded": "06232e27620f2d2c36252d2f27303b",
+          "text": "Dale Montgomery"
+        },
+        {
+          "address": "00402960",
+          "length": 12,
+          "encoded": "07302b2162002d303127362a",
+          "text": "Eric Borseth"
+        },
+        {
+          "address": "0040296d",
+          "length": 10,
+          "encoded": "05302725620f23303638",
+          "text": "Greg Martz"
+        },
+        {
+          "address": "00402978",
+          "length": 12,
+          "encoded": "032f3b620c27372023372730",
+          "text": "Amy Neubauer"
+        },
+        {
+          "address": "00402985",
+          "length": 16,
+          "encoded": "0f2b212a272e2e27620a2d242e232c26",
+          "text": "Michelle Hofland"
+        },
+        {
+          "address": "00402996",
+          "length": 8,
+          "encoded": "072662012e233029",
+          "text": "Ed Clark"
+        },
+        {
+          "address": "0040299f",
+          "length": 15,
+          "encoded": "062b30272136073131272c362b232e",
+          "text": "DirectEssential"
+        },
+        {
+          "address": "004029af",
+          "length": 16,
+          "encoded": "113627322a232c2b276211272e26272c",
+          "text": "Stephanie Selden"
+        },
+        {
+          "address": "004029c0",
+          "length": 12,
+          "encoded": "162730302b620a272c26303b",
+          "text": "Terri Hendry"
+        },
+        {
+          "address": "004029cd",
+          "length": 12,
+          "encoded": "062b30272136002d31312731",
+          "text": "DirectBosses"
+        },
+        {
+          "address": "004029da",
+          "length": 14,
+          "encoded": "0f2330296209272c352d30362a3b",
+          "text": "Mark Kenworthy"
+        },
+        {
+          "address": "004029e9",
+          "length": 11,
+          "encoded": "06233030272c620f372b30",
+          "text": "Darren Muir"
+        },
+        {
+          "address": "004029f5",
+          "length": 11,
+          "encoded": "08233b62162d30202d3025",
+          "text": "Jay Torborg"
+        }
+      ],
+      "sha256": "bab1a03a3670dce605948f40fc2b6d3f79fee227027ded02dc4b762225c5c4a7"
+    },
+    {
+      "start": "00402a01",
+      "end_exclusive": "00403061",
+      "kind": "credits_line_records",
+      "evidence": "Native401f99/40202a read12-byte text-or-blank-height,font-index,COLORREF records.",
+      "details": [
+        {
+          "record": "00402a01",
+          "string": "004024a0",
+          "font": 2,
+          "color": "ff0000",
+          "text": "DirectX\u2122 5"
+        },
+        {
+          "record": "00402a0d",
+          "string": "004024ab",
+          "font": 2,
+          "color": "ff0000",
+          "text": "for"
+        },
+        {
+          "record": "00402a19",
+          "string": "004024af",
+          "font": 2,
+          "color": "ff0000",
+          "text": "Windows 95"
+        },
+        {
+          "record": "00402a25",
+          "blank_pixel_height": 40,
+          "text": ""
+        },
+        {
+          "record": "00402a31",
+          "string": "004024ba",
+          "font": 4,
+          "color": "008000",
+          "text": "Featuring"
+        },
+        {
+          "record": "00402a3d",
+          "string": "004024c4",
+          "font": 0,
+          "color": "000000",
+          "text": "Direct3DIM\u2122"
+        },
+        {
+          "record": "00402a49",
+          "string": "004024d0",
+          "font": 0,
+          "color": "000000",
+          "text": "DirectDraw\u2122"
+        },
+        {
+          "record": "00402a55",
+          "string": "004024dc",
+          "font": 0,
+          "color": "000000",
+          "text": "DirectSound\u2122"
+        },
+        {
+          "record": "00402a61",
+          "string": "004024e9",
+          "font": 0,
+          "color": "000000",
+          "text": "DirectInput\u2122"
+        },
+        {
+          "record": "00402a6d",
+          "string": "004024f6",
+          "font": 0,
+          "color": "000000",
+          "text": "Direct3DRM\u2122"
+        },
+        {
+          "record": "00402a79",
+          "string": "00402502",
+          "font": 0,
+          "color": "000000",
+          "text": "DirectPlay\u2122"
+        },
+        {
+          "record": "00402a85",
+          "blank_pixel_height": 40,
+          "text": ""
+        },
+        {
+          "record": "00402a91",
+          "string": "0040250e",
+          "font": 4,
+          "color": "000080",
+          "text": "Direct3DIM\u2122"
+        },
+        {
+          "record": "00402a9d",
+          "blank_pixel_height": 20,
+          "text": ""
+        },
+        {
+          "record": "00402aa9",
+          "string": "0040251a",
+          "font": 0,
+          "color": "000000",
+          "text": "Nick Wilt"
+        },
+        {
+          "record": "00402ab5",
+          "string": "00402524",
+          "font": 0,
+          "color": "000000",
+          "text": "Chas Boyd"
+        },
+        {
+          "record": "00402ac1",
+          "string": "0040252e",
+          "font": 0,
+          "color": "000000",
+          "text": "Stephen Coy"
+        },
+        {
+          "record": "00402acd",
+          "string": "0040253a",
+          "font": 0,
+          "color": "000000",
+          "text": "Anuj Gosalia"
+        },
+        {
+          "record": "00402ad9",
+          "string": "00402547",
+          "font": 0,
+          "color": "000000",
+          "text": "Xueping Deng"
+        },
+        {
+          "record": "00402ae5",
+          "string": "00402554",
+          "font": 0,
+          "color": "000000",
+          "text": "Rich Dalton"
+        },
+        {
+          "record": "00402af1",
+          "string": "00402560",
+          "font": 0,
+          "color": "000000",
+          "text": "Martin Lodge"
+        },
+        {
+          "record": "00402afd",
+          "string": "0040256d",
+          "font": 0,
+          "color": "000000",
+          "text": "Eron Hennessey"
+        },
+        {
+          "record": "00402b09",
+          "string": "0040257c",
+          "font": 0,
+          "color": "000000",
+          "text": "Cliff Owen"
+        },
+        {
+          "record": "00402b15",
+          "string": "00402587",
+          "font": 0,
+          "color": "000000",
+          "text": "Richard Granshaw"
+        },
+        {
+          "record": "00402b21",
+          "string": "00402598",
+          "font": 0,
+          "color": "000000",
+          "text": "Jim Bogar"
+        },
+        {
+          "record": "00402b2d",
+          "blank_pixel_height": 40,
+          "text": ""
+        },
+        {
+          "record": "00402b39",
+          "string": "004025a2",
+          "font": 4,
+          "color": "000080",
+          "text": "DirectDraw\u2122"
+        },
+        {
+          "record": "00402b45",
+          "blank_pixel_height": 20,
+          "text": ""
+        },
+        {
+          "record": "00402b51",
+          "string": "004025ae",
+          "font": 0,
+          "color": "000000",
+          "text": "Colin McCartney"
+        },
+        {
+          "record": "00402b5d",
+          "string": "004025be",
+          "font": 0,
+          "color": "000000",
+          "text": "Jon Marbry"
+        },
+        {
+          "record": "00402b69",
+          "string": "004025c9",
+          "font": 0,
+          "color": "000000",
+          "text": "Jeff Noyle"
+        },
+        {
+          "record": "00402b75",
+          "string": "004025d4",
+          "font": 0,
+          "color": "000000",
+          "text": "Ketan Dalal"
+        },
+        {
+          "record": "00402b81",
+          "string": "004025e0",
+          "font": 0,
+          "color": "000000",
+          "text": "Scott MacDonald"
+        },
+        {
+          "record": "00402b8d",
+          "string": "004025f0",
+          "font": 0,
+          "color": "000000",
+          "text": "Jeff Norris"
+        },
+        {
+          "record": "00402b99",
+          "string": "004025fc",
+          "font": 0,
+          "color": "000000",
+          "text": "Olan Hanley"
+        },
+        {
+          "record": "00402ba5",
+          "string": "00402608",
+          "font": 0,
+          "color": "000000",
+          "text": "Joseph Couvillion"
+        },
+        {
+          "record": "00402bb1",
+          "string": "0040261a",
+          "font": 0,
+          "color": "000000",
+          "text": "Shane Evans"
+        },
+        {
+          "record": "00402bbd",
+          "string": "00402626",
+          "font": 0,
+          "color": "000000",
+          "text": "Doug Klopfenstein"
+        },
+        {
+          "record": "00402bc9",
+          "blank_pixel_height": 40,
+          "text": ""
+        },
+        {
+          "record": "00402bd5",
+          "string": "00402638",
+          "font": 4,
+          "color": "000080",
+          "text": "DirectSound\u2122"
+        },
+        {
+          "record": "00402be1",
+          "blank_pixel_height": 20,
+          "text": ""
+        },
+        {
+          "record": "00402bed",
+          "string": "00402645",
+          "font": 0,
+          "color": "000000",
+          "text": "Frank Yerrace"
+        },
+        {
+          "record": "00402bf9",
+          "string": "00402653",
+          "font": 0,
+          "color": "000000",
+          "text": "Brian McDowell"
+        },
+        {
+          "record": "00402c05",
+          "string": "00402662",
+          "font": 0,
+          "color": "000000",
+          "text": "Derek Smith"
+        },
+        {
+          "record": "00402c11",
+          "string": "0040266e",
+          "font": 0,
+          "color": "000000",
+          "text": "Jay Stokes"
+        },
+        {
+          "record": "00402c1d",
+          "string": "00402679",
+          "font": 0,
+          "color": "000000",
+          "text": "Danny Miller"
+        },
+        {
+          "record": "00402c29",
+          "string": "00402686",
+          "font": 0,
+          "color": "000000",
+          "text": "Johnny Lee"
+        },
+        {
+          "record": "00402c35",
+          "string": "00402691",
+          "font": 0,
+          "color": "000000",
+          "text": "Jason Upton"
+        },
+        {
+          "record": "00402c41",
+          "string": "0040269d",
+          "font": 0,
+          "color": "000000",
+          "text": "Mitch Rundle"
+        },
+        {
+          "record": "00402c4d",
+          "string": "004026aa",
+          "font": 0,
+          "color": "000000",
+          "text": "Steve Loewen"
+        },
+        {
+          "record": "00402c59",
+          "string": "004026b7",
+          "font": 0,
+          "color": "000000",
+          "text": "Todd Husted"
+        },
+        {
+          "record": "00402c65",
+          "string": "004026c3",
+          "font": 0,
+          "color": "000000",
+          "text": "Larry Fields"
+        },
+        {
+          "record": "00402c71",
+          "string": "004026d0",
+          "font": 0,
+          "color": "000000",
+          "text": "Michael Gould"
+        },
+        {
+          "record": "00402c7d",
+          "blank_pixel_height": 40,
+          "text": ""
+        },
+        {
+          "record": "00402c89",
+          "string": "004026de",
+          "font": 4,
+          "color": "000080",
+          "text": "DirectInput\u2122"
+        },
+        {
+          "record": "00402c95",
+          "blank_pixel_height": 20,
+          "text": ""
+        },
+        {
+          "record": "00402ca1",
+          "string": "004026eb",
+          "font": 0,
+          "color": "000000",
+          "text": "Raymond Chen"
+        },
+        {
+          "record": "00402cad",
+          "string": "004026f8",
+          "font": 0,
+          "color": "000000",
+          "text": "Trudy Culbreth"
+        },
+        {
+          "record": "00402cb9",
+          "string": "00402707",
+          "font": 0,
+          "color": "000000",
+          "text": "Marcus Andrews"
+        },
+        {
+          "record": "00402cc5",
+          "string": "00402716",
+          "font": 0,
+          "color": "000000",
+          "text": "David Kline"
+        },
+        {
+          "record": "00402cd1",
+          "string": "00402722",
+          "font": 0,
+          "color": "000000",
+          "text": "Bryce Jonasson"
+        },
+        {
+          "record": "00402cdd",
+          "blank_pixel_height": 40,
+          "text": ""
+        },
+        {
+          "record": "00402ce9",
+          "string": "00402731",
+          "font": 4,
+          "color": "000080",
+          "text": "Direct3DRM\u2122"
+        },
+        {
+          "record": "00402cf5",
+          "blank_pixel_height": 20,
+          "text": ""
+        },
+        {
+          "record": "00402d01",
+          "string": "0040273d",
+          "font": 0,
+          "color": "000000",
+          "text": "Servan Keondjian"
+        },
+        {
+          "record": "00402d0d",
+          "string": "0040274e",
+          "font": 0,
+          "color": "000000",
+          "text": "Steve Lacey"
+        },
+        {
+          "record": "00402d19",
+          "string": "0040275a",
+          "font": 0,
+          "color": "000000",
+          "text": "Doug Rabson"
+        },
+        {
+          "record": "00402d25",
+          "string": "00402766",
+          "font": 0,
+          "color": "000000",
+          "text": "Giles Burgess"
+        },
+        {
+          "record": "00402d31",
+          "string": "00402774",
+          "font": 0,
+          "color": "000000",
+          "text": "Ian Pieragostini"
+        },
+        {
+          "record": "00402d3d",
+          "blank_pixel_height": 40,
+          "text": ""
+        },
+        {
+          "record": "00402d49",
+          "string": "00402785",
+          "font": 4,
+          "color": "000080",
+          "text": "DirectPlay\u2122"
+        },
+        {
+          "record": "00402d55",
+          "blank_pixel_height": 20,
+          "text": ""
+        },
+        {
+          "record": "00402d61",
+          "string": "00402791",
+          "font": 0,
+          "color": "000000",
+          "text": "Kip Olson"
+        },
+        {
+          "record": "00402d6d",
+          "string": "0040279b",
+          "font": 0,
+          "color": "000000",
+          "text": "Andy Cohen"
+        },
+        {
+          "record": "00402d79",
+          "string": "004027a6",
+          "font": 0,
+          "color": "000000",
+          "text": "Myron Thomas"
+        },
+        {
+          "record": "00402d85",
+          "string": "004027b3",
+          "font": 0,
+          "color": "000000",
+          "text": "Sohail Mohammed"
+        },
+        {
+          "record": "00402d91",
+          "string": "004027c3",
+          "font": 0,
+          "color": "000000",
+          "text": "Aaron Ogus"
+        },
+        {
+          "record": "00402d9d",
+          "string": "004027ce",
+          "font": 0,
+          "color": "000000",
+          "text": "Dave Smith"
+        },
+        {
+          "record": "00402da9",
+          "string": "004027d9",
+          "font": 0,
+          "color": "000000",
+          "text": "Allen Wagner"
+        },
+        {
+          "record": "00402db5",
+          "string": "004027e6",
+          "font": 0,
+          "color": "000000",
+          "text": "Ajay Jindal"
+        },
+        {
+          "record": "00402dc1",
+          "string": "004027f2",
+          "font": 0,
+          "color": "000000",
+          "text": "Walden Barcus"
+        },
+        {
+          "record": "00402dcd",
+          "blank_pixel_height": 40,
+          "text": ""
+        },
+        {
+          "record": "00402dd9",
+          "string": "00402800",
+          "font": 4,
+          "color": "000080",
+          "text": "DirectSetup"
+        },
+        {
+          "record": "00402de5",
+          "blank_pixel_height": 20,
+          "text": ""
+        },
+        {
+          "record": "00402df1",
+          "string": "0040280c",
+          "font": 0,
+          "color": "000000",
+          "text": "Andy Raffman"
+        },
+        {
+          "record": "00402dfd",
+          "blank_pixel_height": 40,
+          "text": ""
+        },
+        {
+          "record": "00402e09",
+          "string": "00402819",
+          "font": 4,
+          "color": "000080",
+          "text": "DirectDrivers"
+        },
+        {
+          "record": "00402e15",
+          "blank_pixel_height": 20,
+          "text": ""
+        },
+        {
+          "record": "00402e21",
+          "string": "00402827",
+          "font": 0,
+          "color": "000000",
+          "text": "Eugene Lin"
+        },
+        {
+          "record": "00402e2d",
+          "string": "00402832",
+          "font": 0,
+          "color": "000000",
+          "text": "Joe Huffman"
+        },
+        {
+          "record": "00402e39",
+          "string": "0040283e",
+          "font": 0,
+          "color": "000000",
+          "text": "Kan Qiu"
+        },
+        {
+          "record": "00402e45",
+          "string": "00402846",
+          "font": 0,
+          "color": "000000",
+          "text": "Shawn Brown"
+        },
+        {
+          "record": "00402e51",
+          "string": "00402852",
+          "font": 0,
+          "color": "000000",
+          "text": "Steve Powers"
+        },
+        {
+          "record": "00402e5d",
+          "string": "0040285f",
+          "font": 0,
+          "color": "000000",
+          "text": "Noel Cross"
+        },
+        {
+          "record": "00402e69",
+          "string": "0040286a",
+          "font": 0,
+          "color": "000000",
+          "text": "Joe Coplen"
+        },
+        {
+          "record": "00402e75",
+          "string": "00402875",
+          "font": 0,
+          "color": "000000",
+          "text": "Michael Gamble"
+        },
+        {
+          "record": "00402e81",
+          "string": "00402884",
+          "font": 0,
+          "color": "000000",
+          "text": "Jon Ross"
+        },
+        {
+          "record": "00402e8d",
+          "string": "0040288d",
+          "font": 0,
+          "color": "000000",
+          "text": "Wayne Wright"
+        },
+        {
+          "record": "00402e99",
+          "blank_pixel_height": 40,
+          "text": ""
+        },
+        {
+          "record": "00402ea5",
+          "string": "0040289a",
+          "font": 4,
+          "color": "000080",
+          "text": "DirectGod"
+        },
+        {
+          "record": "00402eb1",
+          "blank_pixel_height": 20,
+          "text": ""
+        },
+        {
+          "record": "00402ebd",
+          "string": "004028a4",
+          "font": 0,
+          "color": "000000",
+          "text": "Todd Laney"
+        },
+        {
+          "record": "00402ec9",
+          "blank_pixel_height": 40,
+          "text": ""
+        },
+        {
+          "record": "00402ed5",
+          "string": "004028af",
+          "font": 4,
+          "color": "000080",
+          "text": "DirectCompatibility"
+        },
+        {
+          "record": "00402ee1",
+          "blank_pixel_height": 20,
+          "text": ""
+        },
+        {
+          "record": "00402eed",
+          "string": "004028c3",
+          "font": 0,
+          "color": "000000",
+          "text": "Wesley Lathan"
+        },
+        {
+          "record": "00402ef9",
+          "string": "004028d1",
+          "font": 0,
+          "color": "000000",
+          "text": "Alison Showalter"
+        },
+        {
+          "record": "00402f05",
+          "string": "004028e2",
+          "font": 0,
+          "color": "000000",
+          "text": "Bret Chamness"
+        },
+        {
+          "record": "00402f11",
+          "string": "004028f0",
+          "font": 0,
+          "color": "000000",
+          "text": "Greg Lohrman"
+        },
+        {
+          "record": "00402f1d",
+          "string": "004028fd",
+          "font": 0,
+          "color": "000000",
+          "text": "Aaron Culbreth"
+        },
+        {
+          "record": "00402f29",
+          "blank_pixel_height": 40,
+          "text": ""
+        },
+        {
+          "record": "00402f35",
+          "string": "0040290c",
+          "font": 4,
+          "color": "000080",
+          "text": "DirectLocalization"
+        },
+        {
+          "record": "00402f41",
+          "blank_pixel_height": 20,
+          "text": ""
+        },
+        {
+          "record": "00402f4d",
+          "string": "0040291f",
+          "font": 0,
+          "color": "000000",
+          "text": "Yukinori Inagawa"
+        },
+        {
+          "record": "00402f59",
+          "string": "00402930",
+          "font": 0,
+          "color": "000000",
+          "text": "Kevin Griffin"
+        },
+        {
+          "record": "00402f65",
+          "blank_pixel_height": 40,
+          "text": ""
+        },
+        {
+          "record": "00402f71",
+          "string": "0040293e",
+          "font": 4,
+          "color": "000080",
+          "text": "DirectIntegration"
+        },
+        {
+          "record": "00402f7d",
+          "blank_pixel_height": 20,
+          "text": ""
+        },
+        {
+          "record": "00402f89",
+          "string": "00402950",
+          "font": 0,
+          "color": "000000",
+          "text": "Dale Montgomery"
+        },
+        {
+          "record": "00402f95",
+          "string": "00402960",
+          "font": 0,
+          "color": "000000",
+          "text": "Eric Borseth"
+        },
+        {
+          "record": "00402fa1",
+          "string": "0040296d",
+          "font": 0,
+          "color": "000000",
+          "text": "Greg Martz"
+        },
+        {
+          "record": "00402fad",
+          "string": "00402978",
+          "font": 0,
+          "color": "000000",
+          "text": "Amy Neubauer"
+        },
+        {
+          "record": "00402fb9",
+          "string": "00402985",
+          "font": 0,
+          "color": "000000",
+          "text": "Michelle Hofland"
+        },
+        {
+          "record": "00402fc5",
+          "string": "00402996",
+          "font": 0,
+          "color": "000000",
+          "text": "Ed Clark"
+        },
+        {
+          "record": "00402fd1",
+          "blank_pixel_height": 40,
+          "text": ""
+        },
+        {
+          "record": "00402fdd",
+          "string": "0040299f",
+          "font": 4,
+          "color": "000080",
+          "text": "DirectEssential"
+        },
+        {
+          "record": "00402fe9",
+          "blank_pixel_height": 20,
+          "text": ""
+        },
+        {
+          "record": "00402ff5",
+          "string": "004029af",
+          "font": 0,
+          "color": "000000",
+          "text": "Stephanie Selden"
+        },
+        {
+          "record": "00403001",
+          "string": "004029c0",
+          "font": 0,
+          "color": "000000",
+          "text": "Terri Hendry"
+        },
+        {
+          "record": "0040300d",
+          "blank_pixel_height": 40,
+          "text": ""
+        },
+        {
+          "record": "00403019",
+          "string": "004029cd",
+          "font": 4,
+          "color": "000080",
+          "text": "DirectBosses"
+        },
+        {
+          "record": "00403025",
+          "blank_pixel_height": 20,
+          "text": ""
+        },
+        {
+          "record": "00403031",
+          "string": "004029da",
+          "font": 0,
+          "color": "000000",
+          "text": "Mark Kenworthy"
+        },
+        {
+          "record": "0040303d",
+          "string": "004029e9",
+          "font": 0,
+          "color": "000000",
+          "text": "Darren Muir"
+        },
+        {
+          "record": "00403049",
+          "string": "004029f5",
+          "font": 0,
+          "color": "000000",
+          "text": "Jay Torborg"
+        },
+        {
+          "record": "00403055",
+          "blank_pixel_height": 40,
+          "text": ""
+        }
+      ],
+      "sha256": "5613ab056c35bde5ffdae43bb75ee3d1de50b4a2531630edb8d9dd693c05d3e3"
+    },
+    {
+      "start": "00403061",
+      "end_exclusive": "00403285",
+      "kind": "credits_pointer_list",
+      "evidence": "Native40202a advances list entries and wraps atNULL; all136 record pointers and finalNULL independently verified.",
+      "details": [
+        "00402a01",
+        "00402a0d",
+        "00402a19",
+        "00402a25",
+        "00402a31",
+        "00402a3d",
+        "00402a49",
+        "00402a55",
+        "00402a61",
+        "00402a6d",
+        "00402a79",
+        "00402a85",
+        "00402a91",
+        "00402a9d",
+        "00402aa9",
+        "00402ab5",
+        "00402ac1",
+        "00402acd",
+        "00402ad9",
+        "00402ae5",
+        "00402af1",
+        "00402afd",
+        "00402b09",
+        "00402b15",
+        "00402b21",
+        "00402b2d",
+        "00402b39",
+        "00402b45",
+        "00402b51",
+        "00402b5d",
+        "00402b69",
+        "00402b75",
+        "00402b81",
+        "00402b8d",
+        "00402b99",
+        "00402ba5",
+        "00402bb1",
+        "00402bbd",
+        "00402bc9",
+        "00402bd5",
+        "00402be1",
+        "00402bed",
+        "00402bf9",
+        "00402c05",
+        "00402c11",
+        "00402c1d",
+        "00402c29",
+        "00402c35",
+        "00402c41",
+        "00402c4d",
+        "00402c59",
+        "00402c65",
+        "00402c71",
+        "00402c7d",
+        "00402c89",
+        "00402c95",
+        "00402ca1",
+        "00402cad",
+        "00402cb9",
+        "00402cc5",
+        "00402cd1",
+        "00402cdd",
+        "00402ce9",
+        "00402cf5",
+        "00402d01",
+        "00402d0d",
+        "00402d19",
+        "00402d25",
+        "00402d31",
+        "00402d3d",
+        "00402d49",
+        "00402d55",
+        "00402d61",
+        "00402d6d",
+        "00402d79",
+        "00402d85",
+        "00402d91",
+        "00402d9d",
+        "00402da9",
+        "00402db5",
+        "00402dc1",
+        "00402dcd",
+        "00402dd9",
+        "00402de5",
+        "00402df1",
+        "00402dfd",
+        "00402e09",
+        "00402e15",
+        "00402e21",
+        "00402e2d",
+        "00402e39",
+        "00402e45",
+        "00402e51",
+        "00402e5d",
+        "00402e69",
+        "00402e75",
+        "00402e81",
+        "00402e8d",
+        "00402e99",
+        "00402ea5",
+        "00402eb1",
+        "00402ebd",
+        "00402ec9",
+        "00402ed5",
+        "00402ee1",
+        "00402eed",
+        "00402ef9",
+        "00402f05",
+        "00402f11",
+        "00402f1d",
+        "00402f29",
+        "00402f35",
+        "00402f41",
+        "00402f4d",
+        "00402f59",
+        "00402f65",
+        "00402f71",
+        "00402f7d",
+        "00402f89",
+        "00402f95",
+        "00402fa1",
+        "00402fad",
+        "00402fb9",
+        "00402fc5",
+        "00402fd1",
+        "00402fdd",
+        "00402fe9",
+        "00402ff5",
+        "00403001",
+        "0040300d",
+        "00403019",
+        "00403025",
+        "00403031",
+        "0040303d",
+        "00403049",
+        "00403055",
+        "00000000"
+      ],
+      "sha256": "56cc6f3dcfcfa0ccf6ef31f73eef2defa43043f5bdcb390efe461211945381c6"
+    },
+    {
+      "start": "00403285",
+      "end_exclusive": "00403290",
+      "kind": "int3_alignment",
+      "evidence": "ElevenCC bytes after terminated credits pointer list and before next native routine.",
+      "details": null,
+      "sha256": "3682c0a62515050101266cc639bf81f5d8c5395f49e7da93fcc22603018e0943"
+    },
+    {
+      "start": "0040249f",
+      "end_exclusive": "004024a0",
+      "kind": "int3_alignment",
+      "evidence": "OneCC byte after original RET40249e and before encoded string island.",
+      "details": null,
+      "sha256": "1dd8312636f6a0bf3d21fa2855e63072507453e93a5ced4301b364e91c9d87d6"
+    }
+  ]
+}

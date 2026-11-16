@@ -1,0 +1,122 @@
+[
+  {
+    "module": "devnode2_dll__f025772d17ad",
+    "bookmark": {
+      "address": "1010:0023",
+      "category": "Bad Instruction",
+      "comment": "Could not follow disassembly flow into non-existing memory at 1031:002b (flow from 1010:0023)",
+      "current_instruction": "CALLF 0x1031:002b"
+    },
+    "disposition": "external-additive-import-boundary",
+    "explanation": "Native additive far relocation: KERNEL ordinal91 (InitTask), original offset addendFFFB (-5). The synthetic external layout cannot represent the pre-entry target faithfully; shipped instruction is decoded and dependency bytes are not shipped.",
+    "evidence": [
+      "legacy-native/devnode2_dll__f025772d17ad/exports/disassembly.asm",
+      "legacy-native/devnode2_dll__f025772d17ad/mapped-audit.json"
+    ],
+    "original_relocation": {
+      "file": "original/disc/DirectX/devnode2.dll",
+      "file_offset": 4744,
+      "raw_hex": "0305240001005b00",
+      "original_call_operand_hex": "fbff0000",
+      "segment_index": 3
+    }
+  },
+  {
+    "module": "dsetup16_dll__e6f7d2e60c6c",
+    "bookmark": {
+      "address": "1000:0023",
+      "category": "Bad Instruction",
+      "comment": "Could not follow disassembly flow into non-existing memory at 1031:0037 (flow from 1000:0023)",
+      "current_instruction": "CALLF 0x1031:0037"
+    },
+    "disposition": "external-additive-import-boundary",
+    "explanation": "Native additive far relocation: KERNEL ordinal91 (InitTask), original offset addendFFFB (-5). The synthetic external layout cannot represent the pre-entry target faithfully; shipped instruction is decoded and dependency bytes are not shipped.",
+    "evidence": [
+      "legacy-native/dsetup16_dll__e6f7d2e60c6c/exports/disassembly.asm",
+      "legacy-native/dsetup16_dll__e6f7d2e60c6c/mapped-audit.json"
+    ],
+    "original_relocation": {
+      "file": "original/disc/DirectX/dsetup16.dll",
+      "file_offset": 6826,
+      "raw_hex": "0305240001005b00",
+      "original_call_operand_hex": "fbff0000",
+      "segment_index": 1
+    }
+  },
+  {
+    "module": "dinput_vxd__aec1233d8bf1",
+    "bookmark": {
+      "address": "0010039f",
+      "category": "Bad Instruction",
+      "comment": "Unable to resolve constructor at 0010039f (flow from 00100371)"
+    },
+    "disposition": "superseded-misaligned-flow",
+    "explanation": "Address is inside valid CALL at0010039c; reported source00100371 is inside CMP at00100370. Current Ghidra listing and independent traversal agree on the valid instruction boundaries.",
+    "evidence": [
+      "legacy-native/dinput_vxd__aec1233d8bf1/exports/disassembly.asm",
+      "legacy-native/dinput_vxd__aec1233d8bf1/mapped-audit.json",
+      "legacy-native/dinput_vxd__aec1233d8bf1/independent-flow.asm"
+    ]
+  },
+  {
+    "module": "dinput_vxd__aec1233d8bf1",
+    "bookmark": {
+      "address": "0030014a",
+      "category": "Bad Instruction",
+      "comment": "Failed to disassemble at 0030014a due to conflicting instruction at 0030014e (flow from 00300148)"
+    },
+    "disposition": "inline-service-operand",
+    "explanation": "Four bytes0030014a\u20130030014d encode device0001/service00a2 after INT20 at00300148. They are explicit DWord data; correct fallthrough is0030014e.",
+    "evidence": [
+      "legacy-native/dinput_vxd__aec1233d8bf1/exports/disassembly.asm",
+      "legacy-native/dinput_vxd__aec1233d8bf1/mapped-audit.json",
+      "legacy-native/dinput_vxd__aec1233d8bf1/independent-flow.asm"
+    ]
+  },
+  {
+    "module": "dinput_vxd__aec1233d8bf1",
+    "bookmark": {
+      "address": "00100393",
+      "category": "Bad Instruction",
+      "comment": "Failed to disassemble at 00100393 due to conflicting instruction (flow from 00100393)"
+    },
+    "disposition": "overlapping-x86-paths",
+    "explanation": "Conditional branch targets STC at00100393, which is also the immediate byte of TEST AL,0xf9 at00100392. Both paths return at00100394. Independent traversal retains both; single-address Ghidra listing cannot encode both overlapping instructions. Pseudocode flag-return behavior needs this assembly evidence.",
+    "evidence": [
+      "legacy-native/dinput_vxd__aec1233d8bf1/exports/disassembly.asm",
+      "legacy-native/dinput_vxd__aec1233d8bf1/mapped-audit.json",
+      "legacy-native/dinput_vxd__aec1233d8bf1/independent-flow.asm",
+      "legacy-native/dinput_vxd__aec1233d8bf1/overlapping-instructions.json"
+    ]
+  },
+  {
+    "module": "dsound_vxd__83e77010e7b9",
+    "bookmark": {
+      "address": "00305c45",
+      "category": "Bad Instruction",
+      "comment": "Unable to resolve constructor at 00305c45 (flow from 00305c43)"
+    },
+    "disposition": "superseded-misaligned-flow",
+    "explanation": "Address and reported source00305c43 are inside valid AND ECX,0xfffff000 at00305c42. Current Ghidra listing and independent traversal agree on the valid instruction boundaries.",
+    "evidence": [
+      "legacy-native/dsound_vxd__83e77010e7b9/exports/disassembly.asm",
+      "legacy-native/dsound_vxd__83e77010e7b9/mapped-audit.json",
+      "legacy-native/dsound_vxd__83e77010e7b9/independent-flow.asm"
+    ]
+  },
+  {
+    "module": "vmcpd_nec__4a4d16d9ec42",
+    "bookmark": {
+      "address": "0020006a",
+      "category": "Bad Instruction",
+      "comment": "Failed to disassemble at 0020006a due to conflicting instruction at 0020006e (flow from 00200068)"
+    },
+    "disposition": "inline-service-operand",
+    "explanation": "Four bytes0020006a\u20130020006d encode device0001/service00bf with jump bit8000 after INT20 at00200068. They are explicit DWord data; this is a VxDJmp external tail boundary.",
+    "evidence": [
+      "legacy-native/vmcpd_nec__4a4d16d9ec42/exports/disassembly.asm",
+      "legacy-native/vmcpd_nec__4a4d16d9ec42/mapped-audit.json",
+      "legacy-native/vmcpd_nec__4a4d16d9ec42/independent-flow.asm"
+    ]
+  }
+]

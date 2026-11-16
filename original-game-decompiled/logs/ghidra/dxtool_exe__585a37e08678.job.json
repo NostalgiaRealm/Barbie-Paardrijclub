@@ -1,0 +1,188 @@
+{
+  "id": "dxtool_exe__585a37e08678",
+  "input": "original/disc/DirectX/dxtool.exe",
+  "sha256": "585a37e08678a08e531387179375c216314dd5de9dcc07e6655528d647a69a3e",
+  "rc": 0,
+  "seconds": 14.2,
+  "command": [
+    "systemd-run",
+    "--user",
+    "--scope",
+    "-q",
+    "-p",
+    "MemoryMax=6G",
+    "-p",
+    "MemorySwapMax=0",
+    "env",
+    "GHIDRA_HEADLESS_MAXMEM=2G",
+    "/home/rick/.local/bin/ghidra-headless",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/analysis-projects/dxtool_exe__585a37e08678",
+    "analysis",
+    "-import",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dxtool.exe",
+    "-overwrite",
+    "-scriptPath",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra",
+    "-preScript",
+    "ConfigureAnalysis.java",
+    "standard",
+    "-max-cpu",
+    "4",
+    "-analysisTimeoutPerFile",
+    "7200",
+    "-postScript",
+    "RecoverGaps.java",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/dxtool_exe__585a37e08678",
+    "1",
+    "-postScript",
+    "ExportModule.java",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/dxtool_exe__585a37e08678",
+    "1",
+    "2"
+  ],
+  "signature": {
+    "sha256": "585a37e08678a08e531387179375c216314dd5de9dcc07e6655528d647a69a3e",
+    "scripts": {
+      "ConfigureAnalysis.java": "42d2dfcbdefbe197bc5cc2b94389d141bc4e44e05ce9d9990e40dccfbeb87354",
+      "ExportModule.java": "716a24ffbf56b3fb191213a421dce052b82ddeaab2444b7adcec161f31487856",
+      "RecoverGaps.java": "fbb4836468c74472998d1b7e47ca33dfa348ab73c45d25def56c6301186fc4d6",
+      "SplitNonCode.java": "4c23c733ec9b0279b48c3a2aba0a7fb1a751653cad78d52b633bd51524c4020e"
+    },
+    "analysis_mode": "standard"
+  },
+  "complete_export": true,
+  "summary": {
+    "program": "dxtool.exe",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "windows",
+    "image_base": "00400000",
+    "ghidra_version": "12.1.4",
+    "functions": 152,
+    "decompiled": 152,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 227,
+    "instructions": 5560,
+    "executable_bytes": 17408,
+    "executable_bytes_without_instructions": 855,
+    "gap_padding_bytes": 780,
+    "gap_defined_data_bytes": 75,
+    "gap_ambiguous_bytes": 0,
+    "instruction_bytes_outside_functions": 4,
+    "unreachable_after_noreturn_regions": 0,
+    "unreachable_after_noreturn_bytes": 0,
+    "error_bookmarks": 0
+  },
+  "initial_summary": {
+    "program": "dxtool.exe",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "windows",
+    "image_base": "00400000",
+    "ghidra_version": "12.1.4",
+    "functions": 152,
+    "decompiled": 152,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 227,
+    "instructions": 5560,
+    "executable_bytes": 17408,
+    "executable_bytes_without_instructions": 855,
+    "gap_padding_bytes": 780,
+    "gap_defined_data_bytes": 0,
+    "gap_ambiguous_bytes": 20,
+    "instruction_bytes_outside_functions": 4,
+    "unreachable_after_noreturn_regions": 1,
+    "unreachable_after_noreturn_bytes": 4,
+    "error_bookmarks": 0
+  },
+  "post_corrections": [
+    {
+      "tag": "compiler-data",
+      "input_snapshots": [
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/compiler-data/dxtool_exe__585a37e08678/data-ranges.tsv",
+          "snapshot": "correction-inputs/data-0-data-ranges.tsv",
+          "sha256": "8c64973b3fd083a3370100ca1ff1eca9efdb11558f3083200f22f7af5a8bfd8a"
+        }
+      ],
+      "inputs": {
+        "data": [
+          "inventory/compiler-data/dxtool_exe__585a37e08678/data-ranges.tsv"
+        ],
+        "code": [],
+        "seeds": null
+      },
+      "log": "logs/ghidra/dxtool_exe__585a37e08678.compiler-data.log",
+      "summary": {
+        "program": "dxtool.exe",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "00400000",
+        "ghidra_version": "12.1.4",
+        "functions": 152,
+        "decompiled": 152,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 227,
+        "instructions": 5560,
+        "executable_bytes": 17408,
+        "executable_bytes_without_instructions": 855,
+        "gap_padding_bytes": 780,
+        "gap_defined_data_bytes": 75,
+        "gap_ambiguous_bytes": 0,
+        "instruction_bytes_outside_functions": 4,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 0
+      }
+    },
+    {
+      "tag": "native-zero-memory-abi",
+      "input_snapshots": [
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/zero-memory-abi/dxtool_exe__585a37e08678.tsv",
+          "snapshot": "correction-inputs/call-prototypes-0-dxtool_exe__585a37e08678.tsv",
+          "sha256": "696aeebc78df1dbcc4ed6e83593f504bcc668c4dd83a407462f0a1ed5f6362e3"
+        }
+      ],
+      "inputs": {
+        "call_prototypes": [
+          "inventory/zero-memory-abi/dxtool_exe__585a37e08678.tsv"
+        ],
+        "graph": [],
+        "manual_calls": [],
+        "jumps": [],
+        "data": [],
+        "code": [],
+        "seeds": null
+      },
+      "log": "logs/ghidra/dxtool_exe__585a37e08678.native-zero-memory-abi.log",
+      "summary": {
+        "program": "dxtool.exe",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "00400000",
+        "ghidra_version": "12.1.4",
+        "functions": 152,
+        "decompiled": 152,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 227,
+        "instructions": 5560,
+        "executable_bytes": 17408,
+        "executable_bytes_without_instructions": 855,
+        "gap_padding_bytes": 780,
+        "gap_defined_data_bytes": 75,
+        "gap_ambiguous_bytes": 0,
+        "instruction_bytes_outside_functions": 4,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 0
+      }
+    }
+  ]
+}

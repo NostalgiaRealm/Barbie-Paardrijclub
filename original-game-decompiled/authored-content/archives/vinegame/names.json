@@ -1,0 +1,811 @@
+{
+  "types": [
+    {
+      "type": "mCTy",
+      "unknown_u32": 0,
+      "name_count": 1
+    },
+    {
+      "type": "HCAn",
+      "unknown_u32": 0,
+      "name_count": 42
+    },
+    {
+      "type": "SMK2",
+      "unknown_u32": 0,
+      "name_count": 33
+    },
+    {
+      "type": "SMAK",
+      "unknown_u32": 0,
+      "name_count": 2
+    },
+    {
+      "type": "SMKI",
+      "unknown_u32": 0,
+      "name_count": 2
+    },
+    {
+      "type": "WAVE",
+      "unknown_u32": 0,
+      "name_count": 13
+    },
+    {
+      "type": "Canv",
+      "unknown_u32": 0,
+      "name_count": 17
+    },
+    {
+      "type": "BLIT",
+      "unknown_u32": 0,
+      "name_count": 17
+    }
+  ],
+  "names": [
+    {
+      "type": "mCTy",
+      "id": 4294966185,
+      "name": "Untitled",
+      "metadata_offset": 14
+    },
+    {
+      "type": "HCAn",
+      "id": 0,
+      "name": "exit_bgVine",
+      "metadata_offset": 37
+    },
+    {
+      "type": "HCAn",
+      "id": 1,
+      "name": "exit_yesVine",
+      "metadata_offset": 53
+    },
+    {
+      "type": "HCAn",
+      "id": 2,
+      "name": "exit_noVine",
+      "metadata_offset": 70
+    },
+    {
+      "type": "HCAn",
+      "id": 3,
+      "name": "exit_creditsVine",
+      "metadata_offset": 86
+    },
+    {
+      "type": "HCAn",
+      "id": 4,
+      "name": "help",
+      "metadata_offset": 107
+    },
+    {
+      "type": "HCAn",
+      "id": 5,
+      "name": "home",
+      "metadata_offset": 116
+    },
+    {
+      "type": "HCAn",
+      "id": 6,
+      "name": "camera",
+      "metadata_offset": 125
+    },
+    {
+      "type": "HCAn",
+      "id": 7,
+      "name": "pager",
+      "metadata_offset": 136
+    },
+    {
+      "type": "HCAn",
+      "id": 8,
+      "name": "map",
+      "metadata_offset": 146
+    },
+    {
+      "type": "HCAn",
+      "id": 9,
+      "name": "saddlebag",
+      "metadata_offset": 154
+    },
+    {
+      "type": "HCAn",
+      "id": 10,
+      "name": "quit",
+      "metadata_offset": 168
+    },
+    {
+      "type": "HCAn",
+      "id": 11,
+      "name": "vines",
+      "metadata_offset": 177
+    },
+    {
+      "type": "HCAn",
+      "id": 12,
+      "name": "vines2",
+      "metadata_offset": 187
+    },
+    {
+      "type": "HCAn",
+      "id": 13,
+      "name": "gameBarbie",
+      "metadata_offset": 198
+    },
+    {
+      "type": "HCAn",
+      "id": 14,
+      "name": "blue2flower",
+      "metadata_offset": 213
+    },
+    {
+      "type": "HCAn",
+      "id": 15,
+      "name": "blueflower1",
+      "metadata_offset": 229
+    },
+    {
+      "type": "HCAn",
+      "id": 16,
+      "name": "blueflower2",
+      "metadata_offset": 245
+    },
+    {
+      "type": "HCAn",
+      "id": 17,
+      "name": "blueflower3",
+      "metadata_offset": 261
+    },
+    {
+      "type": "HCAn",
+      "id": 18,
+      "name": "vinecursor",
+      "metadata_offset": 277
+    },
+    {
+      "type": "HCAn",
+      "id": 19,
+      "name": "gameFlaps",
+      "metadata_offset": 292
+    },
+    {
+      "type": "HCAn",
+      "id": 20,
+      "name": "green2flower",
+      "metadata_offset": 306
+    },
+    {
+      "type": "HCAn",
+      "id": 21,
+      "name": "greenflower1",
+      "metadata_offset": 323
+    },
+    {
+      "type": "HCAn",
+      "id": 22,
+      "name": "greenflower2",
+      "metadata_offset": 340
+    },
+    {
+      "type": "HCAn",
+      "id": 23,
+      "name": "greenflower3",
+      "metadata_offset": 357
+    },
+    {
+      "type": "HCAn",
+      "id": 24,
+      "name": "indigoflower1",
+      "metadata_offset": 374
+    },
+    {
+      "type": "HCAn",
+      "id": 25,
+      "name": "indigoflower2",
+      "metadata_offset": 392
+    },
+    {
+      "type": "HCAn",
+      "id": 26,
+      "name": "indigoflower3",
+      "metadata_offset": 410
+    },
+    {
+      "type": "HCAn",
+      "id": 27,
+      "name": "orangeflower1",
+      "metadata_offset": 428
+    },
+    {
+      "type": "HCAn",
+      "id": 28,
+      "name": "orangeflower2",
+      "metadata_offset": 446
+    },
+    {
+      "type": "HCAn",
+      "id": 29,
+      "name": "orangeflower3",
+      "metadata_offset": 464
+    },
+    {
+      "type": "HCAn",
+      "id": 30,
+      "name": "redflower1",
+      "metadata_offset": 482
+    },
+    {
+      "type": "HCAn",
+      "id": 31,
+      "name": "redflower2",
+      "metadata_offset": 497
+    },
+    {
+      "type": "HCAn",
+      "id": 32,
+      "name": "redflower3",
+      "metadata_offset": 512
+    },
+    {
+      "type": "HCAn",
+      "id": 33,
+      "name": "vinegame background",
+      "metadata_offset": 527
+    },
+    {
+      "type": "HCAn",
+      "id": 34,
+      "name": "violet2flower",
+      "metadata_offset": 551
+    },
+    {
+      "type": "HCAn",
+      "id": 35,
+      "name": "violetflower1",
+      "metadata_offset": 569
+    },
+    {
+      "type": "HCAn",
+      "id": 36,
+      "name": "violetflower2",
+      "metadata_offset": 587
+    },
+    {
+      "type": "HCAn",
+      "id": 37,
+      "name": "violetflower3",
+      "metadata_offset": 605
+    },
+    {
+      "type": "HCAn",
+      "id": 38,
+      "name": "yellow2flower",
+      "metadata_offset": 623
+    },
+    {
+      "type": "HCAn",
+      "id": 39,
+      "name": "yellowflower1",
+      "metadata_offset": 641
+    },
+    {
+      "type": "HCAn",
+      "id": 40,
+      "name": "yellowflower2",
+      "metadata_offset": 659
+    },
+    {
+      "type": "HCAn",
+      "id": 41,
+      "name": "yellowflower3",
+      "metadata_offset": 677
+    },
+    {
+      "type": "SMK2",
+      "id": 4,
+      "name": "help",
+      "metadata_offset": 705
+    },
+    {
+      "type": "SMK2",
+      "id": 5,
+      "name": "home",
+      "metadata_offset": 714
+    },
+    {
+      "type": "SMK2",
+      "id": 6,
+      "name": "camera",
+      "metadata_offset": 723
+    },
+    {
+      "type": "SMK2",
+      "id": 7,
+      "name": "pager",
+      "metadata_offset": 734
+    },
+    {
+      "type": "SMK2",
+      "id": 9,
+      "name": "saddlebag",
+      "metadata_offset": 744
+    },
+    {
+      "type": "SMK2",
+      "id": 11,
+      "name": "gameBarbie",
+      "metadata_offset": 758
+    },
+    {
+      "type": "SMK2",
+      "id": 12,
+      "name": "blue2flower",
+      "metadata_offset": 773
+    },
+    {
+      "type": "SMK2",
+      "id": 13,
+      "name": "blueflower1",
+      "metadata_offset": 789
+    },
+    {
+      "type": "SMK2",
+      "id": 14,
+      "name": "blueflower2",
+      "metadata_offset": 805
+    },
+    {
+      "type": "SMK2",
+      "id": 15,
+      "name": "blueflower3",
+      "metadata_offset": 821
+    },
+    {
+      "type": "SMK2",
+      "id": 16,
+      "name": "vinecursor",
+      "metadata_offset": 837
+    },
+    {
+      "type": "SMK2",
+      "id": 17,
+      "name": "gameFlaps",
+      "metadata_offset": 852
+    },
+    {
+      "type": "SMK2",
+      "id": 18,
+      "name": "green2flower",
+      "metadata_offset": 866
+    },
+    {
+      "type": "SMK2",
+      "id": 19,
+      "name": "greenflower1",
+      "metadata_offset": 883
+    },
+    {
+      "type": "SMK2",
+      "id": 20,
+      "name": "greenflower2",
+      "metadata_offset": 900
+    },
+    {
+      "type": "SMK2",
+      "id": 21,
+      "name": "greenflower3",
+      "metadata_offset": 917
+    },
+    {
+      "type": "SMK2",
+      "id": 22,
+      "name": "indigoflower1",
+      "metadata_offset": 934
+    },
+    {
+      "type": "SMK2",
+      "id": 23,
+      "name": "indigoflower2",
+      "metadata_offset": 952
+    },
+    {
+      "type": "SMK2",
+      "id": 24,
+      "name": "indigoflower3",
+      "metadata_offset": 970
+    },
+    {
+      "type": "SMK2",
+      "id": 25,
+      "name": "orangeflower1",
+      "metadata_offset": 988
+    },
+    {
+      "type": "SMK2",
+      "id": 26,
+      "name": "orangeflower2",
+      "metadata_offset": 1006
+    },
+    {
+      "type": "SMK2",
+      "id": 27,
+      "name": "orangeflower3",
+      "metadata_offset": 1024
+    },
+    {
+      "type": "SMK2",
+      "id": 28,
+      "name": "redflower1",
+      "metadata_offset": 1042
+    },
+    {
+      "type": "SMK2",
+      "id": 29,
+      "name": "redflower2",
+      "metadata_offset": 1057
+    },
+    {
+      "type": "SMK2",
+      "id": 30,
+      "name": "redflower3",
+      "metadata_offset": 1072
+    },
+    {
+      "type": "SMK2",
+      "id": 31,
+      "name": "violet2flower",
+      "metadata_offset": 1087
+    },
+    {
+      "type": "SMK2",
+      "id": 32,
+      "name": "violetflower1",
+      "metadata_offset": 1105
+    },
+    {
+      "type": "SMK2",
+      "id": 33,
+      "name": "violetflower2",
+      "metadata_offset": 1123
+    },
+    {
+      "type": "SMK2",
+      "id": 34,
+      "name": "violetflower3",
+      "metadata_offset": 1141
+    },
+    {
+      "type": "SMK2",
+      "id": 35,
+      "name": "yellow2flower",
+      "metadata_offset": 1159
+    },
+    {
+      "type": "SMK2",
+      "id": 36,
+      "name": "yellowflower1",
+      "metadata_offset": 1177
+    },
+    {
+      "type": "SMK2",
+      "id": 37,
+      "name": "yellowflower2",
+      "metadata_offset": 1195
+    },
+    {
+      "type": "SMK2",
+      "id": 38,
+      "name": "yellowflower3",
+      "metadata_offset": 1213
+    },
+    {
+      "type": "SMAK",
+      "id": 0,
+      "name": "vines",
+      "metadata_offset": 1241
+    },
+    {
+      "type": "SMAK",
+      "id": 1,
+      "name": "vines2",
+      "metadata_offset": 1251
+    },
+    {
+      "type": "SMKI",
+      "id": 0,
+      "name": "vines",
+      "metadata_offset": 1272
+    },
+    {
+      "type": "SMKI",
+      "id": 1,
+      "name": "vines2",
+      "metadata_offset": 1282
+    },
+    {
+      "type": "WAVE",
+      "id": 0,
+      "name": "DB03029",
+      "metadata_offset": 1303
+    },
+    {
+      "type": "WAVE",
+      "id": 1,
+      "name": "db03030",
+      "metadata_offset": 1315
+    },
+    {
+      "type": "WAVE",
+      "id": 2,
+      "name": "db03052",
+      "metadata_offset": 1327
+    },
+    {
+      "type": "WAVE",
+      "id": 3,
+      "name": "DB03053",
+      "metadata_offset": 1339
+    },
+    {
+      "type": "WAVE",
+      "id": 4,
+      "name": "DB04068",
+      "metadata_offset": 1351
+    },
+    {
+      "type": "WAVE",
+      "id": 5,
+      "name": "db0178",
+      "metadata_offset": 1363
+    },
+    {
+      "type": "WAVE",
+      "id": 6,
+      "name": "Db0179",
+      "metadata_offset": 1374
+    },
+    {
+      "type": "WAVE",
+      "id": 7,
+      "name": "Db0180",
+      "metadata_offset": 1385
+    },
+    {
+      "type": "WAVE",
+      "id": 8,
+      "name": "Db0183",
+      "metadata_offset": 1396
+    },
+    {
+      "type": "WAVE",
+      "id": 9,
+      "name": "horseshoe",
+      "metadata_offset": 1407
+    },
+    {
+      "type": "WAVE",
+      "id": 10,
+      "name": "null",
+      "metadata_offset": 1421
+    },
+    {
+      "type": "WAVE",
+      "id": 11,
+      "name": "tugvine",
+      "metadata_offset": 1430
+    },
+    {
+      "type": "WAVE",
+      "id": 12,
+      "name": "db9021",
+      "metadata_offset": 1442
+    },
+    {
+      "type": "Canv",
+      "id": 0,
+      "name": "vinegame background",
+      "metadata_offset": 1463
+    },
+    {
+      "type": "Canv",
+      "id": 1,
+      "name": "exit_bgVine_1",
+      "metadata_offset": 1487
+    },
+    {
+      "type": "Canv",
+      "id": 2,
+      "name": "exit_creditsVine_1",
+      "metadata_offset": 1505
+    },
+    {
+      "type": "Canv",
+      "id": 3,
+      "name": "exit_creditsVine_2",
+      "metadata_offset": 1528
+    },
+    {
+      "type": "Canv",
+      "id": 4,
+      "name": "exit_creditsVine_3",
+      "metadata_offset": 1551
+    },
+    {
+      "type": "Canv",
+      "id": 5,
+      "name": "exit_noVine_1",
+      "metadata_offset": 1574
+    },
+    {
+      "type": "Canv",
+      "id": 6,
+      "name": "exit_noVine_2",
+      "metadata_offset": 1592
+    },
+    {
+      "type": "Canv",
+      "id": 7,
+      "name": "exit_noVine_3",
+      "metadata_offset": 1610
+    },
+    {
+      "type": "Canv",
+      "id": 8,
+      "name": "exit_yesVine_1",
+      "metadata_offset": 1628
+    },
+    {
+      "type": "Canv",
+      "id": 9,
+      "name": "exit_yesVine_2",
+      "metadata_offset": 1647
+    },
+    {
+      "type": "Canv",
+      "id": 10,
+      "name": "exit_yesVine_3",
+      "metadata_offset": 1666
+    },
+    {
+      "type": "Canv",
+      "id": 11,
+      "name": "map_1",
+      "metadata_offset": 1685
+    },
+    {
+      "type": "Canv",
+      "id": 12,
+      "name": "map_2",
+      "metadata_offset": 1695
+    },
+    {
+      "type": "Canv",
+      "id": 13,
+      "name": "map_3",
+      "metadata_offset": 1705
+    },
+    {
+      "type": "Canv",
+      "id": 14,
+      "name": "quit_1",
+      "metadata_offset": 1715
+    },
+    {
+      "type": "Canv",
+      "id": 15,
+      "name": "quit_2",
+      "metadata_offset": 1726
+    },
+    {
+      "type": "Canv",
+      "id": 16,
+      "name": "quit_3",
+      "metadata_offset": 1737
+    },
+    {
+      "type": "BLIT",
+      "id": 0,
+      "name": "vinegame background_1",
+      "metadata_offset": 1758
+    },
+    {
+      "type": "BLIT",
+      "id": 1,
+      "name": "exit_bgVine_1",
+      "metadata_offset": 1784
+    },
+    {
+      "type": "BLIT",
+      "id": 2,
+      "name": "exit_creditsVine_1",
+      "metadata_offset": 1802
+    },
+    {
+      "type": "BLIT",
+      "id": 3,
+      "name": "exit_creditsVine_2",
+      "metadata_offset": 1825
+    },
+    {
+      "type": "BLIT",
+      "id": 4,
+      "name": "exit_creditsVine_3",
+      "metadata_offset": 1848
+    },
+    {
+      "type": "BLIT",
+      "id": 5,
+      "name": "exit_noVine_1",
+      "metadata_offset": 1871
+    },
+    {
+      "type": "BLIT",
+      "id": 6,
+      "name": "exit_noVine_2",
+      "metadata_offset": 1889
+    },
+    {
+      "type": "BLIT",
+      "id": 7,
+      "name": "exit_noVine_3",
+      "metadata_offset": 1907
+    },
+    {
+      "type": "BLIT",
+      "id": 8,
+      "name": "exit_yesVine_1",
+      "metadata_offset": 1925
+    },
+    {
+      "type": "BLIT",
+      "id": 9,
+      "name": "exit_yesVine_2",
+      "metadata_offset": 1944
+    },
+    {
+      "type": "BLIT",
+      "id": 10,
+      "name": "exit_yesVine_3",
+      "metadata_offset": 1963
+    },
+    {
+      "type": "BLIT",
+      "id": 11,
+      "name": "map_1",
+      "metadata_offset": 1982
+    },
+    {
+      "type": "BLIT",
+      "id": 12,
+      "name": "map_2",
+      "metadata_offset": 1992
+    },
+    {
+      "type": "BLIT",
+      "id": 13,
+      "name": "map_3",
+      "metadata_offset": 2002
+    },
+    {
+      "type": "BLIT",
+      "id": 14,
+      "name": "quit_1",
+      "metadata_offset": 2012
+    },
+    {
+      "type": "BLIT",
+      "id": 15,
+      "name": "quit_2",
+      "metadata_offset": 2023
+    },
+    {
+      "type": "BLIT",
+      "id": 16,
+      "name": "quit_3",
+      "metadata_offset": 2034
+    }
+  ],
+  "parsed_bytes": 2045,
+  "trailing_bytes": 87,
+  "trailing_hex": "696e655f320000000a0e657869745f79657356696e655f330000000b056d61705f310000000c056d61705f320000000d056d61705f330000000e06717569745f310000000f06717569745f320000001006717569745f33"
+}

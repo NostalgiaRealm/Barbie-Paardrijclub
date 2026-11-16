@@ -1,0 +1,35 @@
+
+/* ==== __write @ 54458fb0 ==== 
+ * signature: int __cdecl __write(int _FileHandle, void * _Buf, uint _MaxCharCount)
+ * body: 54458fb0-54459027
+ * note: Library Function - Single Match  __write  Library: Visual Studio 1998 Release
+ */
+
+/* Library Function - Single Match
+    __write
+   
+   Library: Visual Studio 1998 Release */
+
+int __cdecl __write(int _FileHandle,void *_Buf,uint _MaxCharCount)
+
+{
+  int iVar1;
+  int *piVar2;
+  ulong *puVar3;
+  
+  if (((uint)_FileHandle < DAT_5445fee0) &&
+     ((*(byte *)(*(int *)((int)&DAT_5445fef0 + ((int)(_FileHandle & 0xffffffe7U) >> 3)) + 4 +
+                (_FileHandle & 0x1fU) * 0x24) & 1) != 0)) {
+    __lock_fhandle(_FileHandle);
+    iVar1 = __write_lk(_FileHandle,_Buf,_MaxCharCount);
+    __unlock_fhandle(_FileHandle);
+    return iVar1;
+  }
+  piVar2 = FUN_54458ad0();
+  *piVar2 = 9;
+  puVar3 = FUN_54458ae0();
+  *puVar3 = 0;
+  return -1;
+}
+
+

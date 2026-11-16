@@ -1,0 +1,543 @@
+2026-11-13 18:00:27 INFO  (LoggingInitialization) Using log config file: jar:file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-11-13 18:00:27 INFO  (LoggingInitialization) Using log file: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/devnode2_dll__f025772d17ad/ghidra.log  
+2026-11-13 18:00:27 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-11-13 18:00:27 INFO  (Preferences) Loading user preferences: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/settings/ghidra/ghidra_12.1.4_PUBLIC/preferences  
+2026-11-13 18:00:27 INFO  (ClassSearcher) Searching for classes...  
+2026-11-13 18:00:28 INFO  (ClassSearcher) Class search complete (755 ms)  
+2026-11-13 18:00:28 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-11-13 18:00:28 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-11-13 18:00:28 INFO  (SecureRandomFactory) Random Number Generator initialization complete: NativePRNGNonBlocking  
+2026-11-13 18:00:28 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-11-13 18:00:28 INFO  (AnalyzeHeadless) Headless startup complete (1534 ms)  
+2026-11-13 18:00:28 INFO  (ClassSearcher) Class searcher loaded 59 extension points (20 false positives)  
+2026-11-13 18:00:28 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_lx_loader/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts  
+2026-11-13 18:00:28 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-11-13 18:00:28 INFO  (HeadlessAnalyzer) Creating project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/devnode2_dll__f025772d17ad  
+2026-11-13 18:00:28 INFO  (DefaultProject) Creating project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/devnode2_dll__f025772d17ad  
+2026-11-13 18:00:29 INFO  (HeadlessAnalyzer) REPORT: Processing input files:   
+2026-11-13 18:00:29 INFO  (HeadlessAnalyzer)      project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/devnode2_dll__f025772d17ad  
+2026-11-13 18:00:29 INFO  (HeadlessAnalyzer) IMPORTING: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/devnode2.dll  
+2026-11-13 18:00:29 DEBUG (PortableExecutable) Expected InvalidNTHeaderException, ignoring  
+2026-11-13 18:00:29 INFO  (ProgramLoader) Using Loader: New Executable (NE)  
+2026-11-13 18:00:29 INFO  (ProgramLoader) Using Language/Compiler: x86:LE:16:Protected Mode:default  
+2026-11-13 18:00:29 INFO  (ProgramLoader) Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64]  
+2026-11-13 18:00:30 INFO  (ProgramLoader) Additional info:
+Loading file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/devnode2.dll?MD5=58a3d9c51354f3d0996523409c3aee81...
+------------------------------------------------
+
+Searching 7 paths for library KERNEL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library USER...
+Library not found.
+------------------------------------------------
+
+Applying /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/kernel.exports
+Unable to locate symbol [Ordinal_651] in [/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/kernel.exports]. Please verify the version is correct.
+Applying /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/user.exports
+Linking the External Programs of 'devnode2.dll' to imported libraries...
+  [KERNEL] -> not found in project
+  [USER] -> not found in project
+------------------------------------------------
+
+  
+2026-11-13 18:00:30 INFO  (HeadlessAnalyzer) IMPORTING: Loaded 0 additional files  
+2026-11-13 18:00:30 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/devnode2.dll  
+2026-11-13 18:00:30 DEBUG (FidAnalyzer) No FID Libraries apply for language x86:LE:16:Protected Mode  
+2026-11-13 18:00:30 INFO  (PackedDatabaseCache) Packed database cache: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/cache/ghidra/packed-db-cache  
+2026-11-13 18:00:30 DEBUG (PackedDatabaseCache) Using cached packed database: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/typeinfo/generic/generic_clib.gdt  
+2026-11-13 18:00:31 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: generic_clib  
+2026-11-13 18:00:31 INFO  (AutoAnalysisManager) -----------------------------------------------------
+    ASCII Strings                              0.211 secs
+    Apply Data Archives                        0.600 secs
+    Call Convention ID                         0.001 secs
+    Call-Fixup Installer                       0.002 secs
+    Create Address Tables                      0.003 secs
+    Create Function                            0.013 secs
+    Data Reference                             0.000 secs
+    Decompiler Switch Analysis                 0.014 secs
+    Demangler GNU                              0.012 secs
+    Disassemble                                0.001 secs
+    Disassemble Entry Points                   0.127 secs
+    Embedded Media                             0.007 secs
+    External Entry References                  0.000 secs
+    Function ID                                0.009 secs
+    Function Start Search                      0.002 secs
+    Non-Returning Functions - Discovered       0.004 secs
+    Reference                                  0.004 secs
+    Scalar Operand References                  0.011 secs
+    Segmented X86 Calling Conventions          0.002 secs
+    Shared Return Calls                        0.007 secs
+    Stack                                      0.067 secs
+    Subroutine References                      0.003 secs
+    X86 Function Callee Purge                  0.008 secs
+    x86 Constant Reference Analyzer            0.070 secs
+-----------------------------------------------------
+     Total Time   1 secs
+-----------------------------------------------------
+  
+2026-11-13 18:00:31 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/devnode2.dll  
+2026-11-13 18:00:31 INFO  (HeadlessAnalyzer) REPORT: Execute script: ExportModule.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/devnode2_dll__f025772d17ad/exports' '1' '1'   
+2026-11-13 18:00:31 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/ExportModule.java  
+2026-11-13 18:00:31 WARN  (DecompileCallback) Decompiling 1030:0000, pcode error at 1030:0000: Unable to disassemble EXTERNAL block location: 1030:0000  
+2026-11-13 18:00:31 WARN  (DecompileCallback) Decompiling 1030:0004, pcode error at 1030:0004: Unable to disassemble EXTERNAL block location: 1030:0004  
+2026-11-13 18:00:31 WARN  (DecompileCallback) Decompiling 1030:0008, pcode error at 1030:0008: Unable to disassemble EXTERNAL block location: 1030:0008  
+2026-11-13 18:00:31 WARN  (DecompileCallback) Decompiling 1030:000c, pcode error at 1030:000c: Unable to disassemble EXTERNAL block location: 1030:000c  
+2026-11-13 18:00:31 WARN  (DecompileCallback) Decompiling 1030:0010, pcode error at 1030:0010: Unable to disassemble EXTERNAL block location: 1030:0010  
+2026-11-13 18:00:31 WARN  (DecompileCallback) Decompiling 1030:0014, pcode error at 1030:0014: Unable to disassemble EXTERNAL block location: 1030:0014  
+2026-11-13 18:00:31 WARN  (DecompileCallback) Decompiling 1030:0018, pcode error at 1030:0018: Unable to disassemble EXTERNAL block location: 1030:0018  
+2026-11-13 18:00:31 WARN  (DecompileCallback) Decompiling 1030:001c, pcode error at 1030:001c: Unable to disassemble EXTERNAL block location: 1030:001c  
+2026-11-13 18:00:31 WARN  (DecompileCallback) Decompiling 1030:0020, pcode error at 1030:0020: Unable to disassemble EXTERNAL block location: 1030:0020  
+2026-11-13 18:00:31 WARN  (DecompileCallback) Decompiling 1030:0024, pcode error at 1030:0024: Unable to disassemble EXTERNAL block location: 1030:0024  
+2026-11-13 18:00:31 WARN  (DecompileCallback) Decompiling 1030:0028, pcode error at 1030:0028: Unable to disassemble EXTERNAL block location: 1030:0028  
+2026-11-13 18:00:31 WARN  (DecompileCallback) Decompiling 1030:002c, pcode error at 1030:002c: Unable to disassemble EXTERNAL block location: 1030:002c  
+2026-11-13 18:00:31 WARN  (DecompileCallback) Decompiling 1030:0030, pcode error at 1030:0030: Unable to disassemble EXTERNAL block location: 1030:0030  
+2026-11-13 18:00:31 WARN  (DecompileCallback) Decompiling 1030:0034, pcode error at 1030:0034: Unable to disassemble EXTERNAL block location: 1030:0034  
+2026-11-13 18:00:31 WARN  (DecompileCallback) Decompiling 1030:0038, pcode error at 1030:0038: Unable to disassemble EXTERNAL block location: 1030:0038  
+2026-11-13 18:00:31 WARN  (DecompileCallback) Decompiling 1030:003c, pcode error at 1030:003c: Unable to disassemble EXTERNAL block location: 1030:003c  
+2026-11-13 18:00:31 WARN  (DecompileCallback) Decompiling 1030:0040, pcode error at 1030:0040: Unable to disassemble EXTERNAL block location: 1030:0040  
+2026-11-13 18:00:31 WARN  (DecompileCallback) Decompiling 1030:0044, pcode error at 1030:0044: Unable to disassemble EXTERNAL block location: 1030:0044  
+2026-11-13 18:00:31 WARN  (DecompileCallback) Decompiling 1030:0048, pcode error at 1030:0048: Unable to disassemble EXTERNAL block location: 1030:0048  
+2026-11-13 18:00:31 WARN  (DecompileCallback) Decompiling 1030:004c, pcode error at 1030:004c: Unable to disassemble EXTERNAL block location: 1030:004c  
+2026-11-13 18:00:31 INFO  (GhidraScript) ExportModule.java> EXPORT COMPLETE functions=50 decompiled=50 assembly_only=0 out=/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/devnode2_dll__f025772d17ad/exports  
+2026-11-13 18:00:31 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/devnode2.dll  
+2026-11-13 18:00:31 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/devnode2.dll  
+2026-11-13 18:00:31 INFO  (LocalFileSystem) /devnode2.dll: file created (rick)  
+2026-11-13 18:00:31 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for: /devnode2.dll (devnode2_dll__f025772d17ad:/devnode2.dll)  
+2026-11-13 18:00:31 INFO  (HeadlessAnalyzer) REPORT: Import succeeded  
+2026-11-13 18:06:52 INFO  (LoggingInitialization) Using log config file: jar:file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-11-13 18:06:52 INFO  (LoggingInitialization) Using log file: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/devnode2_dll__f025772d17ad/ghidra.log  
+2026-11-13 18:06:52 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-11-13 18:06:52 INFO  (Preferences) Loading user preferences: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/settings/ghidra/ghidra_12.1.4_PUBLIC/preferences  
+2026-11-13 18:06:52 INFO  (ClassSearcher) Searching for classes...  
+2026-11-13 18:06:52 INFO  (ClassSearcher) Class search complete (853 ms)  
+2026-11-13 18:06:53 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-11-13 18:06:53 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-11-13 18:06:53 INFO  (SecureRandomFactory) Random Number Generator initialization complete: NativePRNGNonBlocking  
+2026-11-13 18:06:53 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-11-13 18:06:53 INFO  (AnalyzeHeadless) Headless startup complete (1739 ms)  
+2026-11-13 18:06:53 INFO  (ClassSearcher) Class searcher loaded 59 extension points (20 false positives)  
+2026-11-13 18:06:53 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_lx_loader/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts  
+2026-11-13 18:06:53 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-11-13 18:06:53 INFO  (HeadlessAnalyzer) Opening existing project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/devnode2_dll__f025772d17ad  
+2026-11-13 18:06:53 INFO  (HeadlessProject) Opening project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/devnode2_dll__f025772d17ad  
+2026-11-13 18:06:54 INFO  (HeadlessAnalyzer) REPORT: Processing project file: /devnode2.dll  
+2026-11-13 18:06:54 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: /devnode2.dll  
+2026-11-13 18:06:55 DEBUG (FidAnalyzer) No FID Libraries apply for language x86:LE:16:Protected Mode  
+2026-11-13 18:06:55 INFO  (PackedDatabaseCache) Packed database cache: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/cache/ghidra/packed-db-cache  
+2026-11-13 18:06:55 DEBUG (PackedDatabaseCache) Using cached packed database: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/typeinfo/generic/generic_clib.gdt  
+2026-11-13 18:06:55 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: generic_clib  
+2026-11-13 18:06:55 INFO  (AutoAnalysisManager) -----------------------------------------------------
+    ASCII Strings                              0.206 secs
+    Apply Data Archives                        0.608 secs
+    Call Convention ID                         0.001 secs
+    Call-Fixup Installer                       0.004 secs
+    Create Address Tables                      0.005 secs
+    Create Function                            0.000 secs
+    Data Reference                             0.003 secs
+    Decompiler Switch Analysis                 0.003 secs
+    Demangler GNU                              0.012 secs
+    Disassemble Entry Points                   0.024 secs
+    Embedded Media                             0.006 secs
+    External Entry References                  0.001 secs
+    Function ID                                0.011 secs
+    Function Start Search                      0.010 secs
+    Non-Returning Functions - Discovered       0.012 secs
+    Reference                                  0.005 secs
+    Scalar Operand References                  0.023 secs
+    Segmented X86 Calling Conventions          0.006 secs
+    Shared Return Calls                        0.011 secs
+    Stack                                      0.034 secs
+    Subroutine References                      0.012 secs
+    X86 Function Callee Purge                  0.003 secs
+    x86 Constant Reference Analyzer            0.104 secs
+-----------------------------------------------------
+     Total Time   1 secs
+-----------------------------------------------------
+  
+2026-11-13 18:06:55 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: /devnode2.dll  
+2026-11-13 18:06:55 INFO  (HeadlessAnalyzer) REPORT: Execute script: legacy_native_recover_ne.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/devnode2_dll__f025772d17ad/exports' '1'   
+2026-11-13 18:06:57 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_recover_ne.java  
+2026-11-13 18:06:57 INFO  (GhidraScript) legacy_native_recover_ne.java> RECOVERGAPS prepass removed_padding=0 switch_parents_fixed=0 unreachable_regions=0  
+2026-11-13 18:06:57 INFO  (GhidraScript) legacy_native_recover_ne.java> RECOVERGAPS seeds=0 orphan=0 prologue=0 fragment=1  
+2026-11-13 18:06:57 INFO  (HeadlessAnalyzer) REPORT: Execute script: ExportModule.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/devnode2_dll__f025772d17ad/exports' '1' '1'   
+2026-11-13 18:06:57 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/ExportModule.java  
+2026-11-13 18:06:57 WARN  (DecompileCallback) Decompiling 1030:0000, pcode error at 1030:0000: Unable to disassemble EXTERNAL block location: 1030:0000  
+2026-11-13 18:06:57 WARN  (DecompileCallback) Decompiling 1030:0004, pcode error at 1030:0004: Unable to disassemble EXTERNAL block location: 1030:0004  
+2026-11-13 18:06:57 WARN  (DecompileCallback) Decompiling 1030:0008, pcode error at 1030:0008: Unable to disassemble EXTERNAL block location: 1030:0008  
+2026-11-13 18:06:57 WARN  (DecompileCallback) Decompiling 1030:000c, pcode error at 1030:000c: Unable to disassemble EXTERNAL block location: 1030:000c  
+2026-11-13 18:06:57 WARN  (DecompileCallback) Decompiling 1030:0010, pcode error at 1030:0010: Unable to disassemble EXTERNAL block location: 1030:0010  
+2026-11-13 18:06:57 WARN  (DecompileCallback) Decompiling 1030:0014, pcode error at 1030:0014: Unable to disassemble EXTERNAL block location: 1030:0014  
+2026-11-13 18:06:57 WARN  (DecompileCallback) Decompiling 1030:0018, pcode error at 1030:0018: Unable to disassemble EXTERNAL block location: 1030:0018  
+2026-11-13 18:06:57 WARN  (DecompileCallback) Decompiling 1030:001c, pcode error at 1030:001c: Unable to disassemble EXTERNAL block location: 1030:001c  
+2026-11-13 18:06:57 WARN  (DecompileCallback) Decompiling 1030:0020, pcode error at 1030:0020: Unable to disassemble EXTERNAL block location: 1030:0020  
+2026-11-13 18:06:57 WARN  (DecompileCallback) Decompiling 1030:0024, pcode error at 1030:0024: Unable to disassemble EXTERNAL block location: 1030:0024  
+2026-11-13 18:06:57 WARN  (DecompileCallback) Decompiling 1030:0028, pcode error at 1030:0028: Unable to disassemble EXTERNAL block location: 1030:0028  
+2026-11-13 18:06:57 WARN  (DecompileCallback) Decompiling 1030:002c, pcode error at 1030:002c: Unable to disassemble EXTERNAL block location: 1030:002c  
+2026-11-13 18:06:57 WARN  (DecompileCallback) Decompiling 1030:0030, pcode error at 1030:0030: Unable to disassemble EXTERNAL block location: 1030:0030  
+2026-11-13 18:06:57 WARN  (DecompileCallback) Decompiling 1030:0034, pcode error at 1030:0034: Unable to disassemble EXTERNAL block location: 1030:0034  
+2026-11-13 18:06:57 WARN  (DecompileCallback) Decompiling 1030:0038, pcode error at 1030:0038: Unable to disassemble EXTERNAL block location: 1030:0038  
+2026-11-13 18:06:57 WARN  (DecompileCallback) Decompiling 1030:003c, pcode error at 1030:003c: Unable to disassemble EXTERNAL block location: 1030:003c  
+2026-11-13 18:06:57 WARN  (DecompileCallback) Decompiling 1030:0040, pcode error at 1030:0040: Unable to disassemble EXTERNAL block location: 1030:0040  
+2026-11-13 18:06:57 WARN  (DecompileCallback) Decompiling 1030:0044, pcode error at 1030:0044: Unable to disassemble EXTERNAL block location: 1030:0044  
+2026-11-13 18:06:57 WARN  (DecompileCallback) Decompiling 1030:0048, pcode error at 1030:0048: Unable to disassemble EXTERNAL block location: 1030:0048  
+2026-11-13 18:06:57 WARN  (DecompileCallback) Decompiling 1030:004c, pcode error at 1030:004c: Unable to disassemble EXTERNAL block location: 1030:004c  
+2026-11-13 18:06:57 INFO  (GhidraScript) ExportModule.java> EXPORT COMPLETE functions=51 decompiled=51 assembly_only=0 out=/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/devnode2_dll__f025772d17ad/exports  
+2026-11-13 18:06:57 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: /devnode2.dll  
+2026-11-13 18:06:57 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: /devnode2.dll  
+2026-11-13 18:06:57 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for processed file: /devnode2.dll  
+2026-11-13 18:08:11 INFO  (LoggingInitialization) Using log config file: jar:file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-11-13 18:08:11 INFO  (LoggingInitialization) Using log file: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/devnode2_dll__f025772d17ad/ghidra.log  
+2026-11-13 18:08:11 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-11-13 18:08:11 INFO  (Preferences) Loading user preferences: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/settings/ghidra/ghidra_12.1.4_PUBLIC/preferences  
+2026-11-13 18:08:11 INFO  (ClassSearcher) Searching for classes...  
+2026-11-13 18:08:12 INFO  (ClassSearcher) Class search complete (739 ms)  
+2026-11-13 18:08:12 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-11-13 18:08:12 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-11-13 18:08:12 INFO  (SecureRandomFactory) Random Number Generator initialization complete: NativePRNGNonBlocking  
+2026-11-13 18:08:12 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-11-13 18:08:12 INFO  (AnalyzeHeadless) Headless startup complete (1506 ms)  
+2026-11-13 18:08:12 INFO  (ClassSearcher) Class searcher loaded 59 extension points (20 false positives)  
+2026-11-13 18:08:12 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_lx_loader/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts  
+2026-11-13 18:08:12 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-11-13 18:08:12 INFO  (HeadlessAnalyzer) Opening existing project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/devnode2_dll__f025772d17ad  
+2026-11-13 18:08:13 INFO  (HeadlessProject) Opening project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/devnode2_dll__f025772d17ad  
+2026-11-13 18:08:13 INFO  (HeadlessAnalyzer) REPORT: Processing input files:   
+2026-11-13 18:08:13 INFO  (HeadlessAnalyzer)      project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/devnode2_dll__f025772d17ad  
+2026-11-13 18:08:13 INFO  (HeadlessAnalyzer) IMPORTING: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/devnode2.dll  
+2026-11-13 18:08:13 DEBUG (PortableExecutable) Expected InvalidNTHeaderException, ignoring  
+2026-11-13 18:08:13 INFO  (ProgramLoader) Using Loader: New Executable (NE)  
+2026-11-13 18:08:13 INFO  (ProgramLoader) Using Language/Compiler: x86:LE:16:Protected Mode:default  
+2026-11-13 18:08:13 INFO  (ProgramLoader) Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64]  
+2026-11-13 18:08:14 INFO  (ProgramLoader) Additional info:
+Loading file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/devnode2.dll?MD5=58a3d9c51354f3d0996523409c3aee81...
+------------------------------------------------
+
+Searching 7 paths for library KERNEL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library USER...
+Library not found.
+------------------------------------------------
+
+Applying /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/kernel.exports
+Unable to locate symbol [Ordinal_651] in [/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/kernel.exports]. Please verify the version is correct.
+Applying /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/user.exports
+Linking the External Programs of 'devnode2.dll' to imported libraries...
+  [KERNEL] -> not found in project
+  [USER] -> not found in project
+------------------------------------------------
+
+  
+2026-11-13 18:08:14 INFO  (HeadlessAnalyzer) IMPORTING: Loaded 0 additional files  
+2026-11-13 18:08:14 INFO  (LocalFileSystem) /devnode2.dll: file deleted (rick)  
+2026-11-13 18:08:14 INFO  (GhidraFileData) Deleted local file devnode2.dll  
+2026-11-13 18:08:14 WARN  (HeadlessAnalyzer) REPORT: Removed conflicting program file from project: /devnode2.dll  
+2026-11-13 18:08:14 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/devnode2.dll  
+2026-11-13 18:08:14 DEBUG (FidAnalyzer) No FID Libraries apply for language x86:LE:16:Protected Mode  
+2026-11-13 18:08:14 INFO  (PackedDatabaseCache) Packed database cache: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/cache/ghidra/packed-db-cache  
+2026-11-13 18:08:14 DEBUG (PackedDatabaseCache) Using cached packed database: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/typeinfo/generic/generic_clib.gdt  
+2026-11-13 18:08:14 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: generic_clib  
+2026-11-13 18:08:15 INFO  (AutoAnalysisManager) -----------------------------------------------------
+    ASCII Strings                              0.202 secs
+    Apply Data Archives                        0.504 secs
+    Call Convention ID                         0.001 secs
+    Call-Fixup Installer                       0.002 secs
+    Create Address Tables                      0.003 secs
+    Create Function                            0.025 secs
+    Data Reference                             0.000 secs
+    Decompiler Switch Analysis                 0.002 secs
+    Demangler GNU                              0.010 secs
+    Disassemble                                0.001 secs
+    Disassemble Entry Points                   0.134 secs
+    Embedded Media                             0.007 secs
+    External Entry References                  0.000 secs
+    Function ID                                0.010 secs
+    Function Start Search                      0.008 secs
+    Non-Returning Functions - Discovered       0.004 secs
+    Reference                                  0.004 secs
+    Scalar Operand References                  0.011 secs
+    Segmented X86 Calling Conventions          0.002 secs
+    Shared Return Calls                        0.007 secs
+    Stack                                      0.058 secs
+    Subroutine References                      0.005 secs
+    X86 Function Callee Purge                  0.008 secs
+    x86 Constant Reference Analyzer            0.069 secs
+-----------------------------------------------------
+     Total Time   1 secs
+-----------------------------------------------------
+  
+2026-11-13 18:08:15 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/devnode2.dll  
+2026-11-13 18:08:15 INFO  (HeadlessAnalyzer) REPORT: Execute script: legacy_native_recover_ne.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/devnode2_dll__f025772d17ad/exports' '0'   
+2026-11-13 18:08:16 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_recover_ne.java  
+2026-11-13 18:08:16 INFO  (GhidraScript) legacy_native_recover_ne.java> RECOVERGAPS prepass removed_padding=0 switch_parents_fixed=0 unreachable_regions=0  
+2026-11-13 18:08:16 INFO  (GhidraScript) legacy_native_recover_ne.java> RECOVERGAPS seeds=0 orphan=0 prologue=3 fragment=0  
+2026-11-13 18:08:16 INFO  (HeadlessAnalyzer) REPORT: Execute script: ExportModule.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/devnode2_dll__f025772d17ad/exports' '1' '1'   
+2026-11-13 18:08:16 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/ExportModule.java  
+2026-11-13 18:08:16 WARN  (DecompileCallback) Decompiling 1030:0000, pcode error at 1030:0000: Unable to disassemble EXTERNAL block location: 1030:0000  
+2026-11-13 18:08:16 WARN  (DecompileCallback) Decompiling 1030:0004, pcode error at 1030:0004: Unable to disassemble EXTERNAL block location: 1030:0004  
+2026-11-13 18:08:16 WARN  (DecompileCallback) Decompiling 1030:0008, pcode error at 1030:0008: Unable to disassemble EXTERNAL block location: 1030:0008  
+2026-11-13 18:08:16 WARN  (DecompileCallback) Decompiling 1030:000c, pcode error at 1030:000c: Unable to disassemble EXTERNAL block location: 1030:000c  
+2026-11-13 18:08:16 WARN  (DecompileCallback) Decompiling 1030:0010, pcode error at 1030:0010: Unable to disassemble EXTERNAL block location: 1030:0010  
+2026-11-13 18:08:16 WARN  (DecompileCallback) Decompiling 1030:0014, pcode error at 1030:0014: Unable to disassemble EXTERNAL block location: 1030:0014  
+2026-11-13 18:08:16 WARN  (DecompileCallback) Decompiling 1030:0018, pcode error at 1030:0018: Unable to disassemble EXTERNAL block location: 1030:0018  
+2026-11-13 18:08:16 WARN  (DecompileCallback) Decompiling 1030:001c, pcode error at 1030:001c: Unable to disassemble EXTERNAL block location: 1030:001c  
+2026-11-13 18:08:16 WARN  (DecompileCallback) Decompiling 1030:0020, pcode error at 1030:0020: Unable to disassemble EXTERNAL block location: 1030:0020  
+2026-11-13 18:08:16 WARN  (DecompileCallback) Decompiling 1030:0024, pcode error at 1030:0024: Unable to disassemble EXTERNAL block location: 1030:0024  
+2026-11-13 18:08:16 WARN  (DecompileCallback) Decompiling 1030:0028, pcode error at 1030:0028: Unable to disassemble EXTERNAL block location: 1030:0028  
+2026-11-13 18:08:16 WARN  (DecompileCallback) Decompiling 1030:002c, pcode error at 1030:002c: Unable to disassemble EXTERNAL block location: 1030:002c  
+2026-11-13 18:08:16 WARN  (DecompileCallback) Decompiling 1030:0030, pcode error at 1030:0030: Unable to disassemble EXTERNAL block location: 1030:0030  
+2026-11-13 18:08:16 WARN  (DecompileCallback) Decompiling 1030:0034, pcode error at 1030:0034: Unable to disassemble EXTERNAL block location: 1030:0034  
+2026-11-13 18:08:16 WARN  (DecompileCallback) Decompiling 1030:0038, pcode error at 1030:0038: Unable to disassemble EXTERNAL block location: 1030:0038  
+2026-11-13 18:08:16 WARN  (DecompileCallback) Decompiling 1030:003c, pcode error at 1030:003c: Unable to disassemble EXTERNAL block location: 1030:003c  
+2026-11-13 18:08:16 WARN  (DecompileCallback) Decompiling 1030:0040, pcode error at 1030:0040: Unable to disassemble EXTERNAL block location: 1030:0040  
+2026-11-13 18:08:16 WARN  (DecompileCallback) Decompiling 1030:0044, pcode error at 1030:0044: Unable to disassemble EXTERNAL block location: 1030:0044  
+2026-11-13 18:08:16 WARN  (DecompileCallback) Decompiling 1030:0048, pcode error at 1030:0048: Unable to disassemble EXTERNAL block location: 1030:0048  
+2026-11-13 18:08:16 WARN  (DecompileCallback) Decompiling 1030:004c, pcode error at 1030:004c: Unable to disassemble EXTERNAL block location: 1030:004c  
+2026-11-13 18:08:16 INFO  (GhidraScript) ExportModule.java> EXPORT COMPLETE functions=53 decompiled=53 assembly_only=0 out=/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/devnode2_dll__f025772d17ad/exports  
+2026-11-13 18:08:16 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/devnode2.dll  
+2026-11-13 18:08:16 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/devnode2.dll  
+2026-11-13 18:08:16 INFO  (LocalFileSystem) /devnode2.dll: file created (rick)  
+2026-11-13 18:08:16 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for: /devnode2.dll (devnode2_dll__f025772d17ad:/devnode2.dll)  
+2026-11-13 18:08:16 INFO  (HeadlessAnalyzer) REPORT: Import succeeded  
+2026-11-13 18:13:32 INFO  (LoggingInitialization) Using log config file: jar:file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-11-13 18:13:32 INFO  (LoggingInitialization) Using log file: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/devnode2_dll__f025772d17ad/ghidra.log  
+2026-11-13 18:13:32 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-11-13 18:13:32 INFO  (Preferences) Loading user preferences: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/settings/ghidra/ghidra_12.1.4_PUBLIC/preferences  
+2026-11-13 18:13:32 INFO  (ClassSearcher) Searching for classes...  
+2026-11-13 18:13:33 INFO  (ClassSearcher) Class search complete (792 ms)  
+2026-11-13 18:13:33 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-11-13 18:13:33 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-11-13 18:13:33 INFO  (SecureRandomFactory) Random Number Generator initialization complete: NativePRNGNonBlocking  
+2026-11-13 18:13:33 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-11-13 18:13:34 INFO  (AnalyzeHeadless) Headless startup complete (1552 ms)  
+2026-11-13 18:13:34 INFO  (ClassSearcher) Class searcher loaded 59 extension points (20 false positives)  
+2026-11-13 18:13:34 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_lx_loader/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts  
+2026-11-13 18:13:34 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-11-13 18:13:34 INFO  (HeadlessAnalyzer) Opening existing project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/devnode2_dll__f025772d17ad  
+2026-11-13 18:13:34 INFO  (HeadlessProject) Opening project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/devnode2_dll__f025772d17ad  
+2026-11-13 18:13:35 INFO  (HeadlessAnalyzer) REPORT: Processing project file: /devnode2.dll  
+2026-11-13 18:13:35 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: /devnode2.dll  
+2026-11-13 18:13:35 DEBUG (FidAnalyzer) No FID Libraries apply for language x86:LE:16:Protected Mode  
+2026-11-13 18:13:35 INFO  (PackedDatabaseCache) Packed database cache: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/cache/ghidra/packed-db-cache  
+2026-11-13 18:13:35 DEBUG (PackedDatabaseCache) Using cached packed database: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/typeinfo/generic/generic_clib.gdt  
+2026-11-13 18:13:35 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: generic_clib  
+2026-11-13 18:13:36 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: /devnode2.dll  
+2026-11-13 18:13:36 INFO  (HeadlessAnalyzer) REPORT: Execute script: legacy_native_ne_annotations.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/devnode2_dll__f025772d17ad/ne-gap-annotations.json'   
+2026-11-13 18:13:37 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_ne_annotations.java  
+2026-11-13 18:13:37 INFO  (HeadlessAnalyzer) REPORT: Execute script: legacy_native_recover_ne.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/devnode2_dll__f025772d17ad/exports' '0'   
+2026-11-13 18:13:37 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_recover_ne.java  
+2026-11-13 18:13:37 INFO  (GhidraScript) legacy_native_recover_ne.java> RECOVERGAPS prepass removed_padding=0 switch_parents_fixed=0 unreachable_regions=0  
+2026-11-13 18:13:37 INFO  (GhidraScript) legacy_native_recover_ne.java> RECOVERGAPS seeds=0 orphan=0 prologue=0 fragment=0  
+2026-11-13 18:13:37 INFO  (HeadlessAnalyzer) REPORT: Execute script: ExportModule.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/devnode2_dll__f025772d17ad/exports' '1' '1'   
+2026-11-13 18:13:37 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/ExportModule.java  
+2026-11-13 18:13:38 WARN  (DecompileCallback) Decompiling 1030:0000, pcode error at 1030:0000: Unable to disassemble EXTERNAL block location: 1030:0000  
+2026-11-13 18:13:38 WARN  (DecompileCallback) Decompiling 1030:0004, pcode error at 1030:0004: Unable to disassemble EXTERNAL block location: 1030:0004  
+2026-11-13 18:13:38 WARN  (DecompileCallback) Decompiling 1030:0008, pcode error at 1030:0008: Unable to disassemble EXTERNAL block location: 1030:0008  
+2026-11-13 18:13:38 WARN  (DecompileCallback) Decompiling 1030:000c, pcode error at 1030:000c: Unable to disassemble EXTERNAL block location: 1030:000c  
+2026-11-13 18:13:38 WARN  (DecompileCallback) Decompiling 1030:0010, pcode error at 1030:0010: Unable to disassemble EXTERNAL block location: 1030:0010  
+2026-11-13 18:13:38 WARN  (DecompileCallback) Decompiling 1030:0014, pcode error at 1030:0014: Unable to disassemble EXTERNAL block location: 1030:0014  
+2026-11-13 18:13:38 WARN  (DecompileCallback) Decompiling 1030:0018, pcode error at 1030:0018: Unable to disassemble EXTERNAL block location: 1030:0018  
+2026-11-13 18:13:38 WARN  (DecompileCallback) Decompiling 1030:001c, pcode error at 1030:001c: Unable to disassemble EXTERNAL block location: 1030:001c  
+2026-11-13 18:13:38 WARN  (DecompileCallback) Decompiling 1030:0020, pcode error at 1030:0020: Unable to disassemble EXTERNAL block location: 1030:0020  
+2026-11-13 18:13:38 WARN  (DecompileCallback) Decompiling 1030:0024, pcode error at 1030:0024: Unable to disassemble EXTERNAL block location: 1030:0024  
+2026-11-13 18:13:38 WARN  (DecompileCallback) Decompiling 1030:0028, pcode error at 1030:0028: Unable to disassemble EXTERNAL block location: 1030:0028  
+2026-11-13 18:13:38 WARN  (DecompileCallback) Decompiling 1030:002c, pcode error at 1030:002c: Unable to disassemble EXTERNAL block location: 1030:002c  
+2026-11-13 18:13:38 WARN  (DecompileCallback) Decompiling 1030:0030, pcode error at 1030:0030: Unable to disassemble EXTERNAL block location: 1030:0030  
+2026-11-13 18:13:38 WARN  (DecompileCallback) Decompiling 1030:0034, pcode error at 1030:0034: Unable to disassemble EXTERNAL block location: 1030:0034  
+2026-11-13 18:13:38 WARN  (DecompileCallback) Decompiling 1030:0038, pcode error at 1030:0038: Unable to disassemble EXTERNAL block location: 1030:0038  
+2026-11-13 18:13:38 WARN  (DecompileCallback) Decompiling 1030:003c, pcode error at 1030:003c: Unable to disassemble EXTERNAL block location: 1030:003c  
+2026-11-13 18:13:38 WARN  (DecompileCallback) Decompiling 1030:0040, pcode error at 1030:0040: Unable to disassemble EXTERNAL block location: 1030:0040  
+2026-11-13 18:13:38 WARN  (DecompileCallback) Decompiling 1030:0044, pcode error at 1030:0044: Unable to disassemble EXTERNAL block location: 1030:0044  
+2026-11-13 18:13:38 WARN  (DecompileCallback) Decompiling 1030:0048, pcode error at 1030:0048: Unable to disassemble EXTERNAL block location: 1030:0048  
+2026-11-13 18:13:38 WARN  (DecompileCallback) Decompiling 1030:004c, pcode error at 1030:004c: Unable to disassemble EXTERNAL block location: 1030:004c  
+2026-11-13 18:13:38 INFO  (GhidraScript) ExportModule.java> EXPORT COMPLETE functions=59 decompiled=59 assembly_only=0 out=/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/devnode2_dll__f025772d17ad/exports  
+2026-11-13 18:13:38 INFO  (HeadlessAnalyzer) REPORT: Execute script: legacy_native_audit.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/devnode2_dll__f025772d17ad'   
+2026-11-13 18:13:38 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_audit.java  
+2026-11-13 18:13:38 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: /devnode2.dll  
+2026-11-13 18:13:38 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: /devnode2.dll  
+2026-11-13 18:13:38 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for processed file: /devnode2.dll  
+2026-11-13 18:18:16 INFO  (LoggingInitialization) Using log config file: jar:file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-11-13 18:18:16 INFO  (LoggingInitialization) Using log file: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/devnode2_dll__f025772d17ad/ghidra.log  
+2026-11-13 18:18:16 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-11-13 18:18:16 INFO  (Preferences) Loading user preferences: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/settings/ghidra/ghidra_12.1.4_PUBLIC/preferences  
+2026-11-13 18:18:16 INFO  (ClassSearcher) Searching for classes...  
+2026-11-13 18:18:17 INFO  (ClassSearcher) Class search complete (766 ms)  
+2026-11-13 18:18:17 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-11-13 18:18:17 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-11-13 18:18:17 INFO  (SecureRandomFactory) Random Number Generator initialization complete: NativePRNGNonBlocking  
+2026-11-13 18:18:17 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-11-13 18:18:17 INFO  (AnalyzeHeadless) Headless startup complete (1625 ms)  
+2026-11-13 18:18:17 INFO  (ClassSearcher) Class searcher loaded 59 extension points (20 false positives)  
+2026-11-13 18:18:18 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_lx_loader/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts  
+2026-11-13 18:18:18 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-11-13 18:18:18 INFO  (HeadlessAnalyzer) Opening existing project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/devnode2_dll__f025772d17ad  
+2026-11-13 18:18:18 INFO  (HeadlessProject) Opening project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/devnode2_dll__f025772d17ad  
+2026-11-13 18:18:19 INFO  (HeadlessAnalyzer) REPORT: Processing project file: /devnode2.dll  
+2026-11-13 18:18:19 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: /devnode2.dll  
+2026-11-13 18:18:19 DEBUG (FidAnalyzer) No FID Libraries apply for language x86:LE:16:Protected Mode  
+2026-11-13 18:18:19 INFO  (PackedDatabaseCache) Packed database cache: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/cache/ghidra/packed-db-cache  
+2026-11-13 18:18:19 DEBUG (PackedDatabaseCache) Using cached packed database: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/typeinfo/generic/generic_clib.gdt  
+2026-11-13 18:18:19 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: generic_clib  
+2026-11-13 18:18:20 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: /devnode2.dll  
+2026-11-13 18:18:20 INFO  (HeadlessAnalyzer) REPORT: Execute script: legacy_native_ne_annotations.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/devnode2_dll__f025772d17ad/ne-gap-annotations.json'   
+2026-11-13 18:18:21 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_ne_annotations.java  
+2026-11-13 18:18:21 INFO  (HeadlessAnalyzer) REPORT: Execute script: legacy_native_recover_ne.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/devnode2_dll__f025772d17ad/exports' '0'   
+2026-11-13 18:18:21 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_recover_ne.java  
+2026-11-13 18:18:21 INFO  (GhidraScript) legacy_native_recover_ne.java> RECOVERGAPS prepass removed_padding=0 switch_parents_fixed=0 unreachable_regions=0  
+2026-11-13 18:18:21 INFO  (GhidraScript) legacy_native_recover_ne.java> RECOVERGAPS seeds=0 orphan=0 prologue=0 fragment=0  
+2026-11-13 18:18:21 INFO  (HeadlessAnalyzer) REPORT: Execute script: ExportModule.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/devnode2_dll__f025772d17ad/exports' '1' '1'   
+2026-11-13 18:18:21 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/ExportModule.java  
+2026-11-13 18:18:22 WARN  (DecompileCallback) Decompiling 1030:0000, pcode error at 1030:0000: Unable to disassemble EXTERNAL block location: 1030:0000  
+2026-11-13 18:18:22 WARN  (DecompileCallback) Decompiling 1030:0004, pcode error at 1030:0004: Unable to disassemble EXTERNAL block location: 1030:0004  
+2026-11-13 18:18:22 WARN  (DecompileCallback) Decompiling 1030:0008, pcode error at 1030:0008: Unable to disassemble EXTERNAL block location: 1030:0008  
+2026-11-13 18:18:22 WARN  (DecompileCallback) Decompiling 1030:000c, pcode error at 1030:000c: Unable to disassemble EXTERNAL block location: 1030:000c  
+2026-11-13 18:18:22 WARN  (DecompileCallback) Decompiling 1030:0010, pcode error at 1030:0010: Unable to disassemble EXTERNAL block location: 1030:0010  
+2026-11-13 18:18:22 WARN  (DecompileCallback) Decompiling 1030:0014, pcode error at 1030:0014: Unable to disassemble EXTERNAL block location: 1030:0014  
+2026-11-13 18:18:22 WARN  (DecompileCallback) Decompiling 1030:0018, pcode error at 1030:0018: Unable to disassemble EXTERNAL block location: 1030:0018  
+2026-11-13 18:18:22 WARN  (DecompileCallback) Decompiling 1030:001c, pcode error at 1030:001c: Unable to disassemble EXTERNAL block location: 1030:001c  
+2026-11-13 18:18:22 WARN  (DecompileCallback) Decompiling 1030:0020, pcode error at 1030:0020: Unable to disassemble EXTERNAL block location: 1030:0020  
+2026-11-13 18:18:22 WARN  (DecompileCallback) Decompiling 1030:0024, pcode error at 1030:0024: Unable to disassemble EXTERNAL block location: 1030:0024  
+2026-11-13 18:18:22 WARN  (DecompileCallback) Decompiling 1030:0028, pcode error at 1030:0028: Unable to disassemble EXTERNAL block location: 1030:0028  
+2026-11-13 18:18:22 WARN  (DecompileCallback) Decompiling 1030:002c, pcode error at 1030:002c: Unable to disassemble EXTERNAL block location: 1030:002c  
+2026-11-13 18:18:22 WARN  (DecompileCallback) Decompiling 1030:0030, pcode error at 1030:0030: Unable to disassemble EXTERNAL block location: 1030:0030  
+2026-11-13 18:18:22 WARN  (DecompileCallback) Decompiling 1030:0034, pcode error at 1030:0034: Unable to disassemble EXTERNAL block location: 1030:0034  
+2026-11-13 18:18:22 WARN  (DecompileCallback) Decompiling 1030:0038, pcode error at 1030:0038: Unable to disassemble EXTERNAL block location: 1030:0038  
+2026-11-13 18:18:22 WARN  (DecompileCallback) Decompiling 1030:003c, pcode error at 1030:003c: Unable to disassemble EXTERNAL block location: 1030:003c  
+2026-11-13 18:18:22 WARN  (DecompileCallback) Decompiling 1030:0040, pcode error at 1030:0040: Unable to disassemble EXTERNAL block location: 1030:0040  
+2026-11-13 18:18:22 WARN  (DecompileCallback) Decompiling 1030:0044, pcode error at 1030:0044: Unable to disassemble EXTERNAL block location: 1030:0044  
+2026-11-13 18:18:22 WARN  (DecompileCallback) Decompiling 1030:0048, pcode error at 1030:0048: Unable to disassemble EXTERNAL block location: 1030:0048  
+2026-11-13 18:18:22 WARN  (DecompileCallback) Decompiling 1030:004c, pcode error at 1030:004c: Unable to disassemble EXTERNAL block location: 1030:004c  
+2026-11-13 18:18:22 INFO  (GhidraScript) ExportModule.java> EXPORT COMPLETE functions=61 decompiled=61 assembly_only=0 out=/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/devnode2_dll__f025772d17ad/exports  
+2026-11-13 18:18:22 INFO  (HeadlessAnalyzer) REPORT: Execute script: legacy_native_audit.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/devnode2_dll__f025772d17ad'   
+2026-11-13 18:18:22 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_audit.java  
+2026-11-13 18:18:22 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: /devnode2.dll  
+2026-11-13 18:18:22 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: /devnode2.dll  
+2026-11-13 18:18:22 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for processed file: /devnode2.dll  

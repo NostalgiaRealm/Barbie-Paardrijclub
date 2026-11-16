@@ -1,0 +1,31 @@
+
+/* ==== FUN_544799f4 @ 544799f4 ==== 
+ * signature: float10 __stdcall FUN_544799f4(void)
+ * body: 544799f4-54479a91
+ */
+
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+float10 FUN_544799f4(void)
+
+{
+  int iVar1;
+  int iVar2;
+  float10 in_ST0;
+  float10 in_ST1;
+  float10 in_ST2;
+  float10 in_ST3;
+  
+  iVar2 = (int)DAT_544a38c8;
+  iVar1 = (int)DAT_544a38bc;
+  DAT_544a38b8 = (int)DAT_544a38bc;
+  DAT_544a38c4 = (int)DAT_544a38c8;
+  DAT_544a38bc = (float)(in_ST2 * in_ST0 + (float10)_DAT_544a382c);
+  DAT_544a38c8 = (float)(in_ST0 * in_ST3 + (float10)_DAT_544a382c);
+  _DAT_544a3870 =
+       CONCAT22((short)((((int)DAT_544a38c8 - iVar2 & 0xffff0U) << 0xc) >> 0x10),
+                (short)((uint)((int)DAT_544a38bc - iVar1) >> 4));
+  return (float10)1 / (in_ST1 + (float10)_DAT_544a37e4);
+}
+
+

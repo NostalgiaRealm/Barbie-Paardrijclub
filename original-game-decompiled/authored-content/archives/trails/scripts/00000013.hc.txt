@@ -1,0 +1,40 @@
+Reconstructed HC script 'runoff' (analysis pseudocode)
+Source: original-game-decompiled/original/disc/Resources/trails.omt SCR/19; SHA-256 88c871fec5a1de2fdab9efd65997aca57bd462e4767e8be93ae348bac8fb05ae
+Types/branch targets derive from original v5 bytecode. Actions link to native handlers.
+Reachability and playback are not established by this disassembly.
+
+  strvar['hMountRun'] = ''  # opcode @0010, native 0x45a591
+  var['fancy'] = 0  # opcode @001e, native 0x459f5f
+  send_event_to_owner(event='initHMountRun')  # opcode @0026, native 0x45b746
+  start_animation_sequence(wait=0, animation='bMountRun', sequence=2)  # opcode @0038, native 0x45a88f
+  start_animation_sequence(wait=0, animation=symbol[0:'hMountRun'], sequence=2)  # opcode @004a, native 0x45a88f
+  if not (var['fancy']): goto L006e  # opcode @0054, native 0x459e72
+  start_animation_sequence(wait=0, animation='fancyMountRun', sequence=2)  # opcode @0066, native 0x45a88f
+  goto L006e  # opcode @006c, native 0x459eaf
+L006e:
+  var['r'] = random_integer_1_to_n(5)  # opcode @007a, native 0x459f5f
+  if not ((var['r'] == 1)): goto L009c  # opcode @008e, native 0x459e72
+  send_event_to_owner(event='voice dbe3033a')  # opcode @0094, native 0x45b746
+  goto L011a  # opcode @009a, native 0x459eaf
+L009c:
+  if not ((var['r'] == 2)): goto L00ba  # opcode @00ac, native 0x459e72
+  send_event_to_owner(event='voice dbe3033b')  # opcode @00b2, native 0x45b746
+  goto L011a  # opcode @00b8, native 0x459eaf
+L00ba:
+  if not ((var['r'] == 3)): goto L00d8  # opcode @00ca, native 0x459e72
+  send_event_to_owner(event='voice db04034')  # opcode @00d0, native 0x45b746
+  goto L011a  # opcode @00d6, native 0x459eaf
+L00d8:
+  if not ((var['r'] == 4)): goto L00f6  # opcode @00e8, native 0x459e72
+  send_event_to_owner(event='voice db04035')  # opcode @00ee, native 0x45b746
+  goto L011a  # opcode @00f4, native 0x459eaf
+L00f6:
+  if not ((var['r'] == 5)): goto L011a  # opcode @0106, native 0x459e72
+  send_event_to_owner(event='SayHorseName')  # opcode @010c, native 0x45b746
+  send_event_to_owner(event='voice db04036')  # opcode @0112, native 0x45b746
+  goto L011a  # opcode @0118, native 0x459eaf
+L011a:
+  delay_milliseconds(milliseconds=1000)  # opcode @0120, native 0x45b7a0
+  play_sound(wait=1, sound='road2', channel=-1, volume=-1, queue=0, preempt=0)  # opcode @0144, native 0x45b2fd
+  play_sound(wait=1, sound='road10', channel=-1, volume=-1, queue=0, preempt=0)  # opcode @0168, native 0x45b2fd
+  END

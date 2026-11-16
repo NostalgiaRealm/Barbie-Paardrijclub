@@ -1,0 +1,139 @@
+[
+  {
+    "start": 1485337873,
+    "end_exclusive": 1485337876,
+    "kind": "bytes",
+    "why": "identity-alignment-between-proven-switch-map-and-table",
+    "bytes": "8d4900",
+    "instruction": "lea ecx, [ecx]",
+    "before": {
+      "start": 1485337856,
+      "end_exclusive": 1485337873,
+      "kind": "bytes",
+      "why": "bounded-byte-index-map",
+      "proof": {
+        "instructions": [
+          "588870d5 83f810 cmp eax, 0x10",
+          "588870d8 7728 ja 0x58887102",
+          "588870da 33c9 xor ecx, ecx",
+          "588870dc 8a8800758858 mov cl, byte ptr [eax + 0x58887500]",
+          "588870e2 ff248ddc748858 jmp dword ptr [ecx*4 + 0x588874dc]"
+        ],
+        "map_count": 17,
+        "max_index": 8,
+        "targets": [
+          "58887111",
+          "58887127",
+          "588871a3",
+          "588871d6",
+          "5888724f",
+          "588872b1",
+          "58887367",
+          "588874d2",
+          "58887102"
+        ]
+      },
+      "bytes_sha256": "719314cee74aa7203b0598f48fc0ff759c03433bdcf47e1abf06b6c1008da521",
+      "bytes": "0008010102030405060808070707070707"
+    },
+    "after": {
+      "start": 1485337876,
+      "end_exclusive": 1485337896,
+      "kind": "pointer32",
+      "why": "bounded-indexed-jump-table",
+      "proof": {
+        "instructions": [
+          "588870ec 3ddf000000 cmp eax, 0xdf",
+          "588870f1 770f ja 0x58887102",
+          "588870f3 33c9 xor ecx, ecx",
+          "588870f5 8a8828758858 mov cl, byte ptr [eax + 0x58887528]",
+          "588870fb ff248d14758858 jmp dword ptr [ecx*4 + 0x58887514]"
+        ],
+        "map_count": 224,
+        "max_index": 4,
+        "targets": [
+          "58887470",
+          "58887470",
+          "58887470",
+          "588874b9",
+          "58887102"
+        ]
+      },
+      "bytes_sha256": "38d351cc8bbb63e8186617ecdb09860686437f051a143863d9050f56f311f447",
+      "bytes": "707488587074885870748858b974885802718858"
+    },
+    "incoming_refs": 0
+  },
+  {
+    "start": 1485373374,
+    "end_exclusive": 1485373376,
+    "kind": "bytes",
+    "why": "identity-alignment-between-proven-switch-map-and-table",
+    "bytes": "8bff",
+    "instruction": "mov edi, edi",
+    "before": {
+      "start": 1485373296,
+      "end_exclusive": 1485373374,
+      "kind": "bytes",
+      "why": "bounded-byte-index-map",
+      "proof": {
+        "instructions": [
+          "5888f443 83f84d cmp eax, 0x4d",
+          "5888f446 775e ja 0x5888f4a6",
+          "5888f448 33d2 xor edx, edx",
+          "5888f44a 8a9070ff8858 mov dl, byte ptr [eax + 0x5888ff70]",
+          "5888f450 ff24954cff8858 jmp dword ptr [edx*4 + 0x5888ff4c]"
+        ],
+        "map_count": 78,
+        "max_index": 8,
+        "targets": [
+          "5888f4a0",
+          "5888f4aa",
+          "5888f46d",
+          "5888f490",
+          "5888f4aa",
+          "5888f457",
+          "5888f496",
+          "5888f49a",
+          "5888f4a6"
+        ]
+      },
+      "bytes_sha256": "450f458f4ed01cb9f94a96695e73f204f97053fe3ad2562dff136ac8b6200373",
+      "bytes": "000808080808080808080808080808080808080808080808080808080108080208080308040808080808080808080808080808080808080808080808080805080808060808080808080808080807"
+    },
+    "after": {
+      "start": 1485373376,
+      "end_exclusive": 1485373424,
+      "kind": "pointer32",
+      "why": "bounded-indexed-jump-table",
+      "proof": {
+        "instructions": [
+          "5888f557 83f818 cmp eax, 0x18",
+          "5888f55a 0f87bf080000 ja 0x5888fe1f",
+          "5888f560 33d2 xor edx, edx",
+          "5888f562 8a90f0ff8858 mov dl, byte ptr [eax + 0x5888fff0]",
+          "5888f568 ff2495c0ff8858 jmp dword ptr [edx*4 + 0x5888ffc0]"
+        ],
+        "map_count": 25,
+        "max_index": 11,
+        "targets": [
+          "5888f56f",
+          "5888f8c9",
+          "5888fbf2",
+          "5888f808",
+          "5888fbb1",
+          "5888f8c9",
+          "5888f8c4",
+          "5888f598",
+          "5888f8c9",
+          "5888f811",
+          "5888f5ac",
+          "5888fe1f"
+        ]
+      },
+      "bytes_sha256": "ced3a84ba7ef89528408caeb1d27f4308a56d1db02c3198b1834b3c5b7a15904",
+      "bytes": "6ff58858c9f88858f2fb885808f88858b1fb8858c9f88858c4f8885898f58858c9f8885811f88858acf588581ffe8858"
+    },
+    "incoming_refs": 0
+  }
+]

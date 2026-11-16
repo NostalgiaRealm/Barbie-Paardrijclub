@@ -1,0 +1,24 @@
+Reconstructed HC script 'walkamb' (analysis pseudocode)
+Source: original-game-decompiled/original/disc/Resources/trails.omt SCR/22; SHA-256 4afa916e44fd1e8b0deae418ab5c3b2b566386f7d28dc3806edc914f3a1af378
+Types/branch targets derive from original v5 bytecode. Actions link to native handlers.
+Reachability and playback are not established by this disassembly.
+
+  send_event_to_owner(event='initWalkAmb')  # opcode @000c, native 0x45b746
+L000e:
+  if not (1): goto L00cc  # opcode @0018, native 0x459e72
+  var['r'] = (random_integer_1_to_n(4) - 1)  # opcode @002e, native 0x459f5f
+  if not ((var['r'] < 3)): goto L0062  # opcode @0042, native 0x459e72
+  start_animation_sequence(wait=1, animation='barbie ambients', sequence=(var['r'] + 5))  # opcode @005a, native 0x45a88f
+  goto L00c6  # opcode @0060, native 0x459eaf
+L0062:
+  var['r'] = (random_integer_1_to_n(6) - 1)  # opcode @0076, native 0x459f5f
+  if not ((var['r'] == 5)): goto L00b6  # opcode @008a, native 0x459e72
+  start_animation_sequence(wait=1, animation='barbie ambients', sequence=8)  # opcode @009c, native 0x45a88f
+  start_animation_sequence(wait=1, animation='barbie ambients', sequence=9)  # opcode @00ae, native 0x45a88f
+  goto L00c6  # opcode @00b4, native 0x459eaf
+L00b6:
+  start_animation_sequence(wait=1, animation='barbie ambients', sequence=var['r'])  # opcode @00c4, native 0x45a88f
+L00c6:
+  goto L000e  # opcode @00ca, native 0x459eaf
+L00cc:
+  END

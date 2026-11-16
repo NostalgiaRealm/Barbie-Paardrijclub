@@ -1,0 +1,26 @@
+Reconstructed HC script None (analysis pseudocode)
+Source: original-game-decompiled/original/disc/Resources/race.omt SCR/None; SHA-256 f1a1e96f45ef4d0c6fb12e61b5be97e113d43e344133739a8b65d87843d2e47f
+Types/branch targets derive from original v5 bytecode. Actions link to native handlers.
+Reachability and playback are not established by this disassembly.
+
+  strvar['horse'] = ''  # opcode @0010, native 0x45a591
+  var['fancy'] = 0  # opcode @001e, native 0x459f5f
+  strvar['startSound'] = ''  # opcode @002a, native 0x45a591
+  var['startSeq'] = 0  # opcode @0038, native 0x459f5f
+  send_event_to_owner(event='initRace')  # opcode @0040, native 0x45b746
+  delay_milliseconds(milliseconds=500)  # opcode @0048, native 0x45b7a0
+  start_animation_sequence(wait=0, animation='startBarbie', sequence=var['startSeq'])  # opcode @0058, native 0x45a88f
+  if not (var['fancy']): goto L007a  # opcode @0062, native 0x459e72
+  start_animation_sequence(wait=0, animation='hRaceFancy', sequence=var['startSeq'])  # opcode @0072, native 0x45a88f
+  goto L007a  # opcode @0078, native 0x459eaf
+L007a:
+  play_sound(wait=0, sound=symbol[3:'startSound'], channel=-1, volume=-1, queue=0, preempt=0)  # opcode @009c, native 0x45b2fd
+  start_animation_sequence(wait=1, animation=symbol[0:'horse'], sequence=0)  # opcode @00ae, native 0x45a88f
+  send_event_to_owner(event='startUp')  # opcode @00b4, native 0x45b746
+  start_animation_sequence(wait=0, animation='raceBarbie', sequence=1)  # opcode @00c6, native 0x45a88f
+  if not (var['fancy']): goto L00ea  # opcode @00d0, native 0x459e72
+  start_animation_sequence(wait=0, animation='raceFancy', sequence=1)  # opcode @00e2, native 0x45a88f
+  goto L00ea  # opcode @00e8, native 0x459eaf
+L00ea:
+  start_animation_sequence(wait=1, animation=symbol[0:'horse'], sequence=1)  # opcode @00fa, native 0x45a88f
+  END

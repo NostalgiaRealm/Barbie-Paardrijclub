@@ -1,0 +1,95 @@
+HC script v5: 'credits'
+Source: original-game-decompiled/original/disc/Resources/credits.omt SCR / 0, offset 0x216
+SHA-256: 257defc8b9a85b2176616ada557c2e6b80dc5ddc9a3542f3669050b054e51485
+Reconstructed bytecode disassembly. Native opcode names are analyst labels.
+
+0008: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+000e: PUSH_SYMBOL_INDEX 0 ('done', type 0) ; handler 0x459e1e in 0x459cf0
+0012: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+0014: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0016: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+001c: PUSH_SYMBOL_INDEX 1 ('nextPage', type 0) ; handler 0x459e1e in 0x459cf0
+0020: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+0022: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0024: PUSH_FLOAT32 54000 ; handler 0x459db5 in 0x459cf0
+002a: PUSH_FLOAT32 10 ; handler 0x459db5 in 0x459cf0
+0030: DIVIDE_FLOAT ; handler 0x45a045 in 0x459f40
+0032: PUSH_SYMBOL_INDEX 2 ('timeToWait', type 0) ; handler 0x459e1e in 0x459cf0
+0036: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+0038: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+003a: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0040: PUSH_SYMBOL_INDEX 3 ('theSeq', type 0) ; handler 0x459e1e in 0x459cf0
+0044: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+0046: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0048: PUSH_INT16 98 ; handler 0x459dda in 0x459cf0
+004c: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+004e: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0054: LOAD_SYMBOL_FLOAT 3 ('theSeq', type 0) ; handler 0x459df4 in 0x459cf0
+0058: ADD_FLOAT ; handler 0x459fa3 in 0x459f40
+005a: PUSH_SYMBOL_INDEX 3 ('theSeq', type 0) ; handler 0x459e1e in 0x459cf0
+005e: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+0060: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0062: PUSH_FLOAT32 9 ; handler 0x459db5 in 0x459cf0
+0068: LOAD_SYMBOL_FLOAT 3 ('theSeq', type 0) ; handler 0x459df4 in 0x459cf0
+006c: GREATER_OR_EQUAL ; handler 0x45a43d in 0x459f40
+006e: PUSH_INT16 280 ; handler 0x459dda in 0x459cf0
+0072: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+0074: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+007a: PUSH_SYMBOL_INDEX 4 ('credits', type 1) ; handler 0x459e1e in 0x459cf0
+007e: LOAD_SYMBOL_FLOAT 3 ('theSeq', type 0) ; handler 0x459df4 in 0x459cf0
+0082: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+0084: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+008a: PUSH_SYMBOL_INDEX 1 ('nextPage', type 0) ; handler 0x459e1e in 0x459cf0
+008e: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+0090: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0092: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0098: PUSH_SYMBOL_INDEX 5 ('waitTime', type 0) ; handler 0x459e1e in 0x459cf0
+009c: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+009e: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+00a0: LOAD_SYMBOL_FLOAT 5 ('waitTime', type 0) ; handler 0x459df4 in 0x459cf0
+00a4: LOAD_SYMBOL_FLOAT 2 ('timeToWait', type 0) ; handler 0x459df4 in 0x459cf0
+00a8: LESS_THAN ; handler 0x45a3ec in 0x459f40
+00aa: PUSH_INT16 244 ; handler 0x459dda in 0x459cf0
+00ae: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+00b0: PUSH_FLOAT32 100 ; handler 0x459db5 in 0x459cf0
+00b6: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+00b8: LOAD_SYMBOL_FLOAT 5 ('waitTime', type 0) ; handler 0x459df4 in 0x459cf0
+00bc: PUSH_FLOAT32 100 ; handler 0x459db5 in 0x459cf0
+00c2: ADD_FLOAT ; handler 0x459fa3 in 0x459f40
+00c4: PUSH_SYMBOL_INDEX 5 ('waitTime', type 0) ; handler 0x459e1e in 0x459cf0
+00c8: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+00ca: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+00cc: LOAD_SYMBOL_FLOAT 1 ('nextPage', type 0) ; handler 0x459df4 in 0x459cf0
+00d0: LOAD_SYMBOL_FLOAT 0 ('done', type 0) ; handler 0x459df4 in 0x459cf0
+00d4: LOGICAL_OR ; handler 0x45a28c in 0x459f40
+00d6: PUSH_INT16 238 ; handler 0x459dda in 0x459cf0
+00da: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+00dc: LOAD_SYMBOL_FLOAT 2 ('timeToWait', type 0) ; handler 0x459df4 in 0x459cf0
+00e0: PUSH_SYMBOL_INDEX 5 ('waitTime', type 0) ; handler 0x459e1e in 0x459cf0
+00e4: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+00e6: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+00e8: PUSH_INT16 238 ; handler 0x459dda in 0x459cf0
+00ec: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+00ee: PUSH_INT16 160 ; handler 0x459dda in 0x459cf0
+00f2: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+00f4: LOAD_SYMBOL_FLOAT 0 ('done', type 0) ; handler 0x459df4 in 0x459cf0
+00f8: PUSH_INT16 274 ; handler 0x459dda in 0x459cf0
+00fc: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+00fe: PUSH_FLOAT32 10 ; handler 0x459db5 in 0x459cf0
+0104: PUSH_SYMBOL_INDEX 3 ('theSeq', type 0) ; handler 0x459e1e in 0x459cf0
+0108: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+010a: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+010c: PUSH_INT16 274 ; handler 0x459dda in 0x459cf0
+0110: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+0112: PUSH_INT16 78 ; handler 0x459dda in 0x459cf0
+0116: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+
+SYMBOL TABLE
+  0: type=0 name='done'
+  1: type=0 name='nextPage'
+  2: type=0 name='timeToWait'
+  3: type=0 name='theSeq'
+  4: type=1 name='credits'
+  5: type=0 name='waitTime'
+
+Bytes after parsed symbol table: 357; preserved in JSON/raw member, not executed as part of declared bytecode.

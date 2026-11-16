@@ -1,0 +1,9 @@
+Reconstructed HC script None (analysis pseudocode)
+Source: original-game-decompiled/original/disc/Resources/trails.omt SCR/None; SHA-256 7a91a25c53b9815ccb1382934afb553cd6ca7f1939d1c8dd48e365747cf72f04
+Types/branch targets derive from original v5 bytecode. Actions link to native handlers.
+Reachability and playback are not established by this disassembly.
+
+  send_event_to_owner(event='initWalkAmb')  # opcode @000c, native 0x45b746
+  start_animation_sequence(wait=1, animation='barbie ambients', sequence=10)  # opcode @001e, native 0x45a88f
+  delay_milliseconds(milliseconds=1)  # opcode @0026, native 0x45b7a0
+  END

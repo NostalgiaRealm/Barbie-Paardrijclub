@@ -1,0 +1,496 @@
+{
+  "source": {
+    "type": "SCR ",
+    "id": 9,
+    "directory_type_order": 7,
+    "directory_member_order": 9,
+    "directory_entry_offset": 26733364,
+    "offset": 87761,
+    "size": 1044,
+    "sha256": "4b9798d194425d199d2f4b3531ab2f4099210c68bc031e2a870d293ef4a9fe0c",
+    "name": "ambient",
+    "extracted_path": "original-game-decompiled/authored-content/archives/trails/members/SCR_00000009.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+    "archive_sha256": "6d6e226c4dfc4587f51ac497cc2114d9e91e4d8b43a16676319b84bc563e7ea1"
+  },
+  "statements": [
+    {
+      "offset": 16,
+      "text": "strvar['hAmbient'] = ''",
+      "handler": "0x45a591",
+      "details": null
+    },
+    {
+      "offset": 30,
+      "text": "var['fancy'] = 0",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 38,
+      "text": "send_event_to_owner(event='initAmbient')",
+      "handler": "0x45b746",
+      "details": {
+        "call": "send_event_to_owner",
+        "arguments": {
+          "event": {
+            "text": "'initAmbient'",
+            "literal": "initAmbient",
+            "symbol": {
+              "index": 3,
+              "type": 1,
+              "name": "initAmbient",
+              "offset": 478
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 50,
+      "text": "if not (1): goto L0178",
+      "handler": "0x459e72",
+      "details": null
+    },
+    {
+      "offset": 72,
+      "text": "var['r'] = (random_integer_1_to_n(8) - 1)",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 92,
+      "text": "if not ((var['r'] == 0)): goto L00ce",
+      "handler": "0x459e72",
+      "details": null
+    },
+    {
+      "offset": 128,
+      "text": "play_sound(wait=0, sound='pants', channel=-1, volume=-1, queue=0, preempt=0)",
+      "handler": "0x45b2fd",
+      "details": {
+        "call": "play_sound",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "sound": {
+            "text": "'pants'",
+            "literal": "pants",
+            "symbol": {
+              "index": 5,
+              "type": 1,
+              "name": "pants",
+              "offset": 501
+            }
+          },
+          "channel": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "volume": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "queue": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "preempt": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 146,
+      "text": "start_animation_sequence(wait=0, animation=symbol[0:'hAmbient'], sequence=0)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "symbol[0:'hAmbient']",
+            "literal": null,
+            "symbol": {
+              "index": 0,
+              "type": 2,
+              "name": "hAmbient",
+              "offset": 458
+            }
+          },
+          "sequence": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 156,
+      "text": "if not (var['fancy']): goto L00b6",
+      "handler": "0x459e72",
+      "details": null
+    },
+    {
+      "offset": 174,
+      "text": "start_animation_sequence(wait=0, animation='ambientFancy', sequence=0)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'ambientFancy'",
+            "literal": "ambientFancy",
+            "symbol": {
+              "index": 6,
+              "type": 1,
+              "name": "ambientFancy",
+              "offset": 417
+            }
+          },
+          "sequence": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 180,
+      "text": "goto L00b6",
+      "handler": "0x459eaf",
+      "details": null
+    },
+    {
+      "offset": 198,
+      "text": "start_animation_sequence(wait=1, animation='ambientBarbie', sequence=0)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'ambientBarbie'",
+            "literal": "ambientBarbie",
+            "symbol": {
+              "index": 7,
+              "type": 1,
+              "name": "ambientBarbie",
+              "offset": 392
+            }
+          },
+          "sequence": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 204,
+      "text": "goto L0172",
+      "handler": "0x459eaf",
+      "details": null
+    },
+    {
+      "offset": 222,
+      "text": "if not ((var['r'] == 1)): goto L012c",
+      "handler": "0x459e72",
+      "details": null
+    },
+    {
+      "offset": 240,
+      "text": "start_animation_sequence(wait=0, animation=symbol[0:'hAmbient'], sequence=1)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "symbol[0:'hAmbient']",
+            "literal": null,
+            "symbol": {
+              "index": 0,
+              "type": 2,
+              "name": "hAmbient",
+              "offset": 458
+            }
+          },
+          "sequence": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 250,
+      "text": "if not (var['fancy']): goto L0114",
+      "handler": "0x459e72",
+      "details": null
+    },
+    {
+      "offset": 268,
+      "text": "start_animation_sequence(wait=0, animation='ambientFancy', sequence=1)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'ambientFancy'",
+            "literal": "ambientFancy",
+            "symbol": {
+              "index": 6,
+              "type": 1,
+              "name": "ambientFancy",
+              "offset": 417
+            }
+          },
+          "sequence": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 274,
+      "text": "goto L0114",
+      "handler": "0x459eaf",
+      "details": null
+    },
+    {
+      "offset": 292,
+      "text": "start_animation_sequence(wait=1, animation='ambientBarbie', sequence=1)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'ambientBarbie'",
+            "literal": "ambientBarbie",
+            "symbol": {
+              "index": 7,
+              "type": 1,
+              "name": "ambientBarbie",
+              "offset": 392
+            }
+          },
+          "sequence": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 298,
+      "text": "goto L0172",
+      "handler": "0x459eaf",
+      "details": null
+    },
+    {
+      "offset": 316,
+      "text": "start_animation_sequence(wait=0, animation=symbol[0:'hAmbient'], sequence=2)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "symbol[0:'hAmbient']",
+            "literal": null,
+            "symbol": {
+              "index": 0,
+              "type": 2,
+              "name": "hAmbient",
+              "offset": 458
+            }
+          },
+          "sequence": {
+            "text": "2",
+            "literal": 2.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 326,
+      "text": "if not (var['fancy']): goto L0160",
+      "handler": "0x459e72",
+      "details": null
+    },
+    {
+      "offset": 344,
+      "text": "start_animation_sequence(wait=0, animation='ambientFancy', sequence=2)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'ambientFancy'",
+            "literal": "ambientFancy",
+            "symbol": {
+              "index": 6,
+              "type": 1,
+              "name": "ambientFancy",
+              "offset": 417
+            }
+          },
+          "sequence": {
+            "text": "2",
+            "literal": 2.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 350,
+      "text": "goto L0160",
+      "handler": "0x459eaf",
+      "details": null
+    },
+    {
+      "offset": 368,
+      "text": "start_animation_sequence(wait=1, animation='ambientBarbie', sequence=2)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'ambientBarbie'",
+            "literal": "ambientBarbie",
+            "symbol": {
+              "index": 7,
+              "type": 1,
+              "name": "ambientBarbie",
+              "offset": 392
+            }
+          },
+          "sequence": {
+            "text": "2",
+            "literal": 2.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 374,
+      "text": "goto L0028",
+      "handler": "0x459eaf",
+      "details": null
+    }
+  ],
+  "branches": [
+    {
+      "from": 50,
+      "to": 376
+    },
+    {
+      "from": 92,
+      "to": 206
+    },
+    {
+      "from": 156,
+      "to": 182
+    },
+    {
+      "from": 180,
+      "to": 182
+    },
+    {
+      "from": 204,
+      "to": 370
+    },
+    {
+      "from": 222,
+      "to": 300
+    },
+    {
+      "from": 250,
+      "to": 276
+    },
+    {
+      "from": 274,
+      "to": 276
+    },
+    {
+      "from": 298,
+      "to": 370
+    },
+    {
+      "from": 326,
+      "to": 352
+    },
+    {
+      "from": 350,
+      "to": 352
+    },
+    {
+      "from": 374,
+      "to": 40
+    }
+  ],
+  "source_anomalies": [],
+  "max_linear_expression_stack": 6,
+  "analysis_status": "static expression reconstruction; no runtime execution"
+}

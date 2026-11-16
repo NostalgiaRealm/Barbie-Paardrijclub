@@ -1,0 +1,107 @@
+{
+  "source": {
+    "type": "SCR ",
+    "id": 1,
+    "directory_type_order": 1,
+    "directory_member_order": 1,
+    "directory_entry_offset": 620052,
+    "offset": 619884,
+    "size": 124,
+    "sha256": "d9a1a46d3ebad0f78c5cf203d8b8ce75dc7da706f82da2be0146d52f2e689c68",
+    "name": "slowdown",
+    "extracted_path": "original-game-decompiled/authored-content/archives/appleW/members/SCR_00000001.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/appleW.omt",
+    "archive_sha256": "dd9f73737645830a211f6af99085bca788951eeb015ed77009a34dd8b3bd7e15"
+  },
+  "statements": [
+    {
+      "offset": 12,
+      "text": "send_event_to_owner(event='voice dbe3035')",
+      "handler": "0x45b746",
+      "details": {
+        "call": "send_event_to_owner",
+        "arguments": {
+          "event": {
+            "text": "'voice dbe3035'",
+            "literal": "voice dbe3035",
+            "symbol": {
+              "index": 0,
+              "type": 1,
+              "name": "voice dbe3035",
+              "offset": 99
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 18,
+      "text": "wait_for_sound(sound='dbe3035')",
+      "handler": "0x45b399",
+      "details": {
+        "call": "wait_for_sound",
+        "arguments": {
+          "sound": {
+            "text": "'dbe3035'",
+            "literal": "dbe3035",
+            "symbol": {
+              "index": 1,
+              "type": 1,
+              "name": "dbe3035",
+              "offset": 60
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 54,
+      "text": "play_sound(wait=0, sound='mysteryf', channel=-1, volume=-1, queue=0, preempt=0)",
+      "handler": "0x45b2fd",
+      "details": {
+        "call": "play_sound",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "sound": {
+            "text": "'mysteryf'",
+            "literal": "mysteryf",
+            "symbol": {
+              "index": 2,
+              "type": 1,
+              "name": "mysteryf",
+              "offset": 79
+            }
+          },
+          "channel": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "volume": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "queue": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "preempt": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    }
+  ],
+  "branches": [],
+  "source_anomalies": [],
+  "max_linear_expression_stack": 6,
+  "analysis_status": "static expression reconstruction; no runtime execution"
+}

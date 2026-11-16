@@ -1,0 +1,45 @@
+{
+  "tag": "native-zero-memory-abi",
+  "input_snapshots": [
+    {
+      "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/zero-memory-abi/dsound_dll__1d535bcbbd64.tsv",
+      "snapshot": "correction-inputs/call-prototypes-0-dsound_dll__1d535bcbbd64.tsv",
+      "sha256": "2c0330c9b5939a2d35957fe578c7148f1a41ca86f95182c70ed1a42858b0cefb"
+    }
+  ],
+  "inputs": {
+    "call_prototypes": [
+      "inventory/zero-memory-abi/dsound_dll__1d535bcbbd64.tsv"
+    ],
+    "graph": [],
+    "manual_calls": [],
+    "jumps": [],
+    "data": [],
+    "code": [],
+    "seeds": null
+  },
+  "log": "logs/ghidra/dsound_dll__1d535bcbbd64.native-zero-memory-abi.log",
+  "summary": {
+    "program": "dsound.dll",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "windows",
+    "image_base": "beaf0000",
+    "ghidra_version": "12.1.4",
+    "functions": 666,
+    "decompiled": 666,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 731,
+    "instructions": 36491,
+    "executable_bytes": 108032,
+    "executable_bytes_without_instructions": 4827,
+    "gap_padding_bytes": 4699,
+    "gap_defined_data_bytes": 63,
+    "gap_ambiguous_bytes": 1,
+    "instruction_bytes_outside_functions": 10,
+    "unreachable_after_noreturn_regions": 0,
+    "unreachable_after_noreturn_bytes": 0,
+    "error_bookmarks": 1
+  }
+}

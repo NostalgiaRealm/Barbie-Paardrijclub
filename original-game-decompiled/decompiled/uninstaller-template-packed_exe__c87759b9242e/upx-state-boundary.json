@@ -1,0 +1,20 @@
+{
+  "module": "uninstaller-template-packed_exe__c87759b9242e",
+  "packed_sha256": "c87759b9242eb0f17b3c9a659a87a2125566f214aeffb0eae72500fa02f8c7a0",
+  "entry": "00418fa0",
+  "native_transfer_instruction": "004190ef",
+  "restored_entry": "0040c518",
+  "corresponding_unpacked_module": "00009204-unpacked_exe__0bd343e4e215",
+  "unpacked_sha256": "0bd343e4e215273edd6764ef415f2f564110c1adaaa2d4b64d85f3f23892ae37",
+  "target_export": "decompiled/00009204-unpacked_exe__0bd343e4e215/functions/0040c518_entry.c",
+  "decoder_emulation_proof": "inventory/upx-layer-evidence/uninstaller-template-packed_exe__c87759b9242e/proof.json",
+  "boundary": "The packed-file analysis contains compressed bytes at the future entry address. Original stub decompresses and filters the bytes before its final JMP. The one halt_baddata in generated C is this runtime-restored-code boundary, not an unexported native stub instruction. Decoder/filter checksums and restored executable section byte identity are verified independently. Both original states remain separately indexed.",
+  "bookmark_dispositions": [
+    {
+      "address": "004190ef",
+      "category": "Bad Instruction",
+      "comment": "Disassembly not permitted within uninitialized memory block (flow from 004190ef)",
+      "reason": "Bookmark is at the exact original final JMP instruction; its restored target lies in the uninitialized unpack workspace in this packed-file state. Independently verified peer export supplies restored target code."
+    }
+  ]
+}

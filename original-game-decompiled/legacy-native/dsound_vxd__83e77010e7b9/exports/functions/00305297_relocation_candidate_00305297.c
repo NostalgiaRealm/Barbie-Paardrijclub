@@ -1,0 +1,31 @@
+
+/* ==== relocation_candidate_00305297 @ 00305297 ==== 
+ * signature: undefined relocation_candidate_00305297(void)
+ * body: 00305297-003052d9
+ */
+
+void relocation_candidate_00305297
+               (int *param_1,int *param_2,undefined2 *param_3,undefined2 *param_4,int param_5)
+
+{
+  int iVar1;
+  
+  while (param_1 < param_2) {
+    iVar1 = *param_1;
+    param_1 = param_1 + 1;
+    if (0x7fff < iVar1) {
+      iVar1 = 0x7fff;
+    }
+    if (iVar1 < -0x7fff) {
+      iVar1 = -0x7fff;
+    }
+    *param_3 = (short)iVar1;
+    param_3 = param_3 + 1;
+    if (param_4 <= param_3) {
+      param_3 = (undefined2 *)((int)param_3 - param_5);
+    }
+  }
+  return;
+}
+
+

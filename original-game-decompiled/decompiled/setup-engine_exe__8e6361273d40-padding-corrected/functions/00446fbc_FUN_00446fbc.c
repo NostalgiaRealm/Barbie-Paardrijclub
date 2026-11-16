@@ -1,0 +1,33 @@
+
+/* ==== FUN_00446fbc @ 00446fbc ==== 
+ * signature: undefined __register FUN_00446fbc(int param_1)
+ * body: 00446fbc-0044710e
+ */
+
+void FUN_00446fbc(int param_1)
+
+{
+  int iVar1;
+  
+  iVar1 = FUN_00443ebc(param_1,0x413360);
+  FUN_00443d04(iVar1,0x4147b0,0x447118);
+  FUN_00443bec(iVar1,0x415198,0x447128);
+  FUN_00443bec(iVar1,0x4153ec,0x447140);
+  FUN_00443d98(iVar1,0x4153dc,0x447150);
+  FUN_00443bec(iVar1,0x415430,0x447164);
+  FUN_00443d98(iVar1,0x415438,0x447174);
+  FUN_00443bec(iVar1,0x4151ac,0x447184);
+  FUN_00443bec(iVar1,0x4153f4,0x447198);
+  FUN_00443d98(iVar1,0x41541c,0x4471a8);
+  FUN_00443d98(iVar1,0x414a44,0x4471b8);
+  FUN_00443c74(iVar1,0x446f70,0x446f78,0x4471cc);
+  FUN_00443c74(iVar1,0x446f28,0x446f30,0x4471e0);
+  FUN_00443c74(iVar1,0x446f38,0x446f4c,0x4471f0);
+  FUN_00443c74(iVar1,0x446f54,0x446f68,0x447208);
+  FUN_00443c74(iVar1,0x446f80,0x446f88,0x44721c);
+  FUN_00443c74(iVar1,0x446fb4,0x446fac,0x44722c);
+  FUN_00443c74(iVar1,0x446f90,0x446f98,0x44723c);
+  return;
+}
+
+

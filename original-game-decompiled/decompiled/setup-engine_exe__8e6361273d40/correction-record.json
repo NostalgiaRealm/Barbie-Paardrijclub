@@ -1,0 +1,94 @@
+{
+  "tag": "native-runtime-abi",
+  "input_snapshots": [
+    {
+      "source": "inventory/delphi-engine-evidence/indirect-flow/com-abi.json",
+      "snapshot": "correction-inputs/com-abi.json",
+      "sha256": "e2d2f89150a0cbd66ef63c270fbd18b3316d333821af0114edc5654c28806d76"
+    },
+    {
+      "source": "inventory/delphi-engine-evidence/indirect-flow/com-create-query-save-release.asm",
+      "snapshot": "correction-inputs/com-create-query-save-release.asm",
+      "sha256": "8f1f8e9a1294d8a8a222379016486ebd9130b1d0267aa144413e1bd0b97eb9ed"
+    },
+    {
+      "source": "inventory/delphi-engine-evidence/indirect-flow/evidence.json",
+      "snapshot": "correction-inputs/evidence.json",
+      "sha256": "0a85408abd66959a9282299336c604a4b9c015b5b5f84f9b2e6ae328d497e2ec"
+    },
+    {
+      "source": "inventory/delphi-engine-evidence/indirect-flow/flow-00402c91.asm",
+      "snapshot": "correction-inputs/flow-00402c91.asm",
+      "sha256": "f8f18ef5cb86a9d0d4db957cce901097a5ccd2e7aa4e9c72dcf3383b8a80e6c8"
+    },
+    {
+      "source": "inventory/delphi-engine-evidence/indirect-flow/flow-00402cd2.asm",
+      "snapshot": "correction-inputs/flow-00402cd2.asm",
+      "sha256": "6bec7105bb3ab1ef899534d0d0c686795f0e141b567c771b4a4ef443e8e95cca"
+    },
+    {
+      "source": "inventory/delphi-engine-evidence/indirect-flow/flow-00402cd7.asm",
+      "snapshot": "correction-inputs/flow-00402cd7.asm",
+      "sha256": "6bec7105bb3ab1ef899534d0d0c686795f0e141b567c771b4a4ef443e8e95cca"
+    },
+    {
+      "source": "inventory/delphi-engine-evidence/indirect-flow/flow-00402f8f.asm",
+      "snapshot": "correction-inputs/flow-00402f8f.asm",
+      "sha256": "28412a4845d61a86ffbc43e6e595e359ba5dac1fee71971e517ddaa00219372c"
+    },
+    {
+      "source": "inventory/delphi-engine-evidence/indirect-flow/flow-004030bd.asm",
+      "snapshot": "correction-inputs/flow-004030bd.asm",
+      "sha256": "2fafb5b9939f03a7370383f79efd14efd6d60f2eb98d8bb51c123c87579d0e5c"
+    },
+    {
+      "source": "inventory/delphi-engine-evidence/indirect-flow/flow-0040323d.asm",
+      "snapshot": "correction-inputs/flow-0040323d.asm",
+      "sha256": "cedd62a73248915998c15247a283822b65f864cc76d88b6a3e4a677e3c3030ee"
+    },
+    {
+      "source": "inventory/delphi-engine-evidence/indirect-flow/flow-00403702.asm",
+      "snapshot": "correction-inputs/flow-00403702.asm",
+      "sha256": "680c1ec5a4c903c654e7fe81020a796b970d40d06044af8f3d249483496e4daf"
+    },
+    {
+      "source": "inventory/delphi-engine-evidence/indirect-flow/leap-year-sign-correction.asm",
+      "snapshot": "correction-inputs/leap-year-sign-correction.asm",
+      "sha256": "9cf60a9045080623d9460142d62fd55b72ce05763ca4859bd01f9f9ad6866459"
+    },
+    {
+      "source": "inventory/delphi-engine-evidence/indirect-flow/scientific-exponent-shared-tail.asm",
+      "snapshot": "correction-inputs/scientific-exponent-shared-tail.asm",
+      "sha256": "24b4f5061934efde4721c5a20086da5b9c90ef81aa00b21ec85a72e448a798a9"
+    },
+    {
+      "source": "inventory/delphi-engine-evidence/indirect-flow/shared-digit-output.asm",
+      "snapshot": "correction-inputs/shared-digit-output.asm",
+      "sha256": "374a401a582d92f005b053149643475f2839fee7ec5691fc707b32b098aa97c2"
+    }
+  ],
+  "log": "logs/ghidra/setup-engine_exe__8e6361273d40.native-runtime-abi.log",
+  "summary": {
+    "program": "setup-engine.exe",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "borlanddelphi",
+    "image_base": "00400000",
+    "ghidra_version": "12.1.4",
+    "functions": 5738,
+    "decompiled": 5738,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 753,
+    "instructions": 135097,
+    "executable_bytes": 496128,
+    "executable_bytes_without_instructions": 106280,
+    "gap_padding_bytes": 871,
+    "gap_defined_data_bytes": 105409,
+    "gap_ambiguous_bytes": 0,
+    "instruction_bytes_outside_functions": 0,
+    "unreachable_after_noreturn_regions": 0,
+    "unreachable_after_noreturn_bytes": 0,
+    "error_bookmarks": 104
+  }
+}

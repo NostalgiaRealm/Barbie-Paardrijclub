@@ -1,0 +1,68 @@
+HC script v5: 'PagerDelay'
+Source: original-game-decompiled/original/disc/Resources/trails.omt SCR / 3, offset 0x17fee0
+SHA-256: 10ce39de94cd9422386e468ac1c57d1bd414b5b6101dba286598cf86b8ba96f7
+Reconstructed bytecode disassembly. Native opcode names are analyst labels.
+
+0008: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+000e: PUSH_SYMBOL_INDEX 0 ('delay', type 0) ; handler 0x459e1e in 0x459cf0
+0012: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+0014: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0016: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+001c: PUSH_SYMBOL_INDEX 1 ('talking', type 0) ; handler 0x459e1e in 0x459cf0
+0020: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+0022: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0024: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+002a: PUSH_SYMBOL_INDEX 2 ('busy', type 0) ; handler 0x459e1e in 0x459cf0
+002e: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+0030: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0032: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0038: PUSH_SYMBOL_INDEX 3 ('first_time', type 0) ; handler 0x459e1e in 0x459cf0
+003c: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+003e: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0040: PUSH_SYMBOL_INDEX 4 ('initPagerDelay', type 1) ; handler 0x459e1e in 0x459cf0
+0044: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+0046: LOAD_SYMBOL_FLOAT 0 ('delay', type 0) ; handler 0x459df4 in 0x459cf0
+004a: PUSH_FLOAT32 250 ; handler 0x459db5 in 0x459cf0
+0050: SUBTRACT_FLOAT ; handler 0x459fd9 in 0x459f40
+0052: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0058: GREATER_THAN ; handler 0x45a48e in 0x459f40
+005a: PUSH_INT16 116 ; handler 0x459dda in 0x459cf0
+005e: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+0060: LOAD_SYMBOL_FLOAT 0 ('delay', type 0) ; handler 0x459df4 in 0x459cf0
+0064: PUSH_FLOAT32 250 ; handler 0x459db5 in 0x459cf0
+006a: SUBTRACT_FLOAT ; handler 0x459fd9 in 0x459f40
+006c: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+006e: PUSH_INT16 0 ; handler 0x459dda in 0x459cf0
+0072: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+0074: LOAD_SYMBOL_FLOAT 0 ('delay', type 0) ; handler 0x459df4 in 0x459cf0
+0078: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+007a: LOAD_SYMBOL_FLOAT 5 ('endif', type 0) ; handler 0x459df4 in 0x459cf0
+007e: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0080: LOAD_SYMBOL_FLOAT 3 ('first_time', type 0) ; handler 0x459df4 in 0x459cf0
+0084: LOAD_SYMBOL_FLOAT 1 ('talking', type 0) ; handler 0x459df4 in 0x459cf0
+0088: LOAD_SYMBOL_FLOAT 2 ('busy', type 0) ; handler 0x459df4 in 0x459cf0
+008c: LOGICAL_OR ; handler 0x45a28c in 0x459f40
+008e: LOGICAL_OR ; handler 0x45a28c in 0x459f40
+0090: PUSH_INT16 184 ; handler 0x459dda in 0x459cf0
+0094: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+0096: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+009c: PUSH_SYMBOL_INDEX 3 ('first_time', type 0) ; handler 0x459e1e in 0x459cf0
+00a0: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+00a2: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+00a4: PUSH_FLOAT32 250 ; handler 0x459db5 in 0x459cf0
+00aa: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+00ac: PUSH_SYMBOL_INDEX 6 ('PagerOKToGo', type 1) ; handler 0x459e1e in 0x459cf0
+00b0: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+00b2: PUSH_INT16 128 ; handler 0x459dda in 0x459cf0
+00b6: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+
+SYMBOL TABLE
+  0: type=0 name='delay'
+  1: type=0 name='talking'
+  2: type=0 name='busy'
+  3: type=0 name='first_time'
+  4: type=1 name='initPagerDelay'
+  5: type=0 name='endif'
+  6: type=1 name='PagerOKToGo'
+
+Bytes after parsed symbol table: 109; preserved in JSON/raw member, not executed as part of declared bytecode.

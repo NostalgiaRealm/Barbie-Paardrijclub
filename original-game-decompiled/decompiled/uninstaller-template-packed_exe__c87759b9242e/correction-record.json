@@ -1,0 +1,46 @@
+{
+  "tag": "upx-verified-layers",
+  "input_snapshots": [
+    {
+      "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/upx-layer-evidence/uninstaller-template-packed_exe__c87759b9242e/data-ranges.tsv",
+      "snapshot": "correction-inputs/data-0-data-ranges.tsv",
+      "sha256": "e758b2caf888e322307d16c68c78ff15351f01403653a9bc127265efa9e90c59"
+    },
+    {
+      "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/upx-layer-evidence/uninstaller-template-packed_exe__c87759b9242e/seeds.tsv",
+      "snapshot": "correction-inputs/seeds-0-seeds.tsv",
+      "sha256": "08fd8c54e560315efdcf64283af388b453a2b83044e61a4a4d6d91d4ebd9cb04"
+    }
+  ],
+  "inputs": {
+    "data": [
+      "inventory/upx-layer-evidence/uninstaller-template-packed_exe__c87759b9242e/data-ranges.tsv"
+    ],
+    "code": [],
+    "seeds": "inventory/upx-layer-evidence/uninstaller-template-packed_exe__c87759b9242e/seeds.tsv"
+  },
+  "log": "logs/ghidra/uninstaller-template-packed_exe__c87759b9242e.upx-verified-layers.log",
+  "summary": {
+    "program": "uninstaller-template-packed.exe",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "borlanddelphi",
+    "image_base": "00400000",
+    "ghidra_version": "12.1.4",
+    "functions": 1,
+    "decompiled": 1,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 43,
+    "instructions": 138,
+    "executable_bytes": 32768,
+    "executable_bytes_without_instructions": 32435,
+    "gap_padding_bytes": 7,
+    "gap_defined_data_bytes": 32428,
+    "gap_ambiguous_bytes": 0,
+    "instruction_bytes_outside_functions": 0,
+    "unreachable_after_noreturn_regions": 0,
+    "unreachable_after_noreturn_bytes": 0,
+    "error_bookmarks": 1
+  }
+}

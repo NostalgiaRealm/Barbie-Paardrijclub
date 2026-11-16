@@ -1,0 +1,829 @@
+2026-11-13 18:05:44 INFO  (LoggingInitialization) Using log config file: jar:file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-11-13 18:05:44 INFO  (LoggingInitialization) Using log file: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1/ghidra.log  
+2026-11-13 18:05:44 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-11-13 18:05:44 INFO  (Preferences) Loading user preferences: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/settings/ghidra/ghidra_12.1.4_PUBLIC/preferences  
+2026-11-13 18:05:44 INFO  (ClassSearcher) Searching for classes...  
+2026-11-13 18:05:44 INFO  (ClassSearcher) Class search complete (657 ms)  
+2026-11-13 18:05:44 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-11-13 18:05:45 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-11-13 18:05:45 INFO  (SecureRandomFactory) Random Number Generator initialization complete: NativePRNGNonBlocking  
+2026-11-13 18:05:45 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-11-13 18:05:46 INFO  (AnalyzeHeadless) Headless startup complete (2128 ms)  
+2026-11-13 18:05:46 INFO  (ClassSearcher) Class searcher loaded 96 extension points (47 false positives)  
+2026-11-13 18:05:46 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_lx_loader/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts  
+2026-11-13 18:05:46 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-11-13 18:05:46 INFO  (HeadlessAnalyzer) Creating project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/dinput_vxd__aec1233d8bf1  
+2026-11-13 18:05:46 INFO  (DefaultProject) Creating project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/dinput_vxd__aec1233d8bf1  
+2026-11-13 18:05:46 INFO  (HeadlessAnalyzer) REPORT: Processing input files:   
+2026-11-13 18:05:46 INFO  (HeadlessAnalyzer)      project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/dinput_vxd__aec1233d8bf1  
+2026-11-13 18:05:46 INFO  (HeadlessAnalyzer) IMPORTING: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dinput.vxd  
+2026-11-13 18:05:46 INFO  (ProgramLoader) Using Loader: Linear Executable (LE-Style Windows VxD)  
+2026-11-13 18:05:46 INFO  (ProgramLoader) Using Language/Compiler: x86:LE:32:default:gcc  
+2026-11-13 18:05:46 INFO  (ProgramLoader) Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64]  
+2026-11-13 18:05:46 INFO  (VxDLoader) Succesfully loaded /dinput.vxd (VxD LE-Style)  
+2026-11-13 18:05:46 INFO  (ProgramLoader) Additional info:
+ ⌛ Loading '/dinput.vxd'
+ ✓ MZ Header
+ ✓ LX Header
+ ✓ Mapped .object1 into memory: 00100000 - 00100738 [00000738] (selector 000)
+ ✓ Mapped .object2 into memory: 00200000 - 00200135 [00000135] (selector 001)
+ ✓ Mapped .object3 into memory: 00300000 - 0030077f [0000077f] (selector 002)
+ ✓ Mapped .object4 into memory: 00400000 - 00400061 [00000061] (selector 003)
+------------------------------------------------
+
+  
+2026-11-13 18:05:46 INFO  (HeadlessAnalyzer) IMPORTING: Loaded 0 additional files  
+2026-11-13 18:05:46 INFO  (HeadlessAnalyzer) REPORT: Execute script: legacy_native_prepare.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1'   
+2026-11-13 18:05:47 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_prepare.java  
+2026-11-13 18:05:47 INFO  (GhidraScript) legacy_native_prepare.java> Validated all LE mapped bytes and seeded DDB procedures  
+2026-11-13 18:05:47 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dinput.vxd  
+2026-11-13 18:05:48 INFO  (PackedDatabaseCache) Packed database cache: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/cache/ghidra/packed-db-cache  
+2026-11-13 18:05:48 DEBUG (PackedDatabaseCache) Using cached packed database: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/typeinfo/generic/generic_clib.gdt  
+2026-11-13 18:05:48 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: generic_clib  
+2026-11-13 18:05:48 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dinput.vxd  
+2026-11-13 18:05:48 INFO  (HeadlessAnalyzer) REPORT: Execute script: RecoverGaps.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1/exports' '0'   
+2026-11-13 18:05:49 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/RecoverGaps.java  
+2026-11-13 18:05:49 INFO  (GhidraScript) RecoverGaps.java> RECOVERGAPS prepass removed_padding=0 switch_parents_fixed=0 unreachable_regions=0  
+2026-11-13 18:05:49 INFO  (GhidraScript) RecoverGaps.java> RECOVERGAPS seeds=0 orphan=20 prologue=0 fragment=0  
+2026-11-13 18:05:49 INFO  (HeadlessAnalyzer) REPORT: Execute script: ExportModule.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1/exports' '1' '1'   
+2026-11-13 18:05:49 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/ExportModule.java  
+2026-11-13 18:05:49 WARN  (DecompileCallback) Decompiling 00100050, pcode error at 00100089: Unable to resolve constructor at 00100089  
+2026-11-13 18:05:49 WARN  (DecompileCallback) Decompiling 0010007c, pcode error at 00100089: Unable to resolve constructor at 00100089  
+2026-11-13 18:05:49 WARN  (DecompileCallback) Decompiling 00100214, pcode error at 00100220: Unable to resolve constructor at 00100220  
+2026-11-13 18:05:49 INFO  (GhidraScript) ExportModule.java> EXPORT COMPLETE functions=58 decompiled=58 assembly_only=0 out=/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1/exports  
+2026-11-13 18:05:49 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dinput.vxd  
+2026-11-13 18:05:49 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dinput.vxd  
+2026-11-13 18:05:49 INFO  (LocalFileSystem) /dinput.vxd: file created (rick)  
+2026-11-13 18:05:49 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for: /dinput.vxd (dinput_vxd__aec1233d8bf1:/dinput.vxd)  
+2026-11-13 18:05:49 INFO  (HeadlessAnalyzer) REPORT: Import succeeded  
+2026-11-13 18:06:19 INFO  (LoggingInitialization) Using log config file: jar:file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-11-13 18:06:19 INFO  (LoggingInitialization) Using log file: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1/ghidra.log  
+2026-11-13 18:06:19 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-11-13 18:06:19 INFO  (Preferences) Loading user preferences: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/settings/ghidra/ghidra_12.1.4_PUBLIC/preferences  
+2026-11-13 18:06:19 INFO  (ClassSearcher) Searching for classes...  
+2026-11-13 18:06:20 INFO  (ClassSearcher) Class search complete (737 ms)  
+2026-11-13 18:06:20 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-11-13 18:06:20 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-11-13 18:06:20 INFO  (SecureRandomFactory) Random Number Generator initialization complete: NativePRNGNonBlocking  
+2026-11-13 18:06:20 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-11-13 18:06:21 INFO  (AnalyzeHeadless) Headless startup complete (2311 ms)  
+2026-11-13 18:06:21 INFO  (ClassSearcher) Class searcher loaded 96 extension points (47 false positives)  
+2026-11-13 18:06:21 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_lx_loader/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts  
+2026-11-13 18:06:21 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-11-13 18:06:21 INFO  (HeadlessAnalyzer) Opening existing project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/dinput_vxd__aec1233d8bf1  
+2026-11-13 18:06:21 INFO  (HeadlessProject) Opening project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/dinput_vxd__aec1233d8bf1  
+2026-11-13 18:06:21 INFO  (HeadlessAnalyzer) REPORT: Processing input files:   
+2026-11-13 18:06:21 INFO  (HeadlessAnalyzer)      project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/dinput_vxd__aec1233d8bf1  
+2026-11-13 18:06:21 INFO  (HeadlessAnalyzer) IMPORTING: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dinput.vxd  
+2026-11-13 18:06:21 INFO  (ProgramLoader) Using Loader: Linear Executable (LE-Style Windows VxD)  
+2026-11-13 18:06:21 INFO  (ProgramLoader) Using Language/Compiler: x86:LE:32:default:gcc  
+2026-11-13 18:06:21 INFO  (ProgramLoader) Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64]  
+2026-11-13 18:06:22 INFO  (VxDLoader) Succesfully loaded /dinput.vxd (VxD LE-Style)  
+2026-11-13 18:06:22 INFO  (ProgramLoader) Additional info:
+ ⌛ Loading '/dinput.vxd'
+ ✓ MZ Header
+ ✓ LX Header
+ ✓ Mapped .object1 into memory: 00100000 - 00100738 [00000738] (selector 000)
+ ✓ Mapped .object2 into memory: 00200000 - 00200135 [00000135] (selector 001)
+ ✓ Mapped .object3 into memory: 00300000 - 0030077f [0000077f] (selector 002)
+ ✓ Mapped .object4 into memory: 00400000 - 00400061 [00000061] (selector 003)
+------------------------------------------------
+
+  
+2026-11-13 18:06:22 INFO  (HeadlessAnalyzer) IMPORTING: Loaded 0 additional files  
+2026-11-13 18:06:22 INFO  (LocalFileSystem) /dinput.vxd: file deleted (rick)  
+2026-11-13 18:06:22 INFO  (GhidraFileData) Deleted local file dinput.vxd  
+2026-11-13 18:06:22 WARN  (HeadlessAnalyzer) REPORT: Removed conflicting program file from project: /dinput.vxd  
+2026-11-13 18:06:22 INFO  (HeadlessAnalyzer) REPORT: Execute script: legacy_native_prepare.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1'   
+2026-11-13 18:06:23 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_prepare.java  
+2026-11-13 18:06:23 INFO  (GhidraScript) legacy_native_prepare.java> Validated all LE mapped bytes and seeded DDB procedures  
+2026-11-13 18:06:23 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dinput.vxd  
+2026-11-13 18:06:24 INFO  (PackedDatabaseCache) Packed database cache: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/cache/ghidra/packed-db-cache  
+2026-11-13 18:06:24 DEBUG (PackedDatabaseCache) Using cached packed database: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/typeinfo/generic/generic_clib.gdt  
+2026-11-13 18:06:24 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: generic_clib  
+2026-11-13 18:06:24 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dinput.vxd  
+2026-11-13 18:06:24 INFO  (HeadlessAnalyzer) REPORT: Execute script: RecoverGaps.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1/exports' '0'   
+2026-11-13 18:06:24 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/RecoverGaps.java  
+2026-11-13 18:06:24 INFO  (GhidraScript) RecoverGaps.java> RECOVERGAPS prepass removed_padding=0 switch_parents_fixed=0 unreachable_regions=0  
+2026-11-13 18:06:24 INFO  (GhidraScript) RecoverGaps.java> RECOVERGAPS seeds=0 orphan=20 prologue=0 fragment=0  
+2026-11-13 18:06:24 INFO  (HeadlessAnalyzer) REPORT: Execute script: ExportModule.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1/exports' '1' '1'   
+2026-11-13 18:06:24 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/ExportModule.java  
+2026-11-13 18:06:24 WARN  (DecompileCallback) Decompiling 00100050, pcode error at 00100089: Unable to resolve constructor at 00100089  
+2026-11-13 18:06:24 WARN  (DecompileCallback) Decompiling 0010007c, pcode error at 00100089: Unable to resolve constructor at 00100089  
+2026-11-13 18:06:24 WARN  (DecompileCallback) Decompiling 00100214, pcode error at 00100220: Unable to resolve constructor at 00100220  
+2026-11-13 18:06:25 INFO  (GhidraScript) ExportModule.java> EXPORT COMPLETE functions=58 decompiled=58 assembly_only=0 out=/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1/exports  
+2026-11-13 18:06:25 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dinput.vxd  
+2026-11-13 18:06:25 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dinput.vxd  
+2026-11-13 18:06:25 INFO  (LocalFileSystem) /dinput.vxd: file created (rick)  
+2026-11-13 18:06:25 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for: /dinput.vxd (dinput_vxd__aec1233d8bf1:/dinput.vxd)  
+2026-11-13 18:06:25 INFO  (HeadlessAnalyzer) REPORT: Import succeeded  
+2026-11-13 18:07:49 INFO  (LoggingInitialization) Using log config file: jar:file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-11-13 18:07:49 INFO  (LoggingInitialization) Using log file: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1/ghidra.log  
+2026-11-13 18:07:49 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-11-13 18:07:49 INFO  (Preferences) Loading user preferences: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/settings/ghidra/ghidra_12.1.4_PUBLIC/preferences  
+2026-11-13 18:07:49 INFO  (ClassSearcher) Searching for classes...  
+2026-11-13 18:07:49 INFO  (ClassSearcher) Class search complete (668 ms)  
+2026-11-13 18:07:50 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-11-13 18:07:50 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-11-13 18:07:50 INFO  (SecureRandomFactory) Random Number Generator initialization complete: NativePRNGNonBlocking  
+2026-11-13 18:07:50 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-11-13 18:07:51 INFO  (AnalyzeHeadless) Headless startup complete (2313 ms)  
+2026-11-13 18:07:51 INFO  (ClassSearcher) Class searcher loaded 96 extension points (47 false positives)  
+2026-11-13 18:07:51 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_lx_loader/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts  
+2026-11-13 18:07:51 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-11-13 18:07:51 INFO  (HeadlessAnalyzer) Opening existing project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/dinput_vxd__aec1233d8bf1  
+2026-11-13 18:07:51 INFO  (HeadlessProject) Opening project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/dinput_vxd__aec1233d8bf1  
+2026-11-13 18:07:51 INFO  (HeadlessAnalyzer) REPORT: Processing input files:   
+2026-11-13 18:07:51 INFO  (HeadlessAnalyzer)      project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/dinput_vxd__aec1233d8bf1  
+2026-11-13 18:07:51 INFO  (HeadlessAnalyzer) IMPORTING: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dinput.vxd  
+2026-11-13 18:07:51 INFO  (ProgramLoader) Using Loader: Linear Executable (LE-Style Windows VxD)  
+2026-11-13 18:07:51 INFO  (ProgramLoader) Using Language/Compiler: x86:LE:32:default:gcc  
+2026-11-13 18:07:51 INFO  (ProgramLoader) Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64]  
+2026-11-13 18:07:51 INFO  (VxDLoader) Succesfully loaded /dinput.vxd (VxD LE-Style)  
+2026-11-13 18:07:51 INFO  (ProgramLoader) Additional info:
+ ⌛ Loading '/dinput.vxd'
+ ✓ MZ Header
+ ✓ LX Header
+ ✓ Mapped .object1 into memory: 00100000 - 00100738 [00000738] (selector 000)
+ ✓ Mapped .object2 into memory: 00200000 - 00200135 [00000135] (selector 001)
+ ✓ Mapped .object3 into memory: 00300000 - 0030077f [0000077f] (selector 002)
+ ✓ Mapped .object4 into memory: 00400000 - 00400061 [00000061] (selector 003)
+------------------------------------------------
+
+  
+2026-11-13 18:07:51 INFO  (HeadlessAnalyzer) IMPORTING: Loaded 0 additional files  
+2026-11-13 18:07:51 INFO  (LocalFileSystem) /dinput.vxd: file deleted (rick)  
+2026-11-13 18:07:51 INFO  (GhidraFileData) Deleted local file dinput.vxd  
+2026-11-13 18:07:51 WARN  (HeadlessAnalyzer) REPORT: Removed conflicting program file from project: /dinput.vxd  
+2026-11-13 18:07:51 INFO  (HeadlessAnalyzer) REPORT: Execute script: legacy_native_prepare.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1'   
+2026-11-13 18:07:52 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_prepare.java  
+2026-11-13 18:07:53 INFO  (GhidraScript) legacy_native_prepare.java> Validated all LE mapped bytes and seeded DDB procedures  
+2026-11-13 18:07:53 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dinput.vxd  
+2026-11-13 18:07:53 INFO  (PackedDatabaseCache) Packed database cache: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/cache/ghidra/packed-db-cache  
+2026-11-13 18:07:53 DEBUG (PackedDatabaseCache) Using cached packed database: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/typeinfo/generic/generic_clib.gdt  
+2026-11-13 18:07:53 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: generic_clib  
+2026-11-13 18:07:54 INFO  (AutoAnalysisManager) -----------------------------------------------------
+    ASCII Strings                              0.198 secs
+    Apply Data Archives                        0.132 secs
+    Call Convention ID                         0.001 secs
+    Call-Fixup Installer                       0.000 secs
+    Create Address Tables                      0.005 secs
+    Create Address Tables - One Time           0.005 secs
+    Create Function                            0.001 secs
+    Data Reference                             0.009 secs
+    Decompiler Switch Analysis                 0.467 secs
+    Demangler GNU                              0.009 secs
+    Disassemble Entry Points                   0.001 secs
+    Embedded Media                             0.004 secs
+    External Entry References                  0.000 secs
+    Function ID                                0.028 secs
+    Function Start Pre Search                  0.005 secs
+    Function Start Search                      0.006 secs
+    Function Start Search After Code           0.000 secs
+    Function Start Search After Data           0.002 secs
+    Non-Returning Functions - Discovered       0.014 secs
+    Reference                                  0.012 secs
+    Scalar Operand References                  0.009 secs
+    Shared Return Calls                        0.005 secs
+    Stack                                      0.039 secs
+    Subroutine References                      0.005 secs
+    X86 Function Callee Purge                  0.004 secs
+    x86 Constant Reference Analyzer            0.061 secs
+-----------------------------------------------------
+     Total Time   1 secs
+-----------------------------------------------------
+  
+2026-11-13 18:07:54 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dinput.vxd  
+2026-11-13 18:07:54 INFO  (HeadlessAnalyzer) REPORT: Execute script: RecoverGaps.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1/exports' '0'   
+2026-11-13 18:07:54 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/RecoverGaps.java  
+2026-11-13 18:07:54 INFO  (GhidraScript) RecoverGaps.java> RECOVERGAPS prepass removed_padding=0 switch_parents_fixed=0 unreachable_regions=0  
+2026-11-13 18:07:54 INFO  (GhidraScript) RecoverGaps.java> RECOVERGAPS seeds=0 orphan=20 prologue=0 fragment=0  
+2026-11-13 18:07:54 INFO  (HeadlessAnalyzer) REPORT: Execute script: ExportModule.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1/exports' '1' '1'   
+2026-11-13 18:07:54 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/ExportModule.java  
+2026-11-13 18:07:54 WARN  (DecompileCallback) Decompiling 00100371, pcode error at 0010039f: Unable to resolve constructor at 0010039f  
+2026-11-13 18:07:54 WARN  (DecompileCallback) Decompiling 001003c5, pcode error at 001003c6: Unable to resolve constructor at 001003c6  
+2026-11-13 18:07:54 INFO  (GhidraScript) ExportModule.java> EXPORT COMPLETE functions=49 decompiled=49 assembly_only=0 out=/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1/exports  
+2026-11-13 18:07:54 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dinput.vxd  
+2026-11-13 18:07:54 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dinput.vxd  
+2026-11-13 18:07:54 INFO  (LocalFileSystem) /dinput.vxd: file created (rick)  
+2026-11-13 18:07:54 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for: /dinput.vxd (dinput_vxd__aec1233d8bf1:/dinput.vxd)  
+2026-11-13 18:07:54 INFO  (HeadlessAnalyzer) REPORT: Import succeeded  
+2026-11-13 18:10:07 INFO  (LoggingInitialization) Using log config file: jar:file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-11-13 18:10:07 INFO  (LoggingInitialization) Using log file: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1/ghidra.log  
+2026-11-13 18:10:07 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-11-13 18:10:07 INFO  (Preferences) Loading user preferences: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/settings/ghidra/ghidra_12.1.4_PUBLIC/preferences  
+2026-11-13 18:10:07 INFO  (ClassSearcher) Searching for classes...  
+2026-11-13 18:10:08 INFO  (ClassSearcher) Class search complete (815 ms)  
+2026-11-13 18:10:08 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-11-13 18:10:08 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-11-13 18:10:08 INFO  (SecureRandomFactory) Random Number Generator initialization complete: NativePRNGNonBlocking  
+2026-11-13 18:10:08 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-11-13 18:10:09 INFO  (AnalyzeHeadless) Headless startup complete (2390 ms)  
+2026-11-13 18:10:09 INFO  (ClassSearcher) Class searcher loaded 96 extension points (47 false positives)  
+2026-11-13 18:10:09 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_lx_loader/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts  
+2026-11-13 18:10:09 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-11-13 18:10:09 INFO  (HeadlessAnalyzer) Opening existing project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/dinput_vxd__aec1233d8bf1  
+2026-11-13 18:10:09 INFO  (HeadlessProject) Opening project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/dinput_vxd__aec1233d8bf1  
+2026-11-13 18:10:10 INFO  (HeadlessAnalyzer) REPORT: Processing input files:   
+2026-11-13 18:10:10 INFO  (HeadlessAnalyzer)      project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/dinput_vxd__aec1233d8bf1  
+2026-11-13 18:10:10 INFO  (HeadlessAnalyzer) IMPORTING: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dinput.vxd  
+2026-11-13 18:10:10 INFO  (ProgramLoader) Using Loader: Linear Executable (LE-Style Windows VxD)  
+2026-11-13 18:10:10 INFO  (ProgramLoader) Using Language/Compiler: x86:LE:32:default:gcc  
+2026-11-13 18:10:10 INFO  (ProgramLoader) Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64]  
+2026-11-13 18:10:10 INFO  (VxDLoader) Succesfully loaded /dinput.vxd (VxD LE-Style)  
+2026-11-13 18:10:10 INFO  (ProgramLoader) Additional info:
+ ⌛ Loading '/dinput.vxd'
+ ✓ MZ Header
+ ✓ LX Header
+ ✓ Mapped .object1 into memory: 00100000 - 00100738 [00000738] (selector 000)
+ ✓ Mapped .object2 into memory: 00200000 - 00200135 [00000135] (selector 001)
+ ✓ Mapped .object3 into memory: 00300000 - 0030077f [0000077f] (selector 002)
+ ✓ Mapped .object4 into memory: 00400000 - 00400061 [00000061] (selector 003)
+------------------------------------------------
+
+  
+2026-11-13 18:10:10 INFO  (HeadlessAnalyzer) IMPORTING: Loaded 0 additional files  
+2026-11-13 18:10:10 INFO  (LocalFileSystem) /dinput.vxd: file deleted (rick)  
+2026-11-13 18:10:10 INFO  (GhidraFileData) Deleted local file dinput.vxd  
+2026-11-13 18:10:10 WARN  (HeadlessAnalyzer) REPORT: Removed conflicting program file from project: /dinput.vxd  
+2026-11-13 18:10:10 INFO  (HeadlessAnalyzer) REPORT: Execute script: legacy_native_prepare.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1'   
+2026-11-13 18:10:11 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_prepare.java  
+2026-11-13 18:10:11 INFO  (GhidraScript) legacy_native_prepare.java> Validated all LE mapped bytes and seeded DDB procedures  
+2026-11-13 18:10:11 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dinput.vxd  
+2026-11-13 18:10:12 INFO  (PackedDatabaseCache) Packed database cache: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/cache/ghidra/packed-db-cache  
+2026-11-13 18:10:12 DEBUG (PackedDatabaseCache) Using cached packed database: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/typeinfo/generic/generic_clib.gdt  
+2026-11-13 18:10:12 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: generic_clib  
+2026-11-13 18:10:12 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dinput.vxd  
+2026-11-13 18:10:12 INFO  (HeadlessAnalyzer) REPORT: Execute script: RecoverGaps.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1/exports' '0'   
+2026-11-13 18:10:12 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/RecoverGaps.java  
+2026-11-13 18:10:12 INFO  (GhidraScript) RecoverGaps.java> RECOVERGAPS prepass removed_padding=0 switch_parents_fixed=0 unreachable_regions=0  
+2026-11-13 18:10:12 INFO  (GhidraScript) RecoverGaps.java> RECOVERGAPS seeds=0 orphan=5 prologue=0 fragment=0  
+2026-11-13 18:10:12 INFO  (HeadlessAnalyzer) REPORT: Execute script: ExportModule.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1/exports' '1' '1'   
+2026-11-13 18:10:12 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/ExportModule.java  
+2026-11-13 18:10:13 INFO  (GhidraScript) ExportModule.java> EXPORT COMPLETE functions=34 decompiled=34 assembly_only=0 out=/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1/exports  
+2026-11-13 18:10:13 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dinput.vxd  
+2026-11-13 18:10:13 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dinput.vxd  
+2026-11-13 18:10:13 INFO  (LocalFileSystem) /dinput.vxd: file created (rick)  
+2026-11-13 18:10:13 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for: /dinput.vxd (dinput_vxd__aec1233d8bf1:/dinput.vxd)  
+2026-11-13 18:10:13 INFO  (HeadlessAnalyzer) REPORT: Import succeeded  
+2026-11-13 18:11:11 INFO  (LoggingInitialization) Using log config file: jar:file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-11-13 18:11:11 INFO  (LoggingInitialization) Using log file: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1/ghidra.log  
+2026-11-13 18:11:11 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-11-13 18:11:11 INFO  (Preferences) Loading user preferences: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/settings/ghidra/ghidra_12.1.4_PUBLIC/preferences  
+2026-11-13 18:11:11 INFO  (ClassSearcher) Searching for classes...  
+2026-11-13 18:11:12 INFO  (ClassSearcher) Class search complete (680 ms)  
+2026-11-13 18:11:12 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-11-13 18:11:12 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-11-13 18:11:12 INFO  (SecureRandomFactory) Random Number Generator initialization complete: NativePRNGNonBlocking  
+2026-11-13 18:11:12 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-11-13 18:11:13 INFO  (AnalyzeHeadless) Headless startup complete (2349 ms)  
+2026-11-13 18:11:13 INFO  (ClassSearcher) Class searcher loaded 96 extension points (47 false positives)  
+2026-11-13 18:11:13 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_lx_loader/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts  
+2026-11-13 18:11:13 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-11-13 18:11:13 INFO  (HeadlessAnalyzer) Opening existing project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/dinput_vxd__aec1233d8bf1  
+2026-11-13 18:11:13 INFO  (HeadlessProject) Opening project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/dinput_vxd__aec1233d8bf1  
+2026-11-13 18:11:13 INFO  (HeadlessAnalyzer) REPORT: Processing input files:   
+2026-11-13 18:11:13 INFO  (HeadlessAnalyzer)      project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/dinput_vxd__aec1233d8bf1  
+2026-11-13 18:11:13 INFO  (HeadlessAnalyzer) IMPORTING: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dinput.vxd  
+2026-11-13 18:11:13 INFO  (ProgramLoader) Using Loader: Linear Executable (LE-Style Windows VxD)  
+2026-11-13 18:11:13 INFO  (ProgramLoader) Using Language/Compiler: x86:LE:32:default:gcc  
+2026-11-13 18:11:13 INFO  (ProgramLoader) Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64]  
+2026-11-13 18:11:14 INFO  (VxDLoader) Succesfully loaded /dinput.vxd (VxD LE-Style)  
+2026-11-13 18:11:14 INFO  (ProgramLoader) Additional info:
+ ⌛ Loading '/dinput.vxd'
+ ✓ MZ Header
+ ✓ LX Header
+ ✓ Mapped .object1 into memory: 00100000 - 00100738 [00000738] (selector 000)
+ ✓ Mapped .object2 into memory: 00200000 - 00200135 [00000135] (selector 001)
+ ✓ Mapped .object3 into memory: 00300000 - 0030077f [0000077f] (selector 002)
+ ✓ Mapped .object4 into memory: 00400000 - 00400061 [00000061] (selector 003)
+------------------------------------------------
+
+  
+2026-11-13 18:11:14 INFO  (HeadlessAnalyzer) IMPORTING: Loaded 0 additional files  
+2026-11-13 18:11:14 INFO  (LocalFileSystem) /dinput.vxd: file deleted (rick)  
+2026-11-13 18:11:14 INFO  (GhidraFileData) Deleted local file dinput.vxd  
+2026-11-13 18:11:14 WARN  (HeadlessAnalyzer) REPORT: Removed conflicting program file from project: /dinput.vxd  
+2026-11-13 18:11:14 INFO  (HeadlessAnalyzer) REPORT: Execute script: legacy_native_prepare.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1'   
+2026-11-13 18:11:15 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_prepare.java  
+2026-11-13 18:11:15 INFO  (GhidraScript) legacy_native_prepare.java> Validated all LE mapped bytes and seeded DDB procedures  
+2026-11-13 18:11:15 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dinput.vxd  
+2026-11-13 18:11:16 INFO  (PackedDatabaseCache) Packed database cache: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/cache/ghidra/packed-db-cache  
+2026-11-13 18:11:16 DEBUG (PackedDatabaseCache) Using cached packed database: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/typeinfo/generic/generic_clib.gdt  
+2026-11-13 18:11:16 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: generic_clib  
+2026-11-13 18:11:16 INFO  (AutoAnalysisManager) -----------------------------------------------------
+    ASCII Strings                              0.182 secs
+    Apply Data Archives                        0.136 secs
+    Call Convention ID                         0.001 secs
+    Call-Fixup Installer                       0.003 secs
+    Create Address Tables                      0.004 secs
+    Create Address Tables - One Time           0.001 secs
+    Create Function                            0.001 secs
+    Data Reference                             0.009 secs
+    Decompiler Switch Analysis                 0.488 secs
+    Demangler GNU                              0.009 secs
+    Disassemble Entry Points                   0.002 secs
+    Embedded Media                             0.005 secs
+    External Entry References                  0.001 secs
+    Function ID                                0.036 secs
+    Function Start Pre Search                  0.005 secs
+    Function Start Search                      0.004 secs
+    Function Start Search After Code           0.000 secs
+    Function Start Search After Data           0.001 secs
+    Non-Returning Functions - Discovered       0.008 secs
+    Reference                                  0.013 secs
+    Scalar Operand References                  0.011 secs
+    Shared Return Calls                        0.006 secs
+    Stack                                      0.043 secs
+    Subroutine References                      0.003 secs
+    X86 Function Callee Purge                  0.005 secs
+    x86 Constant Reference Analyzer            0.059 secs
+-----------------------------------------------------
+     Total Time   1 secs
+-----------------------------------------------------
+  
+2026-11-13 18:11:16 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dinput.vxd  
+2026-11-13 18:11:16 INFO  (HeadlessAnalyzer) REPORT: Execute script: RecoverGaps.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1/exports' '0'   
+2026-11-13 18:11:16 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/RecoverGaps.java  
+2026-11-13 18:11:16 INFO  (GhidraScript) RecoverGaps.java> RECOVERGAPS prepass removed_padding=0 switch_parents_fixed=0 unreachable_regions=0  
+2026-11-13 18:11:16 INFO  (GhidraScript) RecoverGaps.java> RECOVERGAPS seeds=0 orphan=2 prologue=0 fragment=0  
+2026-11-13 18:11:16 INFO  (HeadlessAnalyzer) REPORT: Execute script: ExportModule.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1/exports' '1' '1'   
+2026-11-13 18:11:16 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/ExportModule.java  
+2026-11-13 18:11:17 INFO  (GhidraScript) ExportModule.java> EXPORT COMPLETE functions=70 decompiled=70 assembly_only=0 out=/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1/exports  
+2026-11-13 18:11:17 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dinput.vxd  
+2026-11-13 18:11:17 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dinput.vxd  
+2026-11-13 18:11:17 INFO  (LocalFileSystem) /dinput.vxd: file created (rick)  
+2026-11-13 18:11:17 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for: /dinput.vxd (dinput_vxd__aec1233d8bf1:/dinput.vxd)  
+2026-11-13 18:11:17 INFO  (HeadlessAnalyzer) REPORT: Import succeeded  
+2026-11-13 18:12:28 INFO  (LoggingInitialization) Using log config file: jar:file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-11-13 18:12:28 INFO  (LoggingInitialization) Using log file: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1/ghidra.log  
+2026-11-13 18:12:28 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-11-13 18:12:28 INFO  (Preferences) Loading user preferences: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/settings/ghidra/ghidra_12.1.4_PUBLIC/preferences  
+2026-11-13 18:12:28 INFO  (ClassSearcher) Searching for classes...  
+2026-11-13 18:12:29 INFO  (ClassSearcher) Class search complete (724 ms)  
+2026-11-13 18:12:29 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-11-13 18:12:29 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-11-13 18:12:29 INFO  (SecureRandomFactory) Random Number Generator initialization complete: NativePRNGNonBlocking  
+2026-11-13 18:12:29 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-11-13 18:12:30 INFO  (AnalyzeHeadless) Headless startup complete (2342 ms)  
+2026-11-13 18:12:30 INFO  (ClassSearcher) Class searcher loaded 96 extension points (47 false positives)  
+2026-11-13 18:12:30 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_lx_loader/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts  
+2026-11-13 18:12:30 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-11-13 18:12:30 INFO  (HeadlessAnalyzer) Opening existing project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/dinput_vxd__aec1233d8bf1  
+2026-11-13 18:12:30 INFO  (HeadlessProject) Opening project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/dinput_vxd__aec1233d8bf1  
+2026-11-13 18:12:30 INFO  (HeadlessAnalyzer) REPORT: Processing input files:   
+2026-11-13 18:12:30 INFO  (HeadlessAnalyzer)      project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/dinput_vxd__aec1233d8bf1  
+2026-11-13 18:12:30 INFO  (HeadlessAnalyzer) IMPORTING: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dinput.vxd  
+2026-11-13 18:12:30 INFO  (ProgramLoader) Using Loader: Linear Executable (LE-Style Windows VxD)  
+2026-11-13 18:12:30 INFO  (ProgramLoader) Using Language/Compiler: x86:LE:32:default:gcc  
+2026-11-13 18:12:30 INFO  (ProgramLoader) Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64]  
+2026-11-13 18:12:30 INFO  (VxDLoader) Succesfully loaded /dinput.vxd (VxD LE-Style)  
+2026-11-13 18:12:30 INFO  (ProgramLoader) Additional info:
+ ⌛ Loading '/dinput.vxd'
+ ✓ MZ Header
+ ✓ LX Header
+ ✓ Mapped .object1 into memory: 00100000 - 00100738 [00000738] (selector 000)
+ ✓ Mapped .object2 into memory: 00200000 - 00200135 [00000135] (selector 001)
+ ✓ Mapped .object3 into memory: 00300000 - 0030077f [0000077f] (selector 002)
+ ✓ Mapped .object4 into memory: 00400000 - 00400061 [00000061] (selector 003)
+------------------------------------------------
+
+  
+2026-11-13 18:12:30 INFO  (HeadlessAnalyzer) IMPORTING: Loaded 0 additional files  
+2026-11-13 18:12:30 INFO  (LocalFileSystem) /dinput.vxd: file deleted (rick)  
+2026-11-13 18:12:30 INFO  (GhidraFileData) Deleted local file dinput.vxd  
+2026-11-13 18:12:30 WARN  (HeadlessAnalyzer) REPORT: Removed conflicting program file from project: /dinput.vxd  
+2026-11-13 18:12:30 INFO  (HeadlessAnalyzer) REPORT: Execute script: legacy_native_prepare.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1'   
+2026-11-13 18:12:31 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_prepare.java  
+2026-11-13 18:12:32 INFO  (GhidraScript) legacy_native_prepare.java> Validated all LE mapped bytes and seeded DDB procedures  
+2026-11-13 18:12:32 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dinput.vxd  
+2026-11-13 18:12:32 INFO  (PackedDatabaseCache) Packed database cache: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/cache/ghidra/packed-db-cache  
+2026-11-13 18:12:32 DEBUG (PackedDatabaseCache) Using cached packed database: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/typeinfo/generic/generic_clib.gdt  
+2026-11-13 18:12:32 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: generic_clib  
+2026-11-13 18:12:33 INFO  (AutoAnalysisManager) -----------------------------------------------------
+    ASCII Strings                              0.193 secs
+    Apply Data Archives                        0.111 secs
+    Call Convention ID                         0.000 secs
+    Call-Fixup Installer                       0.002 secs
+    Create Address Tables                      0.004 secs
+    Create Address Tables - One Time           0.002 secs
+    Create Function                            0.001 secs
+    Data Reference                             0.009 secs
+    Decompiler Switch Analysis                 0.483 secs
+    Demangler GNU                              0.009 secs
+    Disassemble Entry Points                   0.002 secs
+    Embedded Media                             0.004 secs
+    External Entry References                  0.001 secs
+    Function ID                                0.046 secs
+    Function Start Pre Search                  0.005 secs
+    Function Start Search                      0.004 secs
+    Function Start Search After Code           0.000 secs
+    Function Start Search After Data           0.001 secs
+    Non-Returning Functions - Discovered       0.007 secs
+    Reference                                  0.011 secs
+    Scalar Operand References                  0.010 secs
+    Shared Return Calls                        0.006 secs
+    Stack                                      0.051 secs
+    Subroutine References                      0.003 secs
+    X86 Function Callee Purge                  0.006 secs
+    x86 Constant Reference Analyzer            0.063 secs
+-----------------------------------------------------
+     Total Time   1 secs
+-----------------------------------------------------
+  
+2026-11-13 18:12:33 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dinput.vxd  
+2026-11-13 18:12:33 INFO  (HeadlessAnalyzer) REPORT: Execute script: RecoverGaps.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1/exports' '0'   
+2026-11-13 18:12:33 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/RecoverGaps.java  
+2026-11-13 18:12:33 INFO  (GhidraScript) RecoverGaps.java> RECOVERGAPS prepass removed_padding=0 switch_parents_fixed=0 unreachable_regions=0  
+2026-11-13 18:12:33 INFO  (GhidraScript) RecoverGaps.java> RECOVERGAPS seeds=0 orphan=2 prologue=0 fragment=0  
+2026-11-13 18:12:33 INFO  (HeadlessAnalyzer) REPORT: Execute script: ExportModule.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1/exports' '1' '1'   
+2026-11-13 18:12:33 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/ExportModule.java  
+2026-11-13 18:12:33 INFO  (GhidraScript) ExportModule.java> EXPORT COMPLETE functions=70 decompiled=70 assembly_only=0 out=/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1/exports  
+2026-11-13 18:12:33 INFO  (HeadlessAnalyzer) REPORT: Execute script: legacy_native_audit.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1'   
+2026-11-13 18:12:34 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_audit.java  
+2026-11-13 18:12:34 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dinput.vxd  
+2026-11-13 18:12:34 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dinput.vxd  
+2026-11-13 18:12:34 INFO  (LocalFileSystem) /dinput.vxd: file created (rick)  
+2026-11-13 18:12:34 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for: /dinput.vxd (dinput_vxd__aec1233d8bf1:/dinput.vxd)  
+2026-11-13 18:12:34 INFO  (HeadlessAnalyzer) REPORT: Import succeeded  
+2026-11-13 18:16:28 INFO  (LoggingInitialization) Using log config file: jar:file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-11-13 18:16:28 INFO  (LoggingInitialization) Using log file: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1/ghidra.log  
+2026-11-13 18:16:28 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-11-13 18:16:28 INFO  (Preferences) Loading user preferences: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/settings/ghidra/ghidra_12.1.4_PUBLIC/preferences  
+2026-11-13 18:16:28 INFO  (ClassSearcher) Searching for classes...  
+2026-11-13 18:16:29 INFO  (ClassSearcher) Class search complete (726 ms)  
+2026-11-13 18:16:29 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-11-13 18:16:29 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-11-13 18:16:29 INFO  (SecureRandomFactory) Random Number Generator initialization complete: NativePRNGNonBlocking  
+2026-11-13 18:16:29 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-11-13 18:16:30 INFO  (AnalyzeHeadless) Headless startup complete (2224 ms)  
+2026-11-13 18:16:30 INFO  (ClassSearcher) Class searcher loaded 96 extension points (47 false positives)  
+2026-11-13 18:16:30 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_lx_loader/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts  
+2026-11-13 18:16:30 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-11-13 18:16:30 INFO  (HeadlessAnalyzer) Opening existing project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/dinput_vxd__aec1233d8bf1  
+2026-11-13 18:16:30 INFO  (HeadlessProject) Opening project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/dinput_vxd__aec1233d8bf1  
+2026-11-13 18:16:30 INFO  (HeadlessAnalyzer) REPORT: Processing input files:   
+2026-11-13 18:16:30 INFO  (HeadlessAnalyzer)      project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/dinput_vxd__aec1233d8bf1  
+2026-11-13 18:16:30 INFO  (HeadlessAnalyzer) IMPORTING: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dinput.vxd  
+2026-11-13 18:16:30 INFO  (ProgramLoader) Using Loader: Linear Executable (LE-Style Windows VxD)  
+2026-11-13 18:16:30 INFO  (ProgramLoader) Using Language/Compiler: x86:LE:32:default:gcc  
+2026-11-13 18:16:30 INFO  (ProgramLoader) Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64]  
+2026-11-13 18:16:30 INFO  (VxDLoader) Succesfully loaded /dinput.vxd (VxD LE-Style)  
+2026-11-13 18:16:30 INFO  (ProgramLoader) Additional info:
+ ⌛ Loading '/dinput.vxd'
+ ✓ MZ Header
+ ✓ LX Header
+ ✓ Mapped .object1 into memory: 00100000 - 00100738 [00000738] (selector 000)
+ ✓ Mapped .object2 into memory: 00200000 - 00200135 [00000135] (selector 001)
+ ✓ Mapped .object3 into memory: 00300000 - 0030077f [0000077f] (selector 002)
+ ✓ Mapped .object4 into memory: 00400000 - 00400061 [00000061] (selector 003)
+------------------------------------------------
+
+  
+2026-11-13 18:16:30 INFO  (HeadlessAnalyzer) IMPORTING: Loaded 0 additional files  
+2026-11-13 18:16:30 INFO  (LocalFileSystem) /dinput.vxd: file deleted (rick)  
+2026-11-13 18:16:30 INFO  (GhidraFileData) Deleted local file dinput.vxd  
+2026-11-13 18:16:30 WARN  (HeadlessAnalyzer) REPORT: Removed conflicting program file from project: /dinput.vxd  
+2026-11-13 18:16:30 INFO  (HeadlessAnalyzer) REPORT: Execute script: legacy_native_prepare.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1'   
+2026-11-13 18:16:31 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_prepare.java  
+2026-11-13 18:16:32 INFO  (GhidraScript) legacy_native_prepare.java> Validated all LE mapped bytes and seeded DDB procedures  
+2026-11-13 18:16:32 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dinput.vxd  
+2026-11-13 18:16:32 INFO  (PackedDatabaseCache) Packed database cache: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/cache/ghidra/packed-db-cache  
+2026-11-13 18:16:32 DEBUG (PackedDatabaseCache) Using cached packed database: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/typeinfo/generic/generic_clib.gdt  
+2026-11-13 18:16:32 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: generic_clib  
+2026-11-13 18:16:33 INFO  (AutoAnalysisManager) -----------------------------------------------------
+    ASCII Strings                              0.204 secs
+    Apply Data Archives                        0.119 secs
+    Call Convention ID                         0.001 secs
+    Call-Fixup Installer                       0.001 secs
+    Create Address Tables                      0.003 secs
+    Create Address Tables - One Time           0.000 secs
+    Create Function                            0.000 secs
+    Data Reference                             0.004 secs
+    Decompiler Switch Analysis                 0.484 secs
+    Demangler GNU                              0.009 secs
+    Disassemble Entry Points                   0.003 secs
+    Embedded Media                             0.004 secs
+    External Entry References                  0.001 secs
+    Function ID                                0.032 secs
+    Function Start Pre Search                  0.004 secs
+    Function Start Search                      0.004 secs
+    Function Start Search After Code           0.000 secs
+    Function Start Search After Data           0.000 secs
+    Non-Returning Functions - Discovered       0.008 secs
+    Reference                                  0.006 secs
+    Scalar Operand References                  0.011 secs
+    Shared Return Calls                        0.008 secs
+    Stack                                      0.038 secs
+    Subroutine References                      0.004 secs
+    X86 Function Callee Purge                  0.005 secs
+    x86 Constant Reference Analyzer            0.062 secs
+-----------------------------------------------------
+     Total Time   1 secs
+-----------------------------------------------------
+  
+2026-11-13 18:16:33 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dinput.vxd  
+2026-11-13 18:16:33 INFO  (HeadlessAnalyzer) REPORT: Execute script: RecoverGaps.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1/exports' '0'   
+2026-11-13 18:16:33 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/RecoverGaps.java  
+2026-11-13 18:16:33 INFO  (GhidraScript) RecoverGaps.java> RECOVERGAPS prepass removed_padding=0 switch_parents_fixed=0 unreachable_regions=0  
+2026-11-13 18:16:33 INFO  (GhidraScript) RecoverGaps.java> RECOVERGAPS seeds=0 orphan=2 prologue=0 fragment=0  
+2026-11-13 18:16:33 INFO  (HeadlessAnalyzer) REPORT: Execute script: ExportModule.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1/exports' '1' '1'   
+2026-11-13 18:16:33 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/ExportModule.java  
+2026-11-13 18:16:33 INFO  (GhidraScript) ExportModule.java> EXPORT COMPLETE functions=82 decompiled=82 assembly_only=0 out=/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1/exports  
+2026-11-13 18:16:33 INFO  (HeadlessAnalyzer) REPORT: Execute script: legacy_native_audit.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1'   
+2026-11-13 18:16:34 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_audit.java  
+2026-11-13 18:16:34 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dinput.vxd  
+2026-11-13 18:16:34 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dinput.vxd  
+2026-11-13 18:16:34 INFO  (LocalFileSystem) /dinput.vxd: file created (rick)  
+2026-11-13 18:16:34 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for: /dinput.vxd (dinput_vxd__aec1233d8bf1:/dinput.vxd)  
+2026-11-13 18:16:34 INFO  (HeadlessAnalyzer) REPORT: Import succeeded  
+2026-11-13 18:18:15 INFO  (LoggingInitialization) Using log config file: jar:file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-11-13 18:18:15 INFO  (LoggingInitialization) Using log file: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1/ghidra.log  
+2026-11-13 18:18:15 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-11-13 18:18:15 INFO  (Preferences) Loading user preferences: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/settings/ghidra/ghidra_12.1.4_PUBLIC/preferences  
+2026-11-13 18:18:15 INFO  (ClassSearcher) Searching for classes...  
+2026-11-13 18:18:16 INFO  (ClassSearcher) Class search complete (784 ms)  
+2026-11-13 18:18:16 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-11-13 18:18:16 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-11-13 18:18:16 INFO  (SecureRandomFactory) Random Number Generator initialization complete: NativePRNGNonBlocking  
+2026-11-13 18:18:16 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-11-13 18:18:18 INFO  (AnalyzeHeadless) Headless startup complete (2513 ms)  
+2026-11-13 18:18:18 INFO  (ClassSearcher) Class searcher loaded 96 extension points (47 false positives)  
+2026-11-13 18:18:18 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_lx_loader/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts  
+2026-11-13 18:18:18 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-11-13 18:18:18 INFO  (HeadlessAnalyzer) Opening existing project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/dinput_vxd__aec1233d8bf1  
+2026-11-13 18:18:18 INFO  (HeadlessProject) Opening project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/dinput_vxd__aec1233d8bf1  
+2026-11-13 18:18:18 INFO  (HeadlessAnalyzer) REPORT: Processing input files:   
+2026-11-13 18:18:18 INFO  (HeadlessAnalyzer)      project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/dinput_vxd__aec1233d8bf1  
+2026-11-13 18:18:18 INFO  (HeadlessAnalyzer) IMPORTING: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dinput.vxd  
+2026-11-13 18:18:18 INFO  (ProgramLoader) Using Loader: Linear Executable (LE-Style Windows VxD)  
+2026-11-13 18:18:18 INFO  (ProgramLoader) Using Language/Compiler: x86:LE:32:default:gcc  
+2026-11-13 18:18:18 INFO  (ProgramLoader) Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64]  
+2026-11-13 18:18:18 INFO  (VxDLoader) Succesfully loaded /dinput.vxd (VxD LE-Style)  
+2026-11-13 18:18:18 INFO  (ProgramLoader) Additional info:
+ ⌛ Loading '/dinput.vxd'
+ ✓ MZ Header
+ ✓ LX Header
+ ✓ Mapped .object1 into memory: 00100000 - 00100738 [00000738] (selector 000)
+ ✓ Mapped .object2 into memory: 00200000 - 00200135 [00000135] (selector 001)
+ ✓ Mapped .object3 into memory: 00300000 - 0030077f [0000077f] (selector 002)
+ ✓ Mapped .object4 into memory: 00400000 - 00400061 [00000061] (selector 003)
+------------------------------------------------
+
+  
+2026-11-13 18:18:18 INFO  (HeadlessAnalyzer) IMPORTING: Loaded 0 additional files  
+2026-11-13 18:18:18 INFO  (LocalFileSystem) /dinput.vxd: file deleted (rick)  
+2026-11-13 18:18:18 INFO  (GhidraFileData) Deleted local file dinput.vxd  
+2026-11-13 18:18:18 WARN  (HeadlessAnalyzer) REPORT: Removed conflicting program file from project: /dinput.vxd  
+2026-11-13 18:18:18 INFO  (HeadlessAnalyzer) REPORT: Execute script: legacy_native_prepare.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1'   
+2026-11-13 18:18:19 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_prepare.java  
+2026-11-13 18:18:20 INFO  (GhidraScript) legacy_native_prepare.java> Validated all LE mapped bytes and seeded DDB procedures  
+2026-11-13 18:18:20 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dinput.vxd  
+2026-11-13 18:18:20 INFO  (PackedDatabaseCache) Packed database cache: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/cache/ghidra/packed-db-cache  
+2026-11-13 18:18:20 DEBUG (PackedDatabaseCache) Using cached packed database: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/typeinfo/generic/generic_clib.gdt  
+2026-11-13 18:18:20 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: generic_clib  
+2026-11-13 18:18:21 INFO  (AutoAnalysisManager) -----------------------------------------------------
+    ASCII Strings                              0.235 secs
+    Apply Data Archives                        0.171 secs
+    Call Convention ID                         0.001 secs
+    Call-Fixup Installer                       0.001 secs
+    Create Address Tables                      0.002 secs
+    Create Function                            0.000 secs
+    Data Reference                             0.001 secs
+    Decompiler Switch Analysis                 0.498 secs
+    Demangler GNU                              0.011 secs
+    Disassemble Entry Points                   0.003 secs
+    Embedded Media                             0.004 secs
+    External Entry References                  0.001 secs
+    Function ID                                0.045 secs
+    Function Start Pre Search                  0.005 secs
+    Function Start Search                      0.004 secs
+    Function Start Search After Code           0.001 secs
+    Function Start Search After Data           0.000 secs
+    Non-Returning Functions - Discovered       0.008 secs
+    Reference                                  0.003 secs
+    Scalar Operand References                  0.019 secs
+    Shared Return Calls                        0.008 secs
+    Stack                                      0.056 secs
+    Subroutine References                      0.003 secs
+    X86 Function Callee Purge                  0.006 secs
+    x86 Constant Reference Analyzer            0.060 secs
+-----------------------------------------------------
+     Total Time   1 secs
+-----------------------------------------------------
+  
+2026-11-13 18:18:21 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dinput.vxd  
+2026-11-13 18:18:21 INFO  (HeadlessAnalyzer) REPORT: Execute script: RecoverGaps.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1/exports' '0'   
+2026-11-13 18:18:21 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/RecoverGaps.java  
+2026-11-13 18:18:21 INFO  (GhidraScript) RecoverGaps.java> RECOVERGAPS prepass removed_padding=0 switch_parents_fixed=0 unreachable_regions=0  
+2026-11-13 18:18:21 INFO  (GhidraScript) RecoverGaps.java> RECOVERGAPS seeds=0 orphan=0 prologue=0 fragment=0  
+2026-11-13 18:18:21 INFO  (HeadlessAnalyzer) REPORT: Execute script: ExportModule.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1/exports' '1' '1'   
+2026-11-13 18:18:21 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/ExportModule.java  
+2026-11-13 18:18:22 INFO  (GhidraScript) ExportModule.java> EXPORT COMPLETE functions=88 decompiled=88 assembly_only=0 out=/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1/exports  
+2026-11-13 18:18:22 INFO  (HeadlessAnalyzer) REPORT: Execute script: legacy_native_audit.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/dinput_vxd__aec1233d8bf1'   
+2026-11-13 18:18:22 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_audit.java  
+2026-11-13 18:18:22 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dinput.vxd  
+2026-11-13 18:18:22 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/dinput.vxd  
+2026-11-13 18:18:22 INFO  (LocalFileSystem) /dinput.vxd: file created (rick)  
+2026-11-13 18:18:22 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for: /dinput.vxd (dinput_vxd__aec1233d8bf1:/dinput.vxd)  
+2026-11-13 18:18:22 INFO  (HeadlessAnalyzer) REPORT: Import succeeded  

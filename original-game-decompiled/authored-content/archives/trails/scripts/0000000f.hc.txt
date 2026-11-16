@@ -1,0 +1,8 @@
+Reconstructed HC script 'loadwalk' (analysis pseudocode)
+Source: original-game-decompiled/original/disc/Resources/trails.omt SCR/15; SHA-256 221a4af740fab26802174b5ecf79957e8852d6c9b069ae8264877d5605ef81e1
+Types/branch targets derive from original v5 bytecode. Actions link to native handlers.
+Reachability and playback are not established by this disassembly.
+
+  start_animation_sequence(wait=0, animation='barbieWalkOutside', sequence=0)  # opcode @0018, native 0x45a88f
+  hide_animation(animation='barbieWalkOutside')  # opcode @001e, native 0x45add2
+  END

@@ -1,0 +1,122 @@
+openjdk version "25.0.4.1" 2026-08-18
+OpenJDK Runtime Environment (Red_Hat-25.0.4.1.1-1) (build 25.0.4.1+1)
+OpenJDK 64-Bit Server VM (Red_Hat-25.0.4.1.1-1) (build 25.0.4.1+1, mixed mode)
+INFO  Using log config file: jar:file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (781 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (1535 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release
+INFO  HEADLESS Script Paths:
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Opening existing project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/analysis-projects/setup_exe__843c7b1dfc22/analysis (HeadlessAnalyzer)  
+INFO  Opening project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/analysis-projects/setup_exe__843c7b1dfc22/analysis (HeadlessProject)  
+INFO  REPORT: Processing project file: /Setup.exe (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: DefineKnownData.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/delphi-setup-loader-evidence/data-ranges.tsv' '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/setup_exe__843c7b1dfc22-delphi-metadata/data-corrections-0.tsv'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/DefineKnownData.java (HeadlessAnalyzer)  
+INFO  DefineKnownData.java> DEFINED DATA 00401000-00401007 DelphiMetadata_00401000 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 0040100c-00401174 DelphiMetadata_0040100c (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 004047d8-00404823 DelphiMetadata_004047d8 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 00404828-0040485e DelphiMetadata_00404828 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 00404864-004048a0 DelphiMetadata_00404864 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 004048a8-004048e3 DelphiMetadata_004048a8 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 004048e8-00404921 DelphiMetadata_004048e8 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 00404928-00404962 DelphiMetadata_00404928 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 00404968-004049a3 DelphiMetadata_00404968 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 004049a8-004049e4 DelphiMetadata_004049a8 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 004049ec-00404a26 DelphiMetadata_004049ec (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 00404a2c-00404a66 DelphiMetadata_00404a2c (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 00404a6c-00404aa7 DelphiMetadata_00404a6c (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 00404aac-00404ae5 DelphiMetadata_00404aac (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 00404aec-00404b26 DelphiMetadata_00404aec (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 00404b2c-00404b6b DelphiMetadata_00404b2c (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 00404b70-00404bac DelphiMetadata_00404b70 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 00404bb4-00404bf1 DelphiMetadata_00404bb4 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 00404bf8-00404c38 DelphiMetadata_00404bf8 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 00404c40-00404c7a DelphiMetadata_00404c40 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 00404c80-00404cbe DelphiMetadata_00404c80 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 00404cc4-00404cfd DelphiMetadata_00404cc4 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 00404d04-00404d41 DelphiMetadata_00404d04 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 00404d48-00404d8a DelphiMetadata_00404d48 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 00404eb0-00404eba DelphiMetadata_00404eb0 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 0040589c-004058a5 DelphiMetadata_0040589c (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 004058a8-004058b6 DelphiMetadata_004058a8 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 004058b8-004058cc DelphiMetadata_004058b8 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 004058d0-004058da DelphiMetadata_004058d0 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 004058dc-004058e6 DelphiMetadata_004058dc (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 004058e8-004058f1 DelphiMetadata_004058e8 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 004058f4-004058fe DelphiMetadata_004058f4 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 00405900-0040590d DelphiMetadata_00405900 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 00405910-0040592a DelphiMetadata_00405910 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 00406974-004069ae DelphiMetadata_00406974 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 004069b4-004069f2 DelphiMetadata_004069b4 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 004069f8-00406a3a DelphiMetadata_004069f8 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 00406cfc-00406d21 DelphiMetadata_00406cfc (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 00406d24-00406d4e DelphiMetadata_00406d24 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 00406fa0-00406fca DelphiMetadata_00406fa0 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 00406fd4-00406ff9 DelphiMetadata_00406fd4 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 0040724c-00407276 DelphiMetadata_0040724c (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 00407278-0040729d DelphiMetadata_00407278 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 0040b4e8-0040b4f1 DelphiMetadata_0040b4e8 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 0040b58c-0040b595 DelphiMetadata_0040b58c (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 0040b68c-0040b6a4 DelphiMetadata_0040b68c (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 0040b6a8-0040b6bb DelphiMetadata_0040b6a8 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 0040b944-0040b94d DelphiMetadata_0040b944 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 0040b980-0040b989 DelphiMetadata_0040b980 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 0040baf0-0040baf9 DelphiMetadata_0040baf0 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 0040bb84-0040bbd3 DelphiMetadata_0040bb84 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 0040be24-0040be2f DelphiMetadata_0040be24 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 0040c108-0040c114 DelphiMetadata_0040c108 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 0040c118-0040c126 DelphiMetadata_0040c118 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 0040c3ec-0040c3f5 DelphiMetadata_0040c3ec (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 0040c3f8-0040c402 DelphiMetadata_0040c3f8 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 0040c43c-0040c48b DelphiMetadata_0040c43c (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 0040c57c-0040c588 DelphiMetadata_0040c57c (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 0040cd84-0040cd98 DelphiMetadata_0040cd84 (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 0040cd9c-0040cdaa DelphiMetadata_0040cd9c (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 0040cdac-0040cdb8 DelphiMetadata_0040cdac (GhidraScript)  
+INFO  DefineKnownData.java> DEFINED DATA 0040cdd8-0040cdf4 DelphiMetadata_0040cdd8 (GhidraScript)  
+INFO  REPORT: Execute script: RecoverGaps.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/setup_exe__843c7b1dfc22-delphi-metadata' '1' '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/delphi-setup-loader-evidence/seeds.tsv'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/RecoverGaps.java (HeadlessAnalyzer)  
+INFO  RecoverGaps.java> RECOVERGAPS prepass removed_padding=8 switch_parents_fixed=0 unreachable_regions=0 (GhidraScript)  
+INFO  RecoverGaps.java> RECOVERGAPS seeds=8 orphan=3 prologue=0 fragment=1 (GhidraScript)  
+INFO  REPORT: Execute script: CompleteInstructionBodies.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/setup_exe__843c7b1dfc22-delphi-metadata/instruction-body-corrections.tsv'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/CompleteInstructionBodies.java (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: ExportModule.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/setup_exe__843c7b1dfc22-delphi-metadata' '1' '3'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/ExportModule.java (HeadlessAnalyzer)  
+WARN  Decompiling 004051ae: Unable to read bytes at ram:558bc031 (DecompileCallback)  
+WARN  Decompiling 0040cb54, pcode error at 0040cb6e: Unable to resolve constructor at 0040cb6e (DecompileCallback)  
+INFO  ExportModule.java> EXPORT COMPLETE functions=773 decompiled=773 assembly_only=0 out=/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/setup_exe__843c7b1dfc22-delphi-metadata (GhidraScript)  
+INFO  REPORT: Save succeeded for processed file: /Setup.exe (HeadlessAnalyzer)  

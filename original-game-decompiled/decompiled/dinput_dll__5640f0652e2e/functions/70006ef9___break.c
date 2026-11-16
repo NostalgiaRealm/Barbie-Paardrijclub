@@ -1,0 +1,17 @@
+
+/* ==== __break @ 70006ef9 ==== 
+ * signature: noreturn undefined __stdcall __break(void)
+ * body: 70006ef9-70006ef9
+ */
+
+void __break(void)
+
+{
+  code *pcVar1;
+  
+  pcVar1 = (code *)swi(3);
+  (*pcVar1)();
+  return;
+}
+
+

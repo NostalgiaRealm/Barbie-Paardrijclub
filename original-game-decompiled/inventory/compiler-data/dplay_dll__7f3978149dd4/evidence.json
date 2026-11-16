@@ -1,0 +1,901 @@
+{
+  "module": "dplay_dll__7f3978149dd4",
+  "input_sha256": "7f3978149dd401c33ab0cf34bf776d794005dccf8307cce5006710976c6df545",
+  "source": "original/disc/DirectX/dplay.dll",
+  "ranges": [
+    {
+      "start": 1610617178,
+      "end_exclusive": 1610617184,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "60001157  c20c00               RET 0xc",
+        "decoded": [
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 "
+        ],
+        "next_entry": "60001160",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "33cc4a00a0f04735602819132da3e3fac4cdeb8ec7aee92551dc79ba8488e722",
+      "bytes": "cccccccccccc"
+    },
+    {
+      "start": 1610617198,
+      "end_exclusive": 1610617200,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "6000116d  c3                   RET",
+        "decoded": [
+          "int3 ",
+          "int3 "
+        ],
+        "next_entry": "60001170",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "e3966e3275be536a16092ec0cadf1638f718218e616fbbe8ff1c5e67fff4def2",
+      "bytes": "cccc"
+    },
+    {
+      "start": 1610617212,
+      "end_exclusive": 1610617216,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "6000117b  c3                   RET",
+        "decoded": [
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 "
+        ],
+        "next_entry": "60001180",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "8843b54d2df63ca265cf4a05d27dd2b29a74fb476d296dd44a0e171d74b441ca",
+      "bytes": "cccccccc"
+    },
+    {
+      "start": 1610617224,
+      "end_exclusive": 1610617232,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "60001185  c20800               RET 0x8",
+        "decoded": [
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 "
+        ],
+        "next_entry": "60001190",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "3d2f424783df5853c8d7121b1371650c04241f318e1b0cd46bedbc805b9164c3",
+      "bytes": "cccccccccccccccc"
+    },
+    {
+      "start": 1610617585,
+      "end_exclusive": 1610617600,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "600012f0  c3                   RET",
+        "decoded": [
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 "
+        ],
+        "next_entry": "60001300",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "54cc9dd9593316e80ccaf5d10856e6502a0d75f20473a92fa01d63228ef1624c",
+      "bytes": "cccccccccccccccccccccccccccccc"
+    },
+    {
+      "start": 1610617820,
+      "end_exclusive": 1610617824,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "600013d9  c20c00               RET 0xc",
+        "decoded": [
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 "
+        ],
+        "next_entry": "600013e0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "8843b54d2df63ca265cf4a05d27dd2b29a74fb476d296dd44a0e171d74b441ca",
+      "bytes": "cccccccc"
+    },
+    {
+      "start": 1610617929,
+      "end_exclusive": 1610617936,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "60001446  c20400               RET 0x4",
+        "decoded": [
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 "
+        ],
+        "next_entry": "60001450",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "f145eca66705de68ff53c6d80e34d8f9a5b535ffa157194aa98bdb68aea4368d",
+      "bytes": "cccccccccccccc"
+    },
+    {
+      "start": 1610618088,
+      "end_exclusive": 1610618096,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "600014e5  c20400               RET 0x4",
+        "decoded": [
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 "
+        ],
+        "next_entry": "600014f0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "3d2f424783df5853c8d7121b1371650c04241f318e1b0cd46bedbc805b9164c3",
+      "bytes": "cccccccccccccccc"
+    },
+    {
+      "start": 1610618178,
+      "end_exclusive": 1610618192,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "60001541  c3                   RET",
+        "decoded": [
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 "
+        ],
+        "next_entry": "60001550",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "1e875c76536c8496bed8c8760b539327f24acffbcf0a4b941877b4bfb4c44356",
+      "bytes": "cccccccccccccccccccccccccccc"
+    },
+    {
+      "start": 1610618199,
+      "end_exclusive": 1610618208,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "60001556  c3                   RET",
+        "decoded": [
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 "
+        ],
+        "next_entry": "60001560",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "57c1d0aaef1222fc7f655f011049271d3a843395335212156e61d3850beb51ce",
+      "bytes": "cccccccccccccccccc"
+    },
+    {
+      "start": 1610618357,
+      "end_exclusive": 1610618368,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "600015f2  c20800               RET 0x8",
+        "decoded": [
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 "
+        ],
+        "next_entry": "60001600",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "3682c0a62515050101266cc639bf81f5d8c5395f49e7da93fcc22603018e0943",
+      "bytes": "cccccccccccccccccccccc"
+    },
+    {
+      "start": 1610618519,
+      "end_exclusive": 1610618528,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "60001694  c20800               RET 0x8",
+        "decoded": [
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 "
+        ],
+        "next_entry": "600016a0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "57c1d0aaef1222fc7f655f011049271d3a843395335212156e61d3850beb51ce",
+      "bytes": "cccccccccccccccccc"
+    },
+    {
+      "start": 1610618899,
+      "end_exclusive": 1610618912,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "60001810  c21400               RET 0x14",
+        "decoded": [
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 "
+        ],
+        "next_entry": "60001820",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "0d0bb866505bc0e2d4276fcdee1afdc8887662d04cce9e4bbb4c10fba6d0f1ce",
+      "bytes": "cccccccccccccccccccccccccc"
+    },
+    {
+      "start": 1610619015,
+      "end_exclusive": 1610619024,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "60001884  c20800               RET 0x8",
+        "decoded": [
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 "
+        ],
+        "next_entry": "60001890",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "57c1d0aaef1222fc7f655f011049271d3a843395335212156e61d3850beb51ce",
+      "bytes": "cccccccccccccccccc"
+    },
+    {
+      "start": 1610619122,
+      "end_exclusive": 1610619136,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "600018ef  c20400               RET 0x4",
+        "decoded": [
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 "
+        ],
+        "next_entry": "60001900",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "1e875c76536c8496bed8c8760b539327f24acffbcf0a4b941877b4bfb4c44356",
+      "bytes": "cccccccccccccccccccccccccccc"
+    },
+    {
+      "start": 1610619761,
+      "end_exclusive": 1610619776,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "60001b6e  c21800               RET 0x18",
+        "decoded": [
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 "
+        ],
+        "next_entry": "60001b80",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "54cc9dd9593316e80ccaf5d10856e6502a0d75f20473a92fa01d63228ef1624c",
+      "bytes": "cccccccccccccccccccccccccccccc"
+    },
+    {
+      "start": 1610619993,
+      "end_exclusive": 1610620000,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "60001c56  c21400               RET 0x14",
+        "decoded": [
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 "
+        ],
+        "next_entry": "60001c60",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "f145eca66705de68ff53c6d80e34d8f9a5b535ffa157194aa98bdb68aea4368d",
+      "bytes": "cccccccccccccc"
+    },
+    {
+      "start": 1610620459,
+      "end_exclusive": 1610620464,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "60001e2a  c3                   RET",
+        "decoded": [
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 "
+        ],
+        "next_entry": "60001e30",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "992cf51486f901aa1aa7d1f63e18c150c9156166e08e0b9e59cc3faf98177329",
+      "bytes": "cccccccccc"
+    },
+    {
+      "start": 1610620927,
+      "end_exclusive": 1610620928,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "60001ffe  c3                   RET",
+        "decoded": [
+          "int3 "
+        ],
+        "next_entry": "60002000",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "1dd8312636f6a0bf3d21fa2855e63072507453e93a5ced4301b364e91c9d87d6",
+      "bytes": "cc"
+    },
+    {
+      "start": 1610621046,
+      "end_exclusive": 1610621056,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "60002073  c21400               RET 0x14",
+        "decoded": [
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 "
+        ],
+        "next_entry": "60002080",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "22e52bba61da8ad6732be550205a10b89a1bb3b0ea491be07de9294f0eb6f045",
+      "bytes": "cccccccccccccccccccc"
+    },
+    {
+      "start": 1610621297,
+      "end_exclusive": 1610621312,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "6000216e  c21400               RET 0x14",
+        "decoded": [
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 "
+        ],
+        "next_entry": "60002180",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "54cc9dd9593316e80ccaf5d10856e6502a0d75f20473a92fa01d63228ef1624c",
+      "bytes": "cccccccccccccccccccccccccccccc"
+    },
+    {
+      "start": 1610621549,
+      "end_exclusive": 1610621552,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "6000226a  c21800               RET 0x18",
+        "decoded": [
+          "int3 ",
+          "int3 ",
+          "int3 "
+        ],
+        "next_entry": "60002270",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "e668f0a1b72560ced14c54488a25335d11336448950bb6485267ebc5eb3fecee",
+      "bytes": "cccccc"
+    },
+    {
+      "start": 1610621757,
+      "end_exclusive": 1610621760,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "6000233a  c21800               RET 0x18",
+        "decoded": [
+          "int3 ",
+          "int3 ",
+          "int3 "
+        ],
+        "next_entry": "60002340",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "e668f0a1b72560ced14c54488a25335d11336448950bb6485267ebc5eb3fecee",
+      "bytes": "cccccc"
+    },
+    {
+      "start": 1610622053,
+      "end_exclusive": 1610622064,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "60002462  c21800               RET 0x18",
+        "decoded": [
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 "
+        ],
+        "next_entry": "60002470",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "3682c0a62515050101266cc639bf81f5d8c5395f49e7da93fcc22603018e0943",
+      "bytes": "cccccccccccccccccccccc"
+    },
+    {
+      "start": 1610622170,
+      "end_exclusive": 1610622176,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "600024d7  c20c00               RET 0xc",
+        "decoded": [
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 "
+        ],
+        "next_entry": "600024e0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "33cc4a00a0f04735602819132da3e3fac4cdeb8ec7aee92551dc79ba8488e722",
+      "bytes": "cccccccccccc"
+    },
+    {
+      "start": 1610622468,
+      "end_exclusive": 1610622480,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "60002601  c21000               RET 0x10",
+        "decoded": [
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 "
+        ],
+        "next_entry": "60002610",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "a0d08a155aa4e9aadd5da959565de99acc8dc9dbda96ec3852dde76c97330902",
+      "bytes": "cccccccccccccccccccccccc"
+    },
+    {
+      "start": 1610622586,
+      "end_exclusive": 1610622592,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "60002677  c20c00               RET 0xc",
+        "decoded": [
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 "
+        ],
+        "next_entry": "60002680",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "33cc4a00a0f04735602819132da3e3fac4cdeb8ec7aee92551dc79ba8488e722",
+      "bytes": "cccccccccccc"
+    },
+    {
+      "start": 1610622695,
+      "end_exclusive": 1610622704,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "600026e4  c20800               RET 0x8",
+        "decoded": [
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 "
+        ],
+        "next_entry": "600026f0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "57c1d0aaef1222fc7f655f011049271d3a843395335212156e61d3850beb51ce",
+      "bytes": "cccccccccccccccccc"
+    },
+    {
+      "start": 1610622853,
+      "end_exclusive": 1610622864,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "60002782  c20c00               RET 0xc",
+        "decoded": [
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 "
+        ],
+        "next_entry": "60002790",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "3682c0a62515050101266cc639bf81f5d8c5395f49e7da93fcc22603018e0943",
+      "bytes": "cccccccccccccccccccccc"
+    },
+    {
+      "start": 1610623018,
+      "end_exclusive": 1610623024,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "60002827  c20c00               RET 0xc",
+        "decoded": [
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 "
+        ],
+        "next_entry": "60002830",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "33cc4a00a0f04735602819132da3e3fac4cdeb8ec7aee92551dc79ba8488e722",
+      "bytes": "cccccccccccc"
+    },
+    {
+      "start": 1610623477,
+      "end_exclusive": 1610623488,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "600029f2  c20800               RET 0x8",
+        "decoded": [
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 "
+        ],
+        "next_entry": "60002a00",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "3682c0a62515050101266cc639bf81f5d8c5395f49e7da93fcc22603018e0943",
+      "bytes": "cccccccccccccccccccccc"
+    },
+    {
+      "start": 1610623589,
+      "end_exclusive": 1610623600,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "60002a62  c20800               RET 0x8",
+        "decoded": [
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 "
+        ],
+        "next_entry": "60002a70",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "3682c0a62515050101266cc639bf81f5d8c5395f49e7da93fcc22603018e0943",
+      "bytes": "cccccccccccccccccccccc"
+    },
+    {
+      "start": 1610623893,
+      "end_exclusive": 1610623904,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "60002b92  c21000               RET 0x10",
+        "decoded": [
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 "
+        ],
+        "next_entry": "60002ba0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "3682c0a62515050101266cc639bf81f5d8c5395f49e7da93fcc22603018e0943",
+      "bytes": "cccccccccccccccccccccc"
+    },
+    {
+      "start": 1610624190,
+      "end_exclusive": 1610624192,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "60002cbb  c20c00               RET 0xc",
+        "decoded": [
+          "int3 ",
+          "int3 "
+        ],
+        "next_entry": "60002cc0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "e3966e3275be536a16092ec0cadf1638f718218e616fbbe8ff1c5e67fff4def2",
+      "bytes": "cccc"
+    },
+    {
+      "start": 1610624246,
+      "end_exclusive": 1610624256,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "60002cf5  c3                   RET",
+        "decoded": [
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 "
+        ],
+        "next_entry": "60002d00",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "22e52bba61da8ad6732be550205a10b89a1bb3b0ea491be07de9294f0eb6f045",
+      "bytes": "cccccccccccccccccccc"
+    },
+    {
+      "start": 1610624321,
+      "end_exclusive": 1610624336,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "60002d40  c3                   RET",
+        "decoded": [
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 "
+        ],
+        "next_entry": "60002d50",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "54cc9dd9593316e80ccaf5d10856e6502a0d75f20473a92fa01d63228ef1624c",
+      "bytes": "cccccccccccccccccccccccccccccc"
+    },
+    {
+      "start": 1610624417,
+      "end_exclusive": 1610624432,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "60002da0  c3                   RET",
+        "decoded": [
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 "
+        ],
+        "next_entry": "60002db0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "54cc9dd9593316e80ccaf5d10856e6502a0d75f20473a92fa01d63228ef1624c",
+      "bytes": "cccccccccccccccccccccccccccccc"
+    },
+    {
+      "start": 1610625350,
+      "end_exclusive": 1610625360,
+      "kind": "bytes",
+      "why": "literal-MSVC-exception-compiler-marker",
+      "proof": {
+        "literal": "VC20XC00"
+      },
+      "bytes_sha256": "f35c48a3ae631a27c55f55fe78b5305639495a72a964c42e4815c63fdd274022",
+      "bytes": "cccc5643323058433030"
+    }
+  ]
+}

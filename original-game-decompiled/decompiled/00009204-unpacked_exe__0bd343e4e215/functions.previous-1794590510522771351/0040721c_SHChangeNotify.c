@@ -1,0 +1,17 @@
+
+/* ==== SHELL32.DLL::SHChangeNotify @ 0040721c ==== 
+ * signature: void __stdcall SHChangeNotify(LONG wEventId, UINT uFlags, LPCVOID dwItem1, LPCVOID dwItem2)
+ * body: 0040721c-00407221
+ * thunk to: SHELL32.DLL::SHChangeNotify
+ */
+
+void __stdcall SHChangeNotify(LONG wEventId,UINT uFlags,LPCVOID dwItem1,LPCVOID dwItem2)
+
+{
+                    /* WARNING: Could not recover jumptable at 0x0040721c. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  SHChangeNotify(wEventId,uFlags,dwItem1,dwItem2);
+  return;
+}
+
+

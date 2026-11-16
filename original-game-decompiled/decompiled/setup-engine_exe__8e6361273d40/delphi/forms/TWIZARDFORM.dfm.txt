@@ -1,0 +1,694 @@
+object WizardForm: TWizardForm
+  Left = 191
+  Top = 139
+  BorderIcons = [biSystemMenu]
+  BorderStyle = bsDialog
+  Caption = 'WizardForm'
+  ClientHeight = 358
+  ClientWidth = 495
+  Font.Color = clWindowText
+  Font.Height = -11
+  Font.Name = 'MS Sans Serif'
+  Font.Style = []
+  Position = poDefaultPosOnly
+  Scaled = False
+  OnClose = FormClose
+  PixelsPerInch = 96
+  TextHeight = 13
+  object Bevel: TBevel
+    Left = 0
+    Top = 314
+    Width = 503
+    Height = 2
+    Shape = bsTopLine
+  end
+  object CancelButton: TButton
+    Left = 464
+    Top = 326
+    Width = 17
+    Height = 23
+    Cancel = True
+    Caption = '*'
+    TabOrder = 4
+    OnClick = CancelButtonClick
+  end
+  object NextButton: TButton
+    Left = 440
+    Top = 326
+    Width = 17
+    Height = 23
+    Caption = '*'
+    Default = True
+    TabOrder = 3
+    OnClick = NextButtonClick
+  end
+  object BackButton: TButton
+    Left = 424
+    Top = 326
+    Width = 16
+    Height = 23
+    Caption = '*'
+    TabOrder = 2
+    OnClick = BackButtonClick
+  end
+  object OuterNotebook: TNotebook
+    Left = 0
+    Top = 0
+    Width = 496
+    Height = 314
+    Color = clBtnFace
+    PageIndex = 1
+    ParentColor = False
+    TabOrder = 0
+    object : TPage
+      Left = 0
+      Top = 0
+      Caption = 'Welcome'
+      object PicturePaintBox: TPaintBox
+        Left = 0
+        Top = 0
+        Width = 164
+        Height = 314
+        OnPaint = PicturePaintBoxPaint
+      end
+      object WelcomeLabel2: TNewStaticText
+        Left = 176
+        Top = 76
+        Width = 301
+        Height = 234
+        AutoSize = False
+        Caption = '*'
+        ShowAccelChar = False
+        TabOrder = 1
+        WordWrap = True
+      end
+      object WelcomeLabel1: TNewStaticText
+        Left = 176
+        Top = 16
+        Width = 301
+        Height = 54
+        AutoSize = False
+        Caption = '*'
+        ShowAccelChar = False
+        TabOrder = 0
+        WordWrap = True
+      end
+    end
+    object : TPage
+      Left = 0
+      Top = 0
+      Caption = 'Main'
+      object Bevel1: TBevel
+        Left = 0
+        Top = 58
+        Width = 499
+        Height = 3
+        Shape = bsTopLine
+      end
+      object InnerNotebook: TNotebook
+        Left = 4
+        Top = 64
+        Width = 485
+        Height = 245
+        TabOrder = 1
+        object : TPage
+          Left = 0
+          Top = 0
+          Caption = 'License'
+          object LicenseNotAcceptedRadio: TRadioButton
+            Left = 36
+            Top = 224
+            Width = 413
+            Height = 17
+            Caption = '*'
+            Checked = True
+            TabOrder = 3
+            TabStop = True
+            OnClick = LicenseNotAcceptedRadioClick
+          end
+          object LicenseAcceptedRadio: TRadioButton
+            Left = 36
+            Top = 204
+            Width = 413
+            Height = 17
+            Caption = '*'
+            TabOrder = 2
+            OnClick = LicenseAcceptedRadioClick
+          end
+          object LicenseMemo: TRichEditViewer
+            Left = 36
+            Top = 32
+            Width = 413
+            Height = 161
+            ReadOnly = True
+            ScrollBars = ssVertical
+            TabOrder = 1
+            WantReturns = False
+            UseRichEdit = False
+          end
+          object LicenseLabel1: TNewStaticText
+            Left = 36
+            Top = 8
+            Width = 413
+            Height = 14
+            AutoSize = False
+            Caption = '*'
+            ShowAccelChar = False
+            TabOrder = 0
+            WordWrap = True
+          end
+        end
+        object : TPage
+          Left = 0
+          Top = 0
+          Caption = 'Password'
+          object PasswordEdit: TPasswordEdit
+            Left = 36
+            Top = 48
+            Width = 265
+            Height = 21
+            TabOrder = 2
+          end
+          object PasswordEditLabel: TNewStaticText
+            Left = 36
+            Top = 32
+            Width = 413
+            Height = 14
+            AutoSize = False
+            Caption = '*'
+            FocusControl = PasswordEdit
+            TabOrder = 1
+            WordWrap = True
+          end
+          object PasswordLabel: TNewStaticText
+            Left = 36
+            Top = 8
+            Width = 413
+            Height = 14
+            AutoSize = False
+            Caption = '*'
+            ShowAccelChar = False
+            TabOrder = 0
+            WordWrap = True
+          end
+        end
+        object : TPage
+          Left = 0
+          Top = 0
+          Caption = 'InfoBefore'
+          object InfoBeforeMemo: TRichEditViewer
+            Left = 36
+            Top = 32
+            Width = 413
+            Height = 205
+            ReadOnly = True
+            ScrollBars = ssVertical
+            TabOrder = 1
+            WantReturns = False
+            UseRichEdit = False
+          end
+          object InfoBeforeClickLabel: TNewStaticText
+            Left = 36
+            Top = 8
+            Width = 413
+            Height = 14
+            AutoSize = False
+            Caption = '*'
+            ShowAccelChar = False
+            TabOrder = 0
+            WordWrap = True
+          end
+        end
+        object : TPage
+          Left = 0
+          Top = 0
+          Caption = 'UserInfo'
+          object UserInfoSerialEdit: TEdit
+            Left = 36
+            Top = 128
+            Width = 413
+            Height = 21
+            MaxLength = 255
+            TabOrder = 5
+            OnChange = UserInfoEditChange
+          end
+          object UserInfoSerialLabel: TNewStaticText
+            Left = 36
+            Top = 112
+            Width = 413
+            Height = 14
+            AutoSize = False
+            Caption = '*'
+            FocusControl = UserInfoSerialEdit
+            TabOrder = 4
+            WordWrap = True
+          end
+          object UserInfoOrgEdit: TEdit
+            Left = 36
+            Top = 76
+            Width = 413
+            Height = 21
+            MaxLength = 255
+            TabOrder = 3
+            OnChange = UserInfoEditChange
+          end
+          object UserInfoOrgLabel: TNewStaticText
+            Left = 36
+            Top = 60
+            Width = 413
+            Height = 14
+            AutoSize = False
+            Caption = '*'
+            FocusControl = UserInfoOrgEdit
+            TabOrder = 2
+            WordWrap = True
+          end
+          object UserInfoNameEdit: TEdit
+            Left = 36
+            Top = 24
+            Width = 413
+            Height = 21
+            MaxLength = 255
+            TabOrder = 1
+            OnChange = UserInfoEditChange
+          end
+          object UserInfoNameLabel: TNewStaticText
+            Left = 36
+            Top = 8
+            Width = 413
+            Height = 14
+            AutoSize = False
+            Caption = '*'
+            FocusControl = UserInfoNameEdit
+            TabOrder = 0
+            WordWrap = True
+          end
+        end
+        object : TPage
+          Left = 0
+          Top = 0
+          Caption = 'SelectDir'
+          object DiskSpaceLabel: TNewStaticText
+            Left = 36
+            Top = 224
+            Width = 413
+            Height = 14
+            AutoSize = False
+            Caption = '*'
+            ShowAccelChar = False
+            TabOrder = 4
+          end
+          object DriveList: TNewDriveComboBox
+            Left = 36
+            Top = 192
+            Width = 413
+            Height = 22
+            DirList = DirList
+            TabOrder = 3
+          end
+          object DirList: TNewDirectoryListBox
+            Left = 36
+            Top = 56
+            Width = 413
+            Height = 133
+            TabOrder = 2
+            OnChange = DirListChange
+          end
+          object DirEdit: TEdit
+            Left = 36
+            Top = 32
+            Width = 413
+            Height = 21
+            MaxLength = 255
+            TabOrder = 1
+            Text = 'DirEdit'
+          end
+          object SelectDirLabel: TNewStaticText
+            Left = 36
+            Top = 8
+            Width = 413
+            Height = 14
+            AutoSize = False
+            Caption = '*'
+            ShowAccelChar = False
+            TabOrder = 0
+            WordWrap = True
+          end
+        end
+        object : TPage
+          Left = 0
+          Top = 0
+          Caption = 'SelectComponents'
+          object ComponentsDiskSpaceLabel: TNewStaticText
+            Left = 36
+            Top = 224
+            Width = 413
+            Height = 14
+            AutoSize = False
+            Caption = '*'
+            ShowAccelChar = False
+            TabOrder = 3
+          end
+          object ComponentsList: TNewCheckListBox
+            Left = 36
+            Top = 56
+            Width = 413
+            Height = 157
+            ItemHeight = 16
+            Offset = 2
+            OnClickCheck = ComponentsListClickCheck
+            Style = lbOwnerDrawVariable
+            TabOrder = 2
+          end
+          object TypesCombo: TComboBox
+            Left = 36
+            Top = 32
+            Width = 413
+            Height = 21
+            Style = csDropDownList
+            ItemHeight = 13
+            TabOrder = 1
+            OnChange = TypesComboChange
+          end
+          object SelectComponentsLabel: TNewStaticText
+            Left = 36
+            Top = 8
+            Width = 413
+            Height = 14
+            AutoSize = False
+            Caption = '*'
+            ShowAccelChar = False
+            TabOrder = 0
+            WordWrap = True
+          end
+        end
+        object : TPage
+          Left = 0
+          Top = 0
+          Caption = 'SelectProgramGroup'
+          object NoIconsCheck: TCheckBox
+            Left = 36
+            Top = 223
+            Width = 413
+            Height = 17
+            Caption = '*'
+            TabOrder = 3
+            OnClick = NoIconsCheckClick
+          end
+          object GroupList: TListBox
+            Left = 36
+            Top = 56
+            Width = 413
+            Height = 157
+            ItemHeight = 13
+            Sorted = True
+            TabOrder = 2
+            OnClick = GroupListClick
+          end
+          object GroupEdit: TEdit
+            Left = 36
+            Top = 32
+            Width = 413
+            Height = 21
+            MaxLength = 63
+            TabOrder = 1
+            Text = 'GroupEdit'
+            OnChange = GroupEditChange
+          end
+          object SelectStartMenuFolderLabel: TNewStaticText
+            Left = 36
+            Top = 8
+            Width = 413
+            Height = 14
+            AutoSize = False
+            Caption = '*'
+            ShowAccelChar = False
+            TabOrder = 0
+            WordWrap = True
+          end
+        end
+        object : TPage
+          Left = 0
+          Top = 0
+          Caption = 'SelectTasks'
+          object TasksList: TNewCheckListBox
+            Left = 36
+            Top = 32
+            Width = 413
+            Height = 205
+            Color = clBtnFace
+            ItemHeight = 16
+            ShowLines = False
+            Style = lbOwnerDrawVariable
+            TabOrder = 1
+            WantTabs = True
+          end
+          object SelectTasksLabel: TNewStaticText
+            Left = 36
+            Top = 8
+            Width = 413
+            Height = 14
+            AutoSize = False
+            Caption = '*'
+            ShowAccelChar = False
+            TabOrder = 0
+            WordWrap = True
+          end
+        end
+        object : TPage
+          Left = 0
+          Top = 0
+          Caption = 'Ready'
+          object ReadyMemo: TMemo
+            Left = 36
+            Top = 32
+            Width = 413
+            Height = 205
+            Color = clBtnFace
+            ReadOnly = True
+            ScrollBars = ssBoth
+            TabOrder = 1
+            WordWrap = False
+            OnKeyPress = ReadyMemoKeyPress
+          end
+          object ReadyLabel: TNewStaticText
+            Left = 36
+            Top = 8
+            Width = 413
+            Height = 14
+            AutoSize = False
+            Caption = '*'
+            ShowAccelChar = False
+            TabOrder = 0
+            WordWrap = True
+          end
+        end
+        object : TPage
+          Left = 0
+          Top = 0
+          Caption = 'Preparing'
+          object PreparingErrorPaintBox: TPaintBox
+            Left = 36
+            Top = 8
+            Width = 16
+            Height = 16
+            Visible = False
+            OnPaint = PreparingErrorPaintBoxPaint
+          end
+          object PreparingLabel: TNewStaticText
+            Left = 60
+            Top = 8
+            Width = 389
+            Height = 14
+            AutoSize = False
+            Caption = '*'
+            ShowAccelChar = False
+            TabOrder = 0
+            Visible = False
+            WordWrap = True
+          end
+        end
+        object : TPage
+          Left = 0
+          Top = 0
+          Caption = 'Installing'
+          object FilenameLabel: TNewPathLabel
+            Left = 35
+            Top = 28
+            Width = 417
+            Height = 16
+          end
+          object StatusLabel: TNewStaticText
+            Left = 35
+            Top = 12
+            Width = 417
+            Height = 16
+            AutoSize = False
+            ShowAccelChar = False
+            TabOrder = 0
+          end
+          object ProgressGauge: TNewProgressBar
+            Left = 35
+            Top = 54
+            Width = 417
+            Height = 21
+            Min = 0
+            Max = 100
+          end
+        end
+        object : TPage
+          Left = 0
+          Top = 0
+          Caption = 'InfoAfter'
+          object InfoAfterMemo: TRichEditViewer
+            Left = 36
+            Top = 32
+            Width = 413
+            Height = 205
+            ReadOnly = True
+            ScrollBars = ssVertical
+            TabOrder = 1
+            WantReturns = False
+            UseRichEdit = False
+          end
+          object InfoAfterClickLabel: TNewStaticText
+            Left = 36
+            Top = 8
+            Width = 413
+            Height = 14
+            AutoSize = False
+            Caption = '*'
+            ShowAccelChar = False
+            TabOrder = 0
+            WordWrap = True
+          end
+        end
+        object : TPage
+          Left = 0
+          Top = 0
+          Caption = 'ScriptDlg'
+          object ScriptDlgPanel: TPanel
+            Left = 36
+            Top = 8
+            Width = 413
+            Height = 237
+            BevelOuter = bvNone
+            Caption = '*'
+            TabOrder = 0
+          end
+        end
+      end
+      object MainPanel: TPanel
+        Left = 0
+        Top = 0
+        Width = 497
+        Height = 58
+        BevelOuter = bvNone
+        Color = clWindow
+        TabOrder = 0
+        object SmallPicturePaintBox: TPaintBox
+          Left = 438
+          Top = 1
+          Width = 55
+          Height = 55
+          OnPaint = PicturePaintBoxPaint
+        end
+        object PageDescriptionLabel: TNewStaticText
+          Left = 40
+          Top = 26
+          Width = 389
+          Height = 29
+          AutoSize = False
+          Caption = '*'
+          ShowAccelChar = False
+          TabOrder = 1
+          WordWrap = True
+        end
+        object PageNameLabel: TNewStaticText
+          Left = 24
+          Top = 10
+          Width = 405
+          Height = 14
+          AutoSize = False
+          Caption = '*'
+          TabOrder = 0
+        end
+      end
+    end
+    object : TPage
+      Left = 0
+      Top = 0
+      Caption = 'Finished'
+      object PicturePaintBox2: TPaintBox
+        Left = 0
+        Top = 0
+        Width = 164
+        Height = 314
+        OnPaint = PicturePaintBoxPaint
+      end
+      object NoRadio: TRadioButton
+        Left = 176
+        Top = 184
+        Width = 301
+        Height = 17
+        Caption = '*'
+        TabOrder = 4
+        Visible = False
+      end
+      object YesRadio: TRadioButton
+        Left = 176
+        Top = 156
+        Width = 301
+        Height = 17
+        Caption = '*'
+        Checked = True
+        TabOrder = 3
+        TabStop = True
+        Visible = False
+      end
+      object RunList: TNewCheckListBox
+        Left = 176
+        Top = 156
+        Width = 301
+        Height = 149
+        BorderStyle = bsNone
+        ItemHeight = 16
+        Style = lbOwnerDrawVariable
+        TabOrder = 2
+        Visible = False
+        WantTabs = True
+      end
+      object FinishedLabel: TNewStaticText
+        Left = 176
+        Top = 76
+        Width = 301
+        Height = 53
+        AutoSize = False
+        Caption = '*'
+        ShowAccelChar = False
+        TabOrder = 1
+        WordWrap = True
+      end
+      object FinishedHeadingLabel: TNewStaticText
+        Left = 176
+        Top = 16
+        Width = 301
+        Height = 54
+        AutoSize = False
+        Caption = '*'
+        ShowAccelChar = False
+        TabOrder = 0
+        WordWrap = True
+      end
+    end
+  end
+  object BeveledLabel: TNewStaticText
+    Left = 0
+    Top = 307
+    Width = 5
+    Height = 14
+    Caption = '*'
+    Enabled = False
+    TabOrder = 1
+  end
+end

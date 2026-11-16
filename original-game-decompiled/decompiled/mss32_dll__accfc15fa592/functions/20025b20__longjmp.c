@@ -1,0 +1,41 @@
+
+/* ==== _longjmp @ 20025b20 ==== 
+ * signature: noreturn void __cdecl _longjmp(int * _Buf, int _Value)
+ * body: 20025b20-20025b97
+ * note: Library Function - Single Match  _longjmp  Library: Visual Studio 1998 Release
+ */
+
+/* WARNING: Unable to track spacebase fully for stack */
+/* Library Function - Single Match
+    _longjmp
+   
+   Library: Visual Studio 1998 Release */
+
+void __cdecl _longjmp(int *_Buf,int _Value)
+
+{
+  PVOID pvVar1;
+  int iVar2;
+  int *unaff_FS_OFFSET;
+  
+  pvVar1 = (PVOID)_Buf[6];
+  if (pvVar1 != (PVOID)*unaff_FS_OFFSET) {
+    __global_unwind2(pvVar1);
+  }
+  if (pvVar1 != (PVOID)0x0) {
+    iVar2 = __rt_probe_read4_4();
+    if ((iVar2 == 0) || (_Buf[8] != 0x56433230)) {
+      __local_unwind2((int)pvVar1,_Buf[7]);
+    }
+    else if ((code *)_Buf[9] != (code *)0x0) {
+      (*(code *)_Buf[9])(_Buf);
+    }
+  }
+  FUN_200288c6();
+                    /* WARNING: Could not recover jumptable at 0x20025b95. Too many branches */
+                    /* WARNING: Treating indirect jump as call */
+  (*(code *)_Buf[5])();
+  return;
+}
+
+

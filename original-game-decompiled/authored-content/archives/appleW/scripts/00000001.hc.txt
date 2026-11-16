@@ -1,0 +1,9 @@
+Reconstructed HC script 'slowdown' (analysis pseudocode)
+Source: original-game-decompiled/original/disc/Resources/appleW.omt SCR/1; SHA-256 d9a1a46d3ebad0f78c5cf203d8b8ce75dc7da706f82da2be0146d52f2e689c68
+Types/branch targets derive from original v5 bytecode. Actions link to native handlers.
+Reachability and playback are not established by this disassembly.
+
+  send_event_to_owner(event='voice dbe3035')  # opcode @000c, native 0x45b746
+  wait_for_sound(sound='dbe3035')  # opcode @0012, native 0x45b399
+  play_sound(wait=0, sound='mysteryf', channel=-1, volume=-1, queue=0, preempt=0)  # opcode @0036, native 0x45b2fd
+  END

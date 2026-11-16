@@ -1,0 +1,108 @@
+{
+  "module": "dplay_dll__7f3978149dd4",
+  "input_sha256": "7f3978149dd401c33ab0cf34bf776d794005dccf8307cce5006710976c6df545",
+  "canonical_c_sha256": "c1d1d427dcc98f36329dac8f6125e6b26f7b8b41e5943b51d5ddbb0494aa903e",
+  "original_assembly_sha256": "75d4bf3dccbe2c4599a9b111bbdbc27c4a6613ef94a8d598d4b2b8ce25c89260",
+  "diagnostics": [
+    {
+      "function": "60001787",
+      "address": null,
+      "warning": "Stack frame is not setup normally: Input value of stackpointer is not used",
+      "classification": "decompiler-type-or-stack-limit",
+      "status": "preserved-diagnostic",
+      "evidence": "Original function assembly and supplementary C retained for nonstandard stack/type propagation. This diagnostic is not treated as proof that inferred types are exact or recovered C is buildable.",
+      "original_function": "inventory/auxiliary-runtime-flow/dplay_dll__7f3978149dd4/original-warning-functions.asm#60001787",
+      "c_file": "functions/60001787_FUN_60001787.c",
+      "c_sha256": "6a395624482b10ae9e209fe6ff932c2c3e4fff369e2a312e16e4d1df45548b48"
+    },
+    {
+      "function": "60001c15",
+      "address": null,
+      "warning": "Stack frame is not setup normally: Input value of stackpointer is not used",
+      "classification": "decompiler-type-or-stack-limit",
+      "status": "preserved-diagnostic",
+      "evidence": "Original function assembly and supplementary C retained for nonstandard stack/type propagation. This diagnostic is not treated as proof that inferred types are exact or recovered C is buildable.",
+      "original_function": "inventory/auxiliary-runtime-flow/dplay_dll__7f3978149dd4/original-warning-functions.asm#60001c15",
+      "c_file": "functions/60001c15_FUN_60001c15.c",
+      "c_sha256": "1bfd0af7a6d6892cd097065a8060b5c4eab485f14c7c2136f6748c4e50ee0175"
+    },
+    {
+      "function": "6000212d",
+      "address": null,
+      "warning": "Stack frame is not setup normally: Input value of stackpointer is not used",
+      "classification": "decompiler-type-or-stack-limit",
+      "status": "preserved-diagnostic",
+      "evidence": "Original function assembly and supplementary C retained for nonstandard stack/type propagation. This diagnostic is not treated as proof that inferred types are exact or recovered C is buildable.",
+      "original_function": "inventory/auxiliary-runtime-flow/dplay_dll__7f3978149dd4/original-warning-functions.asm#6000212d",
+      "c_file": "functions/6000212d_FUN_6000212d.c",
+      "c_sha256": "08ffcae3b5078c3f50c6c323bc834f40a73bf108dc18f35a9c5ac06b3267a2d4"
+    },
+    {
+      "function": "600024e0",
+      "address": "600025a3",
+      "warning": "Removing unreachable block (ram,0x600025a3)",
+      "classification": "native-context-fold",
+      "status": "preserved-diagnostic",
+      "evidence": "Real SEH branch is retained in separately exported handler6000258c; ordinary owner has local flag0. Exact scope-table/filter/handler proof: auxiliary-flow-evidence/directplay/promoted-recovery.json.",
+      "original_function": "inventory/auxiliary-runtime-flow/dplay_dll__7f3978149dd4/original-warning-functions.asm#600024e0",
+      "c_file": "functions/600024e0_FUN_600024e0.c",
+      "c_sha256": "bbc8c68b4a8fcdea2d2024b54f471ee84f0730e1a2b43de1d31f4df646007a91"
+    },
+    {
+      "function": "6000258c",
+      "address": null,
+      "warning": "Stack frame is not setup normally: Input value of stackpointer is not used",
+      "classification": "decompiler-type-or-stack-limit",
+      "status": "preserved-diagnostic",
+      "evidence": "Original function assembly and supplementary C retained for nonstandard stack/type propagation. This diagnostic is not treated as proof that inferred types are exact or recovered C is buildable.",
+      "original_function": "inventory/auxiliary-runtime-flow/dplay_dll__7f3978149dd4/original-warning-functions.asm#6000258c",
+      "c_file": "functions/6000258c_FUN_6000258c.c",
+      "c_sha256": "13de937de262abc5e200c69f8988fdb5ec60e6b46c85d73022260f91f743586e"
+    },
+    {
+      "function": "60002b18",
+      "address": null,
+      "warning": "Stack frame is not setup normally: Input value of stackpointer is not used",
+      "classification": "decompiler-type-or-stack-limit",
+      "status": "preserved-diagnostic",
+      "evidence": "Original function assembly and supplementary C retained for nonstandard stack/type propagation. This diagnostic is not treated as proof that inferred types are exact or recovered C is buildable.",
+      "original_function": "inventory/auxiliary-runtime-flow/dplay_dll__7f3978149dd4/original-warning-functions.asm#60002b18",
+      "c_file": "functions/60002b18_FUN_60002b18.c",
+      "c_sha256": "e4c70927073d480b42ee920f86b8a97d5dac1b688e53ab4fd9b55e24d05361f6"
+    },
+    {
+      "function": "60002fda",
+      "address": null,
+      "warning": "Stack frame is not setup normally: Input value of stackpointer is not used",
+      "classification": "decompiler-type-or-stack-limit",
+      "status": "preserved-diagnostic",
+      "evidence": "Original function assembly and supplementary C retained for nonstandard stack/type propagation. This diagnostic is not treated as proof that inferred types are exact or recovered C is buildable.",
+      "original_function": "inventory/auxiliary-runtime-flow/dplay_dll__7f3978149dd4/original-warning-functions.asm#60002fda",
+      "c_file": "functions/60002fda_FUN_60002fda.c",
+      "c_sha256": "3445495bbff198e1e4d741eed02150bec67b42e9c52c51315c501c3817d28d07"
+    },
+    {
+      "function": "60003228",
+      "address": "60003228",
+      "warning": "Could not recover jumptable at 0x60003228. Too many branches",
+      "classification": "original-PE-import-tailcall",
+      "status": "preserved-diagnostic",
+      "evidence": "Original FF25 jump through the named PE IAT slot; imported behavior remains an external dependency.",
+      "original_function": "inventory/auxiliary-runtime-flow/dplay_dll__7f3978149dd4/original-warning-functions.asm#60003228",
+      "c_file": "functions/60003228_RtlUnwind.c",
+      "c_sha256": "3e618ed4545c13abb2cfb8e21c604875d557a97ae909efd1fd4717c753fd1a28"
+    },
+    {
+      "function": "60003228",
+      "address": null,
+      "warning": "Treating indirect jump as call",
+      "classification": "decompiler-rendering",
+      "status": "preserved-diagnostic",
+      "evidence": "C rendering of native JMP; paired computed-jump record identifies original imported, virtual or stack continuation semantics. Assembly retains actual jump/stack behavior.",
+      "original_function": "inventory/auxiliary-runtime-flow/dplay_dll__7f3978149dd4/original-warning-functions.asm#60003228",
+      "c_file": "functions/60003228_RtlUnwind.c",
+      "c_sha256": "3e618ed4545c13abb2cfb8e21c604875d557a97ae909efd1fd4717c753fd1a28"
+    }
+  ],
+  "open": []
+}

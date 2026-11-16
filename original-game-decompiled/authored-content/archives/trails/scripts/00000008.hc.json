@@ -1,0 +1,194 @@
+{
+  "source": {
+    "type": "SCR ",
+    "id": 8,
+    "directory_type_order": 7,
+    "directory_member_order": 8,
+    "directory_entry_offset": 26733352,
+    "offset": 574437,
+    "size": 410,
+    "sha256": "d800e91f388194d3fff1f25aa388e0a054e215cdf4698af673b3b4c8338c4e2c",
+    "name": "WellSquirrel",
+    "extracted_path": "original-game-decompiled/authored-content/archives/trails/members/SCR_00000008.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+    "archive_sha256": "6d6e226c4dfc4587f51ac497cc2114d9e91e4d8b43a16676319b84bc563e7ea1"
+  },
+  "statements": [
+    {
+      "offset": 18,
+      "text": "if not (1): goto L00a2",
+      "handler": "0x459e72",
+      "details": null
+    },
+    {
+      "offset": 40,
+      "text": "var['r'] = (random_integer_1_to_n(3) - 1)",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 60,
+      "text": "if not ((var['r'] == 1)): goto L0068",
+      "handler": "0x459e72",
+      "details": null
+    },
+    {
+      "offset": 96,
+      "text": "play_sound(wait=0, sound='squirl2', channel=-1, volume=-1, queue=0, preempt=0)",
+      "handler": "0x45b2fd",
+      "details": {
+        "call": "play_sound",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "sound": {
+            "text": "'squirl2'",
+            "literal": "squirl2",
+            "symbol": {
+              "index": 1,
+              "type": 1,
+              "name": "squirl2",
+              "offset": 198
+            }
+          },
+          "channel": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "volume": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "queue": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "preempt": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 102,
+      "text": "goto L008c",
+      "handler": "0x459eaf",
+      "details": null
+    },
+    {
+      "offset": 138,
+      "text": "play_sound(wait=0, sound='squirl1', channel=-1, volume=-1, queue=0, preempt=0)",
+      "handler": "0x45b2fd",
+      "details": {
+        "call": "play_sound",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "sound": {
+            "text": "'squirl1'",
+            "literal": "squirl1",
+            "symbol": {
+              "index": 2,
+              "type": 1,
+              "name": "squirl1",
+              "offset": 179
+            }
+          },
+          "channel": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "volume": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "queue": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "preempt": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 154,
+      "text": "start_animation_sequence(wait=1, animation='well squirrel', sequence=var['r'])",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'well squirrel'",
+            "literal": "well squirrel",
+            "symbol": {
+              "index": 3,
+              "type": 1,
+              "name": "well squirrel",
+              "offset": 217
+            }
+          },
+          "sequence": {
+            "text": "var['r']",
+            "literal": null,
+            "symbol": {
+              "index": 0,
+              "type": 0,
+              "name": "r",
+              "offset": 166
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 160,
+      "text": "goto L0008",
+      "handler": "0x459eaf",
+      "details": null
+    }
+  ],
+  "branches": [
+    {
+      "from": 18,
+      "to": 162
+    },
+    {
+      "from": 60,
+      "to": 104
+    },
+    {
+      "from": 102,
+      "to": 140
+    },
+    {
+      "from": 160,
+      "to": 8
+    }
+  ],
+  "source_anomalies": [],
+  "max_linear_expression_stack": 6,
+  "analysis_status": "static expression reconstruction; no runtime execution"
+}

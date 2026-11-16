@@ -1,0 +1,872 @@
+{
+  "scope": "Read-only static original-BRC common-dialog reachability and browser contract. No new gameplay, runtime patch, or printing invocation.",
+  "conclusion": {
+    "picker": "Generic retained framework capability; not invoked by the recovered shipped Path object flows.",
+    "confidence_scope": "20 original constructor sites plus embedded File path lifetime and method audit; valid original objects and shipped code. Not a proof about forged objects, arbitrary memory writes, external framework callers or a browser run of every activity.",
+    "runtime_change_required_by_this_evidence": false
+  },
+  "summary": {
+    "path_constructor_sites": 20,
+    "default_constructor_sites": 12,
+    "parameterized_constructor_sites": 8,
+    "constructor_owner_functions": 18,
+    "picker_direct_calls": 0,
+    "picker_data_pointer_sites": 1,
+    "path_vtable_materialization_owners": 3,
+    "constructor_owner_slot0c_calls": 21,
+    "original_import_calls": [
+      {
+        "caller": "0044eb00",
+        "call_site": "0044eb29",
+        "target": "007e94e8",
+        "target_name": "COMDLG32.DLL::PrintDlgA",
+        "flow_type": "UNCONDITIONAL_CALL"
+      },
+      {
+        "caller": "0044eb00",
+        "call_site": "0044eb5e",
+        "target": "EXTERNAL:0000008f",
+        "target_name": "GDI32.DLL::ResetDCA",
+        "flow_type": "COMPUTED_CALL"
+      },
+      {
+        "caller": "0045f5b0",
+        "call_site": "0045f7a0",
+        "target": "007e94f4",
+        "target_name": "COMDLG32.DLL::GetOpenFileNameA",
+        "flow_type": "UNCONDITIONAL_CALL"
+      },
+      {
+        "caller": "0045f5b0",
+        "call_site": "0045f808",
+        "target": "007e94ee",
+        "target_name": "COMDLG32.DLL::GetSaveFileNameA",
+        "flow_type": "UNCONDITIONAL_CALL"
+      }
+    ]
+  },
+  "path_vtable": {
+    "address": "007f4c88",
+    "entries": [
+      {
+        "slot": 0,
+        "target": "0045f2e0"
+      },
+      {
+        "slot": 4,
+        "target": "0045f520"
+      },
+      {
+        "slot": 8,
+        "target": "0045f480"
+      },
+      {
+        "slot": 12,
+        "target": "0045f5b0"
+      }
+    ],
+    "slot_meanings": [
+      "destructor",
+      "copy explicit path",
+      "set explicit path",
+      "native open/save picker"
+    ]
+  },
+  "file_vtables": {
+    "007f4c50": [
+      {
+        "slot": 0,
+        "target": "0045e560"
+      },
+      {
+        "slot": 4,
+        "target": "0045eaf0"
+      },
+      {
+        "slot": 8,
+        "target": "0045ec30"
+      },
+      {
+        "slot": 12,
+        "target": "0045ee90"
+      },
+      {
+        "slot": 16,
+        "target": "0045efd0"
+      },
+      {
+        "slot": 20,
+        "target": "0045e5e0"
+      },
+      {
+        "slot": 24,
+        "target": "0045e700"
+      },
+      {
+        "slot": 28,
+        "target": "0045efe0"
+      },
+      {
+        "slot": 32,
+        "target": "0045f000"
+      },
+      {
+        "slot": 36,
+        "target": "0045e820"
+      },
+      {
+        "slot": 40,
+        "target": "0045e9a0"
+      },
+      {
+        "slot": 44,
+        "target": "0045eac0"
+      },
+      {
+        "slot": 48,
+        "target": "0045ed70"
+      }
+    ],
+    "007f4528": [
+      {
+        "slot": 0,
+        "target": "004502d0"
+      },
+      {
+        "slot": 4,
+        "target": "0045eaf0"
+      },
+      {
+        "slot": 8,
+        "target": "0045ec30"
+      },
+      {
+        "slot": 12,
+        "target": "0045ee90"
+      },
+      {
+        "slot": 16,
+        "target": "0045efd0"
+      },
+      {
+        "slot": 20,
+        "target": "0045e5e0"
+      },
+      {
+        "slot": 24,
+        "target": "0045e700"
+      },
+      {
+        "slot": 28,
+        "target": "0045efe0"
+      },
+      {
+        "slot": 32,
+        "target": "0045f000"
+      },
+      {
+        "slot": 36,
+        "target": "0045e820"
+      },
+      {
+        "slot": 40,
+        "target": "0045e9a0"
+      },
+      {
+        "slot": 44,
+        "target": "0045eac0"
+      },
+      {
+        "slot": 48,
+        "target": "0045ed70"
+      }
+    ]
+  },
+  "construction_flow_dispositions": {
+    "profile-named-paths": {
+      "functions": [
+        "00401d50",
+        "004274c0",
+        "004281e0",
+        "00428460",
+        "00429550",
+        "00429790"
+      ],
+      "proof": "Default path objects are assigned explicit assembled path strings via Path slot8 (0045f480), copied into File via0045efe0, then deleted. File operations read/write/check/delete those paths. GUI/animation calls at slot0xc within signin constructor004274c0 have other receiver objects, not the newly allocated path local."
+    },
+    "canvas-file-paths": {
+      "functions": [
+        "00404220",
+        "00404430",
+        "004045b0",
+        "00404840",
+        "00404d90"
+      ],
+      "proof": "Parameterized path constructor0045f300 receives an already assembled string. The local path is passed to File setter0045efe0 / File slot0x1c, used for typed canvas-file I/O, then destroyed. No path method0xc call or persistence of the path object outside that flow."
+    },
+    "preferences-file-paths": {
+      "functions": [
+        "00421520",
+        "00422140"
+      ],
+      "proof": "Explicit parameterized path copied to File via0045efe0; preferences constructor checks existence and reads8 bytes, save00422140 writes8 bytes through0045ec30. Other slot0xc calls in00421520 initialize scene objects before the path exists."
+    },
+    "archive-path": {
+      "functions": [
+        "0044cd20"
+      ],
+      "proof": "Archive constructor passes its filename argument to0045f300, copies the resulting path to its File stream (slot0x1c), and performs archive reads/seeks. No chooser fallback if the file fails; its native exception path is separate."
+    },
+    "existing-stream-handle-paths": {
+      "functions": [
+        "0044d400",
+        "0044f830",
+        "00451d30"
+      ],
+      "proof": "Default local path receives a copy from an existing File via File slot0x20 (0045f000). Consumers inspect the underlying OS path/handle, create a second stream or load embedded media, then destroy the local. Calls at stream slot0xc are File seek0045ee90, not Path chooser0045f5b0."
+    },
+    "embedded-file-path": {
+      "functions": [
+        "0045e500"
+      ],
+      "proof": "Every File construction embeds one Path at File+0xc. File setter0045efe0 adjusts this to File+0xc and calls Path+4 copy; getter0045f000 calls destination Path+4 copy. Neither exposes the embedded Path as a returned object pointer. Remaining File methods use OS path/handle fields directly or ordinary File methods, never Path+0xc."
+    }
+  },
+  "instruction_audit": {
+    "direct_edges": [
+      {
+        "owner": "00401d50",
+        "site": "00401d99",
+        "instruction": "00401d99 e812d40500               call 0x45f1b0",
+        "target": "0045f1b0"
+      },
+      {
+        "owner": "00404220",
+        "site": "004042c5",
+        "instruction": "004042c5 e836b00500               call 0x45f300",
+        "target": "0045f300"
+      },
+      {
+        "owner": "00404430",
+        "site": "004044d1",
+        "instruction": "004044d1 e82aae0500               call 0x45f300",
+        "target": "0045f300"
+      },
+      {
+        "owner": "004045b0",
+        "site": "00404658",
+        "instruction": "00404658 e8a3ac0500               call 0x45f300",
+        "target": "0045f300"
+      },
+      {
+        "owner": "00404840",
+        "site": "004048e8",
+        "instruction": "004048e8 e813aa0500               call 0x45f300",
+        "target": "0045f300"
+      },
+      {
+        "owner": "00404d90",
+        "site": "00404e30",
+        "instruction": "00404e30 e8cba40500               call 0x45f300",
+        "target": "0045f300"
+      },
+      {
+        "owner": "00421520",
+        "site": "00421a49",
+        "instruction": "00421a49 e8b2d80300               call 0x45f300",
+        "target": "0045f300"
+      },
+      {
+        "owner": "00422140",
+        "site": "00422372",
+        "instruction": "00422372 e889cf0300               call 0x45f300",
+        "target": "0045f300"
+      },
+      {
+        "owner": "004274c0",
+        "site": "00427a35",
+        "instruction": "00427a35 e876770300               call 0x45f1b0",
+        "target": "0045f1b0"
+      },
+      {
+        "owner": "004274c0",
+        "site": "00427d17",
+        "instruction": "00427d17 e894740300               call 0x45f1b0",
+        "target": "0045f1b0"
+      },
+      {
+        "owner": "004281e0",
+        "site": "00428232",
+        "instruction": "00428232 e8796f0300               call 0x45f1b0",
+        "target": "0045f1b0"
+      },
+      {
+        "owner": "00428460",
+        "site": "0042869e",
+        "instruction": "0042869e e80d6b0300               call 0x45f1b0",
+        "target": "0045f1b0"
+      },
+      {
+        "owner": "00429550",
+        "site": "00429594",
+        "instruction": "00429594 e8175c0300               call 0x45f1b0",
+        "target": "0045f1b0"
+      },
+      {
+        "owner": "00429790",
+        "site": "004297d9",
+        "instruction": "004297d9 e8d2590300               call 0x45f1b0",
+        "target": "0045f1b0"
+      },
+      {
+        "owner": "0044cd20",
+        "site": "0044cd73",
+        "instruction": "0044cd73 e888250100               call 0x45f300",
+        "target": "0045f300"
+      },
+      {
+        "owner": "0044d400",
+        "site": "0044d62a",
+        "instruction": "0044d62a e8811b0100               call 0x45f1b0",
+        "target": "0045f1b0"
+      },
+      {
+        "owner": "0044f830",
+        "site": "0044f864",
+        "instruction": "0044f864 e847f90000               call 0x45f1b0",
+        "target": "0045f1b0"
+      },
+      {
+        "owner": "00451d30",
+        "site": "004521a5",
+        "instruction": "004521a5 e806d00000               call 0x45f1b0",
+        "target": "0045f1b0"
+      },
+      {
+        "owner": "00451d30",
+        "site": "00452262",
+        "instruction": "00452262 e849cf0000               call 0x45f1b0",
+        "target": "0045f1b0"
+      },
+      {
+        "owner": "0045e500",
+        "site": "0045e52d",
+        "instruction": "0045e52d e87e0c0000               call 0x45f1b0",
+        "target": "0045f1b0"
+      }
+    ],
+    "other_code_references": [],
+    "data_pointers": [
+      {
+        "address": "007f4c94",
+        "target": "0045f5b0"
+      }
+    ],
+    "slot0c_calls_in_constructor_owners": [
+      {
+        "owner": "00421520",
+        "site": "004215e3",
+        "instruction": "004215e3 ff520c                   call dword ptr [edx + 0xc]",
+        "receiver_disposition": "Preferences scene/resource object construction. All precede the local Path construction00421a49; the receiver is a scene resource, not that path."
+      },
+      {
+        "owner": "00421520",
+        "site": "00421637",
+        "instruction": "00421637 ff520c                   call dword ptr [edx + 0xc]",
+        "receiver_disposition": "Preferences scene/resource object construction. All precede the local Path construction00421a49; the receiver is a scene resource, not that path."
+      },
+      {
+        "owner": "00421520",
+        "site": "00421859",
+        "instruction": "00421859 ff520c                   call dword ptr [edx + 0xc]",
+        "receiver_disposition": "Preferences scene/resource object construction. All precede the local Path construction00421a49; the receiver is a scene resource, not that path."
+      },
+      {
+        "owner": "00421520",
+        "site": "00421897",
+        "instruction": "00421897 ff520c                   call dword ptr [edx + 0xc]",
+        "receiver_disposition": "Preferences scene/resource object construction. All precede the local Path construction00421a49; the receiver is a scene resource, not that path."
+      },
+      {
+        "owner": "00421520",
+        "site": "004218d5",
+        "instruction": "004218d5 ff520c                   call dword ptr [edx + 0xc]",
+        "receiver_disposition": "Preferences scene/resource object construction. All precede the local Path construction00421a49; the receiver is a scene resource, not that path."
+      },
+      {
+        "owner": "004274c0",
+        "site": "004275bd",
+        "instruction": "004275bd ff520c                   call dword ptr [edx + 0xc]",
+        "receiver_disposition": "Signin scene/resource/palette construction. All precede first local Path construction00427a35; receiver is the constructed scene resource or its nested palette object."
+      },
+      {
+        "owner": "004274c0",
+        "site": "0042762a",
+        "instruction": "0042762a ff520c                   call dword ptr [edx + 0xc]",
+        "receiver_disposition": "Signin scene/resource/palette construction. All precede first local Path construction00427a35; receiver is the constructed scene resource or its nested palette object."
+      },
+      {
+        "owner": "004274c0",
+        "site": "00427697",
+        "instruction": "00427697 ff520c                   call dword ptr [edx + 0xc]",
+        "receiver_disposition": "Signin scene/resource/palette construction. All precede first local Path construction00427a35; receiver is the constructed scene resource or its nested palette object."
+      },
+      {
+        "owner": "004274c0",
+        "site": "00427704",
+        "instruction": "00427704 ff520c                   call dword ptr [edx + 0xc]",
+        "receiver_disposition": "Signin scene/resource/palette construction. All precede first local Path construction00427a35; receiver is the constructed scene resource or its nested palette object."
+      },
+      {
+        "owner": "004274c0",
+        "site": "00427771",
+        "instruction": "00427771 ff520c                   call dword ptr [edx + 0xc]",
+        "receiver_disposition": "Signin scene/resource/palette construction. All precede first local Path construction00427a35; receiver is the constructed scene resource or its nested palette object."
+      },
+      {
+        "owner": "004274c0",
+        "site": "00427875",
+        "instruction": "00427875 ff520c                   call dword ptr [edx + 0xc]",
+        "receiver_disposition": "Signin scene/resource/palette construction. All precede first local Path construction00427a35; receiver is the constructed scene resource or its nested palette object."
+      },
+      {
+        "owner": "004274c0",
+        "site": "0042799c",
+        "instruction": "0042799c ff520c                   call dword ptr [edx + 0xc]",
+        "receiver_disposition": "Signin scene/resource/palette construction. All precede first local Path construction00427a35; receiver is the constructed scene resource or its nested palette object."
+      },
+      {
+        "owner": "0044cd20",
+        "site": "0044ce87",
+        "instruction": "0044ce87 ff500c                   call dword ptr [eax + 0xc]",
+        "receiver_disposition": "Archive serializer nested buffer object (this+8 then+8), obtaining data pointer for a subsequent File write. Not the local Path."
+      },
+      {
+        "owner": "0044cd20",
+        "site": "0044cea7",
+        "instruction": "0044cea7 ff520c                   call dword ptr [edx + 0xc]",
+        "receiver_disposition": "Archive serializer object at this+8, reset/seek operation after buffer write. Local Path was copied into File, not used as this receiver."
+      },
+      {
+        "owner": "0044d400",
+        "site": "0044d6c2",
+        "instruction": "0044d6c2 ff520c                   call dword ptr [edx + 0xc]",
+        "receiver_disposition": "Resource archive File at param1+4, slot0xc=0045ee90: SetFilePointer seek to member offset."
+      },
+      {
+        "owner": "0044f830",
+        "site": "0044f8fd",
+        "instruction": "0044f8fd ff520c                   call dword ptr [edx + 0xc]",
+        "receiver_disposition": "Streaming-audio File at this+0x30, VMT007f4528 slot0xc=0045ee90; seek copied stream handle to original position."
+      },
+      {
+        "owner": "00451d30",
+        "site": "00452144",
+        "instruction": "00452144 ff520c                   call dword ptr [edx + 0xc]",
+        "receiver_disposition": "Typed archive container lookup for a Canv member in HCAn fallback frame construction; receiver is archive param1, not temporary Path."
+      },
+      {
+        "owner": "00451d30",
+        "site": "004522f2",
+        "instruction": "004522f2 ff520c                   call dword ptr [edx + 0xc]",
+        "receiver_disposition": "Existing file/stream receiver; seek after embedded SmackOpen. Path has already been destroyed at0045228f."
+      },
+      {
+        "owner": "00451d30",
+        "site": "004523ff",
+        "instruction": "004523ff ff500c                   call dword ptr [eax + 0xc]",
+        "receiver_disposition": "New graphics world/surface allocation method with dimensions. No Path receiver."
+      },
+      {
+        "owner": "00451d30",
+        "site": "0045254d",
+        "instruction": "0045254d ff570c                   call dword ptr [edi + 0xc]",
+        "receiver_disposition": "Alternative graphics world/surface allocation with dimensions. No Path receiver."
+      },
+      {
+        "owner": "00451d30",
+        "site": "00452b87",
+        "instruction": "00452b87 ff570c                   call dword ptr [edi + 0xc]",
+        "receiver_disposition": "Animation frame object from004511c0, frame-duration method with float argument. No Path receiver."
+      }
+    ],
+    "path_vtable_materializations": [
+      {
+        "owner": "0045f1b0",
+        "site": "0045f1d4",
+        "instruction": "0045f1d4 c706884c7f00             mov dword ptr [esi], 0x7f4c88"
+      },
+      {
+        "owner": "0045f300",
+        "site": "0045f32a",
+        "instruction": "0045f32a c706884c7f00             mov dword ptr [esi], 0x7f4c88"
+      },
+      {
+        "owner": "0045f460",
+        "site": "0045f460",
+        "instruction": "0045f460 c701884c7f00             mov dword ptr [ecx], 0x7f4c88"
+      }
+    ],
+    "distinct_original_instructions": 1181843
+  },
+  "print_contract": {
+    "original_function": "0044eb00",
+    "PrintDlgA_call": "0044eb29",
+    "PRINTDLG_bytes": 66,
+    "flags": "0x500",
+    "meaning": "PD_RETURNDC | PD_RETURNDEFAULT",
+    "DEVMODE_orientation_field": "byte offset44, short2 (landscape)",
+    "ResetDCA_call": "0044eb5e",
+    "caller": "0044e690 at0044e6c8; callers00422440/00422720/00422920",
+    "native_result": "Free DEVNAMES; lock DEVMODE, set orientation2, ResetDCA, unlock/free DEVMODE; return hDC. Printing caller handles null DC.",
+    "browser_contract": "PrintDlgA returns browser-printer DEVMODE/DEVNAMES and a print DC. ResetDCA re-creates landscape3150x2400 surface. EndPage hands rendered pixels to browser printing. This check establishes source compatibility, not a new print-output observation.",
+    "comment_provenance": "Existing user32.js comment mentions Maisy Bitmap.r32 addresses; those are inherited reference notes. The exact Barbie anchors above are authoritative. No runtime/comment edit made because the current validated source hashes are stable."
+  },
+  "inputs": [
+    {
+      "path": "original-game-decompiled/original/disc/brc.exe",
+      "sha256": "8ee045a381892bb0d9777b55aacd5e5894ef8110fad609204d6450d70e604782"
+    },
+    {
+      "path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions.csv",
+      "sha256": "b1794591171e111b38f792854a3b1bd98884013bdf735e21e3a78d8d8677953b"
+    },
+    {
+      "path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/calls.csv",
+      "sha256": "7370a4bfea1b1a8f6bb45c18dace5f4c271774007635bfe83974b6668c737622"
+    },
+    {
+      "path": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/imports.csv",
+      "sha256": "bb78f43e982d0ad0fbc536885d868b43bc2acd62893a8829e20a90167350f481"
+    },
+    {
+      "path": "source/host/user32.js",
+      "sha256": "cd66517c7dec9e327002499ebfc706510713a30145960ef3c64a3be22e97b792"
+    },
+    {
+      "path": "source/host/gdi32.js",
+      "sha256": "0c181fda43110ff096ace00775002ad46c14100af5b0320dd3a9a764fc03b56c"
+    },
+    {
+      "path": "tools/analysis/file_dialog_evidence.py",
+      "sha256": "fd26b95d9eafff284f63b804b4476ab2389e3b8ced23783fc9853a742385a20d"
+    }
+  ],
+  "function_evidence": [
+    {
+      "function": "00401d50",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/00401d50.asm",
+      "sha256": "5400c7f1ee2bc8a42a9c8118ffdaa0378b6edb1487b0e836e36df4892a2e224a",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/00401d50_FUN_00401d50.c",
+      "canonical_c_sha256": "f0be4be2643bdb2b6b1c24a4b10b8ef69d118a786df90513b6f494645b3c6790"
+    },
+    {
+      "function": "00404220",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/00404220.asm",
+      "sha256": "5765a79c13dabe4ebb0e08a80ad7469c6e944bde806f9e61fc470b875ba49942",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/00404220_FUN_00404220.c",
+      "canonical_c_sha256": "3403b1d1f0a44ca72a352e0167be1be6cda5452c5b4ef9b6c2a111b452fb319d"
+    },
+    {
+      "function": "00404430",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/00404430.asm",
+      "sha256": "39d31d811bb147acd4b6dca1841893b579bdc1243a3af5d73e1324df86a4ed50",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/00404430_FUN_00404430.c",
+      "canonical_c_sha256": "3138d40c123a6ad9393f2254932dd1d53d9601b38994b2eafc88f8dd865b1a4c"
+    },
+    {
+      "function": "004045b0",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/004045b0.asm",
+      "sha256": "e7857503bb50fc29aa0f2962f5ead5fe809de6eb8d4c99d5bfb32a939da67b9e",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/004045b0_FUN_004045b0.c",
+      "canonical_c_sha256": "472946bd968a5c11c95742a369695f41e253261ce05888d26d65c12cca47e11d"
+    },
+    {
+      "function": "00404840",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/00404840.asm",
+      "sha256": "2ee0242766181c200c5a2b1d9d17952846698cd096ecec3d990d57dd1b5bab6a",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/00404840_FUN_00404840.c",
+      "canonical_c_sha256": "b55cc54f00d73a96df92859af2e1d66139629918b910b3758810aaea3262d409"
+    },
+    {
+      "function": "00404d90",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/00404d90.asm",
+      "sha256": "f43cd3c77bd2369c9711e086d1cb3a6be273e6ab2eba82ed8b361c4146917ec6",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/00404d90_FUN_00404d90.c",
+      "canonical_c_sha256": "1b559ab71f4fcb9596a5929988406c247971b8859d40d14d0e7e35a6bca4470e"
+    },
+    {
+      "function": "00421520",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/00421520.asm",
+      "sha256": "4b1accff8baf9dfd483a7026b024feebdbd1698d57e02a729bcad84129fd3bab",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/00421520_FUN_00421520.c",
+      "canonical_c_sha256": "23470720af04f48f27a27bad9dab3610a9139e833f819de23580c5ea56b36322"
+    },
+    {
+      "function": "00422140",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/00422140.asm",
+      "sha256": "f4b147937c9d1561b42f550fd3da987745080e01504aeb7a0caf7b8b7ded4246",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/00422140_FUN_00422140.c",
+      "canonical_c_sha256": "cbca8d0848e637e04a9a0dc1dbaefeec0d55e4953e67afb87a51ca4f164fdca6"
+    },
+    {
+      "function": "00422440",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/00422440.asm",
+      "sha256": "0272805c6142ccb3ee7e2391cc84d53bbf3218471f450e20c85b23b7399fe536",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/00422440_FUN_00422440.c",
+      "canonical_c_sha256": "8238439a24993e9e02abd52cde33d031e7f9293447f1c5bd0fe8558f0fea9c6d"
+    },
+    {
+      "function": "00422720",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/00422720.asm",
+      "sha256": "94af27f06db15aaa8d1aa11b9ebc3aca7e0e36a4e6816db2fbec3b88c887721e",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/00422720_FUN_00422720.c",
+      "canonical_c_sha256": "ff227b842ae6561af967fae9f4cc196c718e0c08541971e91472644b1d886d68"
+    },
+    {
+      "function": "00422920",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/00422920.asm",
+      "sha256": "b98dfdbd48bb46f48cc8f4cd7f9cff0cd918eed6b553df676662103e5bda895d",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/00422920_FUN_00422920.c",
+      "canonical_c_sha256": "0dca06556e271c13663ef24c4453aeb24449db349a208b505c0cf407552e341f"
+    },
+    {
+      "function": "004274c0",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/004274c0.asm",
+      "sha256": "0f18a69629fdf4422297d6cca8cb3a5439d5f4d3fd23c4900f889002c1bc0bad",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/004274c0_FUN_004274c0.c",
+      "canonical_c_sha256": "76f86c5daefc8a24d0d822afea10b5f5627a1cbe30c4434d7f49d2987e0deac8"
+    },
+    {
+      "function": "004281e0",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/004281e0.asm",
+      "sha256": "9c2b499c15eb9c89c942280cbc13e24f6f81a968291bbc0bbed171a5a4fa4bf3",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/004281e0_FUN_004281e0.c",
+      "canonical_c_sha256": "489eb12f937e35404e7fa072c3ba6440b30ae4ead477da10e8b43c869f751f21"
+    },
+    {
+      "function": "00428460",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/00428460.asm",
+      "sha256": "d2048cb0665ead9fa0c70973f071936d9368a038298f173df2dfd22dcc331ad7",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/00428460_FUN_00428460.c",
+      "canonical_c_sha256": "76d700f764146193ddb69d7d397e996cdf214dfe674425f75e2ec211eaced397"
+    },
+    {
+      "function": "00429550",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/00429550.asm",
+      "sha256": "477d80622d04a59328c5b3a3225d11067d1e24ada363f51bd187a7d98726a4eb",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/00429550_FUN_00429550.c",
+      "canonical_c_sha256": "70d1539f6fc137f511434d5ee027b8c089784c60fd0be64ed5c85b71c70c528e"
+    },
+    {
+      "function": "00429790",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/00429790.asm",
+      "sha256": "8fbd973d76eae167561522473efe1f91a10edfc1890454a959264c9d2b3c601d",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/00429790_FUN_00429790.c",
+      "canonical_c_sha256": "fa78f924cecb96ef7bcced313660ae64dfbd724452e1d449b02b3f2b3acb2630"
+    },
+    {
+      "function": "0044cd20",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/0044cd20.asm",
+      "sha256": "e7a8ecda131ad3d652e3eed396d7e202bd58011d18c3a84237845ff9c41f9432",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0044cd20_FUN_0044cd20.c",
+      "canonical_c_sha256": "20bc40ac6b66b17dbba06ec7926eb16441e5ffabb0513438c6b7e3b4d32f1e59"
+    },
+    {
+      "function": "0044d400",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/0044d400.asm",
+      "sha256": "aa961b8f11fefc5a5646d29aa2c62e0acd5d4ea2a28e325c2fcf0c49645c7b3e",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0044d400_FUN_0044d400.c",
+      "canonical_c_sha256": "790f43b65f862caa916b584008082d84e27ee5fb058fbef4bd73780c4387d867"
+    },
+    {
+      "function": "0044e690",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/0044e690.asm",
+      "sha256": "adaea20ecbc207a3067d49f1e55fea3fd0543ea444be1916f5e8649abb363fd3",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0044e690_FUN_0044e690.c",
+      "canonical_c_sha256": "ae50ca5c344bf5bc16f691e26f67c5a2e7ee24a2dbe437b22a9818a9f67a1826"
+    },
+    {
+      "function": "0044eb00",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/0044eb00.asm",
+      "sha256": "e39f4114d548d0e68f46858766714d364a71375d90d60b523aa9c38efc451dc2",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0044eb00_FUN_0044eb00.c",
+      "canonical_c_sha256": "a5106d30ff85d89f527ecfa7ed3e995c214d72c3b6917deeb42b95f0a9c71fcb"
+    },
+    {
+      "function": "0044f830",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/0044f830.asm",
+      "sha256": "ef4cf05d0805dce1c3f560e9ee70d30ae8f94a3d2765b0f58df410dcde469f43",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0044f830_FUN_0044f830.c",
+      "canonical_c_sha256": "d08dd65fad4b2b5e524b9d9a6eb3254b4d97dd170732f44b93c87ca7458d3746"
+    },
+    {
+      "function": "004502d0",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/004502d0.asm",
+      "sha256": "5e3898802d923e4e80aee9daec0169c18cd3ad6b94a41c1203d70a725f7c42c3",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/004502d0_FUN_004502d0.c",
+      "canonical_c_sha256": "dc12913c959abfa8191a4627539ed6b013c6eb0331bfc7b4ce3f7c3e7481a065"
+    },
+    {
+      "function": "00451d30",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/00451d30.asm",
+      "sha256": "b02e40b7ea5665abb9a5e55491951397b3c3c5f16ab840ae679b6907a7db073d",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/00451d30_FUN_00451d30.c",
+      "canonical_c_sha256": "f2d911d49a28268d0e2c1dc3ad5e83e24b8b3458cd5059420a85b3782ed27494"
+    },
+    {
+      "function": "0045e500",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/0045e500.asm",
+      "sha256": "b97541ada691374501a2192c614f46e9a901bce56c33cc17cd7324dd36e20b97",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0045e500_FUN_0045e500.c",
+      "canonical_c_sha256": "6c8fb0391801de5ee6546e627b41c775a9634bec4c99d4451e89ca43ef2b06ed"
+    },
+    {
+      "function": "0045e560",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/0045e560.asm",
+      "sha256": "c4f12817d534d5dd9ac23aa17ac7954c8132a0317f8c8ced26ece67c2ecf2cfb",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0045e560_FUN_0045e560.c",
+      "canonical_c_sha256": "f2a4982c09454fbe19e78abc68cd4e339eae2728127a3b44f0f9b18fd3038963"
+    },
+    {
+      "function": "0045e580",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/0045e580.asm",
+      "sha256": "e9b89e1278f6a6e626c0223c5cba41e69d0e64e1187087bb5deb19e5976f2cc4",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0045e580_FUN_0045e580.c",
+      "canonical_c_sha256": "dc828315ffeb813af821a76315a8affcad458963a0e99408fed163dd190b067f"
+    },
+    {
+      "function": "0045e5e0",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/0045e5e0.asm",
+      "sha256": "2f8350c4be2673760c6d5f27c6b8525ea108dabe9dfb808016cd20d357c43145",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0045e5e0_FUN_0045e5e0.c",
+      "canonical_c_sha256": "d852595098d2666c09f69d9991d1bae2a765c33acb5d360a5778f2e7ff7908ff"
+    },
+    {
+      "function": "0045e700",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/0045e700.asm",
+      "sha256": "2de5b4adf52f3705dbd75a5485c57c6ee6a652c0bacc04da8a7835fc54bccc79",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0045e700_FUN_0045e700.c",
+      "canonical_c_sha256": "0e2ff8603b67e9fb929281077f485485b3f0718972a110b50af85818eb669262"
+    },
+    {
+      "function": "0045e820",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/0045e820.asm",
+      "sha256": "88d5eb8c99310196dd96a2d501d626978b0a68e267c6a650ad267236445c831e",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0045e820_FUN_0045e820.c",
+      "canonical_c_sha256": "f8868b14558271f56beb2b203e9325b42cb0c00ba09383d1cfe992a18b4b4433"
+    },
+    {
+      "function": "0045e9a0",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/0045e9a0.asm",
+      "sha256": "cd07f9cf2283ea12c0d9f77d34df0691ab8be02c159a222ea2d1ff8a84438e9d",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0045e9a0_FUN_0045e9a0.c",
+      "canonical_c_sha256": "7f3a7ca8d0d7e2c466c75709dbc7b0571c40ac962747ac3c200404e4ed6aee7d"
+    },
+    {
+      "function": "0045eac0",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/0045eac0.asm",
+      "sha256": "4f8bcf79448a3846a5ccb6636cfbb775f99cd3efa9f2aaeec1270cc46a830419",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0045eac0_FUN_0045eac0.c",
+      "canonical_c_sha256": "871ec2b4c1c15b3f8ad2de9d105244618e6f1d120cd8328ec4e14ef8aa4d8c39"
+    },
+    {
+      "function": "0045eaf0",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/0045eaf0.asm",
+      "sha256": "2e9e575473e2052a0b08e5a749c424ea3053255c1f4516a8a2f70f790012ce6c",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0045eaf0_FUN_0045eaf0.c",
+      "canonical_c_sha256": "17e7f0dfdd4cff96296045a45c1f5f81b0391d039b93ded53881c6696eeae7c3"
+    },
+    {
+      "function": "0045ec30",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/0045ec30.asm",
+      "sha256": "4bef1ea4cb43907a842af886267114c7ffdd459bf43dd10ea06c1848c212d6b5",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0045ec30_FUN_0045ec30.c",
+      "canonical_c_sha256": "17459eb2d29e4304d1be268137a6101b0dbbc946698ad814765ca7c90fbc7616"
+    },
+    {
+      "function": "0045ed70",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/0045ed70.asm",
+      "sha256": "ce48728dbe11438e999bfc50e0443584144bf7899a64d9d7a349529bb43bc8da",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0045ed70_FUN_0045ed70.c",
+      "canonical_c_sha256": "fb26358e9aa8123c34c4300c2a8cbde61967aa9a0945864242d1cabc1385484d"
+    },
+    {
+      "function": "0045ee90",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/0045ee90.asm",
+      "sha256": "95153cfd9ad3fa2d131ae0d97ab23eb1ca8af7cddd4523609a8dc44241e6502c",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0045ee90_FUN_0045ee90.c",
+      "canonical_c_sha256": "84372bc62b2f846a52d07e3f9c44536ff429c90cdc18f332b7a2b40f3bb4bbed"
+    },
+    {
+      "function": "0045efd0",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/0045efd0.asm",
+      "sha256": "fac77605bbfa0cc45c6f12d9c019c7d73fb991340672aee295bb32438357f894",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0045efd0_FUN_0045efd0.c",
+      "canonical_c_sha256": "abfab1968062c562cb9b303e1ce79d47424c56226b55887c293c902cc858a5e0"
+    },
+    {
+      "function": "0045efe0",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/0045efe0.asm",
+      "sha256": "b69e2b3e51ce3862023c571d4db6236a6c764d933ae741c75033c48375b8d12a",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0045efe0_FUN_0045efe0.c",
+      "canonical_c_sha256": "17c3f6018689749792cc1d37d511a100546f101ee4779e0de323500f2bfcc2c7"
+    },
+    {
+      "function": "0045f000",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/0045f000.asm",
+      "sha256": "2e3088cdf51ce23e4e8f690501ae3083ae2e672ef3d42be95856a12577d9c65c",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0045f000_FUN_0045f000.c",
+      "canonical_c_sha256": "42dab75181b8e3633308b0d08d1d732314c113bfac8ceb473259afe4f16175af"
+    },
+    {
+      "function": "0045f1b0",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/0045f1b0.asm",
+      "sha256": "072c2ceed0a6bf43ecfdfd17827c89c78c3c44f1df608afcc83789dafe40cd42",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0045f1b0_FUN_0045f1b0.c",
+      "canonical_c_sha256": "d8a26ffe14fcece7520e08a5220a54ab610a8597e2e021afb1d7d4d171cf1789"
+    },
+    {
+      "function": "0045f2e0",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/0045f2e0.asm",
+      "sha256": "0770a14736918976f95a7b68d5c8e2508a8f28799972080dda0fe05399cdb81c",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0045f2e0_FUN_0045f2e0.c",
+      "canonical_c_sha256": "2371e381139ec27d1b1c6a2e27375eab7b18ce3f8c85ab838bedb2e611c6e6fd"
+    },
+    {
+      "function": "0045f300",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/0045f300.asm",
+      "sha256": "f0b1f8e7de3d6889780dda205985e0f290bb08439bc04903586cfda2bdf094e9",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0045f300_FUN_0045f300.c",
+      "canonical_c_sha256": "6c08601d5b9ceda93314a700a5d96781077ed85426b437fead7f310c97dc7b62"
+    },
+    {
+      "function": "0045f460",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/0045f460.asm",
+      "sha256": "ce7e47575ce2d5470afe019944f0ff958ca79a2bfbaa3e29ef1c3f44aec0e20c",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0045f460_FUN_0045f460.c",
+      "canonical_c_sha256": "79584576e9f89c9f02d440f37d194b248abc67089c97b7591ccd0844ac819026"
+    },
+    {
+      "function": "0045f480",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/0045f480.asm",
+      "sha256": "9bea9f428df55922e7443f42b8b965774f519ce0cd54d9534c994accd7dc3433",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0045f480_FUN_0045f480.c",
+      "canonical_c_sha256": "4d435441c27382b7c4c761386756b7dcc635346143dc28dc9f5bd7ec0934d9a1"
+    },
+    {
+      "function": "0045f520",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/0045f520.asm",
+      "sha256": "e732393fc39f7be703daf7551cb98498453c249a8e134232d527de03a72a82d9",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0045f520_FUN_0045f520.c",
+      "canonical_c_sha256": "1c6f98b45ff28fe1dedaa2dbd76884873ed6e99ff61235cfdff990dd8fa21660"
+    },
+    {
+      "function": "0045f5b0",
+      "disassembly": "original-game-decompiled/authored-content/native-evidence/residual-proof/file-dialog-original-disassembly/0045f5b0.asm",
+      "sha256": "5dc7b8bfca37866b332e0b5b0fd9c77d9002902eeda78ad64e192a823cda93e2",
+      "canonical_c": "original-game-decompiled/decompiled/brc_exe__8ee045a38189/functions/0045f5b0_FUN_0045f5b0.c",
+      "canonical_c_sha256": "bdacdeabbae56bca94d21f03ce38c3314574a8944a3cbaa25d9b3525a3598564"
+    }
+  ]
+}

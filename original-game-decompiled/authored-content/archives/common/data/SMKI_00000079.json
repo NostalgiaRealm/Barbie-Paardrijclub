@@ -1,0 +1,41 @@
+{
+  "source": {
+    "type": "SMKI",
+    "id": 121,
+    "directory_type_order": 5,
+    "directory_member_order": 71,
+    "directory_entry_offset": 26085912,
+    "offset": 1081594,
+    "size": 24,
+    "sha256": "ae60b56f3b621fad6ad8fdca2714cc0eeedfd652cc70499dca4301c78a4046b8",
+    "name": "tbBagIn",
+    "extracted_path": "original-game-decompiled/authored-content/archives/common/members/SMKI_00000079.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/common.omt",
+    "archive_sha256": "48b421b878fc69d7dc81ee5fbf643cf8e61883f97c78bcfb2d91c6198b668ae5"
+  },
+  "format": "ordered image metadata triples; unsigned16, unsigned16, signed16; big-endian",
+  "native_parser": "0x00451d30",
+  "entries": [
+    {
+      "field_0": 49,
+      "field_1": 40,
+      "field_2": 8
+    },
+    {
+      "field_0": 49,
+      "field_1": 40,
+      "field_2": 8
+    },
+    {
+      "field_0": 49,
+      "field_1": 40,
+      "field_2": 8
+    },
+    {
+      "field_0": 50,
+      "field_1": 41,
+      "field_2": 8
+    }
+  ],
+  "semantics": "First two values copied to loaded frame +0x52/+0x54. Third value read by native parser and discarded. Exact numeric values retained without inventing additional actions."
+}

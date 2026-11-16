@@ -1,0 +1,36 @@
+{
+  "source": {
+    "type": "SMKI",
+    "id": 29,
+    "directory_type_order": 3,
+    "directory_member_order": 25,
+    "directory_entry_offset": 4198472,
+    "offset": 10891,
+    "size": 18,
+    "sha256": "e7cea50c1e09dddd4a804908063f41cb17c1fe3d1900b94b9fef1d8cc23a5094",
+    "name": "FrogTBCamera",
+    "extracted_path": "original-game-decompiled/authored-content/archives/leapfrog/members/SMKI_0000001d.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/leapfrog.omt",
+    "archive_sha256": "3b62f2dc8e59774984218735c2b2d1ee5c084c6ce9101ce719bd696e95d44595"
+  },
+  "format": "ordered image metadata triples; unsigned16, unsigned16, signed16; big-endian",
+  "native_parser": "0x00451d30",
+  "entries": [
+    {
+      "field_0": 44,
+      "field_1": 32,
+      "field_2": 8
+    },
+    {
+      "field_0": 44,
+      "field_1": 32,
+      "field_2": 8
+    },
+    {
+      "field_0": 44,
+      "field_1": 32,
+      "field_2": 8
+    }
+  ],
+  "semantics": "First two values copied to loaded frame +0x52/+0x54. Third value read by native parser and discarded. Exact numeric values retained without inventing additional actions."
+}

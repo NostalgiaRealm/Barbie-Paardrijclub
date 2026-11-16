@@ -1,0 +1,70 @@
+HC script v5: 'dismount'
+Source: original-game-decompiled/original/disc/Resources/trails.omt SCR / 12, offset 0x12eafb
+SHA-256: be35cdd39ac30975843c9a7a283c44f4b76973ee5b8ebc09825e21b17a20c4c3
+Reconstructed bytecode disassembly. Native opcode names are analyst labels.
+
+0008: PUSH_SYMBOL_INDEX 1 ('', type 1) ; handler 0x459e1e in 0x459cf0
+000c: PUSH_SYMBOL_INDEX 0 ('hMountRun', type 2) ; handler 0x459e1e in 0x459cf0
+0010: ASSIGN_STRING ; handler 0x45a591 in 0x45a570
+0012: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0014: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+001a: PUSH_SYMBOL_INDEX 2 ('fancy', type 0) ; handler 0x459e1e in 0x459cf0
+001e: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+0020: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0022: PUSH_SYMBOL_INDEX 3 ('initHMountRun', type 1) ; handler 0x459e1e in 0x459cf0
+0026: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+0028: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+002e: PUSH_SYMBOL_INDEX 4 ('bMountRun', type 1) ; handler 0x459e1e in 0x459cf0
+0032: PUSH_FLOAT32 5 ; handler 0x459db5 in 0x459cf0
+0038: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+003a: LOAD_SYMBOL_FLOAT 2 ('fancy', type 0) ; handler 0x459df4 in 0x459cf0
+003e: PUSH_INT16 92 ; handler 0x459dda in 0x459cf0
+0042: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+0044: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+004a: PUSH_SYMBOL_INDEX 5 ('fancyMountRun', type 1) ; handler 0x459e1e in 0x459cf0
+004e: PUSH_FLOAT32 5 ; handler 0x459db5 in 0x459cf0
+0054: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+0056: PUSH_INT16 92 ; handler 0x459dda in 0x459cf0
+005a: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+005c: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0062: PUSH_SYMBOL_INDEX 0 ('hMountRun', type 2) ; handler 0x459e1e in 0x459cf0
+0066: PUSH_FLOAT32 5 ; handler 0x459db5 in 0x459cf0
+006c: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+006e: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0074: PUSH_SYMBOL_INDEX 6 ('dismount', type 1) ; handler 0x459e1e in 0x459cf0
+0078: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+007e: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+0084: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+008a: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0090: PLAY_SOUND ; handler 0x45b2fd in 0x45b200
+0092: PUSH_FLOAT32 3500 ; handler 0x459db5 in 0x459cf0
+0098: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+009a: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+00a0: PUSH_SYMBOL_INDEX 7 ('breath', type 1) ; handler 0x459e1e in 0x459cf0
+00a4: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+00aa: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+00b0: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00b6: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00bc: PLAY_SOUND ; handler 0x45b2fd in 0x45b200
+00be: PUSH_FLOAT32 1000 ; handler 0x459db5 in 0x459cf0
+00c4: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+00c6: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+00cc: PUSH_SYMBOL_INDEX 8 ('blow', type 1) ; handler 0x459e1e in 0x459cf0
+00d0: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+00d6: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+00dc: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00e2: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00e8: PLAY_SOUND ; handler 0x45b2fd in 0x45b200
+
+SYMBOL TABLE
+  0: type=2 name='hMountRun'
+  1: type=1 name=''
+  2: type=0 name='fancy'
+  3: type=1 name='initHMountRun'
+  4: type=1 name='bMountRun'
+  5: type=1 name='fancyMountRun'
+  6: type=1 name='dismount'
+  7: type=1 name='breath'
+  8: type=1 name='blow'
+
+Bytes after parsed symbol table: 0; preserved in JSON/raw member, not executed as part of declared bytecode.

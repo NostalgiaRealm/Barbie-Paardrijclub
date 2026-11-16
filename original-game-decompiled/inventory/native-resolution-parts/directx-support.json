@@ -1,0 +1,94 @@
+[
+  {
+    "module": "ddraw_dll__6b01b98490cc",
+    "kind": "analysis-bookmark",
+    "address": "baaadcb0",
+    "status": "resolved",
+    "explanation": "First pointer in bounded indexed-jump table after RET and exact identity alignment baaadcae..baaadcaf.",
+    "evidence": [
+      "inventory/ddraw-native-evidence/data-ranges.tsv",
+      "decompiled/ddraw_dll__6b01b98490cc/disassembly.asm",
+      "inventory/compiler-data/ddraw_dll__6b01b98490cc/evidence.json"
+    ]
+  },
+  {
+    "module": "ddraw_dll__6b01b98490cc",
+    "kind": "analysis-bookmark",
+    "address": "baaae020",
+    "status": "resolved",
+    "explanation": "First pointer in bounded indexed-jump table after RET and exact identity alignment baaae01d..baaae01f.",
+    "evidence": [
+      "inventory/ddraw-native-evidence/data-ranges.tsv",
+      "decompiled/ddraw_dll__6b01b98490cc/disassembly.asm",
+      "inventory/compiler-data/ddraw_dll__6b01b98490cc/evidence.json"
+    ]
+  },
+  {
+    "module": "ddraw_dll__6b01b98490cc",
+    "kind": "analysis-bookmark",
+    "address": "baab9c1c",
+    "status": "resolved",
+    "explanation": "First pointer in indexed-jump table consumed at baab99e3, following RET and exact identity alignment baab9c1a..baab9c1b.",
+    "evidence": [
+      "inventory/ddraw-native-evidence/data-ranges.tsv",
+      "decompiled/ddraw_dll__6b01b98490cc/disassembly.asm",
+      "inventory/compiler-data/ddraw_dll__6b01b98490cc/evidence.json"
+    ]
+  },
+  {
+    "module": "ddraw_dll__6b01b98490cc",
+    "kind": "analysis-bookmark",
+    "address": "baad5058",
+    "status": "resolved",
+    "explanation": "First pointer in indexed-jump table consumed at baad4fc2, following RET and exact identity alignment baad5056..baad5057.",
+    "evidence": [
+      "inventory/ddraw-native-evidence/data-ranges.tsv",
+      "decompiled/ddraw_dll__6b01b98490cc/disassembly.asm",
+      "inventory/compiler-data/ddraw_dll__6b01b98490cc/evidence.json"
+    ]
+  },
+  {
+    "module": "dinput_dll__5640f0652e2e",
+    "kind": "analysis-bookmark",
+    "address": "70001c00",
+    "status": "resolved",
+    "explanation": "First 12-byte device constructor record; complete GUID/type/constructor table ends at 70001cd8 and is bounded by native consumer 70001ce0. Prior speculative GUID-as-code function removed.",
+    "evidence": [
+      "inventory/dinput-native-evidence/data-ranges.tsv",
+      "decompiled/dinput_dll__5640f0652e2e/disassembly.asm"
+    ]
+  },
+  {
+    "module": "dinput_dll__5640f0652e2e",
+    "kind": "analysis-bookmark",
+    "address": "70003360",
+    "status": "resolved",
+    "explanation": "Original indexed-jump table; predecessor RET12 followed by exact LEA ECX,[ECX] alignment 7000335d..7000335f, now data.",
+    "evidence": [
+      "inventory/dinput-native-evidence/data-ranges.tsv",
+      "decompiled/dinput_dll__5640f0652e2e/disassembly.asm"
+    ]
+  },
+  {
+    "module": "dinput_dll__5640f0652e2e",
+    "kind": "analysis-bookmark",
+    "address": "70006208",
+    "status": "resolved",
+    "explanation": "Original indexed-jump table; predecessor RET12 followed by exact LEA ECX,[ECX] alignment 70006205..70006207, now data.",
+    "evidence": [
+      "inventory/dinput-native-evidence/data-ranges.tsv",
+      "decompiled/dinput_dll__5640f0652e2e/disassembly.asm"
+    ]
+  },
+  {
+    "module": "dinput_dll__5640f0652e2e",
+    "kind": "analysis-bookmark",
+    "address": "70006324",
+    "status": "resolved",
+    "explanation": "Original indexed-jump table; predecessor RET12 followed by exact LEA ECX,[ECX] alignment 70006321..70006323, now data.",
+    "evidence": [
+      "inventory/dinput-native-evidence/data-ranges.tsv",
+      "decompiled/dinput_dll__5640f0652e2e/disassembly.asm"
+    ]
+  }
+]

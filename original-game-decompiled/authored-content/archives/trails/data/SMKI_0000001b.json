@@ -1,0 +1,41 @@
+{
+  "source": {
+    "type": "SMKI",
+    "id": 27,
+    "directory_type_order": 3,
+    "directory_member_order": 19,
+    "directory_entry_offset": 26729312,
+    "offset": 131634,
+    "size": 24,
+    "sha256": "db6891fe5766da319886f2e56795998cf35e24d6de91f01d8d50d06e33923931",
+    "name": "critter_clouded",
+    "extracted_path": "original-game-decompiled/authored-content/archives/trails/members/SMKI_0000001b.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+    "archive_sha256": "6d6e226c4dfc4587f51ac497cc2114d9e91e4d8b43a16676319b84bc563e7ea1"
+  },
+  "format": "ordered image metadata triples; unsigned16, unsigned16, signed16; big-endian",
+  "native_parser": "0x00451d30",
+  "entries": [
+    {
+      "field_0": 14,
+      "field_1": 12,
+      "field_2": 8
+    },
+    {
+      "field_0": 15,
+      "field_1": 11,
+      "field_2": 8
+    },
+    {
+      "field_0": 31,
+      "field_1": 30,
+      "field_2": 8
+    },
+    {
+      "field_0": 36,
+      "field_1": 25,
+      "field_2": 8
+    }
+  ],
+  "semantics": "First two values copied to loaded frame +0x52/+0x54. Third value read by native parser and discarded. Exact numeric values retained without inventing additional actions."
+}

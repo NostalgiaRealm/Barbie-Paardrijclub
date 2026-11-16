@@ -1,0 +1,41 @@
+
+/* ==== FUN_52229d50 @ 52229d50 ==== 
+ * signature: undefined __cdecl FUN_52229d50(int * param_1)
+ * body: 52229d50-52229dc8
+ */
+
+void __cdecl FUN_52229d50(int *param_1)
+
+{
+  int iVar1;
+  undefined4 *puVar2;
+  int iVar3;
+  int *piVar4;
+  
+  iVar3 = 0xfb;
+  piVar4 = param_1;
+  do {
+    for (iVar1 = *piVar4; iVar1 != 0; iVar1 = *(int *)(iVar1 + 4)) {
+      if (*(code **)(iVar1 + 0xc) != (code *)0x0) {
+        (**(code **)(iVar1 + 0xc))(*(undefined4 *)(iVar1 + 0x10));
+      }
+    }
+    piVar4 = piVar4 + 1;
+    iVar3 = iVar3 + -1;
+  } while (iVar3 != 0);
+  puVar2 = (undefined4 *)param_1[0xfe];
+  while (puVar2 != (undefined4 *)0x0) {
+    if ((undefined4 *)puVar2[1] != (undefined4 *)0x0) {
+      *(undefined4 *)puVar2[1] = *puVar2;
+    }
+    *(undefined4 *)*puVar2 = puVar2[1];
+    puVar2[1] = 0;
+    *puVar2 = 0;
+    (*RLDDIFree)(puVar2);
+    puVar2 = (undefined4 *)param_1[0xfe];
+  }
+  (*RLDDIFree)(param_1);
+  return;
+}
+
+

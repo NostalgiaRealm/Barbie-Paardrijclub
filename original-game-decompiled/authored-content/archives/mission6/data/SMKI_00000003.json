@@ -1,0 +1,36 @@
+{
+  "source": {
+    "type": "SMKI",
+    "id": 3,
+    "directory_type_order": 4,
+    "directory_member_order": 3,
+    "directory_entry_offset": 1931413,
+    "offset": 90722,
+    "size": 18,
+    "sha256": "bbbb710d95a0ef8335c07b0cea782f6e7a775aa3d67421db6685c71a51fa00e4",
+    "name": "m6 hidden handle",
+    "extracted_path": "original-game-decompiled/authored-content/archives/mission6/members/SMKI_00000003.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/mission6.omt",
+    "archive_sha256": "1515e77fe41f908a9fbd8e11f6462ea1d67395ef9f16f83505e535b419864f44"
+  },
+  "format": "ordered image metadata triples; unsigned16, unsigned16, signed16; big-endian",
+  "native_parser": "0x00451d30",
+  "entries": [
+    {
+      "field_0": 26,
+      "field_1": 35,
+      "field_2": 8
+    },
+    {
+      "field_0": 30,
+      "field_1": 38,
+      "field_2": 8
+    },
+    {
+      "field_0": 40,
+      "field_1": 33,
+      "field_2": 8
+    }
+  ],
+  "semantics": "First two values copied to loaded frame +0x52/+0x54. Third value read by native parser and discarded. Exact numeric values retained without inventing additional actions."
+}

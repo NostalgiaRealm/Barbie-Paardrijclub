@@ -1,0 +1,117 @@
+{
+  "module": "d3drg16f_dll__914b5b4d5007",
+  "source": "original/disc/DirectX/d3drg16f.dll",
+  "sha256": "914b5b4d500716cea2ee91cc49b0409941e897801144624dff2ce6b2370f606b",
+  "tables": [
+    {
+      "address": 1413903430,
+      "count": 7,
+      "end_exclusive": 1413903458,
+      "targets": [
+        1413909196,
+        1413903476,
+        1413903458,
+        1413903458,
+        1413903492,
+        1413903476,
+        1413903492
+      ],
+      "sites": [
+        {
+          "address": 1413903422,
+          "mnemonic": "jmp",
+          "instruction": "jmp dword ptr cs:[ebp*4 + 0x54467446]",
+          "owner": "54467268",
+          "index_bound": {
+            "kind": "three-pairwise-comparisons",
+            "possible_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "proof": "Unsigned CMP carry bits accumulate via ADC r,r from zero. Exhaustive weak orderings of three registers yield exactly indices0..6; index7 would require a strict comparison cycle.",
+            "instructions": [
+              "54467430 33ed xor ebp, ebp",
+              "54467432 3bd6 cmp edx, esi",
+              "54467434 13ed adc ebp, ebp",
+              "54467436 3bf7 cmp esi, edi",
+              "54467438 13ed adc ebp, ebp",
+              "5446743a 3bfa cmp edi, edx",
+              "5446743c 13ed adc ebp, ebp",
+              "5446743e 2eff24ad46744654 jmp dword ptr cs:[ebp*4 + 0x54467446]"
+            ]
+          }
+        }
+      ],
+      "input_sha256": "914b5b4d500716cea2ee91cc49b0409941e897801144624dff2ce6b2370f606b",
+      "bytes_sha256": "af0b2e5e5efae5c0a2a6b65609c73cd7a48e32f0c2452270b188c107bb5a4a05",
+      "undecoded_targets": [
+        1413903476,
+        1413903492,
+        1413903458,
+        1413909196
+      ],
+      "misdefined_table_instructions": [],
+      "called": false
+    },
+    {
+      "address": 1413925687,
+      "count": 7,
+      "end_exclusive": 1413925715,
+      "targets": [
+        1413931158,
+        1413925733,
+        1413925715,
+        1413925715,
+        1413925749,
+        1413925733,
+        1413925749
+      ],
+      "sites": [
+        {
+          "address": 1413925679,
+          "mnemonic": "jmp",
+          "instruction": "jmp dword ptr cs:[ebp*4 + 0x5446cb37]",
+          "owner": "5446c970",
+          "index_bound": {
+            "kind": "three-pairwise-comparisons",
+            "possible_indices": [
+              0,
+              1,
+              2,
+              3,
+              4,
+              5,
+              6
+            ],
+            "proof": "Unsigned CMP carry bits accumulate via ADC r,r from zero. Exhaustive weak orderings of three registers yield exactly indices0..6; index7 would require a strict comparison cycle.",
+            "instructions": [
+              "5446cb21 33ed xor ebp, ebp",
+              "5446cb23 3bd6 cmp edx, esi",
+              "5446cb25 13ed adc ebp, ebp",
+              "5446cb27 3bf7 cmp esi, edi",
+              "5446cb29 13ed adc ebp, ebp",
+              "5446cb2b 3bfa cmp edi, edx",
+              "5446cb2d 13ed adc ebp, ebp",
+              "5446cb2f 2eff24ad37cb4654 jmp dword ptr cs:[ebp*4 + 0x5446cb37]"
+            ]
+          }
+        }
+      ],
+      "input_sha256": "914b5b4d500716cea2ee91cc49b0409941e897801144624dff2ce6b2370f606b",
+      "bytes_sha256": "8a7d7cd12f54db4387fe1df99dc47a61c943cbc83dfba2cebef61db8836a6b14",
+      "undecoded_targets": [
+        1413925715,
+        1413925749,
+        1413925733,
+        1413931158
+      ],
+      "misdefined_table_instructions": [],
+      "called": false
+    }
+  ]
+}

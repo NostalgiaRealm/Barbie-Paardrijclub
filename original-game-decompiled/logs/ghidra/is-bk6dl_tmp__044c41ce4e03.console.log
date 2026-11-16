@@ -1,0 +1,648 @@
+openjdk version "25.0.4.1" 2026-08-18
+OpenJDK Runtime Environment (Red_Hat-25.0.4.1.1-1) (build 25.0.4.1+1)
+OpenJDK 64-Bit Server VM (Red_Hat-25.0.4.1.1-1) (build 25.0.4.1+1, mixed mode)
+INFO  Using log config file: jar:file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (722 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (1458 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release
+INFO  HEADLESS Script Paths:
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/analysis-projects/is-bk6dl_tmp__044c41ce4e03/analysis (HeadlessAnalyzer)  
+INFO  Creating project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/analysis-projects/is-bk6dl_tmp__044c41ce4e03/analysis (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/analysis-projects/is-bk6dl_tmp__044c41ce4e03/analysis (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/extracted/installer-runtime/is-0BBTH.tmp/is-BK6DL.tmp (HeadlessAnalyzer)  
+INFO  Using Loader: Portable Executable (PE) (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:32:default:borlanddelphi (ProgramLoader)  
+INFO  Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64] (ProgramLoader)  
+INFO  TLS callbacks at 0 (TLSDirectory)  
+INFO  Additional info:
+There were too many messages to display.
+26 messages have been truncated.
+
+Loading file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/extracted/installer-runtime/is-0BBTH.tmp/is-BK6DL.tmp?MD5=d8b67f0d51994fbeeb0cca868f7cc79f...
+[is-BK6DL.tmp]: failed to create word at 004a3ada: Conflicting data exists at address 004a3ace to 004a3ada
+[is-BK6DL.tmp]: failed to create word at 004a3aea: Conflicting data exists at address 004a3adc to 004a3aea
+[is-BK6DL.tmp]: failed to create word at 004a3b14: Conflicting data exists at address 004a3b04 to 004a3b14
+[is-BK6DL.tmp]: failed to create word at 004a3b26: Conflicting data exists at address 004a3b16 to 004a3b26
+[is-BK6DL.tmp]: failed to create word at 004a3b4a: Conflicting data exists at address 004a3b3e to 004a3b4a
+[is-BK6DL.tmp]: failed to create BitmapResource at 0048db30: Failed to resolve data length for BitmapResource
+[is-BK6DL.tmp]: failed to create BitmapResource at 0048dd00: Failed to resolve data length for BitmapResource
+[is-BK6DL.tmp]: failed to create BitmapResource at 0048dee4: Failed to resolve data length for BitmapResource
+[is-BK6DL.tmp]: failed to create BitmapResource at 0048e0b4: Failed to resolve data length for BitmapResource
+[is-BK6DL.tmp]: failed to create BitmapResource at 0048e284: Failed to resolve data length for BitmapResource
+[is-BK6DL.tmp]: failed to create BitmapResource at 0048e454: Failed to resolve data length for BitmapResource
+[is-BK6DL.tmp]: failed to create BitmapResource at 0048e624: Failed to resolve data length for BitmapResource
+[is-BK6DL.tmp]: failed to create BitmapResource at 0048e7f4: Failed to resolve data length for BitmapResource
+[is-BK6DL.tmp]: failed to create BitmapResource at 0048e9c4: Failed to resolve data length for BitmapResource
+[is-BK6DL.tmp]: failed to create BitmapResource at 0048eb94: Failed to resolve data length for BitmapResource
+[is-BK6DL.tmp]: failed to create BitmapResource at 0048ed64: Failed to resolve data length for BitmapResource
+[is-BK6DL.tmp]: failed to create BitmapResource at 0048ee24: Failed to resolve data length for BitmapResource
+[is-BK6DL.tmp]: failed to create BitmapResource at 0048ef04: Failed to resolve data length for BitmapResource
+[is-BK6DL.tmp]: failed to create BitmapResource at 0048efe4: Failed to resolve data length for BitmapResource
+[is-BK6DL.tmp]: failed to create BitmapResource at 0048f4cc: Failed to resolve data length for BitmapResource
+[is-BK6DL.tmp]: failed to create BitmapResource at 0048f5ac: Failed to resolve data length for BitmapResource
+[is-BK6DL.tmp]: failed to create BitmapResource at 0048f66c: Failed to resolve data length for BitmapResource
+[is-BK6DL.tmp]: failed to create BitmapResource at 0048f72c: Failed to resolve data length for BitmapResource
+[is-BK6DL.tmp]: failed to create BitmapResource at 0048f80c: Failed to resolve data length for BitmapResource
+[is-BK6DL.tmp]: failed to create BitmapResource at 0048f8cc: Failed to resolve data length for BitmapResource
+[is-BK6DL.tmp]: failed to create BitmapResource at 0048f98c: Failed to resolve data length for BitmapResource
+[is-BK6DL.tmp]: failed to create BitmapResource at 0048fa6c: Failed to resolve data length for BitmapResource
+[is-BK6DL.tmp]: failed to create BitmapResource at 0048fb4c: Failed to resolve data length for BitmapResource
+[is-BK6DL.tmp]: failed to create BitmapResource at 0048fc24: Failed to resolve data length for BitmapResource
+[is-BK6DL.tmp]: failed to create BitmapResource at 0048fd04: Failed to resolve data length for BitmapResource
+[is-BK6DL.tmp]: failed to create BitmapResource at 0048fddc: Failed to resolve data length for BitmapResource
+[is-BK6DL.tmp]: failed to create BitmapResource at 0048fe9c: Failed to resolve data length for BitmapResource
+[is-BK6DL.tmp]: failed to create BitmapResource at 0048ff74: Failed to resolve data length for BitmapResource
+[is-BK6DL.tmp]: failed to create BitmapResource at 00490034: Failed to resolve data length for BitmapResource
+[is-BK6DL.tmp]: failed to create BitmapResource at 0049010c: Failed to resolve data length for BitmapResource
+[is-BK6DL.tmp]: failed to create BitmapResource at 004901cc: Failed to resolve data length for BitmapResource
+[is-BK6DL.tmp]: failed to create BitmapResource at 004902ac: Failed to resolve data length for BitmapResource
+[is-BK6DL.tmp]: failed to create BitmapResource at 0049038c: Failed to resolve data length for BitmapResource
+[is-BK6DL.tmp]: failed to create BitmapResource at 00490464: Failed to resolve data length for BitmapResource
+[is-BK6DL.tmp]: failed to create BitmapResource at 00490524: Failed to resolve data length for BitmapResource
+[is-BK6DL.tmp]: failed to create BitmapResource at 004905fc: Failed to resolve data length for BitmapResource
+[is-BK6DL.tmp]: failed to create BitmapResource at 004906dc: Failed to resolve data length for BitmapResource
+[is-BK6DL.tmp]: failed to create BitmapResource at 0049079c: Failed to resolve data length for BitmapResource
+[is-BK6DL.tmp]: failed to create BitmapResource at 00490884: Failed to resolve data length for BitmapResource
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492ce6: Insufficent memory at address 00492ce6 (length: 93446 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 0049c8a5: Insufficent memory at address 0049c8a5 (length: 69394 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 0049c8a6: Insufficent memory at address 0049c8a6 (length: 126736 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 0049c8a7: Insufficent memory at address 0049c8a7 (length: 61424 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 0049c8a8: Insufficent memory at address 0049c8a8 (length: 73456 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 0049c8a9: Insufficent memory at address 0049c8a9 (length: 61216 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 0049c8aa: Insufficent memory at address 0049c8aa (length: 61168 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 0049d97b: Insufficent memory at address 0049d97b (length: 69258 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00491f2c: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00491f2c: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00491f2c: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00491f2c: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00491f2c: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00491f2c: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00491f2c: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00491f2c: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00491f2c: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00491f2c: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00491f2c: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00491f2c: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00491f2c: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00491f2c: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00491f2c: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00491f2c: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492274: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492274: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492274: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492274: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492274: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492274: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492274: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492274: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492274: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492274: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492274: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492274: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492274: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492274: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492274: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492274: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492620: Insufficent memory at address 00492620 (length: 119048 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492620: Insufficent memory at address 00492620 (length: 119048 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492620: Insufficent memory at address 00492620 (length: 119048 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492620: Insufficent memory at address 00492620 (length: 119048 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492620: Insufficent memory at address 00492620 (length: 119048 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492620: Insufficent memory at address 00492620 (length: 119048 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492620: Insufficent memory at address 00492620 (length: 119048 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492620: Insufficent memory at address 00492620 (length: 119048 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492620: Insufficent memory at address 00492620 (length: 119048 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492620: Insufficent memory at address 00492620 (length: 119048 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492620: Insufficent memory at address 00492620 (length: 119048 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492620: Insufficent memory at address 00492620 (length: 119048 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492620: Insufficent memory at address 00492620 (length: 119048 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492620: Insufficent memory at address 00492620 (length: 119048 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492620: Insufficent memory at address 00492620 (length: 119048 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492620: Insufficent memory at address 00492620 (length: 119048 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492a04: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492a04: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492a04: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492a04: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492a04: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492a04: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492a04: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492a04: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492a04: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492a04: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492a04: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492a04: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492a04: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492a04: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492a04: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492a04: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492c38: Insufficent memory at address 00492c38 (length: 79786 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492c38: Insufficent memory at address 00492c38 (length: 79786 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492c38: Insufficent memory at address 00492c38 (length: 79786 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492c38: Insufficent memory at address 00492c38 (length: 79786 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492c38: Insufficent memory at address 00492c38 (length: 79786 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492c38: Insufficent memory at address 00492c38 (length: 79786 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492c38: Insufficent memory at address 00492c38 (length: 79786 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492c38: Insufficent memory at address 00492c38 (length: 79786 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492c38: Insufficent memory at address 00492c38 (length: 79786 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492c38: Insufficent memory at address 00492c38 (length: 79786 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492c38: Insufficent memory at address 00492c38 (length: 79786 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492c38: Insufficent memory at address 00492c38 (length: 79786 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492c38: Insufficent memory at address 00492c38 (length: 79786 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492c38: Insufficent memory at address 00492c38 (length: 79786 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492c38: Insufficent memory at address 00492c38 (length: 79786 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492c38: Insufficent memory at address 00492c38 (length: 79786 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492f14: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492f14: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492f14: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492f14: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492f14: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492f14: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492f14: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492f14: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492f14: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492f14: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492f14: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492f14: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492f14: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492f14: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492f14: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00492f14: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493210: Insufficent memory at address 00493210 (length: 102818 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493210: Insufficent memory at address 00493210 (length: 102818 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493210: Insufficent memory at address 00493210 (length: 102818 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493210: Insufficent memory at address 00493210 (length: 102818 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493210: Insufficent memory at address 00493210 (length: 102818 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493210: Insufficent memory at address 00493210 (length: 102818 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493210: Insufficent memory at address 00493210 (length: 102818 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493210: Insufficent memory at address 00493210 (length: 102818 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493210: Insufficent memory at address 00493210 (length: 102818 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493210: Insufficent memory at address 00493210 (length: 102818 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493210: Insufficent memory at address 00493210 (length: 102818 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493210: Insufficent memory at address 00493210 (length: 102818 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493210: Insufficent memory at address 00493210 (length: 102818 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493210: Insufficent memory at address 00493210 (length: 102818 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493210: Insufficent memory at address 00493210 (length: 102818 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493210: Insufficent memory at address 00493210 (length: 102818 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493414: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493414: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493414: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493414: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493414: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493414: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493414: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493414: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493414: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493414: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493414: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493414: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493414: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493414: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493414: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493414: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004934dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004934dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004934dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004934dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004934dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004934dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004934dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004934dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004934dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004934dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004934dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004934dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004934dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004934dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004934dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004934dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004936c8: Insufficent memory at address 004936c8 (length: 92412 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004936c8: Insufficent memory at address 004936c8 (length: 92412 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004936c8: Insufficent memory at address 004936c8 (length: 92412 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004936c8: Insufficent memory at address 004936c8 (length: 92412 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004936c8: Insufficent memory at address 004936c8 (length: 92412 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004936c8: Insufficent memory at address 004936c8 (length: 92412 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004936c8: Insufficent memory at address 004936c8 (length: 92412 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004936c8: Insufficent memory at address 004936c8 (length: 92412 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004936c8: Insufficent memory at address 004936c8 (length: 92412 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004936c8: Insufficent memory at address 004936c8 (length: 92412 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004936c8: Insufficent memory at address 004936c8 (length: 92412 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004936c8: Insufficent memory at address 004936c8 (length: 92412 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004936c8: Insufficent memory at address 004936c8 (length: 92412 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004936c8: Insufficent memory at address 004936c8 (length: 92412 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004936c8: Insufficent memory at address 004936c8 (length: 92412 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004936c8: Insufficent memory at address 004936c8 (length: 92412 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493944: Insufficent memory at address 00493944 (length: 112756 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493944: Insufficent memory at address 00493944 (length: 112756 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493944: Insufficent memory at address 00493944 (length: 112756 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493944: Insufficent memory at address 00493944 (length: 112756 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493944: Insufficent memory at address 00493944 (length: 112756 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493944: Insufficent memory at address 00493944 (length: 112756 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493944: Insufficent memory at address 00493944 (length: 112756 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493944: Insufficent memory at address 00493944 (length: 112756 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493944: Insufficent memory at address 00493944 (length: 112756 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493944: Insufficent memory at address 00493944 (length: 112756 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493944: Insufficent memory at address 00493944 (length: 112756 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493944: Insufficent memory at address 00493944 (length: 112756 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493944: Insufficent memory at address 00493944 (length: 112756 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493944: Insufficent memory at address 00493944 (length: 112756 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493944: Insufficent memory at address 00493944 (length: 112756 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493944: Insufficent memory at address 00493944 (length: 112756 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493cf0: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493cf0: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493cf0: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493cf0: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493cf0: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493cf0: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493cf0: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493cf0: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493cf0: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493cf0: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493cf0: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493cf0: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493cf0: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493cf0: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493cf0: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493cf0: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493d70: Insufficent memory at address 00493d70 (length: 123930 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493d70: Insufficent memory at address 00493d70 (length: 123930 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493d70: Insufficent memory at address 00493d70 (length: 123930 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493d70: Insufficent memory at address 00493d70 (length: 123930 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493d70: Insufficent memory at address 00493d70 (length: 123930 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493d70: Insufficent memory at address 00493d70 (length: 123930 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493d70: Insufficent memory at address 00493d70 (length: 123930 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493d70: Insufficent memory at address 00493d70 (length: 123930 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493d70: Insufficent memory at address 00493d70 (length: 123930 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493d70: Insufficent memory at address 00493d70 (length: 123930 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493d70: Insufficent memory at address 00493d70 (length: 123930 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493d70: Insufficent memory at address 00493d70 (length: 123930 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493d70: Insufficent memory at address 00493d70 (length: 123930 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493d70: Insufficent memory at address 00493d70 (length: 123930 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493d70: Insufficent memory at address 00493d70 (length: 123930 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00493d70: Insufficent memory at address 00493d70 (length: 123930 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004940dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004940dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004940dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004940dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004940dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004940dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004940dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004940dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004940dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004940dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004940dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004940dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004940dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004940dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004940dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004940dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004943d0: Insufficent memory at address 004943d0 (length: 68750 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004943d0: Insufficent memory at address 004943d0 (length: 68750 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004943d0: Insufficent memory at address 004943d0 (length: 68750 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004943d0: Insufficent memory at address 004943d0 (length: 68750 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004943d0: Insufficent memory at address 004943d0 (length: 68750 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004943d0: Insufficent memory at address 004943d0 (length: 68750 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004943d0: Insufficent memory at address 004943d0 (length: 68750 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004943d0: Insufficent memory at address 004943d0 (length: 68750 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004943d0: Insufficent memory at address 004943d0 (length: 68750 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004943d0: Insufficent memory at address 004943d0 (length: 68750 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004943d0: Insufficent memory at address 004943d0 (length: 68750 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004943d0: Insufficent memory at address 004943d0 (length: 68750 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004943d0: Insufficent memory at address 004943d0 (length: 68750 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004943d0: Insufficent memory at address 004943d0 (length: 68750 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004943d0: Insufficent memory at address 004943d0 (length: 68750 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004943d0: Insufficent memory at address 004943d0 (length: 68750 bytes)
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004946dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004946dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004946dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004946dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004946dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004946dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004946dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004946dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004946dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004946dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004946dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004946dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004946dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004946dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004946dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004946dc: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004949ac: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004949ac: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004949ac: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004949ac: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004949ac: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004949ac: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004949ac: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004949ac: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004949ac: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004949ac: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004949ac: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004949ac: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004949ac: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004949ac: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004949ac: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 004949ac: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00494a14: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00494a14: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00494a14: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00494a14: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00494a14: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00494a14: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00494a14: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00494a14: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00494a14: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00494a14: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00494a14: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00494a14: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00494a14: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00494a14: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00494a14: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00494a14: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00494ac8: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00494ac8: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00494ac8: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00494ac8: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00494ac8: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00494ac8: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00494ac8: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00494ac8: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00494ac8: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00494ac8: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00494ac8: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00494ac8: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00494ac8: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00494ac8: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00494ac8: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create PascalUnicode at 00494ac8: Conflicting data exists at address 00492ce7 to 00499854
+[is-BK6DL.tmp]: failed to create byte[23312] at 00494b78: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create byte[308] at 0049a688: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create byte[967] at 0049a7bc: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create byte[789] at 0049ab84: Conflicting data exists at address 00499855 to 0049c8a4
+[is-BK6DL.tmp]: failed to create byte[7835] at 0049ae9c: Conflicting data exists at address 0049c8ab to 0049c99a
+[is-BK6DL.tmp]: failed to create byte[20] at 0049cd38: Conflicting data exists at address 0049c99b to 0049d97a
+[is-BK6DL.tmp]: failed to create byte[20] at 0049cd4c: Conflicting data exists at address 0049c99b to 0049d97a
+[is-BK6DL.tmp]: failed to create byte[20] at 0049cd60: Conflicting data exists at address 0049c99b to 0049d97a
+[is-BK6DL.tmp]: failed to create byte[20] at 0049cd74: Conflicting data exists at address 0049c99b to 0049d97a
+[is-BK6DL.tmp]: failed to create byte[20] at 0049cd88: Conflicting data exists at address 0049c99b to 0049d97a
+[is-BK6DL.tmp]: failed to create byte[20] at 0049cd9c: Conflicting data exists at address 0049c99b to 0049d97a
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY at 004a1000: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1010: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY at 004a1050: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1060: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY at 004a1090: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a10a0: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DATA_ENTRY at 004a10a8: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1068: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY at 004a10b8: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a10c8: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DATA_ENTRY at 004a10d0: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1070: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY at 004a10e0: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a10f0: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DATA_ENTRY at 004a10f8: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1078: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY at 004a1108: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1118: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DATA_ENTRY at 004a1120: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1080: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY at 004a1130: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1140: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DATA_ENTRY at 004a1148: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1088: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY at 004a1158: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1168: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DATA_ENTRY at 004a1170: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1018: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY at 004a1180: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1190: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY at 004a12c8: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a12d8: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DATA_ENTRY at 004a12e0: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1198: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY at 004a12f0: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1300: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DATA_ENTRY at 004a1308: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a11a0: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY at 004a1318: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1328: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DATA_ENTRY at 004a1330: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a11a8: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY at 004a1340: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1350: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DATA_ENTRY at 004a1358: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a11b0: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY at 004a1368: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1378: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DATA_ENTRY at 004a1380: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a11b8: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY at 004a1390: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a13a0: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DATA_ENTRY at 004a13a8: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a11c0: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY at 004a13b8: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a13c8: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DATA_ENTRY at 004a13d0: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a11c8: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY at 004a13e0: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a13f0: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DATA_ENTRY at 004a13f8: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a11d0: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY at 004a1408: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1418: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DATA_ENTRY at 004a1420: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a11d8: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY at 004a1430: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1440: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DATA_ENTRY at 004a1448: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a11e0: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY at 004a1458: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1468: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DATA_ENTRY at 004a1470: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a11e8: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY at 004a1480: Conflicting data exists at address 004a148c to 004a148d
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1490: Conflicting data exists at address 004a148e to 004a1491
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a11f0: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a11f8: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1200: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1208: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1210: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1218: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1220: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1228: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1230: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1238: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1240: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1248: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1250: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1258: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1260: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1268: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1270: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1278: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1280: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1288: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1290: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1298: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a12a0: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a12a8: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a12b0: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a12b8: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a12c0: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1020: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1028: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1030: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1038: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1040: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_RESOURCE_DIRECTORY_ENTRY at 004a1048: Conflicting data exists at address 0049d97c to 004a148b
+[is-BK6DL.tmp]: failed to create IMAGE_THUNK_DATA32 at 004a0500: Conflicting data exists at address 0049d97c to 004a148b
+------------------------------------------------
+
+Searching 7 paths for library ADVAPI32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library COMCTL32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library COMDLG32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library GDI32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library KERNEL32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library MPR.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library OLE32.DLL...
+Library not found.
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: ConfigureAnalysis.java 'deep'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/ConfigureAnalysis.java (HeadlessAnalyzer)  
+INFO  ConfigureAnalysis.java> CONFIGURED analysis mode=deep (GhidraScript)  
+INFO  ANALYZING all memory and code: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/extracted/installer-runtime/is-0BBTH.tmp/is-BK6DL.tmp (HeadlessAnalyzer)  
+WARN  Ignoring leading '_' chars on no-return name '___raise_securityfailure' specified in file: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
+WARN  Ignoring leading '_' chars on no-return name '___report_rangecheckfailure' specified in file: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
+INFO  Skipping PDB processing: missing PDB information in program metadata (PdbUniversalAnalyzer)  
+INFO  Packed database cache: /var/tmp/rick-ghidra/packed-db-cache (PackedDatabaseCache)  
+INFO  Applied data type archive: windows_vs12_32 (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.307 secs
+    Apply Data Archives                        0.475 secs
+    Call Convention ID                         0.000 secs
+    Call-Fixup Installer                       0.000 secs
+    Create Address Tables                      0.039 secs
+    Create Function                            0.001 secs
+    Data Reference                             0.002 secs
+    Decompiler Switch Analysis                 0.252 secs
+    Demangler GNU                              0.009 secs
+    Demangler Microsoft                        0.010 secs
+    Disassemble Entry Points                   0.065 secs
+    Disassemble Entry Points - One Time        0.012 secs
+    Embedded Media                             0.013 secs
+    External Entry References                  0.000 secs
+    Function ID                                0.012 secs
+    Function Start Search                      0.005 secs
+    Function Start Search After Code           0.000 secs
+    Non-Returning Functions - Discovered       0.003 secs
+    Non-Returning Functions - Known            0.001 secs
+    PDB Universal                              0.001 secs
+    Reference                                  0.000 secs
+    Scalar Operand References                  0.002 secs
+    Shared Return Calls                        0.000 secs
+    Subroutine References                      0.000 secs
+    WindowsResourceReference                   0.238 secs
+    x86 Constant Reference Analyzer            0.022 secs
+-----------------------------------------------------
+     Total Time   1 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/extracted/installer-runtime/is-0BBTH.tmp/is-BK6DL.tmp (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: RecoverGaps.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/is-bk6dl_tmp__044c41ce4e03' '1'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/RecoverGaps.java (HeadlessAnalyzer)  
+INFO  RecoverGaps.java> RECOVERGAPS prepass removed_padding=0 switch_parents_fixed=0 unreachable_regions=0 (GhidraScript)  
+INFO  RecoverGaps.java> RECOVERGAPS seeds=0 orphan=10 prologue=0 fragment=2 (GhidraScript)  
+INFO  REPORT: Execute script: ExportModule.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/is-bk6dl_tmp__044c41ce4e03' '1' '2'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/ExportModule.java (HeadlessAnalyzer)  
+WARN  Decompiling 0049d97b, pcode error at 0049da05: Unable to resolve constructor at 0049da05 (DecompileCallback)  
+WARN  Decompiling 0049c8a5, pcode error at 0049c971: Unable to resolve constructor at 0049c971 (DecompileCallback)  
+WARN  Decompiling 0049c8a5, pcode error at 0049c9e2: Unable to resolve constructor at 0049c9e2 (DecompileCallback)  
+WARN  Decompiling 0049c8a5, pcode error at 0049c84f: Unable to resolve constructor at 0049c84f (DecompileCallback)  
+WARN  Decompiling 0049c8a5, pcode error at b0fa4aca: Could not follow disassembly flow into non-existing memory at b0fa4aca (DecompileCallback)  
+INFO  ExportModule.java> EXPORT COMPLETE functions=12 decompiled=11 assembly_only=1 out=/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/is-bk6dl_tmp__044c41ce4e03 (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/extracted/installer-runtime/is-0BBTH.tmp/is-BK6DL.tmp (HeadlessAnalyzer)  
+WARN  Decompiling 0049d97b, pcode error at 0049da05: Unable to resolve constructor at 0049da05 (DecompileCallback)  
+WARN  Decompiling 0049c8a5, pcode error at 0049c971: Unable to resolve constructor at 0049c971 (DecompileCallback)  
+WARN  Decompiling 0049c8a5, pcode error at 0049c9e2: Unable to resolve constructor at 0049c9e2 (DecompileCallback)  
+WARN  Decompiling 0049c8a5, pcode error at 0049c84f: Unable to resolve constructor at 0049c84f (DecompileCallback)  
+WARN  Decompiling 0049c8a5, pcode error at b0fa4aca: Could not follow disassembly flow into non-existing memory at b0fa4aca (DecompileCallback)  
+INFO  -----------------------------------------------------
+    Call Convention ID                         0.000 secs
+    Call-Fixup Installer                       0.000 secs
+    Decompiler Parameter ID                    1.075 secs
+    Decompiler Switch Analysis                 0.000 secs
+    Function Start Search After Code           0.000 secs
+    Non-Returning Functions - Discovered       0.000 secs
+    Reference                                  0.000 secs
+    Scalar Operand References                  0.000 secs
+    Shared Return Calls                        0.001 secs
+    Stack                                      0.007 secs
+    Subroutine References                      0.000 secs
+    WindowsResourceReference                   0.221 secs
+    X86 Function Callee Purge                  0.001 secs
+    x86 Constant Reference Analyzer            0.001 secs
+-----------------------------------------------------
+     Total Time   1 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Post-analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/extracted/installer-runtime/is-0BBTH.tmp/is-BK6DL.tmp (HeadlessAnalyzer)  
+INFO  /is-BK6DL.tmp: file created (rick) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /is-BK6DL.tmp (analysis:/is-BK6DL.tmp) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

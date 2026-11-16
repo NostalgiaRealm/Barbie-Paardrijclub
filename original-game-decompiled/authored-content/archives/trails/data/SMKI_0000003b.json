@@ -1,0 +1,41 @@
+{
+  "source": {
+    "type": "SMKI",
+    "id": 59,
+    "directory_type_order": 3,
+    "directory_member_order": 50,
+    "directory_entry_offset": 26729684,
+    "offset": 602220,
+    "size": 24,
+    "sha256": "7770757717d0c2907d8192a6fdf6d4a67af9443e95236763c9a0e0d2caedac3c",
+    "name": "r3clearbg",
+    "extracted_path": "original-game-decompiled/authored-content/archives/trails/members/SMKI_0000003b.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+    "archive_sha256": "6d6e226c4dfc4587f51ac497cc2114d9e91e4d8b43a16676319b84bc563e7ea1"
+  },
+  "format": "ordered image metadata triples; unsigned16, unsigned16, signed16; big-endian",
+  "native_parser": "0x00451d30",
+  "entries": [
+    {
+      "field_0": 168,
+      "field_1": 116,
+      "field_2": 8
+    },
+    {
+      "field_0": 160,
+      "field_1": 115,
+      "field_2": 8
+    },
+    {
+      "field_0": 160,
+      "field_1": 115,
+      "field_2": 8
+    },
+    {
+      "field_0": 160,
+      "field_1": 115,
+      "field_2": 8
+    }
+  ],
+  "semantics": "First two values copied to loaded frame +0x52/+0x54. Third value read by native parser and discarded. Exact numeric values retained without inventing additional actions."
+}

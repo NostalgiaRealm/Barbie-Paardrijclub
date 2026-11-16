@@ -1,0 +1,895 @@
+{
+  "scope": "DDraw, DInput, DDHelp only; not a full-game prerequisite certification.",
+  "modules": [
+    {
+      "module": "ddraw_dll__6b01b98490cc",
+      "source_copies": [
+        {
+          "path": "original/disc/DirectX/ddraw.dll",
+          "sha256": "6b01b98490ccbd9614e6ac45f0ca86241c4588b9a2786026d271a731ab82009f"
+        }
+      ],
+      "summary": {
+        "program": "ddraw.dll",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "baaa0000",
+        "ghidra_version": "12.1.4",
+        "functions": 1284,
+        "decompiled": 1284,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 824,
+        "instructions": 70001,
+        "executable_bytes": 221696,
+        "executable_bytes_without_instructions": 6167,
+        "gap_padding_bytes": 4318,
+        "gap_defined_data_bytes": 1636,
+        "gap_ambiguous_bytes": 17,
+        "instruction_bytes_outside_functions": 0,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 4
+      },
+      "mapped_entries": 1284,
+      "synthetic_external_entries": 0,
+      "all_entries_have_C": true,
+      "all_resource_hashes_match": true,
+      "retained_project": "analysis-projects/ddraw_dll__6b01b98490cc/analysis.gpr",
+      "evidence_directory": "inventory/ddraw-native-evidence",
+      "historical_bookmarks": [
+        {
+          "address": "baaadcb0",
+          "category": "Bad Instruction",
+          "comment": "Failed to disassemble at baaadcb0 due to conflicting data at baaadcb0 (flow from baaadcae)"
+        },
+        {
+          "address": "baaae020",
+          "category": "Bad Instruction",
+          "comment": "Failed to disassemble at baaae020 due to conflicting data at baaae020 (flow from baaae01d)"
+        },
+        {
+          "address": "baab9c1c",
+          "category": "Bad Instruction",
+          "comment": "Failed to disassemble at baab9c1c due to conflicting data at baab9c1c (flow from baab9c1a)"
+        },
+        {
+          "address": "baad5058",
+          "category": "Bad Instruction",
+          "comment": "Failed to disassemble at baad5058 due to conflicting data at baad5058 (flow from baad5056)"
+        }
+      ],
+      "raster_control_flow_checks": [
+        {
+          "owner": "baad0550",
+          "owned_instructions": 219,
+          "reachable_instructions": 219,
+          "owned_instruction_bytes": 717,
+          "computed_jumps": 27,
+          "c_bytes": 47256,
+          "c_sha256": "150079918cb6ba7847803b8de868fdd5afe633c9e8e80c3482dd2ab2f917784f",
+          "remaining_warnings": "Explicit manually overridden switch annotations only."
+        },
+        {
+          "owner": "baad1070",
+          "owned_instructions": 370,
+          "reachable_instructions": 370,
+          "owned_instruction_bytes": 1196,
+          "computed_jumps": 6,
+          "c_bytes": 18669,
+          "c_sha256": "0dee49612897415fbaabb7c2936f80bf3786d7d1a61805bd48e2dde5f639633d",
+          "remaining_warnings": "Explicit manually overridden switch annotations only."
+        },
+        {
+          "owner": "baad15f0",
+          "owned_instructions": 326,
+          "reachable_instructions": 326,
+          "owned_instruction_bytes": 1057,
+          "computed_jumps": 6,
+          "c_bytes": 13522,
+          "c_sha256": "f70fce9429688b51c386fb415f9da5eb7e473446ff54f41e7e247b6be3071d8a",
+          "remaining_warnings": "Explicit manually overridden switch annotations only."
+        },
+        {
+          "owner": "baad2230",
+          "owned_instructions": 113,
+          "reachable_instructions": 113,
+          "owned_instruction_bytes": 319,
+          "computed_jumps": 14,
+          "c_bytes": 16088,
+          "c_sha256": "93000d07620e38bc022184499053f2e314d4b26daf28a5c5735713ac66784c39",
+          "remaining_warnings": "Explicit manually overridden switch annotations only."
+        }
+      ],
+      "raster_limit": "Destination overrides recover executable paths. Original NULL dispatch cells remain NULL, and invalid input can jump to address zero; do not treat decompiler switch fall-through/default presentation as newly authored input validation. Original assembly and dispatch cells are authoritative.",
+      "all_current_coverage_items_have_exact_dispositions": true,
+      "dispositions": [
+        {
+          "kind": "ambiguous-executable-range",
+          "address": "baabe6a3",
+          "current_export": {
+            "start": "baabe6a3",
+            "end_inclusive": "baabe6ef",
+            "length": "77",
+            "classification": "partly_defined_data",
+            "first_bytes_hex": "902be4abba34e4abba3de4abba45e4ab"
+          },
+          "resolution_part": "inventory/native-resolution-parts/pe-gap-accounting.json",
+          "resolution": {
+            "module": "ddraw_dll__6b01b98490cc",
+            "kind": "ambiguous-executable-range",
+            "address": "baabe6a3",
+            "status": "resolved",
+            "producer": "classify_native_gaps.py",
+            "evidence": "inventory/native-gap-accounting.json: ddraw_dll__6b01b98490cc / baabe6a3",
+            "explanation": "Every byte outside defined data is exact alignment bytes or a code-pointer cell in an independently decoded indexed JMP table. Original bytes retained."
+          }
+        },
+        {
+          "kind": "ambiguous-executable-range",
+          "address": "baad0d28",
+          "current_export": {
+            "start": "baad0d28",
+            "end_inclusive": "baad0daf",
+            "length": "136",
+            "classification": "partly_defined_data",
+            "first_bytes_hex": "00000000200aadba000dadba300aadba"
+          },
+          "resolution_part": "inventory/native-resolution-parts/pe-gap-accounting.json",
+          "resolution": {
+            "module": "ddraw_dll__6b01b98490cc",
+            "kind": "ambiguous-executable-range",
+            "address": "baad0d28",
+            "status": "resolved",
+            "producer": "classify_native_gaps.py",
+            "evidence": "inventory/native-gap-accounting.json: ddraw_dll__6b01b98490cc / baad0d28",
+            "explanation": "Every byte outside defined data is exact alignment bytes or a code-pointer cell in an independently decoded indexed JMP table. Original bytes retained."
+          }
+        },
+        {
+          "kind": "analysis-bookmark",
+          "address": "baaadcb0",
+          "current_export": {
+            "address": "baaadcb0",
+            "category": "Bad Instruction",
+            "comment": "Failed to disassemble at baaadcb0 due to conflicting data at baaadcb0 (flow from baaadcae)"
+          },
+          "resolution_part": "inventory/native-resolution-parts/directx-support.json",
+          "resolution": {
+            "module": "ddraw_dll__6b01b98490cc",
+            "kind": "analysis-bookmark",
+            "address": "baaadcb0",
+            "status": "resolved",
+            "explanation": "First pointer in bounded indexed-jump table after RET and exact identity alignment baaadcae..baaadcaf.",
+            "evidence": [
+              "inventory/ddraw-native-evidence/data-ranges.tsv",
+              "decompiled/ddraw_dll__6b01b98490cc/disassembly.asm",
+              "inventory/compiler-data/ddraw_dll__6b01b98490cc/evidence.json"
+            ]
+          }
+        },
+        {
+          "kind": "analysis-bookmark",
+          "address": "baaae020",
+          "current_export": {
+            "address": "baaae020",
+            "category": "Bad Instruction",
+            "comment": "Failed to disassemble at baaae020 due to conflicting data at baaae020 (flow from baaae01d)"
+          },
+          "resolution_part": "inventory/native-resolution-parts/directx-support.json",
+          "resolution": {
+            "module": "ddraw_dll__6b01b98490cc",
+            "kind": "analysis-bookmark",
+            "address": "baaae020",
+            "status": "resolved",
+            "explanation": "First pointer in bounded indexed-jump table after RET and exact identity alignment baaae01d..baaae01f.",
+            "evidence": [
+              "inventory/ddraw-native-evidence/data-ranges.tsv",
+              "decompiled/ddraw_dll__6b01b98490cc/disassembly.asm",
+              "inventory/compiler-data/ddraw_dll__6b01b98490cc/evidence.json"
+            ]
+          }
+        },
+        {
+          "kind": "analysis-bookmark",
+          "address": "baab9c1c",
+          "current_export": {
+            "address": "baab9c1c",
+            "category": "Bad Instruction",
+            "comment": "Failed to disassemble at baab9c1c due to conflicting data at baab9c1c (flow from baab9c1a)"
+          },
+          "resolution_part": "inventory/native-resolution-parts/directx-support.json",
+          "resolution": {
+            "module": "ddraw_dll__6b01b98490cc",
+            "kind": "analysis-bookmark",
+            "address": "baab9c1c",
+            "status": "resolved",
+            "explanation": "First pointer in indexed-jump table consumed at baab99e3, following RET and exact identity alignment baab9c1a..baab9c1b.",
+            "evidence": [
+              "inventory/ddraw-native-evidence/data-ranges.tsv",
+              "decompiled/ddraw_dll__6b01b98490cc/disassembly.asm",
+              "inventory/compiler-data/ddraw_dll__6b01b98490cc/evidence.json"
+            ]
+          }
+        },
+        {
+          "kind": "analysis-bookmark",
+          "address": "baad5058",
+          "current_export": {
+            "address": "baad5058",
+            "category": "Bad Instruction",
+            "comment": "Failed to disassemble at baad5058 due to conflicting data at baad5058 (flow from baad5056)"
+          },
+          "resolution_part": "inventory/native-resolution-parts/directx-support.json",
+          "resolution": {
+            "module": "ddraw_dll__6b01b98490cc",
+            "kind": "analysis-bookmark",
+            "address": "baad5058",
+            "status": "resolved",
+            "explanation": "First pointer in indexed-jump table consumed at baad4fc2, following RET and exact identity alignment baad5056..baad5057.",
+            "evidence": [
+              "inventory/ddraw-native-evidence/data-ranges.tsv",
+              "decompiled/ddraw_dll__6b01b98490cc/disassembly.asm",
+              "inventory/compiler-data/ddraw_dll__6b01b98490cc/evidence.json"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "module": "dinput_dll__5640f0652e2e",
+      "source_copies": [
+        {
+          "path": "original/disc/DirectX/dinput.dll",
+          "sha256": "5640f0652e2e76f0546244d10ab09fabfc56928e3748068acc0941194c71c46e"
+        }
+      ],
+      "summary": {
+        "program": "dinput.dll",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "70000000",
+        "ghidra_version": "12.1.4",
+        "functions": 519,
+        "decompiled": 519,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 5109,
+        "instructions": 17243,
+        "executable_bytes": 56320,
+        "executable_bytes_without_instructions": 8712,
+        "gap_padding_bytes": 3420,
+        "gap_defined_data_bytes": 3770,
+        "gap_ambiguous_bytes": 280,
+        "instruction_bytes_outside_functions": 4,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 4
+      },
+      "mapped_entries": 519,
+      "synthetic_external_entries": 0,
+      "all_entries_have_C": true,
+      "all_resource_hashes_match": true,
+      "retained_project": "analysis-projects/dinput_dll__5640f0652e2e/analysis.gpr",
+      "evidence_directory": "inventory/dinput-native-evidence",
+      "historical_bookmarks": [
+        {
+          "address": "70001c00",
+          "category": "Bad Instruction",
+          "comment": "Failed to disassemble at 70001c00 due to conflicting data at 70001c00 (flow from 70001bfe)"
+        },
+        {
+          "address": "70003360",
+          "category": "Bad Instruction",
+          "comment": "Failed to disassemble at 70003360 due to conflicting data at 70003360 (flow from 7000335d)"
+        },
+        {
+          "address": "70006208",
+          "category": "Bad Instruction",
+          "comment": "Failed to disassemble at 70006208 due to conflicting data at 70006208 (flow from 70006205)"
+        },
+        {
+          "address": "70006324",
+          "category": "Bad Instruction",
+          "comment": "Failed to disassemble at 70006324 due to conflicting data at 70006324 (flow from 70006321)"
+        }
+      ],
+      "all_current_coverage_items_have_exact_dispositions": true,
+      "dispositions": [
+        {
+          "kind": "ambiguous-executable-range",
+          "address": "70001311",
+          "current_export": {
+            "start": "70001311",
+            "end_inclusive": "7000134f",
+            "length": "63",
+            "classification": "partly_defined_data",
+            "first_bytes_hex": "cccccccccccccccccccccccccccccc4d"
+          },
+          "resolution_part": "inventory/native-resolution-parts/pe-gap-accounting.json",
+          "resolution": {
+            "module": "dinput_dll__5640f0652e2e",
+            "kind": "ambiguous-executable-range",
+            "address": "70001311",
+            "status": "resolved",
+            "producer": "classify_native_gaps.py",
+            "evidence": "inventory/native-gap-accounting.json: dinput_dll__5640f0652e2e / 70001311",
+            "explanation": "Every byte outside defined data is exact alignment bytes or a code-pointer cell in an independently decoded indexed JMP table. Original bytes retained."
+          }
+        },
+        {
+          "kind": "ambiguous-executable-range",
+          "address": "70001af7",
+          "current_export": {
+            "start": "70001af7",
+            "end_inclusive": "70001cdf",
+            "length": "489",
+            "classification": "partly_defined_data",
+            "first_bytes_hex": "cccccccccccccccccc702b1d6fa0d5cf"
+          },
+          "resolution_part": "inventory/native-resolution-parts/pe-gap-accounting.json",
+          "resolution": {
+            "module": "dinput_dll__5640f0652e2e",
+            "kind": "ambiguous-executable-range",
+            "address": "70001af7",
+            "status": "resolved",
+            "producer": "classify_native_gaps.py",
+            "evidence": "inventory/native-gap-accounting.json: dinput_dll__5640f0652e2e / 70001af7",
+            "explanation": "Every byte outside defined data is exact alignment bytes or a code-pointer cell in an independently decoded indexed JMP table. Original bytes retained."
+          }
+        },
+        {
+          "kind": "ambiguous-executable-range",
+          "address": "70007ab8",
+          "current_export": {
+            "start": "70007ab8",
+            "end_inclusive": "70007b0f",
+            "length": "88",
+            "classification": "partly_defined_data",
+            "first_bytes_hex": "cccccccccccccccc446972656374496e"
+          },
+          "resolution_part": "inventory/native-resolution-parts/pe-gap-accounting.json",
+          "resolution": {
+            "module": "dinput_dll__5640f0652e2e",
+            "kind": "ambiguous-executable-range",
+            "address": "70007ab8",
+            "status": "resolved",
+            "producer": "classify_native_gaps.py",
+            "evidence": "inventory/native-gap-accounting.json: dinput_dll__5640f0652e2e / 70007ab8",
+            "explanation": "Every byte outside defined data is exact alignment bytes or a code-pointer cell in an independently decoded indexed JMP table. Original bytes retained."
+          }
+        },
+        {
+          "kind": "ambiguous-executable-range",
+          "address": "700085b3",
+          "current_export": {
+            "start": "700085b3",
+            "end_inclusive": "7000862f",
+            "length": "125",
+            "classification": "partly_defined_data",
+            "first_bytes_hex": "cccccccccccccccccccccccccc434c53"
+          },
+          "resolution_part": "inventory/native-resolution-parts/pe-gap-accounting.json",
+          "resolution": {
+            "module": "dinput_dll__5640f0652e2e",
+            "kind": "ambiguous-executable-range",
+            "address": "700085b3",
+            "status": "resolved",
+            "producer": "classify_native_gaps.py",
+            "evidence": "inventory/native-gap-accounting.json: dinput_dll__5640f0652e2e / 700085b3",
+            "explanation": "Every byte outside defined data is exact alignment bytes or a code-pointer cell in an independently decoded indexed JMP table. Original bytes retained."
+          }
+        },
+        {
+          "kind": "ambiguous-executable-range",
+          "address": "70009743",
+          "current_export": {
+            "start": "70009743",
+            "end_inclusive": "7000976f",
+            "length": "45",
+            "classification": "partly_defined_data",
+            "first_bytes_hex": "90a2960070ac96007089960070fb9500"
+          },
+          "resolution_part": "inventory/native-resolution-parts/pe-gap-accounting.json",
+          "resolution": {
+            "module": "dinput_dll__5640f0652e2e",
+            "kind": "ambiguous-executable-range",
+            "address": "70009743",
+            "status": "resolved",
+            "producer": "classify_native_gaps.py",
+            "evidence": "inventory/native-gap-accounting.json: dinput_dll__5640f0652e2e / 70009743",
+            "explanation": "Every byte outside defined data is exact alignment bytes or a code-pointer cell in an independently decoded indexed JMP table. Original bytes retained."
+          }
+        },
+        {
+          "kind": "ambiguous-executable-range",
+          "address": "70009a10",
+          "current_export": {
+            "start": "70009a10",
+            "end_inclusive": "70009a2f",
+            "length": "32",
+            "classification": "partly_defined_data",
+            "first_bytes_hex": "446972656374496e707574537562636c"
+          },
+          "resolution_part": "inventory/native-resolution-parts/pe-gap-accounting.json",
+          "resolution": {
+            "module": "dinput_dll__5640f0652e2e",
+            "kind": "ambiguous-executable-range",
+            "address": "70009a10",
+            "status": "resolved",
+            "producer": "classify_native_gaps.py",
+            "evidence": "inventory/native-gap-accounting.json: dinput_dll__5640f0652e2e / 70009a10",
+            "explanation": "Every byte outside defined data is exact alignment bytes or a code-pointer cell in an independently decoded indexed JMP table. Original bytes retained."
+          }
+        },
+        {
+          "kind": "ambiguous-executable-range",
+          "address": "7000c070",
+          "current_export": {
+            "start": "7000c070",
+            "end_inclusive": "7000c07f",
+            "length": "16",
+            "classification": "partly_defined_data",
+            "first_bytes_hex": "564a6f794400cccccccccccccccccccc"
+          },
+          "resolution_part": "inventory/native-resolution-parts/pe-gap-accounting.json",
+          "resolution": {
+            "module": "dinput_dll__5640f0652e2e",
+            "kind": "ambiguous-executable-range",
+            "address": "7000c070",
+            "status": "resolved",
+            "producer": "classify_native_gaps.py",
+            "evidence": "inventory/native-gap-accounting.json: dinput_dll__5640f0652e2e / 7000c070",
+            "explanation": "Every byte outside defined data is exact alignment bytes or a code-pointer cell in an independently decoded indexed JMP table. Original bytes retained."
+          }
+        },
+        {
+          "kind": "ambiguous-executable-range",
+          "address": "7000d46d",
+          "current_export": {
+            "start": "7000d46d",
+            "end_inclusive": "7000d51f",
+            "length": "179",
+            "classification": "partly_defined_data",
+            "first_bytes_hex": "cccccc535953444d2e43504c00cccccc"
+          },
+          "resolution_part": "inventory/native-resolution-parts/pe-gap-accounting.json",
+          "resolution": {
+            "module": "dinput_dll__5640f0652e2e",
+            "kind": "ambiguous-executable-range",
+            "address": "7000d46d",
+            "status": "resolved",
+            "producer": "classify_native_gaps.py",
+            "evidence": "inventory/native-gap-accounting.json: dinput_dll__5640f0652e2e / 7000d46d",
+            "explanation": "Every byte outside defined data is exact alignment bytes or a code-pointer cell in an independently decoded indexed JMP table. Original bytes retained."
+          }
+        },
+        {
+          "kind": "ambiguous-executable-range",
+          "address": "7000d6bd",
+          "current_export": {
+            "start": "7000d6bd",
+            "end_inclusive": "7000d6cf",
+            "length": "19",
+            "classification": "partly_defined_data",
+            "first_bytes_hex": "cccccc4b45524e454c333200cccccccc"
+          },
+          "resolution_part": "inventory/native-resolution-parts/pe-gap-accounting.json",
+          "resolution": {
+            "module": "dinput_dll__5640f0652e2e",
+            "kind": "ambiguous-executable-range",
+            "address": "7000d6bd",
+            "status": "resolved",
+            "producer": "classify_native_gaps.py",
+            "evidence": "inventory/native-gap-accounting.json: dinput_dll__5640f0652e2e / 7000d6bd",
+            "explanation": "Every byte outside defined data is exact alignment bytes or a code-pointer cell in an independently decoded indexed JMP table. Original bytes retained."
+          }
+        },
+        {
+          "kind": "ambiguous-executable-range",
+          "address": "7000db39",
+          "current_export": {
+            "start": "7000db39",
+            "end_inclusive": "7000db7f",
+            "length": "71",
+            "classification": "partly_defined_data",
+            "first_bytes_hex": "cccccccccccccc4f454d43616c6c6f75"
+          },
+          "resolution_part": "inventory/native-resolution-parts/pe-gap-accounting.json",
+          "resolution": {
+            "module": "dinput_dll__5640f0652e2e",
+            "kind": "ambiguous-executable-range",
+            "address": "7000db39",
+            "status": "resolved",
+            "producer": "classify_native_gaps.py",
+            "evidence": "inventory/native-gap-accounting.json: dinput_dll__5640f0652e2e / 7000db39",
+            "explanation": "Every byte outside defined data is exact alignment bytes or a code-pointer cell in an independently decoded indexed JMP table. Original bytes retained."
+          }
+        },
+        {
+          "kind": "ambiguous-executable-range",
+          "address": "7000dd51",
+          "current_export": {
+            "start": "7000dd51",
+            "end_inclusive": "7000ddbf",
+            "length": "111",
+            "classification": "partly_defined_data",
+            "first_bytes_hex": "cccccccccccccccccccccccccccccc25"
+          },
+          "resolution_part": "inventory/native-resolution-parts/pe-gap-accounting.json",
+          "resolution": {
+            "module": "dinput_dll__5640f0652e2e",
+            "kind": "ambiguous-executable-range",
+            "address": "7000dd51",
+            "status": "resolved",
+            "producer": "classify_native_gaps.py",
+            "evidence": "inventory/native-gap-accounting.json: dinput_dll__5640f0652e2e / 7000dd51",
+            "explanation": "Every byte outside defined data is exact alignment bytes or a code-pointer cell in an independently decoded indexed JMP table. Original bytes retained."
+          }
+        },
+        {
+          "kind": "ambiguous-executable-range",
+          "address": "7000de79",
+          "current_export": {
+            "start": "7000de79",
+            "end_inclusive": "7000decf",
+            "length": "87",
+            "classification": "partly_defined_data",
+            "first_bytes_hex": "cccccccccccccc25735c25735c25735c"
+          },
+          "resolution_part": "inventory/native-resolution-parts/pe-gap-accounting.json",
+          "resolution": {
+            "module": "dinput_dll__5640f0652e2e",
+            "kind": "ambiguous-executable-range",
+            "address": "7000de79",
+            "status": "resolved",
+            "producer": "classify_native_gaps.py",
+            "evidence": "inventory/native-gap-accounting.json: dinput_dll__5640f0652e2e / 7000de79",
+            "explanation": "Every byte outside defined data is exact alignment bytes or a code-pointer cell in an independently decoded indexed JMP table. Original bytes retained."
+          }
+        },
+        {
+          "kind": "ambiguous-executable-range",
+          "address": "7000e0a3",
+          "current_export": {
+            "start": "7000e0a3",
+            "end_inclusive": "7000e10f",
+            "length": "109",
+            "classification": "partly_defined_data",
+            "first_bytes_hex": "cccccccccccccccccccccccccc4a6f79"
+          },
+          "resolution_part": "inventory/native-resolution-parts/pe-gap-accounting.json",
+          "resolution": {
+            "module": "dinput_dll__5640f0652e2e",
+            "kind": "ambiguous-executable-range",
+            "address": "7000e0a3",
+            "status": "resolved",
+            "producer": "classify_native_gaps.py",
+            "evidence": "inventory/native-gap-accounting.json: dinput_dll__5640f0652e2e / 7000e0a3",
+            "explanation": "Every byte outside defined data is exact alignment bytes or a code-pointer cell in an independently decoded indexed JMP table. Original bytes retained."
+          }
+        },
+        {
+          "kind": "ambiguous-executable-range",
+          "address": "7000e1b5",
+          "current_export": {
+            "start": "7000e1b5",
+            "end_inclusive": "7000e1cf",
+            "length": "27",
+            "classification": "partly_defined_data",
+            "first_bytes_hex": "cccccccccccccccccccccc47616d6570"
+          },
+          "resolution_part": "inventory/native-resolution-parts/pe-gap-accounting.json",
+          "resolution": {
+            "module": "dinput_dll__5640f0652e2e",
+            "kind": "ambiguous-executable-range",
+            "address": "7000e1b5",
+            "status": "resolved",
+            "producer": "classify_native_gaps.py",
+            "evidence": "inventory/native-gap-accounting.json: dinput_dll__5640f0652e2e / 7000e1b5",
+            "explanation": "Every byte outside defined data is exact alignment bytes or a code-pointer cell in an independently decoded indexed JMP table. Original bytes retained."
+          }
+        },
+        {
+          "kind": "ambiguous-executable-range",
+          "address": "7000e5a3",
+          "current_export": {
+            "start": "7000e5a3",
+            "end_inclusive": "7000e5df",
+            "length": "61",
+            "classification": "partly_defined_data",
+            "first_bytes_hex": "cccccccccccccccccccccccccc4f454d"
+          },
+          "resolution_part": "inventory/native-resolution-parts/pe-gap-accounting.json",
+          "resolution": {
+            "module": "dinput_dll__5640f0652e2e",
+            "kind": "ambiguous-executable-range",
+            "address": "7000e5a3",
+            "status": "resolved",
+            "producer": "classify_native_gaps.py",
+            "evidence": "inventory/native-gap-accounting.json: dinput_dll__5640f0652e2e / 7000e5a3",
+            "explanation": "Every byte outside defined data is exact alignment bytes or a code-pointer cell in an independently decoded indexed JMP table. Original bytes retained."
+          }
+        },
+        {
+          "kind": "instructions-outside-functions",
+          "address": "700010ea",
+          "current_export": {
+            "start": "700010ea",
+            "end_inclusive": "700010ed",
+            "length": "4"
+          },
+          "resolution_part": "inventory/native-resolution-parts/imported-termination.json",
+          "resolution": {
+            "module": "dinput_dll__5640f0652e2e",
+            "kind": "instructions-outside-functions",
+            "address": "700010ea",
+            "status": "resolved",
+            "evidence": "inventory/native-imported-termination.json: dinput_dll__5640f0652e2e / 700010ea",
+            "explanation": "Exact original CALL through PE import KERNEL32.dll!FreeLibraryAndExitThread immediately precedes the retained epilogue; API terminates current process/thread. No direct control or data reference enters this epilogue."
+          }
+        },
+        {
+          "kind": "analysis-bookmark",
+          "address": "70001c00",
+          "current_export": {
+            "address": "70001c00",
+            "category": "Bad Instruction",
+            "comment": "Failed to disassemble at 70001c00 due to conflicting data at 70001c00 (flow from 70001bfe)"
+          },
+          "resolution_part": "inventory/native-resolution-parts/directx-support.json",
+          "resolution": {
+            "module": "dinput_dll__5640f0652e2e",
+            "kind": "analysis-bookmark",
+            "address": "70001c00",
+            "status": "resolved",
+            "explanation": "First 12-byte device constructor record; complete GUID/type/constructor table ends at 70001cd8 and is bounded by native consumer 70001ce0. Prior speculative GUID-as-code function removed.",
+            "evidence": [
+              "inventory/dinput-native-evidence/data-ranges.tsv",
+              "decompiled/dinput_dll__5640f0652e2e/disassembly.asm"
+            ]
+          }
+        },
+        {
+          "kind": "analysis-bookmark",
+          "address": "70003360",
+          "current_export": {
+            "address": "70003360",
+            "category": "Bad Instruction",
+            "comment": "Failed to disassemble at 70003360 due to conflicting data at 70003360 (flow from 7000335d)"
+          },
+          "resolution_part": "inventory/native-resolution-parts/directx-support.json",
+          "resolution": {
+            "module": "dinput_dll__5640f0652e2e",
+            "kind": "analysis-bookmark",
+            "address": "70003360",
+            "status": "resolved",
+            "explanation": "Original indexed-jump table; predecessor RET12 followed by exact LEA ECX,[ECX] alignment 7000335d..7000335f, now data.",
+            "evidence": [
+              "inventory/dinput-native-evidence/data-ranges.tsv",
+              "decompiled/dinput_dll__5640f0652e2e/disassembly.asm"
+            ]
+          }
+        },
+        {
+          "kind": "analysis-bookmark",
+          "address": "70006208",
+          "current_export": {
+            "address": "70006208",
+            "category": "Bad Instruction",
+            "comment": "Failed to disassemble at 70006208 due to conflicting data at 70006208 (flow from 70006205)"
+          },
+          "resolution_part": "inventory/native-resolution-parts/directx-support.json",
+          "resolution": {
+            "module": "dinput_dll__5640f0652e2e",
+            "kind": "analysis-bookmark",
+            "address": "70006208",
+            "status": "resolved",
+            "explanation": "Original indexed-jump table; predecessor RET12 followed by exact LEA ECX,[ECX] alignment 70006205..70006207, now data.",
+            "evidence": [
+              "inventory/dinput-native-evidence/data-ranges.tsv",
+              "decompiled/dinput_dll__5640f0652e2e/disassembly.asm"
+            ]
+          }
+        },
+        {
+          "kind": "analysis-bookmark",
+          "address": "70006324",
+          "current_export": {
+            "address": "70006324",
+            "category": "Bad Instruction",
+            "comment": "Failed to disassemble at 70006324 due to conflicting data at 70006324 (flow from 70006321)"
+          },
+          "resolution_part": "inventory/native-resolution-parts/directx-support.json",
+          "resolution": {
+            "module": "dinput_dll__5640f0652e2e",
+            "kind": "analysis-bookmark",
+            "address": "70006324",
+            "status": "resolved",
+            "explanation": "Original indexed-jump table; predecessor RET12 followed by exact LEA ECX,[ECX] alignment 70006321..70006323, now data.",
+            "evidence": [
+              "inventory/dinput-native-evidence/data-ranges.tsv",
+              "decompiled/dinput_dll__5640f0652e2e/disassembly.asm"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "module": "ddhelp_exe__4456683d96b3",
+      "source_copies": [
+        {
+          "path": "original/disc/DirectX/ddhelp.exe",
+          "sha256": "4456683d96b3de93268b99c223908136644c9bd6aa09f4cf83831b48f8443dac"
+        }
+      ],
+      "summary": {
+        "program": "ddhelp.exe",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "00400000",
+        "ghidra_version": "12.1.4",
+        "functions": 166,
+        "decompiled": 166,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 172,
+        "instructions": 5414,
+        "executable_bytes": 19968,
+        "executable_bytes_without_instructions": 4599,
+        "gap_padding_bytes": 541,
+        "gap_defined_data_bytes": 3915,
+        "gap_ambiguous_bytes": 76,
+        "instruction_bytes_outside_functions": 34,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 0
+      },
+      "mapped_entries": 166,
+      "synthetic_external_entries": 0,
+      "all_entries_have_C": true,
+      "all_resource_hashes_match": true,
+      "retained_project": "analysis-projects/ddhelp_exe__4456683d96b3/analysis.gpr",
+      "evidence_directory": "inventory/ddhelp-native-evidence",
+      "historical_bookmarks": [],
+      "all_current_coverage_items_have_exact_dispositions": true,
+      "dispositions": [
+        {
+          "kind": "ambiguous-executable-range",
+          "address": "00405727",
+          "current_export": {
+            "start": "00405727",
+            "end_inclusive": "00405737",
+            "length": "17",
+            "classification": "partly_defined_data",
+            "first_bytes_hex": "90605740005c5740004c574000385740"
+          },
+          "resolution_part": "inventory/native-resolution-parts/pe-gap-accounting.json",
+          "resolution": {
+            "module": "ddhelp_exe__4456683d96b3",
+            "kind": "ambiguous-executable-range",
+            "address": "00405727",
+            "status": "resolved",
+            "producer": "classify_native_gaps.py",
+            "evidence": "inventory/native-gap-accounting.json: ddhelp_exe__4456683d96b3 / 00405727",
+            "explanation": "Every byte outside defined data is exact alignment bytes or a code-pointer cell in an independently decoded indexed JMP table. Original bytes retained."
+          }
+        },
+        {
+          "kind": "ambiguous-executable-range",
+          "address": "00405d82",
+          "current_export": {
+            "start": "00405d82",
+            "end_inclusive": "00405dff",
+            "length": "126",
+            "classification": "partly_defined_data",
+            "first_bytes_hex": "cccccccccccccccccccccccccccc0000"
+          },
+          "resolution_part": "inventory/native-resolution-parts/pe-gap-accounting.json",
+          "resolution": {
+            "module": "ddhelp_exe__4456683d96b3",
+            "kind": "ambiguous-executable-range",
+            "address": "00405d82",
+            "status": "resolved",
+            "producer": "classify_native_gaps.py",
+            "evidence": "inventory/native-gap-accounting.json: ddhelp_exe__4456683d96b3 / 00405d82",
+            "explanation": "Every byte outside defined data is exact alignment bytes or a code-pointer cell in an independently decoded indexed JMP table. Original bytes retained."
+          }
+        },
+        {
+          "kind": "instructions-outside-functions",
+          "address": "004014ae",
+          "current_export": {
+            "start": "004014ae",
+            "end_inclusive": "004014bd",
+            "length": "16"
+          },
+          "resolution_part": "inventory/native-resolution-parts/imported-termination.json",
+          "resolution": {
+            "module": "ddhelp_exe__4456683d96b3",
+            "kind": "instructions-outside-functions",
+            "address": "004014ae",
+            "status": "resolved",
+            "evidence": "inventory/native-imported-termination.json: ddhelp_exe__4456683d96b3 / 004014ae",
+            "explanation": "Exact original CALL through PE import KERNEL32.dll!ExitThread immediately precedes the retained epilogue; API terminates current process/thread. No direct control or data reference enters this epilogue."
+          }
+        },
+        {
+          "kind": "instructions-outside-functions",
+          "address": "0040168d",
+          "current_export": {
+            "start": "0040168d",
+            "end_inclusive": "00401691",
+            "length": "5"
+          },
+          "resolution_part": "inventory/native-resolution-parts/imported-termination.json",
+          "resolution": {
+            "module": "ddhelp_exe__4456683d96b3",
+            "kind": "instructions-outside-functions",
+            "address": "0040168d",
+            "status": "resolved",
+            "evidence": "inventory/native-imported-termination.json: ddhelp_exe__4456683d96b3 / 0040168d",
+            "explanation": "Exact original CALL through PE import KERNEL32.dll!ExitThread immediately precedes the retained epilogue; API terminates current process/thread. No direct control or data reference enters this epilogue."
+          }
+        },
+        {
+          "kind": "instructions-outside-functions",
+          "address": "004023e3",
+          "current_export": {
+            "start": "004023e3",
+            "end_inclusive": "004023e8",
+            "length": "6"
+          },
+          "resolution_part": "inventory/native-resolution-parts/imported-termination.json",
+          "resolution": {
+            "module": "ddhelp_exe__4456683d96b3",
+            "kind": "instructions-outside-functions",
+            "address": "004023e3",
+            "status": "resolved",
+            "evidence": "inventory/native-imported-termination.json: ddhelp_exe__4456683d96b3 / 004023e3",
+            "explanation": "Exact original CALL through PE import KERNEL32.dll!ExitThread immediately precedes the retained epilogue; API terminates current process/thread. No direct control or data reference enters this epilogue."
+          }
+        },
+        {
+          "kind": "instructions-outside-functions",
+          "address": "004036d6",
+          "current_export": {
+            "start": "004036d6",
+            "end_inclusive": "004036d9",
+            "length": "4"
+          },
+          "resolution_part": "inventory/native-resolution-parts/crt-termination.json",
+          "resolution": {
+            "module": "ddhelp_exe__4456683d96b3",
+            "kind": "instructions-outside-functions",
+            "address": "004036d6",
+            "status": "resolved",
+            "evidence": "inventory/native-crt-termination.json: ddhelp_exe__4456683d96b3 / 004036d6",
+            "explanation": "Original bytes retained. No incoming reference enters this continuation; predecessor is a proven no-fallthrough tail jump or native exit wrapper whose zero return flag forces ExitProcess."
+          }
+        },
+        {
+          "kind": "instructions-outside-functions",
+          "address": "00403a6a",
+          "current_export": {
+            "start": "00403a6a",
+            "end_inclusive": "00403a6c",
+            "length": "3"
+          },
+          "resolution_part": "inventory/native-resolution-parts/imported-termination.json",
+          "resolution": {
+            "module": "ddhelp_exe__4456683d96b3",
+            "kind": "instructions-outside-functions",
+            "address": "00403a6a",
+            "status": "resolved",
+            "evidence": "inventory/native-imported-termination.json: ddhelp_exe__4456683d96b3 / 00403a6a",
+            "explanation": "Exact original CALL through PE import KERNEL32.dll!ExitProcess immediately precedes the retained epilogue; API terminates current process/thread. No direct control or data reference enters this epilogue."
+          }
+        }
+      ]
+    }
+  ]
+}

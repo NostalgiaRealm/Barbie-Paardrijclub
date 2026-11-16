@@ -1,0 +1,93 @@
+
+/* ==== BuildCatchObject @ 2bfa3a50 ==== 
+ * signature: void __cdecl BuildCatchObject(EHExceptionRecord * param_1, EHRegistrationNode * param_2, _s_HandlerType * param_3, _s_CatchableType * param_4)
+ * body: 2bfa3a50-2bfa3c28
+ * note: Library Function - Single Match  void __cdecl BuildCatchObject(struct EHExceptionRecord *,struct EHRegistrationNode *,struct _s_HandlerType const *,struct _s_CatchableType const *)  Library: Visual Studio 1998 Release
+ */
+
+/* Library Function - Single Match
+    void __cdecl BuildCatchObject(struct EHExceptionRecord *,struct EHRegistrationNode *,struct
+   _s_HandlerType const *,struct _s_CatchableType const *)
+   
+   Library: Visual Studio 1998 Release */
+
+void __cdecl
+BuildCatchObject(EHExceptionRecord *param_1,EHRegistrationNode *param_2,_s_HandlerType *param_3,
+                _s_CatchableType *param_4)
+
+{
+  EHRegistrationNode *_Dst;
+  int iVar1;
+  void *pvVar2;
+  undefined4 *unaff_FS_OFFSET;
+  size_t _Size;
+  undefined4 local_14;
+  code *pcStack_10;
+  undefined *puStack_c;
+  undefined4 local_8;
+  
+  local_14 = *unaff_FS_OFFSET;
+  puStack_c = &DAT_2bfadde0;
+  pcStack_10 = FUN_2bfa4cac;
+  *unaff_FS_OFFSET = &local_14;
+  if (((*(int *)(param_3 + 4) != 0) && (*(char *)(*(int *)(param_3 + 4) + 8) != '\0')) &&
+     (*(int *)(param_3 + 8) != 0)) {
+    _Dst = param_2 + *(int *)(param_3 + 8) + 0xc;
+    local_8 = 0;
+    if (((byte)*param_3 & 8) == 0) {
+      if (((byte)*param_4 & 1) == 0) {
+        if (*(int *)(param_4 + 0x18) == 0) {
+          iVar1 = _ValidateRead(*(void **)(param_1 + 0x18),1);
+          if ((iVar1 != 0) && (iVar1 = _ValidateWrite(_Dst,1), iVar1 != 0)) {
+            _Size = *(size_t *)(param_4 + 0x14);
+            pvVar2 = AdjustPointer(*(void **)(param_1 + 0x18),(PMD *)(param_4 + 8));
+            FID_conflict__memcpy(_Dst,pvVar2,_Size);
+            goto LAB_2bfa3c3e;
+          }
+        }
+        else {
+          iVar1 = _ValidateRead(*(void **)(param_1 + 0x18),1);
+          if (((iVar1 != 0) && (iVar1 = _ValidateWrite(_Dst,1), iVar1 != 0)) &&
+             (iVar1 = _ValidateExecute(*(_func_int **)(param_4 + 0x18)), iVar1 != 0)) {
+            if (((byte)*param_4 & 4) == 0) {
+              AdjustPointer(*(void **)(param_1 + 0x18),(PMD *)(param_4 + 8));
+              FID_conflict__CallMemberFunction1(_Dst,*(undefined **)(param_4 + 0x18));
+            }
+            else {
+              AdjustPointer(*(void **)(param_1 + 0x18),(PMD *)(param_4 + 8));
+              FID_conflict__CallMemberFunction1(_Dst,*(undefined **)(param_4 + 0x18));
+            }
+            goto LAB_2bfa3c3e;
+          }
+        }
+      }
+      else {
+        iVar1 = _ValidateRead(*(void **)(param_1 + 0x18),1);
+        if ((iVar1 != 0) && (iVar1 = _ValidateWrite(_Dst,1), iVar1 != 0)) {
+          FID_conflict__memcpy(_Dst,*(void **)(param_1 + 0x18),*(size_t *)(param_4 + 0x14));
+          if ((*(int *)(param_4 + 0x14) == 4) && (*(void **)_Dst != (void *)0x0)) {
+            pvVar2 = AdjustPointer(*(void **)_Dst,(PMD *)(param_4 + 8));
+            *(void **)_Dst = pvVar2;
+          }
+          goto LAB_2bfa3c3e;
+        }
+      }
+    }
+    else {
+      iVar1 = _ValidateRead(*(void **)(param_1 + 0x18),1);
+      if ((iVar1 != 0) && (iVar1 = _ValidateWrite(_Dst,1), iVar1 != 0)) {
+        pvVar2 = *(void **)(param_1 + 0x18);
+        *(void **)_Dst = pvVar2;
+        pvVar2 = AdjustPointer(pvVar2,(PMD *)(param_4 + 8));
+        *(void **)_Dst = pvVar2;
+        goto LAB_2bfa3c3e;
+      }
+    }
+    FUN_2bfa5040();
+  }
+LAB_2bfa3c3e:
+  *unaff_FS_OFFSET = local_14;
+  return;
+}
+
+

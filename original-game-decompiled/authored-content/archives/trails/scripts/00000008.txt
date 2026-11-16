@@ -1,0 +1,50 @@
+HC script v5: 'WellSquirrel'
+Source: original-game-decompiled/original/disc/Resources/trails.omt SCR / 8, offset 0x8c3e5
+SHA-256: d800e91f388194d3fff1f25aa388e0a054e215cdf4698af673b3b4c8338c4e2c
+Reconstructed bytecode disassembly. Native opcode names are analyst labels.
+
+0008: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+000e: PUSH_INT16 162 ; handler 0x459dda in 0x459cf0
+0012: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+0014: PUSH_FLOAT32 3 ; handler 0x459db5 in 0x459cf0
+001a: RANDOM_INTEGER_1_TO_N ; handler 0x45a12b in 0x459f40
+001c: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0022: SUBTRACT_FLOAT ; handler 0x459fd9 in 0x459f40
+0024: PUSH_SYMBOL_INDEX 0 ('r', type 0) ; handler 0x459e1e in 0x459cf0
+0028: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+002a: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+002c: LOAD_SYMBOL_FLOAT 0 ('r', type 0) ; handler 0x459df4 in 0x459cf0
+0030: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0036: EQUAL ; handler 0x45a1ea in 0x459f40
+0038: PUSH_INT16 104 ; handler 0x459dda in 0x459cf0
+003c: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+003e: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0044: PUSH_SYMBOL_INDEX 1 ('squirl2', type 1) ; handler 0x459e1e in 0x459cf0
+0048: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+004e: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+0054: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+005a: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0060: PLAY_SOUND ; handler 0x45b2fd in 0x45b200
+0062: PUSH_INT16 140 ; handler 0x459dda in 0x459cf0
+0066: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+0068: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+006e: PUSH_SYMBOL_INDEX 2 ('squirl1', type 1) ; handler 0x459e1e in 0x459cf0
+0072: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+0078: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+007e: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0084: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+008a: PLAY_SOUND ; handler 0x45b2fd in 0x45b200
+008c: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0092: PUSH_SYMBOL_INDEX 3 ('well squirrel', type 1) ; handler 0x459e1e in 0x459cf0
+0096: LOAD_SYMBOL_FLOAT 0 ('r', type 0) ; handler 0x459df4 in 0x459cf0
+009a: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+009c: PUSH_INT16 8 ; handler 0x459dda in 0x459cf0
+00a0: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+
+SYMBOL TABLE
+  0: type=0 name='r'
+  1: type=1 name='squirl2'
+  2: type=1 name='squirl1'
+  3: type=1 name='well squirrel'
+
+Bytes after parsed symbol table: 168; preserved in JSON/raw member, not executed as part of declared bytecode.

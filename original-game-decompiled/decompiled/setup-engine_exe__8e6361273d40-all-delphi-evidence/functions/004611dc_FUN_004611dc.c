@@ -1,0 +1,83 @@
+
+/* ==== FUN_004611dc @ 004611dc ==== 
+ * signature: undefined __register FUN_004611dc(HKEY param_1)
+ * body: 004611dc-0046131d
+ */
+
+void FUN_004611dc(HKEY param_1)
+
+{
+  int iVar1;
+  LSTATUS LVar2;
+  int iVar3;
+  LPCSTR pCVar4;
+  char *pcVar5;
+  int iVar7;
+  undefined4 *in_FS_OFFSET;
+  undefined1 uVar8;
+  undefined4 uStack_1030;
+  code *pcStack_102c;
+  code *pcStack_1028;
+  uint *local_1018;
+  CHAR local_1014 [16];
+  HKEY pHStack_1004;
+  undefined *local_14;
+  DWORD local_10;
+  DWORD local_c;
+  HKEY local_8;
+  char *pcVar6;
+  
+  pcStack_1028 = (code *)&stack0xfffffffc;
+  local_1018 = (uint *)0x0;
+  local_14 = (undefined *)0x0;
+  pcStack_102c = thunk_FUN_004030e8;
+  uStack_1030 = *in_FS_OFFSET;
+  *in_FS_OFFSET = &uStack_1030;
+  pHStack_1004 = param_1;
+  local_8 = param_1;
+  iVar1 = FUN_004035f8((int)DAT_0047f168);
+  local_c = 0;
+  do {
+    local_10 = 0x1000;
+    LVar2 = RegEnumKeyExA(local_8,local_c,local_1014,&local_10,(LPDWORD)0x0,(LPSTR)0x0,(LPDWORD)0x0,
+                          (PFILETIME)0x0);
+    if (LVar2 != 0) {
+      *in_FS_OFFSET = uStack_1030;
+      pcStack_1028 = FUN_00461325;
+      pcStack_102c = (code *)0x461315;
+      FUN_00403484((int *)&local_1018);
+      pcStack_102c = (code *)0x46131d;
+      FUN_00403484((int *)&local_14);
+      return;
+    }
+    if ((iVar1 + 4 <= (int)local_10) && ((int)local_10 <= iVar1 + 6)) {
+      iVar7 = 0;
+      iVar3 = 4;
+      pcVar5 = local_1014 + local_10;
+      do {
+        pcVar6 = pcVar5;
+        pcVar5 = pcVar6 + -1;
+        if (9 < (byte)(*pcVar5 - 0x30U)) break;
+        iVar7 = iVar7 + 1;
+        iVar3 = iVar3 + -1;
+      } while (iVar3 != 0);
+      if ((((0 < iVar7) && (iVar7 < 4)) && (iVar7 + iVar1 + 3 == local_10)) &&
+         (((pcVar6[-3] == '_' && (pcVar6[-2] == 'i')) && (uVar8 = *pcVar5 == 's', (bool)uVar8)))) {
+        FUN_00407b90(local_1014,(int *)&local_14);
+        pcVar6[-3] = '\0';
+        FUN_00407b90(local_1014,(int *)&local_1018);
+        FUN_00403708(DAT_0047f168,local_1018);
+        if ((bool)uVar8) {
+          pCVar4 = FUN_004037bc(local_14);
+          iVar3 = FUN_0042dd54(local_8,pCVar4);
+          if (iVar3 == 0) {
+            local_c = local_c - 1;
+          }
+        }
+      }
+    }
+    local_c = local_c + 1;
+  } while( true );
+}
+
+

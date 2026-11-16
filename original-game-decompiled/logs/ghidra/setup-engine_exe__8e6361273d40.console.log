@@ -1,0 +1,640 @@
+openjdk version "25.0.4.1" 2026-08-18
+OpenJDK Runtime Environment (Red_Hat-25.0.4.1.1-1) (build 25.0.4.1+1)
+OpenJDK 64-Bit Server VM (Red_Hat-25.0.4.1.1-1) (build 25.0.4.1+1, mixed mode)
+INFO  Using log config file: jar:file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (741 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Headless startup complete (1513 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release
+INFO  HEADLESS Script Paths:
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/analysis-projects/setup-engine_exe__8e6361273d40/analysis (HeadlessAnalyzer)  
+INFO  Creating project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/analysis-projects/setup-engine_exe__8e6361273d40/analysis (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/analysis-projects/setup-engine_exe__8e6361273d40/analysis (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/extracted/installer-unpacked/setup-engine.exe (HeadlessAnalyzer)  
+INFO  Using Loader: Portable Executable (PE) (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:32:default:borlanddelphi (ProgramLoader)  
+INFO  Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64] (ProgramLoader)  
+INFO  TLS callbacks at 484010 (TLSDirectory)  
+INFO  Additional info:
+Loading file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/extracted/installer-unpacked/setup-engine.exe?MD5=a10a1cb9a345086325a76d44793d7c4d...
+[setup-engine.exe]: failed to create word at 00480868: Conflicting data exists at address 00480860 to 00480868
+[setup-engine.exe]: failed to create word at 0048089a: Conflicting data exists at address 00480880 to 0048089a
+[setup-engine.exe]: failed to create word at 004808c2: Conflicting data exists at address 004808b6 to 004808c2
+[setup-engine.exe]: failed to create word at 004808ec: Conflicting data exists at address 004808de to 004808ec
+[setup-engine.exe]: failed to create word at 004808fa: Conflicting data exists at address 004808ee to 004808fa
+[setup-engine.exe]: failed to create word at 00480918: Conflicting data exists at address 0048090a to 00480918
+[setup-engine.exe]: failed to create word at 0048092c: Conflicting data exists at address 0048091a to 0048092c
+[setup-engine.exe]: failed to create word at 0048093a: Conflicting data exists at address 0048092e to 0048093a
+[setup-engine.exe]: failed to create word at 00480950: Conflicting data exists at address 0048093c to 00480950
+[setup-engine.exe]: failed to create word at 00480962: Conflicting data exists at address 00480952 to 00480962
+[setup-engine.exe]: failed to create word at 0048096c: Conflicting data exists at address 00480964 to 0048096c
+[setup-engine.exe]: failed to create word at 00480978: Conflicting data exists at address 0048096e to 00480978
+[setup-engine.exe]: failed to create word at 00480980: Conflicting data exists at address 0048097a to 00480980
+[setup-engine.exe]: failed to create word at 004809a8: Conflicting data exists at address 0048099c to 004809a8
+[setup-engine.exe]: failed to create word at 004809dc: Conflicting data exists at address 004809d0 to 004809dc
+[setup-engine.exe]: failed to create word at 004809ea: Conflicting data exists at address 004809de to 004809ea
+[setup-engine.exe]: failed to create word at 004809fa: Conflicting data exists at address 004809ec to 004809fa
+[setup-engine.exe]: failed to create word at 00480a08: Conflicting data exists at address 004809fc to 00480a08
+[setup-engine.exe]: failed to create word at 00480a26: Conflicting data exists at address 00480a1a to 00480a26
+[setup-engine.exe]: failed to create word at 00480a32: Conflicting data exists at address 00480a28 to 00480a32
+[setup-engine.exe]: failed to create word at 00480a3e: Conflicting data exists at address 00480a34 to 00480a3e
+[setup-engine.exe]: failed to create word at 00480a50: Conflicting data exists at address 00480a40 to 00480a50
+[setup-engine.exe]: failed to create word at 00480a6e: Conflicting data exists at address 00480a60 to 00480a6e
+[setup-engine.exe]: failed to create word at 00480a84: Conflicting data exists at address 00480a70 to 00480a84
+[setup-engine.exe]: failed to create word at 00480ab8: Conflicting data exists at address 00480aae to 00480ab8
+[setup-engine.exe]: failed to create word at 00480ace: Conflicting data exists at address 00480aba to 00480ace
+[setup-engine.exe]: failed to create word at 00480afa: Conflicting data exists at address 00480ae6 to 00480afa
+[setup-engine.exe]: failed to create word at 00480b32: Conflicting data exists at address 00480b24 to 00480b32
+[setup-engine.exe]: failed to create word at 00480b4c: Conflicting data exists at address 00480b34 to 00480b4c
+[setup-engine.exe]: failed to create word at 00480b5e: Conflicting data exists at address 00480b4e to 00480b5e
+[setup-engine.exe]: failed to create word at 00480b72: Conflicting data exists at address 00480b60 to 00480b72
+[setup-engine.exe]: failed to create word at 00480b84: Conflicting data exists at address 00480b74 to 00480b84
+[setup-engine.exe]: failed to create word at 00480b94: Conflicting data exists at address 00480b86 to 00480b94
+[setup-engine.exe]: failed to create word at 00480ba2: Conflicting data exists at address 00480b96 to 00480ba2
+[setup-engine.exe]: failed to create word at 00480bb0: Conflicting data exists at address 00480ba4 to 00480bb0
+[setup-engine.exe]: failed to create word at 00480bc2: Conflicting data exists at address 00480bb2 to 00480bc2
+[setup-engine.exe]: failed to create word at 00480bd6: Conflicting data exists at address 00480bc4 to 00480bd6
+[setup-engine.exe]: failed to create word at 00480bea: Conflicting data exists at address 00480bd8 to 00480bea
+[setup-engine.exe]: failed to create word at 00480c3c: Conflicting data exists at address 00480c2a to 00480c3c
+[setup-engine.exe]: failed to create word at 00480c4e: Conflicting data exists at address 00480c3e to 00480c4e
+[setup-engine.exe]: failed to create word at 00480c8e: Conflicting data exists at address 00480c7a to 00480c8e
+[setup-engine.exe]: failed to create word at 00480ca0: Conflicting data exists at address 00480c90 to 00480ca0
+[setup-engine.exe]: failed to create word at 00480ccc: Conflicting data exists at address 00480cc0 to 00480ccc
+[setup-engine.exe]: failed to create word at 00480cea: Conflicting data exists at address 00480cdc to 00480cea
+[setup-engine.exe]: failed to create word at 00480d1a: Conflicting data exists at address 00480d0c to 00480d1a
+[setup-engine.exe]: failed to create word at 00480d74: Conflicting data exists at address 00480d68 to 00480d74
+[setup-engine.exe]: failed to create word at 00480d84: Conflicting data exists at address 00480d76 to 00480d84
+[setup-engine.exe]: failed to create word at 00480d92: Conflicting data exists at address 00480d86 to 00480d92
+[setup-engine.exe]: failed to create word at 00480db2: Conflicting data exists at address 00480da2 to 00480db2
+[setup-engine.exe]: failed to create word at 00480dce: Conflicting data exists at address 00480dc0 to 00480dce
+[setup-engine.exe]: failed to create word at 00480e1c: Conflicting data exists at address 00480e08 to 00480e1c
+[setup-engine.exe]: failed to create word at 00480e32: Conflicting data exists at address 00480e1e to 00480e32
+[setup-engine.exe]: failed to create word at 00480e6a: Conflicting data exists at address 00480e5e to 00480e6a
+[setup-engine.exe]: failed to create word at 00480e82: Conflicting data exists at address 00480e78 to 00480e82
+[setup-engine.exe]: failed to create word at 00480eca: Conflicting data exists at address 00480eb6 to 00480eca
+[setup-engine.exe]: failed to create word at 00480ef2: Conflicting data exists at address 00480ee2 to 00480ef2
+[setup-engine.exe]: failed to create word at 00480f00: Conflicting data exists at address 00480ef4 to 00480f00
+[setup-engine.exe]: failed to create word at 00480f2e: Conflicting data exists at address 00480f20 to 00480f2e
+[setup-engine.exe]: failed to create word at 00480f3c: Conflicting data exists at address 00480f30 to 00480f3c
+[setup-engine.exe]: failed to create word at 00480f52: Conflicting data exists at address 00480f4a to 00480f52
+[setup-engine.exe]: failed to create word at 00480f62: Conflicting data exists at address 00480f54 to 00480f62
+[setup-engine.exe]: failed to create word at 00480f70: Conflicting data exists at address 00480f64 to 00480f70
+[setup-engine.exe]: failed to create word at 00480fd6: Conflicting data exists at address 00480fc8 to 00480fd6
+[setup-engine.exe]: failed to create word at 00480fe8: Conflicting data exists at address 00480fd8 to 00480fe8
+[setup-engine.exe]: failed to create word at 00480ffa: Conflicting data exists at address 00480fea to 00480ffa
+[setup-engine.exe]: failed to create word at 00481090: Conflicting data exists at address 00481080 to 00481090
+[setup-engine.exe]: failed to create word at 004810b6: Conflicting data exists at address 004810aa to 004810b6
+[setup-engine.exe]: failed to create word at 004810e0: Conflicting data exists at address 004810d8 to 004810e0
+[setup-engine.exe]: failed to create word at 004810fa: Conflicting data exists at address 004810e2 to 004810fa
+[setup-engine.exe]: failed to create word at 00481142: Conflicting data exists at address 0048112c to 00481142
+[setup-engine.exe]: failed to create word at 0048115c: Conflicting data exists at address 00481144 to 0048115c
+[setup-engine.exe]: failed to create word at 0048117a: Conflicting data exists at address 0048115e to 0048117a
+[setup-engine.exe]: failed to create word at 0048118e: Conflicting data exists at address 0048117c to 0048118e
+[setup-engine.exe]: failed to create word at 004811f6: Conflicting data exists at address 004811e6 to 004811f6
+[setup-engine.exe]: failed to create word at 0048120c: Conflicting data exists at address 004811f8 to 0048120c
+[setup-engine.exe]: failed to create word at 0048124a: Conflicting data exists at address 0048123a to 0048124a
+[setup-engine.exe]: failed to create word at 0048125e: Conflicting data exists at address 0048124c to 0048125e
+[setup-engine.exe]: failed to create word at 00481270: Conflicting data exists at address 00481260 to 00481270
+[setup-engine.exe]: failed to create word at 0048128c: Conflicting data exists at address 00481284 to 0048128c
+[setup-engine.exe]: failed to create word at 004812a8: Conflicting data exists at address 0048129e to 004812a8
+[setup-engine.exe]: failed to create word at 004812b8: Conflicting data exists at address 004812aa to 004812b8
+[setup-engine.exe]: failed to create word at 004812ca: Conflicting data exists at address 004812ba to 004812ca
+[setup-engine.exe]: failed to create word at 004812d8: Conflicting data exists at address 004812cc to 004812d8
+[setup-engine.exe]: failed to create word at 00481300: Conflicting data exists at address 004812f8 to 00481300
+[setup-engine.exe]: failed to create word at 00481318: Conflicting data exists at address 0048130e to 00481318
+[setup-engine.exe]: failed to create word at 00481336: Conflicting data exists at address 0048132a to 00481336
+[setup-engine.exe]: failed to create word at 0048133e: Conflicting data exists at address 00481338 to 0048133e
+[setup-engine.exe]: failed to create word at 00481396: Conflicting data exists at address 00481388 to 00481396
+[setup-engine.exe]: failed to create word at 004813a0: Conflicting data exists at address 00481398 to 004813a0
+[setup-engine.exe]: failed to create word at 004813ae: Conflicting data exists at address 004813a8 to 004813ae
+[setup-engine.exe]: failed to create word at 004813b8: Conflicting data exists at address 004813b0 to 004813b8
+[setup-engine.exe]: failed to create word at 004813c0: Conflicting data exists at address 004813ba to 004813c0
+[setup-engine.exe]: failed to create word at 004813ee: Conflicting data exists at address 004813e0 to 004813ee
+[setup-engine.exe]: failed to create word at 0048143c: Conflicting data exists at address 00481430 to 0048143c
+[setup-engine.exe]: failed to create word at 00481466: Conflicting data exists at address 00481458 to 00481466
+[setup-engine.exe]: failed to create word at 00481470: Conflicting data exists at address 00481468 to 00481470
+[setup-engine.exe]: failed to create word at 00481490: Conflicting data exists at address 00481486 to 00481490
+[setup-engine.exe]: failed to create word at 004814c2: Conflicting data exists at address 004814ae to 004814c2
+[setup-engine.exe]: failed to create word at 004814ce: Conflicting data exists at address 004814c4 to 004814ce
+[setup-engine.exe]: failed to create word at 004814ec: Conflicting data exists at address 004814e0 to 004814ec
+[setup-engine.exe]: failed to create word at 0048150a: Conflicting data exists at address 00481500 to 0048150a
+[setup-engine.exe]: failed to create word at 00481522: Conflicting data exists at address 00481516 to 00481522
+[setup-engine.exe]: failed to create word at 0048152c: Conflicting data exists at address 00481524 to 0048152c
+[setup-engine.exe]: failed to create word at 0048153e: Conflicting data exists at address 0048152e to 0048153e
+[setup-engine.exe]: failed to create word at 00481598: Conflicting data exists at address 0048158a to 00481598
+[setup-engine.exe]: failed to create word at 004815ac: Conflicting data exists at address 0048159a to 004815ac
+[setup-engine.exe]: failed to create word at 004815c4: Conflicting data exists at address 004815ae to 004815c4
+[setup-engine.exe]: failed to create word at 004815e8: Conflicting data exists at address 004815dc to 004815e8
+[setup-engine.exe]: failed to create word at 004815f8: Conflicting data exists at address 004815f2 to 004815f8
+[setup-engine.exe]: failed to create word at 00481610: Conflicting data exists at address 00481600 to 00481610
+[setup-engine.exe]: failed to create word at 0048164c: Conflicting data exists at address 0048163a to 0048164c
+[setup-engine.exe]: failed to create word at 00481682: Conflicting data exists at address 00481672 to 00481682
+[setup-engine.exe]: failed to create word at 00481692: Conflicting data exists at address 00481684 to 00481692
+[setup-engine.exe]: failed to create word at 004816a0: Conflicting data exists at address 00481694 to 004816a0
+[setup-engine.exe]: failed to create word at 0048171e: Conflicting data exists at address 00481710 to 0048171e
+[setup-engine.exe]: failed to create word at 0048172c: Conflicting data exists at address 00481720 to 0048172c
+[setup-engine.exe]: failed to create word at 0048173a: Conflicting data exists at address 0048172e to 0048173a
+[setup-engine.exe]: failed to create word at 0048175e: Conflicting data exists at address 00481750 to 0048175e
+[setup-engine.exe]: failed to create word at 004817b6: Conflicting data exists at address 004817a8 to 004817b6
+[setup-engine.exe]: failed to create word at 004817d2: Conflicting data exists at address 004817ca to 004817d2
+[setup-engine.exe]: failed to create word at 004817f2: Conflicting data exists at address 004817e2 to 004817f2
+[setup-engine.exe]: failed to create word at 00481800: Conflicting data exists at address 004817f4 to 00481800
+[setup-engine.exe]: failed to create word at 00481812: Conflicting data exists at address 00481802 to 00481812
+[setup-engine.exe]: failed to create word at 0048183a: Conflicting data exists at address 0048182a to 0048183a
+[setup-engine.exe]: failed to create word at 00481850: Conflicting data exists at address 0048183c to 00481850
+[setup-engine.exe]: failed to create word at 00481860: Conflicting data exists at address 00481852 to 00481860
+[setup-engine.exe]: failed to create word at 00481884: Conflicting data exists at address 0048187a to 00481884
+[setup-engine.exe]: failed to create word at 004818a2: Conflicting data exists at address 00481898 to 004818a2
+[setup-engine.exe]: failed to create word at 004818b0: Conflicting data exists at address 004818a4 to 004818b0
+[setup-engine.exe]: failed to create word at 004818d4: Conflicting data exists at address 004818c6 to 004818d4
+[setup-engine.exe]: failed to create word at 004818e2: Conflicting data exists at address 004818d6 to 004818e2
+[setup-engine.exe]: failed to create word at 004818f6: Conflicting data exists at address 004818e4 to 004818f6
+[setup-engine.exe]: failed to create word at 00481906: Conflicting data exists at address 004818f8 to 00481906
+[setup-engine.exe]: failed to create word at 00481910: Conflicting data exists at address 00481908 to 00481910
+[setup-engine.exe]: failed to create word at 0048191e: Conflicting data exists at address 00481912 to 0048191e
+[setup-engine.exe]: failed to create word at 00481942: Conflicting data exists at address 0048193a to 00481942
+[setup-engine.exe]: failed to create word at 0048196c: Conflicting data exists at address 00481964 to 0048196c
+[setup-engine.exe]: failed to create word at 00481984: Conflicting data exists at address 0048197a to 00481984
+[setup-engine.exe]: failed to create word at 004819aa: Conflicting data exists at address 00481998 to 004819aa
+[setup-engine.exe]: failed to create word at 004819b8: Conflicting data exists at address 004819ac to 004819b8
+[setup-engine.exe]: failed to create word at 004819c6: Conflicting data exists at address 004819ba to 004819c6
+[setup-engine.exe]: failed to create word at 004819d6: Conflicting data exists at address 004819c8 to 004819d6
+[setup-engine.exe]: failed to create word at 004819f0: Conflicting data exists at address 004819e6 to 004819f0
+[setup-engine.exe]: failed to create word at 00481a0c: Conflicting data exists at address 004819fe to 00481a0c
+[setup-engine.exe]: failed to create word at 00481a24: Conflicting data exists at address 00481a0e to 00481a24
+[setup-engine.exe]: failed to create word at 00481a34: Conflicting data exists at address 00481a26 to 00481a34
+[setup-engine.exe]: failed to create word at 00481a3e: Conflicting data exists at address 00481a36 to 00481a3e
+[setup-engine.exe]: failed to create word at 00481a5e: Conflicting data exists at address 00481a52 to 00481a5e
+[setup-engine.exe]: failed to create word at 00481a6c: Conflicting data exists at address 00481a60 to 00481a6c
+[setup-engine.exe]: failed to create word at 00481a78: Conflicting data exists at address 00481a6e to 00481a78
+[setup-engine.exe]: failed to create word at 00481a88: Conflicting data exists at address 00481a7a to 00481a88
+[setup-engine.exe]: failed to create word at 00481a94: Conflicting data exists at address 00481a8a to 00481a94
+[setup-engine.exe]: failed to create word at 00481aee: Conflicting data exists at address 00481ae0 to 00481aee
+[setup-engine.exe]: failed to create word at 00481b3a: Conflicting data exists at address 00481b32 to 00481b3a
+[setup-engine.exe]: failed to create word at 00481b68: Conflicting data exists at address 00481b60 to 00481b68
+[setup-engine.exe]: failed to create word at 00481b80: Conflicting data exists at address 00481b78 to 00481b80
+[setup-engine.exe]: failed to create word at 00481b92: Conflicting data exists at address 00481b82 to 00481b92
+[setup-engine.exe]: failed to create word at 00481ba2: Conflicting data exists at address 00481b94 to 00481ba2
+[setup-engine.exe]: failed to create word at 00481bfa: Conflicting data exists at address 00481be2 to 00481bfa
+[setup-engine.exe]: failed to create word at 00481c0a: Conflicting data exists at address 00481bfc to 00481c0a
+[setup-engine.exe]: failed to create word at 00481c18: Conflicting data exists at address 00481c0c to 00481c18
+[setup-engine.exe]: failed to create word at 00481c3c: Conflicting data exists at address 00481c2a to 00481c3c
+[setup-engine.exe]: failed to create word at 00481c4c: Conflicting data exists at address 00481c3e to 00481c4c
+[setup-engine.exe]: failed to create word at 00481c5e: Conflicting data exists at address 00481c4e to 00481c5e
+[setup-engine.exe]: failed to create word at 00481c88: Conflicting data exists at address 00481c7e to 00481c88
+[setup-engine.exe]: failed to create word at 00481c96: Conflicting data exists at address 00481c8a to 00481c96
+[setup-engine.exe]: failed to create word at 00481ca0: Conflicting data exists at address 00481c98 to 00481ca0
+[setup-engine.exe]: failed to create word at 00481cd6: Conflicting data exists at address 00481cc8 to 00481cd6
+[setup-engine.exe]: failed to create word at 00481ce4: Conflicting data exists at address 00481cd8 to 00481ce4
+[setup-engine.exe]: failed to create word at 00481cf6: Conflicting data exists at address 00481ce6 to 00481cf6
+[setup-engine.exe]: failed to create word at 00481d14: Conflicting data exists at address 00481d02 to 00481d14
+[setup-engine.exe]: failed to create word at 00481d62: Conflicting data exists at address 00481d5a to 00481d62
+[setup-engine.exe]: failed to create word at 00481d74: Conflicting data exists at address 00481d64 to 00481d74
+[setup-engine.exe]: failed to create word at 00481d94: Conflicting data exists at address 00481d88 to 00481d94
+[setup-engine.exe]: failed to create word at 00481dcc: Conflicting data exists at address 00481dc2 to 00481dcc
+[setup-engine.exe]: failed to create word at 00481e02: Conflicting data exists at address 00481dfa to 00481e02
+[setup-engine.exe]: failed to create word at 00481e4a: Conflicting data exists at address 00481e42 to 00481e4a
+[setup-engine.exe]: failed to create word at 00481e58: Conflicting data exists at address 00481e4c to 00481e58
+[setup-engine.exe]: failed to create word at 00481e68: Conflicting data exists at address 00481e5a to 00481e68
+[setup-engine.exe]: failed to create word at 00481e8c: Conflicting data exists at address 00481e84 to 00481e8c
+[setup-engine.exe]: failed to create word at 00481e9e: Conflicting data exists at address 00481e8e to 00481e9e
+[setup-engine.exe]: failed to create word at 00481ec0: Conflicting data exists at address 00481eb0 to 00481ec0
+[setup-engine.exe]: failed to create word at 00481f08: Conflicting data exists at address 00481efe to 00481f08
+[setup-engine.exe]: failed to create word at 00481f18: Conflicting data exists at address 00481f0a to 00481f18
+[setup-engine.exe]: failed to create word at 00481f2a: Conflicting data exists at address 00481f1a to 00481f2a
+[setup-engine.exe]: failed to create word at 00481f6a: Conflicting data exists at address 00481f60 to 00481f6a
+[setup-engine.exe]: failed to create word at 00481f76: Conflicting data exists at address 00481f6c to 00481f76
+[setup-engine.exe]: failed to create word at 00481f86: Conflicting data exists at address 00481f78 to 00481f86
+[setup-engine.exe]: failed to create word at 00481fb8: Conflicting data exists at address 00481faa to 00481fb8
+[setup-engine.exe]: failed to create word at 00481fca: Conflicting data exists at address 00481fba to 00481fca
+[setup-engine.exe]: failed to create word at 00481fd6: Conflicting data exists at address 00481fcc to 00481fd6
+[setup-engine.exe]: failed to create word at 00482020: Conflicting data exists at address 00482012 to 00482020
+[setup-engine.exe]: failed to create word at 0048202c: Conflicting data exists at address 00482022 to 0048202c
+[setup-engine.exe]: failed to create word at 0048203c: Conflicting data exists at address 0048202e to 0048203c
+[setup-engine.exe]: failed to create word at 0048204c: Conflicting data exists at address 0048203e to 0048204c
+[setup-engine.exe]: failed to create word at 00482060: Conflicting data exists at address 0048204e to 00482060
+[setup-engine.exe]: failed to create word at 0048207e: Conflicting data exists at address 00482070 to 0048207e
+------------------------------------------------
+
+Searching 7 paths for library ADVAPI32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library COMCTL32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library COMDLG32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library GDI32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library KERNEL32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library MPR.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library OLE32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library OLEAUT32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library SHELL32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library USER32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library VERSION.DLL...
+Library not found.
+------------------------------------------------
+
+Applying /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/symbols/win32/oleaut32.exports
+Linking the External Programs of 'setup-engine.exe' to imported libraries...
+  [KERNEL32.DLL] -> not found in project
+  [ADVAPI32.DLL] -> not found in project
+  [COMCTL32.DLL] -> not found in project
+  [COMDLG32.DLL] -> not found in project
+  [GDI32.DLL] -> not found in project
+  [MPR.DLL] -> not found in project
+  [OLE32.DLL] -> not found in project
+  [OLEAUT32.DLL] -> not found in project
+  [SHELL32.DLL] -> not found in project
+  [USER32.DLL] -> not found in project
+  [VERSION.DLL] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: ConfigureAnalysis.java 'standard'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/ConfigureAnalysis.java (HeadlessAnalyzer)  
+INFO  ConfigureAnalysis.java> CONFIGURED analysis mode=standard (GhidraScript)  
+INFO  ANALYZING all memory and code: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/extracted/installer-unpacked/setup-engine.exe (HeadlessAnalyzer)  
+WARN  Ignoring leading '_' chars on no-return name '___raise_securityfailure' specified in file: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
+WARN  Ignoring leading '_' chars on no-return name '___report_rangecheckfailure' specified in file: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
+INFO  Skipping PDB processing: missing PDB information in program metadata (PdbUniversalAnalyzer)  
+INFO  hit non-returning function, restarting decompiler switch analyzer later (DecompilerSwitchAnalyzer)  
+WARN  Decompiling 00407d86: Unable to read bytes at ram:558bc031 (DecompileCallback)  
+WARN  Decompiling 004046d0: Unable to read bytes at ram:a2e95e5f (DecompileCallback)  
+INFO  Packed database cache: /var/tmp/rick-ghidra/packed-db-cache (PackedDatabaseCache)  
+INFO  Applied data type archive: windows_vs12_32 (ApplyDataArchiveAnalyzer)  
+WARN  Decompiling 00407d86: Unable to read bytes at ram:558bc031 (DecompileCallback)  
+WARN  Decompiling 00407d86: Unable to read bytes at ram:558bc031 (DecompileCallback)  
+WARN  Decompiling 004046d0: Unable to read bytes at ram:a2e95e5f (DecompileCallback)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.303 secs
+    Apply Data Archives                        0.457 secs
+    Call Convention ID                         0.007 secs
+    Call-Fixup Installer                       0.026 secs
+    Create Address Tables                      0.055 secs
+    Create Address Tables - One Time           0.345 secs
+    Create Function                            0.413 secs
+    Data Reference                             0.455 secs
+    Decompiler Parameter ID                    3.969 secs
+    Decompiler Switch Analysis                 6.872 secs
+    Decompiler Switch Analysis - One Time      1.357 secs
+    Demangler GNU                              0.012 secs
+    Demangler Microsoft                        0.011 secs
+    Disassemble                                0.288 secs
+    Disassemble Entry Points                   0.806 secs
+    Embedded Media                             0.015 secs
+    External Entry References                  0.000 secs
+    Function ID                                0.377 secs
+    Function Start Search                      0.023 secs
+    Function Start Search After Code           0.022 secs
+    Non-Returning Functions - Discovered       0.231 secs
+    Non-Returning Functions - Known            0.003 secs
+    PDB Universal                              0.001 secs
+    Reference                                  0.648 secs
+    Scalar Operand References                  0.407 secs
+    Shared Return Calls                        0.179 secs
+    Stack                                      1.954 secs
+    Subroutine References                      0.433 secs
+    Subroutine References - One Time           0.000 secs
+    WindowsResourceReference                   0.695 secs
+    X86 Function Callee Purge                  0.207 secs
+    x86 Constant Reference Analyzer            1.856 secs
+-----------------------------------------------------
+     Total Time   22 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/extracted/installer-unpacked/setup-engine.exe (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: RecoverGaps.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/setup-engine_exe__8e6361273d40' '1'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/RecoverGaps.java (HeadlessAnalyzer)  
+INFO  RecoverGaps.java> RECOVERGAPS prepass removed_padding=0 switch_parents_fixed=0 unreachable_regions=0 (GhidraScript)  
+WARN  Decompiling 004046ce: Unable to read bytes at ram:a2e95e5f (DecompileCallback)  
+WARN  Decompiling 0040aff8, pcode error at 0040b095: Unable to resolve constructor at 0040b095 (DecompileCallback)  
+WARN  Decompiling 0040aff8, pcode error at 0040af47: Unable to resolve constructor at 0040af47 (DecompileCallback)  
+WARN  Decompiling 0040aff8, pcode error at 0040af3f: Unable to resolve constructor at 0040af3f (DecompileCallback)  
+WARN  Decompiling 0040aff8, pcode error at 0040b095: Unable to resolve constructor at 0040b095 (DecompileCallback)  
+WARN  Decompiling 0040aff8, pcode error at 0040af47: Unable to resolve constructor at 0040af47 (DecompileCallback)  
+WARN  Decompiling 0040aff8, pcode error at 0040af3f: Unable to resolve constructor at 0040af3f (DecompileCallback)  
+WARN  Decompiling 00413316, pcode error at 00413403: Unable to resolve constructor at 00413403 (DecompileCallback)  
+WARN  Decompiling 00413293, pcode error at 00413403: Unable to resolve constructor at 00413403 (DecompileCallback)  
+WARN  Decompiling 00413177, pcode error at 00413403: Unable to resolve constructor at 00413403 (DecompileCallback)  
+WARN  Decompiling 00413a08, pcode error at 00413b3e: Unable to resolve constructor at 00413b3e (DecompileCallback)  
+WARN  Decompiling 00413232, pcode error at 00413403: Unable to resolve constructor at 00413403 (DecompileCallback)  
+WARN  Decompiling 00413227, pcode error at 00413403: Unable to resolve constructor at 00413403 (DecompileCallback)  
+WARN  Decompiling 00413128, pcode error at 00413403: Unable to resolve constructor at 00413403 (DecompileCallback)  
+WARN  Decompiling 00413128, pcode error at 004130cd: Unable to resolve constructor at 004130cd (DecompileCallback)  
+WARN  Decompiling 0041ecf8, pcode error at 0041ed8d: Unable to resolve constructor at 0041ed8d (DecompileCallback)  
+WARN  Decompiling 0041ecf8, pcode error at 0041edfb: Unable to resolve constructor at 0041edfb (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00426748: Unable to resolve constructor at 00426748 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 004267c4: Unable to resolve constructor at 004267c4 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00426a07: Unable to resolve constructor at 00426a07 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00426ba3: Unable to resolve constructor at 00426ba3 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00426c28: Failed to resolve varnode <Sreg>, index=6 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00426ecd: Unable to resolve constructor at 00426ecd (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 0042747b: Unable to resolve constructor at 0042747b (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00427500: Failed to resolve varnode <Sreg>, index=6 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 0042773d: Failed to resolve varnode <Sreg>, index=6 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 004277cd: Unable to resolve constructor at 004277cd (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00427911: Unable to resolve constructor at 00427911 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 004279f9: Unable to resolve constructor at 004279f9 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00427a7e: Failed to resolve varnode <Sreg>, index=6 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00427e60: Unable to resolve constructor at 00427e60 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 004280d2: Unable to resolve constructor at 004280d2 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00428157: Failed to resolve varnode <Sreg>, index=6 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00428312: Unable to resolve constructor at 00428312 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 004283c9: Unable to resolve constructor at 004283c9 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00428533: Unable to resolve constructor at 00428533 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00428640: Unable to resolve constructor at 00428640 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 004286c5: Failed to resolve varnode <Sreg>, index=6 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 004288f4: Unable to resolve constructor at 004288f4 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00428531: Unable to resolve constructor at 00428531 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00427ffe: Unable to resolve constructor at 00427ffe (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00427c81: Unable to resolve constructor at 00427c81 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00426f49: Unable to resolve constructor at 00426f49 (DecompileCallback)  
+WARN  Decompiling 00425e10, pcode error at 00426047: Unable to resolve constructor at 00426047 (DecompileCallback)  
+WARN  Decompiling 00425e10, pcode error at 0042626c: Unable to resolve constructor at 0042626c (DecompileCallback)  
+WARN  Decompiling 00425e10, pcode error at 00426280: Unable to resolve constructor at 00426280 (DecompileCallback)  
+WARN  Decompiling 0042582c, pcode error at 004259ec: Unable to resolve constructor at 004259ec (DecompileCallback)  
+WARN  Decompiling 00425e10, pcode error at 00425e71: Unable to resolve constructor at 00425e71 (DecompileCallback)  
+WARN  Decompiling 00425b47, pcode error at 00426047: Unable to resolve constructor at 00426047 (DecompileCallback)  
+WARN  Decompiling 00425b47, pcode error at 0042626c: Unable to resolve constructor at 0042626c (DecompileCallback)  
+WARN  Decompiling 00425b47, pcode error at 00426280: Unable to resolve constructor at 00426280 (DecompileCallback)  
+WARN  Decompiling 00425b47, pcode error at 00425e71: Unable to resolve constructor at 00425e71 (DecompileCallback)  
+WARN  Decompiling 0042582c, pcode error at 00426047: Unable to resolve constructor at 00426047 (DecompileCallback)  
+WARN  Decompiling 0042582c, pcode error at 0042626c: Unable to resolve constructor at 0042626c (DecompileCallback)  
+WARN  Decompiling 0042582c, pcode error at 00426280: Unable to resolve constructor at 00426280 (DecompileCallback)  
+WARN  Decompiling 0042582c, pcode error at 00425e71: Unable to resolve constructor at 00425e71 (DecompileCallback)  
+WARN  Decompiling 00425e10, pcode error at 00426047: Unable to resolve constructor at 00426047 (DecompileCallback)  
+WARN  Decompiling 00425e10, pcode error at 0042626c: Unable to resolve constructor at 0042626c (DecompileCallback)  
+WARN  Decompiling 00425e10, pcode error at 00426280: Unable to resolve constructor at 00426280 (DecompileCallback)  
+WARN  Decompiling 00425e10, pcode error at 00425e71: Unable to resolve constructor at 00425e71 (DecompileCallback)  
+WARN  Decompiling 0045b191, pcode error at 0045b223: Failed to resolve varnode <Sreg>, index=6 (DecompileCallback)  
+WARN  Decompiling 0045b191, pcode error at e6500042: Could not follow disassembly flow into non-existing memory at e6500042 (DecompileCallback)  
+WARN  Decompiling 0045b191, pcode error at 0045b30a: Unable to resolve constructor at 0045b30a (DecompileCallback)  
+INFO  RecoverGaps.java> RECOVERGAPS seeds=0 orphan=2191 prologue=33 fragment=2309 (GhidraScript)  
+INFO  REPORT: Execute script: ExportModule.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/setup-engine_exe__8e6361273d40' '1' '2'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/ExportModule.java (HeadlessAnalyzer)  
+WARN  Decompiling 004046ce: Unable to read bytes at ram:a2e95e5f (DecompileCallback)  
+WARN  Decompiling 004046d0: Unable to read bytes at ram:a2e95e5f (DecompileCallback)  
+INFO  ExportModule.java> exported 1000/7232 (GhidraScript)  
+WARN  Decompiling 00407d86: Unable to read bytes at ram:558bc031 (DecompileCallback)  
+WARN  Decompiling 0040aff8, pcode error at 0040b095: Unable to resolve constructor at 0040b095 (DecompileCallback)  
+WARN  Decompiling 0040aff8, pcode error at 0040af47: Unable to resolve constructor at 0040af47 (DecompileCallback)  
+WARN  Decompiling 0040aff8, pcode error at 0040af3f: Unable to resolve constructor at 0040af3f (DecompileCallback)  
+INFO  ExportModule.java> exported 2000/7232 (GhidraScript)  
+WARN  Decompiling 00413177, pcode error at 00413403: Unable to resolve constructor at 00413403 (DecompileCallback)  
+WARN  Decompiling 00413128, pcode error at 00413403: Unable to resolve constructor at 00413403 (DecompileCallback)  
+WARN  Decompiling 00413128, pcode error at 004130cd: Unable to resolve constructor at 004130cd (DecompileCallback)  
+WARN  Decompiling 00413177, pcode error at 00413403: Unable to resolve constructor at 00413403 (DecompileCallback)  
+WARN  Decompiling 00413128, pcode error at 00413403: Unable to resolve constructor at 00413403 (DecompileCallback)  
+WARN  Decompiling 00413128, pcode error at 004130cd: Unable to resolve constructor at 004130cd (DecompileCallback)  
+WARN  Decompiling 00413227, pcode error at 00413403: Unable to resolve constructor at 00413403 (DecompileCallback)  
+WARN  Decompiling 00413232, pcode error at 00413403: Unable to resolve constructor at 00413403 (DecompileCallback)  
+WARN  Decompiling 00413293, pcode error at 00413403: Unable to resolve constructor at 00413403 (DecompileCallback)  
+WARN  Decompiling 00413316, pcode error at 00413403: Unable to resolve constructor at 00413403 (DecompileCallback)  
+WARN  Decompiling 00413a08, pcode error at 00413b3e: Unable to resolve constructor at 00413b3e (DecompileCallback)  
+WARN  Decompiling 00413128, pcode error at 00413403: Unable to resolve constructor at 00413403 (DecompileCallback)  
+WARN  Decompiling 00413128, pcode error at 004130cd: Unable to resolve constructor at 004130cd (DecompileCallback)  
+WARN  Decompiling 00413128, pcode error at 00413403: Unable to resolve constructor at 00413403 (DecompileCallback)  
+WARN  Decompiling 00413128, pcode error at 004130cd: Unable to resolve constructor at 004130cd (DecompileCallback)  
+WARN  Decompiling 0041ecf8, pcode error at 0041ed8d: Unable to resolve constructor at 0041ed8d (DecompileCallback)  
+WARN  Decompiling 0041ecf8, pcode error at 0041edfb: Unable to resolve constructor at 0041edfb (DecompileCallback)  
+WARN  Decompiling 00413177, pcode error at 00413403: Unable to resolve constructor at 00413403 (DecompileCallback)  
+WARN  Decompiling 00413177, pcode error at 00413403: Unable to resolve constructor at 00413403 (DecompileCallback)  
+INFO  ExportModule.java> exported 3000/7232 (GhidraScript)  
+WARN  Decompiling 0042582c, pcode error at 004259ec: Unable to resolve constructor at 004259ec (DecompileCallback)  
+WARN  Decompiling 00425b47, pcode error at 00426047: Unable to resolve constructor at 00426047 (DecompileCallback)  
+WARN  Decompiling 00425b47, pcode error at 0042626c: Unable to resolve constructor at 0042626c (DecompileCallback)  
+WARN  Decompiling 00425b47, pcode error at 00426280: Unable to resolve constructor at 00426280 (DecompileCallback)  
+WARN  Decompiling 0042582c, pcode error at 00426047: Unable to resolve constructor at 00426047 (DecompileCallback)  
+WARN  Decompiling 00425b47, pcode error at 00425e71: Unable to resolve constructor at 00425e71 (DecompileCallback)  
+WARN  Decompiling 0042582c, pcode error at 0042626c: Unable to resolve constructor at 0042626c (DecompileCallback)  
+WARN  Decompiling 0042582c, pcode error at 00426280: Unable to resolve constructor at 00426280 (DecompileCallback)  
+WARN  Decompiling 0042582c, pcode error at 00425e71: Unable to resolve constructor at 00425e71 (DecompileCallback)  
+WARN  Decompiling 00425b47, pcode error at 00426047: Unable to resolve constructor at 00426047 (DecompileCallback)  
+WARN  Decompiling 00425b47, pcode error at 0042626c: Unable to resolve constructor at 0042626c (DecompileCallback)  
+WARN  Decompiling 00425b47, pcode error at 00426280: Unable to resolve constructor at 00426280 (DecompileCallback)  
+WARN  Decompiling 00425b47, pcode error at 00425e71: Unable to resolve constructor at 00425e71 (DecompileCallback)  
+WARN  Decompiling 0042582c, pcode error at 004259ec: Unable to resolve constructor at 004259ec (DecompileCallback)  
+WARN  Decompiling 0042582c, pcode error at 00426047: Unable to resolve constructor at 00426047 (DecompileCallback)  
+WARN  Decompiling 0042582c, pcode error at 0042626c: Unable to resolve constructor at 0042626c (DecompileCallback)  
+WARN  Decompiling 0042582c, pcode error at 00426280: Unable to resolve constructor at 00426280 (DecompileCallback)  
+WARN  Decompiling 0042582c, pcode error at 00425e71: Unable to resolve constructor at 00425e71 (DecompileCallback)  
+WARN  Decompiling 00425e10, pcode error at 00426047: Unable to resolve constructor at 00426047 (DecompileCallback)  
+WARN  Decompiling 00425e10, pcode error at 0042626c: Unable to resolve constructor at 0042626c (DecompileCallback)  
+WARN  Decompiling 00425e10, pcode error at 00426280: Unable to resolve constructor at 00426280 (DecompileCallback)  
+WARN  Decompiling 00425e10, pcode error at 00425e71: Unable to resolve constructor at 00425e71 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00426748: Unable to resolve constructor at 00426748 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 004267c4: Unable to resolve constructor at 004267c4 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00426a07: Unable to resolve constructor at 00426a07 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00426ba3: Unable to resolve constructor at 00426ba3 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00426c28: Failed to resolve varnode <Sreg>, index=6 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00426ecd: Unable to resolve constructor at 00426ecd (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 0042747b: Unable to resolve constructor at 0042747b (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00427500: Failed to resolve varnode <Sreg>, index=6 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 0042773d: Failed to resolve varnode <Sreg>, index=6 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 004277cd: Unable to resolve constructor at 004277cd (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00427911: Unable to resolve constructor at 00427911 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 004279f9: Unable to resolve constructor at 004279f9 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00427a7e: Failed to resolve varnode <Sreg>, index=6 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00427e60: Unable to resolve constructor at 00427e60 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 004280d2: Unable to resolve constructor at 004280d2 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00428157: Failed to resolve varnode <Sreg>, index=6 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00428312: Unable to resolve constructor at 00428312 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 004283c9: Unable to resolve constructor at 004283c9 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00428533: Unable to resolve constructor at 00428533 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00428640: Unable to resolve constructor at 00428640 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 004286c5: Failed to resolve varnode <Sreg>, index=6 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 004288f4: Unable to resolve constructor at 004288f4 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00428531: Unable to resolve constructor at 00428531 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00427ffe: Unable to resolve constructor at 00427ffe (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00427c81: Unable to resolve constructor at 00427c81 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00426f49: Unable to resolve constructor at 00426f49 (DecompileCallback)  
+WARN  Decompiling 0042582c, pcode error at 004259ec: Unable to resolve constructor at 004259ec (DecompileCallback)  
+WARN  Decompiling 0042582c, pcode error at 00426047: Unable to resolve constructor at 00426047 (DecompileCallback)  
+WARN  Decompiling 0042582c, pcode error at 0042626c: Unable to resolve constructor at 0042626c (DecompileCallback)  
+WARN  Decompiling 0042582c, pcode error at 00426280: Unable to resolve constructor at 00426280 (DecompileCallback)  
+WARN  Decompiling 0042582c, pcode error at 00425e71: Unable to resolve constructor at 00425e71 (DecompileCallback)  
+WARN  Decompiling 0042582c, pcode error at 004259ec: Unable to resolve constructor at 004259ec (DecompileCallback)  
+WARN  Decompiling 0042582c, pcode error at 00426047: Unable to resolve constructor at 00426047 (DecompileCallback)  
+WARN  Decompiling 0042582c, pcode error at 0042626c: Unable to resolve constructor at 0042626c (DecompileCallback)  
+WARN  Decompiling 0042582c, pcode error at 00426280: Unable to resolve constructor at 00426280 (DecompileCallback)  
+WARN  Decompiling 0042582c, pcode error at 00425e71: Unable to resolve constructor at 00425e71 (DecompileCallback)  
+WARN  Decompiling 00425b47, pcode error at 00426047: Unable to resolve constructor at 00426047 (DecompileCallback)  
+WARN  Decompiling 00425b47, pcode error at 0042626c: Unable to resolve constructor at 0042626c (DecompileCallback)  
+WARN  Decompiling 00425b47, pcode error at 00426280: Unable to resolve constructor at 00426280 (DecompileCallback)  
+WARN  Decompiling 00425b47, pcode error at 00425e71: Unable to resolve constructor at 00425e71 (DecompileCallback)  
+WARN  Decompiling 00425b47, pcode error at 00426047: Unable to resolve constructor at 00426047 (DecompileCallback)  
+WARN  Decompiling 00425b47, pcode error at 0042626c: Unable to resolve constructor at 0042626c (DecompileCallback)  
+WARN  Decompiling 00425b47, pcode error at 00426280: Unable to resolve constructor at 00426280 (DecompileCallback)  
+WARN  Decompiling 00425b47, pcode error at 00425e71: Unable to resolve constructor at 00425e71 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00426748: Unable to resolve constructor at 00426748 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 004267c4: Unable to resolve constructor at 004267c4 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00426a07: Unable to resolve constructor at 00426a07 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00426ba3: Unable to resolve constructor at 00426ba3 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00426c28: Failed to resolve varnode <Sreg>, index=6 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00426ecd: Unable to resolve constructor at 00426ecd (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 0042747b: Unable to resolve constructor at 0042747b (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00427500: Failed to resolve varnode <Sreg>, index=6 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 0042773d: Failed to resolve varnode <Sreg>, index=6 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 004277cd: Unable to resolve constructor at 004277cd (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00427911: Unable to resolve constructor at 00427911 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 004279f9: Unable to resolve constructor at 004279f9 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00427a7e: Failed to resolve varnode <Sreg>, index=6 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00427e60: Unable to resolve constructor at 00427e60 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 004280d2: Unable to resolve constructor at 004280d2 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00428157: Failed to resolve varnode <Sreg>, index=6 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00428312: Unable to resolve constructor at 00428312 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 004283c9: Unable to resolve constructor at 004283c9 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00428533: Unable to resolve constructor at 00428533 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00428640: Unable to resolve constructor at 00428640 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 004286c5: Failed to resolve varnode <Sreg>, index=6 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 004288f4: Unable to resolve constructor at 004288f4 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00428531: Unable to resolve constructor at 00428531 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00427ffe: Unable to resolve constructor at 00427ffe (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00427c81: Unable to resolve constructor at 00427c81 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00426f49: Unable to resolve constructor at 00426f49 (DecompileCallback)  
+WARN  Decompiling 0045b191, pcode error at 0045b223: Failed to resolve varnode <Sreg>, index=6 (DecompileCallback)  
+WARN  Decompiling 0045b191, pcode error at e6500042: Could not follow disassembly flow into non-existing memory at e6500042 (DecompileCallback)  
+WARN  Decompiling 0045b191, pcode error at 0045b30a: Unable to resolve constructor at 0045b30a (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00426748: Unable to resolve constructor at 00426748 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 004267c4: Unable to resolve constructor at 004267c4 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00426a07: Unable to resolve constructor at 00426a07 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00426ba3: Unable to resolve constructor at 00426ba3 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00426c28: Failed to resolve varnode <Sreg>, index=6 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00426ecd: Unable to resolve constructor at 00426ecd (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 0042747b: Unable to resolve constructor at 0042747b (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00427500: Failed to resolve varnode <Sreg>, index=6 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 0042773d: Failed to resolve varnode <Sreg>, index=6 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 004277cd: Unable to resolve constructor at 004277cd (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00427911: Unable to resolve constructor at 00427911 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 004279f9: Unable to resolve constructor at 004279f9 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00427a7e: Failed to resolve varnode <Sreg>, index=6 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00427e60: Unable to resolve constructor at 00427e60 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 004280d2: Unable to resolve constructor at 004280d2 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00428157: Failed to resolve varnode <Sreg>, index=6 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00428312: Unable to resolve constructor at 00428312 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 004283c9: Unable to resolve constructor at 004283c9 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00428533: Unable to resolve constructor at 00428533 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00428640: Unable to resolve constructor at 00428640 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 004286c5: Failed to resolve varnode <Sreg>, index=6 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 004288f4: Unable to resolve constructor at 004288f4 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00428531: Unable to resolve constructor at 00428531 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00427ffe: Unable to resolve constructor at 00427ffe (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00427c81: Unable to resolve constructor at 00427c81 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00426f49: Unable to resolve constructor at 00426f49 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00426748: Unable to resolve constructor at 00426748 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 004267c4: Unable to resolve constructor at 004267c4 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00426a07: Unable to resolve constructor at 00426a07 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00426ba3: Unable to resolve constructor at 00426ba3 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00426c28: Failed to resolve varnode <Sreg>, index=6 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00426ecd: Unable to resolve constructor at 00426ecd (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 0042747b: Unable to resolve constructor at 0042747b (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00427500: Failed to resolve varnode <Sreg>, index=6 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 0042773d: Failed to resolve varnode <Sreg>, index=6 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 004277cd: Unable to resolve constructor at 004277cd (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00427911: Unable to resolve constructor at 00427911 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 004279f9: Unable to resolve constructor at 004279f9 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00427a7e: Failed to resolve varnode <Sreg>, index=6 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00427e60: Unable to resolve constructor at 00427e60 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 004280d2: Unable to resolve constructor at 004280d2 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00428157: Failed to resolve varnode <Sreg>, index=6 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00428312: Unable to resolve constructor at 00428312 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 004283c9: Unable to resolve constructor at 004283c9 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00428533: Unable to resolve constructor at 00428533 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00428640: Unable to resolve constructor at 00428640 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 004286c5: Failed to resolve varnode <Sreg>, index=6 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 004288f4: Unable to resolve constructor at 004288f4 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00428531: Unable to resolve constructor at 00428531 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00427ffe: Unable to resolve constructor at 00427ffe (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00427c81: Unable to resolve constructor at 00427c81 (DecompileCallback)  
+WARN  Decompiling 0042661d, pcode error at 00426f49: Unable to resolve constructor at 00426f49 (DecompileCallback)  
+INFO  ExportModule.java> exported 4000/7232 (GhidraScript)  
+INFO  ExportModule.java> exported 5000/7232 (GhidraScript)  
+INFO  ExportModule.java> exported 6000/7232 (GhidraScript)  
+INFO  ExportModule.java> exported 7000/7232 (GhidraScript)  
+INFO  ExportModule.java> EXPORT COMPLETE functions=7232 decompiled=7227 assembly_only=5 out=/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/setup-engine_exe__8e6361273d40 (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/extracted/installer-unpacked/setup-engine.exe (HeadlessAnalyzer)  
+INFO  -----------------------------------------------------
+    Call Convention ID                         0.000 secs
+    Call-Fixup Installer                       0.001 secs
+    Decompiler Parameter ID                    1.072 secs
+    Decompiler Switch Analysis                 0.000 secs
+    Function Start Search After Code           0.000 secs
+    Non-Returning Functions - Discovered       0.014 secs
+    Reference                                  0.001 secs
+    Scalar Operand References                  0.000 secs
+    Shared Return Calls                        0.001 secs
+    Stack                                      0.002 secs
+    Subroutine References                      0.000 secs
+    WindowsResourceReference                   0.218 secs
+    X86 Function Callee Purge                  0.001 secs
+    x86 Constant Reference Analyzer            0.002 secs
+-----------------------------------------------------
+     Total Time   1 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Post-analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/extracted/installer-unpacked/setup-engine.exe (HeadlessAnalyzer)  
+INFO  /setup-engine.exe: file created (rick) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /setup-engine.exe (analysis:/setup-engine.exe) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

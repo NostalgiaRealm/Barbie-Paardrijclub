@@ -1,0 +1,61 @@
+start	end	kind	label	evidence
+0041fdbb	0041fdda	bytes	DelphiTable_0041fdbb	dispatch-data.json: CMP EAX,7;JA default;JMP[EAX*4+0041fdbb] at0041fdab..0041fdba
+004043be	004043dd	bytes	DelphiTable_004043be	dispatch-data.json: Original00404371..004043b3 bounds both type indices0..17, maps through18-byte table0047b01c then8x8 byte table0047b030 (all values0..7), then CALL[ECX*4+004043be].
+00404536	00404545	bytes	DelphiTable_00404536	dispatch-data.json: CMP BL,4;JNC error at0040447c; floating operator path CALL[EBX*4+00404536]. Four3-byte x87/RET bodies immediately follow table.
+00405030	0040503f	bytes	DelphiTable_00405030	dispatch-data.json: Original exact sixteen hexadecimal digit characters; native indexed conversion table.
+004054c8	004054e7	bytes	DelphiTable_004054c8	dispatch-data.json: Four exact IEEE754 constants1,10,1e17,1e18; original floating conversion reads at004055db/004056ab/004056b3/004056bf. First1.0 is retained adjacent unused constant.
+004026f9	0040270c	bytes	DelphiTable_004026f9	dispatch-data.json: Native004026d0 adjusts runtime error number and reads byte table004026f9. Exact20 error bytes match independently recovered two installer runtime versions; following RET retained as code.
+004052c5	004052e4	bytes	DelphiTable_004052c5	dispatch-data.json: Original CreateFileA wrapper indexes eight4-byte entries with (FileMode&0x70)>>2; exact runtime table matches setup loader/uninstaller native readers.
+0040971c	0040973d	bytes	DelphiTable_0040971c	dispatch-data.json: Original decimal conversion constants10,100,1000,10000,80-bit1e18, x87control word and literalINF/NAN; directly referenced by native DIV,FILD,FIMUL and floating formatting paths.
+00408b18	00408b1b	bytes	DelphiTable_00408b18	dispatch-data.json: Exact NUL-terminated literal passed by original native instructions; all referring sites retained.
+00408b1c	00408b20	bytes	DelphiTable_00408b1c	dispatch-data.json: Exact NUL-terminated literal passed by original native instructions; all referring sites retained.
+00408b80	00408b81	bytes	DelphiTable_00408b80	dispatch-data.json: Exact NUL-terminated literal passed by original native instructions; all referring sites retained.
+00409250	00409251	bytes	DelphiTable_00409250	dispatch-data.json: Exact NUL-terminated literal passed by original native instructions; all referring sites retained.
+00429bb4	00429bb8	bytes	DelphiTable_00429bb4	dispatch-data.json: Exact NUL-terminated literal passed by original native instructions; all referring sites retained.
+0044e584	0044e586	bytes	DelphiTable_0044e584	dispatch-data.json: Exact NUL-terminated literal passed by original native instructions; all referring sites retained.
+0044f194	0044f196	bytes	DelphiTable_0044f194	dispatch-data.json: Exact NUL-terminated literal passed by original native instructions; all referring sites retained.
+004501bc	004501c0	bytes	DelphiTable_004501bc	dispatch-data.json: Exact NUL-terminated literal passed by original native instructions; all referring sites retained.
+00455ecc	00455ed0	bytes	DelphiTable_00455ecc	dispatch-data.json: Exact NUL-terminated literal passed by original native instructions; all referring sites retained.
+004565a0	004565a4	bytes	DelphiTable_004565a0	dispatch-data.json: Exact NUL-terminated literal passed by original native instructions; all referring sites retained.
+00460904	00460905	bytes	DelphiTable_00460904	dispatch-data.json: Exact NUL-terminated literal passed by original native instructions; all referring sites retained.
+00467f00	00467f04	bytes	DelphiTable_00467f00	dispatch-data.json: Exact NUL-terminated literal passed by original native instructions; all referring sites retained.
+00467f08	00467f0c	bytes	DelphiTable_00467f08	dispatch-data.json: Exact NUL-terminated literal passed by original native instructions; all referring sites retained.
+00412930	00412931	bytes	DelphiTable_00412930	dispatch-data.json: Exact NUL-terminated literal passed by original native instructions; all referring sites retained.
+00412934	00412935	bytes	DelphiTable_00412934	dispatch-data.json: Exact NUL-terminated literal passed by original native instructions; all referring sites retained.
+00412938	00412939	bytes	DelphiTable_00412938	dispatch-data.json: Exact NUL-terminated literal passed by original native instructions; all referring sites retained.
+0041293c	0041293d	bytes	DelphiTable_0041293c	dispatch-data.json: Exact NUL-terminated literal passed by original native instructions; all referring sites retained.
+0040924c	0040924c	bytes	DelphiTable_0040924c	dispatch-data.json: Exact NUL-terminated literal passed by original native instructions; all referring sites retained.
+0042e4dc	0042e4dc	bytes	DelphiTable_0042e4dc	dispatch-data.json: Exact NUL-terminated literal passed by original native instructions; all referring sites retained.
+0044e574	0044e574	bytes	DelphiTable_0044e574	dispatch-data.json: Exact NUL-terminated literal passed by original native instructions; all referring sites retained.
+0044f180	0044f180	bytes	DelphiTable_0044f180	dispatch-data.json: Exact NUL-terminated literal passed by original native instructions; all referring sites retained.
+00463924	00463924	bytes	DelphiTable_00463924	dispatch-data.json: Exact NUL-terminated literal passed by original native instructions; all referring sites retained.
+004588d4	004588d5	bytes	DelphiTable_004588d4	dispatch-data.json: Original native short-string comparison receives length1/NUL literal; exact same convention recovered independently in uninstaller.
+00469994	00469998	bytes	DelphiTable_00469994	dispatch-data.json: Native004698fc passes this mask with count5 to00402b04, which computes destination[i] &= ~mask[i] for exactlycount bytes.
+00405692	00405695	bytes	DelphiTable_00405692	dispatch-data.json: Native00405665/0040566d/00405674 selects length-prefixed literal;0040568b loads length then REP MOVSB copies exactly that many bytes.
+00405696	0040569a	bytes	DelphiTable_00405696	dispatch-data.json: Native00405665/0040566d/00405674 selects length-prefixed literal;0040568b loads length then REP MOVSB copies exactly that many bytes.
+0040569b	0040569f	bytes	DelphiTable_0040569b	dispatch-data.json: Native00405665/0040566d/00405674 selects length-prefixed literal;0040568b loads length then REP MOVSB copies exactly that many bytes.
+00434e50	00434e53	bytes	DelphiTable_00434e50	dispatch-data.json: Exact float32 value10000 read repeatedly by native floating conversion; previous function entry atsecond byte was speculative decoding.
+00438014	00438017	bytes	DelphiTable_00438014	dispatch-data.json: Exact float32 value10000 read repeatedly by native floating conversion; previous function entry atsecond byte was speculative decoding.
+0044982c	00449839	bytes	DelphiTable_0044982c	dispatch-data.json: Original UTF16 Button class literal referenced at00449804.
+0044d3d4	0044d3de	bytes	DelphiTable_0044d3d4	dispatch-data.json: Exact NUL-terminated original string in resource/registry-name table; actual absolute pointer occurrences retained.
+0044d3e0	0044d3eb	bytes	DelphiTable_0044d3e0	dispatch-data.json: Exact NUL-terminated original string in resource/registry-name table; actual absolute pointer occurrences retained.
+0044d3ec	0044d3f5	bytes	DelphiTable_0044d3ec	dispatch-data.json: Exact NUL-terminated original string in resource/registry-name table; actual absolute pointer occurrences retained.
+0044d3f8	0044d3ff	bytes	DelphiTable_0044d3f8	dispatch-data.json: Exact NUL-terminated original string in resource/registry-name table; actual absolute pointer occurrences retained.
+0044d400	0044d410	bytes	DelphiTable_0044d400	dispatch-data.json: Exact NUL-terminated original string in resource/registry-name table; actual absolute pointer occurrences retained.
+0044d414	0044d422	bytes	DelphiTable_0044d414	dispatch-data.json: Exact NUL-terminated original string in resource/registry-name table; actual absolute pointer occurrences retained.
+0044d424	0044d435	bytes	DelphiTable_0044d424	dispatch-data.json: Exact NUL-terminated original string in resource/registry-name table; actual absolute pointer occurrences retained.
+00454c68	00454c79	bytes	DelphiTable_00454c68	dispatch-data.json: Exact NUL-terminated original string in resource/registry-name table; actual absolute pointer occurrences retained.
+00454c7c	00454c8d	bytes	DelphiTable_00454c7c	dispatch-data.json: Exact NUL-terminated original string in resource/registry-name table; actual absolute pointer occurrences retained.
+00454c90	00454ca2	bytes	DelphiTable_00454c90	dispatch-data.json: Exact NUL-terminated original string in resource/registry-name table; actual absolute pointer occurrences retained.
+00454ca4	00454cae	bytes	DelphiTable_00454ca4	dispatch-data.json: Exact NUL-terminated original string in resource/registry-name table; actual absolute pointer occurrences retained.
+00454cb0	00454cc5	bytes	DelphiTable_00454cb0	dispatch-data.json: Exact NUL-terminated original string in resource/registry-name table; actual absolute pointer occurrences retained.
+00454cc8	00454cdb	bytes	DelphiTable_00454cc8	dispatch-data.json: Exact NUL-terminated original string in resource/registry-name table; actual absolute pointer occurrences retained.
+00454cdc	00454ce9	bytes	DelphiTable_00454cdc	dispatch-data.json: Exact NUL-terminated original string in resource/registry-name table; actual absolute pointer occurrences retained.
+004696bc	004696e5	bytes	DelphiTable_004696bc	dispatch-data.json: Exact NUL-terminated original string in resource/registry-name table; actual absolute pointer occurrences retained.
+004696e8	00469714	bytes	DelphiTable_004696e8	dispatch-data.json: Exact NUL-terminated original string in resource/registry-name table; actual absolute pointer occurrences retained.
+0040ea82	0040ea83	bytes	DelphiTable_0040ea82	dispatch-data.json: Exact zero bytes after parsed string before independently referenced code; Direct CALL0040e874 targets0040ea84 PUSH EBP prologue
+0041192a	0041192b	bytes	DelphiTable_0041192a	dispatch-data.json: Exact zero bytes after parsed string before independently referenced code; Direct CALL00411ad7 targets0041192c PUSH EBX entry
+0042a11f	0042a123	bytes	DelphiTable_0042a11f	dispatch-data.json: Exact zero bytes after parsed string before independently referenced code; TMemoStrings VMT virtual15 points0042a124 PUSH EBX/ESI/EDI
+00430302	00430303	bytes	DelphiTable_00430302	dispatch-data.json: Exact zero bytes after parsed string before independently referenced code; TPanel published Alignment setter pointer is00430304
+0044f4fe	0044f4ff	bytes	DelphiTable_0044f4fe	dispatch-data.json: Exact zero bytes after parsed string before independently referenced code; TNewDirectoryListBox VMT virtual25 points0044f500
+00457f65	00457f67	bytes	DelphiTable_00457f65	dispatch-data.json: Exact zero bytes after parsed string before independently referenced code; Direct CALL004580a1 and004581db target00457f68 PUSH EBP prologue

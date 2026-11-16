@@ -1,0 +1,219 @@
+{
+  "source": {
+    "type": "SCR ",
+    "id": 0,
+    "directory_type_order": 5,
+    "directory_member_order": 0,
+    "directory_entry_offset": 4199004,
+    "offset": 179536,
+    "size": 270,
+    "sha256": "fba5f60f1b37ad83f2f7eb04f3501c8f1c1bb18ff2077076757fb0ac09043381",
+    "name": "Croak",
+    "extracted_path": "original-game-decompiled/authored-content/archives/leapfrog/members/SCR_00000000.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/leapfrog.omt",
+    "archive_sha256": "3b62f2dc8e59774984218735c2b2d1ee5c084c6ce9101ce719bd696e95d44595"
+  },
+  "statements": [
+    {
+      "offset": 28,
+      "text": "var['r'] = (random_integer_1_to_n(3) - 1)",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 38,
+      "text": "delay_milliseconds(milliseconds=900)",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "900",
+            "literal": 900.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 56,
+      "text": "if not ((var['r'] == 0)): goto L0064",
+      "handler": "0x459e72",
+      "details": null
+    },
+    {
+      "offset": 92,
+      "text": "play_sound(wait=0, sound='smsplash', channel=-1, volume=-1, queue=0, preempt=0)",
+      "handler": "0x45b2fd",
+      "details": {
+        "call": "play_sound",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "sound": {
+            "text": "'smsplash'",
+            "literal": "smsplash",
+            "symbol": {
+              "index": 1,
+              "type": 1,
+              "name": "smsplash",
+              "offset": 213
+            }
+          },
+          "channel": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "volume": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "queue": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "preempt": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 98,
+      "text": "goto L00c4",
+      "handler": "0x459eaf",
+      "details": null
+    },
+    {
+      "offset": 116,
+      "text": "if not ((var['r'] == 1)): goto L00a0",
+      "handler": "0x459e72",
+      "details": null
+    },
+    {
+      "offset": 152,
+      "text": "play_sound(wait=0, sound='splash', channel=-1, volume=-1, queue=0, preempt=0)",
+      "handler": "0x45b2fd",
+      "details": {
+        "call": "play_sound",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "sound": {
+            "text": "'splash'",
+            "literal": "splash",
+            "symbol": {
+              "index": 2,
+              "type": 1,
+              "name": "splash",
+              "offset": 233
+            }
+          },
+          "channel": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "volume": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "queue": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "preempt": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 158,
+      "text": "goto L00c4",
+      "handler": "0x459eaf",
+      "details": null
+    },
+    {
+      "offset": 194,
+      "text": "play_sound(wait=0, sound='splash2', channel=-1, volume=-1, queue=0, preempt=0)",
+      "handler": "0x45b2fd",
+      "details": {
+        "call": "play_sound",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "sound": {
+            "text": "'splash2'",
+            "literal": "splash2",
+            "symbol": {
+              "index": 3,
+              "type": 1,
+              "name": "splash2",
+              "offset": 251
+            }
+          },
+          "channel": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "volume": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "queue": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "preempt": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    }
+  ],
+  "branches": [
+    {
+      "from": 56,
+      "to": 100
+    },
+    {
+      "from": 98,
+      "to": 196
+    },
+    {
+      "from": 116,
+      "to": 160
+    },
+    {
+      "from": 158,
+      "to": 196
+    }
+  ],
+  "source_anomalies": [],
+  "max_linear_expression_stack": 6,
+  "analysis_status": "static expression reconstruction; no runtime execution"
+}

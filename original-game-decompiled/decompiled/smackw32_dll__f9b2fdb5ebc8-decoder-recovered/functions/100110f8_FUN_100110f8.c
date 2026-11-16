@@ -1,0 +1,18 @@
+
+/* ==== FUN_100110f8 @ 100110f8 ==== 
+ * signature: undefined4 __fastcall FUN_100110f8(undefined4 param_1, undefined4 param_2)
+ * body: 100110f8-10011103
+ */
+
+undefined4 __fastcall FUN_100110f8(undefined4 param_1,undefined4 param_2)
+
+{
+  uint3 uVar1;
+  
+  uVar1 = (uint3)((uint)param_2 >> 8);
+  return CONCAT31(uVar1 >> 8 |
+                  (uint3)((uint)(CONCAT31(uVar1,(char)((uint)param_2 >> 8)) << 0x18) >> 8),
+                  (char)param_2);
+}
+
+

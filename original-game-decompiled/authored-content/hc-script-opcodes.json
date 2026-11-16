@@ -1,0 +1,1343 @@
+{
+  "summary": {
+    "script_count": 54,
+    "instruction_count": 2450,
+    "opcode_counts": {
+      "1": 766,
+      "2": 171,
+      "3": 471,
+      "4": 134,
+      "5": 129,
+      "8": 81,
+      "9": 90,
+      "13": 99,
+      "14": 15,
+      "15": 17,
+      "17": 1,
+      "19": 5,
+      "21": 20,
+      "25": 31,
+      "27": 3,
+      "29": 3,
+      "30": 1,
+      "31": 9,
+      "32": 3,
+      "36": 29,
+      "40": 2,
+      "43": 146,
+      "44": 5,
+      "49": 1,
+      "50": 3,
+      "51": 1,
+      "56": 7,
+      "62": 49,
+      "63": 5,
+      "87": 1,
+      "93": 89,
+      "95": 61,
+      "96": 2
+    },
+    "validation_errors": [],
+    "unnamed_reachable_opcodes": []
+  },
+  "handlers": [
+    {
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 2,
+      "label": "PUSH_INT16",
+      "handler_address": "0x459dda",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 3,
+      "label": "PUSH_SYMBOL_INDEX",
+      "handler_address": "0x459e1e",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 4,
+      "label": "LOAD_SYMBOL_FLOAT",
+      "handler_address": "0x459df4",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 5,
+      "label": "POP_FLOAT",
+      "handler_address": "0x459e3c",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 6,
+      "label": "NO_OPERATION_6",
+      "handler_address": "0x459ef2",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 7,
+      "label": "NO_OPERATION_7",
+      "handler_address": "0x459ef2",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 8,
+      "label": "JUMP_IF_ZERO_FROM_STACK",
+      "handler_address": "0x459e72",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 9,
+      "label": "JUMP_FROM_STACK",
+      "handler_address": "0x459eaf",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 10,
+      "label": "POP_FLOAT_10",
+      "handler_address": "0x459e4e",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 11,
+      "label": "POP_INT16",
+      "handler_address": "0x459e60",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 13,
+      "label": "ASSIGN_SYMBOL_FLOAT",
+      "handler_address": "0x459f5f",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 14,
+      "label": "ADD_FLOAT",
+      "handler_address": "0x459fa3",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 15,
+      "label": "SUBTRACT_FLOAT",
+      "handler_address": "0x459fd9",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 16,
+      "label": "MULTIPLY_FLOAT",
+      "handler_address": "0x45a00f",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 17,
+      "label": "DIVIDE_FLOAT",
+      "handler_address": "0x45a045",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 18,
+      "label": "INTEGER_REMAINDER",
+      "handler_address": "0x45a07b",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 19,
+      "label": "NEGATE_FLOAT",
+      "handler_address": "0x45a0c8",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 20,
+      "label": "NATIVE_MATH_007de960",
+      "handler_address": "0x45a0f0",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 21,
+      "label": "RANDOM_INTEGER_1_TO_N",
+      "handler_address": "0x45a12b",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 22,
+      "label": "SINE",
+      "handler_address": "0x45a172",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 23,
+      "label": "COSINE",
+      "handler_address": "0x45a19a",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 24,
+      "label": "SQRT",
+      "handler_address": "0x45a1c2",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 25,
+      "label": "EQUAL",
+      "handler_address": "0x45a1ea",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 26,
+      "label": "NOT_EQUAL",
+      "handler_address": "0x45a23b",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 27,
+      "label": "LOGICAL_OR",
+      "handler_address": "0x45a28c",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 28,
+      "label": "LOGICAL_AND",
+      "handler_address": "0x45a2f0",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 29,
+      "label": "LOGICAL_NOT",
+      "handler_address": "0x45a354",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 30,
+      "label": "GREATER_THAN",
+      "handler_address": "0x45a48e",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 31,
+      "label": "GREATER_OR_EQUAL",
+      "handler_address": "0x45a43d",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 32,
+      "label": "LESS_THAN",
+      "handler_address": "0x45a3ec",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 33,
+      "label": "LESS_OR_EQUAL",
+      "handler_address": "0x45a39b",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 36,
+      "label": "ASSIGN_STRING",
+      "handler_address": "0x45a591",
+      "dispatch_function": "0x45a570",
+      "table_address": "0x45a850",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 37,
+      "label": "CONCATENATE_STRINGS",
+      "handler_address": "0x45a5e7",
+      "dispatch_function": "0x45a570",
+      "table_address": "0x45a850",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 38,
+      "label": "FORMAT_NUMBER",
+      "handler_address": "0x45a68c",
+      "dispatch_function": "0x45a570",
+      "table_address": "0x45a850",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 39,
+      "label": "COMPARE_STRINGS",
+      "handler_address": "0x45a70f",
+      "dispatch_function": "0x45a570",
+      "table_address": "0x45a850",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 40,
+      "label": "COMPARE_STRINGS_IGNORE_CASE",
+      "handler_address": "0x45a7a6",
+      "dispatch_function": "0x45a570",
+      "table_address": "0x45a850",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 43,
+      "label": "START_ANIMATION_SEQUENCE",
+      "handler_address": "0x45a88f",
+      "dispatch_function": "0x45a870",
+      "table_address": "0x45aef4",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 44,
+      "label": "START_ANIMATION_AT_POSITION",
+      "handler_address": "0x45a8e9",
+      "dispatch_function": "0x45a870",
+      "table_address": "0x45aef4",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 45,
+      "label": "NATIVE_OP_45",
+      "handler_address": "0x45a96f",
+      "dispatch_function": "0x45a870",
+      "table_address": "0x45aef4",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 46,
+      "label": "NATIVE_OP_46",
+      "handler_address": "0x45aa7b",
+      "dispatch_function": "0x45a870",
+      "table_address": "0x45aef4",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 47,
+      "label": "NATIVE_OP_47",
+      "handler_address": "0x45a9f5",
+      "dispatch_function": "0x45a870",
+      "table_address": "0x45aef4",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 48,
+      "label": "NATIVE_OP_48",
+      "handler_address": "0x45aaea",
+      "dispatch_function": "0x45a870",
+      "table_address": "0x45aef4",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 49,
+      "label": "WAIT_FOR_ANIMATION",
+      "handler_address": "0x45ab85",
+      "dispatch_function": "0x45a870",
+      "table_address": "0x45aef4",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 50,
+      "label": "HIDE_ANIMATION",
+      "handler_address": "0x45add2",
+      "dispatch_function": "0x45a870",
+      "table_address": "0x45aef4",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 51,
+      "label": "REMOVE_ANIMATION",
+      "handler_address": "0x45ac03",
+      "dispatch_function": "0x45a870",
+      "table_address": "0x45aef4",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 52,
+      "label": "NATIVE_OP_52",
+      "handler_address": "0x45ac2f",
+      "dispatch_function": "0x45a870",
+      "table_address": "0x45aef4",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 53,
+      "label": "NATIVE_OP_53",
+      "handler_address": "0x45acca",
+      "dispatch_function": "0x45a870",
+      "table_address": "0x45aef4",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 54,
+      "label": "NATIVE_OP_54",
+      "handler_address": "0x45ad4f",
+      "dispatch_function": "0x45a870",
+      "table_address": "0x45aef4",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 55,
+      "label": "NATIVE_OP_55",
+      "handler_address": "0x45adbf",
+      "dispatch_function": "0x45a870",
+      "table_address": "0x45aef4",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 56,
+      "label": "ANIMATION_TRANSFORM_VTABLE_08",
+      "handler_address": "0x45adfe",
+      "dispatch_function": "0x45a870",
+      "table_address": "0x45aef4",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 57,
+      "label": "NATIVE_OP_57",
+      "handler_address": "0x45ae5f",
+      "dispatch_function": "0x45a870",
+      "table_address": "0x45aef4",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 60,
+      "label": "NATIVE_OP_60",
+      "handler_address": "0x45b21f",
+      "dispatch_function": "0x45b200",
+      "table_address": "0x45b534",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 61,
+      "label": "NATIVE_OP_61",
+      "handler_address": "0x45b2bb",
+      "dispatch_function": "0x45b200",
+      "table_address": "0x45b534",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 62,
+      "label": "PLAY_SOUND",
+      "handler_address": "0x45b2fd",
+      "dispatch_function": "0x45b200",
+      "table_address": "0x45b534",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 63,
+      "label": "WAIT_FOR_SOUND",
+      "handler_address": "0x45b399",
+      "dispatch_function": "0x45b200",
+      "table_address": "0x45b534",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 64,
+      "label": "NATIVE_OP_64",
+      "handler_address": "0x45b3c5",
+      "dispatch_function": "0x45b200",
+      "table_address": "0x45b534",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 65,
+      "label": "NATIVE_OP_65",
+      "handler_address": "0x45b3f1",
+      "dispatch_function": "0x45b200",
+      "table_address": "0x45b534",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 66,
+      "label": "NATIVE_OP_66",
+      "handler_address": "0x45b41b",
+      "dispatch_function": "0x45b200",
+      "table_address": "0x45b534",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 67,
+      "label": "NATIVE_OP_67",
+      "handler_address": "0x45b42e",
+      "dispatch_function": "0x45b200",
+      "table_address": "0x45b534",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 68,
+      "label": "NATIVE_OP_68",
+      "handler_address": "0x45b4c2",
+      "dispatch_function": "0x45b200",
+      "table_address": "0x45b534",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 69,
+      "label": "NATIVE_OP_69",
+      "handler_address": "0x45b4ee",
+      "dispatch_function": "0x45b200",
+      "table_address": "0x45b534",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 72,
+      "label": "NATIVE_OP_72",
+      "handler_address": "0x45af4f",
+      "dispatch_function": "0x45af30",
+      "table_address": "0x45b1d8",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 73,
+      "label": "NATIVE_OP_73",
+      "handler_address": "0x45af7b",
+      "dispatch_function": "0x45af30",
+      "table_address": "0x45b1d8",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 74,
+      "label": "NATIVE_OP_74",
+      "handler_address": "0x45afbf",
+      "dispatch_function": "0x45af30",
+      "table_address": "0x45b1d8",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 75,
+      "label": "NATIVE_OP_75",
+      "handler_address": "0x45b003",
+      "dispatch_function": "0x45af30",
+      "table_address": "0x45b1d8",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 76,
+      "label": "NATIVE_OP_76",
+      "handler_address": "0x45b047",
+      "dispatch_function": "0x45af30",
+      "table_address": "0x45b1d8",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 77,
+      "label": "NATIVE_OP_77",
+      "handler_address": "0x45b08b",
+      "dispatch_function": "0x45af30",
+      "table_address": "0x45b1d8",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 78,
+      "label": "NATIVE_OP_78",
+      "handler_address": "0x45b0cf",
+      "dispatch_function": "0x45af30",
+      "table_address": "0x45b1d8",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 79,
+      "label": "NATIVE_OP_79",
+      "handler_address": "0x45b0fb",
+      "dispatch_function": "0x45af30",
+      "table_address": "0x45b1d8",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 80,
+      "label": "NATIVE_OP_80",
+      "handler_address": "0x45b14d",
+      "dispatch_function": "0x45af30",
+      "table_address": "0x45b1d8",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 81,
+      "label": "NATIVE_OP_81",
+      "handler_address": "0x45b179",
+      "dispatch_function": "0x45af30",
+      "table_address": "0x45b1d8",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 84,
+      "label": "NATIVE_OP_84",
+      "handler_address": "0x45b581",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 85,
+      "label": "NATIVE_OP_85",
+      "handler_address": "0x45b5c5",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 86,
+      "label": "NATIVE_OP_86",
+      "handler_address": "0x45b5f1",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 87,
+      "label": "WAIT_FOR_SCRIPT",
+      "handler_address": "0x45b637",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 88,
+      "label": "NATIVE_OP_88",
+      "handler_address": "0x45b691",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 89,
+      "label": "NATIVE_OP_89",
+      "handler_address": "0x45b6bf",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 90,
+      "label": "NATIVE_OP_90",
+      "handler_address": "0x45b6d4",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 91,
+      "label": "NATIVE_OP_91",
+      "handler_address": "0x45b71a",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 92,
+      "label": "NATIVE_OP_92",
+      "handler_address": "0x45b665",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 93,
+      "label": "SEND_EVENT_TO_OWNER",
+      "handler_address": "0x45b746",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 94,
+      "label": "NATIVE_OP_94",
+      "handler_address": "0x45b774",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 95,
+      "label": "DELAY_MILLISECONDS",
+      "handler_address": "0x45b7a0",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 96,
+      "label": "APPLICATION_COMMAND_AND_YIELD",
+      "handler_address": "0x45b7cc",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions"
+    },
+    {
+      "opcode": 97,
+      "label": "NATIVE_OP_97",
+      "handler_address": "0x45b7fa",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 98,
+      "label": "NATIVE_OP_98",
+      "handler_address": "0x45b826",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 99,
+      "label": "NATIVE_OP_99",
+      "handler_address": "0x45b854",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 100,
+      "label": "NATIVE_OP_100",
+      "handler_address": "0x45b882",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    },
+    {
+      "opcode": 101,
+      "label": "NATIVE_OP_101",
+      "handler_address": "0x45b96c",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "native-handler-linked; semantic-name-pending"
+    }
+  ],
+  "scripts": [
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/appleW.omt",
+      "id": 0,
+      "name": "appleestop",
+      "instructions": 144,
+      "parsed_bytes": 1114,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/appleW/scripts/00000000.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/appleW.omt",
+      "id": 1,
+      "name": "slowdown",
+      "instructions": 11,
+      "parsed_bytes": 124,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/appleW/scripts/00000001.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/applesort.omt",
+      "id": 0,
+      "name": "flippers",
+      "instructions": 90,
+      "parsed_bytes": 582,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/applesort/scripts/00000000.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/carousel.omt",
+      "id": 0,
+      "name": "CarouselWalk",
+      "instructions": 136,
+      "parsed_bytes": 714,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/carousel/scripts/00000000.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/carousel.omt",
+      "id": 1,
+      "name": "Quilt",
+      "instructions": 0,
+      "parsed_bytes": 12,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/carousel/scripts/00000001.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/common.omt",
+      "id": 0,
+      "name": "Delay",
+      "instructions": 8,
+      "parsed_bytes": 76,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/common/scripts/00000000.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/common.omt",
+      "id": 1,
+      "name": "DelayVoice",
+      "instructions": 8,
+      "parsed_bytes": 81,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/common/scripts/00000001.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/common.omt",
+      "id": 2,
+      "name": "GameAmb",
+      "instructions": 40,
+      "parsed_bytes": 199,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/common/scripts/00000002.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/common.omt",
+      "id": 3,
+      "name": "preload",
+      "instructions": 37,
+      "parsed_bytes": 213,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/common/scripts/00000003.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/commonhd.omt",
+      "id": 0,
+      "name": "Delay",
+      "instructions": 8,
+      "parsed_bytes": 76,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/commonhd/scripts/00000000.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/commonhd.omt",
+      "id": 1,
+      "name": "DelayVoice",
+      "instructions": 8,
+      "parsed_bytes": 81,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/commonhd/scripts/00000001.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/commonhd.omt",
+      "id": 2,
+      "name": "GameAmb",
+      "instructions": 40,
+      "parsed_bytes": 199,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/commonhd/scripts/00000002.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/commonhd.omt",
+      "id": 3,
+      "name": "preload",
+      "instructions": 37,
+      "parsed_bytes": 213,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/commonhd/scripts/00000003.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/credits.omt",
+      "id": 0,
+      "name": "credits",
+      "instructions": 80,
+      "parsed_bytes": 399,
+      "trailing_bytes": 357,
+      "path": "original-game-decompiled/authored-content/archives/credits/scripts/00000000.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/hclogonode.omt",
+      "id": 0,
+      "name": "music",
+      "instructions": 21,
+      "parsed_bytes": 133,
+      "trailing_bytes": 3,
+      "path": "original-game-decompiled/authored-content/archives/hclogonode/scripts/00000000.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/leapfrog.omt",
+      "id": 0,
+      "name": "Croak",
+      "instructions": 44,
+      "parsed_bytes": 270,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/leapfrog/scripts/00000000.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/leapfrog.omt",
+      "id": 1,
+      "name": "Ducks",
+      "instructions": 109,
+      "parsed_bytes": 436,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/leapfrog/scripts/00000001.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/leapfrog.omt",
+      "id": 2,
+      "name": "delayJump",
+      "instructions": 15,
+      "parsed_bytes": 133,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/leapfrog/scripts/00000002.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/race.omt",
+      "id": 0,
+      "name": "raceabort",
+      "instructions": 34,
+      "parsed_bytes": 279,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/race/scripts/00000000.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/race.omt",
+      "id": 1,
+      "name": "raceabortgo",
+      "instructions": 34,
+      "parsed_bytes": 277,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/race/scripts/00000001.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/race.omt",
+      "id": 2,
+      "name": "racecjump",
+      "instructions": 14,
+      "parsed_bytes": 134,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/race/scripts/00000002.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/race.omt",
+      "id": 3,
+      "name": "racecrun",
+      "instructions": 10,
+      "parsed_bytes": 103,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/race/scripts/00000003.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/race.omt",
+      "id": 4,
+      "name": "racecstart",
+      "instructions": 16,
+      "parsed_bytes": 129,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/race/scripts/00000004.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/race.omt",
+      "id": 5,
+      "name": "racejump",
+      "instructions": 31,
+      "parsed_bytes": 250,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/race/scripts/00000005.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/race.omt",
+      "id": 6,
+      "name": "racerun",
+      "instructions": 27,
+      "parsed_bytes": 223,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/race/scripts/00000006.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/race.omt",
+      "id": 7,
+      "name": "racestart",
+      "instructions": 63,
+      "parsed_bytes": 471,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/race/scripts/00000007.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/tackroom.omt",
+      "id": 0,
+      "name": "TackRoom",
+      "instructions": 8,
+      "parsed_bytes": 88,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/tackroom/scripts/00000000.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/tackroom.omt",
+      "id": 1,
+      "name": "TackRoomHorseWalk",
+      "instructions": 115,
+      "parsed_bytes": 698,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/tackroom/scripts/00000001.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/tackroom.omt",
+      "id": 2,
+      "name": "TackRoomHorseWalkPal",
+      "instructions": 32,
+      "parsed_bytes": 196,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/tackroom/scripts/00000002.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/tackroom.omt",
+      "id": 3,
+      "name": "TackTour",
+      "instructions": 61,
+      "parsed_bytes": 337,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/tackroom/scripts/00000003.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 0,
+      "name": "ExcitedLook",
+      "instructions": 50,
+      "parsed_bytes": 341,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/00000000.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 1,
+      "name": "LookLeft",
+      "instructions": 50,
+      "parsed_bytes": 338,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/00000001.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 2,
+      "name": "M5Payoff",
+      "instructions": 74,
+      "parsed_bytes": 588,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/00000002.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 3,
+      "name": "PagerDelay",
+      "instructions": 52,
+      "parsed_bytes": 328,
+      "trailing_bytes": 109,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/00000003.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 4,
+      "name": "RunRight",
+      "instructions": 52,
+      "parsed_bytes": 413,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/00000004.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 5,
+      "name": "TMoment2",
+      "instructions": 67,
+      "parsed_bytes": 431,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/00000005.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 6,
+      "name": "WalkBack",
+      "instructions": 8,
+      "parsed_bytes": 94,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/00000006.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 7,
+      "name": "WalkLookLeft",
+      "instructions": 16,
+      "parsed_bytes": 141,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/00000007.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 8,
+      "name": "WellSquirrel",
+      "instructions": 37,
+      "parsed_bytes": 242,
+      "trailing_bytes": 168,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/00000008.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 9,
+      "name": "ambient",
+      "instructions": 94,
+      "parsed_bytes": 531,
+      "trailing_bytes": 513,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/00000009.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 10,
+      "name": "ambientwait",
+      "instructions": 2,
+      "parsed_bytes": 20,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/0000000a.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 11,
+      "name": "bridgeFrog",
+      "instructions": 20,
+      "parsed_bytes": 187,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/0000000b.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 12,
+      "name": "dismount",
+      "instructions": 52,
+      "parsed_bytes": 413,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/0000000c.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 13,
+      "name": "feedapple",
+      "instructions": 63,
+      "parsed_bytes": 429,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/0000000d.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 14,
+      "name": "horseamb",
+      "instructions": 78,
+      "parsed_bytes": 568,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/0000000e.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 15,
+      "name": "loadwalk",
+      "instructions": 6,
+      "parsed_bytes": 65,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/0000000f.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 16,
+      "name": "m6_rabbit",
+      "instructions": 11,
+      "parsed_bytes": 107,
+      "trailing_bytes": 105,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/00000010.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 17,
+      "name": "mount",
+      "instructions": 52,
+      "parsed_bytes": 410,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/00000011.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 18,
+      "name": "runleft",
+      "instructions": 52,
+      "parsed_bytes": 409,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/00000012.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 19,
+      "name": "runoff",
+      "instructions": 95,
+      "parsed_bytes": 686,
+      "trailing_bytes": 467,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/00000013.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 20,
+      "name": "runon",
+      "instructions": 43,
+      "parsed_bytes": 350,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/00000014.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 21,
+      "name": "walk",
+      "instructions": 113,
+      "parsed_bytes": 669,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/00000015.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+      "id": 22,
+      "name": "walkamb",
+      "instructions": 53,
+      "parsed_bytes": 271,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/00000016.json"
+    },
+    {
+      "archive": "original-game-decompiled/original/disc/Resources/yard.omt",
+      "id": 0,
+      "name": "intro",
+      "instructions": 29,
+      "parsed_bytes": 220,
+      "trailing_bytes": 0,
+      "path": "original-game-decompiled/authored-content/archives/yard/scripts/00000000.json"
+    }
+  ]
+}

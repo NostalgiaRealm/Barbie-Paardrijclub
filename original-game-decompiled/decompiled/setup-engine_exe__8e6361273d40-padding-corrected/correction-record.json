@@ -1,0 +1,34 @@
+{
+  "tag": "padding-corrected",
+  "inputs": {
+    "data": [
+      "inventory/delphi-engine-evidence/padding-ranges.tsv"
+    ],
+    "code": [],
+    "seeds": null
+  },
+  "log": "logs/ghidra/setup-engine_exe__8e6361273d40.padding-corrected.log",
+  "summary": {
+    "program": "setup-engine.exe",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "borlanddelphi",
+    "image_base": "00400000",
+    "ghidra_version": "12.1.4",
+    "functions": 5903,
+    "decompiled": 5890,
+    "assembly_only": 13,
+    "retried": 13,
+    "decompiled_with_fallback_style": 0,
+    "strings": 936,
+    "instructions": 134757,
+    "executable_bytes": 496128,
+    "executable_bytes_without_instructions": 107173,
+    "gap_padding_bytes": 870,
+    "gap_defined_data_bytes": 16749,
+    "gap_ambiguous_bytes": 7311,
+    "instruction_bytes_outside_functions": 28,
+    "unreachable_after_noreturn_regions": 0,
+    "unreachable_after_noreturn_bytes": 0,
+    "error_bookmarks": 89
+  }
+}

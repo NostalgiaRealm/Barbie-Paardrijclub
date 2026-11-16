@@ -1,0 +1,45 @@
+
+/* ==== FUN_0042b140 @ 0042b140 ==== 
+ * signature: undefined __register FUN_0042b140(int * param_1)
+ * body: 0042b140-0042b1ae
+ */
+
+void FUN_0042b140(int *param_1)
+
+{
+  int iVar1;
+  int iVar2;
+  HWND pHVar3;
+  HWND pHVar4;
+  int iVar5;
+  int iVar6;
+  UINT UVar7;
+  
+  iVar1 = (**(code **)(*(int *)param_1[0x3f] + 0x10))();
+  if (param_1[0x44] < iVar1) {
+    iVar1 = param_1[0x44];
+  }
+  if (iVar1 < 1) {
+    iVar1 = 1;
+  }
+  UVar7 = 0x9e;
+  iVar2 = TComboBox_get_ItemHeight(param_1);
+  iVar2 = iVar2 * iVar1 + param_1[0xc] + 2;
+  iVar1 = param_1[0xb];
+  iVar6 = 0;
+  iVar5 = 0;
+  pHVar4 = (HWND)0x0;
+  pHVar3 = (HWND)FUN_004186b4(param_1);
+  SetWindowPos(pHVar3,pHVar4,iVar5,iVar6,iVar1,iVar2,UVar7);
+  UVar7 = 0x5f;
+  iVar6 = 0;
+  iVar5 = 0;
+  iVar2 = 0;
+  iVar1 = 0;
+  pHVar4 = (HWND)0x0;
+  pHVar3 = (HWND)FUN_004186b4(param_1);
+  SetWindowPos(pHVar3,pHVar4,iVar1,iVar2,iVar5,iVar6,UVar7);
+  return;
+}
+
+

@@ -1,0 +1,865 @@
+{
+  "input_sha256": "8e6361273d4023693458b7d722633f243ad16f1efc0ee2c7e02f17a54794bb0a",
+  "ranges": [
+    {
+      "start": "0041fdbb",
+      "end_exclusive": "0041fddb",
+      "kind": "bounded_dispatch_pointers",
+      "bytes": "dbfd4100edfd4100fdfd410016fe41002ffe41003efe410053fe41005efe4100",
+      "targets": [
+        "0041fddb",
+        "0041fded",
+        "0041fdfd",
+        "0041fe16",
+        "0041fe2f",
+        "0041fe3e",
+        "0041fe53",
+        "0041fe5e"
+      ],
+      "evidence": "CMP EAX,7;JA default;JMP[EAX*4+0041fdbb] at0041fdab..0041fdba"
+    },
+    {
+      "start": "004043be",
+      "end_exclusive": "004043de",
+      "kind": "bounded_dispatch_pointers",
+      "bytes": "de434000e7434000f44340007c444000ad44400052454000644540008d454000",
+      "targets": [
+        "004043de",
+        "004043e7",
+        "004043f4",
+        "0040447c",
+        "004044ad",
+        "00404552",
+        "00404564",
+        "0040458d"
+      ],
+      "evidence": "Original00404371..004043b3 bounds both type indices0..17, maps through18-byte table0047b01c then8x8 byte table0047b030 (all values0..7), then CALL[ECX*4+004043be]."
+    },
+    {
+      "start": "00404536",
+      "end_exclusive": "00404546",
+      "kind": "bounded_dispatch_pointers",
+      "bytes": "46454000494540004c4540004f454000",
+      "targets": [
+        "00404546",
+        "00404549",
+        "0040454c",
+        "0040454f"
+      ],
+      "evidence": "CMP BL,4;JNC error at0040447c; floating operator path CALL[EBX*4+00404536]. Four3-byte x87/RET bodies immediately follow table."
+    },
+    {
+      "start": "00405030",
+      "end_exclusive": "00405040",
+      "kind": "hex_digit_lookup",
+      "bytes": "30313233343536373839414243444546",
+      "evidence": "Original exact sixteen hexadecimal digit characters; native indexed conversion table."
+    },
+    {
+      "start": "004054c8",
+      "end_exclusive": "004054e8",
+      "kind": "double_constants",
+      "bytes": "000000000000f03f000000000000244000a0d8855734764300c84e676dc1ab43",
+      "evidence": "Four exact IEEE754 constants1,10,1e17,1e18; original floating conversion reads at004055db/004056ab/004056b3/004056bf. First1.0 is retained adjacent unused constant."
+    },
+    {
+      "start": "004026f9",
+      "end_exclusive": "0040270d",
+      "kind": "runtime_error_map",
+      "bytes": "cbccc8c9d7cfc8cdcedbd8cad9dadcdddedfe0e1",
+      "evidence": "Native004026d0 adjusts runtime error number and reads byte table004026f9. Exact20 error bytes match independently recovered two installer runtime versions; following RET retained as code."
+    },
+    {
+      "start": "004052c5",
+      "end_exclusive": "004052e5",
+      "kind": "file_share_mode_table",
+      "bytes": "0300000000000000010000000200000003000000000000000000000000000000",
+      "evidence": "Original CreateFileA wrapper indexes eight4-byte entries with (FileMode&0x70)>>2; exact runtime table matches setup loader/uninstaller native readers."
+    },
+    {
+      "start": "0040971c",
+      "end_exclusive": "0040973e",
+      "kind": "numeric_conversion_constants",
+      "bytes": "0a00000064000000e803000010270000000040763a6b0bde3a403f13494e464e414e",
+      "evidence": "Original decimal conversion constants10,100,1000,10000,80-bit1e18, x87control word and literalINF/NAN; directly referenced by native DIV,FILD,FIMUL and floating formatting paths."
+    },
+    {
+      "start": "00408b18",
+      "end_exclusive": "00408b1c",
+      "kind": "native_string_literal",
+      "bytes": "412f5000",
+      "text": "A/P",
+      "references": [
+        {
+          "from_address": "0040898f",
+          "from_function": "004085d0",
+          "to_address": "00408b18",
+          "ref_type": "PARAM",
+          "to_symbol": "DelphiKnownData_00408b18"
+        }
+      ],
+      "evidence": "Exact NUL-terminated literal passed by original native instructions; all referring sites retained."
+    },
+    {
+      "start": "00408b1c",
+      "end_exclusive": "00408b21",
+      "kind": "native_string_literal",
+      "bytes": "414d504d00",
+      "text": "AMPM",
+      "references": [
+        {
+          "from_address": "004089c8",
+          "from_function": "004085d0",
+          "to_address": "00408b1c",
+          "ref_type": "PARAM",
+          "to_symbol": "DelphiKnownData_00408b18[4]"
+        }
+      ],
+      "evidence": "Exact NUL-terminated literal passed by original native instructions; all referring sites retained."
+    },
+    {
+      "start": "00408b80",
+      "end_exclusive": "00408b82",
+      "kind": "native_string_literal",
+      "bytes": "4300",
+      "text": "C",
+      "references": [
+        {
+          "from_address": "00408b57",
+          "from_function": "00408b28",
+          "to_address": "00408b80",
+          "ref_type": "PARAM",
+          "to_symbol": "DelphiKnownData_00408b80"
+        }
+      ],
+      "evidence": "Exact NUL-terminated literal passed by original native instructions; all referring sites retained."
+    },
+    {
+      "start": "00409250",
+      "end_exclusive": "00409252",
+      "kind": "native_string_literal",
+      "bytes": "2e00",
+      "text": ".",
+      "references": [
+        {
+          "from_address": "00409149",
+          "from_function": "004090d0",
+          "to_address": "00409250",
+          "ref_type": "DATA",
+          "to_symbol": "DelphiKnownData_00409250"
+        },
+        {
+          "from_address": "004091c3",
+          "from_function": "004090d0",
+          "to_address": "00409250",
+          "ref_type": "DATA",
+          "to_symbol": "DelphiKnownData_00409250"
+        }
+      ],
+      "evidence": "Exact NUL-terminated literal passed by original native instructions; all referring sites retained."
+    },
+    {
+      "start": "00429bb4",
+      "end_exclusive": "00429bb9",
+      "kind": "native_string_literal",
+      "bytes": "4544495400",
+      "text": "EDIT",
+      "references": [
+        {
+          "from_address": "00429b0f",
+          "from_function": "00429b00",
+          "to_address": "00429bb4",
+          "ref_type": "PARAM",
+          "to_symbol": "DelphiKnownData_00429bb4"
+        }
+      ],
+      "evidence": "Exact NUL-terminated literal passed by original native instructions; all referring sites retained."
+    },
+    {
+      "start": "0044e584",
+      "end_exclusive": "0044e587",
+      "kind": "native_string_literal",
+      "bytes": "393500",
+      "text": "95",
+      "references": [
+        {
+          "from_address": "0044e407",
+          "from_function": "0044e1f8",
+          "to_address": "0044e584",
+          "ref_type": "PARAM",
+          "to_symbol": "DelphiKnownData_0044e584"
+        }
+      ],
+      "evidence": "Exact NUL-terminated literal passed by original native instructions; all referring sites retained."
+    },
+    {
+      "start": "0044f194",
+      "end_exclusive": "0044f197",
+      "kind": "native_string_literal",
+      "bytes": "393500",
+      "text": "95",
+      "references": [
+        {
+          "from_address": "0044f01a",
+          "from_function": "0044ee54",
+          "to_address": "0044f194",
+          "ref_type": "PARAM",
+          "to_symbol": "DelphiKnownData_0044f194"
+        }
+      ],
+      "evidence": "Exact NUL-terminated literal passed by original native instructions; all referring sites retained."
+    },
+    {
+      "start": "004501bc",
+      "end_exclusive": "004501c1",
+      "kind": "native_string_literal",
+      "bytes": "6f70656e00",
+      "text": "open",
+      "references": [
+        {
+          "from_address": "00450186",
+          "from_function": "004500bc",
+          "to_address": "004501bc",
+          "ref_type": "DATA",
+          "to_symbol": "DelphiKnownData_004501bc"
+        }
+      ],
+      "evidence": "Exact NUL-terminated literal passed by original native instructions; all referring sites retained."
+    },
+    {
+      "start": "00455ecc",
+      "end_exclusive": "00455ed1",
+      "kind": "native_string_literal",
+      "bytes": "6f70656e00",
+      "text": "open",
+      "references": [
+        {
+          "from_address": "00455e83",
+          "from_function": "00455e14",
+          "to_address": "00455ecc",
+          "ref_type": "DATA",
+          "to_symbol": "DelphiKnownData_00455ecc"
+        }
+      ],
+      "evidence": "Exact NUL-terminated literal passed by original native instructions; all referring sites retained."
+    },
+    {
+      "start": "004565a0",
+      "end_exclusive": "004565a5",
+      "kind": "native_string_literal",
+      "bytes": "5c3f3f5c00",
+      "text": "\\??\\",
+      "references": [
+        {
+          "from_address": "004564de",
+          "from_function": "00456470",
+          "to_address": "004565a0",
+          "ref_type": "PARAM",
+          "to_symbol": "DelphiKnownData_00456584[28]"
+        }
+      ],
+      "evidence": "Exact NUL-terminated literal passed by original native instructions; all referring sites retained."
+    },
+    {
+      "start": "00460904",
+      "end_exclusive": "00460906",
+      "kind": "native_string_literal",
+      "bytes": "5c00",
+      "text": "\\",
+      "references": [
+        {
+          "from_address": "00460842",
+          "from_function": "004607e4",
+          "to_address": "00460904",
+          "ref_type": "DATA",
+          "to_symbol": "DelphiKnownData_00460904"
+        },
+        {
+          "from_address": "004608b5",
+          "from_function": "004607e4",
+          "to_address": "00460904",
+          "ref_type": "DATA",
+          "to_symbol": "DelphiKnownData_00460904"
+        }
+      ],
+      "evidence": "Exact NUL-terminated literal passed by original native instructions; all referring sites retained."
+    },
+    {
+      "start": "00467f00",
+      "end_exclusive": "00467f05",
+      "kind": "native_string_literal",
+      "bytes": "7265673a00",
+      "text": "reg:",
+      "references": [
+        {
+          "from_address": "00467abb",
+          "from_function": "004676a4",
+          "to_address": "00467f00",
+          "ref_type": "PARAM",
+          "to_symbol": "DelphiKnownData_00467f00"
+        }
+      ],
+      "evidence": "Exact NUL-terminated literal passed by original native instructions; all referring sites retained."
+    },
+    {
+      "start": "00467f08",
+      "end_exclusive": "00467f0d",
+      "kind": "native_string_literal",
+      "bytes": "696e693a00",
+      "text": "ini:",
+      "references": [
+        {
+          "from_address": "00467aeb",
+          "from_function": "004676a4",
+          "to_address": "00467f08",
+          "ref_type": "PARAM",
+          "to_symbol": "DelphiKnownData_00467f08"
+        }
+      ],
+      "evidence": "Exact NUL-terminated literal passed by original native instructions; all referring sites retained."
+    },
+    {
+      "start": "00412930",
+      "end_exclusive": "00412932",
+      "kind": "native_string_literal",
+      "bytes": "2400",
+      "text": "$",
+      "references": [
+        {
+          "from_address": "004128d1",
+          "from_function": "0041286c",
+          "to_address": "00412930",
+          "ref_type": "PARAM",
+          "to_symbol": "DelphiKnownData_00412930"
+        }
+      ],
+      "evidence": "Exact NUL-terminated literal passed by original native instructions; all referring sites retained."
+    },
+    {
+      "start": "00412934",
+      "end_exclusive": "00412936",
+      "kind": "native_string_literal",
+      "bytes": "4000",
+      "text": "@",
+      "references": [
+        {
+          "from_address": "004128e6",
+          "from_function": "0041286c",
+          "to_address": "00412934",
+          "ref_type": "PARAM",
+          "to_symbol": "DelphiKnownData_00412934"
+        }
+      ],
+      "evidence": "Exact NUL-terminated literal passed by original native instructions; all referring sites retained."
+    },
+    {
+      "start": "00412938",
+      "end_exclusive": "0041293a",
+      "kind": "native_string_literal",
+      "bytes": "2300",
+      "text": "#",
+      "references": [
+        {
+          "from_address": "004128fb",
+          "from_function": "0041286c",
+          "to_address": "00412938",
+          "ref_type": "PARAM",
+          "to_symbol": "DelphiKnownData_00412938"
+        }
+      ],
+      "evidence": "Exact NUL-terminated literal passed by original native instructions; all referring sites retained."
+    },
+    {
+      "start": "0041293c",
+      "end_exclusive": "0041293e",
+      "kind": "native_string_literal",
+      "bytes": "3b00",
+      "text": ";",
+      "references": [
+        {
+          "from_address": "00412909",
+          "from_function": "0041286c",
+          "to_address": "0041293c",
+          "ref_type": "PARAM",
+          "to_symbol": "DelphiKnownData_0041293c"
+        }
+      ],
+      "evidence": "Exact NUL-terminated literal passed by original native instructions; all referring sites retained."
+    },
+    {
+      "start": "0040924c",
+      "end_exclusive": "0040924d",
+      "kind": "native_string_literal",
+      "bytes": "00",
+      "text": "",
+      "references": [
+        {
+          "from_address": "00409113",
+          "from_function": "004090d0",
+          "to_address": "0040924c",
+          "ref_type": "DATA",
+          "to_symbol": "DAT_0040924c"
+        },
+        {
+          "from_address": "00409118",
+          "from_function": "004090d0",
+          "to_address": "0040924c",
+          "ref_type": "DATA",
+          "to_symbol": "DAT_0040924c"
+        }
+      ],
+      "evidence": "Exact NUL-terminated literal passed by original native instructions; all referring sites retained."
+    },
+    {
+      "start": "0042e4dc",
+      "end_exclusive": "0042e4dd",
+      "kind": "native_string_literal",
+      "bytes": "00",
+      "text": "",
+      "references": [
+        {
+          "from_address": "0042e3e4",
+          "from_function": "0042e344",
+          "to_address": "0042e4dc",
+          "ref_type": "PARAM",
+          "to_symbol": "DAT_0042e4dc"
+        }
+      ],
+      "evidence": "Exact NUL-terminated literal passed by original native instructions; all referring sites retained."
+    },
+    {
+      "start": "0044e574",
+      "end_exclusive": "0044e575",
+      "kind": "native_string_literal",
+      "bytes": "00",
+      "text": "",
+      "references": [
+        {
+          "from_address": "0044e260",
+          "from_function": "0044e1f8",
+          "to_address": "0044e574",
+          "ref_type": "DATA",
+          "to_symbol": "DAT_0044e574"
+        }
+      ],
+      "evidence": "Exact NUL-terminated literal passed by original native instructions; all referring sites retained."
+    },
+    {
+      "start": "0044f180",
+      "end_exclusive": "0044f181",
+      "kind": "native_string_literal",
+      "bytes": "00",
+      "text": "",
+      "references": [
+        {
+          "from_address": "0044ee80",
+          "from_function": "0044ee54",
+          "to_address": "0044f180",
+          "ref_type": "DATA",
+          "to_symbol": "DAT_0044f180"
+        }
+      ],
+      "evidence": "Exact NUL-terminated literal passed by original native instructions; all referring sites retained."
+    },
+    {
+      "start": "00463924",
+      "end_exclusive": "00463925",
+      "kind": "native_string_literal",
+      "bytes": "00",
+      "text": "",
+      "references": [
+        {
+          "from_address": "00463898",
+          "from_function": "00463840",
+          "to_address": "00463924",
+          "ref_type": "PARAM",
+          "to_symbol": "DAT_00463924"
+        }
+      ],
+      "evidence": "Exact NUL-terminated literal passed by original native instructions; all referring sites retained."
+    },
+    {
+      "start": "004588d4",
+      "end_exclusive": "004588d6",
+      "kind": "short_string_literal",
+      "bytes": "0100",
+      "references": [
+        {
+          "from_address": "004584f3",
+          "from_function": "00457fbd",
+          "to_address": "004588d4",
+          "ref_type": "PARAM",
+          "to_symbol": "DelphiKnownData_004588d4"
+        },
+        {
+          "from_address": "0045855f",
+          "from_function": "00457fbd",
+          "to_address": "004588d4",
+          "ref_type": "PARAM",
+          "to_symbol": "DelphiKnownData_004588d4"
+        }
+      ],
+      "evidence": "Original native short-string comparison receives length1/NUL literal; exact same convention recovered independently in uninstaller."
+    },
+    {
+      "start": "00469994",
+      "end_exclusive": "00469999",
+      "kind": "bitset_subtraction_mask",
+      "bytes": "0001000000",
+      "evidence": "Native004698fc passes this mask with count5 to00402b04, which computes destination[i] &= ~mask[i] for exactlycount bytes."
+    },
+    {
+      "start": "00405692",
+      "end_exclusive": "00405696",
+      "kind": "short_float_format_literal",
+      "bytes": "034e616e",
+      "evidence": "Native00405665/0040566d/00405674 selects length-prefixed literal;0040568b loads length then REP MOVSB copies exactly that many bytes."
+    },
+    {
+      "start": "00405696",
+      "end_exclusive": "0040569b",
+      "kind": "short_float_format_literal",
+      "bytes": "042b496e66",
+      "evidence": "Native00405665/0040566d/00405674 selects length-prefixed literal;0040568b loads length then REP MOVSB copies exactly that many bytes."
+    },
+    {
+      "start": "0040569b",
+      "end_exclusive": "004056a0",
+      "kind": "short_float_format_literal",
+      "bytes": "042d496e66",
+      "evidence": "Native00405665/0040566d/00405674 selects length-prefixed literal;0040568b loads length then REP MOVSB copies exactly that many bytes."
+    },
+    {
+      "start": "00434e50",
+      "end_exclusive": "00434e54",
+      "kind": "float_conversion_constant",
+      "bytes": "00401c46",
+      "references": [
+        {
+          "from_address": "00434d67",
+          "from_function": "00434cc4",
+          "to_address": "00434e50",
+          "ref_type": "READ",
+          "to_symbol": "DAT_00434e50"
+        },
+        {
+          "from_address": "00434d81",
+          "from_function": "00434cc4",
+          "to_address": "00434e50",
+          "ref_type": "READ",
+          "to_symbol": "DAT_00434e50"
+        },
+        {
+          "from_address": "00434d9b",
+          "from_function": "00434cc4",
+          "to_address": "00434e50",
+          "ref_type": "READ",
+          "to_symbol": "DAT_00434e50"
+        },
+        {
+          "from_address": "00434dac",
+          "from_function": "00434cc4",
+          "to_address": "00434e50",
+          "ref_type": "READ",
+          "to_symbol": "DAT_00434e50"
+        },
+        {
+          "from_address": "00434dba",
+          "from_function": "00434cc4",
+          "to_address": "00434e50",
+          "ref_type": "READ",
+          "to_symbol": "DAT_00434e50"
+        },
+        {
+          "from_address": "00434dc8",
+          "from_function": "00434cc4",
+          "to_address": "00434e50",
+          "ref_type": "READ",
+          "to_symbol": "DAT_00434e50"
+        },
+        {
+          "from_address": "00434dd6",
+          "from_function": "00434cc4",
+          "to_address": "00434e50",
+          "ref_type": "READ",
+          "to_symbol": "DAT_00434e50"
+        },
+        {
+          "from_address": "00434de4",
+          "from_function": "00434cc4",
+          "to_address": "00434e50",
+          "ref_type": "READ",
+          "to_symbol": "DAT_00434e50"
+        },
+        {
+          "from_address": "00434df2",
+          "from_function": "00434cc4",
+          "to_address": "00434e50",
+          "ref_type": "READ",
+          "to_symbol": "DAT_00434e50"
+        }
+      ],
+      "evidence": "Exact float32 value10000 read repeatedly by native floating conversion; previous function entry atsecond byte was speculative decoding."
+    },
+    {
+      "start": "00438014",
+      "end_exclusive": "00438018",
+      "kind": "float_conversion_constant",
+      "bytes": "00401c46",
+      "references": [
+        {
+          "from_address": "0043694b",
+          "from_function": "00436628",
+          "to_address": "00438014",
+          "ref_type": "READ",
+          "to_symbol": "DAT_00438014"
+        },
+        {
+          "from_address": "00436cf1",
+          "from_function": "00436628",
+          "to_address": "00438014",
+          "ref_type": "READ",
+          "to_symbol": "DAT_00438014"
+        },
+        {
+          "from_address": "004370e7",
+          "from_function": "00436628",
+          "to_address": "00438014",
+          "ref_type": "READ",
+          "to_symbol": "DAT_00438014"
+        },
+        {
+          "from_address": "00437467",
+          "from_function": "00436628",
+          "to_address": "00438014",
+          "ref_type": "READ",
+          "to_symbol": "DAT_00438014"
+        },
+        {
+          "from_address": "00437865",
+          "from_function": "00436628",
+          "to_address": "00438014",
+          "ref_type": "READ",
+          "to_symbol": "DAT_00438014"
+        },
+        {
+          "from_address": "00437c73",
+          "from_function": "00436628",
+          "to_address": "00438014",
+          "ref_type": "READ",
+          "to_symbol": "DAT_00438014"
+        }
+      ],
+      "evidence": "Exact float32 value10000 read repeatedly by native floating conversion; previous function entry atsecond byte was speculative decoding."
+    },
+    {
+      "start": "0044982c",
+      "end_exclusive": "0044983a",
+      "kind": "wide_class_name",
+      "bytes": "42007500740074006f006e000000",
+      "evidence": "Original UTF16 Button class literal referenced at00449804."
+    },
+    {
+      "start": "0044d3d4",
+      "end_exclusive": "0044d3df",
+      "kind": "referenced_string_table_member",
+      "bytes": "4e46435f464c4f50505900",
+      "pointer_occurrences": [
+        "0047b8f4"
+      ],
+      "evidence": "Exact NUL-terminated original string in resource/registry-name table; actual absolute pointer occurrences retained."
+    },
+    {
+      "start": "0044d3e0",
+      "end_exclusive": "0044d3ec",
+      "kind": "referenced_string_table_member",
+      "bytes": "4e46435f4e4554574f524b00",
+      "pointer_occurrences": [
+        "0047b8fc"
+      ],
+      "evidence": "Exact NUL-terminated original string in resource/registry-name table; actual absolute pointer occurrences retained."
+    },
+    {
+      "start": "0044d3ec",
+      "end_exclusive": "0044d3f6",
+      "kind": "referenced_string_table_member",
+      "bytes": "4e46435f4344524f4d00",
+      "pointer_occurrences": [
+        "0047b900"
+      ],
+      "evidence": "Exact NUL-terminated original string in resource/registry-name table; actual absolute pointer occurrences retained."
+    },
+    {
+      "start": "0044d3f8",
+      "end_exclusive": "0044d400",
+      "kind": "referenced_string_table_member",
+      "bytes": "4e46435f52414d00",
+      "pointer_occurrences": [
+        "0047b904"
+      ],
+      "evidence": "Exact NUL-terminated original string in resource/registry-name table; actual absolute pointer occurrences retained."
+    },
+    {
+      "start": "0044d400",
+      "end_exclusive": "0044d411",
+      "kind": "referenced_string_table_member",
+      "bytes": "4e46435f434c4f534544464f4c44455200",
+      "pointer_occurrences": [
+        "0047b908"
+      ],
+      "evidence": "Exact NUL-terminated original string in resource/registry-name table; actual absolute pointer occurrences retained."
+    },
+    {
+      "start": "0044d414",
+      "end_exclusive": "0044d423",
+      "kind": "referenced_string_table_member",
+      "bytes": "4e46435f4f50454e464f4c44455200",
+      "pointer_occurrences": [
+        "0047b90c"
+      ],
+      "evidence": "Exact NUL-terminated original string in resource/registry-name table; actual absolute pointer occurrences retained."
+    },
+    {
+      "start": "0044d424",
+      "end_exclusive": "0044d436",
+      "kind": "referenced_string_table_member",
+      "bytes": "4e46435f43555252454e54464f4c44455200",
+      "pointer_occurrences": [
+        "0047b910"
+      ],
+      "evidence": "Exact NUL-terminated original string in resource/registry-name table; actual absolute pointer occurrences retained."
+    },
+    {
+      "start": "00454c68",
+      "end_exclusive": "00454c7a",
+      "kind": "referenced_string_table_member",
+      "bytes": "484b45595f434c41535345535f524f4f5400",
+      "pointer_occurrences": [
+        "0047cf20"
+      ],
+      "evidence": "Exact NUL-terminated original string in resource/registry-name table; actual absolute pointer occurrences retained."
+    },
+    {
+      "start": "00454c7c",
+      "end_exclusive": "00454c8e",
+      "kind": "referenced_string_table_member",
+      "bytes": "484b45595f43555252454e545f5553455200",
+      "pointer_occurrences": [
+        "0047cf24"
+      ],
+      "evidence": "Exact NUL-terminated original string in resource/registry-name table; actual absolute pointer occurrences retained."
+    },
+    {
+      "start": "00454c90",
+      "end_exclusive": "00454ca3",
+      "kind": "referenced_string_table_member",
+      "bytes": "484b45595f4c4f43414c5f4d414348494e4500",
+      "pointer_occurrences": [
+        "0047cf28"
+      ],
+      "evidence": "Exact NUL-terminated original string in resource/registry-name table; actual absolute pointer occurrences retained."
+    },
+    {
+      "start": "00454ca4",
+      "end_exclusive": "00454caf",
+      "kind": "referenced_string_table_member",
+      "bytes": "484b45595f555345525300",
+      "pointer_occurrences": [
+        "0047cf2c"
+      ],
+      "evidence": "Exact NUL-terminated original string in resource/registry-name table; actual absolute pointer occurrences retained."
+    },
+    {
+      "start": "00454cb0",
+      "end_exclusive": "00454cc6",
+      "kind": "referenced_string_table_member",
+      "bytes": "484b45595f504552464f524d414e43455f4441544100",
+      "pointer_occurrences": [
+        "0047cf30"
+      ],
+      "evidence": "Exact NUL-terminated original string in resource/registry-name table; actual absolute pointer occurrences retained."
+    },
+    {
+      "start": "00454cc8",
+      "end_exclusive": "00454cdc",
+      "kind": "referenced_string_table_member",
+      "bytes": "484b45595f43555252454e545f434f4e46494700",
+      "pointer_occurrences": [
+        "0047cf34"
+      ],
+      "evidence": "Exact NUL-terminated original string in resource/registry-name table; actual absolute pointer occurrences retained."
+    },
+    {
+      "start": "00454cdc",
+      "end_exclusive": "00454cea",
+      "kind": "referenced_string_table_member",
+      "bytes": "484b45595f44594e5f4441544100",
+      "pointer_occurrences": [
+        "0047cf38"
+      ],
+      "evidence": "Exact NUL-terminated original string in resource/registry-name table; actual absolute pointer occurrences retained."
+    },
+    {
+      "start": "004696bc",
+      "end_exclusive": "004696e6",
+      "kind": "referenced_string_table_member",
+      "bytes": "536f6674776172655c4d6963726f736f66745c57696e646f77735c43757272656e7456657273696f6e00",
+      "pointer_occurrences": [
+        "0047d13c"
+      ],
+      "evidence": "Exact NUL-terminated original string in resource/registry-name table; actual absolute pointer occurrences retained."
+    },
+    {
+      "start": "004696e8",
+      "end_exclusive": "00469715",
+      "kind": "referenced_string_table_member",
+      "bytes": "534f4654574152455c4d6963726f736f66745c57696e646f7773204e545c43757272656e7456657273696f6e00",
+      "pointer_occurrences": [
+        "0047d140"
+      ],
+      "evidence": "Exact NUL-terminated original string in resource/registry-name table; actual absolute pointer occurrences retained."
+    },
+    {
+      "start": "0040ea82",
+      "end_exclusive": "0040ea84",
+      "kind": "literal_tail_zero_padding",
+      "bytes": "0000",
+      "evidence": "Exact zero bytes after parsed string before independently referenced code; Direct CALL0040e874 targets0040ea84 PUSH EBP prologue"
+    },
+    {
+      "start": "0041192a",
+      "end_exclusive": "0041192c",
+      "kind": "literal_tail_zero_padding",
+      "bytes": "0000",
+      "evidence": "Exact zero bytes after parsed string before independently referenced code; Direct CALL00411ad7 targets0041192c PUSH EBX entry"
+    },
+    {
+      "start": "0042a11f",
+      "end_exclusive": "0042a124",
+      "kind": "literal_tail_zero_padding",
+      "bytes": "0000000000",
+      "evidence": "Exact zero bytes after parsed string before independently referenced code; TMemoStrings VMT virtual15 points0042a124 PUSH EBX/ESI/EDI"
+    },
+    {
+      "start": "00430302",
+      "end_exclusive": "00430304",
+      "kind": "literal_tail_zero_padding",
+      "bytes": "0000",
+      "evidence": "Exact zero bytes after parsed string before independently referenced code; TPanel published Alignment setter pointer is00430304"
+    },
+    {
+      "start": "0044f4fe",
+      "end_exclusive": "0044f500",
+      "kind": "literal_tail_zero_padding",
+      "bytes": "0000",
+      "evidence": "Exact zero bytes after parsed string before independently referenced code; TNewDirectoryListBox VMT virtual25 points0044f500"
+    },
+    {
+      "start": "00457f65",
+      "end_exclusive": "00457f68",
+      "kind": "literal_tail_zero_padding",
+      "bytes": "000000",
+      "evidence": "Exact zero bytes after parsed string before independently referenced code; Direct CALL004580a1 and004581db target00457f68 PUSH EBP prologue"
+    }
+  ]
+}

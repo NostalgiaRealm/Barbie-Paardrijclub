@@ -1,0 +1,84 @@
+
+/* ==== __XcptFilter @ 00401fc0 ==== 
+ * signature: int __cdecl __XcptFilter(ulong _ExceptionNum, _EXCEPTION_POINTERS * _ExceptionPtr)
+ * body: 00401fc0-0040210e
+ * note: Library Function - Single Match  __XcptFilter  Library: Visual Studio 1998 Release
+ */
+
+/* Library Function - Single Match
+    __XcptFilter
+   
+   Library: Visual Studio 1998 Release */
+
+int __cdecl __XcptFilter(ulong _ExceptionNum,_EXCEPTION_POINTERS *_ExceptionPtr)
+
+{
+  code *pcVar1;
+  void *pvVar2;
+  void *pvVar3;
+  _ptiddata p_Var4;
+  int *piVar5;
+  LONG LVar6;
+  int iVar7;
+  int iVar8;
+  
+  p_Var4 = __getptd();
+  piVar5 = (int *)xcptlookup(_ExceptionNum,*(int **)(p_Var4->_con_ch_buf + 4));
+  if ((piVar5 == (int *)0x0) || (pcVar1 = (code *)piVar5[2], pcVar1 == (code *)0x0)) {
+    LVar6 = UnhandledExceptionFilter(_ExceptionPtr);
+    return LVar6;
+  }
+  if (pcVar1 == (code *)0x5) {
+    piVar5[2] = 0;
+    return 1;
+  }
+  if (pcVar1 == (code *)0x1) {
+    return -1;
+  }
+  pvVar2 = p_Var4->_initaddr;
+  p_Var4->_initaddr = _ExceptionPtr;
+  if (piVar5[1] == 8) {
+    if (DAT_00405248 < DAT_0040524c + DAT_00405248) {
+      iVar7 = DAT_00405248 * 0xc;
+      iVar8 = DAT_00405248;
+      do {
+        iVar7 = iVar7 + 0xc;
+        iVar8 = iVar8 + 1;
+        *(undefined4 *)(*(int *)(p_Var4->_con_ch_buf + 4) + -4 + iVar7) = 0;
+      } while (iVar8 < DAT_0040524c + DAT_00405248);
+    }
+    pvVar3 = p_Var4->_initarg;
+    iVar8 = *piVar5;
+    if (iVar8 == -0x3fffff72) {
+      p_Var4->_initarg = (void *)0x83;
+    }
+    else if (iVar8 == -0x3fffff70) {
+      p_Var4->_initarg = (void *)0x81;
+    }
+    else if (iVar8 == -0x3fffff6f) {
+      p_Var4->_initarg = (void *)0x84;
+    }
+    else if (iVar8 == -0x3fffff6d) {
+      p_Var4->_initarg = (void *)0x85;
+    }
+    else if (iVar8 == -0x3fffff73) {
+      p_Var4->_initarg = (void *)0x82;
+    }
+    else if (iVar8 == -0x3fffff71) {
+      p_Var4->_initarg = (void *)0x86;
+    }
+    else if (iVar8 == -0x3fffff6e) {
+      p_Var4->_initarg = (void *)0x8a;
+    }
+    (*pcVar1)(8,p_Var4->_initarg);
+    p_Var4->_initarg = pvVar3;
+  }
+  else {
+    piVar5[2] = 0;
+    (*pcVar1)(piVar5[1]);
+  }
+  p_Var4->_initaddr = pvVar2;
+  return -1;
+}
+
+

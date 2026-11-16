@@ -1,0 +1,559 @@
+{
+  "sites": [
+    {
+      "site": "004113c3",
+      "exports": [
+        "004113b0_FUN_004113b0.c"
+      ],
+      "context": [
+        "; undefined 14 bytes at 004113a2",
+        "",
+        "; ==== FUNCTION FUN_004113b0 entry=004113b0 sig=undefined __fastcall FUN_004113b0(undefined4 * param_1)",
+        "004113b0  c70108157f00         MOV dword ptr [ECX],0x7f1508",
+        "004113b6  a1c0a08000           MOV EAX,[0x0080a0c0]",
+        "004113bb  48                   DEC EAX",
+        "004113bc  a3c0a08000           MOV [0x0080a0c0],EAX",
+        "004113c1  7506                 JNZ 0x004113c9",
+        "004113c3  ff25b0037f00         JMP dword ptr [0x007f03b0]",
+        "004113c9  c3                   RET"
+      ]
+    },
+    {
+      "site": "0045d1d6",
+      "exports": [
+        "0045d1d0_FUN_0045d1d0.c"
+      ],
+      "context": [
+        "0045d1be  89513c               MOV dword ptr [ECX + 0x3c],EDX",
+        "0045d1c1  5e                   POP ESI",
+        "0045d1c2  c3                   RET",
+        "; undefined 13 bytes at 0045d1c3",
+        "",
+        "; ==== FUNCTION FUN_0045d1d0 entry=0045d1d0 sig=undefined __fastcall FUN_0045d1d0(int param_1)",
+        "0045d1d0  8b41f4               MOV EAX,dword ptr [ECX + -0xc]",
+        "0045d1d3  83c1f4               ADD ECX,-0xc",
+        "0045d1d6  ff600c               JMP dword ptr [EAX + 0xc]",
+        "; undefined 7 bytes at 0045d1d9"
+      ]
+    },
+    {
+      "site": "0045de10",
+      "exports": [
+        "0045de10_GetTickCount.c"
+      ],
+      "context": [
+        "0045ddfd  51                   PUSH ECX",
+        "0045ddfe  52                   PUSH EDX",
+        "0045ddff  e87c0d3800           CALL 0x007deb80",
+        "0045de04  83c40c               ADD ESP,0xc",
+        "0045de07  c3                   RET",
+        "; undefined 8 bytes at 0045de08",
+        "",
+        "; ==== FUNCTION KERNEL32.DLL::GetTickCount entry=0045de10 sig=DWORD __stdcall GetTickCount(void)",
+        "0045de10  ff2530017f00         JMP dword ptr [0x007f0130]",
+        "; undefined 10 bytes at 0045de16"
+      ]
+    },
+    {
+      "site": "0046d972",
+      "exports": [
+        "0046d970_FUN_0046d970.c"
+      ],
+      "context": [
+        "; ==== FUNCTION FUN_0046d960 entry=0046d960 sig=undefined __fastcall FUN_0046d960(int * param_1)",
+        "0046d960  8b01                 MOV EAX,dword ptr [ECX]",
+        "0046d962  ff5040               CALL dword ptr [EAX + 0x40]",
+        "0046d965  c20400               RET 0x4",
+        "; undefined 8 bytes at 0046d968",
+        "",
+        "; ==== FUNCTION FUN_0046d970 entry=0046d970 sig=undefined __fastcall FUN_0046d970(int * param_1)",
+        "0046d970  8b01                 MOV EAX,dword ptr [ECX]",
+        "0046d972  ff6044               JMP dword ptr [EAX + 0x44]",
+        "; undefined 11 bytes at 0046d975"
+      ]
+    },
+    {
+      "site": "0046d982",
+      "exports": [
+        "0046d980_FUN_0046d980.c"
+      ],
+      "context": [
+        "",
+        "; ==== FUNCTION FUN_0046d970 entry=0046d970 sig=undefined __fastcall FUN_0046d970(int * param_1)",
+        "0046d970  8b01                 MOV EAX,dword ptr [ECX]",
+        "0046d972  ff6044               JMP dword ptr [EAX + 0x44]",
+        "; undefined 11 bytes at 0046d975",
+        "",
+        "; ==== FUNCTION FUN_0046d980 entry=0046d980 sig=undefined __fastcall FUN_0046d980(int * param_1)",
+        "0046d980  8b01                 MOV EAX,dword ptr [ECX]",
+        "0046d982  ff6040               JMP dword ptr [EAX + 0x40]",
+        "; undefined 11 bytes at 0046d985"
+      ]
+    },
+    {
+      "site": "0046d9c0",
+      "exports": [
+        "0046d9b0_FUN_0046d9b0.c"
+      ],
+      "context": [
+        "; undefined 1 bytes at 0046d9af",
+        "",
+        "; ==== FUNCTION FUN_0046d9b0 entry=0046d9b0 sig=undefined __fastcall FUN_0046d9b0(int * param_1)",
+        "0046d9b0  8b4118               MOV EAX,dword ptr [ECX + 0x18]",
+        "0046d9b3  85c0                 TEST EAX,EAX",
+        "0046d9b5  740c                 JZ 0x0046d9c3",
+        "0046d9b7  8b01                 MOV EAX,dword ptr [ECX]",
+        "0046d9b9  c7411801000000       MOV dword ptr [ECX + 0x18],0x1",
+        "0046d9c0  ff6044               JMP dword ptr [EAX + 0x44]",
+        "0046d9c3  c3                   RET"
+      ]
+    },
+    {
+      "site": "00476e72",
+      "exports": [
+        "00476e70_FUN_00476e70.c"
+      ],
+      "context": [
+        "00476e58  64890d00000000       MOV dword ptr FS:[0x0],ECX",
+        "00476e5f  5b                   POP EBX",
+        "00476e60  83c448               ADD ESP,0x48",
+        "00476e63  c20400               RET 0x4",
+        "; undefined 10 bytes at 00476e66",
+        "",
+        "; ==== FUNCTION FUN_00476e70 entry=00476e70 sig=undefined __fastcall FUN_00476e70(int * param_1)",
+        "00476e70  8b01                 MOV EAX,dword ptr [ECX]",
+        "00476e72  ff6050               JMP dword ptr [EAX + 0x50]",
+        ""
+      ]
+    },
+    {
+      "site": "0047a852",
+      "exports": [
+        "0047a839_FUN_0047a839.c",
+        "0047a840_FUN_0047a840.c"
+      ],
+      "context": [
+        "0047a83f  90                   NOP",
+        "",
+        "; ==== FUNCTION FUN_0047a840 entry=0047a840 sig=undefined __fastcall FUN_0047a840(int param_1)",
+        "0047a840  8b81a0000000         MOV EAX,dword ptr [ECX + 0xa0]",
+        "0047a846  85c0                 TEST EAX,EAX",
+        "0047a848  740b                 JZ 0x0047a855",
+        "0047a84a  8b89a8000000         MOV ECX,dword ptr [ECX + 0xa8]",
+        "0047a850  8b01                 MOV EAX,dword ptr [ECX]",
+        "0047a852  ff6004               JMP dword ptr [EAX + 0x4]",
+        "0047a855  c3                   RET"
+      ]
+    },
+    {
+      "site": "0047d0a6",
+      "exports": [
+        "0047d0a0_FUN_0047d0a0.c"
+      ],
+      "context": [
+        "0047d092  64890d00000000       MOV dword ptr FS:[0x0],ECX",
+        "0047d099  83c40c               ADD ESP,0xc",
+        "0047d09c  c3                   RET",
+        "; undefined 3 bytes at 0047d09d",
+        "",
+        "; ==== FUNCTION FUN_0047d0a0 entry=0047d0a0 sig=undefined __fastcall FUN_0047d0a0(int param_1)",
+        "0047d0a0  8b4108               MOV EAX,dword ptr [ECX + 0x8]",
+        "0047d0a3  83c108               ADD ECX,0x8",
+        "0047d0a6  ff6004               JMP dword ptr [EAX + 0x4]",
+        "; undefined 7 bytes at 0047d0a9"
+      ]
+    },
+    {
+      "site": "004811e9",
+      "exports": [
+        "004811e0_FUN_004811e0.c"
+      ],
+      "context": [
+        "004811d5  c3                   RET",
+        "; undefined 10 bytes at 004811d6",
+        "",
+        "; ==== FUNCTION FUN_004811e0 entry=004811e0 sig=undefined __fastcall FUN_004811e0(int param_1)",
+        "004811e0  8b491c               MOV ECX,dword ptr [ECX + 0x1c]",
+        "004811e3  85c9                 TEST ECX,ECX",
+        "004811e5  7405                 JZ 0x004811ec",
+        "004811e7  8b01                 MOV EAX,dword ptr [ECX]",
+        "004811e9  ff603c               JMP dword ptr [EAX + 0x3c]",
+        "004811ec  c3                   RET"
+      ]
+    },
+    {
+      "site": "00482b64",
+      "exports": [
+        "00482b50_FUN_00482b50.c"
+      ],
+      "context": [
+        "00482b52  8b483c               MOV ECX,dword ptr [EAX + 0x3c]",
+        "00482b55  85c9                 TEST ECX,ECX",
+        "00482b57  740e                 JZ 0x00482b67",
+        "00482b59  8b5018               MOV EDX,dword ptr [EAX + 0x18]",
+        "00482b5c  4a                   DEC EDX",
+        "00482b5d  895018               MOV dword ptr [EAX + 0x18],EDX",
+        "00482b60  7505                 JNZ 0x00482b67",
+        "00482b62  8b01                 MOV EAX,dword ptr [ECX]",
+        "00482b64  ff6010               JMP dword ptr [EAX + 0x10]",
+        "00482b67  c3                   RET"
+      ]
+    },
+    {
+      "site": "004961a8",
+      "exports": [
+        "004961a0_FUN_004961a0.c"
+      ],
+      "context": [
+        "00496193  5b                   POP EBX",
+        "00496194  c20c00               RET 0xc",
+        "; undefined 9 bytes at 00496197",
+        "",
+        "; ==== FUNCTION FUN_004961a0 entry=004961a0 sig=undefined __fastcall FUN_004961a0(int param_1)",
+        "004961a0  8b4104               MOV EAX,dword ptr [ECX + 0x4]",
+        "004961a3  8b4868               MOV ECX,dword ptr [EAX + 0x68]",
+        "004961a6  8b11                 MOV EDX,dword ptr [ECX]",
+        "004961a8  ff6208               JMP dword ptr [EDX + 0x8]",
+        "; undefined 5 bytes at 004961ab"
+      ]
+    },
+    {
+      "site": "004961b8",
+      "exports": [
+        "004961b0_FUN_004961b0.c"
+      ],
+      "context": [
+        "004961a6  8b11                 MOV EDX,dword ptr [ECX]",
+        "004961a8  ff6208               JMP dword ptr [EDX + 0x8]",
+        "; undefined 5 bytes at 004961ab",
+        "",
+        "; ==== FUNCTION FUN_004961b0 entry=004961b0 sig=undefined __fastcall FUN_004961b0(int param_1)",
+        "004961b0  8b4104               MOV EAX,dword ptr [ECX + 0x4]",
+        "004961b3  8b4868               MOV ECX,dword ptr [EAX + 0x68]",
+        "004961b6  8b11                 MOV EDX,dword ptr [ECX]",
+        "004961b8  ff620c               JMP dword ptr [EDX + 0xc]",
+        "; undefined 5 bytes at 004961bb"
+      ]
+    },
+    {
+      "site": "004a1fc9",
+      "exports": [
+        "004a1fc0_FUN_004a1fc0.c"
+      ],
+      "context": [
+        "004a1faf  83c448               ADD ESP,0x48",
+        "004a1fb2  c3                   RET",
+        "; undefined 13 bytes at 004a1fb3",
+        "",
+        "; ==== FUNCTION FUN_004a1fc0 entry=004a1fc0 sig=undefined __stdcall FUN_004a1fc0(void)",
+        "004a1fc0  e8bba7fcff           CALL 0x0046c780",
+        "004a1fc5  8b10                 MOV EDX,dword ptr [EAX]",
+        "004a1fc7  8bc8                 MOV ECX,EAX",
+        "004a1fc9  ff622c               JMP dword ptr [EDX + 0x2c]",
+        "; undefined 4 bytes at 004a1fcc"
+      ]
+    },
+    {
+      "site": "004c5cd5",
+      "exports": [
+        "004c5cd0_FUN_004c5cd0.c"
+      ],
+      "context": [
+        "004c5cc3  5b                   POP EBX",
+        "004c5cc4  83c434               ADD ESP,0x34",
+        "004c5cc7  c21800               RET 0x18",
+        "; undefined 6 bytes at 004c5cca",
+        "",
+        "; ==== FUNCTION FUN_004c5cd0 entry=004c5cd0 sig=undefined __fastcall FUN_004c5cd0(int param_1)",
+        "004c5cd0  8b4910               MOV ECX,dword ptr [ECX + 0x10]",
+        "004c5cd3  8b01                 MOV EAX,dword ptr [ECX]",
+        "004c5cd5  ff604c               JMP dword ptr [EAX + 0x4c]",
+        "; undefined 8 bytes at 004c5cd8"
+      ]
+    },
+    {
+      "site": "007dda24",
+      "exports": [
+        "007dd9f9_FUN_007dd9f9.c"
+      ],
+      "context": [
+        "007dda06  8945fc               MOV dword ptr [EBP + -0x4],EAX",
+        "007dda09  648b1d00000000       MOV EBX,dword ptr FS:[0x0]",
+        "007dda10  8b03                 MOV EAX,dword ptr [EBX]",
+        "007dda12  64a300000000         MOV FS:[0x0],EAX",
+        "007dda18  8b4508               MOV EAX,dword ptr [EBP + 0x8]",
+        "007dda1b  8b5d0c               MOV EBX,dword ptr [EBP + 0xc]",
+        "007dda1e  8b63fc               MOV ESP,dword ptr [EBX + -0x4]",
+        "007dda21  8b6dfc               MOV EBP,dword ptr [EBP + -0x4]",
+        "007dda24  ffe0                 JMP EAX",
+        ""
+      ]
+    },
+    {
+      "site": "007dda32",
+      "exports": [
+        "007dda2d_FUN_007dda2d.c"
+      ],
+      "context": [
+        "007dda28  5b                   POP EBX",
+        "007dda29  c9                   LEAVE",
+        "007dda2a  c20800               RET 0x8",
+        "",
+        "; ==== FUNCTION FUN_007dda2d entry=007dda2d sig=undefined __stdcall FUN_007dda2d(undefined4 param_1, undefined * UNRECOVERED_JUMPTABLE)",
+        "007dda2d  58                   POP EAX",
+        "007dda2e  59                   POP ECX",
+        "007dda2f  870424               XCHG dword ptr [ESP],EAX",
+        "007dda32  ffe0                 JMP EAX",
+        ""
+      ]
+    },
+    {
+      "site": "007dda39",
+      "exports": [
+        "007dda34_FUN_007dda34.c"
+      ],
+      "context": [
+        "007dda2e  59                   POP ECX",
+        "007dda2f  870424               XCHG dword ptr [ESP],EAX",
+        "007dda32  ffe0                 JMP EAX",
+        "",
+        "; ==== FUNCTION FUN_007dda34 entry=007dda34 sig=undefined __stdcall FUN_007dda34(undefined4 param_1, undefined * UNRECOVERED_JUMPTABLE)",
+        "007dda34  58                   POP EAX",
+        "007dda35  59                   POP ECX",
+        "007dda36  870424               XCHG dword ptr [ESP],EAX",
+        "007dda39  ffe0                 JMP EAX",
+        ""
+      ]
+    },
+    {
+      "site": "007ddc57",
+      "exports": [
+        "007ddbed_FUN_007ddbed.c"
+      ],
+      "context": [
+        "007ddc3d  83782400             CMP dword ptr [EAX + 0x24],0x0",
+        "007ddc41  750b                 JNZ 0x007ddc4e",
+        "007ddc43  ff7508               PUSH dword ptr [EBP + 0x8]",
+        "007ddc46  ff750c               PUSH dword ptr [EBP + 0xc]",
+        "007ddc49  e8edfdffff           CALL 0x007dda3b",
+        "007ddc4e  8b5d0c               MOV EBX,dword ptr [EBP + 0xc]",
+        "007ddc51  8b631c               MOV ESP,dword ptr [EBX + 0x1c]",
+        "007ddc54  8b6b20               MOV EBP,dword ptr [EBX + 0x20]",
+        "007ddc57  ff6318               JMP dword ptr [EBX + 0x18]",
+        ""
+      ]
+    },
+    {
+      "site": "007e2655",
+      "exports": [
+        "007e25f0_recovered_code_007e25f0.c"
+      ],
+      "context": [
+        "007e2640  8ac1                 MOV AL,CL",
+        "007e2642  240f                 AND AL,0xf",
+        "007e2644  d7                   XLAT EBX",
+        "007e2645  0fbec0               MOVSX EAX,AL",
+        "007e2648  81e104040000         AND ECX,0x404",
+        "007e264e  8bda                 MOV EBX,EDX",
+        "007e2650  03d8                 ADD EBX,EAX",
+        "007e2652  83c310               ADD EBX,0x10",
+        "007e2655  ff23                 JMP dword ptr [EBX]",
+        ""
+      ]
+    },
+    {
+      "site": "007e26e1",
+      "exports": [
+        "007e2657_recovered_code_007e2657.c"
+      ],
+      "context": [
+        "007e26cb  d0e4                 SHL AH,0x1",
+        "007e26cd  d0e4                 SHL AH,0x1",
+        "007e26cf  0ac4                 OR AL,AH",
+        "007e26d1  0fbec0               MOVSX EAX,AL",
+        "007e26d4  81e104040000         AND ECX,0x404",
+        "007e26da  8bda                 MOV EBX,EDX",
+        "007e26dc  03d8                 ADD EBX,EAX",
+        "007e26de  83c310               ADD EBX,0x10",
+        "007e26e1  ff23                 JMP dword ptr [EBX]",
+        ""
+      ]
+    },
+    {
+      "site": "007e5ecc",
+      "exports": [
+        "007e5eb2_FUN_007e5eb2.c"
+      ],
+      "context": [
+        "007e5eb1  c3                   RET",
+        "",
+        "; ==== FUNCTION FUN_007e5eb2 entry=007e5eb2 sig=int __cdecl FUN_007e5eb2(int param_1)",
+        "007e5eb2  8b442404             MOV EAX,dword ptr [ESP + 0x4]",
+        "007e5eb6  8325f017860000       AND dword ptr [0x008617f0],0x0",
+        "007e5ebd  83f8fe               CMP EAX,-0x2",
+        "007e5ec0  7510                 JNZ 0x007e5ed2",
+        "007e5ec2  c705f017860001000000 MOV dword ptr [0x008617f0],0x1",
+        "007e5ecc  ff25ec017f00         JMP dword ptr [0x007f01ec]",
+        "007e5ed2  83f8fd               CMP EAX,-0x3"
+      ]
+    },
+    {
+      "site": "007e5ee1",
+      "exports": [
+        "007e5eb2_FUN_007e5eb2.c"
+      ],
+      "context": [
+        "007e5eb6  8325f017860000       AND dword ptr [0x008617f0],0x0",
+        "007e5ebd  83f8fe               CMP EAX,-0x2",
+        "007e5ec0  7510                 JNZ 0x007e5ed2",
+        "007e5ec2  c705f017860001000000 MOV dword ptr [0x008617f0],0x1",
+        "007e5ecc  ff25ec017f00         JMP dword ptr [0x007f01ec]",
+        "007e5ed2  83f8fd               CMP EAX,-0x3",
+        "007e5ed5  7510                 JNZ 0x007e5ee7",
+        "007e5ed7  c705f017860001000000 MOV dword ptr [0x008617f0],0x1",
+        "007e5ee1  ff25e8017f00         JMP dword ptr [0x007f01e8]",
+        "007e5ee7  83f8fc               CMP EAX,-0x4"
+      ]
+    },
+    {
+      "site": "007e94d0",
+      "exports": [
+        "007e94d0_DirectDrawCreate.c"
+      ],
+      "context": [
+        "007e94c5  8d42fc               LEA EAX,[EDX + -0x4]",
+        "007e94c8  5e                   POP ESI",
+        "007e94c9  5f                   POP EDI",
+        "007e94ca  5b                   POP EBX",
+        "007e94cb  c3                   RET",
+        "; undefined 4 bytes at 007e94cc",
+        "",
+        "; ==== FUNCTION DDRAW.DLL::DirectDrawCreate entry=007e94d0 sig=undefined DirectDrawCreate(void)",
+        "007e94d0  ff251c007f00         JMP dword ptr [0x007f001c]",
+        ""
+      ]
+    },
+    {
+      "site": "007e94d6",
+      "exports": [
+        "007e94d6_DirectDrawEnumerateA.c"
+      ],
+      "context": [
+        "007e94ca  5b                   POP EBX",
+        "007e94cb  c3                   RET",
+        "; undefined 4 bytes at 007e94cc",
+        "",
+        "; ==== FUNCTION DDRAW.DLL::DirectDrawCreate entry=007e94d0 sig=undefined DirectDrawCreate(void)",
+        "007e94d0  ff251c007f00         JMP dword ptr [0x007f001c]",
+        "",
+        "; ==== FUNCTION DDRAW.DLL::DirectDrawEnumerateA entry=007e94d6 sig=undefined DirectDrawEnumerateA(void)",
+        "007e94d6  ff2518007f00         JMP dword ptr [0x007f0018]",
+        ""
+      ]
+    },
+    {
+      "site": "007e94dc",
+      "exports": [
+        "007e94dc_DirectSoundCreate.c"
+      ],
+      "context": [
+        "",
+        "; ==== FUNCTION DDRAW.DLL::DirectDrawCreate entry=007e94d0 sig=undefined DirectDrawCreate(void)",
+        "007e94d0  ff251c007f00         JMP dword ptr [0x007f001c]",
+        "",
+        "; ==== FUNCTION DDRAW.DLL::DirectDrawEnumerateA entry=007e94d6 sig=undefined DirectDrawEnumerateA(void)",
+        "007e94d6  ff2518007f00         JMP dword ptr [0x007f0018]",
+        "",
+        "; ==== FUNCTION DSOUND.DLL::DirectSoundCreate entry=007e94dc sig=undefined DirectSoundCreate(void)",
+        "007e94dc  ff2524007f00         JMP dword ptr [0x007f0024]",
+        ""
+      ]
+    },
+    {
+      "site": "007e94e2",
+      "exports": [
+        "007e94e2_RtlUnwind.c"
+      ],
+      "context": [
+        "",
+        "; ==== FUNCTION DDRAW.DLL::DirectDrawEnumerateA entry=007e94d6 sig=undefined DirectDrawEnumerateA(void)",
+        "007e94d6  ff2518007f00         JMP dword ptr [0x007f0018]",
+        "",
+        "; ==== FUNCTION DSOUND.DLL::DirectSoundCreate entry=007e94dc sig=undefined DirectSoundCreate(void)",
+        "007e94dc  ff2524007f00         JMP dword ptr [0x007f0024]",
+        "",
+        "; ==== FUNCTION KERNEL32.DLL::RtlUnwind entry=007e94e2 sig=void __stdcall RtlUnwind(PVOID TargetFrame, PVOID TargetIp, PEXCEPTION_RECORD ExceptionRecord, PVOID ReturnValue)",
+        "007e94e2  ff2528027f00         JMP dword ptr [0x007f0228]",
+        ""
+      ]
+    },
+    {
+      "site": "007e94e8",
+      "exports": [
+        "007e94e8_PrintDlgA.c"
+      ],
+      "context": [
+        "",
+        "; ==== FUNCTION DSOUND.DLL::DirectSoundCreate entry=007e94dc sig=undefined DirectSoundCreate(void)",
+        "007e94dc  ff2524007f00         JMP dword ptr [0x007f0024]",
+        "",
+        "; ==== FUNCTION KERNEL32.DLL::RtlUnwind entry=007e94e2 sig=void __stdcall RtlUnwind(PVOID TargetFrame, PVOID TargetIp, PEXCEPTION_RECORD ExceptionRecord, PVOID ReturnValue)",
+        "007e94e2  ff2528027f00         JMP dword ptr [0x007f0228]",
+        "",
+        "; ==== FUNCTION COMDLG32.DLL::PrintDlgA entry=007e94e8 sig=BOOL __stdcall PrintDlgA(LPPRINTDLGA pPD)",
+        "007e94e8  ff2518037f00         JMP dword ptr [0x007f0318]",
+        ""
+      ]
+    },
+    {
+      "site": "007e94ee",
+      "exports": [
+        "007e94ee_GetSaveFileNameA.c"
+      ],
+      "context": [
+        "",
+        "; ==== FUNCTION KERNEL32.DLL::RtlUnwind entry=007e94e2 sig=void __stdcall RtlUnwind(PVOID TargetFrame, PVOID TargetIp, PEXCEPTION_RECORD ExceptionRecord, PVOID ReturnValue)",
+        "007e94e2  ff2528027f00         JMP dword ptr [0x007f0228]",
+        "",
+        "; ==== FUNCTION COMDLG32.DLL::PrintDlgA entry=007e94e8 sig=BOOL __stdcall PrintDlgA(LPPRINTDLGA pPD)",
+        "007e94e8  ff2518037f00         JMP dword ptr [0x007f0318]",
+        "",
+        "; ==== FUNCTION COMDLG32.DLL::GetSaveFileNameA entry=007e94ee sig=BOOL __stdcall GetSaveFileNameA(LPOPENFILENAMEA param_1)",
+        "007e94ee  ff2510037f00         JMP dword ptr [0x007f0310]",
+        ""
+      ]
+    },
+    {
+      "site": "007e94f4",
+      "exports": [
+        "007e94f4_GetOpenFileNameA.c"
+      ],
+      "context": [
+        "",
+        "; ==== FUNCTION COMDLG32.DLL::PrintDlgA entry=007e94e8 sig=BOOL __stdcall PrintDlgA(LPPRINTDLGA pPD)",
+        "007e94e8  ff2518037f00         JMP dword ptr [0x007f0318]",
+        "",
+        "; ==== FUNCTION COMDLG32.DLL::GetSaveFileNameA entry=007e94ee sig=BOOL __stdcall GetSaveFileNameA(LPOPENFILENAMEA param_1)",
+        "007e94ee  ff2510037f00         JMP dword ptr [0x007f0310]",
+        "",
+        "; ==== FUNCTION COMDLG32.DLL::GetOpenFileNameA entry=007e94f4 sig=BOOL __stdcall GetOpenFileNameA(LPOPENFILENAMEA param_1)",
+        "007e94f4  ff2514037f00         JMP dword ptr [0x007f0314]",
+        "; undefined 6 bytes at 007e94fa"
+      ]
+    }
+  ],
+  "other": [
+    [
+      "00447790_FUN_00447790.c",
+      "/* WARNING: Ignoring partial resolution of indirect */"
+    ],
+    [
+      "00484e29_FUN_00484e29.c",
+      "/* WARNING: Could not find normalized switch variable to match jumptable */"
+    ],
+    [
+      "00485214_FUN_00485214.c",
+      "/* WARNING: Could not find normalized switch variable to match jumptable */"
+    ]
+  ]
+}

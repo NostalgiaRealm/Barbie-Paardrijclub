@@ -1,0 +1,22 @@
+Reconstructed HC script 'GameAmb' (analysis pseudocode)
+Source: original-game-decompiled/original/disc/Resources/common.omt SCR/2; SHA-256 db19a82015c9c384f927eaf5c3341e90863de8dde51c2bbf5eb5ba799176d485
+Types/branch targets derive from original v5 bytecode. Actions link to native handlers.
+Reachability and playback are not established by this disassembly.
+
+L0008:
+  if not (1): goto L00a0  # opcode @0012, native 0x459e72
+  var['r'] = (random_integer_1_to_n(6) - 1)  # opcode @0028, native 0x459f5f
+  if not ((var['r'] == 0)): goto L0056  # opcode @003c, native 0x459e72
+  start_animation_sequence(wait=1, animation='gameBarbie', sequence=2)  # opcode @004e, native 0x45a88f
+  goto L0092  # opcode @0054, native 0x459eaf
+L0056:
+  if not ((var['r'] == 1)): goto L0080  # opcode @0066, native 0x459e72
+  start_animation_sequence(wait=1, animation='gameBarbie', sequence=1)  # opcode @0078, native 0x45a88f
+  goto L0092  # opcode @007e, native 0x459eaf
+L0080:
+  start_animation_sequence(wait=1, animation='gameBarbie', sequence=0)  # opcode @0090, native 0x45a88f
+L0092:
+  delay_milliseconds(milliseconds=1)  # opcode @0098, native 0x45b7a0
+  goto L0008  # opcode @009e, native 0x459eaf
+L00a0:
+  END

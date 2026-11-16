@@ -1,0 +1,122 @@
+HC script v5: 'Ducks'
+Source: original-game-decompiled/original/disc/Resources/leapfrog.omt SCR / 1, offset 0xaa1d8
+SHA-256: a1d79bbd4506e84c46f0895e8dd23a674008bd1edbcad8d72d915fac66d1c0a7
+Reconstructed bytecode disassembly. Native opcode names are analyst labels.
+
+0008: PUSH_FLOAT32 1500 ; handler 0x459db5 in 0x459cf0
+000e: RANDOM_INTEGER_1_TO_N ; handler 0x45a12b in 0x459f40
+0010: PUSH_FLOAT32 1000 ; handler 0x459db5 in 0x459cf0
+0016: ADD_FLOAT ; handler 0x459fa3 in 0x459f40
+0018: PUSH_SYMBOL_INDEX 0 ('r', type 0) ; handler 0x459e1e in 0x459cf0
+001c: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+001e: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0020: LOAD_SYMBOL_FLOAT 0 ('r', type 0) ; handler 0x459df4 in 0x459cf0
+0024: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+0026: PUSH_FLOAT32 3 ; handler 0x459db5 in 0x459cf0
+002c: RANDOM_INTEGER_1_TO_N ; handler 0x45a12b in 0x459f40
+002e: PUSH_SYMBOL_INDEX 0 ('r', type 0) ; handler 0x459e1e in 0x459cf0
+0032: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+0034: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0036: LOAD_SYMBOL_FLOAT 0 ('r', type 0) ; handler 0x459df4 in 0x459cf0
+003a: PUSH_FLOAT32 2 ; handler 0x459db5 in 0x459cf0
+0040: EQUAL ; handler 0x45a1ea in 0x459f40
+0042: PUSH_INT16 84 ; handler 0x459dda in 0x459cf0
+0046: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+0048: PUSH_SYMBOL_INDEX 1 ('duck', type 1) ; handler 0x459e1e in 0x459cf0
+004c: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+004e: PUSH_INT16 90 ; handler 0x459dda in 0x459cf0
+0052: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+0054: PUSH_SYMBOL_INDEX 2 ('babyduck', type 1) ; handler 0x459e1e in 0x459cf0
+0058: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+005a: PUSH_FLOAT32 1500 ; handler 0x459db5 in 0x459cf0
+0060: RANDOM_INTEGER_1_TO_N ; handler 0x45a12b in 0x459f40
+0062: PUSH_FLOAT32 500 ; handler 0x459db5 in 0x459cf0
+0068: ADD_FLOAT ; handler 0x459fa3 in 0x459f40
+006a: PUSH_SYMBOL_INDEX 0 ('r', type 0) ; handler 0x459e1e in 0x459cf0
+006e: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+0070: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0072: LOAD_SYMBOL_FLOAT 0 ('r', type 0) ; handler 0x459df4 in 0x459cf0
+0076: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+0078: PUSH_FLOAT32 4 ; handler 0x459db5 in 0x459cf0
+007e: RANDOM_INTEGER_1_TO_N ; handler 0x45a12b in 0x459f40
+0080: PUSH_SYMBOL_INDEX 0 ('r', type 0) ; handler 0x459e1e in 0x459cf0
+0084: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+0086: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0088: LOAD_SYMBOL_FLOAT 0 ('r', type 0) ; handler 0x459df4 in 0x459cf0
+008c: PUSH_FLOAT32 2 ; handler 0x459db5 in 0x459cf0
+0092: EQUAL ; handler 0x45a1ea in 0x459f40
+0094: PUSH_INT16 166 ; handler 0x459dda in 0x459cf0
+0098: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+009a: PUSH_SYMBOL_INDEX 2 ('babyduck', type 1) ; handler 0x459e1e in 0x459cf0
+009e: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+00a0: PUSH_INT16 202 ; handler 0x459dda in 0x459cf0
+00a4: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+00a6: LOAD_SYMBOL_FLOAT 0 ('r', type 0) ; handler 0x459df4 in 0x459cf0
+00aa: PUSH_FLOAT32 3 ; handler 0x459db5 in 0x459cf0
+00b0: EQUAL ; handler 0x45a1ea in 0x459f40
+00b2: PUSH_INT16 196 ; handler 0x459dda in 0x459cf0
+00b6: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+00b8: PUSH_SYMBOL_INDEX 3 ('frog2', type 1) ; handler 0x459e1e in 0x459cf0
+00bc: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+00be: PUSH_INT16 202 ; handler 0x459dda in 0x459cf0
+00c2: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+00c4: PUSH_SYMBOL_INDEX 1 ('duck', type 1) ; handler 0x459e1e in 0x459cf0
+00c8: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+00ca: PUSH_FLOAT32 1500 ; handler 0x459db5 in 0x459cf0
+00d0: RANDOM_INTEGER_1_TO_N ; handler 0x45a12b in 0x459f40
+00d2: PUSH_FLOAT32 500 ; handler 0x459db5 in 0x459cf0
+00d8: ADD_FLOAT ; handler 0x459fa3 in 0x459f40
+00da: PUSH_SYMBOL_INDEX 0 ('r', type 0) ; handler 0x459e1e in 0x459cf0
+00de: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+00e0: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+00e2: LOAD_SYMBOL_FLOAT 0 ('r', type 0) ; handler 0x459df4 in 0x459cf0
+00e6: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+00e8: PUSH_FLOAT32 3 ; handler 0x459db5 in 0x459cf0
+00ee: RANDOM_INTEGER_1_TO_N ; handler 0x45a12b in 0x459f40
+00f0: PUSH_SYMBOL_INDEX 0 ('r', type 0) ; handler 0x459e1e in 0x459cf0
+00f4: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+00f6: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+00f8: LOAD_SYMBOL_FLOAT 0 ('r', type 0) ; handler 0x459df4 in 0x459cf0
+00fc: PUSH_FLOAT32 2 ; handler 0x459db5 in 0x459cf0
+0102: EQUAL ; handler 0x45a1ea in 0x459f40
+0104: PUSH_INT16 278 ; handler 0x459dda in 0x459cf0
+0108: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+010a: PUSH_SYMBOL_INDEX 2 ('babyduck', type 1) ; handler 0x459e1e in 0x459cf0
+010e: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+0110: PUSH_INT16 284 ; handler 0x459dda in 0x459cf0
+0114: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+0116: PUSH_SYMBOL_INDEX 1 ('duck', type 1) ; handler 0x459e1e in 0x459cf0
+011a: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+011c: PUSH_FLOAT32 1500 ; handler 0x459db5 in 0x459cf0
+0122: RANDOM_INTEGER_1_TO_N ; handler 0x45a12b in 0x459f40
+0124: PUSH_FLOAT32 500 ; handler 0x459db5 in 0x459cf0
+012a: ADD_FLOAT ; handler 0x459fa3 in 0x459f40
+012c: PUSH_SYMBOL_INDEX 0 ('r', type 0) ; handler 0x459e1e in 0x459cf0
+0130: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+0132: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0134: LOAD_SYMBOL_FLOAT 0 ('r', type 0) ; handler 0x459df4 in 0x459cf0
+0138: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+013a: PUSH_FLOAT32 3 ; handler 0x459db5 in 0x459cf0
+0140: RANDOM_INTEGER_1_TO_N ; handler 0x45a12b in 0x459f40
+0142: PUSH_SYMBOL_INDEX 0 ('r', type 0) ; handler 0x459e1e in 0x459cf0
+0146: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+0148: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+014a: LOAD_SYMBOL_FLOAT 0 ('r', type 0) ; handler 0x459df4 in 0x459cf0
+014e: PUSH_FLOAT32 2 ; handler 0x459db5 in 0x459cf0
+0154: EQUAL ; handler 0x45a1ea in 0x459f40
+0156: PUSH_INT16 360 ; handler 0x459dda in 0x459cf0
+015a: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+015c: PUSH_SYMBOL_INDEX 1 ('duck', type 1) ; handler 0x459e1e in 0x459cf0
+0160: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+0162: PUSH_INT16 366 ; handler 0x459dda in 0x459cf0
+0166: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+0168: PUSH_SYMBOL_INDEX 2 ('babyduck', type 1) ; handler 0x459e1e in 0x459cf0
+016c: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+
+SYMBOL TABLE
+  0: type=0 name='r'
+  1: type=1 name='duck'
+  2: type=1 name='babyduck'
+  3: type=1 name='frog2'
+
+Bytes after parsed symbol table: 0; preserved in JSON/raw member, not executed as part of declared bytecode.

@@ -1,0 +1,187 @@
+{
+  "id": "gcdef_dll__e4dd917fc54c",
+  "input": "original/disc/DirectX/gcdef.dll",
+  "sha256": "e4dd917fc54c334b0e336d13a9ae581c8c566fbd6adaf18c230da17dcc49179f",
+  "rc": 0,
+  "seconds": 37.2,
+  "command": [
+    "systemd-run",
+    "--user",
+    "--scope",
+    "-q",
+    "-p",
+    "MemoryMax=6G",
+    "-p",
+    "MemorySwapMax=0",
+    "env",
+    "GHIDRA_HEADLESS_MAXMEM=2G",
+    "/home/rick/.local/bin/ghidra-headless",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/analysis-projects/gcdef_dll__e4dd917fc54c",
+    "analysis",
+    "-import",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/gcdef.dll",
+    "-overwrite",
+    "-scriptPath",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra",
+    "-preScript",
+    "ConfigureAnalysis.java",
+    "standard",
+    "-max-cpu",
+    "4",
+    "-analysisTimeoutPerFile",
+    "7200",
+    "-postScript",
+    "RecoverGaps.java",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/gcdef_dll__e4dd917fc54c",
+    "1",
+    "-postScript",
+    "ExportModule.java",
+    "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/gcdef_dll__e4dd917fc54c",
+    "1",
+    "2"
+  ],
+  "signature": {
+    "sha256": "e4dd917fc54c334b0e336d13a9ae581c8c566fbd6adaf18c230da17dcc49179f",
+    "scripts": {
+      "ConfigureAnalysis.java": "42d2dfcbdefbe197bc5cc2b94389d141bc4e44e05ce9d9990e40dccfbeb87354",
+      "ExportModule.java": "716a24ffbf56b3fb191213a421dce052b82ddeaab2444b7adcec161f31487856",
+      "RecoverGaps.java": "fbb4836468c74472998d1b7e47ca33dfa348ab73c45d25def56c6301186fc4d6",
+      "SplitNonCode.java": "4c23c733ec9b0279b48c3a2aba0a7fb1a751653cad78d52b633bd51524c4020e"
+    },
+    "analysis_mode": "standard"
+  },
+  "complete_export": true,
+  "summary": {
+    "program": "gcdef.dll",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "windows",
+    "image_base": "2bf60000",
+    "ghidra_version": "12.1.4",
+    "functions": 1103,
+    "decompiled": 1103,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 17642,
+    "instructions": 27318,
+    "executable_bytes": 86016,
+    "executable_bytes_without_instructions": 4607,
+    "gap_padding_bytes": 2533,
+    "gap_defined_data_bytes": 1476,
+    "gap_ambiguous_bytes": 6,
+    "instruction_bytes_outside_functions": 25,
+    "unreachable_after_noreturn_regions": 0,
+    "unreachable_after_noreturn_bytes": 0,
+    "error_bookmarks": 9
+  },
+  "initial_summary": {
+    "program": "gcdef.dll",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "windows",
+    "image_base": "2bf60000",
+    "ghidra_version": "12.1.4",
+    "functions": 1109,
+    "decompiled": 1109,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 17642,
+    "instructions": 27320,
+    "executable_bytes": 86016,
+    "executable_bytes_without_instructions": 4603,
+    "gap_padding_bytes": 2533,
+    "gap_defined_data_bytes": 326,
+    "gap_ambiguous_bytes": 107,
+    "instruction_bytes_outside_functions": 28,
+    "unreachable_after_noreturn_regions": 7,
+    "unreachable_after_noreturn_bytes": 25,
+    "error_bookmarks": 9
+  },
+  "post_corrections": [
+    {
+      "tag": "compiler-data",
+      "input_snapshots": [
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/compiler-data/gcdef_dll__e4dd917fc54c/data-ranges.tsv",
+          "snapshot": "correction-inputs/data-0-data-ranges.tsv",
+          "sha256": "cd44e4af33d93307868c4b327eb450b798e70ca7698edf4a6dea6faae2e8bbd1"
+        }
+      ],
+      "inputs": {
+        "data": [
+          "inventory/compiler-data/gcdef_dll__e4dd917fc54c/data-ranges.tsv"
+        ],
+        "code": [],
+        "seeds": null
+      },
+      "log": "logs/ghidra/gcdef_dll__e4dd917fc54c.compiler-data.log",
+      "summary": {
+        "program": "gcdef.dll",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "2bf60000",
+        "ghidra_version": "12.1.4",
+        "functions": 1102,
+        "decompiled": 1102,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 17642,
+        "instructions": 27313,
+        "executable_bytes": 86016,
+        "executable_bytes_without_instructions": 4621,
+        "gap_padding_bytes": 2533,
+        "gap_defined_data_bytes": 1476,
+        "gap_ambiguous_bytes": 20,
+        "instruction_bytes_outside_functions": 25,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 9
+      }
+    },
+    {
+      "tag": "native-filter-and-flow",
+      "input_snapshots": [
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/crt-filter-evidence/gcdef_dll__e4dd917fc54c/flow.tsv",
+          "snapshot": "correction-inputs/flow-0-flow.tsv",
+          "sha256": "3ac741ce4f77fc008de0bcb5ab2974d2803b62ba79b59ba4583afcd5e6923a64"
+        },
+        {
+          "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/crt-filter-evidence/gcdef_dll__e4dd917fc54c/seeds.tsv",
+          "snapshot": "correction-inputs/seeds-0-seeds.tsv",
+          "sha256": "57671a9fc81a1623e47c1ff3be37b3ad125d45159cba8727bb564f74f1c1e9f2"
+        }
+      ],
+      "inputs": {
+        "data": [],
+        "code": [],
+        "seeds": "inventory/crt-filter-evidence/gcdef_dll__e4dd917fc54c/seeds.tsv"
+      },
+      "log": "logs/ghidra/gcdef_dll__e4dd917fc54c.native-filter-and-flow.log",
+      "summary": {
+        "program": "gcdef.dll",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "windows",
+        "image_base": "2bf60000",
+        "ghidra_version": "12.1.4",
+        "functions": 1103,
+        "decompiled": 1103,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 17642,
+        "instructions": 27318,
+        "executable_bytes": 86016,
+        "executable_bytes_without_instructions": 4607,
+        "gap_padding_bytes": 2533,
+        "gap_defined_data_bytes": 1476,
+        "gap_ambiguous_bytes": 6,
+        "instruction_bytes_outside_functions": 25,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 9
+      }
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "source": {
+    "type": "SMKI",
+    "id": 1,
+    "directory_type_order": 3,
+    "directory_member_order": 1,
+    "directory_entry_offset": 1192569,
+    "offset": 1037378,
+    "size": 6,
+    "sha256": "e1c4b9a5623dccbef05c0aa7656fe16a78b1d4b5dd201fa26b635cac1df8c2b2",
+    "name": "DappleStall",
+    "extracted_path": "original-game-decompiled/authored-content/archives/stabledap/members/SMKI_00000001.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/stabledap.omt",
+    "archive_sha256": "82d155d6acca09e68557f61f1d61ba864f47a630d17acc7d12f35407662d0ae1"
+  },
+  "format": "ordered image metadata triples; unsigned16, unsigned16, signed16; big-endian",
+  "native_parser": "0x00451d30",
+  "entries": [
+    {
+      "field_0": 640,
+      "field_1": 480,
+      "field_2": 8
+    }
+  ],
+  "semantics": "First two values copied to loaded frame +0x52/+0x54. Third value read by native parser and discarded. Exact numeric values retained without inventing additional actions."
+}

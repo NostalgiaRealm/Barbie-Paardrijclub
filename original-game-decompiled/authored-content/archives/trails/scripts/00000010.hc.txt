@@ -1,0 +1,8 @@
+Reconstructed HC script 'm6_rabbit' (analysis pseudocode)
+Source: original-game-decompiled/original/disc/Resources/trails.omt SCR/16; SHA-256 f4228454cd5c2db1c041b268906326b2a8136a6b3d6cf616a426c47bd4af5f28
+Types/branch targets derive from original v5 bytecode. Actions link to native handlers.
+Reachability and playback are not established by this disassembly.
+
+  play_sound(wait=0, sound='newrabit', channel=-1, volume=112, queue=0, preempt=0)  # opcode @002a, native 0x45b2fd
+  start_animation_sequence(wait=0, animation='m6 rabbit', sequence=1)  # opcode @003c, native 0x45a88f
+  END

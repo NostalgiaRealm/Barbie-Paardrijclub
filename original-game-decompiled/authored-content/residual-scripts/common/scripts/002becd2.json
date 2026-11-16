@@ -1,0 +1,156 @@
+{
+  "version": 5,
+  "code_start": 8,
+  "symbol_table_offset": 34,
+  "symbols": [
+    {
+      "index": 0,
+      "type": 0,
+      "name": "delay",
+      "offset": 38
+    },
+    {
+      "index": 1,
+      "type": 1,
+      "name": "initDelayVoice",
+      "offset": 55
+    }
+  ],
+  "parsed_bytes": 81,
+  "trailing_bytes": 0,
+  "trailing_hex": "",
+  "status": "all-opcode-boundaries-and-native-handlers-recovered; see native handlers for exact behavior",
+  "member": {
+    "archive": "original-game-decompiled/original/disc/Resources/common.omt",
+    "archive_sha256": "48b421b878fc69d7dc81ee5fbf643cf8e61883f97c78bcfb2d91c6198b668ae5",
+    "type": "SCR-remnant",
+    "id": null,
+    "name": null,
+    "offset": 2878674,
+    "size": 81,
+    "sha256": "d4e6e72f4ed8d7bfd480ba5c36ef171c760c593196fe7d396710773cc767d5ca",
+    "extracted_path": "original-game-decompiled/authored-content/residual-scripts/common/scripts/002becd2.bin",
+    "status": "unindexed-remnant; not a current directory member",
+    "containing_regions": [
+      {
+        "kind": "member-allocation",
+        "type": "WAVE",
+        "id": 162,
+        "offset": 2842873,
+        "size": 41234
+      }
+    ]
+  },
+  "instructions": [
+    {
+      "offset": 8,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": 0.0,
+      "raw_hex": "010000000000"
+    },
+    {
+      "offset": 14,
+      "opcode": 3,
+      "label": "PUSH_SYMBOL_INDEX",
+      "handler_address": "0x459e1e",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 0,
+      "symbol": {
+        "index": 0,
+        "type": 0,
+        "name": "delay",
+        "offset": 38
+      },
+      "raw_hex": "03000000"
+    },
+    {
+      "offset": 18,
+      "opcode": 13,
+      "label": "ASSIGN_SYMBOL_FLOAT",
+      "handler_address": "0x459f5f",
+      "dispatch_function": "0x459f40",
+      "table_address": "0x45a514",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "0d00"
+    },
+    {
+      "offset": 20,
+      "opcode": 5,
+      "label": "POP_FLOAT",
+      "handler_address": "0x459e3c",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "0500"
+    },
+    {
+      "offset": 22,
+      "opcode": 3,
+      "label": "PUSH_SYMBOL_INDEX",
+      "handler_address": "0x459e1e",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 1,
+      "symbol": {
+        "index": 1,
+        "type": 1,
+        "name": "initDelayVoice",
+        "offset": 55
+      },
+      "raw_hex": "03000100"
+    },
+    {
+      "offset": 26,
+      "opcode": 93,
+      "label": "SEND_EVENT_TO_OWNER",
+      "handler_address": "0x45b746",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "5d00"
+    },
+    {
+      "offset": 28,
+      "opcode": 4,
+      "label": "LOAD_SYMBOL_FLOAT",
+      "handler_address": "0x459df4",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 0,
+      "symbol": {
+        "index": 0,
+        "type": 0,
+        "name": "delay",
+        "offset": 38
+      },
+      "raw_hex": "04000000"
+    },
+    {
+      "offset": 32,
+      "opcode": 95,
+      "label": "DELAY_MILLISECONDS",
+      "handler_address": "0x45b7a0",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "5f00"
+    }
+  ]
+}

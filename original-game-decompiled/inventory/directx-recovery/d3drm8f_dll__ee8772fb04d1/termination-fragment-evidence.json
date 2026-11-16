@@ -1,0 +1,32 @@
+{
+  "module": "d3drm8f_dll__ee8772fb04d1",
+  "sha256": "ee8772fb04d1985def26181c4851e555ebc90fac6bc15ab07e851486864913c5",
+  "regions": [
+    {
+      "original_detection": {
+        "region_start": "54452d64",
+        "region_end": "54452d67",
+        "bytes": "4",
+        "parent_function": "54452d30",
+        "call_site": "54452d5e",
+        "noreturn_target": "__exit"
+      },
+      "source": "analysis-history/d3drm8f_dll__ee8772fb04d1/directx-dispatch-r2/unreachable_after_noreturn.csv",
+      "source_sha256": "dad869673016e0f9068e26169ab1be76a7a7882b6d7940a47047a79e05cba679",
+      "bytes": "83c404c3"
+    },
+    {
+      "original_detection": {
+        "region_start": "54453cea",
+        "region_end": "54453cec",
+        "bytes": "3",
+        "parent_function": "54453c60",
+        "call_site": "54453ce4",
+        "noreturn_target": "KERNEL32.DLL::ExitProcess"
+      },
+      "source": "analysis-history/d3drm8f_dll__ee8772fb04d1/directx-dispatch-r2/unreachable_after_noreturn.csv",
+      "source_sha256": "dad869673016e0f9068e26169ab1be76a7a7882b6d7940a47047a79e05cba679",
+      "bytes": "5e5bc3"
+    }
+  ]
+}

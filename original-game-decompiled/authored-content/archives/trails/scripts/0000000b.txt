@@ -1,0 +1,33 @@
+HC script v5: 'bridgeFrog'
+Source: original-game-decompiled/original/disc/Resources/trails.omt SCR / 11, offset 0x46591
+SHA-256: f3632b46bfcda06ae2d6cac1894bfc8adfaf9f87f5bc75a1d8c5a0c7741c6fe1
+Reconstructed bytecode disassembly. Native opcode names are analyst labels.
+
+0008: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+000e: PUSH_SYMBOL_INDEX 0 ('croak2', type 1) ; handler 0x459e1e in 0x459cf0
+0012: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+0018: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+001e: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0024: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+002a: PLAY_SOUND ; handler 0x45b2fd in 0x45b200
+002c: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0032: PUSH_SYMBOL_INDEX 1 ('coinFrog', type 1) ; handler 0x459e1e in 0x459cf0
+0036: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+003c: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+003e: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0044: PUSH_SYMBOL_INDEX 2 ('frogJump2', type 1) ; handler 0x459e1e in 0x459cf0
+0048: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+004e: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+0054: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+005a: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0060: PLAY_SOUND ; handler 0x45b2fd in 0x45b200
+0062: PUSH_SYMBOL_INDEX 3 ('leapfrog', type 1) ; handler 0x459e1e in 0x459cf0
+0066: APPLICATION_COMMAND_AND_YIELD ; handler 0x45b7cc in 0x45b560
+
+SYMBOL TABLE
+  0: type=1 name='croak2'
+  1: type=1 name='coinFrog'
+  2: type=1 name='frogJump2'
+  3: type=1 name='leapfrog'
+
+Bytes after parsed symbol table: 0; preserved in JSON/raw member, not executed as part of declared bytecode.

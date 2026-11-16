@@ -1,0 +1,46 @@
+{
+  "tag": "upx-verified-layers",
+  "input_snapshots": [
+    {
+      "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/upx-layer-evidence/setup-engine-packed_exe__044c41ce4e03/data-ranges.tsv",
+      "snapshot": "correction-inputs/data-0-data-ranges.tsv",
+      "sha256": "2666f6ef56a6fbe547d7cf32eeff5bef8debbf1b01a7ef4841e820d372acf17c"
+    },
+    {
+      "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/upx-layer-evidence/setup-engine-packed_exe__044c41ce4e03/seeds.tsv",
+      "snapshot": "correction-inputs/seeds-0-seeds.tsv",
+      "sha256": "4b768213d31aed9b2c85cb36a5e2e49c5bdae7d30dba7cc399f1d684696dca60"
+    }
+  ],
+  "inputs": {
+    "data": [
+      "inventory/upx-layer-evidence/setup-engine-packed_exe__044c41ce4e03/data-ranges.tsv"
+    ],
+    "code": [],
+    "seeds": "inventory/upx-layer-evidence/setup-engine-packed_exe__044c41ce4e03/seeds.tsv"
+  },
+  "log": "logs/ghidra/setup-engine-packed_exe__044c41ce4e03.upx-verified-layers.log",
+  "summary": {
+    "program": "setup-engine-packed.exe",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "borlanddelphi",
+    "image_base": "00400000",
+    "ghidra_version": "12.1.4",
+    "functions": 1,
+    "decompiled": 1,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 27,
+    "instructions": 149,
+    "executable_bytes": 212992,
+    "executable_bytes_without_instructions": 212629,
+    "gap_padding_bytes": 5,
+    "gap_defined_data_bytes": 212624,
+    "gap_ambiguous_bytes": 0,
+    "instruction_bytes_outside_functions": 0,
+    "unreachable_after_noreturn_regions": 0,
+    "unreachable_after_noreturn_bytes": 0,
+    "error_bookmarks": 6
+  }
+}

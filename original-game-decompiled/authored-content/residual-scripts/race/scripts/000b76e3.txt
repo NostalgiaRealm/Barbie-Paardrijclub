@@ -1,0 +1,83 @@
+HC script v5: None
+Source: original-game-decompiled/original/disc/Resources/race.omt SCR / None, offset 0xb76e3
+SHA-256: f1a1e96f45ef4d0c6fb12e61b5be97e113d43e344133739a8b65d87843d2e47f
+Reconstructed bytecode disassembly. Native opcode names are analyst labels.
+
+0008: PUSH_SYMBOL_INDEX 1 ('', type 1) ; handler 0x459e1e in 0x459cf0
+000c: PUSH_SYMBOL_INDEX 0 ('horse', type 2) ; handler 0x459e1e in 0x459cf0
+0010: ASSIGN_STRING ; handler 0x45a591 in 0x45a570
+0012: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0014: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+001a: PUSH_SYMBOL_INDEX 2 ('fancy', type 0) ; handler 0x459e1e in 0x459cf0
+001e: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+0020: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0022: PUSH_SYMBOL_INDEX 1 ('', type 1) ; handler 0x459e1e in 0x459cf0
+0026: PUSH_SYMBOL_INDEX 3 ('startSound', type 2) ; handler 0x459e1e in 0x459cf0
+002a: ASSIGN_STRING ; handler 0x45a591 in 0x45a570
+002c: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+002e: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0034: PUSH_SYMBOL_INDEX 4 ('startSeq', type 0) ; handler 0x459e1e in 0x459cf0
+0038: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+003a: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+003c: PUSH_SYMBOL_INDEX 5 ('initRace', type 1) ; handler 0x459e1e in 0x459cf0
+0040: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+0042: PUSH_FLOAT32 500 ; handler 0x459db5 in 0x459cf0
+0048: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+004a: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0050: PUSH_SYMBOL_INDEX 6 ('startBarbie', type 1) ; handler 0x459e1e in 0x459cf0
+0054: LOAD_SYMBOL_FLOAT 4 ('startSeq', type 0) ; handler 0x459df4 in 0x459cf0
+0058: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+005a: LOAD_SYMBOL_FLOAT 2 ('fancy', type 0) ; handler 0x459df4 in 0x459cf0
+005e: PUSH_INT16 122 ; handler 0x459dda in 0x459cf0
+0062: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+0064: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+006a: PUSH_SYMBOL_INDEX 7 ('hRaceFancy', type 1) ; handler 0x459e1e in 0x459cf0
+006e: LOAD_SYMBOL_FLOAT 4 ('startSeq', type 0) ; handler 0x459df4 in 0x459cf0
+0072: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+0074: PUSH_INT16 122 ; handler 0x459dda in 0x459cf0
+0078: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+007a: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0080: PUSH_SYMBOL_INDEX 3 ('startSound', type 2) ; handler 0x459e1e in 0x459cf0
+0084: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+008a: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+0090: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0096: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+009c: PLAY_SOUND ; handler 0x45b2fd in 0x45b200
+009e: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+00a4: PUSH_SYMBOL_INDEX 0 ('horse', type 2) ; handler 0x459e1e in 0x459cf0
+00a8: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00ae: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+00b0: PUSH_SYMBOL_INDEX 8 ('startUp', type 1) ; handler 0x459e1e in 0x459cf0
+00b4: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+00b6: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00bc: PUSH_SYMBOL_INDEX 9 ('raceBarbie', type 1) ; handler 0x459e1e in 0x459cf0
+00c0: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+00c6: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+00c8: LOAD_SYMBOL_FLOAT 2 ('fancy', type 0) ; handler 0x459df4 in 0x459cf0
+00cc: PUSH_INT16 234 ; handler 0x459dda in 0x459cf0
+00d0: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+00d2: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00d8: PUSH_SYMBOL_INDEX 10 ('raceFancy', type 1) ; handler 0x459e1e in 0x459cf0
+00dc: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+00e2: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+00e4: PUSH_INT16 234 ; handler 0x459dda in 0x459cf0
+00e8: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+00ea: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+00f0: PUSH_SYMBOL_INDEX 0 ('horse', type 2) ; handler 0x459e1e in 0x459cf0
+00f4: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+00fa: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+
+SYMBOL TABLE
+  0: type=2 name='horse'
+  1: type=1 name=''
+  2: type=0 name='fancy'
+  3: type=2 name='startSound'
+  4: type=0 name='startSeq'
+  5: type=1 name='initRace'
+  6: type=1 name='startBarbie'
+  7: type=1 name='hRaceFancy'
+  8: type=1 name='startUp'
+  9: type=1 name='raceBarbie'
+ 10: type=1 name='raceFancy'
+
+Bytes after parsed symbol table: 0; preserved in JSON/raw member, not executed as part of declared bytecode.

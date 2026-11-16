@@ -1,0 +1,19 @@
+
+/* ==== FUN_5222e1a0 @ 5222e1a0 ==== 
+ * signature: undefined __stdcall FUN_5222e1a0(void)
+ * body: 5222e1a0-5222e1d7
+ */
+
+void FUN_5222e1a0(void)
+
+{
+  PTR_FUN_52238004 = FUN_5222f500;
+  PTR_FUN_52238008 = FUN_5222f580;
+  PTR_FUN_5223800c = FUN_5222f490;
+  PTR_FUN_52238010 = FUN_5222f560;
+  PTR_FUN_52238000 = FUN_5222f920;
+  PTR_FUN_52238014 = FUN_5222f920;
+  return;
+}
+
+

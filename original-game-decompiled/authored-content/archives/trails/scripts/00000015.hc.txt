@@ -1,0 +1,48 @@
+Reconstructed HC script 'walk' (analysis pseudocode)
+Source: original-game-decompiled/original/disc/Resources/trails.omt SCR/21; SHA-256 d33d26365d1409992a83b38d713c893c510e7b417343268bc1d0900280c28a2f
+Types/branch targets derive from original v5 bytecode. Actions link to native handlers.
+Reachability and playback are not established by this disassembly.
+
+  var['cycles'] = 0  # opcode @0012, native 0x459f5f
+  var['direction'] = 0  # opcode @0020, native 0x459f5f
+  var['lastDirection'] = 0  # opcode @002e, native 0x459f5f
+  send_event_to_owner(event='initWalk')  # opcode @0036, native 0x45b746
+  if not ((var['lastDirection'] == 0)): goto L0056  # opcode @0048, native 0x459e72
+  send_event_to_owner(event='resetLeft')  # opcode @004e, native 0x45b746
+  goto L0074  # opcode @0054, native 0x459eaf
+L0056:
+  if not ((var['lastDirection'] == 1)): goto L0074  # opcode @0066, native 0x459e72
+  send_event_to_owner(event='resetRight')  # opcode @006c, native 0x45b746
+  goto L0074  # opcode @0072, native 0x459eaf
+L0074:
+  if not ((var['direction'] == 0)): goto L0114  # opcode @0084, native 0x459e72
+  start_animation_sequence(wait=1, animation='barbieWalkOutside', sequence=3)  # opcode @0096, native 0x45a88f
+  send_event_to_owner(event='moveLeft')  # opcode @009c, native 0x45b746
+  var['i'] = 0  # opcode @00a8, native 0x459f5f
+  goto L00c6  # opcode @00b0, native 0x459eaf
+L00b2:
+  var['i'] = (1 + var['i'])  # opcode @00c2, native 0x459f5f
+L00c6:
+  if not (((var['cycles'] - 1) >= var['i'])): goto L00fc  # opcode @00dc, native 0x459e72
+  start_animation_sequence(wait=1, animation='barbieWalkOutside', sequence=4)  # opcode @00ee, native 0x45a88f
+  send_event_to_owner(event='moveCLeft')  # opcode @00f4, native 0x45b746
+  goto L00b2  # opcode @00fa, native 0x459eaf
+L00fc:
+  start_animation_sequence(wait=1, animation='barbieWalkOutside', sequence=5)  # opcode @010c, native 0x45a88f
+  goto L019c  # opcode @0112, native 0x459eaf
+L0114:
+  start_animation_sequence(wait=1, animation='barbieWalkOutside', sequence=0)  # opcode @0124, native 0x45a88f
+  send_event_to_owner(event='moveRight')  # opcode @012a, native 0x45b746
+  var['i'] = 0  # opcode @0136, native 0x459f5f
+  goto L0154  # opcode @013e, native 0x459eaf
+L0140:
+  var['i'] = (1 + var['i'])  # opcode @0150, native 0x459f5f
+L0154:
+  if not (((var['cycles'] - 1) >= var['i'])): goto L018a  # opcode @016a, native 0x459e72
+  start_animation_sequence(wait=1, animation='barbieWalkOutside', sequence=1)  # opcode @017c, native 0x45a88f
+  send_event_to_owner(event='moveCRight')  # opcode @0182, native 0x45b746
+  goto L0140  # opcode @0188, native 0x459eaf
+L018a:
+  start_animation_sequence(wait=1, animation='barbieWalkOutside', sequence=2)  # opcode @019a, native 0x45a88f
+L019c:
+  END

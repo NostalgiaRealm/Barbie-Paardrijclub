@@ -1,0 +1,9 @@
+Reconstructed HC script 'DelayVoice' (analysis pseudocode)
+Source: original-game-decompiled/original/disc/Resources/commonhd.omt SCR/1; SHA-256 d4e6e72f4ed8d7bfd480ba5c36ef171c760c593196fe7d396710773cc767d5ca
+Types/branch targets derive from original v5 bytecode. Actions link to native handlers.
+Reachability and playback are not established by this disassembly.
+
+  var['delay'] = 0  # opcode @0012, native 0x459f5f
+  send_event_to_owner(event='initDelayVoice')  # opcode @001a, native 0x45b746
+  delay_milliseconds(milliseconds=var['delay'])  # opcode @0020, native 0x45b7a0
+  END

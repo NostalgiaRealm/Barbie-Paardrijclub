@@ -1,0 +1,65 @@
+HC script v5: 'walkamb'
+Source: original-game-decompiled/original/disc/Resources/trails.omt SCR / 22, offset 0x717e
+SHA-256: 4afa916e44fd1e8b0deae418ab5c3b2b566386f7d28dc3806edc914f3a1af378
+Reconstructed bytecode disassembly. Native opcode names are analyst labels.
+
+0008: PUSH_SYMBOL_INDEX 0 ('initWalkAmb', type 1) ; handler 0x459e1e in 0x459cf0
+000c: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+000e: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0014: PUSH_INT16 204 ; handler 0x459dda in 0x459cf0
+0018: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+001a: PUSH_FLOAT32 4 ; handler 0x459db5 in 0x459cf0
+0020: RANDOM_INTEGER_1_TO_N ; handler 0x45a12b in 0x459f40
+0022: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0028: SUBTRACT_FLOAT ; handler 0x459fd9 in 0x459f40
+002a: PUSH_SYMBOL_INDEX 1 ('r', type 0) ; handler 0x459e1e in 0x459cf0
+002e: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+0030: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0032: LOAD_SYMBOL_FLOAT 1 ('r', type 0) ; handler 0x459df4 in 0x459cf0
+0036: PUSH_FLOAT32 3 ; handler 0x459db5 in 0x459cf0
+003c: LESS_THAN ; handler 0x45a3ec in 0x459f40
+003e: PUSH_INT16 98 ; handler 0x459dda in 0x459cf0
+0042: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+0044: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+004a: PUSH_SYMBOL_INDEX 2 ('barbie ambients', type 1) ; handler 0x459e1e in 0x459cf0
+004e: LOAD_SYMBOL_FLOAT 1 ('r', type 0) ; handler 0x459df4 in 0x459cf0
+0052: PUSH_FLOAT32 5 ; handler 0x459db5 in 0x459cf0
+0058: ADD_FLOAT ; handler 0x459fa3 in 0x459f40
+005a: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+005c: PUSH_INT16 198 ; handler 0x459dda in 0x459cf0
+0060: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+0062: PUSH_FLOAT32 6 ; handler 0x459db5 in 0x459cf0
+0068: RANDOM_INTEGER_1_TO_N ; handler 0x45a12b in 0x459f40
+006a: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0070: SUBTRACT_FLOAT ; handler 0x459fd9 in 0x459f40
+0072: PUSH_SYMBOL_INDEX 1 ('r', type 0) ; handler 0x459e1e in 0x459cf0
+0076: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+0078: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+007a: LOAD_SYMBOL_FLOAT 1 ('r', type 0) ; handler 0x459df4 in 0x459cf0
+007e: PUSH_FLOAT32 5 ; handler 0x459db5 in 0x459cf0
+0084: EQUAL ; handler 0x45a1ea in 0x459f40
+0086: PUSH_INT16 182 ; handler 0x459dda in 0x459cf0
+008a: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+008c: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0092: PUSH_SYMBOL_INDEX 2 ('barbie ambients', type 1) ; handler 0x459e1e in 0x459cf0
+0096: PUSH_FLOAT32 8 ; handler 0x459db5 in 0x459cf0
+009c: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+009e: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+00a4: PUSH_SYMBOL_INDEX 2 ('barbie ambients', type 1) ; handler 0x459e1e in 0x459cf0
+00a8: PUSH_FLOAT32 9 ; handler 0x459db5 in 0x459cf0
+00ae: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+00b0: PUSH_INT16 198 ; handler 0x459dda in 0x459cf0
+00b4: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+00b6: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+00bc: PUSH_SYMBOL_INDEX 2 ('barbie ambients', type 1) ; handler 0x459e1e in 0x459cf0
+00c0: LOAD_SYMBOL_FLOAT 1 ('r', type 0) ; handler 0x459df4 in 0x459cf0
+00c4: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+00c6: PUSH_INT16 14 ; handler 0x459dda in 0x459cf0
+00ca: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+
+SYMBOL TABLE
+  0: type=1 name='initWalkAmb'
+  1: type=0 name='r'
+  2: type=1 name='barbie ambients'
+
+Bytes after parsed symbol table: 0; preserved in JSON/raw member, not executed as part of declared bytecode.

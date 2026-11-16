@@ -1,0 +1,16 @@
+
+/* ==== Unwind@007e9ce0 @ 007e9ce0 ==== 
+ * signature: undefined __stdcall Unwind@007e9ce0(void)
+ * body: 007e9ce0-007e9ce7
+ */
+
+void Unwind_007e9ce0(void)
+
+{
+  int unaff_EBP;
+  
+  FUN_0040bd10(*(undefined4 **)(unaff_EBP + -0x10));
+  return;
+}
+
+

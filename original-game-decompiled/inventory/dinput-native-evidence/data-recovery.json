@@ -1,0 +1,2125 @@
+{
+  "module": "dinput_dll__5640f0652e2e",
+  "input_sha256": "5640f0652e2e76f0546244d10ab09fabfc56928e3748068acc0941194c71c46e",
+  "guids": {
+    "7000f000": "25e609e0-b259-11cf-bfc7-444553540000",
+    "7000f010": "25e609e1-b259-11cf-bfc7-444553540000",
+    "70001b00": "6f1d2b70-d5a0-11cf-bfc7-444553540000",
+    "70001b10": "6f1d2b71-d5a0-11cf-bfc7-444553540000",
+    "70001b20": "6f1d2b72-d5a0-11cf-bfc7-444553540000",
+    "70001b30": "6f1d2b73-d5a0-11cf-bfc7-444553540000",
+    "70001b40": "6f1d2b74-d5a0-11cf-bfc7-444553540000",
+    "70001b50": "6f1d2b75-d5a0-11cf-bfc7-444553540000",
+    "70001b60": "6f1d2b76-d5a0-11cf-bfc7-444553540000",
+    "70001b70": "6f1d2b77-d5a0-11cf-bfc7-444553540000",
+    "70001b80": "6f1d2b78-d5a0-11cf-bfc7-444553540000",
+    "70001b90": "6f1d2b79-d5a0-11cf-bfc7-444553540000",
+    "70001ba0": "6f1d2b7a-d5a0-11cf-bfc7-444553540000",
+    "70001bb0": "6f1d2b7b-d5a0-11cf-bfc7-444553540000",
+    "70001bc0": "6f1d2b7c-d5a0-11cf-bfc7-444553540000",
+    "70001bd0": "6f1d2b7d-d5a0-11cf-bfc7-444553540000",
+    "70001be0": "6f1d2b7e-d5a0-11cf-bfc7-444553540000",
+    "70001bf0": "6f1d2b7f-d5a0-11cf-bfc7-444553540000",
+    "7000f160": "6f1d2b60-d5a0-11cf-bfc7-444553540000",
+    "7000f170": "6f1d2b61-d5a0-11cf-bfc7-444553540000",
+    "7000f428": "00000001-0000-0000-c000-000000000046",
+    "7000f040": "5944e662-aa8a-11cf-bfc7-444553540000",
+    "7000f050": "5944e663-aa8a-11cf-bfc7-444553540000",
+    "7000f080": "5944e682-c92e-11cf-bfc7-444553540000",
+    "7000f090": "5944e683-c92e-11cf-bfc7-444553540000",
+    "7000f2e0": "1de12aa0-c9f5-11cf-bfc7-444553540000",
+    "7000f280": "02538130-898f-11d0-9ad0-00a0c9a06e35",
+    "7000f418": "00000000-0000-0000-c000-000000000046",
+    "7000f0a0": "e7e1f7c0-88d2-11d0-9ad0-00a0c9a06e35",
+    "7000f2f0": "1de12aa1-c9f5-11cf-bfc7-444553540000",
+    "7000f290": "1de12ab1-c9f5-11cf-bfc7-444553540000",
+    "7000f0b0": "a36d02e0-c9f3-11cf-bfc7-444553540000",
+    "7000f0c0": "a36d02e1-c9f3-11cf-bfc7-444553540000",
+    "7000f0d0": "a36d02e2-c9f3-11cf-bfc7-444553540000",
+    "7000f120": "a36d02f0-c9f3-11cf-bfc7-444553540000",
+    "7000f2a0": "4d36e96b-e325-11ce-bfc1-08002be10318",
+    "7000f2b0": "4d36e96c-e325-11ce-bfc1-08002be10318",
+    "7000f2c0": "4d36e96f-e325-11ce-bfc1-08002be10318",
+    "7000f2d0": "745a17a0-74d3-11d0-b6fe-00a0c90f57da"
+  },
+  "ranges": [
+    {
+      "start": "70001000",
+      "end_exclusive": "70001018",
+      "kind": "class_factory_records",
+      "evidence": "DllGetClassObject70001160 and registration700086f0 bound two12-byte records; compare16 GUID bytes, call creator, load resource string.",
+      "details": [
+        {
+          "guid": "25e609e0-b259-11cf-bfc7-444553540000",
+          "creator": "70001a40",
+          "resource_string_id": 19
+        },
+        {
+          "guid": "25e609e1-b259-11cf-bfc7-444553540000",
+          "creator": "70003920",
+          "resource_string_id": 20
+        }
+      ],
+      "bytes": "00f00070401a00701300000010f000702039007014000000",
+      "sha256": "8f447851374aca45586ce26069eaa019357afe08a5663f3cab76e0ebe01d477c"
+    },
+    {
+      "start": "70001b00",
+      "end_exclusive": "70001c00",
+      "kind": "device_guid_sequence",
+      "evidence": "All16 GUID records referenced by the bounded device-class table; native70001ce0 compares16 bytes. Former disassembly over these bytes is false.",
+      "details": {
+        "70001b00": "6f1d2b70-d5a0-11cf-bfc7-444553540000",
+        "70001b10": "6f1d2b71-d5a0-11cf-bfc7-444553540000",
+        "70001b20": "6f1d2b72-d5a0-11cf-bfc7-444553540000",
+        "70001b30": "6f1d2b73-d5a0-11cf-bfc7-444553540000",
+        "70001b40": "6f1d2b74-d5a0-11cf-bfc7-444553540000",
+        "70001b50": "6f1d2b75-d5a0-11cf-bfc7-444553540000",
+        "70001b60": "6f1d2b76-d5a0-11cf-bfc7-444553540000",
+        "70001b70": "6f1d2b77-d5a0-11cf-bfc7-444553540000",
+        "70001b80": "6f1d2b78-d5a0-11cf-bfc7-444553540000",
+        "70001b90": "6f1d2b79-d5a0-11cf-bfc7-444553540000",
+        "70001ba0": "6f1d2b7a-d5a0-11cf-bfc7-444553540000",
+        "70001bb0": "6f1d2b7b-d5a0-11cf-bfc7-444553540000",
+        "70001bc0": "6f1d2b7c-d5a0-11cf-bfc7-444553540000",
+        "70001bd0": "6f1d2b7d-d5a0-11cf-bfc7-444553540000",
+        "70001be0": "6f1d2b7e-d5a0-11cf-bfc7-444553540000",
+        "70001bf0": "6f1d2b7f-d5a0-11cf-bfc7-444553540000"
+      },
+      "bytes": "702b1d6fa0d5cf11bfc7444553540000712b1d6fa0d5cf11bfc7444553540000722b1d6fa0d5cf11bfc7444553540000732b1d6fa0d5cf11bfc7444553540000742b1d6fa0d5cf11bfc7444553540000752b1d6fa0d5cf11bfc7444553540000762b1d6fa0d5cf11bfc7444553540000772b1d6fa0d5cf11bfc7444553540000782b1d6fa0d5cf11bfc7444553540000792b1d6fa0d5cf11bfc74445535400007a2b1d6fa0d5cf11bfc74445535400007b2b1d6fa0d5cf11bfc74445535400007c2b1d6fa0d5cf11bfc74445535400007d2b1d6fa0d5cf11bfc74445535400007e2b1d6fa0d5cf11bfc74445535400007f2b1d6fa0d5cf11bfc7444553540000",
+      "sha256": "ecb75d26e8471e45cb17e8797562e76be29cc00176fba52a157c6e48a84ce510"
+    },
+    {
+      "start": "70001c00",
+      "end_exclusive": "70001cd8",
+      "kind": "device_creator_records",
+      "evidence": "Native70001ce0 advances12 bytes and stops at70001cd8, compares GUID16 and returns creator field+8.",
+      "details": [
+        {
+          "guid": "6f1d2b60-d5a0-11cf-bfc7-444553540000",
+          "type": 2,
+          "creator": "700055f0"
+        },
+        {
+          "guid": "6f1d2b61-d5a0-11cf-bfc7-444553540000",
+          "type": 3,
+          "creator": "70005c30"
+        },
+        {
+          "guid": "6f1d2b70-d5a0-11cf-bfc7-444553540000",
+          "type": 4,
+          "creator": "70006f50"
+        },
+        {
+          "guid": "6f1d2b71-d5a0-11cf-bfc7-444553540000",
+          "type": 4,
+          "creator": "70006f50"
+        },
+        {
+          "guid": "6f1d2b72-d5a0-11cf-bfc7-444553540000",
+          "type": 4,
+          "creator": "70006f50"
+        },
+        {
+          "guid": "6f1d2b73-d5a0-11cf-bfc7-444553540000",
+          "type": 4,
+          "creator": "70006f50"
+        },
+        {
+          "guid": "6f1d2b74-d5a0-11cf-bfc7-444553540000",
+          "type": 4,
+          "creator": "70006f50"
+        },
+        {
+          "guid": "6f1d2b75-d5a0-11cf-bfc7-444553540000",
+          "type": 4,
+          "creator": "70006f50"
+        },
+        {
+          "guid": "6f1d2b76-d5a0-11cf-bfc7-444553540000",
+          "type": 4,
+          "creator": "70006f50"
+        },
+        {
+          "guid": "6f1d2b77-d5a0-11cf-bfc7-444553540000",
+          "type": 4,
+          "creator": "70006f50"
+        },
+        {
+          "guid": "6f1d2b78-d5a0-11cf-bfc7-444553540000",
+          "type": 4,
+          "creator": "70006f50"
+        },
+        {
+          "guid": "6f1d2b79-d5a0-11cf-bfc7-444553540000",
+          "type": 4,
+          "creator": "70006f50"
+        },
+        {
+          "guid": "6f1d2b7a-d5a0-11cf-bfc7-444553540000",
+          "type": 4,
+          "creator": "70006f50"
+        },
+        {
+          "guid": "6f1d2b7b-d5a0-11cf-bfc7-444553540000",
+          "type": 4,
+          "creator": "70006f50"
+        },
+        {
+          "guid": "6f1d2b7c-d5a0-11cf-bfc7-444553540000",
+          "type": 4,
+          "creator": "70006f50"
+        },
+        {
+          "guid": "6f1d2b7d-d5a0-11cf-bfc7-444553540000",
+          "type": 4,
+          "creator": "70006f50"
+        },
+        {
+          "guid": "6f1d2b7e-d5a0-11cf-bfc7-444553540000",
+          "type": 4,
+          "creator": "70006f50"
+        },
+        {
+          "guid": "6f1d2b7f-d5a0-11cf-bfc7-444553540000",
+          "type": 4,
+          "creator": "70006f50"
+        }
+      ],
+      "bytes": "60f1007002000000f055007070f1007003000000305c0070001b007004000000506f0070101b007004000000506f0070201b007004000000506f0070301b007004000000506f0070401b007004000000506f0070501b007004000000506f0070601b007004000000506f0070701b007004000000506f0070801b007004000000506f0070901b007004000000506f0070a01b007004000000506f0070b01b007004000000506f0070c01b007004000000506f0070d01b007004000000506f0070e01b007004000000506f0070f01b007004000000506f0070",
+      "sha256": "b0b4d46cc2d6e44d3c0e38de0e3071ba17a4ca5e9b990c352405fc67fad22a2d"
+    },
+    {
+      "start": "70001414",
+      "end_exclusive": "7000141c",
+      "kind": "interface_guid_and_offset",
+      "evidence": "Native70007560 compares16 bytes through pointer atvtable-8; native70007770 adjusts interface usingvtable-4.",
+      "details": {
+        "guid": "00000001-0000-0000-c000-000000000046",
+        "offset": 0
+      },
+      "bytes": "28f4007000000000",
+      "sha256": "4bd3bc55ea7ae03316f459ae1f19358ff5ec025b6a9f42e43e2a64bfe6b41948"
+    },
+    {
+      "start": "7000141c",
+      "end_exclusive": "70001430",
+      "kind": "interface_method_pointers",
+      "evidence": "Contiguous native method pointer cells; every target lies in original executable code and exact interface metadata precedes array.",
+      "details": [
+        "70007770",
+        "700077c0",
+        "700077f0",
+        "70001430",
+        "70001460"
+      ],
+      "bytes": "70770070c0770070f07700703014007060140070",
+      "sha256": "2bb7bc1654bccfb1d89950a153f4282a21150145f48c5532f79a612bb45ae838"
+    },
+    {
+      "start": "70001400",
+      "end_exclusive": "70001414",
+      "kind": "object_construction_descriptor",
+      "evidence": "Native70007820 reads initialization pointer/bytecount atvtable-28/-24; native70007560 calls fallback at-20. Three native helper pointers and exact copy count.",
+      "details": {
+        "initial_template": "70010008",
+        "copy_bytes": 4,
+        "helper_pointers": [
+          "70007540",
+          "70007530",
+          "70007530"
+        ]
+      },
+      "bytes": "0800017004000000407500703075007030750070",
+      "sha256": "36d124109b4a5e9684863eedd8604c8975da35a8cebdb329347e5ca4bfadecbc"
+    },
+    {
+      "start": "700014ec",
+      "end_exclusive": "700014f4",
+      "kind": "interface_guid_and_offset",
+      "evidence": "Native70007560 compares16 bytes through pointer atvtable-8; native70007770 adjusts interface usingvtable-4.",
+      "details": {
+        "guid": "5944e662-aa8a-11cf-bfc7-444553540000",
+        "offset": 0
+      },
+      "bytes": "40f0007000000000",
+      "sha256": "b5c11b9427ec34e47a3beffc459a884ee0a32347b6a326a453b3bd8f5cdd85a4"
+    },
+    {
+      "start": "700014f4",
+      "end_exclusive": "70001518",
+      "kind": "interface_method_pointers",
+      "evidence": "Contiguous native method pointer cells; every target lies in original executable code and exact interface metadata precedes array.",
+      "details": [
+        "70007770",
+        "700077c0",
+        "700077f0",
+        "70001720",
+        "700018c0",
+        "70001920",
+        "70001980",
+        "700019e0",
+        "70001a30"
+      ],
+      "bytes": "70770070c0770070f077007020170070c01800702019007080190070e0190070301a0070",
+      "sha256": "8beffe2bce97229bd616660ce1c8e3fe6574496cde0551909d1506f538633a01"
+    },
+    {
+      "start": "700014d8",
+      "end_exclusive": "700014ec",
+      "kind": "object_construction_descriptor",
+      "evidence": "Native70007820 reads initialization pointer/bytecount atvtable-28/-24; native70007560 calls fallback at-20. Three native helper pointers and exact copy count.",
+      "details": {
+        "initial_template": "700014d0",
+        "copy_bytes": 8,
+        "helper_pointers": [
+          "70001550",
+          "70007530",
+          "70001650"
+        ]
+      },
+      "bytes": "d014007008000000501500703075007050160070",
+      "sha256": "1d83ac10e2b98ecf8adc51b0e1aa44b112faa7fd0aba726197624520be9364ea"
+    },
+    {
+      "start": "700014d0",
+      "end_exclusive": "700014d8",
+      "kind": "initial_interface_pointers",
+      "evidence": "Exact object-template copy size read by70007820.",
+      "details": [
+        "700014f4",
+        "70001520"
+      ],
+      "bytes": "f414007020150070",
+      "sha256": "efebd12d1e344d30127fd876a8f8c2e8d3850f342eec51a11eb9c5f468450bda"
+    },
+    {
+      "start": "70001518",
+      "end_exclusive": "70001520",
+      "kind": "interface_guid_and_offset",
+      "evidence": "Native70007560 compares16 bytes through pointer atvtable-8; native70007770 adjusts interface usingvtable-4.",
+      "details": {
+        "guid": "5944e663-aa8a-11cf-bfc7-444553540000",
+        "offset": 4
+      },
+      "bytes": "50f0007004000000",
+      "sha256": "1905e79ae2f568f82bb1b7ba790d1caecb629be6e15133f2f1818ba090a1657d"
+    },
+    {
+      "start": "70001520",
+      "end_exclusive": "70001544",
+      "kind": "interface_method_pointers",
+      "evidence": "Contiguous native method pointer cells; every target lies in original executable code and exact interface metadata precedes array.",
+      "details": [
+        "70007770",
+        "700077c0",
+        "700077f0",
+        "700016e0",
+        "700017b0",
+        "70001920",
+        "70001980",
+        "700019e0",
+        "70001a20"
+      ],
+      "bytes": "70770070c0770070f0770070e0160070b01700702019007080190070e0190070201a0070",
+      "sha256": "d87af649acd172b00c28aa8d174efb8a19a28702cb78e4a6c2e576c4be3b8416"
+    },
+    {
+      "start": "70001f1c",
+      "end_exclusive": "70001f24",
+      "kind": "interface_guid_and_offset",
+      "evidence": "Native70007560 compares16 bytes through pointer atvtable-8; native70007770 adjusts interface usingvtable-4.",
+      "details": {
+        "guid": "5944e682-c92e-11cf-bfc7-444553540000",
+        "offset": 0
+      },
+      "bytes": "80f0007000000000",
+      "sha256": "bef7a11318514ce9a783326880540051fc4c5d452c33b5a87dfa1216b9fa9008"
+    },
+    {
+      "start": "70001f24",
+      "end_exclusive": "70001f90",
+      "kind": "interface_method_pointers",
+      "evidence": "Contiguous native method pointer cells; every target lies in original executable code and exact interface metadata precedes array.",
+      "details": [
+        "70007770",
+        "700077c0",
+        "700077f0",
+        "700022f0",
+        "70002740",
+        "70003390",
+        "70003640",
+        "70002ed0",
+        "70003080",
+        "70004070",
+        "70004180",
+        "70003f20",
+        "700027a0",
+        "70003670",
+        "70002a10",
+        "70002b40",
+        "70003770",
+        "700037f0",
+        "70004580",
+        "70004960",
+        "70004a30",
+        "70004aa0",
+        "70004b30",
+        "70004bc0",
+        "70004d20",
+        "700042b0",
+        "70004310"
+      ],
+      "bytes": "70770070c0770070f0770070f0220070402700709033007040360070d02e0070803000707040007080410070203f0070a027007070360070102a0070402b007070370070f03700708045007060490070304a0070a04a0070304b0070c04b0070204d0070b042007010430070",
+      "sha256": "7b66c8f4078a49ecb478a9c413107447bd6fda932e0468446dfebe60fd4a7945"
+    },
+    {
+      "start": "70001f08",
+      "end_exclusive": "70001f1c",
+      "kind": "object_construction_descriptor",
+      "evidence": "Native70007820 reads initialization pointer/bytecount atvtable-28/-24; native70007560 calls fallback at-20. Three native helper pointers and exact copy count.",
+      "details": {
+        "initial_template": "70010010",
+        "copy_bytes": 8,
+        "helper_pointers": [
+          "700020b0",
+          "70002230",
+          "700022c0"
+        ]
+      },
+      "bytes": "1000017008000000b020007030220070c0220070",
+      "sha256": "3b3d8259c61dd5284eea9bf803de31d7e6f3bb06c3df9f03d8a1660c95bcf7d0"
+    },
+    {
+      "start": "70001f90",
+      "end_exclusive": "70001f98",
+      "kind": "interface_guid_and_offset",
+      "evidence": "Native70007560 compares16 bytes through pointer atvtable-8; native70007770 adjusts interface usingvtable-4.",
+      "details": {
+        "guid": "5944e683-c92e-11cf-bfc7-444553540000",
+        "offset": 4
+      },
+      "bytes": "90f0007004000000",
+      "sha256": "64fe80906dbaffa24b49087296b2bffc0ed1a2b2a46cb7c7e5a654ed526b6ae6"
+    },
+    {
+      "start": "70001f98",
+      "end_exclusive": "70002004",
+      "kind": "interface_method_pointers",
+      "evidence": "Contiguous native method pointer cells; every target lies in original executable code and exact interface metadata precedes array.",
+      "details": [
+        "70007770",
+        "700077c0",
+        "700077f0",
+        "700022f0",
+        "700025a0",
+        "70003390",
+        "70003640",
+        "70002ed0",
+        "70003080",
+        "70004070",
+        "70004180",
+        "70003f20",
+        "700027a0",
+        "70003670",
+        "70002980",
+        "70002a90",
+        "70003770",
+        "700037f0",
+        "70004580",
+        "700047e0",
+        "700049c0",
+        "70004aa0",
+        "70004b30",
+        "70004bc0",
+        "70004d20",
+        "700042b0",
+        "70004310"
+      ],
+      "bytes": "70770070c0770070f0770070f0220070a02500709033007040360070d02e0070803000707040007080410070203f0070a02700707036007080290070902a007070370070f037007080450070e0470070c0490070a04a0070304b0070c04b0070204d0070b042007010430070",
+      "sha256": "796d3fcbe003ff86f8ffb6471f441ef8a821092df9beb1fb1d873e5939cacda7"
+    },
+    {
+      "start": "700050b4",
+      "end_exclusive": "700050bc",
+      "kind": "interface_guid_and_offset",
+      "evidence": "Native70007560 compares16 bytes through pointer atvtable-8; native70007770 adjusts interface usingvtable-4.",
+      "details": {
+        "guid": "1de12aa0-c9f5-11cf-bfc7-444553540000",
+        "offset": 0
+      },
+      "bytes": "e0f2007000000000",
+      "sha256": "24e8c67ce59bc4e1bc90078902f2b6eaec2c62e5bb54044bec32b1636142443b"
+    },
+    {
+      "start": "700050bc",
+      "end_exclusive": "70005110",
+      "kind": "interface_method_pointers",
+      "evidence": "Contiguous native method pointer cells; every target lies in original executable code and exact interface metadata precedes array.",
+      "details": [
+        "70007770",
+        "700077c0",
+        "700077f0",
+        "700052c0",
+        "700071c0",
+        "700052e0",
+        "700053f0",
+        "70005380",
+        "70005130",
+        "70005230",
+        "700053b0",
+        "70005300",
+        "70005350",
+        "70007160",
+        "70007170",
+        "70005440",
+        "70005490",
+        "70007180",
+        "70007190",
+        "700071a0",
+        "700071b0"
+      ],
+      "bytes": "70770070c0770070f0770070c0520070c0710070e0520070f0530070805300703051007030520070b05300700053007050530070607100707071007040540070905400708071007090710070a0710070b0710070",
+      "sha256": "ee61aea1587469d1333f166f7317eccb68f68988c746f93eb9fefa1313975ae9"
+    },
+    {
+      "start": "700050a0",
+      "end_exclusive": "700050b4",
+      "kind": "object_construction_descriptor",
+      "evidence": "Native70007820 reads initialization pointer/bytecount atvtable-28/-24; native70007560 calls fallback at-20. Three native helper pointers and exact copy count.",
+      "details": {
+        "initial_template": "7001002c",
+        "copy_bytes": 4,
+        "helper_pointers": [
+          "70007540",
+          "70007530",
+          "70005110"
+        ]
+      },
+      "bytes": "2c00017004000000407500703075007010510070",
+      "sha256": "d6ee996c8c191660803a7ac55bce3fe5caa4acea2311242f2cd31fd54233ad43"
+    },
+    {
+      "start": "70005774",
+      "end_exclusive": "7000577c",
+      "kind": "interface_guid_and_offset",
+      "evidence": "Native70007560 compares16 bytes through pointer atvtable-8; native70007770 adjusts interface usingvtable-4.",
+      "details": {
+        "guid": "1de12aa0-c9f5-11cf-bfc7-444553540000",
+        "offset": 0
+      },
+      "bytes": "e0f2007000000000",
+      "sha256": "24e8c67ce59bc4e1bc90078902f2b6eaec2c62e5bb54044bec32b1636142443b"
+    },
+    {
+      "start": "7000577c",
+      "end_exclusive": "700057d0",
+      "kind": "interface_method_pointers",
+      "evidence": "Contiguous native method pointer cells; every target lies in original executable code and exact interface metadata precedes array.",
+      "details": [
+        "70007770",
+        "700077c0",
+        "700077f0",
+        "70005840",
+        "700071c0",
+        "70005860",
+        "70005930",
+        "700058e0",
+        "700057f0",
+        "70007140",
+        "70005910",
+        "70005880",
+        "70007150",
+        "70007160",
+        "70007170",
+        "70005980",
+        "700059a0",
+        "70007180",
+        "70007190",
+        "700071a0",
+        "700071b0"
+      ],
+      "bytes": "70770070c0770070f077007040580070c07100706058007030590070e0580070f057007040710070105900708058007050710070607100707071007080590070a05900708071007090710070a0710070b0710070",
+      "sha256": "5b1335158aa3cda1fe1ad47a36174af354904c917dd5c83fd60667ce40b8ae51"
+    },
+    {
+      "start": "70005760",
+      "end_exclusive": "70005774",
+      "kind": "object_construction_descriptor",
+      "evidence": "Native70007820 reads initialization pointer/bytecount atvtable-28/-24; native70007560 calls fallback at-20. Three native helper pointers and exact copy count.",
+      "details": {
+        "initial_template": "7000575c",
+        "copy_bytes": 4,
+        "helper_pointers": [
+          "70007540",
+          "70007530",
+          "700057d0"
+        ]
+      },
+      "bytes": "5c570070040000004075007030750070d0570070",
+      "sha256": "1879b845ebc9f88a8f2b49733dc4712ee75207c49c359ecacffe4d74f4d398fc"
+    },
+    {
+      "start": "7000575c",
+      "end_exclusive": "70005760",
+      "kind": "initial_interface_pointers",
+      "evidence": "Exact object-template copy size read by70007820.",
+      "details": [
+        "7000577c"
+      ],
+      "bytes": "7c570070",
+      "sha256": "a2c2b94b99f9b961a8ba96248a004f6dc24822b1a58ed211d44718c148f55429"
+    },
+    {
+      "start": "700071e4",
+      "end_exclusive": "700071ec",
+      "kind": "interface_guid_and_offset",
+      "evidence": "Native70007560 compares16 bytes through pointer atvtable-8; native70007770 adjusts interface usingvtable-4.",
+      "details": {
+        "guid": "02538130-898f-11d0-9ad0-00a0c9a06e35",
+        "offset": 0
+      },
+      "bytes": "80f2007000000000",
+      "sha256": "312d0ae2d652877fa3275d6de54917984e30317a8c3a165ce289118b96181c60"
+    },
+    {
+      "start": "700071ec",
+      "end_exclusive": "70007224",
+      "kind": "interface_method_pointers",
+      "evidence": "Contiguous native method pointer cells; every target lies in original executable code and exact interface metadata precedes array.",
+      "details": [
+        "70007770",
+        "700077c0",
+        "700077f0",
+        "70007230",
+        "70007300",
+        "70007270",
+        "70007280",
+        "70007290",
+        "700072a0",
+        "700072b0",
+        "700072c0",
+        "700072d0",
+        "700072e0",
+        "700072f0"
+      ],
+      "bytes": "70770070c0770070f07700703072007000730070707200708072007090720070a0720070b0720070c0720070d0720070e0720070f0720070",
+      "sha256": "56ace7eec9e6f65989dbabfa01cb7734078f1d0f230ff41f27e14d3ad68358bc"
+    },
+    {
+      "start": "700071d0",
+      "end_exclusive": "700071e4",
+      "kind": "object_construction_descriptor",
+      "evidence": "Native70007820 reads initialization pointer/bytecount atvtable-28/-24; native70007560 calls fallback at-20. Three native helper pointers and exact copy count.",
+      "details": {
+        "initial_template": "700101d0",
+        "copy_bytes": 4,
+        "helper_pointers": [
+          "70007540",
+          "70007530",
+          "70007530"
+        ]
+      },
+      "bytes": "d001017004000000407500703075007030750070",
+      "sha256": "ff12788a2021c1f92cc64c21eebf75a0d0dcf49352e5fd126a2e27c324ed2e15"
+    },
+    {
+      "start": "70007510",
+      "end_exclusive": "70007518",
+      "kind": "interface_guid_and_offset",
+      "evidence": "Native70007560 compares16 bytes through pointer atvtable-8; native70007770 adjusts interface usingvtable-4.",
+      "details": {
+        "guid": "00000000-0000-0000-c000-000000000046",
+        "offset": 4294967292
+      },
+      "bytes": "18f40070fcffffff",
+      "sha256": "f34ab568d00bbfdc3b18d7d8c537ed52a21aabe81f2a925cc96e85216327337f"
+    },
+    {
+      "start": "70007518",
+      "end_exclusive": "70007524",
+      "kind": "interface_method_pointers",
+      "evidence": "Contiguous native method pointer cells; every target lies in original executable code and exact interface metadata precedes array.",
+      "details": [
+        "70007560",
+        "700076a0",
+        "70007700"
+      ],
+      "bytes": "60750070a076007000770070",
+      "sha256": "29a5c40a79a34b2b89cc2fed6ca08bd224a173fe39c30b9a7afdeff13d88d48a"
+    },
+    {
+      "start": "7000a56c",
+      "end_exclusive": "7000a574",
+      "kind": "interface_guid_and_offset",
+      "evidence": "Native70007560 compares16 bytes through pointer atvtable-8; native70007770 adjusts interface usingvtable-4.",
+      "details": {
+        "guid": "e7e1f7c0-88d2-11d0-9ad0-00a0c9a06e35",
+        "offset": 0
+      },
+      "bytes": "a0f0007000000000",
+      "sha256": "bedbef60124689712c95b65c5f539fa87e012975268899b5413dfa1030f1ac88"
+    },
+    {
+      "start": "7000a574",
+      "end_exclusive": "7000a5a8",
+      "kind": "interface_method_pointers",
+      "evidence": "Contiguous native method pointer cells; every target lies in original executable code and exact interface metadata precedes array.",
+      "details": [
+        "70007770",
+        "700077c0",
+        "700077f0",
+        "7000b7b0",
+        "7000a700",
+        "7000ad20",
+        "7000b4c0",
+        "7000b590",
+        "7000b690",
+        "7000b6e0",
+        "7000aab0",
+        "7000aaf0",
+        "7000b740"
+      ],
+      "bytes": "70770070c0770070f0770070b0b7007000a7007020ad0070c0b4007090b5007090b60070e0b60070b0aa0070f0aa007040b70070",
+      "sha256": "a2119ef6dd83c36ee51f6b1f224001a188214dccd3c688d4e35b35ea592acfbc"
+    },
+    {
+      "start": "7000a558",
+      "end_exclusive": "7000a56c",
+      "kind": "object_construction_descriptor",
+      "evidence": "Native70007820 reads initialization pointer/bytecount atvtable-28/-24; native70007560 calls fallback at-20. Three native helper pointers and exact copy count.",
+      "details": {
+        "initial_template": "70010264",
+        "copy_bytes": 4,
+        "helper_pointers": [
+          "70007540",
+          "7000a690",
+          "7000a6d0"
+        ]
+      },
+      "bytes": "64020170040000004075007090a60070d0a60070",
+      "sha256": "e681ca3ec0075a48b7a99d6193506d773e97a679f53f9924f1346e6134064979"
+    },
+    {
+      "start": "7000b95c",
+      "end_exclusive": "7000b964",
+      "kind": "interface_guid_and_offset",
+      "evidence": "Native70007560 compares16 bytes through pointer atvtable-8; native70007770 adjusts interface usingvtable-4.",
+      "details": {
+        "guid": "1de12aa1-c9f5-11cf-bfc7-444553540000",
+        "offset": 0
+      },
+      "bytes": "f0f2007000000000",
+      "sha256": "138b99381abbe26ccd70568e3738c071ca10d000470bf24c81597f35f29566dc"
+    },
+    {
+      "start": "7000b964",
+      "end_exclusive": "7000b9a4",
+      "kind": "interface_method_pointers",
+      "evidence": "Contiguous native method pointer cells; every target lies in original executable code and exact interface metadata precedes array.",
+      "details": [
+        "70007770",
+        "700077c0",
+        "700077f0",
+        "7000ba90",
+        "7000bfb0",
+        "7000bb80",
+        "7000bbd0",
+        "7000bcc0",
+        "7000bd10",
+        "7000bd90",
+        "7000bde0",
+        "7000be80",
+        "7000bed0",
+        "7000bf20",
+        "7000bf60",
+        "7000bc70"
+      ],
+      "bytes": "70770070c0770070f077007090ba0070b0bf007080bb0070d0bb0070c0bc007010bd007090bd0070e0bd007080be0070d0be007020bf007060bf007070bc0070",
+      "sha256": "99829a3d9a7f04a0f3a5456d0772bcb7e9769e7cfc5cdb5da2f885e723ce2520"
+    },
+    {
+      "start": "7000b948",
+      "end_exclusive": "7000b95c",
+      "kind": "object_construction_descriptor",
+      "evidence": "Native70007820 reads initialization pointer/bytecount atvtable-28/-24; native70007560 calls fallback at-20. Three native helper pointers and exact copy count.",
+      "details": {
+        "initial_template": "7000b940",
+        "copy_bytes": 4,
+        "helper_pointers": [
+          "70007540",
+          "70007530",
+          "7000b9b0"
+        ]
+      },
+      "bytes": "40b90070040000004075007030750070b0b90070",
+      "sha256": "f856255297241042263f014b0b7d28e2c97525fffb9f4ea76e640bbe8d32b93b"
+    },
+    {
+      "start": "7000b940",
+      "end_exclusive": "7000b944",
+      "kind": "initial_interface_pointers",
+      "evidence": "Exact object-template copy size read by70007820.",
+      "details": [
+        "7000b964"
+      ],
+      "bytes": "64b90070",
+      "sha256": "b11287d0385b46f8f6fb12e1e9250ce4e4be7e70a14b1bca5bea0510123c4154"
+    },
+    {
+      "start": "7000c5c4",
+      "end_exclusive": "7000c5cc",
+      "kind": "interface_guid_and_offset",
+      "evidence": "Native70007560 compares16 bytes through pointer atvtable-8; native70007770 adjusts interface usingvtable-4.",
+      "details": {
+        "guid": "1de12ab1-c9f5-11cf-bfc7-444553540000",
+        "offset": 0
+      },
+      "bytes": "90f2007000000000",
+      "sha256": "e351da33ca4bd1efe799adffcde59ed5a432458e9a3f1d8efa63cb2a99a95c62"
+    },
+    {
+      "start": "7000c5cc",
+      "end_exclusive": "7000c618",
+      "kind": "interface_method_pointers",
+      "evidence": "Contiguous native method pointer cells; every target lies in original executable code and exact interface metadata precedes array.",
+      "details": [
+        "70007770",
+        "700077c0",
+        "700077f0",
+        "7000c730",
+        "7000c7e0",
+        "7000c6d0",
+        "7000c800",
+        "7000c970",
+        "7000ca80",
+        "7000caf0",
+        "7000cbb0",
+        "7000cc70",
+        "7000cdc0",
+        "7000cf60",
+        "7000d030",
+        "7000d080",
+        "7000d140",
+        "7000d190",
+        "7000d210"
+      ],
+      "bytes": "70770070c0770070f077007030c70070e0c70070d0c6007000c8007070c9007080ca0070f0ca0070b0cb007070cc0070c0cd007060cf007030d0007080d0007040d1007090d1007010d20070",
+      "sha256": "5530f1e480189172ee8c09df8678aaa2fdb2ccfb0f3055c666faac294d1d99ab"
+    },
+    {
+      "start": "7000c5b0",
+      "end_exclusive": "7000c5c4",
+      "kind": "object_construction_descriptor",
+      "evidence": "Native70007820 reads initialization pointer/bytecount atvtable-28/-24; native70007560 calls fallback at-20. Three native helper pointers and exact copy count.",
+      "details": {
+        "initial_template": "7000c0d0",
+        "copy_bytes": 4,
+        "helper_pointers": [
+          "70007540",
+          "70007530",
+          "7000c690"
+        ]
+      },
+      "bytes": "d0c0007004000000407500703075007090c60070",
+      "sha256": "1f3fe403ad3bb9b5112dcf176818640664034df26a18e89e3860833eb8c0a8a3"
+    },
+    {
+      "start": "7000c0d0",
+      "end_exclusive": "7000c0d4",
+      "kind": "initial_interface_pointers",
+      "evidence": "Exact object-template copy size read by70007820.",
+      "details": [
+        "7000c5cc"
+      ],
+      "bytes": "ccc50070",
+      "sha256": "51a466e80cff2d3b8c03a03b90017734de802357cafffc315033b1d196773b9c"
+    },
+    {
+      "start": "70001e80",
+      "end_exclusive": "70001f04",
+      "kind": "device_property_descriptors",
+      "evidence": "Native700030b0 loops exactly11 records of three DWORDs and compares field0.",
+      "details": [
+        [
+          1,
+          20,
+          26
+        ],
+        [
+          2,
+          20,
+          26
+        ],
+        [
+          3,
+          20,
+          21
+        ],
+        [
+          4,
+          24,
+          17
+        ],
+        [
+          5,
+          20,
+          16
+        ],
+        [
+          6,
+          20,
+          16
+        ],
+        [
+          7,
+          20,
+          2
+        ],
+        [
+          8,
+          20,
+          6
+        ],
+        [
+          9,
+          20,
+          18
+        ],
+        [
+          10,
+          20,
+          18
+        ],
+        [
+          65535,
+          20,
+          26
+        ]
+      ],
+      "bytes": "01000000140000001a00000002000000140000001a0000000300000014000000150000000400000018000000110000000500000014000000100000000600000014000000100000000700000014000000020000000800000014000000060000000900000014000000120000000a0000001400000012000000ffff0000140000001a000000",
+      "sha256": "61fb9fafec5053eef6989275b55c848e0b7b5c6315e05ff5215a4975b774a600"
+    },
+    {
+      "start": "70004ff0",
+      "end_exclusive": "70005060",
+      "kind": "mouse_object_descriptors",
+      "evidence": "Native700054f0 passes count7 and pointer4ff0 to data-format builder; axis records first3, button records next4.",
+      "details": [
+        {
+          "guid": "a36d02e0-c9f3-11cf-bfc7-444553540000",
+          "offset": 0,
+          "type": 1,
+          "flags": 256
+        },
+        {
+          "guid": "a36d02e1-c9f3-11cf-bfc7-444553540000",
+          "offset": 4,
+          "type": 257,
+          "flags": 256
+        },
+        {
+          "guid": "a36d02e2-c9f3-11cf-bfc7-444553540000",
+          "offset": 8,
+          "type": 513,
+          "flags": 256
+        },
+        {
+          "guid": "a36d02f0-c9f3-11cf-bfc7-444553540000",
+          "offset": 12,
+          "type": 772,
+          "flags": 0
+        },
+        {
+          "guid": "a36d02f0-c9f3-11cf-bfc7-444553540000",
+          "offset": 13,
+          "type": 1028,
+          "flags": 0
+        },
+        {
+          "guid": "a36d02f0-c9f3-11cf-bfc7-444553540000",
+          "offset": 14,
+          "type": 1284,
+          "flags": 0
+        },
+        {
+          "guid": "a36d02f0-c9f3-11cf-bfc7-444553540000",
+          "offset": 15,
+          "type": 1540,
+          "flags": 0
+        }
+      ],
+      "bytes": "b0f00070000000000100000000010000c0f00070040000000101000000010000d0f0007008000000010200000001000020f100700c000000040300000000000020f100700d000000040400000000000020f100700e000000040500000000000020f100700f0000000406000000000000",
+      "sha256": "c365584209c339bef5552d1d3e0125116c6e2401d81087c02f74f1545aa15a67"
+    },
+    {
+      "start": "70005650",
+      "end_exclusive": "70005750",
+      "kind": "keyboard_scancode_flags",
+      "evidence": "Native70005ad0 loops256 scan codes, indexes this byte table, masks keyboard-type flags and chooses object type4/8.",
+      "details": [
+        0,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        5,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        5,
+        5,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        29,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        5,
+        5,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        0,
+        0,
+        0,
+        12,
+        12,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        8,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        24,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        8,
+        0,
+        8,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        0,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        8,
+        0,
+        0,
+        0,
+        0,
+        4,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        8,
+        0,
+        12,
+        0,
+        13,
+        4,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        12,
+        12,
+        12,
+        0,
+        12,
+        0,
+        12,
+        0,
+        12,
+        12,
+        12,
+        12,
+        12,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        12,
+        12,
+        12,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "bytes": "000d0d0d0d0d0d0d0d0d0d0d0d050d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d05050d0d0d0d0d0d0d0d0d0d0d0d0d0d0d0d1d0d0d0d0d0d0d0d0d0d0d05050d0d0d0d0d0d0d0d0d0d0d0d0d0000000c0c00000000000000000000000808080000000000000000001800000000000000000800080008000000000000000000000000000000080000080808080808080800000000040400000000000000000000000000000000000000000008000c000d0400000000000000000000000000000c0c0c000c000c000c0c0c0c0c000000000000000c0c0c00000000000000000000000000000000000000000000000000000000000000000000",
+      "sha256": "0d5142c345cc6ea1f0803d78931547805022d87a802f70f5ec9406d28d91b5d5"
+    },
+    {
+      "start": "70008850",
+      "end_exclusive": "7000885c",
+      "kind": "device_request_descriptor",
+      "evidence": "Native70008a20 reads IOCTL,mode flag,and fallback callback at offsets0/4/8.",
+      "details": {
+        "ioctl": 263,
+        "mode_flag": 1,
+        "callback": "70009840"
+      },
+      "bytes": "070100000100000040980070",
+      "sha256": "55e0ee18cbc4af700d6826f93e9273a22ab02a51fdd4f70e65df797e7e511b55"
+    },
+    {
+      "start": "70008860",
+      "end_exclusive": "7000886c",
+      "kind": "device_request_descriptor",
+      "evidence": "Native70008a20 reads IOCTL,mode flag,and fallback callback at offsets0/4/8.",
+      "details": {
+        "ioctl": 265,
+        "mode_flag": 2,
+        "callback": "70009990"
+      },
+      "bytes": "090100000200000090990070",
+      "sha256": "95697be098337903d51ce903801dc636cdb92a87e27876773426f1ee44f3ee2e"
+    },
+    {
+      "start": "70008870",
+      "end_exclusive": "7000887c",
+      "kind": "device_request_descriptor",
+      "evidence": "Native70008a20 reads IOCTL,mode flag,and fallback callback at offsets0/4/8.",
+      "details": {
+        "ioctl": 267,
+        "mode_flag": 4,
+        "callback": "700090f0"
+      },
+      "bytes": "0b01000004000000f0900070",
+      "sha256": "5404a14011ffbca448b454edb1a3b782eb2370fdc15df6959becbdbec1fb5538"
+    },
+    {
+      "start": "7000a540",
+      "end_exclusive": "7000a558",
+      "kind": "terminated_callback_list",
+      "evidence": "Five native callback addresses and oneNULL terminator, adjacent object-construction descriptor.",
+      "details": [
+        "7000af00",
+        "7000af20",
+        "7000af40",
+        "7000af60",
+        "7000af90",
+        "00000000"
+      ],
+      "bytes": "00af007020af007040af007060af007090af007000000000",
+      "sha256": "f51b181c0ba06ae6798a17c5c32a5ca455d0184c3839ec8a260ea52ffba8c4fa"
+    },
+    {
+      "start": "7000c0d8",
+      "end_exclusive": "7000c128",
+      "kind": "joystick_type_mapping",
+      "evidence": "Native7000c9f0 bounds input character2..11 then reads paired DWORD values atc0d8..c127.",
+      "details": [
+        [
+          0,
+          2
+        ],
+        [
+          0,
+          4
+        ],
+        [
+          32,
+          2
+        ],
+        [
+          16,
+          2
+        ],
+        [
+          17,
+          2
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          1,
+          4
+        ],
+        [
+          32,
+          4
+        ],
+        [
+          16,
+          4
+        ],
+        [
+          17,
+          4
+        ]
+      ],
+      "bytes": "0000000002000000000000000400000020000000020000001000000002000000110000000200000001000000020000000100000004000000200000000400000010000000040000001100000004000000",
+      "sha256": "aaa7d31f07f35d670a47a6ba558884b68d995f574e87da50194b1a02cd99f8bf"
+    },
+    {
+      "start": "7000c128",
+      "end_exclusive": "7000c5b0",
+      "kind": "joystick_configuration_defaults",
+      "evidence": "Original first DWORD declares0x488 bytes. Native7000cf60 passes this template to7000e1d0, which reads force-feedback sentinel10000 at+84 and two0x200-byte strings at+88/+288.",
+      "details": {
+        "size": 1160,
+        "force_feedback_default": 10000
+      },
+      "bytes": "8804000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001027000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "sha256": "262435db3379f8696dcd6aeb0df415718f1ba6b8dfbe358633d11e4f7509f28a"
+    },
+    {
+      "start": "7000d360",
+      "end_exclusive": "7000d369",
+      "kind": "ascii_zstring",
+      "evidence": "Exact terminated original literal; native references and/or bounded table pointers.",
+      "details": "keyboard",
+      "bytes": "6b6579626f61726400",
+      "sha256": "435d3fdcedbd68da8e19350cb367d47a90c150e3145dce3b48549115e6418193"
+    },
+    {
+      "start": "7000d350",
+      "end_exclusive": "7000d356",
+      "kind": "ascii_zstring",
+      "evidence": "Exact terminated original literal; native references and/or bounded table pointers.",
+      "details": "media",
+      "bytes": "6d6564696100",
+      "sha256": "a1e250bf76587514bd2136e9b7ea8f556cdb8011e1158bdf4ee3c41ef0712536"
+    },
+    {
+      "start": "7000d340",
+      "end_exclusive": "7000d346",
+      "kind": "ascii_zstring",
+      "evidence": "Exact terminated original literal; native references and/or bounded table pointers.",
+      "details": "mouse",
+      "bytes": "6d6f75736500",
+      "sha256": "80415cb496e6b3517d72ef0866082c56d7c46aa139353a490257ddc4a146373d"
+    },
+    {
+      "start": "7000d330",
+      "end_exclusive": "7000d334",
+      "kind": "ascii_zstring",
+      "evidence": "Exact terminated original literal; native references and/or bounded table pointers.",
+      "details": "HID",
+      "bytes": "48494400",
+      "sha256": "d52270d56d45ce5afd9c2e8402b6db244ed15f584417d8c19b673c4d17061d3d"
+    },
+    {
+      "start": "7000d390",
+      "end_exclusive": "7000d398",
+      "kind": "procedure_lookup_record",
+      "evidence": "Native7000d3c0 passes pointer to procedure-name record and count1 into7000d6d0.",
+      "details": [
+        "7000d370",
+        "00000000"
+      ],
+      "bytes": "70d3007000000000",
+      "sha256": "22d9008b4b8e52931598a99a1ea39101406794971b91c727139f3cb6ebeb7634"
+    },
+    {
+      "start": "7000d398",
+      "end_exclusive": "7000d3b8",
+      "kind": "installer_class_name_mapping",
+      "evidence": "Native7000d3c0 compares16 GUID bytes and advances8 bytes to7000d3b8.",
+      "details": [
+        {
+          "guid": "4d36e96b-e325-11ce-bfc1-08002be10318",
+          "name_address": "7000d360"
+        },
+        {
+          "guid": "4d36e96c-e325-11ce-bfc1-08002be10318",
+          "name_address": "7000d350"
+        },
+        {
+          "guid": "4d36e96f-e325-11ce-bfc1-08002be10318",
+          "name_address": "7000d340"
+        },
+        {
+          "guid": "745a17a0-74d3-11d0-b6fe-00a0c90f57da",
+          "name_address": "7000d330"
+        }
+      ],
+      "bytes": "a0f2007060d30070b0f2007050d30070c0f2007040d30070d0f2007030d30070",
+      "sha256": "6b61c7304bf0addc1a1165dbf5bcc2f04fdb0ba37e54cfe445c4d9566a13ab22"
+    },
+    {
+      "start": "7000d4e0",
+      "end_exclusive": "7000d4e6",
+      "kind": "ascii_zstring",
+      "evidence": "Exact terminated original literal; native references and/or bounded table pointers.",
+      "details": "MapLS",
+      "bytes": "4d61704c5300",
+      "sha256": "f69c03a9599012b0715f7eb5f57d613533ebfe9236716294414a8b2ba4b92bbb"
+    },
+    {
+      "start": "7000d4d0",
+      "end_exclusive": "7000d4d8",
+      "kind": "ascii_zstring",
+      "evidence": "Exact terminated original literal; native references and/or bounded table pointers.",
+      "details": "UnMapLS",
+      "bytes": "556e4d61704c5300",
+      "sha256": "8e99726882baf29b9b58a3087d3f3e2d0b1ba7a4428e13e50d0a30addb032610"
+    },
+    {
+      "start": "7000d4c0",
+      "end_exclusive": "7000d4c6",
+      "kind": "ascii_zstring",
+      "evidence": "Exact terminated original literal; native references and/or bounded table pointers.",
+      "details": "MapSL",
+      "bytes": "4d6170534c00",
+      "sha256": "a171b05cdb90597c1d33ff5cde91ea11a4e27b1e2c39e0a21d860106f31a778f"
+    },
+    {
+      "start": "7000d4b0",
+      "end_exclusive": "7000d4b9",
+      "kind": "ascii_zstring",
+      "evidence": "Exact terminated original literal; native references and/or bounded table pointers.",
+      "details": "MapSLFix",
+      "bytes": "4d6170534c46697800",
+      "sha256": "ccb08f548a7d251d885476950fdd585ddf34f6a0666a80162637b2dadf6fcf44"
+    },
+    {
+      "start": "7000d4a0",
+      "end_exclusive": "7000d4b0",
+      "kind": "ascii_zstring",
+      "evidence": "Exact terminated original literal; native references and/or bounded table pointers.",
+      "details": "UnMapSLFixArray",
+      "bytes": "556e4d6170534c466978417272617900",
+      "sha256": "cf577e2f7fcd8e832c8aeb0d6b6d25f43a4829d81fe15ed9c9e82976e50706fa"
+    },
+    {
+      "start": "7000d490",
+      "end_exclusive": "7000d499",
+      "kind": "ascii_zstring",
+      "evidence": "Exact terminated original literal; native references and/or bounded table pointers.",
+      "details": "QT_Thunk",
+      "bytes": "51545f5468756e6b00",
+      "sha256": "1d50bcecfd60ab022dee6a32555f45e71744bdb0876d26b24c1b9ddaab852db2"
+    },
+    {
+      "start": "7000d4f0",
+      "end_exclusive": "7000d514",
+      "kind": "ordinal_and_name_imports",
+      "evidence": "Native7000d650 loops36 bytes, resolves low-word ordinals or GetProcAddress name pointers.",
+      "details": [
+        "00000023",
+        "00000024",
+        "00000025",
+        "7000d4e0",
+        "7000d4d0",
+        "7000d4c0",
+        "7000d4b0",
+        "7000d4a0",
+        "7000d490"
+      ],
+      "bytes": "230000002400000025000000e0d40070d0d40070c0d40070b0d40070a0d4007090d40070",
+      "sha256": "1d8797c693a629863999cf52da7226e54b7a029a7c23d92d68fac63d6e5266f8"
+    },
+    {
+      "start": "70001018",
+      "end_exclusive": "70001027",
+      "kind": "ascii_zstring",
+      "evidence": "Exact terminated original literal; native references and/or bounded table pointers.",
+      "details": "\\\\.\\DINPUT.VXD",
+      "bytes": "5c5c2e5c44494e5055542e56584400",
+      "sha256": "426ed922cd98e29d691d1e8cb8510c1f2735cb252d04c7b31f7e3c6b0b6bd4d8"
+    },
+    {
+      "start": "70001028",
+      "end_exclusive": "70001031",
+      "kind": "ascii_zstring",
+      "evidence": "Exact terminated original literal; native references and/or bounded table pointers.",
+      "details": "KERNEL32",
+      "bytes": "4b45524e454c333200",
+      "sha256": "98aa8d3921926e401edb3be3d14537c79d9f0fde0dddd99af5a012f2586d0d4a"
+    },
+    {
+      "start": "70001038",
+      "end_exclusive": "70001046",
+      "kind": "ascii_zstring",
+      "evidence": "Exact terminated original literal; native references and/or bounded table pointers.",
+      "details": "OpenVxDHandle",
+      "bytes": "4f70656e56784448616e646c6500",
+      "sha256": "776e51c53720c6c88eea132f4e8d88da91e5d57cff6eedb09a25a3f2b130b4e3"
+    },
+    {
+      "start": "70005060",
+      "end_exclusive": "70005066",
+      "kind": "ascii_zstring",
+      "evidence": "Exact terminated original literal; native references and/or bounded table pointers.",
+      "details": "mouse",
+      "bytes": "6d6f75736500",
+      "sha256": "80415cb496e6b3517d72ef0866082c56d7c46aa139353a490257ddc4a146373d"
+    },
+    {
+      "start": "70005068",
+      "end_exclusive": "7000506f",
+      "kind": "ascii_zstring",
+      "evidence": "Exact terminated original literal; native references and/or bounded table pointers.",
+      "details": "MouseZ",
+      "bytes": "4d6f7573655a00",
+      "sha256": "7b5964527c4aaa0337cbbfe0041ac279ab067a19d3d8b6834b95a5918b01d63f"
+    },
+    {
+      "start": "70005070",
+      "end_exclusive": "70005081",
+      "kind": "ascii_zstring",
+      "evidence": "Exact terminated original literal; native references and/or bounded table pointers.",
+      "details": "Magellan MSWHEEL",
+      "bytes": "4d6167656c6c616e204d53574845454c00",
+      "sha256": "04022325c0bc41bb75ff6d3b31777a11a2ee793a95ed1fd487c0c14edab77df6"
+    },
+    {
+      "start": "70005088",
+      "end_exclusive": "7000509d",
+      "kind": "ascii_zstring",
+      "evidence": "Exact terminated original literal; native references and/or bounded table pointers.",
+      "details": "MSH_WHEELSUPPORT_MSG",
+      "bytes": "4d53485f574845454c535550504f52545f4d534700",
+      "sha256": "0799a5a4c6789d270999d7a7982c525bd9e6a6c3162104e10386f5e9644c5a58"
+    },
+    {
+      "start": "70005750",
+      "end_exclusive": "70005759",
+      "kind": "ascii_zstring",
+      "evidence": "Exact terminated original literal; native references and/or bounded table pointers.",
+      "details": "keyboard",
+      "bytes": "6b6579626f61726400",
+      "sha256": "435d3fdcedbd68da8e19350cb367d47a90c150e3145dce3b48549115e6418193"
+    },
+    {
+      "start": "70008620",
+      "end_exclusive": "70008625",
+      "kind": "ascii_zstring",
+      "evidence": "Exact terminated original literal; native references and/or bounded table pointers.",
+      "details": "Both",
+      "bytes": "426f746800",
+      "sha256": "8074bfd4c2c8a017c14c6b87d5d7fbc1d677ac0c7db88d90e50b6695d971b034"
+    },
+    {
+      "start": "7000d020",
+      "end_exclusive": "7000d023",
+      "kind": "ascii_zstring",
+      "evidence": "Exact terminated original literal; native references and/or bounded table pointers.",
+      "details": "%u",
+      "bytes": "257500",
+      "sha256": "08de224b25f03e58891d3bb901715b147f0f3cef885186f33c9604a4c5fe1617"
+    },
+    {
+      "start": "7000d370",
+      "end_exclusive": "7000d385",
+      "kind": "ascii_zstring",
+      "evidence": "Exact terminated original literal; native references and/or bounded table pointers.",
+      "details": "InstallDevice_RunDLL",
+      "bytes": "496e7374616c6c4465766963655f52756e444c4c00",
+      "sha256": "ae135b21ce911b44234a913e3d6530a257c52a2c164955d567d0896ffd059439"
+    },
+    {
+      "start": "7000d470",
+      "end_exclusive": "7000d47a",
+      "kind": "ascii_zstring",
+      "evidence": "Exact terminated original literal; native references and/or bounded table pointers.",
+      "details": "SYSDM.CPL",
+      "bytes": "535953444d2e43504c00",
+      "sha256": "911f54594de1b2e6a4b57d590e426701169c8de77ea9f46bd7f7c3c58c25ce09"
+    },
+    {
+      "start": "7000d480",
+      "end_exclusive": "7000d485",
+      "kind": "ascii_zstring",
+      "evidence": "Exact terminated original literal; native references and/or bounded table pointers.",
+      "details": "ssps",
+      "bytes": "7373707300",
+      "sha256": "5d1e25a48c57d171126142b8a9c0493a0e82c92b9cab222997d51a64197eafb2"
+    },
+    {
+      "start": "7000d740",
+      "end_exclusive": "7000d75a",
+      "kind": "wide_zstring",
+      "evidence": "Exact terminated original literal; native references and/or bounded table pointers.",
+      "details": "MSANALOG.VXD",
+      "bytes": "4d00530041004e0041004c004f0047002e005600580044000000",
+      "sha256": "63f463b3d2523a2e4aff913f96b5e8c437c040426b5331cd663ce5c49078b7f3"
+    },
+    {
+      "start": "7000d760",
+      "end_exclusive": "7000d776",
+      "kind": "wide_zstring",
+      "evidence": "Exact terminated original literal; native references and/or bounded table pointers.",
+      "details": "MSGAME.VXD",
+      "bytes": "4d005300470041004d0045002e005600580044000000",
+      "sha256": "4f2e7b5a790d13ffbf2e8ce4c6478bddbe9213a49a8c1b520e5f2ede3203d96c"
+    },
+    {
+      "start": "7000d776",
+      "end_exclusive": "7000d7d4",
+      "kind": "wide_literal_zero_storage",
+      "evidence": "Exact remaining zero-initialized literal storage beforeCC boundary; no native instruction bytes.",
+      "details": null,
+      "bytes": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "sha256": "d37ed83de65b33e0a0d73e0fe3045ec685df14c0342d21c476910211a95b8c46"
+    },
+    {
+      "start": "70001027",
+      "end_exclusive": "70001028",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "00",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    {
+      "start": "70001031",
+      "end_exclusive": "70001038",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "00000000000000",
+      "sha256": "837885c8f8091aeaeb9ec3c3f85a6ff470a415e610b8ba3e49f9b33c9cf9d619"
+    },
+    {
+      "start": "70001046",
+      "end_exclusive": "70001050",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "cccccccccccccccccccc",
+      "sha256": "22e52bba61da8ad6732be550205a10b89a1bb3b0ea491be07de9294f0eb6f045"
+    },
+    {
+      "start": "700013f1",
+      "end_exclusive": "70001400",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "cccccccccccccccccccccccccccccc",
+      "sha256": "54cc9dd9593316e80ccaf5d10856e6502a0d75f20473a92fa01d63228ef1624c"
+    },
+    {
+      "start": "700014ca",
+      "end_exclusive": "700014d0",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "cccccccccccc",
+      "sha256": "33cc4a00a0f04735602819132da3e3fac4cdeb8ec7aee92551dc79ba8488e722"
+    },
+    {
+      "start": "70001544",
+      "end_exclusive": "70001550",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "cccccccccccccccccccccccc",
+      "sha256": "a0d08a155aa4e9aadd5da959565de99acc8dc9dbda96ec3852dde76c97330902"
+    },
+    {
+      "start": "70001cd8",
+      "end_exclusive": "70001ce0",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "cccccccccccccccc",
+      "sha256": "3d2f424783df5853c8d7121b1371650c04241f318e1b0cd46bedbc805b9164c3"
+    },
+    {
+      "start": "70001e7e",
+      "end_exclusive": "70001e80",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "cccc",
+      "sha256": "e3966e3275be536a16092ec0cadf1638f718218e616fbbe8ff1c5e67fff4def2"
+    },
+    {
+      "start": "70001f04",
+      "end_exclusive": "70001f08",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "00000000",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    {
+      "start": "70002004",
+      "end_exclusive": "70002010",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "cccccccccccccccccccccccc",
+      "sha256": "a0d08a155aa4e9aadd5da959565de99acc8dc9dbda96ec3852dde76c97330902"
+    },
+    {
+      "start": "70005066",
+      "end_exclusive": "70005068",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "0000",
+      "sha256": "96a296d224f285c67bee93c30f8a309157f0daa35dc5b87e410b78630a09cfc7"
+    },
+    {
+      "start": "7000506f",
+      "end_exclusive": "70005070",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "00",
+      "sha256": "6e340b9cffb37a989ca544e6bb780a2c78901d3fb33738768511a30617afa01d"
+    },
+    {
+      "start": "70005081",
+      "end_exclusive": "70005088",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "00000000000000",
+      "sha256": "837885c8f8091aeaeb9ec3c3f85a6ff470a415e610b8ba3e49f9b33c9cf9d619"
+    },
+    {
+      "start": "7000509d",
+      "end_exclusive": "700050a0",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "000000",
+      "sha256": "709e80c88487a2411e1ee4dfb9f22a861492d20c4765150c0c794abd70f8147c"
+    },
+    {
+      "start": "700055ea",
+      "end_exclusive": "700055f0",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "cccccccccccc",
+      "sha256": "33cc4a00a0f04735602819132da3e3fac4cdeb8ec7aee92551dc79ba8488e722"
+    },
+    {
+      "start": "7000564e",
+      "end_exclusive": "70005650",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "cccc",
+      "sha256": "e3966e3275be536a16092ec0cadf1638f718218e616fbbe8ff1c5e67fff4def2"
+    },
+    {
+      "start": "70005759",
+      "end_exclusive": "7000575c",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "000000",
+      "sha256": "709e80c88487a2411e1ee4dfb9f22a861492d20c4765150c0c794abd70f8147c"
+    },
+    {
+      "start": "700071c8",
+      "end_exclusive": "700071d0",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "cccccccccccccccc",
+      "sha256": "3d2f424783df5853c8d7121b1371650c04241f318e1b0cd46bedbc805b9164c3"
+    },
+    {
+      "start": "70007224",
+      "end_exclusive": "70007230",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "cccccccccccccccccccccccc",
+      "sha256": "a0d08a155aa4e9aadd5da959565de99acc8dc9dbda96ec3852dde76c97330902"
+    },
+    {
+      "start": "70007505",
+      "end_exclusive": "70007510",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "cccccccccccccccccccccc",
+      "sha256": "3682c0a62515050101266cc639bf81f5d8c5395f49e7da93fcc22603018e0943"
+    },
+    {
+      "start": "70007524",
+      "end_exclusive": "70007530",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "cccccccccccccccccccccccc",
+      "sha256": "a0d08a155aa4e9aadd5da959565de99acc8dc9dbda96ec3852dde76c97330902"
+    },
+    {
+      "start": "70008625",
+      "end_exclusive": "70008630",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "cccccccccccccccccccccc",
+      "sha256": "3682c0a62515050101266cc639bf81f5d8c5395f49e7da93fcc22603018e0943"
+    },
+    {
+      "start": "7000884b",
+      "end_exclusive": "70008850",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "cccccccccc",
+      "sha256": "992cf51486f901aa1aa7d1f63e18c150c9156166e08e0b9e59cc3faf98177329"
+    },
+    {
+      "start": "7000885c",
+      "end_exclusive": "70008860",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "00000000",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    {
+      "start": "7000886c",
+      "end_exclusive": "70008870",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "00000000",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    {
+      "start": "7000887c",
+      "end_exclusive": "70008880",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "cccccccc",
+      "sha256": "8843b54d2df63ca265cf4a05d27dd2b29a74fb476d296dd44a0e171d74b441ca"
+    },
+    {
+      "start": "7000a53f",
+      "end_exclusive": "7000a540",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "cc",
+      "sha256": "1dd8312636f6a0bf3d21fa2855e63072507453e93a5ced4301b364e91c9d87d6"
+    },
+    {
+      "start": "7000a5a8",
+      "end_exclusive": "7000a5b0",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "cccccccccccccccc",
+      "sha256": "3d2f424783df5853c8d7121b1371650c04241f318e1b0cd46bedbc805b9164c3"
+    },
+    {
+      "start": "7000b935",
+      "end_exclusive": "7000b940",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "cccccccccccccccccccccc",
+      "sha256": "3682c0a62515050101266cc639bf81f5d8c5395f49e7da93fcc22603018e0943"
+    },
+    {
+      "start": "7000b944",
+      "end_exclusive": "7000b948",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "00000000",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    {
+      "start": "7000b9a4",
+      "end_exclusive": "7000b9b0",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "cccccccccccccccccccccccc",
+      "sha256": "a0d08a155aa4e9aadd5da959565de99acc8dc9dbda96ec3852dde76c97330902"
+    },
+    {
+      "start": "7000c0ca",
+      "end_exclusive": "7000c0d0",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "cccccccccccc",
+      "sha256": "33cc4a00a0f04735602819132da3e3fac4cdeb8ec7aee92551dc79ba8488e722"
+    },
+    {
+      "start": "7000c0d4",
+      "end_exclusive": "7000c0d8",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "00000000",
+      "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+    },
+    {
+      "start": "7000c618",
+      "end_exclusive": "7000c620",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "cccccccccccccccc",
+      "sha256": "3d2f424783df5853c8d7121b1371650c04241f318e1b0cd46bedbc805b9164c3"
+    },
+    {
+      "start": "7000d023",
+      "end_exclusive": "7000d030",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "cccccccccccccccccccccccccc",
+      "sha256": "0d0bb866505bc0e2d4276fcdee1afdc8887662d04cce9e4bbb4c10fba6d0f1ce"
+    },
+    {
+      "start": "7000d334",
+      "end_exclusive": "7000d340",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "cccccccccccccccccccccccc",
+      "sha256": "a0d08a155aa4e9aadd5da959565de99acc8dc9dbda96ec3852dde76c97330902"
+    },
+    {
+      "start": "7000d346",
+      "end_exclusive": "7000d350",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "cccccccccccccccccccc",
+      "sha256": "22e52bba61da8ad6732be550205a10b89a1bb3b0ea491be07de9294f0eb6f045"
+    },
+    {
+      "start": "7000d356",
+      "end_exclusive": "7000d360",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "cccccccccccccccccccc",
+      "sha256": "22e52bba61da8ad6732be550205a10b89a1bb3b0ea491be07de9294f0eb6f045"
+    },
+    {
+      "start": "7000d369",
+      "end_exclusive": "7000d370",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "cccccccccccccc",
+      "sha256": "f145eca66705de68ff53c6d80e34d8f9a5b535ffa157194aa98bdb68aea4368d"
+    },
+    {
+      "start": "7000d385",
+      "end_exclusive": "7000d390",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "cccccccccccccccccccccc",
+      "sha256": "3682c0a62515050101266cc639bf81f5d8c5395f49e7da93fcc22603018e0943"
+    },
+    {
+      "start": "7000d3b8",
+      "end_exclusive": "7000d3c0",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "cccccccccccccccc",
+      "sha256": "3d2f424783df5853c8d7121b1371650c04241f318e1b0cd46bedbc805b9164c3"
+    },
+    {
+      "start": "7000d47a",
+      "end_exclusive": "7000d480",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "cccccccccccc",
+      "sha256": "33cc4a00a0f04735602819132da3e3fac4cdeb8ec7aee92551dc79ba8488e722"
+    },
+    {
+      "start": "7000d485",
+      "end_exclusive": "7000d490",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "cccccccccccccccccccccc",
+      "sha256": "3682c0a62515050101266cc639bf81f5d8c5395f49e7da93fcc22603018e0943"
+    },
+    {
+      "start": "7000d499",
+      "end_exclusive": "7000d4a0",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "cccccccccccccc",
+      "sha256": "f145eca66705de68ff53c6d80e34d8f9a5b535ffa157194aa98bdb68aea4368d"
+    },
+    {
+      "start": "7000d4b9",
+      "end_exclusive": "7000d4c0",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "cccccccccccccc",
+      "sha256": "f145eca66705de68ff53c6d80e34d8f9a5b535ffa157194aa98bdb68aea4368d"
+    },
+    {
+      "start": "7000d4c6",
+      "end_exclusive": "7000d4d0",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "cccccccccccccccccccc",
+      "sha256": "22e52bba61da8ad6732be550205a10b89a1bb3b0ea491be07de9294f0eb6f045"
+    },
+    {
+      "start": "7000d4d8",
+      "end_exclusive": "7000d4e0",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "cccccccccccccccc",
+      "sha256": "3d2f424783df5853c8d7121b1371650c04241f318e1b0cd46bedbc805b9164c3"
+    },
+    {
+      "start": "7000d4e6",
+      "end_exclusive": "7000d4f0",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "cccccccccccccccccccc",
+      "sha256": "22e52bba61da8ad6732be550205a10b89a1bb3b0ea491be07de9294f0eb6f045"
+    },
+    {
+      "start": "7000d514",
+      "end_exclusive": "7000d520",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "cccccccccccccccccccccccc",
+      "sha256": "a0d08a155aa4e9aadd5da959565de99acc8dc9dbda96ec3852dde76c97330902"
+    },
+    {
+      "start": "7000d73e",
+      "end_exclusive": "7000d740",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "cccc",
+      "sha256": "e3966e3275be536a16092ec0cadf1638f718218e616fbbe8ff1c5e67fff4def2"
+    },
+    {
+      "start": "7000d75a",
+      "end_exclusive": "7000d760",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "000000000000",
+      "sha256": "b0f66adc83641586656866813fd9dd0b8ebb63796075661ba45d1aa8089e1d44"
+    },
+    {
+      "start": "7000d7d4",
+      "end_exclusive": "7000d7e0",
+      "kind": "reserved_zero_or_int3_filler",
+      "evidence": "Exact zero/CC storage bounded by parsed data or proven next native entry; original bytes retained.",
+      "details": null,
+      "bytes": "cccccccccccccccccccccccc",
+      "sha256": "a0d08a155aa4e9aadd5da959565de99acc8dc9dbda96ec3852dde76c97330902"
+    },
+    {
+      "start": "7000335d",
+      "end_exclusive": "70003360",
+      "kind": "identity_alignment",
+      "evidence": "LEA ECX,[ECX] after RET12 and before already-recovered bounded switch pointer table.",
+      "details": null,
+      "bytes": "8d4900",
+      "sha256": "53e090edb4fca0626d458dbefa0ae1bcbffc511ed159f1a70641610ad0d9a200"
+    },
+    {
+      "start": "70006205",
+      "end_exclusive": "70006208",
+      "kind": "identity_alignment",
+      "evidence": "LEA ECX,[ECX] after RET12 and before already-recovered bounded switch pointer table.",
+      "details": null,
+      "bytes": "8d4900",
+      "sha256": "53e090edb4fca0626d458dbefa0ae1bcbffc511ed159f1a70641610ad0d9a200"
+    },
+    {
+      "start": "70006321",
+      "end_exclusive": "70006324",
+      "kind": "identity_alignment",
+      "evidence": "LEA ECX,[ECX] after RET12 and before already-recovered bounded switch pointer table.",
+      "details": null,
+      "bytes": "8d4900",
+      "sha256": "53e090edb4fca0626d458dbefa0ae1bcbffc511ed159f1a70641610ad0d9a200"
+    }
+  ]
+}

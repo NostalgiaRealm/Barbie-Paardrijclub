@@ -1,0 +1,66 @@
+{
+  "code": [
+    {
+      "start": "1000:0070",
+      "name": "recovered_0070",
+      "evidence": "Contiguous wrapper invokes native 1000:0016 then returns far"
+    },
+    {
+      "start": "1000:009b",
+      "name": "recovered_009b",
+      "evidence": "Contiguous wrapper invokes native 1000:0016 then returns far"
+    },
+    {
+      "start": "1000:00bf",
+      "name": "recovered_00bf",
+      "evidence": "Contiguous wrapper invokes native 1000:0016 then returns far"
+    },
+    {
+      "start": "1000:024a",
+      "name": "recovered_shared_tail_024a",
+      "evidence": "MOV stack arguments and LDS followed by existing shared conversion tail; function boundary inferred"
+    },
+    {
+      "start": "1040:06be",
+      "name": "recovered_vga_mode_06be",
+      "evidence": "BIOS INT10 and VGA OUT register sequence ends RET at06e7"
+    },
+    {
+      "start": "1040:06f0",
+      "name": "recovered_vga_mode_06f0",
+      "evidence": "BIOS/VGA routine loads register words from tables06e8/06ea; RET0732"
+    },
+    {
+      "start": "1040:0749",
+      "name": "recovered_vga_mode_0749",
+      "evidence": "VGA register loop loads table0735; clears video memory; RET07bb"
+    }
+  ],
+  "data": [
+    {
+      "start": "1038:0000",
+      "size": 240,
+      "evidence": "60 relocated far procedure pointers; follows 16/32-bit thunk metadata"
+    },
+    {
+      "start": "1040:06e8",
+      "size": 8,
+      "evidence": "VGA index/value words consumed by LODSW/OUT loops at0713 and0724"
+    },
+    {
+      "start": "1040:0733",
+      "size": 22,
+      "evidence": "VGA index/value words; table0735 consumed by LODSW/OUT loop at0773"
+    },
+    {
+      "start": "1030:0021",
+      "size": 23,
+      "evidence": "DDRAW.DLL and DDRAW16.DLL null-terminated module-name literals"
+    },
+    {
+      "start": "1058:0000",
+      "size": 219,
+      "evidence": "Entire literal-only segment: DISPLAY, File Open Error, DDRAW registry/path names and numeric constants"
+    }
+  ]
+}

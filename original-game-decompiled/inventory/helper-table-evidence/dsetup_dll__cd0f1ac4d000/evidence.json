@@ -1,0 +1,680 @@
+{
+  "module": "dsetup_dll__cd0f1ac4d000",
+  "input_sha256": "cd0f1ac4d0009fcae4faded0d106a0c5acd0c3bf17a048314230a05f2d429f39",
+  "records": [
+    {
+      "start": "0x10001000",
+      "end_exclusive": "0x100012f0",
+      "name": "retained_interface_guids",
+      "bytes": "e00eb7d74043cf11b0630020afc2cd35a0173859b37dcf11a2de00aa00b9335680db146c33a7ce11a5210020af0be560e0f3a6b3432bcf11a2de00aa00b9335681db146c33a7ce11a5210020af0be56085588057ec6ecf119441a82303c10e27004e04dab269d011a1d500aa00b8dfbb84db146c33a7ce11a5210020af0be56085db146c33a7ce11a5210020af0be560e00e9f4b7e0dd0119b0600a0c903a3b8e009e62559b2cf11bfc7444553540000e109e62559b2cf11bfc7444553540000601352898aaacf11bfc7444553540000611352898aaacf11bfc744455354000062e644598aaacf11bfc744455354000063e644598aaacf11bfc744455354000080e644592ec9cf11bfc744455354000081e644592ec9cf11bfc744455354000082e644592ec9cf11bfc744455354000083e644592ec9cf11bfc7444553540000c0f7e1e7d288d0119ad000a0c9a06e35e0026da3f3c9cf11bfc7444553540000e1026da3f3c9cf11bfc7444553540000e2026da3f3c9cf11bfc7444553540000f4026da3f3c9cf11bfc7444553540000f5026da3f3c9cf11bfc7444553540000e3026da3f3c9cf11bfc7444553540000e4026da3f3c9cf11bfc7444553540000f0026da3f3c9cf11bfc7444553540000208272553cd3cf11bfc7444553540000f2026da3f3c9cf11bfc7444553540000f3026da3f3c9cf11bfc7444553540000602b1d6fa0d5cf11bfc7444553540000612b1d6fa0d5cf11bfc7444553540000702b1d6fa0d5cf11bfc7444553540000201c5413338ed0119ad000a0c9a06e35211c5413338ed0119ad000a0c9a06e35221c5413338ed0119ad000a0c9a06e35231c5413338ed0119ad000a0c9a06e35241c5413338ed0119ad000a0c9a06e35251c5413338ed0119ad000a0c9a06e35261c5413338ed0119ad000a0c9a06e35271c5413338ed0119ad000a0c9a06e35281c5413338ed0119ad000a0c9a06e35291c5413338ed0119ad000a0c9a06e352a1c5413338ed0119ad000a0c9a06e352b1c5413338ed0119ad000a0c9a06e35",
+      "sha256": "7268c7b5ced6d184d6d1a8ac6ad4feb66ce6315fef133f10e7fbc326de0616fa",
+      "proof": "47 consecutive original 16-byte version-1 interface/class GUID literals, including SDK-matched DirectDraw and DirectInput definitions and coherent historical D3D families. The old analysis entry 10001025 starts inside the second GUID, not at native code.",
+      "guid_literals": [
+        {
+          "address": "0x10001000",
+          "guid": "d7b70ee0-4340-11cf-b063-0020afc2cd35",
+          "SDK_matches": [
+            {
+              "name": "CLSID_DirectDraw",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/ddraw.h"
+            },
+            {
+              "name": "CLSID_DirectDraw",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/uuids.h"
+            }
+          ]
+        },
+        {
+          "address": "0x10001010",
+          "guid": "593817a0-7db3-11cf-a2de-00aa00b93356",
+          "SDK_matches": [
+            {
+              "name": "CLSID_DirectDrawClipper",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/ddraw.h"
+            },
+            {
+              "name": "CLSID_DirectDrawClipper",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/uuids.h"
+            }
+          ]
+        },
+        {
+          "address": "0x10001020",
+          "guid": "6c14db80-a733-11ce-a521-0020af0be560",
+          "SDK_matches": [
+            {
+              "name": "IID_IDirectDraw",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/ddraw.h"
+            },
+            {
+              "name": "IID_IDirectDraw",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/uuids.h"
+            }
+          ]
+        },
+        {
+          "address": "0x10001030",
+          "guid": "b3a6f3e0-2b43-11cf-a2de-00aa00b93356",
+          "SDK_matches": [
+            {
+              "name": "IID_IDirectDraw2",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/ddraw.h"
+            },
+            {
+              "name": "IID_IDirectDraw2",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/uuids.h"
+            }
+          ]
+        },
+        {
+          "address": "0x10001040",
+          "guid": "6c14db81-a733-11ce-a521-0020af0be560",
+          "SDK_matches": [
+            {
+              "name": "IID_IDirectDrawSurface",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/ddraw.h"
+            },
+            {
+              "name": "IID_IDirectDrawSurface",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/uuids.h"
+            }
+          ]
+        },
+        {
+          "address": "0x10001050",
+          "guid": "57805885-6eec-11cf-9441-a82303c10e27",
+          "SDK_matches": [
+            {
+              "name": "IID_IDirectDrawSurface2",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/ddraw.h"
+            },
+            {
+              "name": "IID_IDirectDrawSurface2",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/uuids.h"
+            }
+          ]
+        },
+        {
+          "address": "0x10001060",
+          "guid": "da044e00-69b2-11d0-a1d5-00aa00b8dfbb",
+          "SDK_matches": [
+            {
+              "name": "IID_IDirectDrawSurface3",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/ddraw.h"
+            },
+            {
+              "name": "IID_IDirectDrawSurface3",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/uuids.h"
+            }
+          ]
+        },
+        {
+          "address": "0x10001070",
+          "guid": "6c14db84-a733-11ce-a521-0020af0be560",
+          "SDK_matches": [
+            {
+              "name": "IID_IDirectDrawPalette",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/ddraw.h"
+            },
+            {
+              "name": "IID_IDirectDrawPalette",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/uuids.h"
+            }
+          ]
+        },
+        {
+          "address": "0x10001080",
+          "guid": "6c14db85-a733-11ce-a521-0020af0be560",
+          "SDK_matches": [
+            {
+              "name": "IID_IDirectDrawClipper",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/ddraw.h"
+            },
+            {
+              "name": "IID_IDirectDrawClipper",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/uuids.h"
+            }
+          ]
+        },
+        {
+          "address": "0x10001090",
+          "guid": "4b9f0ee0-0d7e-11d0-9b06-00a0c903a3b8",
+          "SDK_matches": [
+            {
+              "name": "IID_IDirectDrawColorControl",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/ddraw.h"
+            },
+            {
+              "name": "IID_IDirectDrawColorControl",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/uuids.h"
+            }
+          ]
+        },
+        {
+          "address": "0x100010a0",
+          "guid": "25e609e0-b259-11cf-bfc7-444553540000",
+          "SDK_matches": [
+            {
+              "name": "CLSID_DirectInput",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/dinput.h"
+            }
+          ]
+        },
+        {
+          "address": "0x100010b0",
+          "guid": "25e609e1-b259-11cf-bfc7-444553540000",
+          "SDK_matches": [
+            {
+              "name": "CLSID_DirectInputDevice",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/dinput.h"
+            }
+          ]
+        },
+        {
+          "address": "0x100010c0",
+          "guid": "89521360-aa8a-11cf-bfc7-444553540000",
+          "SDK_matches": [
+            {
+              "name": "IID_IDirectInputA",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/dinput.h"
+            }
+          ]
+        },
+        {
+          "address": "0x100010d0",
+          "guid": "89521361-aa8a-11cf-bfc7-444553540000",
+          "SDK_matches": [
+            {
+              "name": "IID_IDirectInputW",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/dinput.h"
+            }
+          ]
+        },
+        {
+          "address": "0x100010e0",
+          "guid": "5944e662-aa8a-11cf-bfc7-444553540000",
+          "SDK_matches": [
+            {
+              "name": "IID_IDirectInput2A",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/dinput.h"
+            }
+          ]
+        },
+        {
+          "address": "0x100010f0",
+          "guid": "5944e663-aa8a-11cf-bfc7-444553540000",
+          "SDK_matches": [
+            {
+              "name": "IID_IDirectInput2W",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/dinput.h"
+            }
+          ]
+        },
+        {
+          "address": "0x10001100",
+          "guid": "5944e680-c92e-11cf-bfc7-444553540000",
+          "SDK_matches": [
+            {
+              "name": "IID_IDirectInputDeviceA",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/dinput.h"
+            }
+          ]
+        },
+        {
+          "address": "0x10001110",
+          "guid": "5944e681-c92e-11cf-bfc7-444553540000",
+          "SDK_matches": [
+            {
+              "name": "IID_IDirectInputDeviceW",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/dinput.h"
+            }
+          ]
+        },
+        {
+          "address": "0x10001120",
+          "guid": "5944e682-c92e-11cf-bfc7-444553540000",
+          "SDK_matches": [
+            {
+              "name": "IID_IDirectInputDevice2A",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/dinput.h"
+            }
+          ]
+        },
+        {
+          "address": "0x10001130",
+          "guid": "5944e683-c92e-11cf-bfc7-444553540000",
+          "SDK_matches": [
+            {
+              "name": "IID_IDirectInputDevice2W",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/dinput.h"
+            }
+          ]
+        },
+        {
+          "address": "0x10001140",
+          "guid": "e7e1f7c0-88d2-11d0-9ad0-00a0c9a06e35",
+          "SDK_matches": [
+            {
+              "name": "IID_IDirectInputEffect",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/dinput.h"
+            }
+          ]
+        },
+        {
+          "address": "0x10001150",
+          "guid": "a36d02e0-c9f3-11cf-bfc7-444553540000",
+          "SDK_matches": [
+            {
+              "name": "GUID_XAxis",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/dinput.h"
+            }
+          ]
+        },
+        {
+          "address": "0x10001160",
+          "guid": "a36d02e1-c9f3-11cf-bfc7-444553540000",
+          "SDK_matches": [
+            {
+              "name": "GUID_YAxis",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/dinput.h"
+            }
+          ]
+        },
+        {
+          "address": "0x10001170",
+          "guid": "a36d02e2-c9f3-11cf-bfc7-444553540000",
+          "SDK_matches": [
+            {
+              "name": "GUID_ZAxis",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/dinput.h"
+            }
+          ]
+        },
+        {
+          "address": "0x10001180",
+          "guid": "a36d02f4-c9f3-11cf-bfc7-444553540000",
+          "SDK_matches": [
+            {
+              "name": "GUID_RxAxis",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/dinput.h"
+            }
+          ]
+        },
+        {
+          "address": "0x10001190",
+          "guid": "a36d02f5-c9f3-11cf-bfc7-444553540000",
+          "SDK_matches": [
+            {
+              "name": "GUID_RyAxis",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/dinput.h"
+            }
+          ]
+        },
+        {
+          "address": "0x100011a0",
+          "guid": "a36d02e3-c9f3-11cf-bfc7-444553540000",
+          "SDK_matches": [
+            {
+              "name": "GUID_RzAxis",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/dinput.h"
+            }
+          ]
+        },
+        {
+          "address": "0x100011b0",
+          "guid": "a36d02e4-c9f3-11cf-bfc7-444553540000",
+          "SDK_matches": [
+            {
+              "name": "GUID_Slider",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/dinput.h"
+            }
+          ]
+        },
+        {
+          "address": "0x100011c0",
+          "guid": "a36d02f0-c9f3-11cf-bfc7-444553540000",
+          "SDK_matches": [
+            {
+              "name": "GUID_Button",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/dinput.h"
+            }
+          ]
+        },
+        {
+          "address": "0x100011d0",
+          "guid": "55728220-d33c-11cf-bfc7-444553540000",
+          "SDK_matches": [
+            {
+              "name": "GUID_Key",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/dinput.h"
+            }
+          ]
+        },
+        {
+          "address": "0x100011e0",
+          "guid": "a36d02f2-c9f3-11cf-bfc7-444553540000",
+          "SDK_matches": [
+            {
+              "name": "GUID_POV",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/dinput.h"
+            }
+          ]
+        },
+        {
+          "address": "0x100011f0",
+          "guid": "a36d02f3-c9f3-11cf-bfc7-444553540000",
+          "SDK_matches": [
+            {
+              "name": "GUID_Unknown",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/dinput.h"
+            }
+          ]
+        },
+        {
+          "address": "0x10001200",
+          "guid": "6f1d2b60-d5a0-11cf-bfc7-444553540000",
+          "SDK_matches": [
+            {
+              "name": "GUID_SysMouse",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/dinput.h"
+            }
+          ]
+        },
+        {
+          "address": "0x10001210",
+          "guid": "6f1d2b61-d5a0-11cf-bfc7-444553540000",
+          "SDK_matches": [
+            {
+              "name": "GUID_SysKeyboard",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/dinput.h"
+            }
+          ]
+        },
+        {
+          "address": "0x10001220",
+          "guid": "6f1d2b70-d5a0-11cf-bfc7-444553540000",
+          "SDK_matches": [
+            {
+              "name": "GUID_Joystick",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/dinput.h"
+            }
+          ]
+        },
+        {
+          "address": "0x10001230",
+          "guid": "13541c20-8e33-11d0-9ad0-00a0c9a06e35",
+          "SDK_matches": [
+            {
+              "name": "GUID_ConstantForce",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/dinput.h"
+            }
+          ]
+        },
+        {
+          "address": "0x10001240",
+          "guid": "13541c21-8e33-11d0-9ad0-00a0c9a06e35",
+          "SDK_matches": [
+            {
+              "name": "GUID_RampForce",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/dinput.h"
+            }
+          ]
+        },
+        {
+          "address": "0x10001250",
+          "guid": "13541c22-8e33-11d0-9ad0-00a0c9a06e35",
+          "SDK_matches": [
+            {
+              "name": "GUID_Square",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/dinput.h"
+            }
+          ]
+        },
+        {
+          "address": "0x10001260",
+          "guid": "13541c23-8e33-11d0-9ad0-00a0c9a06e35",
+          "SDK_matches": [
+            {
+              "name": "GUID_Sine",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/dinput.h"
+            }
+          ]
+        },
+        {
+          "address": "0x10001270",
+          "guid": "13541c24-8e33-11d0-9ad0-00a0c9a06e35",
+          "SDK_matches": [
+            {
+              "name": "GUID_Triangle",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/dinput.h"
+            }
+          ]
+        },
+        {
+          "address": "0x10001280",
+          "guid": "13541c25-8e33-11d0-9ad0-00a0c9a06e35",
+          "SDK_matches": [
+            {
+              "name": "GUID_SawtoothUp",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/dinput.h"
+            }
+          ]
+        },
+        {
+          "address": "0x10001290",
+          "guid": "13541c26-8e33-11d0-9ad0-00a0c9a06e35",
+          "SDK_matches": [
+            {
+              "name": "GUID_SawtoothDown",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/dinput.h"
+            }
+          ]
+        },
+        {
+          "address": "0x100012a0",
+          "guid": "13541c27-8e33-11d0-9ad0-00a0c9a06e35",
+          "SDK_matches": [
+            {
+              "name": "GUID_Spring",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/dinput.h"
+            }
+          ]
+        },
+        {
+          "address": "0x100012b0",
+          "guid": "13541c28-8e33-11d0-9ad0-00a0c9a06e35",
+          "SDK_matches": [
+            {
+              "name": "GUID_Damper",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/dinput.h"
+            }
+          ]
+        },
+        {
+          "address": "0x100012c0",
+          "guid": "13541c29-8e33-11d0-9ad0-00a0c9a06e35",
+          "SDK_matches": [
+            {
+              "name": "GUID_Inertia",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/dinput.h"
+            }
+          ]
+        },
+        {
+          "address": "0x100012d0",
+          "guid": "13541c2a-8e33-11d0-9ad0-00a0c9a06e35",
+          "SDK_matches": [
+            {
+              "name": "GUID_Friction",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/dinput.h"
+            }
+          ]
+        },
+        {
+          "address": "0x100012e0",
+          "guid": "13541c2b-8e33-11d0-9ad0-00a0c9a06e35",
+          "SDK_matches": [
+            {
+              "name": "GUID_CustomForce",
+              "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/dinput.h"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "start": "0x100012f0",
+      "end_exclusive": "0x100012f3",
+      "name": "version_delimiters",
+      "bytes": "2e2000",
+      "sha256": "d1a042b6becd347766eebf79a12e1cacaaea1280a0ae226660b1a5eb9ff9b1ab",
+      "proof": "Exact NUL-terminated delimiter string pushed by original version parser at10001430/144d/146a/1487.",
+      "native_consumer": [
+        "10001420  53                   PUSH EBX",
+        "10001421  56                   PUSH ESI",
+        "10001422  57                   PUSH EDI",
+        "10001423  33f6                 XOR ESI,ESI",
+        "10001425  55                   PUSH EBP",
+        "10001426  33ff                 XOR EDI,EDI",
+        "10001428  33ed                 XOR EBP,EBP",
+        "1000142a  33db                 XOR EBX,EBX",
+        "1000142c  8b442414             MOV EAX,dword ptr [ESP + 0x14]",
+        "10001430  68f0120010           PUSH 0x100012f0",
+        "10001435  50                   PUSH EAX",
+        "10001436  e8251d0000           CALL 0x10003160",
+        "1000143b  83c408               ADD ESP,0x8",
+        "1000143e  85c0                 TEST EAX,EAX",
+        "10001440  7462                 JZ 0x100014a4",
+        "10001442  50                   PUSH EAX",
+        "10001443  e8081d0000           CALL 0x10003150",
+        "10001448  83c404               ADD ESP,0x4",
+        "1000144b  8bf0                 MOV ESI,EAX",
+        "1000144d  68f0120010           PUSH 0x100012f0",
+        "10001452  53                   PUSH EBX",
+        "10001453  e8081d0000           CALL 0x10003160",
+        "10001458  83c408               ADD ESP,0x8",
+        "1000145b  85c0                 TEST EAX,EAX",
+        "1000145d  7445                 JZ 0x100014a4",
+        "1000145f  50                   PUSH EAX",
+        "10001460  e8eb1c0000           CALL 0x10003150",
+        "10001465  83c404               ADD ESP,0x4",
+        "10001468  8be8                 MOV EBP,EAX",
+        "1000146a  68f0120010           PUSH 0x100012f0",
+        "1000146f  53                   PUSH EBX",
+        "10001470  e8eb1c0000           CALL 0x10003160",
+        "10001475  83c408               ADD ESP,0x8",
+        "10001478  85c0                 TEST EAX,EAX",
+        "1000147a  7428                 JZ 0x100014a4",
+        "1000147c  50                   PUSH EAX",
+        "1000147d  e8ce1c0000           CALL 0x10003150",
+        "10001482  83c404               ADD ESP,0x4",
+        "10001485  8bf8                 MOV EDI,EAX",
+        "10001487  68f0120010           PUSH 0x100012f0",
+        "1000148c  53                   PUSH EBX",
+        "1000148d  e8ce1c0000           CALL 0x10003160",
+        "10001492  83c408               ADD ESP,0x8"
+      ]
+    },
+    {
+      "start": "0x100012f8",
+      "end_exclusive": "0x10001358",
+      "name": "printf_character_state_table",
+      "bytes": "060000060001000010000306000602100445454505050505053530005000000000202838505807080037303057500700002020080000000008606060606060000070707878787808070800000700080808000008000800000800000000000000",
+      "sha256": "d311ada056ea755228c161eefdfcb552f3cb8fa6993b266c474fe344d9042b24",
+      "proof": "Byte-identical 96-byte CRT printf character/state table in original Miles image at20030fd8. Native formatter20025f40 bounds ASCII32..120, uses the low nibble for character classes and high nibble for state transitions; seven trailing zero alignment bytes are retained.",
+      "comparison_module": "mss32_dll__accfc15fa592",
+      "comparison_input_sha256": "accfc15fa5924c5ddcc21025f35af908e4e7ed7576b664ab54d7137e45323e75",
+      "comparison_address": "20030fd8",
+      "native_consumer": [
+        "20025f40  81ec48020000         SUB ESP,0x248",
+        "20025f46  8b842450020000       MOV EAX,dword ptr [ESP + 0x250]",
+        "20025f4d  53                   PUSH EBX",
+        "20025f4e  ff842454020000       INC dword ptr [ESP + 0x254]",
+        "20025f55  56                   PUSH ESI",
+        "20025f56  c744242000000000     MOV dword ptr [ESP + 0x20],0x0",
+        "20025f5e  57                   PUSH EDI",
+        "20025f5f  8a18                 MOV BL,byte ptr [EAX]",
+        "20025f61  55                   PUSH EBP",
+        "20025f62  84db                 TEST BL,BL",
+        "20025f64  c744244000000000     MOV dword ptr [ESP + 0x40],0x0",
+        "20025f6c  0f8425020000         JZ 0x20026197",
+        "20025f72  8b742458             MOV ESI,dword ptr [ESP + 0x58]",
+        "20025f76  8b7c2458             MOV EDI,dword ptr [ESP + 0x58]",
+        "20025f7a  837c242800           CMP dword ptr [ESP + 0x28],0x0",
+        "20025f7f  0f8c12020000         JL 0x20026197",
+        "20025f85  80fb20               CMP BL,0x20",
+        "20025f88  7c15                 JL 0x20025f9f",
+        "20025f8a  80fb78               CMP BL,0x78",
+        "20025f8d  7f10                 JG 0x20025f9f",
+        "20025f8f  0fbecb               MOVSX ECX,BL",
+        "20025f92  33c0                 XOR EAX,EAX",
+        "20025f94  8a81b80f0320         MOV AL,byte ptr [ECX + 0x20030fb8]",
+        "20025f9a  83e00f               AND EAX,0xf",
+        "20025f9d  eb02                 JMP 0x20025fa1",
+        "20025f9f  33c0                 XOR EAX,EAX",
+        "20025fa1  8b4c2440             MOV ECX,dword ptr [ESP + 0x40]",
+        "20025fa5  8a84c1d80f0320       MOV AL,byte ptr [ECX + EAX*0x8 + 0x20030fd8]",
+        "20025fac  c0f804               SAR AL,0x4",
+        "20025faf  0fbec8               MOVSX ECX,AL",
+        "20025fb2  83f907               CMP ECX,0x7",
+        "20025fb5  8bc1                 MOV EAX,ECX",
+        "20025fb7  894c2440             MOV dword ptr [ESP + 0x40],ECX",
+        "20025fbb  0f87be010000         JA 0x2002617f",
+        "20025fc1  ff248510680220       JMP dword ptr [EAX*0x4 + 0x20026810]",
+        "20025fc8  c744244c00000000     MOV dword ptr [ESP + 0x4c],0x0",
+        "20025fd0  c744244800000000     MOV dword ptr [ESP + 0x48],0x0",
+        "20025fd8  c744243400000000     MOV dword ptr [ESP + 0x34],0x0",
+        "20025fe0  c744243800000000     MOV dword ptr [ESP + 0x38],0x0",
+        "20025fe8  c744241cffffffff     MOV dword ptr [ESP + 0x1c],0xffffffff",
+        "20025ff0  33f6                 XOR ESI,ESI",
+        "20025ff2  8974243c             MOV dword ptr [ESP + 0x3c],ESI",
+        "20025ff6  e984010000           JMP 0x2002617f",
+        "20025ffb  0fbec3               MOVSX EAX,BL",
+        "20025ffe  83e820               SUB EAX,0x20",
+        "20026001  83f810               CMP EAX,0x10",
+        "20026004  0f8775010000         JA 0x2002617f",
+        "2002600a  33c9                 XOR ECX,ECX",
+        "2002600c  8a8848680220         MOV CL,byte ptr [EAX + 0x20026848]",
+        "20026012  ff248d30680220       JMP dword ptr [ECX*0x4 + 0x20026830]",
+        "20026019  83ce02               OR ESI,0x2",
+        "2002601c  e95e010000           JMP 0x2002617f",
+        "20026021  81ce80000000         OR ESI,0x80",
+        "20026027  e953010000           JMP 0x2002617f",
+        "2002602c  83ce01               OR ESI,0x1",
+        "2002602f  e94b010000           JMP 0x2002617f",
+        "20026034  83ce04               OR ESI,0x4",
+        "20026037  e943010000           JMP 0x2002617f",
+        "2002603c  83ce08               OR ESI,0x8",
+        "2002603f  e93b010000           JMP 0x2002617f",
+        "20026044  80fb2a               CMP BL,0x2a",
+        "20026047  752a                 JNZ 0x20026073",
+        "20026049  8d842464020000       LEA EAX,[ESP + 0x264]",
+        "20026050  50                   PUSH EAX",
+        "20026051  e89a090000           CALL 0x200269f0",
+        "20026056  89442438             MOV dword ptr [ESP + 0x38],EAX",
+        "2002605a  83c404               ADD ESP,0x4",
+        "2002605d  85c0                 TEST EAX,EAX",
+        "2002605f  0f8d1a010000         JGE 0x2002617f",
+        "20026065  f7d8                 NEG EAX",
+        "20026067  83ce04               OR ESI,0x4",
+        "2002606a  89442434             MOV dword ptr [ESP + 0x34],EAX",
+        "2002606e  e90c010000           JMP 0x2002617f",
+        "20026073  8b442434             MOV EAX,dword ptr [ESP + 0x34]",
+        "20026077  0fbecb               MOVSX ECX,BL",
+        "2002607a  8d1480               LEA EDX,[EAX + EAX*0x4]",
+        "2002607d  8d4c51d0             LEA ECX,[ECX + EDX*0x2 + -0x30]",
+        "20026081  894c2434             MOV dword ptr [ESP + 0x34],ECX",
+        "20026085  e9f5000000           JMP 0x2002617f",
+        "2002608a  c744241c00000000     MOV dword ptr [ESP + 0x1c],0x0",
+        "20026092  e9e8000000           JMP 0x2002617f",
+        "20026097  80fb2a               CMP BL,0x2a",
+        "2002609a  7529                 JNZ 0x200260c5",
+        "2002609c  8d842464020000       LEA EAX,[ESP + 0x264]",
+        "200260a3  50                   PUSH EAX",
+        "200260a4  e847090000           CALL 0x200269f0",
+        "200260a9  89442420             MOV dword ptr [ESP + 0x20],EAX",
+        "200260ad  83c404               ADD ESP,0x4"
+      ]
+    }
+  ]
+}

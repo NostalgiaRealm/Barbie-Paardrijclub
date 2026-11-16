@@ -1,0 +1,27 @@
+HC script v5: 'racecjump'
+Source: original-game-decompiled/original/disc/Resources/race.omt SCR / 2, offset 0x3943d
+SHA-256: 2828b768be9d4387fd5eca938b8f0f9dd37cb155e8f9f6c0053b4873db426295
+Reconstructed bytecode disassembly. Native opcode names are analyst labels.
+
+0008: PUSH_SYMBOL_INDEX 1 ('', type 1) ; handler 0x459e1e in 0x459cf0
+000c: PUSH_SYMBOL_INDEX 0 ('competitor', type 2) ; handler 0x459e1e in 0x459cf0
+0010: ASSIGN_STRING ; handler 0x45a591 in 0x45a570
+0012: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0014: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+001a: PUSH_SYMBOL_INDEX 2 ('jumpseq', type 0) ; handler 0x459e1e in 0x459cf0
+001e: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+0020: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0022: PUSH_SYMBOL_INDEX 3 ('initCRace', type 1) ; handler 0x459e1e in 0x459cf0
+0026: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+0028: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+002e: PUSH_SYMBOL_INDEX 0 ('competitor', type 2) ; handler 0x459e1e in 0x459cf0
+0032: LOAD_SYMBOL_FLOAT 2 ('jumpseq', type 0) ; handler 0x459df4 in 0x459cf0
+0036: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+
+SYMBOL TABLE
+  0: type=2 name='competitor'
+  1: type=1 name=''
+  2: type=0 name='jumpseq'
+  3: type=1 name='initCRace'
+
+Bytes after parsed symbol table: 0; preserved in JSON/raw member, not executed as part of declared bytecode.

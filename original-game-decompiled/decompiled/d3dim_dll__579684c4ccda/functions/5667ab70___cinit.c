@@ -1,0 +1,26 @@
+
+/* ==== __cinit @ 5667ab70 ==== 
+ * signature: int __cdecl __cinit(int param_1)
+ * body: 5667ab70-5667ab9f
+ * note: Library Function - Single Match  __cinit  Library: Visual Studio 1998 Release
+ */
+
+/* Library Function - Single Match
+    __cinit
+   
+   Library: Visual Studio 1998 Release */
+
+int __cdecl __cinit(int param_1)
+
+{
+  int iVar1;
+  
+  if (PTR___fpmath_566851a0 != (undefined *)0x0) {
+    (*(code *)PTR___fpmath_566851a0)();
+  }
+  __initterm((undefined4 *)&DAT_56681008,(undefined4 *)&DAT_56681010);
+  iVar1 = __initterm((undefined4 *)&DAT_56681000,(undefined4 *)&DAT_56681004);
+  return iVar1;
+}
+
+

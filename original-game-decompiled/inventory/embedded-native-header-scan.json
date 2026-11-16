@@ -1,0 +1,33 @@
+{
+  "unique_input_hashes": 497,
+  "candidates": [
+    {
+      "path": "extracted/inno-complete/meta/setup-header.bin",
+      "offset": 174879,
+      "header_offset": 208,
+      "signature": "50450000",
+      "inventory_matches": [
+        "decompress_dll__2ae4169f721b"
+      ],
+      "full_embedded_size": 32768,
+      "full_sha256": "2ae4169f721beb389a661e6dbb18bc84ef38556af1f46807da9d87aec2a6f06f",
+      "native_section_span_size": 32768,
+      "native_section_span_sha256": "2ae4169f721beb389a661e6dbb18bc84ef38556af1f46807da9d87aec2a6f06f"
+    },
+    {
+      "path": "extracted/installer-unpacked/setup-engine.exe",
+      "offset": 551800,
+      "header_offset": 208,
+      "signature": "50450000",
+      "inventory_matches": [
+        "_shfoldr_dll__9884e9d1b4f8"
+      ],
+      "full_embedded_size": 23312,
+      "full_sha256": "9884e9d1b4f8a873ccbd81f8ad0ae257776d2348d027d811a56475e028360d87",
+      "native_section_span_size": 23040,
+      "native_section_span_sha256": "44b8e6a310564338968158a1ed88c8535dece20acb06c5e22d87953c261dfed0"
+    }
+  ],
+  "criterion": "Every inventoried original/extracted file: nonzero-offset MZ plus bounded e_lfanew plus PE/NE/LE/LX header; PE also exact signature and x86 machine. A match requires the full inventoried DLL bytes including any overlay.",
+  "all_embedded_native_candidates_already_inventoried": true
+}

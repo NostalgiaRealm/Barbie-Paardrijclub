@@ -1,0 +1,203 @@
+address,length,type,value,referenced_from_functions
+00405db8,11,TerminatedCString,DDHELP.EXE,00405d9c;00405dac;00405db0;00405db4
+00406038,15,string,DDHelpWndClass,004015bf
+00406048,8,string,display,0040111a
+00406050,15,string,\\.\DSOUND.VXD,004012d8
+00406060,25,string,__DDHelpModeSetEvent%d__,0040176d
+0040607c,25,string,__DDHelpApmResumeEvent__,0040176d
+00406098,26,string,__DDHelpApmSuspendEvent__,0040176d
+004060b4,19,string,__DDHelpAckEvent__,0040176d
+004060c8,16,string,__DDHelpEvent__,0040176d
+004060d8,16,string,__DDHelpMutex__,0040176d
+004060e8,17,string,__DDHelpShared__,0040176d
+004060fc,23,string,__DDHelpStartupEvent__,0040176d
+00406118,16,string,DDHelpWndClass2,00402299
+00406150,16,string,Times New Roman,004023e9
+00406160,6,string,Arial,004023e9
+00406584,16,string,runtime error ,
+00406598,16,string,"TLOSS error
+",
+004065a8,16,string,"SING error
+",
+004065b8,16,string,"DOMAIN error
+",
+004065c8,56,string,"R6027
+- not enough space for lowio initialization
+",
+00406600,56,string,"R6026
+- not enough space for stdio initialization
+",
+00406638,40,string,"R6025
+- pure virtual function call
+",
+00406660,56,string,"R6024
+- not enough space for _onexit/atexit table
+",
+00406698,44,string,"R6019
+- unable to open console device
+",
+004066c4,36,string,"R6018
+- unexpected heap error
+",
+004066e8,48,string,"R6017
+- unexpected multithread lock error
+",
+00406718,44,string,"R6016
+- not enough space for thread data
+",
+00406744,36,string,"
+abnormal program termination
+",
+00406768,44,string,"R6009
+- not enough space for environment
+",004047e0;004067fc
+00406794,44,string,"R6008
+- not enough space for arguments
+",
+004067c0,40,string,"R6002
+- floating point not loaded
+",
+00406874,37,string,Microsoft Visual C++ Runtime Library,004047e0
+004068a0,28,string,"Runtime Error!
+
+Program: ",004047e0
+004068c0,24,string,<program name unknown>,004047e0
+00406d94,19,string,GetLastActivePopup,00404ec0
+00406da8,16,string,GetActiveWindow,00404ec0
+00406db8,12,string,MessageBoxA,00404ec0
+00406dc4,11,string,user32.dll,00404ec0
+00406de0,40,string,"Assertion failed: %s, file %s, line %d
+",
+00406f98,14,unicode,(null),00406fb4
+00406fa8,7,string,(null),00406fb0
+004093de,9,TerminatedCString,lstrcpyA,
+004093ea,9,TerminatedCString,lstrlenA,
+004093f6,13,TerminatedCString,SetErrorMode,
+00409406,10,TerminatedCString,lstrcmpiA,
+00409412,15,TerminatedCString,GetProcAddress,
+00409424,13,TerminatedCString,LoadLibraryA,
+00409434,12,TerminatedCString,CreateFileA,
+00409442,12,TerminatedCString,FreeLibrary,
+00409450,11,TerminatedCString,ExitThread,
+0040945e,12,TerminatedCString,CloseHandle,
+0040946c,17,TerminatedCString,TerminateProcess,
+00409480,18,TerminatedCString,GetCurrentProcess,
+00409494,21,TerminatedCString,LeaveCriticalSection,
+004094ac,21,TerminatedCString,EnterCriticalSection,
+004094c4,20,TerminatedCString,WaitForSingleObject,
+004094da,12,TerminatedCString,OpenProcess,
+004094e8,18,TerminatedCString,SetThreadPriority,
+004094fc,17,TerminatedCString,GetCurrentThread,
+00409510,11,TerminatedCString,ResetEvent,
+0040951e,9,TerminatedCString,SetEvent,
+0040952a,13,TerminatedCString,CreateThread,
+0040953a,16,TerminatedCString,UnmapViewOfFile,
+0040954c,13,TerminatedCString,CreateEventA,
+0040955c,17,TerminatedCString,SetPriorityClass,
+00409570,17,TerminatedCString,GetPriorityClass,
+00409584,20,TerminatedCString,GetCurrentProcessId,
+0040959a,14,TerminatedCString,MapViewOfFile,
+004095aa,26,TerminatedCString,InitializeCriticalSection,
+004095c6,13,TerminatedCString,CreateMutexA,
+004095d6,19,TerminatedCString,CreateFileMappingA,
+004095ec,23,TerminatedCString,RegisterServiceProcess,
+00409606,21,TerminatedCString,SetCurrentDirectoryA,
+0040961e,20,TerminatedCString,GetSystemDirectoryA,
+00409634,10,TerminatedCString,HeapAlloc,
+00409640,9,TerminatedCString,HeapFree,
+0040964c,11,TerminatedCString,HeapCreate,
+00409658,13,TerminatedCString,KERNEL32.dll,
+00409668,15,TerminatedCString,DefWindowProcA,
+0040967a,12,TerminatedCString,GetMessageA,
+00409688,17,TerminatedCString,DispatchMessageA,
+0040969c,17,TerminatedCString,TranslateMessage,
+004096b0,16,TerminatedCString,CreateWindowExA,
+004096c2,15,TerminatedCString,RegisterClassA,
+004096d4,10,TerminatedCString,wsprintfA,
+004096e0,10,TerminatedCString,ReleaseDC,
+004096ec,15,TerminatedCString,ScrollWindowEx,
+004096fe,14,TerminatedCString,GetClientRect,
+0040970e,6,TerminatedCString,GetDC,
+00409716,9,TerminatedCString,FillRect,
+00409722,9,TerminatedCString,EndPaint,
+0040972e,11,TerminatedCString,BeginPaint,
+0040973c,16,TerminatedCString,PostQuitMessage,
+0040974e,10,TerminatedCString,KillTimer,
+0040975a,9,TerminatedCString,SetTimer,
+00409766,13,TerminatedCString,UpdateWindow,
+00409776,11,TerminatedCString,ShowWindow,
+00409784,17,TerminatedCString,GetSystemMetrics,
+00409796,11,TerminatedCString,USER32.dll,
+004097a4,9,TerminatedCString,DeleteDC,
+004097b0,10,TerminatedCString,CreateDCA,
+004097bc,15,TerminatedCString,GetStockObject,
+004097ce,13,TerminatedCString,SelectObject,
+004097de,22,TerminatedCString,GetTextExtentPoint32A,
+004097f6,12,TerminatedCString,ExtTextOutA,
+00409804,11,TerminatedCString,SetBkColor,
+00409812,13,TerminatedCString,SetTextColor,
+00409822,13,TerminatedCString,DeleteObject,
+00409832,12,TerminatedCString,CreateFontA,
+0040983e,10,TerminatedCString,GDI32.dll,
+0040984a,14,TerminatedCString,timeKillEvent,
+0040985a,13,TerminatedCString,timeSetEvent,
+0040986a,13,TerminatedCString,waveOutClose,
+0040987a,17,TerminatedCString,waveOutSetVolume,
+0040988e,17,TerminatedCString,waveOutGetVolume,
+004098a2,12,TerminatedCString,waveOutOpen,
+004098ae,10,TerminatedCString,WINMM.dll,
+004098ba,10,TerminatedCString,RtlUnwind,
+004098c6,17,TerminatedCString,GetModuleHandleA,
+004098da,16,TerminatedCString,GetStartupInfoA,
+004098ec,16,TerminatedCString,GetCommandLineA,
+004098fe,11,TerminatedCString,GetVersion,
+0040990c,22,TerminatedCString,DeleteCriticalSection,
+00409924,12,TerminatedCString,ExitProcess,
+00409932,25,TerminatedCString,UnhandledExceptionFilter,
+0040994e,19,TerminatedCString,GetModuleFileNameA,
+00409964,24,TerminatedCString,FreeEnvironmentStringsA,
+0040997e,20,TerminatedCString,MultiByteToWideChar,
+00409994,22,TerminatedCString,GetEnvironmentStrings,
+004099ac,24,TerminatedCString,FreeEnvironmentStringsW,
+004099c6,23,TerminatedCString,GetEnvironmentStringsW,
+004099e0,20,TerminatedCString,WideCharToMultiByte,
+004099f6,10,TerminatedCString,GetCPInfo,
+00409a02,7,TerminatedCString,GetACP,
+00409a0c,9,TerminatedCString,GetOEMCP,
+00409a18,15,TerminatedCString,SetHandleCount,
+00409a2a,12,TerminatedCString,GetFileType,
+00409a38,13,TerminatedCString,GetStdHandle,
+00409a48,19,TerminatedCString,GetCurrentThreadId,
+00409a5e,12,TerminatedCString,TlsSetValue,
+00409a6c,9,TerminatedCString,TlsAlloc,
+00409a78,13,TerminatedCString,SetLastError,
+00409a88,12,TerminatedCString,TlsGetValue,
+00409a96,13,TerminatedCString,GetLastError,
+00409aa6,10,TerminatedCString,WriteFile,
+00409ab2,13,TerminatedCString,LCMapStringA,
+00409ac2,13,TerminatedCString,LCMapStringW,
+00409ad2,15,TerminatedCString,GetStringTypeA,
+00409ae4,15,TerminatedCString,GetStringTypeW,
+00409af6,17,TerminatedCString,FlushFileBuffers,
+00409b0a,13,TerminatedCString,SetStdHandle,
+00409b1a,15,TerminatedCString,SetFilePointer,
+0040a0c2,30,TerminatedUnicode,StringFileInfo,
+0040a0e6,18,TerminatedUnicode,040904E4,
+0040a0fe,24,TerminatedUnicode,CompanyName,
+0040a118,44,TerminatedUnicode,Microsoft Corporation,
+0040a14a,32,TerminatedUnicode,FileDescription,
+0040a16c,50,TerminatedUnicode,Microsoft DirectX Helper,
+0040a1a6,24,TerminatedUnicode,FileVersion,
+0040a1c0,26,TerminatedUnicode,4.05.00.0155,
+0040a1e2,26,TerminatedUnicode,InternalName,
+0040a1fc,22,TerminatedUnicode,ddhelp.exe,
+0040a21a,30,TerminatedUnicode,LegalCopyright,
+0040a238,76,TerminatedUnicode,Copyright © Microsoft Corp. 1994-1997,
+0040a28a,34,TerminatedUnicode,OriginalFilename,
+0040a2ac,22,TerminatedUnicode,ddhelp.exe,
+0040a2ca,24,TerminatedUnicode,ProductName,
+0040a2e4,72,TerminatedUnicode,Microsoft® DirectX for Windows®  95,
+0040a332,30,TerminatedUnicode,ProductVersion,
+0040a350,26,TerminatedUnicode,4.05.00.0155,
+0040a372,24,TerminatedUnicode,VarFileInfo,
+0040a392,24,TerminatedUnicode,Translation,

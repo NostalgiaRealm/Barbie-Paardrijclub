@@ -1,0 +1,40 @@
+
+/* ==== FUN_00402680 @ 00402680 ==== 
+ * signature: undefined __register FUN_00402680(int * param_1, int param_2)
+ * body: 00402680-004026cc
+ */
+
+void FUN_00402680(int *param_1,int param_2)
+
+{
+  int iVar1;
+  
+  iVar1 = *param_1;
+  if (iVar1 != 0) {
+    if (param_2 == 0) {
+      *param_1 = 0;
+      iVar1 = (*(code *)PTR_FUN_0047b00c)(iVar1);
+      if (iVar1 == 0) {
+        return;
+      }
+      FUN_004026d0(CONCAT31((int3)((uint)iVar1 >> 8),2));
+      return;
+    }
+    iVar1 = (*(code *)PTR_FUN_0047b010)(iVar1);
+    if (iVar1 != 0) {
+      *param_1 = iVar1;
+      return;
+    }
+LAB_004026b1:
+    FUN_004026d0(1);
+    return;
+  }
+  if (param_2 != 0) {
+    iVar1 = (*(code *)PTR_FUN_0047b008)(param_2);
+    if (iVar1 == 0) goto LAB_004026b1;
+    *param_1 = iVar1;
+  }
+  return;
+}
+
+

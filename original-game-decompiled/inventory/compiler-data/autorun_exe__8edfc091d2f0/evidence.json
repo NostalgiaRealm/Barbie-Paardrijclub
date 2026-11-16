@@ -1,0 +1,690 @@
+{
+  "module": "autorun_exe__8edfc091d2f0",
+  "input_sha256": "8edfc091d2f004fc402bffa72170d500302252b1daea7c5b931e03f58548fc1e",
+  "source": "original/disc/Autorun.exe",
+  "ranges": [
+    {
+      "start": 4205666,
+      "end_exclusive": 4205680,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "00402c60  ebdc                 JMP 0x00402c3e",
+        "decoded": [
+          "lea esi, [esi]",
+          "lea edi, [edi]"
+        ],
+        "next_instruction": "00402c70",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "f7aee9b607767c4f3e54081eb47ce83553647db5cae6983f4f9a801e0b0f8524",
+      "bytes": "8db426000000008dbc2700000000"
+    },
+    {
+      "start": 4205967,
+      "end_exclusive": 4205968,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "00402d8d  eb03                 JMP 0x00402d92",
+        "decoded": [
+          "nop "
+        ],
+        "next_instruction": "00402d90",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "bytes": "90"
+    },
+    {
+      "start": 4207798,
+      "end_exclusive": 4207808,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "004034b4  eb21                 JMP 0x004034d7",
+        "decoded": [
+          "lea esi, [esi]",
+          "lea edi, [edi]"
+        ],
+        "next_instruction": "004034c0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "a1d7b40371321fb412ee98eed517d04a3ba58db2c4d364660cc5894056aa7292",
+      "bytes": "8d76008dbc2700000000"
+    },
+    {
+      "start": 4207817,
+      "end_exclusive": 4207824,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "004034c7  eb0e                 JMP 0x004034d7",
+        "decoded": [
+          "lea esi, [esi]"
+        ],
+        "next_instruction": "004034d0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "7ed36823551543a1c005db886c0d0adf0c73e183762f300d02b261a3f6ef3130",
+      "bytes": "8db42600000000"
+    },
+    {
+      "start": 4207887,
+      "end_exclusive": 4207888,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "0040350a  e9bc010000           JMP 0x004036cb",
+        "decoded": [
+          "nop "
+        ],
+        "next_instruction": "00403510",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "bytes": "90"
+    },
+    {
+      "start": 4208504,
+      "end_exclusive": 4208512,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "00403773  e95ffdffff           JMP 0x004034d7",
+        "decoded": [
+          "nop ",
+          "lea esi, [esi]"
+        ],
+        "next_instruction": "00403780",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "99d6d4e0898a4dd47652b4a6b644904eda372158a060ac2233426d5cd4c4a2ae",
+      "bytes": "908db42600000000"
+    },
+    {
+      "start": 4208559,
+      "end_exclusive": 4208560,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "004037aa  e936ffffff           JMP 0x004036e5",
+        "decoded": [
+          "nop "
+        ],
+        "next_instruction": "004037b0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "bytes": "90"
+    },
+    {
+      "start": 4210314,
+      "end_exclusive": 4210320,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "00403e85  e94dfdffff           JMP 0x00403bd7",
+        "decoded": [
+          "lea esi, [esi]"
+        ],
+        "next_instruction": "00403e90",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "a977190732ffb60694e1bbaedcc140c498df7f343cd2cf93166ab5ddb0b51bb7",
+      "bytes": "8db600000000"
+    },
+    {
+      "start": 4210504,
+      "end_exclusive": 4210512,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "00403f43  e9e5fdffff           JMP 0x00403d2d",
+        "decoded": [
+          "nop ",
+          "lea esi, [esi]"
+        ],
+        "next_instruction": "00403f50",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "99d6d4e0898a4dd47652b4a6b644904eda372158a060ac2233426d5cd4c4a2ae",
+      "bytes": "908db42600000000"
+    },
+    {
+      "start": 4210570,
+      "end_exclusive": 4210576,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "00403f85  e956fdffff           JMP 0x00403ce0",
+        "decoded": [
+          "lea esi, [esi]"
+        ],
+        "next_instruction": "00403f90",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "a977190732ffb60694e1bbaedcc140c498df7f343cd2cf93166ab5ddb0b51bb7",
+      "bytes": "8db600000000"
+    },
+    {
+      "start": 4211560,
+      "end_exclusive": 4211568,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "00404363  e9d5fcffff           JMP 0x0040403d",
+        "decoded": [
+          "nop ",
+          "lea esi, [esi]"
+        ],
+        "next_instruction": "00404370",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "99d6d4e0898a4dd47652b4a6b644904eda372158a060ac2233426d5cd4c4a2ae",
+      "bytes": "908db42600000000"
+    },
+    {
+      "start": 4211601,
+      "end_exclusive": 4211616,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "0040438f  ebc2                 JMP 0x00404353",
+        "decoded": [
+          "nop ",
+          "lea esi, [esi]",
+          "lea edi, [edi]"
+        ],
+        "next_instruction": "004043a0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "85572c2d4f2496749e119acd9778ec873bfc6659d34cb945d959c642d4e36e54",
+      "bytes": "908db426000000008dbc2700000000"
+    },
+    {
+      "start": 4211642,
+      "end_exclusive": 4211648,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "004043b5  e9aafdffff           JMP 0x00404164",
+        "decoded": [
+          "lea esi, [esi]"
+        ],
+        "next_instruction": "004043c0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "a977190732ffb60694e1bbaedcc140c498df7f343cd2cf93166ab5ddb0b51bb7",
+      "bytes": "8db600000000"
+    },
+    {
+      "start": 4211737,
+      "end_exclusive": 4211744,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "00404414  e924fcffff           JMP 0x0040403d",
+        "decoded": [
+          "lea esi, [esi]"
+        ],
+        "next_instruction": "00404420",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "7ed36823551543a1c005db886c0d0adf0c73e183762f300d02b261a3f6ef3130",
+      "bytes": "8db42600000000"
+    },
+    {
+      "start": 4212996,
+      "end_exclusive": 4213008,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "004048ff  e9e4010000           JMP 0x00404ae8",
+        "decoded": [
+          "lea esi, [esi]",
+          "lea edi, [edi]"
+        ],
+        "next_instruction": "00404910",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "f70fbe1279d04b344ee3d052b9abaf3d893c7e4288eff0eb2588e3e7dcfc67d1",
+      "bytes": "8db6000000008dbf00000000"
+    },
+    {
+      "start": 4213174,
+      "end_exclusive": 4213184,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "004049b1  e932010000           JMP 0x00404ae8",
+        "decoded": [
+          "lea esi, [esi]",
+          "lea edi, [edi]"
+        ],
+        "next_instruction": "004049c0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "a1d7b40371321fb412ee98eed517d04a3ba58db2c4d364660cc5894056aa7292",
+      "bytes": "8d76008dbc2700000000"
+    },
+    {
+      "start": 4213578,
+      "end_exclusive": 4213584,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "00404b45  e989faffff           JMP 0x004045d3",
+        "decoded": [
+          "lea esi, [esi]"
+        ],
+        "next_instruction": "00404b50",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "a977190732ffb60694e1bbaedcc140c498df7f343cd2cf93166ab5ddb0b51bb7",
+      "bytes": "8db600000000"
+    },
+    {
+      "start": 4214111,
+      "end_exclusive": 4214112,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "00404d5a  e948ffffff           JMP 0x00404ca7",
+        "decoded": [
+          "nop "
+        ],
+        "next_instruction": "00404d60",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "bytes": "90"
+    },
+    {
+      "start": 4215702,
+      "end_exclusive": 4215712,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "00405394  eb1c                 JMP 0x004053b2",
+        "decoded": [
+          "lea esi, [esi]",
+          "lea edi, [edi]"
+        ],
+        "next_instruction": "004053a0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "a1d7b40371321fb412ee98eed517d04a3ba58db2c4d364660cc5894056aa7292",
+      "bytes": "8d76008dbc2700000000"
+    },
+    {
+      "start": 4216003,
+      "end_exclusive": 4216016,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "004054be  e916feffff           JMP 0x004052d9",
+        "decoded": [
+          "lea esi, [esi]",
+          "lea edi, [edi]"
+        ],
+        "next_instruction": "004054d0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "ee811bb08c9626715a6122541e9b373e954133e30a4da80da642c8e4b94f532a",
+      "bytes": "8db6000000008dbc2700000000"
+    },
+    {
+      "start": 4217300,
+      "end_exclusive": 4217312,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "004059d2  eb13                 JMP 0x004059e7",
+        "decoded": [
+          "lea esi, [esi]",
+          "lea edi, [edi]"
+        ],
+        "next_instruction": "004059e0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "f70fbe1279d04b344ee3d052b9abaf3d893c7e4288eff0eb2588e3e7dcfc67d1",
+      "bytes": "8db6000000008dbf00000000"
+    },
+    {
+      "start": 4217354,
+      "end_exclusive": 4217360,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "00405a05  e965000000           JMP 0x00405a6f",
+        "decoded": [
+          "lea esi, [esi]"
+        ],
+        "next_instruction": "00405a10",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "a977190732ffb60694e1bbaedcc140c498df7f343cd2cf93166ab5ddb0b51bb7",
+      "bytes": "8db600000000"
+    },
+    {
+      "start": 4217407,
+      "end_exclusive": 4217408,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "00405a3d  eb30                 JMP 0x00405a6f",
+        "decoded": [
+          "nop "
+        ],
+        "next_instruction": "00405a40",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "bytes": "90"
+    },
+    {
+      "start": 4217430,
+      "end_exclusive": 4217440,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "00405a54  eb19                 JMP 0x00405a6f",
+        "decoded": [
+          "lea esi, [esi]",
+          "lea edi, [edi]"
+        ],
+        "next_instruction": "00405a60",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "a1d7b40371321fb412ee98eed517d04a3ba58db2c4d364660cc5894056aa7292",
+      "bytes": "8d76008dbc2700000000"
+    },
+    {
+      "start": 4217544,
+      "end_exclusive": 4217552,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "00405ac6  ebd6                 JMP 0x00405a9e",
+        "decoded": [
+          "nop ",
+          "lea esi, [esi]"
+        ],
+        "next_instruction": "00405ad0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "99d6d4e0898a4dd47652b4a6b644904eda372158a060ac2233426d5cd4c4a2ae",
+      "bytes": "908db42600000000"
+    },
+    {
+      "start": 4219012,
+      "end_exclusive": 4219024,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "00406082  eb21                 JMP 0x004060a5",
+        "decoded": [
+          "lea esi, [esi]",
+          "lea edi, [edi]"
+        ],
+        "next_instruction": "00406090",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "f70fbe1279d04b344ee3d052b9abaf3d893c7e4288eff0eb2588e3e7dcfc67d1",
+      "bytes": "8db6000000008dbf00000000"
+    },
+    {
+      "start": 4219250,
+      "end_exclusive": 4219264,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "00406170  eb10                 JMP 0x00406182",
+        "decoded": [
+          "lea esi, [esi]",
+          "lea edi, [edi]"
+        ],
+        "next_instruction": "00406180",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "f7aee9b607767c4f3e54081eb47ce83553647db5cae6983f4f9a801e0b0f8524",
+      "bytes": "8db426000000008dbc2700000000"
+    },
+    {
+      "start": 4223963,
+      "end_exclusive": 4223964,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "004073d4  ff248dd8744000       JMP dword ptr [ECX*0x4 + 0x4074d8]",
+        "decoded": [
+          "nop "
+        ],
+        "next_instruction": "004073dc",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "bytes": "90"
+    },
+    {
+      "start": 4224223,
+      "end_exclusive": 4224224,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "004074de  c3                   RET",
+        "decoded": [
+          "nop "
+        ],
+        "next_instruction": "004074e0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "bytes": "90"
+    },
+    {
+      "start": 4224235,
+      "end_exclusive": 4224236,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "004074ea  c3                   RET",
+        "decoded": [
+          "nop "
+        ],
+        "next_instruction": "004074ec",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "bytes": "90"
+    },
+    {
+      "start": 4224279,
+      "end_exclusive": 4224280,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "00407516  c3                   RET",
+        "decoded": [
+          "nop "
+        ],
+        "next_instruction": "00407518",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "bytes": "90"
+    },
+    {
+      "start": 4224631,
+      "end_exclusive": 4224632,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "00407676  c3                   RET",
+        "decoded": [
+          "nop "
+        ],
+        "next_instruction": "00407678",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "bytes": "90"
+    },
+    {
+      "start": 4224667,
+      "end_exclusive": 4224668,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "0040769a  c3                   RET",
+        "decoded": [
+          "nop "
+        ],
+        "next_instruction": "0040769c",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "bytes": "90"
+    },
+    {
+      "start": 4229028,
+      "end_exclusive": 4229040,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "004087a3  c3                   RET",
+        "decoded": [
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 ",
+          "int3 "
+        ],
+        "next_instruction": "004087b0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "a0d08a155aa4e9aadd5da959565de99acc8dc9dbda96ec3852dde76c97330902",
+      "bytes": "cccccccccccccccccccccccc"
+    },
+    {
+      "start": 4239531,
+      "end_exclusive": 4239532,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "0040b0a4  ff248da8b14000       JMP dword ptr [ECX*0x4 + 0x40b1a8]",
+        "decoded": [
+          "nop "
+        ],
+        "next_instruction": "0040b0ac",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "bytes": "90"
+    },
+    {
+      "start": 4239791,
+      "end_exclusive": 4239792,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "0040b1ae  c3                   RET",
+        "decoded": [
+          "nop "
+        ],
+        "next_instruction": "0040b1b0",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "bytes": "90"
+    },
+    {
+      "start": 4239803,
+      "end_exclusive": 4239804,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "0040b1ba  c3                   RET",
+        "decoded": [
+          "nop "
+        ],
+        "next_instruction": "0040b1bc",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "bytes": "90"
+    },
+    {
+      "start": 4239847,
+      "end_exclusive": 4239848,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "0040b1e6  c3                   RET",
+        "decoded": [
+          "nop "
+        ],
+        "next_instruction": "0040b1e8",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "bytes": "90"
+    },
+    {
+      "start": 4240199,
+      "end_exclusive": 4240200,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "0040b346  c3                   RET",
+        "decoded": [
+          "nop "
+        ],
+        "next_instruction": "0040b348",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "bytes": "90"
+    },
+    {
+      "start": 4240235,
+      "end_exclusive": 4240236,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "0040b36a  c3                   RET",
+        "decoded": [
+          "nop "
+        ],
+        "next_instruction": "0040b36c",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "bytes": "90"
+    },
+    {
+      "start": 4244019,
+      "end_exclusive": 4244020,
+      "kind": "bytes",
+      "why": "identity-alignment-before-existing-entry",
+      "proof": {
+        "previous": "0040c232  c3                   RET",
+        "decoded": [
+          "nop "
+        ],
+        "next_instruction": "0040c234",
+        "incoming_refs": 0
+      },
+      "bytes_sha256": "9e076ceaf246b6003d9c2680a2b4cf0bffd069805902b0b5edeebf49039fe4bd",
+      "bytes": "90"
+    }
+  ]
+}

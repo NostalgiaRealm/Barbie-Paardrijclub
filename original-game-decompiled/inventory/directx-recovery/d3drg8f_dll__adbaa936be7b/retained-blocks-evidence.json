@@ -1,0 +1,78 @@
+{
+  "module": "d3drg8f_dll__adbaa936be7b",
+  "sha256": "adbaa936be7b50edbd5920d7817b43d93b634f25d5f855551230c34b4ef734ab",
+  "entries": [
+    {
+      "address": 1413928221,
+      "name": "retained_rasterizer_abs_5446d51d",
+      "proof": {
+        "helper_start": 1413928221,
+        "helper_end": 1413928269,
+        "prologue": 1413928272,
+        "helper_bytes": "50d9e1d9c9d9e1d9cad9e1d81d50044754dfe09ef513edd81d50044754dfe09ef513edd81d50044754dfe09ef513ed58c3",
+        "prologue_bytes": "535155565783ec0c8b4c24288b74242433c0668b410233db8a5901890424895c",
+        "initial_instructions": [
+          "5446d51d push eax",
+          "5446d51e fabs ",
+          "5446d520 fxch st(1)",
+          "5446d522 fabs ",
+          "5446d524 fxch st(2)",
+          "5446d526 fabs ",
+          "5446d528 fcomp dword ptr [0x54470450]",
+          "5446d52e fnstsw ax",
+          "5446d530 sahf ",
+          "5446d531 cmc ",
+          "5446d532 adc ebp, ebp",
+          "5446d534 fcomp dword ptr [0x54470450]",
+          "5446d53a fnstsw ax",
+          "5446d53c sahf ",
+          "5446d53d cmc ",
+          "5446d53e adc ebp, ebp",
+          "5446d540 fcomp dword ptr [0x54470450]",
+          "5446d546 fnstsw ax",
+          "5446d548 sahf ",
+          "5446d549 cmc ",
+          "5446d54a adc ebp, ebp",
+          "5446d54c pop eax",
+          "5446d54d ret "
+        ]
+      }
+    },
+    {
+      "address": 1413928272,
+      "name": "retained_rasterizer_triangle_5446d550",
+      "proof": {
+        "helper_start": 1413928221,
+        "helper_end": 1413928269,
+        "prologue": 1413928272,
+        "helper_bytes": "50d9e1d9c9d9e1d9cad9e1d81d50044754dfe09ef513edd81d50044754dfe09ef513edd81d50044754dfe09ef513ed58c3",
+        "prologue_bytes": "535155565783ec0c8b4c24288b74242433c0668b410233db8a5901890424895c",
+        "initial_instructions": [
+          "5446d51d push eax",
+          "5446d51e fabs ",
+          "5446d520 fxch st(1)",
+          "5446d522 fabs ",
+          "5446d524 fxch st(2)",
+          "5446d526 fabs ",
+          "5446d528 fcomp dword ptr [0x54470450]",
+          "5446d52e fnstsw ax",
+          "5446d530 sahf ",
+          "5446d531 cmc ",
+          "5446d532 adc ebp, ebp",
+          "5446d534 fcomp dword ptr [0x54470450]",
+          "5446d53a fnstsw ax",
+          "5446d53c sahf ",
+          "5446d53d cmc ",
+          "5446d53e adc ebp, ebp",
+          "5446d540 fcomp dword ptr [0x54470450]",
+          "5446d546 fnstsw ax",
+          "5446d548 sahf ",
+          "5446d549 cmc ",
+          "5446d54a adc ebp, ebp",
+          "5446d54c pop eax",
+          "5446d54d ret "
+        ]
+      }
+    }
+  ]
+}

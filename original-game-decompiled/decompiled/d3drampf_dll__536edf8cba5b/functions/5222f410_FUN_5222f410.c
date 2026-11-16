@@ -1,0 +1,66 @@
+
+/* ==== FUN_5222f410 @ 5222f410 ==== 
+ * signature: char * __cdecl FUN_5222f410(char * param_1, uint param_2, int * param_3, char param_4)
+ * body: 5222f410-5222f4cd
+ */
+
+char * __cdecl FUN_5222f410(char *param_1,uint param_2,int *param_3,char param_4)
+
+{
+  int iVar1;
+  int iVar2;
+  uint uVar3;
+  uint uVar4;
+  char *pcVar5;
+  char *pcVar6;
+  
+  iVar1 = param_3[1];
+  if ((param_4 != '\0') && (iVar2 = *param_3, iVar1 - 1U == param_2)) {
+    param_1[(iVar1 - 1U) + (uint)(iVar2 == 0x2d)] = '0';
+    (param_1 + (iVar1 - 1U) + (uint)(iVar2 == 0x2d))[1] = '\0';
+  }
+  pcVar6 = param_1;
+  if (*param_3 == 0x2d) {
+    pcVar6 = param_1 + 1;
+    *param_1 = '-';
+  }
+  if (param_3[1] < 1) {
+    pcVar5 = pcVar6 + 1;
+    __shift(pcVar6,1);
+    *pcVar6 = '0';
+  }
+  else {
+    pcVar5 = pcVar6 + param_3[1];
+  }
+  if (0 < (int)param_2) {
+    __shift(pcVar5,1);
+    *pcVar5 = DAT_522371b0;
+    iVar1 = param_3[1];
+    if (iVar1 < 0) {
+      if (param_4 == '\0') {
+        uVar4 = -iVar1;
+        if ((int)param_2 <= -iVar1) {
+          uVar4 = param_2;
+        }
+      }
+      else {
+        uVar4 = -iVar1;
+      }
+      __shift(pcVar5 + 1,uVar4);
+      uVar3 = uVar4 >> 2;
+      pcVar6 = pcVar5 + 1;
+      while (uVar3 != 0) {
+        uVar3 = uVar3 - 1;
+        builtin_strncpy(pcVar6,"0000",4);
+        pcVar6 = pcVar6 + 4;
+      }
+      for (uVar4 = uVar4 & 3; uVar4 != 0; uVar4 = uVar4 - 1) {
+        *pcVar6 = '0';
+        pcVar6 = pcVar6 + 1;
+      }
+    }
+  }
+  return param_1;
+}
+
+

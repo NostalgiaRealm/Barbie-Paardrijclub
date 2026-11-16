@@ -1,0 +1,44 @@
+{
+  "module": "d3drg56x_dll__a2c9b4b983bf",
+  "sha256": "a2c9b4b983bf8ed7d69818adff16877b62b2d536290a812fc7bf5f7d0678d527",
+  "records": [
+    {
+      "kind": "unreachable-code",
+      "start": 1413962293,
+      "bytes": "f7c5080000000f84fb000000",
+      "owner": "544750f5",
+      "previous_bytes": "eb0c",
+      "instructions": [
+        "54475a35 test ebp, 8",
+        "54475a3b je 0x54475b3c"
+      ]
+    },
+    {
+      "kind": "dispatch-physical-layout",
+      "start": 1413963344,
+      "count": 18,
+      "targets": [
+        1413977588,
+        1413977588,
+        1413966500,
+        1413967247,
+        1413967994,
+        1413969408,
+        1413963416,
+        1413963881,
+        1413964346,
+        1413965423,
+        1413970822,
+        1413974205,
+        1413977588,
+        1413977588
+      ],
+      "reserved_zero_slots": 4,
+      "bytes": "f4954754f4954754a46a47548f6d47547a70475400764754985e4754696047543a6247546f664754867b4754bd884754f4954754f495475400000000000000000000000000000000",
+      "uses": [
+        "54475be4  2eff148d505e4754     CALL dword ptr CS:[ECX*0x4 + 0x54475e50]",
+        "54475c5e  2eff248d505e4754     JMP dword ptr CS:[ECX*0x4 + 0x54475e50]"
+      ]
+    }
+  ]
+}

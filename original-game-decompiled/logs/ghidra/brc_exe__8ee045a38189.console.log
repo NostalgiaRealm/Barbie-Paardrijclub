@@ -1,0 +1,286 @@
+openjdk version "25.0.4.1" 2026-08-18
+OpenJDK Runtime Environment (Red_Hat-25.0.4.1.1-1) (build 25.0.4.1+1)
+OpenJDK 64-Bit Server VM (Red_Hat-25.0.4.1.1-1) (build 25.0.4.1+1, mixed mode)
+INFO  Using log config file: jar:file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml (LoggingInitialization)  
+INFO  Using log file: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/application.log (LoggingInitialization)  
+INFO  Loading user preferences: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/preferences (Preferences)  
+INFO  Searching for classes... (ClassSearcher)  
+INFO  Class search complete (705 ms) (ClassSearcher)  
+INFO  Initializing SSL Context (DefaultSSLContextInitializer)  
+INFO  Initializing Random Number Generator... (SecureRandomFactory)  
+INFO  Random Number Generator initialization complete: NativePRNGNonBlocking (SecureRandomFactory)  
+INFO  Trust manager disabled, cacerts have not been set (DefaultTrustManagerFactory)  
+INFO  Starting cache cleanup: /var/tmp/rick-ghidra/fscache2 (FileCacheMaintenanceDaemon)  
+INFO  Finished cache cleanup, estimated storage used: 0 (FileCacheMaintenanceDaemon)  
+INFO  Headless startup complete (1678 ms) (AnalyzeHeadless)  
+INFO  Class searcher loaded 59 extension points (20 false positives) (ClassSearcher)  
+WARNING: A terminally deprecated method in sun.misc.Unsafe has been called
+WARNING: sun.misc.Unsafe::staticFieldOffset has been called by org.apache.felix.framework.util.SecureAction (file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/lib/org.apache.felix.framework-7.0.5.jar)
+WARNING: Please consider reporting this to the maintainers of class org.apache.felix.framework.util.SecureAction
+WARNING: sun.misc.Unsafe::staticFieldOffset will be removed in a future release
+INFO  HEADLESS Script Paths:
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts (HeadlessAnalyzer)  
+INFO  HEADLESS: execution starts (HeadlessAnalyzer)  
+INFO  Creating project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/analysis-projects/brc_exe__8ee045a38189/analysis (HeadlessAnalyzer)  
+INFO  Creating project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/analysis-projects/brc_exe__8ee045a38189/analysis (DefaultProject)  
+INFO  REPORT: Processing input files:  (HeadlessAnalyzer)  
+INFO       project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/analysis-projects/brc_exe__8ee045a38189/analysis (HeadlessAnalyzer)  
+INFO  IMPORTING: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/brc.exe (HeadlessAnalyzer)  
+INFO  Using Loader: Portable Executable (PE) (ProgramLoader)  
+INFO  Using Language/Compiler: x86:LE:32:default:windows (ProgramLoader)  
+INFO  Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64] (ProgramLoader)  
+INFO  Additional info:
+Loading file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/brc.exe?MD5=3e1f8136ff85d62fcd7df55b0d5667ab...
+------------------------------------------------
+
+Searching 7 paths for library ADVAPI32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library COMDLG32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library DDRAW.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library DSOUND.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library GDI32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library KERNEL32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library MSS32.DLL...
+Loading file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/Mss32.dll?MD5=d06963ff49459ed82986bd5d114c5313...
+Created exports file: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/symbols/win32/mss32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 7 paths for library OLE32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library SHELL32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library SMACKW32.DLL...
+Loading file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/Smackw32.dll?MD5=9dcf8871a1c8fbf20fbd9cd8b332cea4...
+Created exports file: /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/symbols/win32/smackw32.exports
+Library not saved to project.
+------------------------------------------------
+
+Searching 7 paths for library USER32.DLL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library WINMM.DLL...
+Library not found.
+------------------------------------------------
+
+Applying cached symbols from MSS32.DLL
+Applying cached symbols from SMACKW32.DLL
+Applying /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/symbols/win32/ddraw.exports
+Applying /home/rick/.config/ghidra/ghidra_12.1.4_PUBLIC/symbols/win32/dsound.exports
+Linking the External Programs of 'brc.exe' to imported libraries...
+  [KERNEL32.DLL] -> not found in project
+  [USER32.DLL] -> not found in project
+  [GDI32.DLL] -> not found in project
+  [SHELL32.DLL] -> not found in project
+  [OLE32.DLL] -> not found in project
+  [MSS32.DLL] -> not found in project
+  [SMACKW32.DLL] -> not found in project
+  [DDRAW.DLL] -> not found in project
+  [DSOUND.DLL] -> not found in project
+  [COMDLG32.DLL] -> not found in project
+  [ADVAPI32.DLL] -> not found in project
+  [WINMM.DLL] -> not found in project
+------------------------------------------------
+
+ (ProgramLoader)  
+INFO  IMPORTING: Loaded 0 additional files (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: ConfigureAnalysis.java 'deep'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/ConfigureAnalysis.java (HeadlessAnalyzer)  
+INFO  ConfigureAnalysis.java> CONFIGURED analysis mode=deep (GhidraScript)  
+INFO  ANALYZING all memory and code: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/brc.exe (HeadlessAnalyzer)  
+WARN  Ignoring leading '_' chars on no-return name '___raise_securityfailure' specified in file: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
+WARN  Ignoring leading '_' chars on no-return name '___report_rangecheckfailure' specified in file: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/PEFunctionsThatDoNotReturn (NoReturnFunctionAnalyzer)  
+INFO  Skipping PDB processing: missing PDB information in program metadata (PdbUniversalAnalyzer)  
+INFO  Packed database cache: /var/tmp/rick-ghidra/packed-db-cache (PackedDatabaseCache)  
+INFO  Applied data type archive: windows_vs12_32 (ApplyDataArchiveAnalyzer)  
+INFO  Applied data type archive: windows_vs12_32 (ApplyDataArchiveAnalyzer)  
+INFO  -----------------------------------------------------
+    ASCII Strings                              0.384 secs
+    Apply Data Archives                        0.138 secs
+    Call Convention ID                         0.019 secs
+    Call-Fixup Installer                       0.045 secs
+    Create Address Tables                      0.618 secs
+    Create Address Tables - One Time           0.539 secs
+    Create Function                            1.342 secs
+    Data Reference                             0.575 secs
+    Decompiler Parameter ID                   23.982 secs
+    Decompiler Switch Analysis                26.195 secs
+    Demangler Microsoft                        0.082 secs
+    Disassemble                                1.486 secs
+    Disassemble Entry Points                   0.043 secs
+    Embedded Media                             0.019 secs
+    External Entry References                  0.000 secs
+    Function ID                                3.300 secs
+    Function Start Pre Search                  0.055 secs
+    Function Start Search                      0.163 secs
+    Function Start Search After Code           0.057 secs
+    Function Start Search After Data           0.073 secs
+    Function Start Search delayed - One Time   0.005 secs
+    Non-Returning Functions - Discovered       0.506 secs
+    Non-Returning Functions - Known            0.002 secs
+    PDB Universal                              0.001 secs
+    Reference                                  0.584 secs
+    Scalar Operand References                  2.945 secs
+    Shared Return Calls                        0.435 secs
+    Stack                                     18.906 secs
+    Subroutine References                      5.031 secs
+    Subroutine References - One Time           0.005 secs
+    Windows x86 PE Exception Handling          2.069 secs
+    Windows x86 PE RTTI Analyzer               0.049 secs
+    Windows x86 Thread Environment Block (TEB) Analyzer     0.008 secs
+    WindowsResourceReference                   0.692 secs
+    X86 Function Callee Purge                  0.947 secs
+    x86 Constant Reference Analyzer           11.302 secs
+-----------------------------------------------------
+     Total Time   102 secs
+-----------------------------------------------------
+ (AutoAnalysisManager)  
+INFO  REPORT: Analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/brc.exe (HeadlessAnalyzer)  
+INFO  REPORT: Execute script: RecoverGaps.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/brc_exe__8ee045a38189' '1'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/RecoverGaps.java (HeadlessAnalyzer)  
+INFO  RecoverGaps.java> RECOVERGAPS prepass removed_padding=0 switch_parents_fixed=0 unreachable_regions=2 (GhidraScript)  
+WARN  Decompiling 00410295, pcode error at fe004101: Could not follow disassembly flow into non-existing memory at fe004101 (DecompileCallback)  
+WARN  Decompiling 0043b661, pcode error at 4d43fa1e: Could not follow disassembly flow into non-existing memory at 4d43fa1e (DecompileCallback)  
+WARN  Decompiling 0045aef2, pcode error at 0045aef4: Unable to resolve constructor at 0045aef4 (DecompileCallback)  
+WARN  Decompiling 0048ec12, pcode error at ea3eec82: Could not follow disassembly flow into non-existing memory at ea3eec82 (DecompileCallback)  
+WARN  Decompiling 00488f4a, pcode error at 00488f5d: Unable to resolve constructor at 00488f5d (DecompileCallback)  
+WARN  Decompiling 00492d3a, pcode error at e400492b: Could not follow disassembly flow into non-existing memory at e400492b (DecompileCallback)  
+WARN  Decompiling 00498dc2, pcode error at 00498d9e: Unable to resolve constructor at 00498d9e (DecompileCallback)  
+WARN  Decompiling 00498dc2, pcode error at 8d558e2b: Could not follow disassembly flow into non-existing memory at 8d558e2b (DecompileCallback)  
+WARN  Decompiling 0049c82e, pcode error at 0049c835: Unable to resolve constructor at 0049c835 (DecompileCallback)  
+WARN  Decompiling 0061dc5a, pcode error at 0061dc61: Unable to resolve constructor at 0061dc61 (DecompileCallback)  
+WARN  Decompiling 0055dc76, pcode error at 0055dc78: Unable to resolve constructor at 0055dc78 (DecompileCallback)  
+WARN  Decompiling 0079385a, pcode error at 007938a0: Unable to resolve constructor at 007938a0 (DecompileCallback)  
+WARN  Decompiling 006ad22e, pcode error at 006ad238: Unable to resolve constructor at 006ad238 (DecompileCallback)  
+WARN  Decompiling 0060e006, pcode error at 0060e021: Unable to resolve constructor at 0060e021 (DecompileCallback)  
+WARN  Decompiling 006092f6, pcode error at 00609305: Unable to resolve constructor at 00609305 (DecompileCallback)  
+WARN  Decompiling 007492fa, pcode error at 00749305: Failed to resolve varnode <Sreg>, index=6 (DecompileCallback)  
+WARN  Decompiling 0064cce2, pcode error at 0064ccf9: Unable to resolve constructor at 0064ccf9 (DecompileCallback)  
+WARN  Decompiling 007864ca, pcode error at 54007861: Could not follow disassembly flow into non-existing memory at 54007861 (DecompileCallback)  
+WARN  Decompiling 0071d2da, pcode error at 0071d2e0: Unable to resolve constructor at 0071d2e0 (DecompileCallback)  
+WARN  Decompiling 0056a68e, pcode error at 310056a5: Could not follow disassembly flow into non-existing memory at 310056a5 (DecompileCallback)  
+WARN  Decompiling 0062e0aa, pcode error at 0062e0ac: Unable to resolve constructor at 0062e0ac (DecompileCallback)  
+WARN  Decompiling 0069e09a, pcode error at 0069e0a0: Unable to resolve constructor at 0069e0a0 (DecompileCallback)  
+WARN  Decompiling 007ab892, pcode error at 357b3350: Could not follow disassembly flow into non-existing memory at 357b3350 (DecompileCallback)  
+WARN  Decompiling 00544d5a, pcode error at 00544d5c: Unable to resolve constructor at 00544d5c (DecompileCallback)  
+WARN  Decompiling 00725b76, pcode error at 00725b7c: Unable to resolve constructor at 00725b7c (DecompileCallback)  
+WARN  Decompiling 004ee376, pcode error at 004ee391: Unable to resolve constructor at 004ee391 (DecompileCallback)  
+WARN  Decompiling 005fff12, pcode error at 005fff14: Unable to resolve constructor at 005fff14 (DecompileCallback)  
+WARN  Decompiling 0071f53a, pcode error at 0071f545: Unable to resolve constructor at 0071f545 (DecompileCallback)  
+WARN  Decompiling 005f892e, pcode error at a35fe8c2: Could not follow disassembly flow into non-existing memory at a35fe8c2 (DecompileCallback)  
+WARN  Decompiling 0069770e, pcode error at 00697710: Unable to resolve constructor at 00697710 (DecompileCallback)  
+WARN  Decompiling 006a1ff6, pcode error at df6a8a27: Could not follow disassembly flow into non-existing memory at df6a8a27 (DecompileCallback)  
+WARN  Decompiling 007295ea, pcode error at 007295fc: Unable to resolve constructor at 007295fc (DecompileCallback)  
+WARN  Decompiling 006e1de6, pcode error at 006e1de8: Unable to resolve constructor at 006e1de8 (DecompileCallback)  
+WARN  Decompiling 007dd9c2, pcode error at 007dd9c4: Unable to resolve constructor at 007dd9c4 (DecompileCallback)  
+WARN  Decompiling 005ee1f6, pcode error at b8005ee0: Could not follow disassembly flow into non-existing memory at b8005ee0 (DecompileCallback)  
+WARN  Decompiling 007a01a2, pcode error at 817a7bb3: Could not follow disassembly flow into non-existing memory at 817a7bb3 (DecompileCallback)  
+WARN  Decompiling 0070099a, pcode error at 7f7079ad: Could not follow disassembly flow into non-existing memory at 7f7079ad (DecompileCallback)  
+WARN  Decompiling 00743192, pcode error at 007431a0: Unable to resolve constructor at 007431a0 (DecompileCallback)  
+WARN  WARNING! Repairing body of function at 00774640 (ClearFlowAndRepairCmd)  
+WARN  Decompiling 007decc6, pcode error at 007decbc: Unable to resolve constructor at 007decbc (DecompileCallback)  
+WARN  Decompiling 007ded49, pcode error at 90007dee: Could not follow disassembly flow into non-existing memory at 90007dee (DecompileCallback)  
+WARN  Decompiling 007dee5e, pcode error at 007dee54: Unable to resolve constructor at 007dee54 (DecompileCallback)  
+WARN  Decompiling 007e1369, pcode error at 90007e14: Could not follow disassembly flow into non-existing memory at 90007e14 (DecompileCallback)  
+INFO  RecoverGaps.java> RECOVERGAPS seeds=0 orphan=1974 prologue=31 fragment=458 (GhidraScript)  
+INFO  REPORT: Execute script: ExportModule.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/brc_exe__8ee045a38189' '1' '3'  (HeadlessAnalyzer)  
+INFO  SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/ExportModule.java (HeadlessAnalyzer)  
+WARN  Decompiling 00410295, pcode error at fe004101: Could not follow disassembly flow into non-existing memory at fe004101 (DecompileCallback)  
+INFO  ExportModule.java> exported 1000/7149 (GhidraScript)  
+WARN  Decompiling 0043b661, pcode error at 4d43fa1e: Could not follow disassembly flow into non-existing memory at 4d43fa1e (DecompileCallback)  
+WARN  Decompiling 0045aef2, pcode error at 0045aef4: Unable to resolve constructor at 0045aef4 (DecompileCallback)  
+INFO  ExportModule.java> exported 2000/7149 (GhidraScript)  
+WARN  Decompiling 00488f4a, pcode error at 00488f5d: Unable to resolve constructor at 00488f5d (DecompileCallback)  
+WARN  Decompiling 0048ec12, pcode error at ea3eec82: Could not follow disassembly flow into non-existing memory at ea3eec82 (DecompileCallback)  
+WARN  Decompiling 00492d3a, pcode error at e400492b: Could not follow disassembly flow into non-existing memory at e400492b (DecompileCallback)  
+WARN  Decompiling 00498dc2, pcode error at 00498d9e: Unable to resolve constructor at 00498d9e (DecompileCallback)  
+WARN  Decompiling 00498dc2, pcode error at 8d558e2b: Could not follow disassembly flow into non-existing memory at 8d558e2b (DecompileCallback)  
+WARN  Decompiling 0049c82e, pcode error at 0049c835: Unable to resolve constructor at 0049c835 (DecompileCallback)  
+INFO  ExportModule.java> exported 3000/7149 (GhidraScript)  
+WARN  Decompiling 004ee376, pcode error at 004ee391: Unable to resolve constructor at 004ee391 (DecompileCallback)  
+WARN  Decompiling 00544d5a, pcode error at 00544d5c: Unable to resolve constructor at 00544d5c (DecompileCallback)  
+WARN  Decompiling 0055dc76, pcode error at 0055dc78: Unable to resolve constructor at 0055dc78 (DecompileCallback)  
+WARN  Decompiling 0056a68e, pcode error at 310056a5: Could not follow disassembly flow into non-existing memory at 310056a5 (DecompileCallback)  
+INFO  ExportModule.java> exported 4000/7149 (GhidraScript)  
+WARN  Decompiling 005ee1f6, pcode error at b8005ee0: Could not follow disassembly flow into non-existing memory at b8005ee0 (DecompileCallback)  
+WARN  Decompiling 005f892e, pcode error at a35fe8c2: Could not follow disassembly flow into non-existing memory at a35fe8c2 (DecompileCallback)  
+WARN  Decompiling 005fff12, pcode error at 005fff14: Unable to resolve constructor at 005fff14 (DecompileCallback)  
+WARN  Decompiling 006092f6, pcode error at 00609305: Unable to resolve constructor at 00609305 (DecompileCallback)  
+WARN  Decompiling 0060e006, pcode error at 0060e021: Unable to resolve constructor at 0060e021 (DecompileCallback)  
+WARN  Decompiling 0061dc5a, pcode error at 0061dc61: Unable to resolve constructor at 0061dc61 (DecompileCallback)  
+WARN  Decompiling 0062e0aa, pcode error at 0062e0ac: Unable to resolve constructor at 0062e0ac (DecompileCallback)  
+WARN  Decompiling 0064cce2, pcode error at 0064ccf9: Unable to resolve constructor at 0064ccf9 (DecompileCallback)  
+WARN  Decompiling 0069770e, pcode error at 00697710: Unable to resolve constructor at 00697710 (DecompileCallback)  
+WARN  Decompiling 0069e09a, pcode error at 0069e0a0: Unable to resolve constructor at 0069e0a0 (DecompileCallback)  
+WARN  Decompiling 006a1ff6, pcode error at df6a8a27: Could not follow disassembly flow into non-existing memory at df6a8a27 (DecompileCallback)  
+WARN  Decompiling 006ad22e, pcode error at 006ad238: Unable to resolve constructor at 006ad238 (DecompileCallback)  
+WARN  Decompiling 006e1de6, pcode error at 006e1de8: Unable to resolve constructor at 006e1de8 (DecompileCallback)  
+WARN  Decompiling 0070099a, pcode error at 7f7079ad: Could not follow disassembly flow into non-existing memory at 7f7079ad (DecompileCallback)  
+WARN  Decompiling 0071d2da, pcode error at 0071d2e0: Unable to resolve constructor at 0071d2e0 (DecompileCallback)  
+WARN  Decompiling 0071f53a, pcode error at 0071f545: Unable to resolve constructor at 0071f545 (DecompileCallback)  
+WARN  Decompiling 00725b76, pcode error at 00725b7c: Unable to resolve constructor at 00725b7c (DecompileCallback)  
+WARN  Decompiling 007295ea, pcode error at 007295fc: Unable to resolve constructor at 007295fc (DecompileCallback)  
+WARN  Decompiling 00743192, pcode error at 007431a0: Unable to resolve constructor at 007431a0 (DecompileCallback)  
+WARN  Decompiling 007492fa, pcode error at 00749305: Failed to resolve varnode <Sreg>, index=6 (DecompileCallback)  
+WARN  Decompiling 007864ca, pcode error at 54007861: Could not follow disassembly flow into non-existing memory at 54007861 (DecompileCallback)  
+WARN  Decompiling 0079385a, pcode error at 007938a0: Unable to resolve constructor at 007938a0 (DecompileCallback)  
+WARN  Decompiling 007a01a2, pcode error at 817a7bb3: Could not follow disassembly flow into non-existing memory at 817a7bb3 (DecompileCallback)  
+WARN  Decompiling 007ab892, pcode error at 357b3350: Could not follow disassembly flow into non-existing memory at 357b3350 (DecompileCallback)  
+WARN  Decompiling 007dd9c2, pcode error at 007dd9c4: Unable to resolve constructor at 007dd9c4 (DecompileCallback)  
+WARN  Decompiling 007decc6, pcode error at 007decbc: Unable to resolve constructor at 007decbc (DecompileCallback)  
+WARN  Decompiling 007ded49, pcode error at 90007dee: Could not follow disassembly flow into non-existing memory at 90007dee (DecompileCallback)  
+WARN  Decompiling 007dee5e, pcode error at 007dee54: Unable to resolve constructor at 007dee54 (DecompileCallback)  
+INFO  ExportModule.java> exported 5000/7149 (GhidraScript)  
+WARN  Decompiling 007e1369, pcode error at 90007e14: Could not follow disassembly flow into non-existing memory at 90007e14 (DecompileCallback)  
+INFO  ExportModule.java> exported 6000/7149 (GhidraScript)  
+INFO  ExportModule.java> exported 7000/7149 (GhidraScript)  
+INFO  ExportModule.java> EXPORT COMPLETE functions=7149 decompiled=7131 assembly_only=18 out=/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/decompiled/brc_exe__8ee045a38189 (GhidraScript)  
+INFO  ANALYZING changes made by post scripts: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/brc.exe (HeadlessAnalyzer)  
+INFO  REPORT: Post-analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/brc.exe (HeadlessAnalyzer)  
+INFO  /brc.exe: file created (rick) (LocalFileSystem)  
+INFO  REPORT: Save succeeded for: /brc.exe (analysis:/brc.exe) (HeadlessAnalyzer)  
+INFO  REPORT: Import succeeded (HeadlessAnalyzer)  

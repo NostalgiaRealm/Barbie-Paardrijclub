@@ -1,0 +1,1644 @@
+{
+  "module": "ddraw_dll__6b01b98490cc",
+  "input_sha256": "6b01b98490ccbd9614e6ac45f0ca86241c4588b9a2786026d271a731ab82009f",
+  "graphs": [
+    {
+      "owner": "0xbaad0990",
+      "end_exclusive": "0xbaad0d28",
+      "original_code_sha256": "46abacf1a80726ddc5b603014b3fe24e2846a6e9b0fef7667cdae114d8716073",
+      "tables": {
+        "0xbaad0d28": [
+          "0x0",
+          "0xbaad0a20",
+          "0xbaad0d00",
+          "0xbaad0a30",
+          "0xbaad0a50",
+          "0xbaad0a70",
+          "0xbaad0a90",
+          "0xbaad0ab0",
+          "0x0",
+          "0xbaad0ad0",
+          "0xbaad0ae0",
+          "0xbaad0b00",
+          "0xbaad0b20",
+          "0xbaad0b40",
+          "0xbaad0b60",
+          "0xbaad0b80"
+        ],
+        "0xbaad0d68": [
+          "0x0",
+          "0xbaad0bb0",
+          "0xbaad0bc0",
+          "0xbaad0bd0",
+          "0xbaad0be0",
+          "0xbaad0bf0",
+          "0xbaad0c00",
+          "0xbaad0c10"
+        ],
+        "0xbaad0d88": [
+          "0x0",
+          "0xbaad0c50",
+          "0xbaad0c70",
+          "0xbaad0c90",
+          "0xbaad0cb0",
+          "0xbaad0cd0",
+          "0xbaad0ce0",
+          "0xbaad0cf0"
+        ]
+      },
+      "bounds": "Initial mode index is built by CMP/ADC/SHL from3 or4 Boolean conditions, bounded to8 or16 cells. Prefix/suffix byte-count tables use alignment differences/remainders bounded to4 or8. Exact native header and every table/slot store are retained.",
+      "native_header": [
+        "baad0990 55 push ebp",
+        "baad0991 8bec mov ebp, esp",
+        "baad0993 83c4e4 add esp, -0x1c",
+        "baad0996 50 push eax",
+        "baad0997 53 push ebx",
+        "baad0998 51 push ecx",
+        "baad0999 52 push edx",
+        "baad099a 56 push esi",
+        "baad099b 57 push edi",
+        "baad099c 8b4514 mov eax, dword ptr [ebp + 0x14]",
+        "baad099f 2b4518 sub eax, dword ptr [ebp + 0x18]",
+        "baad09a2 8945fc mov dword ptr [ebp - 4], eax",
+        "baad09a5 8b450c mov eax, dword ptr [ebp + 0xc]",
+        "baad09a8 2b4518 sub eax, dword ptr [ebp + 0x18]",
+        "baad09ab 8945f8 mov dword ptr [ebp - 8], eax",
+        "baad09ae 8b450c mov eax, dword ptr [ebp + 0xc]",
+        "baad09b1 33c9 xor ecx, ecx",
+        "baad09b3 33db xor ebx, ebx",
+        "baad09b5 83e007 and eax, 7",
+        "baad09b8 2bd8 sub ebx, eax",
+        "baad09ba 13c9 adc ecx, ecx",
+        "baad09bc d1e1 shl ecx, 1",
+        "baad09be 894de8 mov dword ptr [ebp - 0x18], ecx",
+        "baad09c1 8b451c mov eax, dword ptr [ebp + 0x1c]",
+        "baad09c4 8b7d08 mov edi, dword ptr [ebp + 8]",
+        "baad09c7 50 push eax",
+        "baad09c8 8d4f07 lea ecx, [edi + 7]",
+        "baad09cb 83e1f8 and ecx, 0xfffffff8",
+        "baad09ce 2bcf sub ecx, edi",
+        "baad09d0 3b4d18 cmp ecx, dword ptr [ebp + 0x18]",
+        "baad09d3 7e03 jle 0xbaad09d8",
+        "baad09d5 8b4d18 mov ecx, dword ptr [ebp + 0x18]",
+        "baad09d8 8b5d18 mov ebx, dword ptr [ebp + 0x18]",
+        "baad09db 2bd9 sub ebx, ecx",
+        "baad09dd 8bd3 mov edx, ebx",
+        "baad09df c1eb03 shr ebx, 3",
+        "baad09e2 8d04dd00000000 lea eax, [ebx*8]",
+        "baad09e9 2bd0 sub edx, eax",
+        "baad09eb 56 push esi",
+        "baad09ec 33f6 xor esi, esi",
+        "baad09ee 8b45e8 mov eax, dword ptr [ebp - 0x18]",
+        "baad09f1 3bf1 cmp esi, ecx",
+        "baad09f3 83d000 adc eax, 0",
+        "baad09f6 d1e0 shl eax, 1",
+        "baad09f8 3bf3 cmp esi, ebx",
+        "baad09fa 83d000 adc eax, 0",
+        "baad09fd d1e0 shl eax, 1",
+        "baad09ff 3bf2 cmp esi, edx",
+        "baad0a01 83d000 adc eax, 0",
+        "baad0a04 5e pop esi",
+        "baad0a05 8d0485280dadba lea eax, [eax*4 - 0x4552f2d8]",
+        "baad0a0c 8b00 mov eax, dword ptr [eax]",
+        "baad0a0e 8945e4 mov dword ptr [ebp - 0x1c], eax",
+        "baad0a11 58 pop eax",
+        "baad0a12 8b7510 mov esi, dword ptr [ebp + 0x10]",
+        "baad0a15 ff65e4 jmp dword ptr [ebp - 0x1c]",
+        "baad0a18 2e8bc0 mov eax, eax",
+        "baad0a1b 2e8bc0 mov eax, eax",
+        "baad0a1e 8bc0 mov eax, eax",
+        "baad0a20 8b1495880dadba mov edx, dword ptr [edx*4 - 0x4552f278]",
+        "baad0a27 8955ec mov dword ptr [ebp - 0x14], edx",
+        "baad0a2a ffe2 jmp edx",
+        "baad0a2c 2e8bc0 mov eax, eax",
+        "baad0a2f 90 nop ",
+        "baad0a30 8b1495880dadba mov edx, dword ptr [edx*4 - 0x4552f278]",
+        "baad0a37 8955f0 mov dword ptr [ebp - 0x10], edx",
+        "baad0a3a c745ec200cadba mov dword ptr [ebp - 0x14], 0xbaad0c20",
+        "baad0a41 e9da010000 jmp 0xbaad0c20",
+        "baad0a46 2e8bc0 mov eax, eax",
+        "baad0a49 2e8bc0 mov eax, eax"
+      ],
+      "continuation_stores": [
+        {
+          "instruction": "0xbaad0a0e",
+          "slot": -28,
+          "targets": [
+            "0xbaad0a20",
+            "0xbaad0a30",
+            "0xbaad0a50",
+            "0xbaad0a70",
+            "0xbaad0a90",
+            "0xbaad0ab0",
+            "0xbaad0ad0",
+            "0xbaad0ae0",
+            "0xbaad0b00",
+            "0xbaad0b20",
+            "0xbaad0b40",
+            "0xbaad0b60",
+            "0xbaad0b80",
+            "0xbaad0d00"
+          ]
+        },
+        {
+          "instruction": "0xbaad0a27",
+          "slot": -20,
+          "targets": [
+            "0xbaad0c50",
+            "0xbaad0c70",
+            "0xbaad0c90",
+            "0xbaad0cb0",
+            "0xbaad0cd0",
+            "0xbaad0ce0",
+            "0xbaad0cf0"
+          ]
+        },
+        {
+          "instruction": "0xbaad0a37",
+          "slot": -16,
+          "targets": [
+            "0xbaad0c50",
+            "0xbaad0c70",
+            "0xbaad0c90",
+            "0xbaad0cb0",
+            "0xbaad0cd0",
+            "0xbaad0ce0",
+            "0xbaad0cf0"
+          ]
+        },
+        {
+          "instruction": "0xbaad0a3a",
+          "slot": -20,
+          "targets": [
+            "0xbaad0c20"
+          ]
+        },
+        {
+          "instruction": "0xbaad0a50",
+          "slot": -12,
+          "targets": [
+            "0xbaad0c40"
+          ]
+        },
+        {
+          "instruction": "0xbaad0a5e",
+          "slot": -20,
+          "targets": [
+            "0xbaad0bb0",
+            "0xbaad0bc0",
+            "0xbaad0bd0",
+            "0xbaad0be0",
+            "0xbaad0bf0",
+            "0xbaad0c00",
+            "0xbaad0c10"
+          ]
+        },
+        {
+          "instruction": "0xbaad0a77",
+          "slot": -12,
+          "targets": [
+            "0xbaad0c50",
+            "0xbaad0c70",
+            "0xbaad0c90",
+            "0xbaad0cb0",
+            "0xbaad0cd0",
+            "0xbaad0ce0",
+            "0xbaad0cf0"
+          ]
+        },
+        {
+          "instruction": "0xbaad0a81",
+          "slot": -20,
+          "targets": [
+            "0xbaad0bb0",
+            "0xbaad0bc0",
+            "0xbaad0bd0",
+            "0xbaad0be0",
+            "0xbaad0bf0",
+            "0xbaad0c00",
+            "0xbaad0c10"
+          ]
+        },
+        {
+          "instruction": "0xbaad0a90",
+          "slot": -12,
+          "targets": [
+            "0xbaad0c20"
+          ]
+        },
+        {
+          "instruction": "0xbaad0a97",
+          "slot": -16,
+          "targets": [
+            "0xbaad0c40"
+          ]
+        },
+        {
+          "instruction": "0xbaad0aa5",
+          "slot": -20,
+          "targets": [
+            "0xbaad0bb0",
+            "0xbaad0bc0",
+            "0xbaad0bd0",
+            "0xbaad0be0",
+            "0xbaad0bf0",
+            "0xbaad0c00",
+            "0xbaad0c10"
+          ]
+        },
+        {
+          "instruction": "0xbaad0ab0",
+          "slot": -12,
+          "targets": [
+            "0xbaad0c20"
+          ]
+        },
+        {
+          "instruction": "0xbaad0abe",
+          "slot": -16,
+          "targets": [
+            "0xbaad0c50",
+            "0xbaad0c70",
+            "0xbaad0c90",
+            "0xbaad0cb0",
+            "0xbaad0cd0",
+            "0xbaad0ce0",
+            "0xbaad0cf0"
+          ]
+        },
+        {
+          "instruction": "0xbaad0ac8",
+          "slot": -20,
+          "targets": [
+            "0xbaad0bb0",
+            "0xbaad0bc0",
+            "0xbaad0bd0",
+            "0xbaad0be0",
+            "0xbaad0bf0",
+            "0xbaad0c00",
+            "0xbaad0c10"
+          ]
+        },
+        {
+          "instruction": "0xbaad0ad7",
+          "slot": -20,
+          "targets": [
+            "0xbaad09c7"
+          ]
+        },
+        {
+          "instruction": "0xbaad0ae0",
+          "slot": -16,
+          "targets": [
+            "0xbaad0c40"
+          ]
+        },
+        {
+          "instruction": "0xbaad0ae7",
+          "slot": -20,
+          "targets": [
+            "0xbaad09c7"
+          ]
+        },
+        {
+          "instruction": "0xbaad0b07",
+          "slot": -16,
+          "targets": [
+            "0xbaad0c50",
+            "0xbaad0c70",
+            "0xbaad0c90",
+            "0xbaad0cb0",
+            "0xbaad0cd0",
+            "0xbaad0ce0",
+            "0xbaad0cf0"
+          ]
+        },
+        {
+          "instruction": "0xbaad0b0a",
+          "slot": -20,
+          "targets": [
+            "0xbaad09c7"
+          ]
+        },
+        {
+          "instruction": "0xbaad0b20",
+          "slot": -12,
+          "targets": [
+            "0xbaad0c40"
+          ]
+        },
+        {
+          "instruction": "0xbaad0b27",
+          "slot": -20,
+          "targets": [
+            "0xbaad09c7"
+          ]
+        },
+        {
+          "instruction": "0xbaad0b47",
+          "slot": -12,
+          "targets": [
+            "0xbaad0c50",
+            "0xbaad0c70",
+            "0xbaad0c90",
+            "0xbaad0cb0",
+            "0xbaad0cd0",
+            "0xbaad0ce0",
+            "0xbaad0cf0"
+          ]
+        },
+        {
+          "instruction": "0xbaad0b4a",
+          "slot": -20,
+          "targets": [
+            "0xbaad09c7"
+          ]
+        },
+        {
+          "instruction": "0xbaad0b60",
+          "slot": -12,
+          "targets": [
+            "0xbaad0c20"
+          ]
+        },
+        {
+          "instruction": "0xbaad0b67",
+          "slot": -16,
+          "targets": [
+            "0xbaad0c40"
+          ]
+        },
+        {
+          "instruction": "0xbaad0b75",
+          "slot": -20,
+          "targets": [
+            "0xbaad09c7"
+          ]
+        },
+        {
+          "instruction": "0xbaad0b80",
+          "slot": -12,
+          "targets": [
+            "0xbaad0c20"
+          ]
+        },
+        {
+          "instruction": "0xbaad0b8e",
+          "slot": -16,
+          "targets": [
+            "0xbaad0c50",
+            "0xbaad0c70",
+            "0xbaad0c90",
+            "0xbaad0cb0",
+            "0xbaad0cd0",
+            "0xbaad0ce0",
+            "0xbaad0cf0"
+          ]
+        },
+        {
+          "instruction": "0xbaad0b98",
+          "slot": -20,
+          "targets": [
+            "0xbaad09c7"
+          ]
+        }
+      ],
+      "instructions_reachable": 214,
+      "unreachable_nonpadding_instructions": 0,
+      "retained_unused_fragment_ranges": [],
+      "unused_fragment_reason": null
+    },
+    {
+      "owner": "0xbaad1af0",
+      "end_exclusive": "0xbaad1f06",
+      "original_code_sha256": "cd6b9eeb1e11bb24cbdcba005e2fc4bbd6162ce733e40b3248cbdfff18c2d65d",
+      "tables": {
+        "0xbaad1f06": [
+          "0x0",
+          "0xbaad1bd0",
+          "0xbaad1e90",
+          "0xbaad1be0",
+          "0xbaad1c00",
+          "0xbaad1c20",
+          "0xbaad1c40",
+          "0xbaad1c60",
+          "0x0",
+          "0xbaad1c80",
+          "0xbaad1c90",
+          "0xbaad1cb0",
+          "0xbaad1cd0",
+          "0xbaad1ce0",
+          "0xbaad1cf0",
+          "0xbaad1d10"
+        ]
+      },
+      "bounds": "Initial mode index is built by CMP/ADC/SHL from3 or4 Boolean conditions, bounded to8 or16 cells. Prefix/suffix byte-count tables use alignment differences/remainders bounded to4 or8. Exact native header and every table/slot store are retained.",
+      "native_header": [
+        "baad1af0 55 push ebp",
+        "baad1af1 8bec mov ebp, esp",
+        "baad1af3 83c4c4 add esp, -0x3c",
+        "baad1af6 50 push eax",
+        "baad1af7 53 push ebx",
+        "baad1af8 51 push ecx",
+        "baad1af9 52 push edx",
+        "baad1afa 56 push esi",
+        "baad1afb 57 push edi",
+        "baad1afc 33c0 xor eax, eax",
+        "baad1afe 8b5d1c mov ebx, dword ptr [ebp + 0x1c]",
+        "baad1b01 895de8 mov dword ptr [ebp - 0x18], ebx",
+        "baad1b04 8945cc mov dword ptr [ebp - 0x34], eax",
+        "baad1b07 8b7510 mov esi, dword ptr [ebp + 0x10]",
+        "baad1b0a 8975fc mov dword ptr [ebp - 4], esi",
+        "baad1b0d 8b7d08 mov edi, dword ptr [ebp + 8]",
+        "baad1b10 897df8 mov dword ptr [ebp - 8], edi",
+        "baad1b13 8b4520 mov eax, dword ptr [ebp + 0x20]",
+        "baad1b16 c1e002 shl eax, 2",
+        "baad1b19 894520 mov dword ptr [ebp + 0x20], eax",
+        "baad1b1c d1e0 shl eax, 1",
+        "baad1b1e 8945d0 mov dword ptr [ebp - 0x30], eax",
+        "baad1b21 8b4514 mov eax, dword ptr [ebp + 0x14]",
+        "baad1b24 33c9 xor ecx, ecx",
+        "baad1b26 33db xor ebx, ebx",
+        "baad1b28 83e007 and eax, 7",
+        "baad1b2b 2bd8 sub ebx, eax",
+        "baad1b2d 13c9 adc ecx, ecx",
+        "baad1b2f d1e1 shl ecx, 1",
+        "baad1b31 894dd4 mov dword ptr [ebp - 0x2c], ecx",
+        "baad1b34 8b4d1c mov ecx, dword ptr [ebp + 0x1c]",
+        "baad1b37 394d18 cmp dword ptr [ebp + 0x18], ecx",
+        "baad1b3a 7714 ja 0xbaad1b50",
+        "baad1b3c c745ec00000000 mov dword ptr [ebp - 0x14], 0",
+        "baad1b43 8b4518 mov eax, dword ptr [ebp + 0x18]",
+        "baad1b46 8945f0 mov dword ptr [ebp - 0x10], eax",
+        "baad1b49 d1e8 shr eax, 1",
+        "baad1b4b 8945f4 mov dword ptr [ebp - 0xc], eax",
+        "baad1b4e eb19 jmp 0xbaad1b69",
+        "baad1b50 8b4518 mov eax, dword ptr [ebp + 0x18]",
+        "baad1b53 2bd2 sub edx, edx",
+        "baad1b55 f7751c div dword ptr [ebp + 0x1c]",
+        "baad1b58 8955f0 mov dword ptr [ebp - 0x10], edx",
+        "baad1b5b 0faf4514 imul eax, dword ptr [ebp + 0x14]",
+        "baad1b5f 8945ec mov dword ptr [ebp - 0x14], eax",
+        "baad1b62 8bd9 mov ebx, ecx",
+        "baad1b64 d1eb shr ebx, 1",
+        "baad1b66 895df4 mov dword ptr [ebp - 0xc], ebx",
+        "baad1b69 8d4f07 lea ecx, [edi + 7]",
+        "baad1b6c 83e1f8 and ecx, 0xfffffff8",
+        "baad1b6f 2bcf sub ecx, edi",
+        "baad1b71 3b4d20 cmp ecx, dword ptr [ebp + 0x20]",
+        "baad1b74 7e03 jle 0xbaad1b79",
+        "baad1b76 8b4d20 mov ecx, dword ptr [ebp + 0x20]",
+        "baad1b79 8b5dd0 mov ebx, dword ptr [ebp - 0x30]",
+        "baad1b7c 2bd9 sub ebx, ecx",
+        "baad1b7e 8bd3 mov edx, ebx",
+        "baad1b80 c1eb05 shr ebx, 5",
+        "baad1b83 8bc3 mov eax, ebx",
+        "baad1b85 c1e005 shl eax, 5",
+        "baad1b88 2bd0 sub edx, eax",
+        "baad1b8a 83f904 cmp ecx, 4",
+        "baad1b8d 7507 jne 0xbaad1b96",
+        "baad1b8f c745cc01000000 mov dword ptr [ebp - 0x34], 1",
+        "baad1b96 33f6 xor esi, esi",
+        "baad1b98 8b45d4 mov eax, dword ptr [ebp - 0x2c]",
+        "baad1b9b 3bf1 cmp esi, ecx",
+        "baad1b9d 83d000 adc eax, 0",
+        "baad1ba0 d1e0 shl eax, 1",
+        "baad1ba2 3bf3 cmp esi, ebx"
+      ],
+      "continuation_stores": [
+        {
+          "instruction": "0xbaad1bb7",
+          "slot": -40,
+          "targets": [
+            "0xbaad1bd0",
+            "0xbaad1be0",
+            "0xbaad1c00",
+            "0xbaad1c20",
+            "0xbaad1c40",
+            "0xbaad1c60",
+            "0xbaad1c80",
+            "0xbaad1c90",
+            "0xbaad1cb0",
+            "0xbaad1cd0",
+            "0xbaad1ce0",
+            "0xbaad1cf0",
+            "0xbaad1d10",
+            "0xbaad1e90"
+          ]
+        },
+        {
+          "instruction": "0xbaad1bd0",
+          "slot": -36,
+          "targets": [
+            "0xbaad1df0"
+          ]
+        },
+        {
+          "instruction": "0xbaad1be0",
+          "slot": -32,
+          "targets": [
+            "0xbaad1df0"
+          ]
+        },
+        {
+          "instruction": "0xbaad1be7",
+          "slot": -36,
+          "targets": [
+            "0xbaad1d40"
+          ]
+        },
+        {
+          "instruction": "0xbaad1c00",
+          "slot": -28,
+          "targets": [
+            "0xbaad1e50"
+          ]
+        },
+        {
+          "instruction": "0xbaad1c07",
+          "slot": -36,
+          "targets": [
+            "0xbaad1d30"
+          ]
+        },
+        {
+          "instruction": "0xbaad1c20",
+          "slot": -28,
+          "targets": [
+            "0xbaad1df0"
+          ]
+        },
+        {
+          "instruction": "0xbaad1c27",
+          "slot": -36,
+          "targets": [
+            "0xbaad1d30"
+          ]
+        },
+        {
+          "instruction": "0xbaad1c40",
+          "slot": -28,
+          "targets": [
+            "0xbaad1d40"
+          ]
+        },
+        {
+          "instruction": "0xbaad1c47",
+          "slot": -32,
+          "targets": [
+            "0xbaad1e50"
+          ]
+        },
+        {
+          "instruction": "0xbaad1c4e",
+          "slot": -36,
+          "targets": [
+            "0xbaad1d30"
+          ]
+        },
+        {
+          "instruction": "0xbaad1c60",
+          "slot": -28,
+          "targets": [
+            "0xbaad1d40"
+          ]
+        },
+        {
+          "instruction": "0xbaad1c67",
+          "slot": -32,
+          "targets": [
+            "0xbaad1df0"
+          ]
+        },
+        {
+          "instruction": "0xbaad1c6e",
+          "slot": -36,
+          "targets": [
+            "0xbaad1d30"
+          ]
+        },
+        {
+          "instruction": "0xbaad1c80",
+          "slot": -36,
+          "targets": [
+            "0xbaad1b69"
+          ]
+        },
+        {
+          "instruction": "0xbaad1c90",
+          "slot": -32,
+          "targets": [
+            "0xbaad1e50"
+          ]
+        },
+        {
+          "instruction": "0xbaad1c97",
+          "slot": -36,
+          "targets": [
+            "0xbaad1b69"
+          ]
+        },
+        {
+          "instruction": "0xbaad1cb0",
+          "slot": -32,
+          "targets": [
+            "0xbaad1df0"
+          ]
+        },
+        {
+          "instruction": "0xbaad1cb7",
+          "slot": -36,
+          "targets": [
+            "0xbaad1b69"
+          ]
+        },
+        {
+          "instruction": "0xbaad1cd0",
+          "slot": -28,
+          "targets": [
+            "0xbaad1e50"
+          ]
+        },
+        {
+          "instruction": "0xbaad1cd7",
+          "slot": -36,
+          "targets": [
+            "0xbaad1b69"
+          ]
+        },
+        {
+          "instruction": "0xbaad1ce0",
+          "slot": -28,
+          "targets": [
+            "0xbaad1df0"
+          ]
+        },
+        {
+          "instruction": "0xbaad1ce7",
+          "slot": -36,
+          "targets": [
+            "0xbaad1b69"
+          ]
+        },
+        {
+          "instruction": "0xbaad1cf0",
+          "slot": -28,
+          "targets": [
+            "0xbaad1d40"
+          ]
+        },
+        {
+          "instruction": "0xbaad1cf7",
+          "slot": -32,
+          "targets": [
+            "0xbaad1e50"
+          ]
+        },
+        {
+          "instruction": "0xbaad1cfe",
+          "slot": -36,
+          "targets": [
+            "0xbaad1b69"
+          ]
+        },
+        {
+          "instruction": "0xbaad1d10",
+          "slot": -28,
+          "targets": [
+            "0xbaad1d40"
+          ]
+        },
+        {
+          "instruction": "0xbaad1d17",
+          "slot": -32,
+          "targets": [
+            "0xbaad1df0"
+          ]
+        },
+        {
+          "instruction": "0xbaad1d1e",
+          "slot": -36,
+          "targets": [
+            "0xbaad1b69"
+          ]
+        }
+      ],
+      "instructions_reachable": 278,
+      "unreachable_nonpadding_instructions": 0,
+      "retained_unused_fragment_ranges": [],
+      "unused_fragment_reason": null
+    },
+    {
+      "owner": "0xbaad2000",
+      "end_exclusive": "0xbaad21e9",
+      "original_code_sha256": "71352511a0728153ded69419ee6e97c0df0f07acbdee991824eed6c33c4085b4",
+      "tables": {
+        "0xbaad21e9": [
+          "0x0",
+          "0xbaad2080",
+          "0xbaad21d0",
+          "0xbaad2090",
+          "0xbaad20b0",
+          "0xbaad20d0",
+          "0xbaad20f0",
+          "0xbaad2110"
+        ],
+        "0xbaad2209": [
+          "0x0",
+          "0xbaad2130",
+          "0xbaad2140",
+          "0xbaad2150"
+        ],
+        "0xbaad2219": [
+          "0x0",
+          "0xbaad2190",
+          "0xbaad21a0",
+          "0xbaad21b0"
+        ]
+      },
+      "bounds": "Initial mode index is built by CMP/ADC/SHL from3 or4 Boolean conditions, bounded to8 or16 cells. Prefix/suffix byte-count tables use alignment differences/remainders bounded to4 or8. Exact native header and every table/slot store are retained.",
+      "native_header": [
+        "baad2000 55 push ebp",
+        "baad2001 8bec mov ebp, esp",
+        "baad2003 83c4e8 add esp, -0x18",
+        "baad2006 50 push eax",
+        "baad2007 53 push ebx",
+        "baad2008 51 push ecx",
+        "baad2009 52 push edx",
+        "baad200a 56 push esi",
+        "baad200b 57 push edi",
+        "baad200c 8b4514 mov eax, dword ptr [ebp + 0x14]",
+        "baad200f 2b4518 sub eax, dword ptr [ebp + 0x18]",
+        "baad2012 8945fc mov dword ptr [ebp - 4], eax",
+        "baad2015 8b450c mov eax, dword ptr [ebp + 0xc]",
+        "baad2018 2b4518 sub eax, dword ptr [ebp + 0x18]",
+        "baad201b 8945f8 mov dword ptr [ebp - 8], eax",
+        "baad201e 8b7d08 mov edi, dword ptr [ebp + 8]",
+        "baad2021 50 push eax",
+        "baad2022 8d4f03 lea ecx, [edi + 3]",
+        "baad2025 83e1fc and ecx, 0xfffffffc",
+        "baad2028 2bcf sub ecx, edi",
+        "baad202a 3b4d18 cmp ecx, dword ptr [ebp + 0x18]",
+        "baad202d 7e03 jle 0xbaad2032",
+        "baad202f 8b4d18 mov ecx, dword ptr [ebp + 0x18]",
+        "baad2032 8b5d18 mov ebx, dword ptr [ebp + 0x18]",
+        "baad2035 2bd9 sub ebx, ecx",
+        "baad2037 8bd3 mov edx, ebx",
+        "baad2039 c1eb02 shr ebx, 2",
+        "baad203c 8d049d00000000 lea eax, [ebx*4]",
+        "baad2043 2bd0 sub edx, eax",
+        "baad2045 56 push esi",
+        "baad2046 33f6 xor esi, esi",
+        "baad2048 33c0 xor eax, eax",
+        "baad204a 3bf1 cmp esi, ecx",
+        "baad204c 83d000 adc eax, 0",
+        "baad204f d1e0 shl eax, 1",
+        "baad2051 3bf3 cmp esi, ebx",
+        "baad2053 83d000 adc eax, 0",
+        "baad2056 d1e0 shl eax, 1",
+        "baad2058 3bf2 cmp esi, edx",
+        "baad205a 83d000 adc eax, 0",
+        "baad205d 5e pop esi",
+        "baad205e 8d0485e921adba lea eax, [eax*4 - 0x4552de17]",
+        "baad2065 8b00 mov eax, dword ptr [eax]",
+        "baad2067 8945e8 mov dword ptr [ebp - 0x18], eax",
+        "baad206a 8b451c mov eax, dword ptr [ebp + 0x1c]",
+        "baad206d 8b7510 mov esi, dword ptr [ebp + 0x10]",
+        "baad2070 ff65e8 jmp dword ptr [ebp - 0x18]",
+        "baad2073 2e8bc0 mov eax, eax",
+        "baad2076 2e8bc0 mov eax, eax",
+        "baad2079 2e8bc0 mov eax, eax",
+        "baad207c 2e8bc0 mov eax, eax",
+        "baad207f 90 nop ",
+        "baad2080 8b14951922adba mov edx, dword ptr [edx*4 - 0x4552dde7]",
+        "baad2087 8955ec mov dword ptr [ebp - 0x14], edx",
+        "baad208a ffe2 jmp edx",
+        "baad208c 2e8bc0 mov eax, eax",
+        "baad208f 90 nop ",
+        "baad2090 8b14951922adba mov edx, dword ptr [edx*4 - 0x4552dde7]",
+        "baad2097 8955f0 mov dword ptr [ebp - 0x10], edx",
+        "baad209a c745ec7021adba mov dword ptr [ebp - 0x14], 0xbaad2170",
+        "baad20a1 e9ca000000 jmp 0xbaad2170",
+        "baad20a6 2e8bc0 mov eax, eax",
+        "baad20a9 2e8bc0 mov eax, eax",
+        "baad20ac 2e8bc0 mov eax, eax",
+        "baad20af 90 nop ",
+        "baad20b0 c745f48021adba mov dword ptr [ebp - 0xc], 0xbaad2180",
+        "baad20b7 8b0c8d0922adba mov ecx, dword ptr [ecx*4 - 0x4552ddf7]",
+        "baad20be 894dec mov dword ptr [ebp - 0x14], ecx",
+        "baad20c1 ffe1 jmp ecx",
+        "baad20c3 2e8bc0 mov eax, eax"
+      ],
+      "continuation_stores": [
+        {
+          "instruction": "0xbaad2067",
+          "slot": -24,
+          "targets": [
+            "0xbaad2080",
+            "0xbaad2090",
+            "0xbaad20b0",
+            "0xbaad20d0",
+            "0xbaad20f0",
+            "0xbaad2110",
+            "0xbaad21d0"
+          ]
+        },
+        {
+          "instruction": "0xbaad2087",
+          "slot": -20,
+          "targets": [
+            "0xbaad2190",
+            "0xbaad21a0",
+            "0xbaad21b0"
+          ]
+        },
+        {
+          "instruction": "0xbaad2097",
+          "slot": -16,
+          "targets": [
+            "0xbaad2190",
+            "0xbaad21a0",
+            "0xbaad21b0"
+          ]
+        },
+        {
+          "instruction": "0xbaad209a",
+          "slot": -20,
+          "targets": [
+            "0xbaad2170"
+          ]
+        },
+        {
+          "instruction": "0xbaad20b0",
+          "slot": -12,
+          "targets": [
+            "0xbaad2180"
+          ]
+        },
+        {
+          "instruction": "0xbaad20be",
+          "slot": -20,
+          "targets": [
+            "0xbaad2130",
+            "0xbaad2140",
+            "0xbaad2150"
+          ]
+        },
+        {
+          "instruction": "0xbaad20d7",
+          "slot": -12,
+          "targets": [
+            "0xbaad2190",
+            "0xbaad21a0",
+            "0xbaad21b0"
+          ]
+        },
+        {
+          "instruction": "0xbaad20e1",
+          "slot": -20,
+          "targets": [
+            "0xbaad2130",
+            "0xbaad2140",
+            "0xbaad2150"
+          ]
+        },
+        {
+          "instruction": "0xbaad20f0",
+          "slot": -12,
+          "targets": [
+            "0xbaad2170"
+          ]
+        },
+        {
+          "instruction": "0xbaad20f7",
+          "slot": -16,
+          "targets": [
+            "0xbaad2180"
+          ]
+        },
+        {
+          "instruction": "0xbaad2105",
+          "slot": -20,
+          "targets": [
+            "0xbaad2130",
+            "0xbaad2140",
+            "0xbaad2150"
+          ]
+        },
+        {
+          "instruction": "0xbaad2110",
+          "slot": -12,
+          "targets": [
+            "0xbaad2170"
+          ]
+        },
+        {
+          "instruction": "0xbaad211e",
+          "slot": -16,
+          "targets": [
+            "0xbaad2190",
+            "0xbaad21a0",
+            "0xbaad21b0"
+          ]
+        },
+        {
+          "instruction": "0xbaad2128",
+          "slot": -20,
+          "targets": [
+            "0xbaad2130",
+            "0xbaad2140",
+            "0xbaad2150"
+          ]
+        }
+      ],
+      "instructions_reachable": 124,
+      "unreachable_nonpadding_instructions": 8,
+      "retained_unused_fragment_ranges": [
+        [
+          "0xbaad2156",
+          "0xbaad2164"
+        ],
+        [
+          "0xbaad21bf",
+          "0xbaad21cd"
+        ]
+      ],
+      "unused_fragment_reason": "Two single-MOVSD width4 helpers are retained separately; the original prefix/suffix remainder tables index only0..3. Neither helper address appears as any absolute pointer in the mapped image; all actual table cells and direct edges are recorded."
+    }
+  ],
+  "post_table_alignment": [
+    {
+      "start": "0xbaad0da8",
+      "end_exclusive": "0xbaad0db0",
+      "bytes": "cccccccccccccccc",
+      "reason": "Exact INT3 alignment between bounded dispatch table and independently established PUSH EBP/MOV EBP,ESP next function; no absolute pointer addresses an alignment byte."
+    },
+    {
+      "start": "0xbaad1f46",
+      "end_exclusive": "0xbaad1f50",
+      "bytes": "cccccccccccccccccccc",
+      "reason": "Exact INT3 alignment between bounded dispatch table and independently established PUSH EBP/MOV EBP,ESP next function; no absolute pointer addresses an alignment byte."
+    },
+    {
+      "start": "0xbaad2229",
+      "end_exclusive": "0xbaad2230",
+      "bytes": "cccccccccccccc",
+      "reason": "Exact INT3 alignment between bounded dispatch table and independently established PUSH EBP/MOV EBP,ESP next function; no absolute pointer addresses an alignment byte."
+    }
+  ],
+  "jumps": [
+    {
+      "owner": "0xbaad0990",
+      "site": "0xbaad0a15",
+      "targets": [
+        "0xbaad0a20",
+        "0xbaad0a30",
+        "0xbaad0a50",
+        "0xbaad0a70",
+        "0xbaad0a90",
+        "0xbaad0ab0",
+        "0xbaad0ad0",
+        "0xbaad0ae0",
+        "0xbaad0b00",
+        "0xbaad0b20",
+        "0xbaad0b40",
+        "0xbaad0b60",
+        "0xbaad0b80",
+        "0xbaad0d00"
+      ]
+    },
+    {
+      "owner": "0xbaad0990",
+      "site": "0xbaad0a2a",
+      "targets": [
+        "0xbaad0c50",
+        "0xbaad0c70",
+        "0xbaad0c90",
+        "0xbaad0cb0",
+        "0xbaad0cd0",
+        "0xbaad0ce0",
+        "0xbaad0cf0"
+      ]
+    },
+    {
+      "owner": "0xbaad0990",
+      "site": "0xbaad0a61",
+      "targets": [
+        "0xbaad0bb0",
+        "0xbaad0bc0",
+        "0xbaad0bd0",
+        "0xbaad0be0",
+        "0xbaad0bf0",
+        "0xbaad0c00",
+        "0xbaad0c10"
+      ]
+    },
+    {
+      "owner": "0xbaad0990",
+      "site": "0xbaad0a84",
+      "targets": [
+        "0xbaad0bb0",
+        "0xbaad0bc0",
+        "0xbaad0bd0",
+        "0xbaad0be0",
+        "0xbaad0bf0",
+        "0xbaad0c00",
+        "0xbaad0c10"
+      ]
+    },
+    {
+      "owner": "0xbaad0990",
+      "site": "0xbaad0aa8",
+      "targets": [
+        "0xbaad0bb0",
+        "0xbaad0bc0",
+        "0xbaad0bd0",
+        "0xbaad0be0",
+        "0xbaad0bf0",
+        "0xbaad0c00",
+        "0xbaad0c10"
+      ]
+    },
+    {
+      "owner": "0xbaad0990",
+      "site": "0xbaad0acb",
+      "targets": [
+        "0xbaad0bb0",
+        "0xbaad0bc0",
+        "0xbaad0bd0",
+        "0xbaad0be0",
+        "0xbaad0bf0",
+        "0xbaad0c00",
+        "0xbaad0c10"
+      ]
+    },
+    {
+      "owner": "0xbaad0990",
+      "site": "0xbaad0ade",
+      "targets": [
+        "0xbaad0c50",
+        "0xbaad0c70",
+        "0xbaad0c90",
+        "0xbaad0cb0",
+        "0xbaad0cd0",
+        "0xbaad0ce0",
+        "0xbaad0cf0"
+      ]
+    },
+    {
+      "owner": "0xbaad0990",
+      "site": "0xbaad0b35",
+      "targets": [
+        "0xbaad0bb0",
+        "0xbaad0bc0",
+        "0xbaad0bd0",
+        "0xbaad0be0",
+        "0xbaad0bf0",
+        "0xbaad0c00",
+        "0xbaad0c10"
+      ]
+    },
+    {
+      "owner": "0xbaad0990",
+      "site": "0xbaad0b58",
+      "targets": [
+        "0xbaad0bb0",
+        "0xbaad0bc0",
+        "0xbaad0bd0",
+        "0xbaad0be0",
+        "0xbaad0bf0",
+        "0xbaad0c00",
+        "0xbaad0c10"
+      ]
+    },
+    {
+      "owner": "0xbaad0990",
+      "site": "0xbaad0b7c",
+      "targets": [
+        "0xbaad0bb0",
+        "0xbaad0bc0",
+        "0xbaad0bd0",
+        "0xbaad0be0",
+        "0xbaad0bf0",
+        "0xbaad0c00",
+        "0xbaad0c10"
+      ]
+    },
+    {
+      "owner": "0xbaad0990",
+      "site": "0xbaad0b9f",
+      "targets": [
+        "0xbaad0bb0",
+        "0xbaad0bc0",
+        "0xbaad0bd0",
+        "0xbaad0be0",
+        "0xbaad0bf0",
+        "0xbaad0c00",
+        "0xbaad0c10"
+      ]
+    },
+    {
+      "owner": "0xbaad0990",
+      "site": "0xbaad0bb1",
+      "targets": [
+        "0xbaad0c20",
+        "0xbaad0c40",
+        "0xbaad0c50",
+        "0xbaad0c70",
+        "0xbaad0c90",
+        "0xbaad0cb0",
+        "0xbaad0cd0",
+        "0xbaad0ce0",
+        "0xbaad0cf0"
+      ]
+    },
+    {
+      "owner": "0xbaad0990",
+      "site": "0xbaad0bc2",
+      "targets": [
+        "0xbaad0c20",
+        "0xbaad0c40",
+        "0xbaad0c50",
+        "0xbaad0c70",
+        "0xbaad0c90",
+        "0xbaad0cb0",
+        "0xbaad0cd0",
+        "0xbaad0ce0",
+        "0xbaad0cf0"
+      ]
+    },
+    {
+      "owner": "0xbaad0990",
+      "site": "0xbaad0bd3",
+      "targets": [
+        "0xbaad0c20",
+        "0xbaad0c40",
+        "0xbaad0c50",
+        "0xbaad0c70",
+        "0xbaad0c90",
+        "0xbaad0cb0",
+        "0xbaad0cd0",
+        "0xbaad0ce0",
+        "0xbaad0cf0"
+      ]
+    },
+    {
+      "owner": "0xbaad0990",
+      "site": "0xbaad0be1",
+      "targets": [
+        "0xbaad0c20",
+        "0xbaad0c40",
+        "0xbaad0c50",
+        "0xbaad0c70",
+        "0xbaad0c90",
+        "0xbaad0cb0",
+        "0xbaad0cd0",
+        "0xbaad0ce0",
+        "0xbaad0cf0"
+      ]
+    },
+    {
+      "owner": "0xbaad0990",
+      "site": "0xbaad0bf2",
+      "targets": [
+        "0xbaad0c20",
+        "0xbaad0c40",
+        "0xbaad0c50",
+        "0xbaad0c70",
+        "0xbaad0c90",
+        "0xbaad0cb0",
+        "0xbaad0cd0",
+        "0xbaad0ce0",
+        "0xbaad0cf0"
+      ]
+    },
+    {
+      "owner": "0xbaad0990",
+      "site": "0xbaad0c03",
+      "targets": [
+        "0xbaad0c20",
+        "0xbaad0c40",
+        "0xbaad0c50",
+        "0xbaad0c70",
+        "0xbaad0c90",
+        "0xbaad0cb0",
+        "0xbaad0cd0",
+        "0xbaad0ce0",
+        "0xbaad0cf0"
+      ]
+    },
+    {
+      "owner": "0xbaad0990",
+      "site": "0xbaad0c14",
+      "targets": [
+        "0xbaad0c20",
+        "0xbaad0c40",
+        "0xbaad0c50",
+        "0xbaad0c70",
+        "0xbaad0c90",
+        "0xbaad0cb0",
+        "0xbaad0cd0",
+        "0xbaad0ce0",
+        "0xbaad0cf0"
+      ]
+    },
+    {
+      "owner": "0xbaad0990",
+      "site": "0xbaad0c31",
+      "targets": [
+        "0xbaad0c40",
+        "0xbaad0c50",
+        "0xbaad0c70",
+        "0xbaad0c90",
+        "0xbaad0cb0",
+        "0xbaad0cd0",
+        "0xbaad0ce0",
+        "0xbaad0cf0"
+      ]
+    },
+    {
+      "owner": "0xbaad0990",
+      "site": "0xbaad0c4d",
+      "targets": [
+        "0xbaad09c7",
+        "0xbaad0bb0",
+        "0xbaad0bc0",
+        "0xbaad0bd0",
+        "0xbaad0be0",
+        "0xbaad0bf0",
+        "0xbaad0c00",
+        "0xbaad0c10",
+        "0xbaad0c20",
+        "0xbaad0c50",
+        "0xbaad0c70",
+        "0xbaad0c90",
+        "0xbaad0cb0",
+        "0xbaad0cd0",
+        "0xbaad0ce0",
+        "0xbaad0cf0"
+      ]
+    },
+    {
+      "owner": "0xbaad0990",
+      "site": "0xbaad0c5e",
+      "targets": [
+        "0xbaad09c7",
+        "0xbaad0bb0",
+        "0xbaad0bc0",
+        "0xbaad0bd0",
+        "0xbaad0be0",
+        "0xbaad0bf0",
+        "0xbaad0c00",
+        "0xbaad0c10",
+        "0xbaad0c20",
+        "0xbaad0c50",
+        "0xbaad0c70",
+        "0xbaad0c90",
+        "0xbaad0cb0",
+        "0xbaad0cd0",
+        "0xbaad0ce0",
+        "0xbaad0cf0"
+      ]
+    },
+    {
+      "owner": "0xbaad0990",
+      "site": "0xbaad0c7f",
+      "targets": [
+        "0xbaad09c7",
+        "0xbaad0bb0",
+        "0xbaad0bc0",
+        "0xbaad0bd0",
+        "0xbaad0be0",
+        "0xbaad0bf0",
+        "0xbaad0c00",
+        "0xbaad0c10",
+        "0xbaad0c20",
+        "0xbaad0c50",
+        "0xbaad0c70",
+        "0xbaad0c90",
+        "0xbaad0cb0",
+        "0xbaad0cd0",
+        "0xbaad0ce0",
+        "0xbaad0cf0"
+      ]
+    },
+    {
+      "owner": "0xbaad0990",
+      "site": "0xbaad0ca0",
+      "targets": [
+        "0xbaad09c7",
+        "0xbaad0bb0",
+        "0xbaad0bc0",
+        "0xbaad0bd0",
+        "0xbaad0be0",
+        "0xbaad0bf0",
+        "0xbaad0c00",
+        "0xbaad0c10",
+        "0xbaad0c20",
+        "0xbaad0c50",
+        "0xbaad0c70",
+        "0xbaad0c90",
+        "0xbaad0cb0",
+        "0xbaad0cd0",
+        "0xbaad0ce0",
+        "0xbaad0cf0"
+      ]
+    },
+    {
+      "owner": "0xbaad0990",
+      "site": "0xbaad0cbe",
+      "targets": [
+        "0xbaad09c7",
+        "0xbaad0bb0",
+        "0xbaad0bc0",
+        "0xbaad0bd0",
+        "0xbaad0be0",
+        "0xbaad0bf0",
+        "0xbaad0c00",
+        "0xbaad0c10",
+        "0xbaad0c20",
+        "0xbaad0c50",
+        "0xbaad0c70",
+        "0xbaad0c90",
+        "0xbaad0cb0",
+        "0xbaad0cd0",
+        "0xbaad0ce0",
+        "0xbaad0cf0"
+      ]
+    },
+    {
+      "owner": "0xbaad0990",
+      "site": "0xbaad0cdb",
+      "targets": [
+        "0xbaad09c7",
+        "0xbaad0bb0",
+        "0xbaad0bc0",
+        "0xbaad0bd0",
+        "0xbaad0be0",
+        "0xbaad0bf0",
+        "0xbaad0c00",
+        "0xbaad0c10",
+        "0xbaad0c20",
+        "0xbaad0c50",
+        "0xbaad0c70",
+        "0xbaad0c90",
+        "0xbaad0cb0",
+        "0xbaad0cd0",
+        "0xbaad0ce0",
+        "0xbaad0cf0"
+      ]
+    },
+    {
+      "owner": "0xbaad0990",
+      "site": "0xbaad0cec",
+      "targets": [
+        "0xbaad09c7",
+        "0xbaad0bb0",
+        "0xbaad0bc0",
+        "0xbaad0bd0",
+        "0xbaad0be0",
+        "0xbaad0bf0",
+        "0xbaad0c00",
+        "0xbaad0c10",
+        "0xbaad0c20",
+        "0xbaad0c50",
+        "0xbaad0c70",
+        "0xbaad0c90",
+        "0xbaad0cb0",
+        "0xbaad0cd0",
+        "0xbaad0ce0",
+        "0xbaad0cf0"
+      ]
+    },
+    {
+      "owner": "0xbaad0990",
+      "site": "0xbaad0cfd",
+      "targets": [
+        "0xbaad09c7",
+        "0xbaad0bb0",
+        "0xbaad0bc0",
+        "0xbaad0bd0",
+        "0xbaad0be0",
+        "0xbaad0bf0",
+        "0xbaad0c00",
+        "0xbaad0c10",
+        "0xbaad0c20",
+        "0xbaad0c50",
+        "0xbaad0c70",
+        "0xbaad0c90",
+        "0xbaad0cb0",
+        "0xbaad0cd0",
+        "0xbaad0ce0",
+        "0xbaad0cf0"
+      ]
+    },
+    {
+      "owner": "0xbaad1af0",
+      "site": "0xbaad1bc3",
+      "targets": [
+        "0xbaad1bd0",
+        "0xbaad1be0",
+        "0xbaad1c00",
+        "0xbaad1c20",
+        "0xbaad1c40",
+        "0xbaad1c60",
+        "0xbaad1c80",
+        "0xbaad1c90",
+        "0xbaad1cb0",
+        "0xbaad1cd0",
+        "0xbaad1ce0",
+        "0xbaad1cf0",
+        "0xbaad1d10",
+        "0xbaad1e90"
+      ]
+    },
+    {
+      "owner": "0xbaad1af0",
+      "site": "0xbaad1d3d",
+      "targets": [
+        "0xbaad1d40",
+        "0xbaad1df0",
+        "0xbaad1e50"
+      ]
+    },
+    {
+      "owner": "0xbaad1af0",
+      "site": "0xbaad1d79",
+      "targets": [
+        "0xbaad1df0",
+        "0xbaad1e50"
+      ]
+    },
+    {
+      "owner": "0xbaad1af0",
+      "site": "0xbaad1de5",
+      "targets": [
+        "0xbaad1df0",
+        "0xbaad1e50"
+      ]
+    },
+    {
+      "owner": "0xbaad1af0",
+      "site": "0xbaad1e85",
+      "targets": [
+        "0xbaad1b69",
+        "0xbaad1d30",
+        "0xbaad1d40",
+        "0xbaad1df0"
+      ]
+    },
+    {
+      "owner": "0xbaad2000",
+      "site": "0xbaad2070",
+      "targets": [
+        "0xbaad2080",
+        "0xbaad2090",
+        "0xbaad20b0",
+        "0xbaad20d0",
+        "0xbaad20f0",
+        "0xbaad2110",
+        "0xbaad21d0"
+      ]
+    },
+    {
+      "owner": "0xbaad2000",
+      "site": "0xbaad208a",
+      "targets": [
+        "0xbaad2190",
+        "0xbaad21a0",
+        "0xbaad21b0"
+      ]
+    },
+    {
+      "owner": "0xbaad2000",
+      "site": "0xbaad20c1",
+      "targets": [
+        "0xbaad2130",
+        "0xbaad2140",
+        "0xbaad2150"
+      ]
+    },
+    {
+      "owner": "0xbaad2000",
+      "site": "0xbaad20e4",
+      "targets": [
+        "0xbaad2130",
+        "0xbaad2140",
+        "0xbaad2150"
+      ]
+    },
+    {
+      "owner": "0xbaad2000",
+      "site": "0xbaad2108",
+      "targets": [
+        "0xbaad2130",
+        "0xbaad2140",
+        "0xbaad2150"
+      ]
+    },
+    {
+      "owner": "0xbaad2000",
+      "site": "0xbaad212b",
+      "targets": [
+        "0xbaad2130",
+        "0xbaad2140",
+        "0xbaad2150"
+      ]
+    },
+    {
+      "owner": "0xbaad2000",
+      "site": "0xbaad2131",
+      "targets": [
+        "0xbaad2170",
+        "0xbaad2180",
+        "0xbaad2190",
+        "0xbaad21a0",
+        "0xbaad21b0"
+      ]
+    },
+    {
+      "owner": "0xbaad2000",
+      "site": "0xbaad2142",
+      "targets": [
+        "0xbaad2170",
+        "0xbaad2180",
+        "0xbaad2190",
+        "0xbaad21a0",
+        "0xbaad21b0"
+      ]
+    },
+    {
+      "owner": "0xbaad2000",
+      "site": "0xbaad2153",
+      "targets": [
+        "0xbaad2170",
+        "0xbaad2180",
+        "0xbaad2190",
+        "0xbaad21a0",
+        "0xbaad21b0"
+      ]
+    },
+    {
+      "owner": "0xbaad2000",
+      "site": "0xbaad2174",
+      "targets": [
+        "0xbaad2180",
+        "0xbaad2190",
+        "0xbaad21a0",
+        "0xbaad21b0"
+      ]
+    },
+    {
+      "owner": "0xbaad2000",
+      "site": "0xbaad218d",
+      "targets": [
+        "0xbaad2130",
+        "0xbaad2140",
+        "0xbaad2150",
+        "0xbaad2170",
+        "0xbaad2190",
+        "0xbaad21a0",
+        "0xbaad21b0"
+      ]
+    },
+    {
+      "owner": "0xbaad2000",
+      "site": "0xbaad219a",
+      "targets": [
+        "0xbaad2130",
+        "0xbaad2140",
+        "0xbaad2150",
+        "0xbaad2170",
+        "0xbaad2190",
+        "0xbaad21a0",
+        "0xbaad21b0"
+      ]
+    },
+    {
+      "owner": "0xbaad2000",
+      "site": "0xbaad21ab",
+      "targets": [
+        "0xbaad2130",
+        "0xbaad2140",
+        "0xbaad2150",
+        "0xbaad2170",
+        "0xbaad2190",
+        "0xbaad21a0",
+        "0xbaad21b0"
+      ]
+    },
+    {
+      "owner": "0xbaad2000",
+      "site": "0xbaad21bc",
+      "targets": [
+        "0xbaad2130",
+        "0xbaad2140",
+        "0xbaad2150",
+        "0xbaad2170",
+        "0xbaad2190",
+        "0xbaad21a0",
+        "0xbaad21b0"
+      ]
+    }
+  ]
+}

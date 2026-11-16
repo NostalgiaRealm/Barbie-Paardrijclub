@@ -1,0 +1,14 @@
+
+/* ==== FUN_0041e960 @ 0041e960 ==== 
+ * signature: undefined __thiscall FUN_0041e960(void * this, byte param_1)
+ * body: 0041e960-0041e967
+ */
+
+void __thiscall FUN_0041e960(void *this,byte param_1)
+
+{
+  FUN_0041bbe0((void *)((int)this + -0x6c),param_1);
+  return;
+}
+
+

@@ -1,0 +1,103 @@
+
+/* ==== switchD_00636d5b::caseD_2 @ 006375d5 ==== 
+ * signature: undefined __stdcall caseD_2(void)
+ * body: 006375d5-0063777b
+ */
+
+void switchD_00636d5b::caseD_2(void)
+
+{
+  ushort uVar1;
+  uint uVar2;
+  uint uVar3;
+  int unaff_EBX;
+  int unaff_EBP;
+  uint uVar4;
+  ushort *unaff_EDI;
+  int in_stack_00000010;
+  uint uStack00000014;
+  int in_stack_00000018;
+  int in_stack_0000001c;
+  int in_stack_00000020;
+  int in_stack_00000028;
+  uint uStack0000002c;
+  int in_stack_00000030;
+  int in_stack_00000034;
+  byte in_stack_00000038;
+  uint in_stack_0000003c;
+  int in_stack_00000040;
+  int in_stack_00000044;
+  int in_stack_00000048;
+  int in_stack_0000004c;
+  int in_stack_00000050;
+  ushort in_stack_00000054;
+  int in_stack_00000058;
+  int in_stack_0000005c;
+  int in_stack_00000060;
+  int in_stack_00000064;
+  int in_stack_00000068;
+  int in_stack_0000006c;
+  int in_stack_00000070;
+  uint uStack00000074;
+  
+  uVar1 = *(ushort *)
+           ((in_stack_00000010 >> 0x13 & in_stack_00000044 * 2 |
+            (in_stack_00000028 >> 0x14 & in_stack_0000003c) << (in_stack_00000038 & 0x1f)) +
+           in_stack_0000004c);
+  if (uVar1 != in_stack_00000054) {
+    uStack00000074 = (uint)*unaff_EDI;
+    uStack00000014 =
+         (uint)(byte)(&DAT_00818f58)[(unaff_EBP >> 0x10) * 0x20 + ((uVar1 & 0x7c0) >> 6)];
+    uStack0000002c =
+         (uint)(byte)(&DAT_00818f58)[(uVar1 & 0x1f) + (in_stack_00000030 >> 0x10) * 0x20];
+    uVar2 = (uint)(byte)(&DAT_00818f58)[(uint)(uVar1 >> 0xb) + (unaff_EBX >> 0x10) * 0x20] +
+            (in_stack_00000020 >> 0x10);
+    if (0x1f < (ushort)uVar2) {
+      uVar2 = 0x1f;
+    }
+    uStack00000014 = uStack00000014 + (in_stack_0000001c >> 0x10);
+    if (0x1f < (ushort)uStack00000014) {
+      uStack00000014 = 0x1f;
+    }
+    uStack0000002c = uStack0000002c + (in_stack_00000018 >> 0x10);
+    if (0x1f < (ushort)uStack0000002c) {
+      uStack0000002c = 0x1f;
+    }
+    uStack00000014 = (uint)*(byte *)((uStack00000014 & 0xffff) + in_stack_00000050);
+    *unaff_EDI = (ushort)((int)(((((*(byte *)((uVar2 & 0xffff) + in_stack_00000040) & 0x1f) << 5 |
+                                  uStack00000014) << 6 |
+                                 (uint)*(byte *)((uStack0000002c & 0xffff) + in_stack_00000048)) &
+                                0xfffff7de) + (uStack00000074 & 0xf7de)) >> 1);
+  }
+  uVar1 = *(ushort *)
+           ((in_stack_00000010 + in_stack_00000060 >> 0x13 & in_stack_00000044 * 2 |
+            (in_stack_00000028 + in_stack_00000034 >> 0x14 & in_stack_0000003c) <<
+            (in_stack_00000038 & 0x1f)) + in_stack_0000004c);
+  if (uVar1 != in_stack_00000054) {
+    uVar2 = (uint)(byte)(&DAT_00818f58)
+                        [(uint)(uVar1 >> 0xb) + (unaff_EBX + in_stack_0000005c >> 0x10) * 0x20] +
+            (in_stack_00000020 + in_stack_00000068 >> 0x10);
+    if (0x1f < (ushort)uVar2) {
+      uVar2 = 0x1f;
+    }
+    uVar4 = (uint)(byte)(&DAT_00818f58)
+                        [(unaff_EBP + in_stack_0000006c >> 0x10) * 0x20 + ((uVar1 & 0x7c0) >> 6)] +
+            (in_stack_0000001c + in_stack_00000064 >> 0x10);
+    if (0x1f < (ushort)uVar4) {
+      uVar4 = 0x1f;
+    }
+    uVar3 = (uint)(byte)(&DAT_00818f58)
+                        [(uVar1 & 0x1f) + (in_stack_00000030 + in_stack_00000058 >> 0x10) * 0x20] +
+            (in_stack_00000018 + in_stack_00000070 >> 0x10);
+    if (0x1f < (ushort)uVar3) {
+      uVar3 = 0x1f;
+    }
+    unaff_EDI[1] = (ushort)((int)(((((*(byte *)((uVar2 & 0xffff) + in_stack_00000040) & 0x1f) << 5 |
+                                    (uint)*(byte *)((uVar4 & 0xffff) + in_stack_00000050)) << 6 |
+                                   (uint)*(byte *)((uVar3 & 0xffff) + in_stack_00000048)) &
+                                  0xfffff7de) + (unaff_EDI[1] & 0xfffff7de)) >> 1);
+  }
+  return;
+}
+
+

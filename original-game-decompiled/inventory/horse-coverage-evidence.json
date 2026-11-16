@@ -1,0 +1,157 @@
+[
+  {
+    "module": "horse_exe__acddd80e591e",
+    "source": "original/disc/Resources/DesktopHorse/Horse.exe",
+    "sha256": "acddd80e591e81fa316461511f9795001d7ab938929f588cea3ec2fa6a5e9d59",
+    "marker": {
+      "start": "00409f88",
+      "end": "00409f8f",
+      "ascii": "VC20XC00",
+      "preceding_padding_hex": "cccc",
+      "following_aligned_handler": "00409f90",
+      "incoming_native_references": []
+    },
+    "wrapper": {
+      "start": "00407f34",
+      "end": "00407f3c",
+      "bytes": "6a01e80200000059c3",
+      "instructions": [
+        "push 1",
+        "call 0x00407f3d (flsall)",
+        "pop ecx",
+        "ret"
+      ],
+      "incoming_to_wrapper": "calls.csv:0x00407184 calls0x00407f34",
+      "spurious_entry": "0x00407f36 has zero caller_count; is the continuation after push1",
+      "action": "merge into existing function0x00407f34"
+    },
+    "epilogues": [
+      {
+        "start": "004066cf",
+        "end": "004066d1",
+        "raw_hex": "5959c3",
+        "call_address": "004066c9",
+        "call_bytes_hex": "ff1510f34000",
+        "pointer_slot": "0040f310",
+        "slot_value": "00405e9c",
+        "import": null,
+        "interpretation": "Post-process-termination compiler epilogue; retain original disassembly, not a new runtime function.",
+        "termination_path": "Pointer0x0040f310 contains0x00405e9c (__exit); __exit calls0x00405ead(exit_code,1,0), whose return-mode parameter3 is zero and therefore reaches ExitProcess. This exact path is process termination, leaving POP ECX;POP ECX;RET as original compiler epilogue."
+      },
+      {
+        "start": "004066f5",
+        "end": "004066f5",
+        "raw_hex": "c3",
+        "call_address": "004066ef",
+        "call_bytes_hex": "ff15f4d04000",
+        "pointer_slot": "0040d0f4",
+        "slot_value": "0000dede",
+        "import": [
+          "KERNEL32.dll",
+          "ExitProcess"
+        ],
+        "interpretation": "Post-process-termination compiler epilogue; retain original disassembly, not a new runtime function.",
+        "termination_path": "Original c3 compiler epilogue immediately follows imported KERNEL32 ExitProcess call at0x004066ef; retained as complete disassembly, not promoted into an invented callable function."
+      }
+    ],
+    "exports": "decompiled/horse_exe__acddd80e591e/disassembly.asm",
+    "project": "analysis-projects/horse_exe__acddd80e591e/analysis.gpr",
+    "correction_record": "decompiled/horse_exe__acddd80e591e/correction-record.json",
+    "summary_after_correction": {
+      "program": "Horse.exe",
+      "language": "x86:LE:32:default",
+      "compiler_spec": "windows",
+      "image_base": "00400000",
+      "ghidra_version": "12.1.4",
+      "functions": 344,
+      "decompiled": 344,
+      "assembly_only": 0,
+      "retried": 0,
+      "decompiled_with_fallback_style": 0,
+      "strings": 205,
+      "instructions": 16108,
+      "executable_bytes": 49152,
+      "executable_bytes_without_instructions": 3269,
+      "gap_padding_bytes": 2627,
+      "gap_defined_data_bytes": 224,
+      "gap_ambiguous_bytes": 12,
+      "instruction_bytes_outside_functions": 4,
+      "unreachable_after_noreturn_regions": 0,
+      "unreachable_after_noreturn_bytes": 0,
+      "error_bookmarks": 9
+    },
+    "all_original_copies_match_inventory": true,
+    "all_exported_function_files_present": true
+  },
+  {
+    "module": "horsehook_dll__537fc2c2066e",
+    "source": "original/disc/Resources/DesktopHorse/HorseHook.dll",
+    "sha256": "537fc2c2066e835f5f09aa175912452052466677816e3d83f7f2e247770afe58",
+    "marker": {
+      "start": "10003a48",
+      "end": "10003a4f",
+      "ascii": "VC20XC00",
+      "preceding_padding_hex": "cccc",
+      "following_aligned_handler": "10003a50",
+      "incoming_native_references": []
+    },
+    "wrapper": null,
+    "epilogues": [
+      {
+        "start": "10001266",
+        "end": "10001268",
+        "raw_hex": "5959c3",
+        "call_address": "10001260",
+        "call_bytes_hex": "ff1530500010",
+        "pointer_slot": "10005030",
+        "slot_value": "10001296",
+        "import": null,
+        "interpretation": "Post-process-termination compiler epilogue; retain original disassembly, not a new runtime function.",
+        "termination_path": "Pointer0x10005030 contains0x10001296 (__exit); __exit calls0x100012b6(exit_code,1,0). Parameter3 is zero, so return branch is not taken and the path reaches imported ExitProcess at0x10001353. Original POP ECX;POP ECX;RET remains complete disassembly."
+      },
+      {
+        "start": "10001359",
+        "end": "1000135a",
+        "raw_hex": "5fc3",
+        "call_address": "10001353",
+        "call_bytes_hex": "ff1518400010",
+        "pointer_slot": "10004018",
+        "slot_value": "0000459c",
+        "import": [
+          "KERNEL32.dll",
+          "ExitProcess"
+        ],
+        "interpretation": "Post-process-termination compiler epilogue; retain original disassembly, not a new runtime function.",
+        "termination_path": "Original 5fc3 compiler epilogue immediately follows imported KERNEL32 ExitProcess call at0x10001353; retained as complete disassembly, not promoted into an invented callable function."
+      }
+    ],
+    "exports": "decompiled/horsehook_dll__537fc2c2066e/disassembly.asm",
+    "project": "analysis-projects/horsehook_dll__537fc2c2066e/analysis.gpr",
+    "correction_record": "decompiled/horsehook_dll__537fc2c2066e/correction-record.json",
+    "summary_after_correction": {
+      "program": "HorseHook.dll",
+      "language": "x86:LE:32:default",
+      "compiler_spec": "windows",
+      "image_base": "10000000",
+      "ghidra_version": "12.1.4",
+      "functions": 106,
+      "decompiled": 106,
+      "assembly_only": 0,
+      "retried": 0,
+      "decompiled_with_fallback_style": 0,
+      "strings": 79,
+      "instructions": 3815,
+      "executable_bytes": 12288,
+      "executable_bytes_without_instructions": 1510,
+      "gap_padding_bytes": 1256,
+      "gap_defined_data_bytes": 192,
+      "gap_ambiguous_bytes": 6,
+      "instruction_bytes_outside_functions": 5,
+      "unreachable_after_noreturn_regions": 0,
+      "unreachable_after_noreturn_bytes": 0,
+      "error_bookmarks": 8
+    },
+    "all_original_copies_match_inventory": true,
+    "all_exported_function_files_present": true
+  }
+]

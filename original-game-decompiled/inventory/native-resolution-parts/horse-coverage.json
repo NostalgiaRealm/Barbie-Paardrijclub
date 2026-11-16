@@ -1,0 +1,50 @@
+[
+  {
+    "module": "horse_exe__acddd80e591e",
+    "kind": "ambiguous-executable-range",
+    "address": "00409f86",
+    "status": "resolved",
+    "evidence": "inventory/horse-coverage-evidence.json; decompiled/horse_exe__acddd80e591e/disassembly.asm; decompiled/horse_exe__acddd80e591e/correction-record.json; analysis-projects/horse_exe__acddd80e591e/analysis.gpr",
+    "explanation": "Exact original gap contains two0xCC alignment bytes followed by8-byte ASCII VC20XC00 marker before an aligned exception-handler function. Marker bytes now defined as data in retained Ghidra project/export; no incoming code/data references. Both modules contain identical marker bytes. Original bytes unchanged."
+  },
+  {
+    "module": "horse_exe__acddd80e591e",
+    "kind": "instructions-outside-functions",
+    "address": "004066cf",
+    "status": "resolved",
+    "evidence": "inventory/horse-coverage-evidence.json; decompiled/horse_exe__acddd80e591e/disassembly.asm; decompiled/horse_exe__acddd80e591e/correction-record.json; analysis-projects/horse_exe__acddd80e591e/analysis.gpr",
+    "explanation": "Pointer0x0040f310 contains0x00405e9c (__exit); __exit calls0x00405ead(exit_code,1,0), whose return-mode parameter3 is zero and therefore reaches ExitProcess. This exact path is process termination, leaving POP ECX;POP ECX;RET as original compiler epilogue."
+  },
+  {
+    "module": "horse_exe__acddd80e591e",
+    "kind": "instructions-outside-functions",
+    "address": "004066f5",
+    "status": "resolved",
+    "evidence": "inventory/horse-coverage-evidence.json; decompiled/horse_exe__acddd80e591e/disassembly.asm; decompiled/horse_exe__acddd80e591e/correction-record.json; analysis-projects/horse_exe__acddd80e591e/analysis.gpr",
+    "explanation": "Original c3 compiler epilogue immediately follows imported KERNEL32 ExitProcess call at0x004066ef; retained as complete disassembly, not promoted into an invented callable function."
+  },
+  {
+    "module": "horsehook_dll__537fc2c2066e",
+    "kind": "ambiguous-executable-range",
+    "address": "10003a46",
+    "status": "resolved",
+    "evidence": "inventory/horse-coverage-evidence.json; decompiled/horsehook_dll__537fc2c2066e/disassembly.asm; decompiled/horsehook_dll__537fc2c2066e/correction-record.json; analysis-projects/horsehook_dll__537fc2c2066e/analysis.gpr",
+    "explanation": "Exact original gap contains two0xCC alignment bytes followed by8-byte ASCII VC20XC00 marker before an aligned exception-handler function. Marker bytes now defined as data in retained Ghidra project/export; no incoming code/data references. Both modules contain identical marker bytes. Original bytes unchanged."
+  },
+  {
+    "module": "horsehook_dll__537fc2c2066e",
+    "kind": "instructions-outside-functions",
+    "address": "10001266",
+    "status": "resolved",
+    "evidence": "inventory/horse-coverage-evidence.json; decompiled/horsehook_dll__537fc2c2066e/disassembly.asm; decompiled/horsehook_dll__537fc2c2066e/correction-record.json; analysis-projects/horsehook_dll__537fc2c2066e/analysis.gpr",
+    "explanation": "Pointer0x10005030 contains0x10001296 (__exit); __exit calls0x100012b6(exit_code,1,0). Parameter3 is zero, so return branch is not taken and the path reaches imported ExitProcess at0x10001353. Original POP ECX;POP ECX;RET remains complete disassembly."
+  },
+  {
+    "module": "horsehook_dll__537fc2c2066e",
+    "kind": "instructions-outside-functions",
+    "address": "10001359",
+    "status": "resolved",
+    "evidence": "inventory/horse-coverage-evidence.json; decompiled/horsehook_dll__537fc2c2066e/disassembly.asm; decompiled/horsehook_dll__537fc2c2066e/correction-record.json; analysis-projects/horsehook_dll__537fc2c2066e/analysis.gpr",
+    "explanation": "Original 5fc3 compiler epilogue immediately follows imported KERNEL32 ExitProcess call at0x10001353; retained as complete disassembly, not promoted into an invented callable function."
+  }
+]

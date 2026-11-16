@@ -1,0 +1,134 @@
+HC script v5: 'walk'
+Source: original-game-decompiled/original/disc/Resources/trails.omt SCR / 21, offset 0x1236dd
+SHA-256: d33d26365d1409992a83b38d713c893c510e7b417343268bc1d0900280c28a2f
+Reconstructed bytecode disassembly. Native opcode names are analyst labels.
+
+0008: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+000e: PUSH_SYMBOL_INDEX 0 ('cycles', type 0) ; handler 0x459e1e in 0x459cf0
+0012: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+0014: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0016: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+001c: PUSH_SYMBOL_INDEX 1 ('direction', type 0) ; handler 0x459e1e in 0x459cf0
+0020: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+0022: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0024: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+002a: PUSH_SYMBOL_INDEX 2 ('lastDirection', type 0) ; handler 0x459e1e in 0x459cf0
+002e: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+0030: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0032: PUSH_SYMBOL_INDEX 3 ('initWalk', type 1) ; handler 0x459e1e in 0x459cf0
+0036: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+0038: LOAD_SYMBOL_FLOAT 2 ('lastDirection', type 0) ; handler 0x459df4 in 0x459cf0
+003c: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0042: EQUAL ; handler 0x45a1ea in 0x459f40
+0044: PUSH_INT16 86 ; handler 0x459dda in 0x459cf0
+0048: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+004a: PUSH_SYMBOL_INDEX 4 ('resetLeft', type 1) ; handler 0x459e1e in 0x459cf0
+004e: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+0050: PUSH_INT16 116 ; handler 0x459dda in 0x459cf0
+0054: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+0056: LOAD_SYMBOL_FLOAT 2 ('lastDirection', type 0) ; handler 0x459df4 in 0x459cf0
+005a: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0060: EQUAL ; handler 0x45a1ea in 0x459f40
+0062: PUSH_INT16 116 ; handler 0x459dda in 0x459cf0
+0066: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+0068: PUSH_SYMBOL_INDEX 5 ('resetRight', type 1) ; handler 0x459e1e in 0x459cf0
+006c: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+006e: PUSH_INT16 116 ; handler 0x459dda in 0x459cf0
+0072: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+0074: LOAD_SYMBOL_FLOAT 1 ('direction', type 0) ; handler 0x459df4 in 0x459cf0
+0078: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+007e: EQUAL ; handler 0x45a1ea in 0x459f40
+0080: PUSH_INT16 276 ; handler 0x459dda in 0x459cf0
+0084: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+0086: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+008c: PUSH_SYMBOL_INDEX 6 ('barbieWalkOutside', type 1) ; handler 0x459e1e in 0x459cf0
+0090: PUSH_FLOAT32 3 ; handler 0x459db5 in 0x459cf0
+0096: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+0098: PUSH_SYMBOL_INDEX 7 ('moveLeft', type 1) ; handler 0x459e1e in 0x459cf0
+009c: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+009e: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00a4: PUSH_SYMBOL_INDEX 8 ('i', type 0) ; handler 0x459e1e in 0x459cf0
+00a8: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+00aa: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+00ac: PUSH_INT16 198 ; handler 0x459dda in 0x459cf0
+00b0: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+00b2: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+00b8: LOAD_SYMBOL_FLOAT 8 ('i', type 0) ; handler 0x459df4 in 0x459cf0
+00bc: ADD_FLOAT ; handler 0x459fa3 in 0x459f40
+00be: PUSH_SYMBOL_INDEX 8 ('i', type 0) ; handler 0x459e1e in 0x459cf0
+00c2: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+00c4: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+00c6: LOAD_SYMBOL_FLOAT 0 ('cycles', type 0) ; handler 0x459df4 in 0x459cf0
+00ca: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+00d0: SUBTRACT_FLOAT ; handler 0x459fd9 in 0x459f40
+00d2: LOAD_SYMBOL_FLOAT 8 ('i', type 0) ; handler 0x459df4 in 0x459cf0
+00d6: GREATER_OR_EQUAL ; handler 0x45a43d in 0x459f40
+00d8: PUSH_INT16 252 ; handler 0x459dda in 0x459cf0
+00dc: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+00de: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+00e4: PUSH_SYMBOL_INDEX 6 ('barbieWalkOutside', type 1) ; handler 0x459e1e in 0x459cf0
+00e8: PUSH_FLOAT32 4 ; handler 0x459db5 in 0x459cf0
+00ee: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+00f0: PUSH_SYMBOL_INDEX 9 ('moveCLeft', type 1) ; handler 0x459e1e in 0x459cf0
+00f4: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+00f6: PUSH_INT16 178 ; handler 0x459dda in 0x459cf0
+00fa: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+00fc: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0102: PUSH_SYMBOL_INDEX 6 ('barbieWalkOutside', type 1) ; handler 0x459e1e in 0x459cf0
+0106: PUSH_FLOAT32 5 ; handler 0x459db5 in 0x459cf0
+010c: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+010e: PUSH_INT16 412 ; handler 0x459dda in 0x459cf0
+0112: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+0114: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+011a: PUSH_SYMBOL_INDEX 6 ('barbieWalkOutside', type 1) ; handler 0x459e1e in 0x459cf0
+011e: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0124: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+0126: PUSH_SYMBOL_INDEX 10 ('moveRight', type 1) ; handler 0x459e1e in 0x459cf0
+012a: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+012c: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0132: PUSH_SYMBOL_INDEX 8 ('i', type 0) ; handler 0x459e1e in 0x459cf0
+0136: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+0138: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+013a: PUSH_INT16 340 ; handler 0x459dda in 0x459cf0
+013e: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+0140: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0146: LOAD_SYMBOL_FLOAT 8 ('i', type 0) ; handler 0x459df4 in 0x459cf0
+014a: ADD_FLOAT ; handler 0x459fa3 in 0x459f40
+014c: PUSH_SYMBOL_INDEX 8 ('i', type 0) ; handler 0x459e1e in 0x459cf0
+0150: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+0152: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0154: LOAD_SYMBOL_FLOAT 0 ('cycles', type 0) ; handler 0x459df4 in 0x459cf0
+0158: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+015e: SUBTRACT_FLOAT ; handler 0x459fd9 in 0x459f40
+0160: LOAD_SYMBOL_FLOAT 8 ('i', type 0) ; handler 0x459df4 in 0x459cf0
+0164: GREATER_OR_EQUAL ; handler 0x45a43d in 0x459f40
+0166: PUSH_INT16 394 ; handler 0x459dda in 0x459cf0
+016a: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+016c: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0172: PUSH_SYMBOL_INDEX 6 ('barbieWalkOutside', type 1) ; handler 0x459e1e in 0x459cf0
+0176: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+017c: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+017e: PUSH_SYMBOL_INDEX 11 ('moveCRight', type 1) ; handler 0x459e1e in 0x459cf0
+0182: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+0184: PUSH_INT16 320 ; handler 0x459dda in 0x459cf0
+0188: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+018a: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0190: PUSH_SYMBOL_INDEX 6 ('barbieWalkOutside', type 1) ; handler 0x459e1e in 0x459cf0
+0194: PUSH_FLOAT32 2 ; handler 0x459db5 in 0x459cf0
+019a: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+
+SYMBOL TABLE
+  0: type=0 name='cycles'
+  1: type=0 name='direction'
+  2: type=0 name='lastDirection'
+  3: type=1 name='initWalk'
+  4: type=1 name='resetLeft'
+  5: type=1 name='resetRight'
+  6: type=1 name='barbieWalkOutside'
+  7: type=1 name='moveLeft'
+  8: type=0 name='i'
+  9: type=1 name='moveCLeft'
+ 10: type=1 name='moveRight'
+ 11: type=1 name='moveCRight'
+
+Bytes after parsed symbol table: 0; preserved in JSON/raw member, not executed as part of declared bytecode.

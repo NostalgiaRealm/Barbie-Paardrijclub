@@ -1,0 +1,42 @@
+{
+  "tag": "exact-helper-tables",
+  "input_snapshots": [
+    {
+      "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/helper-table-evidence/dpwsock_dll__90e28f9d5b7d/data.tsv",
+      "snapshot": "correction-inputs/data-0-data.tsv",
+      "sha256": "1cbb001198877b33c6cd3b4d11d2ae83d2480ff2eef25e5dc004c8dc00ecfd6c"
+    }
+  ],
+  "inputs": {
+    "jumps": [],
+    "data": [
+      "inventory/helper-table-evidence/dpwsock_dll__90e28f9d5b7d/data.tsv"
+    ],
+    "code": [],
+    "seeds": null
+  },
+  "log": "logs/ghidra/dpwsock_dll__90e28f9d5b7d.exact-helper-tables.log",
+  "summary": {
+    "program": "dpwsock.dll",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "windows",
+    "image_base": "10000000",
+    "ghidra_version": "12.1.4",
+    "functions": 105,
+    "decompiled": 105,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 53,
+    "instructions": 5586,
+    "executable_bytes": 19456,
+    "executable_bytes_without_instructions": 1017,
+    "gap_padding_bytes": 496,
+    "gap_defined_data_bytes": 10,
+    "gap_ambiguous_bytes": 165,
+    "instruction_bytes_outside_functions": 0,
+    "unreachable_after_noreturn_regions": 0,
+    "unreachable_after_noreturn_bytes": 0,
+    "error_bookmarks": 0
+  }
+}

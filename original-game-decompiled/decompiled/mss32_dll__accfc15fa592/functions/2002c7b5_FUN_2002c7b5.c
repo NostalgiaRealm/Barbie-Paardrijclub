@@ -1,0 +1,14 @@
+
+/* ==== FUN_2002c7b5 @ 2002c7b5 ==== 
+ * signature: undefined __stdcall FUN_2002c7b5(int param_1)
+ * body: 2002c7b5-2002c7cf
+ */
+
+void FUN_2002c7b5(int param_1)
+
+{
+  __local_unwind2(*(int *)(param_1 + 0x18),*(int *)(param_1 + 0x1c));
+  return;
+}
+
+

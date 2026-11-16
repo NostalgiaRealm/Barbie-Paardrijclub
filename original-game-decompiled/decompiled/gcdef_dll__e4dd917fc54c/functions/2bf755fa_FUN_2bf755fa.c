@@ -1,0 +1,53 @@
+
+/* ==== FUN_2bf755fa @ 2bf755fa ==== 
+ * signature: undefined4 __stdcall FUN_2bf755fa(void)
+ * body: 2bf755fa-2bf756da
+ */
+
+/* WARNING: Removing unreachable block (ram,0x2bf7564f) */
+
+undefined4 FUN_2bf755fa(void)
+
+{
+  DWORD DVar1;
+  int iVar2;
+  undefined4 uVar3;
+  int *extraout_ECX;
+  int unaff_EBP;
+  undefined4 *unaff_FS_OFFSET;
+  bool bVar4;
+  
+  FUN_2bf68ff0();
+  *(undefined1 **)(unaff_EBP + -0x10) = &stack0xffffffe4;
+  DVar1 = GetLastError();
+  bVar4 = DAT_2bf7d7d8 == (DWORD *)0x0;
+  *(DWORD *)(unaff_EBP + -0x18) = DVar1;
+  if (bVar4) {
+    DVar1 = GetVersion();
+    if (((DVar1 & 0x80000000) == 0) || (iVar2 = 1, 3 < (byte)DVar1)) {
+      iVar2 = 0;
+    }
+    DAT_2bf7d7d8 = FUN_2bf751be(&DAT_2bf7d760,iVar2);
+  }
+  *(undefined4 *)(unaff_EBP + -4) = 0;
+  EnterCriticalSection((LPCRITICAL_SECTION)(DAT_2bf7d7d8 + 8));
+  if (*extraout_ECX == 0) {
+    iVar2 = FUN_2bf75210((int)DAT_2bf7d7d8);
+    *extraout_ECX = iVar2;
+  }
+  iVar2 = FUN_2bf7536f(DAT_2bf7d7d8,*extraout_ECX);
+  *(int *)(unaff_EBP + -0x14) = iVar2;
+  if (iVar2 == 0) {
+    uVar3 = (**(code **)(unaff_EBP + 8))();
+    *(undefined4 *)(unaff_EBP + -0x14) = uVar3;
+    FUN_2bf753b5();
+  }
+  LeaveCriticalSection((LPCRITICAL_SECTION)(DAT_2bf7d7d8 + 8));
+  *(undefined4 *)(unaff_EBP + -4) = 0xffffffff;
+  SetLastError(*(DWORD *)(unaff_EBP + -0x18));
+  uVar3 = *(undefined4 *)(unaff_EBP + -0x14);
+  *unaff_FS_OFFSET = *(undefined4 *)(unaff_EBP + -0xc);
+  return uVar3;
+}
+
+

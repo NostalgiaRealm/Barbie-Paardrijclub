@@ -1,0 +1,34 @@
+Reconstructed HC script 'credits' (analysis pseudocode)
+Source: original-game-decompiled/original/disc/Resources/credits.omt SCR/0; SHA-256 257defc8b9a85b2176616ada557c2e6b80dc5ddc9a3542f3669050b054e51485
+Types/branch targets derive from original v5 bytecode. Actions link to native handlers.
+Reachability and playback are not established by this disassembly.
+
+  var['done'] = 0  # opcode @0012, native 0x459f5f
+  var['nextPage'] = 0  # opcode @0020, native 0x459f5f
+  var['timeToWait'] = (54000 / 10)  # opcode @0036, native 0x459f5f
+  var['theSeq'] = 0  # opcode @0044, native 0x459f5f
+  goto L0062  # opcode @004c, native 0x459eaf
+L004e:
+  var['theSeq'] = (1 + var['theSeq'])  # opcode @005e, native 0x459f5f
+L0062:
+  if not ((9 >= var['theSeq'])): goto L0118  # opcode @0072, native 0x459e72
+  start_animation_sequence(wait=0, animation='credits', sequence=var['theSeq'])  # opcode @0082, native 0x45a88f
+  var['nextPage'] = 0  # opcode @008e, native 0x459f5f
+  var['waitTime'] = 0  # opcode @009c, native 0x459f5f
+L00a0:
+  if not ((var['waitTime'] < var['timeToWait'])): goto L00f4  # opcode @00ae, native 0x459e72
+  delay_milliseconds(milliseconds=100)  # opcode @00b6, native 0x45b7a0
+  var['waitTime'] = (var['waitTime'] + 100)  # opcode @00c8, native 0x459f5f
+  if not ((var['nextPage'] or var['done'])): goto L00ee  # opcode @00da, native 0x459e72
+  var['waitTime'] = var['timeToWait']  # opcode @00e4, native 0x459f5f
+  goto L00ee  # opcode @00ec, native 0x459eaf
+L00ee:
+  goto L00a0  # opcode @00f2, native 0x459eaf
+L00f4:
+  if not (var['done']): goto L0112  # opcode @00fc, native 0x459e72
+  var['theSeq'] = 10  # opcode @0108, native 0x459f5f
+  goto L0112  # opcode @0110, native 0x459eaf
+L0112:
+  goto L004e  # opcode @0116, native 0x459eaf
+L0118:
+  END

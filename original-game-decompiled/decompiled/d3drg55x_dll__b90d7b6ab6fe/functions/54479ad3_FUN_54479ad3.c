@@ -1,0 +1,121 @@
+
+/* ==== FUN_54479ad3 @ 54479ad3 ==== 
+ * signature: undefined8 __stdcall FUN_54479ad3(void)
+ * body: 54479ad3-54479ddb
+ */
+
+/* WARNING: Removing unreachable block (ram,0x54479d22) */
+/* WARNING: Removing unreachable block (ram,0x54479cd8) */
+/* WARNING: Removing unreachable block (ram,0x54479d95) */
+/* WARNING: Globals starting with '_' overlap smaller symbols at the same address */
+
+undefined8 FUN_54479ad3(void)
+
+{
+  uint6 uVar1;
+  uint6 uVar2;
+  uint6 uVar3;
+  int iVar4;
+  int iVar5;
+  int iVar6;
+  ulonglong in_MM0;
+  int iVar7;
+  int iVar8;
+  int iVar9;
+  ulonglong in_MM1;
+  int iVar10;
+  int iVar11;
+  int iVar12;
+  int iVar13;
+  ulonglong in_MM2;
+  int iVar15;
+  undefined8 uVar14;
+  int iVar16;
+  int iVar17;
+  ushort uVar19;
+  ushort uVar20;
+  undefined8 uVar18;
+  undefined8 uVar21;
+  int iVar23;
+  undefined8 uVar22;
+  
+  iVar23 = (int)(((in_MM0 >> 0x10) << 0x30) >> 0x20);
+  DAT_544893f8 = (ulonglong)CONCAT42(iVar23,(short)in_MM0) << 0x10;
+  iVar10 = (int)(((in_MM1 >> 0x10) << 0x30) >> 0x20);
+  DAT_54489400 = (ulonglong)CONCAT42(iVar10,(short)in_MM1) << 0x10;
+  iVar15 = (int)(((in_MM2 >> 0x10) << 0x30) >> 0x20);
+  DAT_54489408 = (ulonglong)CONCAT42(iVar15,(short)in_MM2) << 0x10;
+  uVar1 = CONCAT24((short)(in_MM0 >> 0x30),(uint)(ushort)(in_MM0 >> 0x20));
+  DAT_54489428 = (ulonglong)uVar1 << 0x10;
+  uVar2 = CONCAT24((short)(in_MM1 >> 0x30),(uint)(ushort)(in_MM1 >> 0x20));
+  DAT_54489430 = (ulonglong)uVar2 << 0x10;
+  uVar3 = CONCAT24((short)(in_MM2 >> 0x30),(uint)(ushort)(in_MM2 >> 0x20));
+  DAT_54489438 = (ulonglong)uVar3 << 0x10;
+  iVar4 = (int)DAT_544893f8;
+  iVar11 = (int)DAT_54489408 - iVar4;
+  iVar15 = iVar15 - iVar23;
+  uVar14 = pmaddwd(CONCAT44(iVar15,iVar11),_DAT_5448a150);
+  uVar19 = (ushort)((uint)iVar11 >> 0x10);
+  uVar20 = (ushort)((uint)iVar15 >> 0x10);
+  uVar18 = pmaddwd(CONCAT26(uVar20 >> 1,(uint6)(uVar19 >> 1) << 0x10),_DAT_5448a158);
+  DAT_54489410 = DAT_544893f8;
+  uVar21 = pmaddwd(CONCAT44(iVar15,iVar11),_DAT_5448a168);
+  uVar22 = pmaddwd(CONCAT26(uVar20 >> 1,(uint6)(uVar19 >> 1) << 0x10),_DAT_5448a170);
+  iVar12 = (int)uVar14 + (iVar11 >> 1) + ((int)uVar18 >> 0xf) >> _DAT_5448a160;
+  iVar16 = (int)((ulonglong)uVar14 >> 0x20) + (iVar15 >> 1) + (int)((longlong)uVar18 >> 0x2f) >>
+           _DAT_5448a160;
+  DAT_54489420 = CONCAT44(iVar16,iVar12);
+  iVar11 = (int)DAT_54489400 - (iVar4 + ((int)uVar21 + ((int)uVar22 >> 0xf)) * 2);
+  iVar10 = iVar10 - (iVar23 + ((int)((ulonglong)uVar21 >> 0x20) + (int)((longlong)uVar22 >> 0x2f)) *
+                              2);
+  uVar14 = pmaddwd(CONCAT44(iVar10,iVar11),_DAT_5448a180);
+  uVar18 = pmaddwd(CONCAT26((ushort)((uint)iVar10 >> 0x11),
+                            CONCAT24((ushort)iVar10 >> 1,
+                                     CONCAT22((ushort)((uint)iVar11 >> 0x11),(ushort)iVar11 >> 1))),
+                   _DAT_5448a188);
+  iVar15 = (int)uVar14 + (iVar11 >> 1) + ((int)uVar18 >> 0xf) >> _DAT_5448a198;
+  iVar7 = (int)((ulonglong)uVar14 >> 0x20) + (iVar10 >> 1) + (int)((longlong)uVar18 >> 0x2f) >>
+          _DAT_5448a198;
+  DAT_54489418 = CONCAT44(iVar7,iVar15);
+  iVar8 = (int)(uVar1 >> 0x10);
+  iVar5 = (int)DAT_54489428;
+  iVar11 = (int)DAT_54489438 - iVar5;
+  iVar10 = (int)(uVar3 >> 0x10) - iVar8;
+  uVar14 = pmaddwd(CONCAT44(iVar10,iVar11),_DAT_5448a150);
+  uVar19 = (ushort)((uint)iVar11 >> 0x10);
+  uVar20 = (ushort)((uint)iVar10 >> 0x10);
+  uVar18 = pmaddwd(CONCAT26(uVar20 >> 1,(uint6)(uVar19 >> 1) << 0x10),_DAT_5448a158);
+  DAT_54489440 = DAT_54489428;
+  uVar21 = pmaddwd(CONCAT44(iVar10,iVar11),_DAT_5448a168);
+  uVar22 = pmaddwd(CONCAT26(uVar20 >> 1,(uint6)(uVar19 >> 1) << 0x10),_DAT_5448a170);
+  iVar13 = (int)uVar14 + (iVar11 >> 1) + ((int)uVar18 >> 0xf) >> _DAT_5448a160;
+  iVar17 = (int)((ulonglong)uVar14 >> 0x20) + (iVar10 >> 1) + (int)((longlong)uVar18 >> 0x2f) >>
+           _DAT_5448a160;
+  DAT_54489450 = CONCAT44(iVar17,iVar13);
+  iVar11 = (int)DAT_54489430 - (iVar5 + ((int)uVar21 + ((int)uVar22 >> 0xf)) * 2);
+  iVar10 = (int)(uVar2 >> 0x10) -
+           (iVar8 + ((int)((ulonglong)uVar21 >> 0x20) + (int)((longlong)uVar22 >> 0x2f)) * 2);
+  uVar14 = pmaddwd(CONCAT44(iVar10,iVar11),_DAT_5448a180);
+  uVar18 = pmaddwd(CONCAT26((ushort)((uint)iVar10 >> 0x11),
+                            CONCAT24((ushort)iVar10 >> 1,
+                                     CONCAT22((ushort)((uint)iVar11 >> 0x11),(ushort)iVar11 >> 1))),
+                   _DAT_5448a188);
+  iVar6 = (int)uVar14 + (iVar11 >> 1) + ((int)uVar18 >> 0xf) >> _DAT_5448a198;
+  iVar9 = (int)((ulonglong)uVar14 >> 0x20) + (iVar10 >> 1) + (int)((longlong)uVar18 >> 0x2f) >>
+          _DAT_5448a198;
+  DAT_54489448 = CONCAT44(iVar9,iVar6);
+  iVar11 = (int)DAT_54489830;
+  iVar10 = (int)((ulonglong)DAT_54489830 >> 0x20);
+  uVar14 = packssdw(CONCAT44(iVar23 + iVar10 >> 0x10,iVar4 + iVar11 >> 0x10),
+                    CONCAT44(iVar8 + iVar10 >> 0x10,iVar5 + iVar11 >> 0x10));
+  iVar4 = (int)((ulonglong)DAT_54489820 >> 0x20);
+  packssdw(CONCAT44(iVar7 + iVar10 >> 0x10,iVar15 + iVar11 >> 0x10),
+           CONCAT44(iVar9 + iVar10 >> 0x10,iVar6 + iVar11 >> 0x10));
+  packssdw(CONCAT44(iVar7 + iVar4 >> 0xe,iVar15 + (int)DAT_54489820 >> 0xe),
+           CONCAT44(iVar9 + iVar4 >> 0xe,iVar6 + (int)DAT_54489820 >> 0xe));
+  packssdw(CONCAT44(iVar16 + iVar10 >> 0x10,iVar12 + iVar11 >> 0x10),
+           CONCAT44(iVar17 + iVar10 >> 0x10,iVar13 + iVar11 >> 0x10));
+  return uVar14;
+}
+
+

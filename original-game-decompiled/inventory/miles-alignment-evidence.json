@@ -1,0 +1,2741 @@
+{
+  "module": "mss32_dll__accfc15fa592",
+  "input_sha256": "accfc15fa5924c5ddcc21025f35af908e4e7ed7576b664ab54d7137e45323e75",
+  "accepted_runs": [
+    {
+      "start": 536875033,
+      "end": 536875040,
+      "bytes": "8da42400000000",
+      "previous_address": "0x20001016",
+      "previous": "RET 0x8",
+      "following_aligned_entry": "0x20001020",
+      "decoded": [
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536876036,
+      "end": 536876048,
+      "bytes": "05000000008da42400000000",
+      "previous_address": "0x20001403",
+      "previous": "RET",
+      "following_aligned_entry": "0x20001410",
+      "decoded": [
+        "add eax, 0",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536876150,
+      "end": 536876160,
+      "bytes": "8d49008da42400000000",
+      "previous_address": "0x20001475",
+      "previous": "RET",
+      "following_aligned_entry": "0x20001480",
+      "decoded": [
+        "lea ecx, [ecx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536876550,
+      "end": 536876560,
+      "bytes": "8d49008da42400000000",
+      "previous_address": "0x20001603",
+      "previous": "RET 0x8",
+      "following_aligned_entry": "0x20001610",
+      "decoded": [
+        "lea ecx, [ecx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536876614,
+      "end": 536876624,
+      "bytes": "8d49008da42400000000",
+      "previous_address": "0x20001643",
+      "previous": "RET 0x8",
+      "following_aligned_entry": "0x20001650",
+      "decoded": [
+        "lea ecx, [ecx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536876724,
+      "end": 536876736,
+      "bytes": "05000000008da42400000000",
+      "previous_address": "0x200016b1",
+      "previous": "RET 0x8",
+      "following_aligned_entry": "0x200016c0",
+      "decoded": [
+        "add eax, 0",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536876770,
+      "end": 536876784,
+      "bytes": "8da424000000008da42400000000",
+      "previous_address": "0x200016df",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x200016f0",
+      "decoded": [
+        "lea esp, [esp]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536876850,
+      "end": 536876864,
+      "bytes": "8da424000000008da42400000000",
+      "previous_address": "0x2000172f",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x20001740",
+      "decoded": [
+        "lea esp, [esp]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536877014,
+      "end": 536877024,
+      "bytes": "8d49008da42400000000",
+      "previous_address": "0x200017d5",
+      "previous": "RET",
+      "following_aligned_entry": "0x200017e0",
+      "decoded": [
+        "lea ecx, [ecx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536877236,
+      "end": 536877248,
+      "bytes": "05000000008da42400000000",
+      "previous_address": "0x200018b3",
+      "previous": "RET",
+      "following_aligned_entry": "0x200018c0",
+      "decoded": [
+        "add eax, 0",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536877818,
+      "end": 536877824,
+      "bytes": "8d9b00000000",
+      "previous_address": "0x20001af9",
+      "previous": "RET",
+      "following_aligned_entry": "0x20001b00",
+      "decoded": [
+        "lea ebx, [ebx]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536877849,
+      "end": 536877856,
+      "bytes": "8da42400000000",
+      "previous_address": "0x20001b18",
+      "previous": "RET",
+      "following_aligned_entry": "0x20001b20",
+      "decoded": [
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536877962,
+      "end": 536877968,
+      "bytes": "8d9b00000000",
+      "previous_address": "0x20001b89",
+      "previous": "RET",
+      "following_aligned_entry": "0x20001b90",
+      "decoded": [
+        "lea ebx, [ebx]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536878086,
+      "end": 536878096,
+      "bytes": "8d49008da42400000000",
+      "previous_address": "0x20001c05",
+      "previous": "RET",
+      "following_aligned_entry": "0x20001c10",
+      "decoded": [
+        "lea ecx, [ecx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536879155,
+      "end": 536879168,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x20002032",
+      "previous": "RET",
+      "following_aligned_entry": "0x20002040",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536879667,
+      "end": 536879680,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x20002232",
+      "previous": "RET",
+      "following_aligned_entry": "0x20002240",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536880115,
+      "end": 536880128,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x200023f2",
+      "previous": "RET",
+      "following_aligned_entry": "0x20002400",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536880514,
+      "end": 536880528,
+      "bytes": "8da424000000008da42400000000",
+      "previous_address": "0x20002581",
+      "previous": "RET",
+      "following_aligned_entry": "0x20002590",
+      "decoded": [
+        "lea esp, [esp]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536880714,
+      "end": 536880720,
+      "bytes": "8d9b00000000",
+      "previous_address": "0x20002645",
+      "previous": "JMP 0x20001410",
+      "following_aligned_entry": "0x20002650",
+      "decoded": [
+        "lea ebx, [ebx]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536880746,
+      "end": 536880752,
+      "bytes": "8d9b00000000",
+      "previous_address": "0x20002665",
+      "previous": "JMP 0x20001420",
+      "following_aligned_entry": "0x20002670",
+      "decoded": [
+        "lea ebx, [ebx]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536882100,
+      "end": 536882112,
+      "bytes": "05000000008da42400000000",
+      "previous_address": "0x20002bb3",
+      "previous": "RET",
+      "following_aligned_entry": "0x20002bc0",
+      "decoded": [
+        "add eax, 0",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536882404,
+      "end": 536882416,
+      "bytes": "05000000008da42400000000",
+      "previous_address": "0x20002ce3",
+      "previous": "RET",
+      "following_aligned_entry": "0x20002cf0",
+      "decoded": [
+        "add eax, 0",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536882708,
+      "end": 536882720,
+      "bytes": "05000000008da42400000000",
+      "previous_address": "0x20002e13",
+      "previous": "RET",
+      "following_aligned_entry": "0x20002e20",
+      "decoded": [
+        "add eax, 0",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536884041,
+      "end": 536884048,
+      "bytes": "8da42400000000",
+      "previous_address": "0x20003346",
+      "previous": "RET 0xc",
+      "following_aligned_entry": "0x20003350",
+      "decoded": [
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536884617,
+      "end": 536884624,
+      "bytes": "8da42400000000",
+      "previous_address": "0x20003586",
+      "previous": "RET 0xc",
+      "following_aligned_entry": "0x20003590",
+      "decoded": [
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536888633,
+      "end": 536888640,
+      "bytes": "8da42400000000",
+      "previous_address": "0x20004536",
+      "previous": "RET 0xc",
+      "following_aligned_entry": "0x20004540",
+      "decoded": [
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536889059,
+      "end": 536889072,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x200046e0",
+      "previous": "RET 0x10",
+      "following_aligned_entry": "0x200046f0",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536891699,
+      "end": 536891712,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x20005130",
+      "previous": "RET 0x10",
+      "following_aligned_entry": "0x20005140",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536892067,
+      "end": 536892080,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x200052a0",
+      "previous": "RET 0xc",
+      "following_aligned_entry": "0x200052b0",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536892267,
+      "end": 536892272,
+      "bytes": "0500000000",
+      "previous_address": "0x20005368",
+      "previous": "RET 0x8",
+      "following_aligned_entry": "0x20005370",
+      "decoded": [
+        "add eax, 0"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536893129,
+      "end": 536893136,
+      "bytes": "8da42400000000",
+      "previous_address": "0x200056c6",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x200056d0",
+      "decoded": [
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536893721,
+      "end": 536893728,
+      "bytes": "8da42400000000",
+      "previous_address": "0x20005916",
+      "previous": "RET 0xc",
+      "following_aligned_entry": "0x20005920",
+      "decoded": [
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536896505,
+      "end": 536896512,
+      "bytes": "8da42400000000",
+      "previous_address": "0x200063f6",
+      "previous": "RET 0xc",
+      "following_aligned_entry": "0x20006400",
+      "decoded": [
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536900530,
+      "end": 536900544,
+      "bytes": "8da424000000008da42400000000",
+      "previous_address": "0x200073b1",
+      "previous": "RET",
+      "following_aligned_entry": "0x200073c0",
+      "decoded": [
+        "lea esp, [esp]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536901177,
+      "end": 536901184,
+      "bytes": "8da42400000000",
+      "previous_address": "0x20007636",
+      "previous": "RET 0xc",
+      "following_aligned_entry": "0x20007640",
+      "decoded": [
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536901318,
+      "end": 536901328,
+      "bytes": "8d49008da42400000000",
+      "previous_address": "0x200076c5",
+      "previous": "RET",
+      "following_aligned_entry": "0x200076d0",
+      "decoded": [
+        "lea ecx, [ecx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536902697,
+      "end": 536902704,
+      "bytes": "8da42400000000",
+      "previous_address": "0x20007c26",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x20007c30",
+      "decoded": [
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536903091,
+      "end": 536903104,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x20007db0",
+      "previous": "RET 0x10",
+      "following_aligned_entry": "0x20007dc0",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536903737,
+      "end": 536903744,
+      "bytes": "8da42400000000",
+      "previous_address": "0x20008036",
+      "previous": "RET 0xc",
+      "following_aligned_entry": "0x20008040",
+      "decoded": [
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536905172,
+      "end": 536905184,
+      "bytes": "05000000008da42400000000",
+      "previous_address": "0x200085d3",
+      "previous": "RET",
+      "following_aligned_entry": "0x200085e0",
+      "decoded": [
+        "add eax, 0",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536906937,
+      "end": 536906944,
+      "bytes": "8da42400000000",
+      "previous_address": "0x20008cb6",
+      "previous": "RET 0xc",
+      "following_aligned_entry": "0x20008cc0",
+      "decoded": [
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536907497,
+      "end": 536907504,
+      "bytes": "8da42400000000",
+      "previous_address": "0x20008ee6",
+      "previous": "RET 0xc",
+      "following_aligned_entry": "0x20008ef0",
+      "decoded": [
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536911833,
+      "end": 536911840,
+      "bytes": "8da42400000000",
+      "previous_address": "0x20009fd6",
+      "previous": "RET 0xc",
+      "following_aligned_entry": "0x20009fe0",
+      "decoded": [
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536912057,
+      "end": 536912064,
+      "bytes": "8da42400000000",
+      "previous_address": "0x2000a0b6",
+      "previous": "RET 0xc",
+      "following_aligned_entry": "0x2000a0c0",
+      "decoded": [
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536917066,
+      "end": 536917072,
+      "bytes": "8d9b00000000",
+      "previous_address": "0x2000b447",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x2000b450",
+      "decoded": [
+        "lea ebx, [ebx]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536917178,
+      "end": 536917184,
+      "bytes": "8d9b00000000",
+      "previous_address": "0x2000b4b7",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x2000b4c0",
+      "decoded": [
+        "lea ebx, [ebx]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536917190,
+      "end": 536917200,
+      "bytes": "8d49008da42400000000",
+      "previous_address": "0x2000b4c5",
+      "previous": "RET",
+      "following_aligned_entry": "0x2000b4d0",
+      "decoded": [
+        "lea ecx, [ecx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536917306,
+      "end": 536917312,
+      "bytes": "8d9b00000000",
+      "previous_address": "0x2000b537",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x2000b540",
+      "decoded": [
+        "lea ebx, [ebx]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536917771,
+      "end": 536917776,
+      "bytes": "0500000000",
+      "previous_address": "0x2000b708",
+      "previous": "RET 0xc",
+      "following_aligned_entry": "0x2000b710",
+      "decoded": [
+        "add eax, 0"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536918770,
+      "end": 536918784,
+      "bytes": "8da424000000008da42400000000",
+      "previous_address": "0x2000baf1",
+      "previous": "RET",
+      "following_aligned_entry": "0x2000bb00",
+      "decoded": [
+        "lea esp, [esp]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536921282,
+      "end": 536921296,
+      "bytes": "8da424000000008da42400000000",
+      "previous_address": "0x2000c4bf",
+      "previous": "RET 0x10",
+      "following_aligned_entry": "0x2000c4d0",
+      "decoded": [
+        "lea esp, [esp]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536921636,
+      "end": 536921648,
+      "bytes": "05000000008da42400000000",
+      "previous_address": "0x2000c621",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x2000c630",
+      "decoded": [
+        "add eax, 0",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536921883,
+      "end": 536921888,
+      "bytes": "0500000000",
+      "previous_address": "0x2000c718",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x2000c720",
+      "decoded": [
+        "add eax, 0"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536922235,
+      "end": 536922240,
+      "bytes": "0500000000",
+      "previous_address": "0x2000c87a",
+      "previous": "RET",
+      "following_aligned_entry": "0x2000c880",
+      "decoded": [
+        "add eax, 0"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536922482,
+      "end": 536922496,
+      "bytes": "8da424000000008da42400000000",
+      "previous_address": "0x2000c96f",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x2000c980",
+      "decoded": [
+        "lea esp, [esp]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536922682,
+      "end": 536922688,
+      "bytes": "8d9b00000000",
+      "previous_address": "0x2000ca37",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x2000ca40",
+      "decoded": [
+        "lea ebx, [ebx]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536923251,
+      "end": 536923264,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x2000cc70",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x2000cc80",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536923331,
+      "end": 536923344,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x2000ccc0",
+      "previous": "RET 0xc",
+      "following_aligned_entry": "0x2000ccd0",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536923427,
+      "end": 536923440,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x2000cd20",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x2000cd30",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536923458,
+      "end": 536923472,
+      "bytes": "8da424000000008da42400000000",
+      "previous_address": "0x2000cd3f",
+      "previous": "RET 0x8",
+      "following_aligned_entry": "0x2000cd50",
+      "decoded": [
+        "lea esp, [esp]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536923491,
+      "end": 536923504,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x2000cd60",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x2000cd70",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536923555,
+      "end": 536923568,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x2000cda0",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x2000cdb0",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536923803,
+      "end": 536923808,
+      "bytes": "0500000000",
+      "previous_address": "0x2000ce98",
+      "previous": "RET 0x8",
+      "following_aligned_entry": "0x2000cea0",
+      "decoded": [
+        "add eax, 0"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536923830,
+      "end": 536923840,
+      "bytes": "8d49008da42400000000",
+      "previous_address": "0x2000ceb3",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x2000cec0",
+      "decoded": [
+        "lea ecx, [ecx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536923858,
+      "end": 536923872,
+      "bytes": "8da424000000008da42400000000",
+      "previous_address": "0x2000cecf",
+      "previous": "RET 0x8",
+      "following_aligned_entry": "0x2000cee0",
+      "decoded": [
+        "lea esp, [esp]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536923922,
+      "end": 536923936,
+      "bytes": "8da424000000008da42400000000",
+      "previous_address": "0x2000cf0f",
+      "previous": "RET 0xc",
+      "following_aligned_entry": "0x2000cf20",
+      "decoded": [
+        "lea esp, [esp]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536924058,
+      "end": 536924064,
+      "bytes": "8d9b00000000",
+      "previous_address": "0x2000cf97",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x2000cfa0",
+      "decoded": [
+        "lea ebx, [ebx]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536924154,
+      "end": 536924160,
+      "bytes": "8d9b00000000",
+      "previous_address": "0x2000cff7",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x2000d000",
+      "decoded": [
+        "lea ebx, [ebx]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536924226,
+      "end": 536924240,
+      "bytes": "8da424000000008da42400000000",
+      "previous_address": "0x2000d03f",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x2000d050",
+      "decoded": [
+        "lea esp, [esp]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536924362,
+      "end": 536924368,
+      "bytes": "8d9b00000000",
+      "previous_address": "0x2000d0c7",
+      "previous": "RET 0xc",
+      "following_aligned_entry": "0x2000d0d0",
+      "decoded": [
+        "lea ebx, [ebx]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536924395,
+      "end": 536924400,
+      "bytes": "0500000000",
+      "previous_address": "0x2000d0e8",
+      "previous": "RET 0x8",
+      "following_aligned_entry": "0x2000d0f0",
+      "decoded": [
+        "add eax, 0"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536924490,
+      "end": 536924496,
+      "bytes": "8d9b00000000",
+      "previous_address": "0x2000d147",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x2000d150",
+      "decoded": [
+        "lea ebx, [ebx]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536924617,
+      "end": 536924624,
+      "bytes": "8da42400000000",
+      "previous_address": "0x2000d1c6",
+      "previous": "RET 0xc",
+      "following_aligned_entry": "0x2000d1d0",
+      "decoded": [
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536924915,
+      "end": 536924928,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x2000d2f0",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x2000d300",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536925050,
+      "end": 536925056,
+      "bytes": "8d9b00000000",
+      "previous_address": "0x2000d377",
+      "previous": "RET 0x10",
+      "following_aligned_entry": "0x2000d380",
+      "decoded": [
+        "lea ebx, [ebx]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536925475,
+      "end": 536925488,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x2000d520",
+      "previous": "RET 0x8",
+      "following_aligned_entry": "0x2000d530",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536926022,
+      "end": 536926032,
+      "bytes": "8d49008da42400000000",
+      "previous_address": "0x2000d743",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x2000d750",
+      "decoded": [
+        "lea ecx, [ecx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536926274,
+      "end": 536926288,
+      "bytes": "8da424000000008da42400000000",
+      "previous_address": "0x2000d841",
+      "previous": "RET",
+      "following_aligned_entry": "0x2000d850",
+      "decoded": [
+        "lea esp, [esp]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536926371,
+      "end": 536926384,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x2000d8a0",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x2000d8b0",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536928866,
+      "end": 536928880,
+      "bytes": "8da424000000008da42400000000",
+      "previous_address": "0x2000e25f",
+      "previous": "RET 0x10",
+      "following_aligned_entry": "0x2000e270",
+      "decoded": [
+        "lea esp, [esp]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536929770,
+      "end": 536929776,
+      "bytes": "8d9b00000000",
+      "previous_address": "0x2000e5e9",
+      "previous": "RET",
+      "following_aligned_entry": "0x2000e5f0",
+      "decoded": [
+        "lea ebx, [ebx]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536930226,
+      "end": 536930240,
+      "bytes": "8da424000000008da42400000000",
+      "previous_address": "0x2000e7b1",
+      "previous": "RET",
+      "following_aligned_entry": "0x2000e7c0",
+      "decoded": [
+        "lea esp, [esp]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536930578,
+      "end": 536930592,
+      "bytes": "8da424000000008da42400000000",
+      "previous_address": "0x2000e911",
+      "previous": "RET",
+      "following_aligned_entry": "0x2000e920",
+      "decoded": [
+        "lea esp, [esp]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536931124,
+      "end": 536931136,
+      "bytes": "05000000008da42400000000",
+      "previous_address": "0x2000eb33",
+      "previous": "RET",
+      "following_aligned_entry": "0x2000eb40",
+      "decoded": [
+        "add eax, 0",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536931604,
+      "end": 536931616,
+      "bytes": "05000000008da42400000000",
+      "previous_address": "0x2000ed11",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x2000ed20",
+      "decoded": [
+        "add eax, 0",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536931642,
+      "end": 536931648,
+      "bytes": "8d9b00000000",
+      "previous_address": "0x2000ed37",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x2000ed40",
+      "decoded": [
+        "lea ebx, [ebx]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536931862,
+      "end": 536931872,
+      "bytes": "8d49008da42400000000",
+      "previous_address": "0x2000ee13",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x2000ee20",
+      "decoded": [
+        "lea ecx, [ecx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536932115,
+      "end": 536932128,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x2000ef10",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x2000ef20",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536932195,
+      "end": 536932208,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x2000ef60",
+      "previous": "RET 0xc",
+      "following_aligned_entry": "0x2000ef70",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536932291,
+      "end": 536932304,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x2000efc0",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x2000efd0",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536932361,
+      "end": 536932368,
+      "bytes": "8da42400000000",
+      "previous_address": "0x2000f006",
+      "previous": "RET 0x8",
+      "following_aligned_entry": "0x2000f010",
+      "decoded": [
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536932387,
+      "end": 536932400,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x2000f020",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x2000f030",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536932457,
+      "end": 536932464,
+      "bytes": "8da42400000000",
+      "previous_address": "0x2000f066",
+      "previous": "RET 0x8",
+      "following_aligned_entry": "0x2000f070",
+      "decoded": [
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536932483,
+      "end": 536932496,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x2000f080",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x2000f090",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536932553,
+      "end": 536932560,
+      "bytes": "8da42400000000",
+      "previous_address": "0x2000f0c6",
+      "previous": "RET 0x8",
+      "following_aligned_entry": "0x2000f0d0",
+      "decoded": [
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536932763,
+      "end": 536932768,
+      "bytes": "0500000000",
+      "previous_address": "0x2000f198",
+      "previous": "RET 0x8",
+      "following_aligned_entry": "0x2000f1a0",
+      "decoded": [
+        "add eax, 0"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536932790,
+      "end": 536932800,
+      "bytes": "8d49008da42400000000",
+      "previous_address": "0x2000f1b3",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x2000f1c0",
+      "decoded": [
+        "lea ecx, [ecx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536932818,
+      "end": 536932832,
+      "bytes": "8da424000000008da42400000000",
+      "previous_address": "0x2000f1cf",
+      "previous": "RET 0x8",
+      "following_aligned_entry": "0x2000f1e0",
+      "decoded": [
+        "lea esp, [esp]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536932882,
+      "end": 536932896,
+      "bytes": "8da424000000008da42400000000",
+      "previous_address": "0x2000f20f",
+      "previous": "RET 0xc",
+      "following_aligned_entry": "0x2000f220",
+      "decoded": [
+        "lea esp, [esp]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536933158,
+      "end": 536933168,
+      "bytes": "8d49008da42400000000",
+      "previous_address": "0x2000f323",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x2000f330",
+      "decoded": [
+        "lea ecx, [ecx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536933403,
+      "end": 536933408,
+      "bytes": "0500000000",
+      "previous_address": "0x2000f418",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x2000f420",
+      "decoded": [
+        "add eax, 0"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536933642,
+      "end": 536933648,
+      "bytes": "8d9b00000000",
+      "previous_address": "0x2000f507",
+      "previous": "RET 0xc",
+      "following_aligned_entry": "0x2000f510",
+      "decoded": [
+        "lea ebx, [ebx]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536933675,
+      "end": 536933680,
+      "bytes": "0500000000",
+      "previous_address": "0x2000f528",
+      "previous": "RET 0x8",
+      "following_aligned_entry": "0x2000f530",
+      "decoded": [
+        "add eax, 0"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536933769,
+      "end": 536933776,
+      "bytes": "8da42400000000",
+      "previous_address": "0x2000f586",
+      "previous": "RET 0x8",
+      "following_aligned_entry": "0x2000f590",
+      "decoded": [
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536933786,
+      "end": 536933792,
+      "bytes": "8d9b00000000",
+      "previous_address": "0x2000f597",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x2000f5a0",
+      "decoded": [
+        "lea ebx, [ebx]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536933908,
+      "end": 536933920,
+      "bytes": "05000000008da42400000000",
+      "previous_address": "0x2000f611",
+      "previous": "RET 0xc",
+      "following_aligned_entry": "0x2000f620",
+      "decoded": [
+        "add eax, 0",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536934307,
+      "end": 536934320,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x2000f7a0",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x2000f7b0",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536934355,
+      "end": 536934368,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x2000f7d0",
+      "previous": "RET 0x8",
+      "following_aligned_entry": "0x2000f7e0",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536935171,
+      "end": 536935184,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x2000fb00",
+      "previous": "RET 0x8",
+      "following_aligned_entry": "0x2000fb10",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536935814,
+      "end": 536935824,
+      "bytes": "8d49008da42400000000",
+      "previous_address": "0x2000fd85",
+      "previous": "RET",
+      "following_aligned_entry": "0x2000fd90",
+      "decoded": [
+        "lea ecx, [ecx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536936210,
+      "end": 536936224,
+      "bytes": "8da424000000008da42400000000",
+      "previous_address": "0x2000ff0f",
+      "previous": "RET 0x8",
+      "following_aligned_entry": "0x2000ff20",
+      "decoded": [
+        "lea esp, [esp]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536936598,
+      "end": 536936608,
+      "bytes": "8d49008da42400000000",
+      "previous_address": "0x20010093",
+      "previous": "RET 0xc",
+      "following_aligned_entry": "0x200100a0",
+      "decoded": [
+        "lea ecx, [ecx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536936994,
+      "end": 536937008,
+      "bytes": "8da424000000008da42400000000",
+      "previous_address": "0x2001021f",
+      "previous": "RET 0xc",
+      "following_aligned_entry": "0x20010230",
+      "decoded": [
+        "lea esp, [esp]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536937139,
+      "end": 536937152,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x200102b2",
+      "previous": "RET",
+      "following_aligned_entry": "0x200102c0",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536937267,
+      "end": 536937280,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x20010332",
+      "previous": "RET",
+      "following_aligned_entry": "0x20010340",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536937750,
+      "end": 536937760,
+      "bytes": "8d49008da42400000000",
+      "previous_address": "0x20010513",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x20010520",
+      "decoded": [
+        "lea ecx, [ecx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536938246,
+      "end": 536938256,
+      "bytes": "8d49008da42400000000",
+      "previous_address": "0x20010705",
+      "previous": "RET",
+      "following_aligned_entry": "0x20010710",
+      "decoded": [
+        "lea ecx, [ecx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536938374,
+      "end": 536938384,
+      "bytes": "8d49008da42400000000",
+      "previous_address": "0x20010785",
+      "previous": "RET",
+      "following_aligned_entry": "0x20010790",
+      "decoded": [
+        "lea ecx, [ecx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536938523,
+      "end": 536938528,
+      "bytes": "0500000000",
+      "previous_address": "0x20010818",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x20010820",
+      "decoded": [
+        "add eax, 0"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536940843,
+      "end": 536940848,
+      "bytes": "0500000000",
+      "previous_address": "0x20011128",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x20011130",
+      "decoded": [
+        "add eax, 0"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536940866,
+      "end": 536940880,
+      "bytes": "8da424000000008da42400000000",
+      "previous_address": "0x20011141",
+      "previous": "RET",
+      "following_aligned_entry": "0x20011150",
+      "decoded": [
+        "lea esp, [esp]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536940898,
+      "end": 536940912,
+      "bytes": "8da424000000008da42400000000",
+      "previous_address": "0x20011161",
+      "previous": "RET",
+      "following_aligned_entry": "0x20011170",
+      "decoded": [
+        "lea esp, [esp]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536943108,
+      "end": 536943120,
+      "bytes": "05000000008da42400000000",
+      "previous_address": "0x20011a03",
+      "previous": "RET",
+      "following_aligned_entry": "0x20011a10",
+      "decoded": [
+        "add eax, 0",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536944243,
+      "end": 536944256,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x20011e70",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x20011e80",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536945190,
+      "end": 536945200,
+      "bytes": "8d49008da42400000000",
+      "previous_address": "0x20012223",
+      "previous": "RET 0xc",
+      "following_aligned_entry": "0x20012230",
+      "decoded": [
+        "lea ecx, [ecx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536945322,
+      "end": 536945328,
+      "bytes": "8d9b00000000",
+      "previous_address": "0x200122a7",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x200122b0",
+      "decoded": [
+        "lea ebx, [ebx]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536945498,
+      "end": 536945504,
+      "bytes": "8d9b00000000",
+      "previous_address": "0x20012357",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x20012360",
+      "decoded": [
+        "lea ebx, [ebx]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536946115,
+      "end": 536946128,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x200125c2",
+      "previous": "RET",
+      "following_aligned_entry": "0x200125d0",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536946195,
+      "end": 536946208,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x20012610",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x20012620",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536946500,
+      "end": 536946512,
+      "bytes": "05000000008da42400000000",
+      "previous_address": "0x20012743",
+      "previous": "RET",
+      "following_aligned_entry": "0x20012750",
+      "decoded": [
+        "add eax, 0",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536947163,
+      "end": 536947168,
+      "bytes": "0500000000",
+      "previous_address": "0x200129da",
+      "previous": "RET",
+      "following_aligned_entry": "0x200129e0",
+      "decoded": [
+        "add eax, 0"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536947250,
+      "end": 536947264,
+      "bytes": "8da424000000008da42400000000",
+      "previous_address": "0x20012a2f",
+      "previous": "RET 0x8",
+      "following_aligned_entry": "0x20012a40",
+      "decoded": [
+        "lea esp, [esp]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536947385,
+      "end": 536947392,
+      "bytes": "8da42400000000",
+      "previous_address": "0x20012ab6",
+      "previous": "RET 0xc",
+      "following_aligned_entry": "0x20012ac0",
+      "decoded": [
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536947539,
+      "end": 536947552,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x20012b50",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x20012b60",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536947574,
+      "end": 536947584,
+      "bytes": "8d49008da42400000000",
+      "previous_address": "0x20012b73",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x20012b80",
+      "decoded": [
+        "lea ecx, [ecx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536947673,
+      "end": 536947680,
+      "bytes": "8da42400000000",
+      "previous_address": "0x20012bd6",
+      "previous": "RET 0x8",
+      "following_aligned_entry": "0x20012be0",
+      "decoded": [
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536947715,
+      "end": 536947728,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x20012c00",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x20012c10",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536947747,
+      "end": 536947760,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x20012c20",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x20012c30",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536948683,
+      "end": 536948688,
+      "bytes": "0500000000",
+      "previous_address": "0x20012fc8",
+      "previous": "RET 0x8",
+      "following_aligned_entry": "0x20012fd0",
+      "decoded": [
+        "add eax, 0"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536948714,
+      "end": 536948720,
+      "bytes": "8d9b00000000",
+      "previous_address": "0x20012fe7",
+      "previous": "RET 0x8",
+      "following_aligned_entry": "0x20012ff0",
+      "decoded": [
+        "lea ebx, [ebx]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536948746,
+      "end": 536948752,
+      "bytes": "8d9b00000000",
+      "previous_address": "0x20013007",
+      "previous": "RET 0x8",
+      "following_aligned_entry": "0x20013010",
+      "decoded": [
+        "lea ebx, [ebx]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536948778,
+      "end": 536948784,
+      "bytes": "8d9b00000000",
+      "previous_address": "0x20013027",
+      "previous": "RET 0x8",
+      "following_aligned_entry": "0x20013030",
+      "decoded": [
+        "lea ebx, [ebx]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536948810,
+      "end": 536948816,
+      "bytes": "8d9b00000000",
+      "previous_address": "0x20013047",
+      "previous": "RET 0x8",
+      "following_aligned_entry": "0x20013050",
+      "decoded": [
+        "lea ebx, [ebx]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536948906,
+      "end": 536948912,
+      "bytes": "8d9b00000000",
+      "previous_address": "0x200130a7",
+      "previous": "RET 0xc",
+      "following_aligned_entry": "0x200130b0",
+      "decoded": [
+        "lea ebx, [ebx]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536948939,
+      "end": 536948944,
+      "bytes": "0500000000",
+      "previous_address": "0x200130c8",
+      "previous": "RET 0x8",
+      "following_aligned_entry": "0x200130d0",
+      "decoded": [
+        "add eax, 0"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536948962,
+      "end": 536948976,
+      "bytes": "8da424000000008da42400000000",
+      "previous_address": "0x200130df",
+      "previous": "RET 0x8",
+      "following_aligned_entry": "0x200130f0",
+      "decoded": [
+        "lea esp, [esp]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536949876,
+      "end": 536949888,
+      "bytes": "05000000008da42400000000",
+      "previous_address": "0x20013471",
+      "previous": "RET 0x14",
+      "following_aligned_entry": "0x20013480",
+      "decoded": [
+        "add eax, 0",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536949961,
+      "end": 536949968,
+      "bytes": "8da42400000000",
+      "previous_address": "0x200134c6",
+      "previous": "RET 0x8",
+      "following_aligned_entry": "0x200134d0",
+      "decoded": [
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536951465,
+      "end": 536951472,
+      "bytes": "8da42400000000",
+      "previous_address": "0x20013aa6",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x20013ab0",
+      "decoded": [
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536951846,
+      "end": 536951856,
+      "bytes": "8d49008da42400000000",
+      "previous_address": "0x20013c23",
+      "previous": "RET 0xc",
+      "following_aligned_entry": "0x20013c30",
+      "decoded": [
+        "lea ecx, [ecx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536953972,
+      "end": 536953984,
+      "bytes": "05000000008da42400000000",
+      "previous_address": "0x20014471",
+      "previous": "RET 0x10",
+      "following_aligned_entry": "0x20014480",
+      "decoded": [
+        "add eax, 0",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536966146,
+      "end": 536966160,
+      "bytes": "8da424000000008da42400000000",
+      "previous_address": "0x200173ff",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x20017410",
+      "decoded": [
+        "lea esp, [esp]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536966761,
+      "end": 536966768,
+      "bytes": "8da42400000000",
+      "previous_address": "0x20017666",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x20017670",
+      "decoded": [
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536966804,
+      "end": 536966816,
+      "bytes": "05000000008da42400000000",
+      "previous_address": "0x20017691",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x200176a0",
+      "decoded": [
+        "add eax, 0",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536967444,
+      "end": 536967456,
+      "bytes": "05000000008da42400000000",
+      "previous_address": "0x20017911",
+      "previous": "RET 0x10",
+      "following_aligned_entry": "0x20017920",
+      "decoded": [
+        "add eax, 0",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536967924,
+      "end": 536967936,
+      "bytes": "05000000008da42400000000",
+      "previous_address": "0x20017af1",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x20017b00",
+      "decoded": [
+        "add eax, 0",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536968308,
+      "end": 536968320,
+      "bytes": "05000000008da42400000000",
+      "previous_address": "0x20017c71",
+      "previous": "RET 0x8",
+      "following_aligned_entry": "0x20017c80",
+      "decoded": [
+        "add eax, 0",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536969059,
+      "end": 536969072,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x20017f60",
+      "previous": "RET 0xc",
+      "following_aligned_entry": "0x20017f70",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536969142,
+      "end": 536969152,
+      "bytes": "8d49008da42400000000",
+      "previous_address": "0x20017fb3",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x20017fc0",
+      "decoded": [
+        "lea ecx, [ecx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536969862,
+      "end": 536969872,
+      "bytes": "8d49008da42400000000",
+      "previous_address": "0x20018283",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x20018290",
+      "decoded": [
+        "lea ecx, [ecx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536970770,
+      "end": 536970784,
+      "bytes": "8da424000000008da42400000000",
+      "previous_address": "0x2001860f",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x20018620",
+      "decoded": [
+        "lea esp, [esp]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536970969,
+      "end": 536970976,
+      "bytes": "8da42400000000",
+      "previous_address": "0x200186d6",
+      "previous": "RET 0xc",
+      "following_aligned_entry": "0x200186e0",
+      "decoded": [
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536970998,
+      "end": 536971008,
+      "bytes": "8d49008da42400000000",
+      "previous_address": "0x200186f3",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x20018700",
+      "decoded": [
+        "lea ecx, [ecx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536971588,
+      "end": 536971600,
+      "bytes": "05000000008da42400000000",
+      "previous_address": "0x20018941",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x20018950",
+      "decoded": [
+        "add eax, 0",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536971700,
+      "end": 536971712,
+      "bytes": "05000000008da42400000000",
+      "previous_address": "0x200189b1",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x200189c0",
+      "decoded": [
+        "add eax, 0",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536971730,
+      "end": 536971744,
+      "bytes": "8da424000000008da42400000000",
+      "previous_address": "0x200189d1",
+      "previous": "RET",
+      "following_aligned_entry": "0x200189e0",
+      "decoded": [
+        "lea esp, [esp]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536971762,
+      "end": 536971776,
+      "bytes": "8da424000000008da42400000000",
+      "previous_address": "0x200189f1",
+      "previous": "RET",
+      "following_aligned_entry": "0x20018a00",
+      "decoded": [
+        "lea esp, [esp]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536972134,
+      "end": 536972144,
+      "bytes": "8d49008da42400000000",
+      "previous_address": "0x20018b63",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x20018b70",
+      "decoded": [
+        "lea ecx, [ecx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536972954,
+      "end": 536972960,
+      "bytes": "8d9b00000000",
+      "previous_address": "0x20018e97",
+      "previous": "RET 0xc",
+      "following_aligned_entry": "0x20018ea0",
+      "decoded": [
+        "lea ebx, [ebx]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536973606,
+      "end": 536973616,
+      "bytes": "8d49008da42400000000",
+      "previous_address": "0x20019125",
+      "previous": "RET",
+      "following_aligned_entry": "0x20019130",
+      "decoded": [
+        "lea ecx, [ecx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536973818,
+      "end": 536973824,
+      "bytes": "8d9b00000000",
+      "previous_address": "0x200191f7",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x20019200",
+      "decoded": [
+        "lea ebx, [ebx]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536974084,
+      "end": 536974096,
+      "bytes": "05000000008da42400000000",
+      "previous_address": "0x20019301",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x20019310",
+      "decoded": [
+        "add eax, 0",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536975033,
+      "end": 536975040,
+      "bytes": "8da42400000000",
+      "previous_address": "0x200196b6",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x200196c0",
+      "decoded": [
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536975780,
+      "end": 536975792,
+      "bytes": "05000000008da42400000000",
+      "previous_address": "0x200199a1",
+      "previous": "RET 0x8",
+      "following_aligned_entry": "0x200199b0",
+      "decoded": [
+        "add eax, 0",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536975883,
+      "end": 536975888,
+      "bytes": "0500000000",
+      "previous_address": "0x20019a08",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x20019a10",
+      "decoded": [
+        "add eax, 0"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536975915,
+      "end": 536975920,
+      "bytes": "0500000000",
+      "previous_address": "0x20019a28",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x20019a30",
+      "decoded": [
+        "add eax, 0"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536975979,
+      "end": 536975984,
+      "bytes": "0500000000",
+      "previous_address": "0x20019a68",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x20019a70",
+      "decoded": [
+        "add eax, 0"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536976154,
+      "end": 536976160,
+      "bytes": "8d9b00000000",
+      "previous_address": "0x20019b17",
+      "previous": "RET 0x14",
+      "following_aligned_entry": "0x20019b20",
+      "decoded": [
+        "lea ebx, [ebx]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536976218,
+      "end": 536976224,
+      "bytes": "8d9b00000000",
+      "previous_address": "0x20019b57",
+      "previous": "RET 0xc",
+      "following_aligned_entry": "0x20019b60",
+      "decoded": [
+        "lea ebx, [ebx]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536976251,
+      "end": 536976256,
+      "bytes": "0500000000",
+      "previous_address": "0x20019b78",
+      "previous": "RET 0x8",
+      "following_aligned_entry": "0x20019b80",
+      "decoded": [
+        "add eax, 0"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536976291,
+      "end": 536976304,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x20019ba0",
+      "previous": "RET 0x8",
+      "following_aligned_entry": "0x20019bb0",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536978323,
+      "end": 536978336,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x2001a390",
+      "previous": "RET 0xc",
+      "following_aligned_entry": "0x2001a3a0",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536978722,
+      "end": 536978736,
+      "bytes": "8da424000000008da42400000000",
+      "previous_address": "0x2001a51f",
+      "previous": "RET 0x10",
+      "following_aligned_entry": "0x2001a530",
+      "decoded": [
+        "lea esp, [esp]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536979606,
+      "end": 536979616,
+      "bytes": "8d49008da42400000000",
+      "previous_address": "0x2001a893",
+      "previous": "RET 0x8",
+      "following_aligned_entry": "0x2001a8a0",
+      "decoded": [
+        "lea ecx, [ecx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536980217,
+      "end": 536980224,
+      "bytes": "8da42400000000",
+      "previous_address": "0x2001aaf8",
+      "previous": "RET",
+      "following_aligned_entry": "0x2001ab00",
+      "decoded": [
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536980694,
+      "end": 536980704,
+      "bytes": "8d49008da42400000000",
+      "previous_address": "0x2001acd5",
+      "previous": "RET",
+      "following_aligned_entry": "0x2001ace0",
+      "decoded": [
+        "lea ecx, [ecx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536982507,
+      "end": 536982512,
+      "bytes": "0500000000",
+      "previous_address": "0x2001b3ea",
+      "previous": "RET",
+      "following_aligned_entry": "0x2001b3f0",
+      "decoded": [
+        "add eax, 0"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536983707,
+      "end": 536983712,
+      "bytes": "0500000000",
+      "previous_address": "0x2001b898",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x2001b8a0",
+      "decoded": [
+        "add eax, 0"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536984857,
+      "end": 536984864,
+      "bytes": "8da42400000000",
+      "previous_address": "0x2001bd16",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x2001bd20",
+      "decoded": [
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536988868,
+      "end": 536988880,
+      "bytes": "05000000008da42400000000",
+      "previous_address": "0x2001ccc1",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x2001ccd0",
+      "decoded": [
+        "add eax, 0",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536988979,
+      "end": 536988992,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x2001cd32",
+      "previous": "RET",
+      "following_aligned_entry": "0x2001cd40",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536992265,
+      "end": 536992272,
+      "bytes": "8da42400000000",
+      "previous_address": "0x2001da06",
+      "previous": "RET 0x14",
+      "following_aligned_entry": "0x2001da10",
+      "decoded": [
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536992948,
+      "end": 536992960,
+      "bytes": "05000000008da42400000000",
+      "previous_address": "0x2001dcb1",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x2001dcc0",
+      "decoded": [
+        "add eax, 0",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536994291,
+      "end": 536994304,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x2001e1f0",
+      "previous": "RET 0x20",
+      "following_aligned_entry": "0x2001e200",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536996371,
+      "end": 536996384,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x2001ea12",
+      "previous": "RET",
+      "following_aligned_entry": "0x2001ea20",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536996931,
+      "end": 536996944,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x2001ec40",
+      "previous": "RET 0x18",
+      "following_aligned_entry": "0x2001ec50",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536998618,
+      "end": 536998624,
+      "bytes": "8d9b00000000",
+      "previous_address": "0x2001f2d9",
+      "previous": "RET",
+      "following_aligned_entry": "0x2001f2e0",
+      "decoded": [
+        "lea ebx, [ebx]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536999364,
+      "end": 536999376,
+      "bytes": "05000000008da42400000000",
+      "previous_address": "0x2001f5c2",
+      "previous": "JMP 0x2001f563",
+      "following_aligned_entry": "0x2001f5d0",
+      "decoded": [
+        "add eax, 0",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 536999610,
+      "end": 536999616,
+      "bytes": "8d9b00000000",
+      "previous_address": "0x2001f6b8",
+      "previous": "JMP 0x2001f652",
+      "following_aligned_entry": "0x2001f6c0",
+      "decoded": [
+        "lea ebx, [ebx]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 537004362,
+      "end": 537004368,
+      "bytes": "8d9b00000000",
+      "previous_address": "0x20020947",
+      "previous": "RET 0x18",
+      "following_aligned_entry": "0x20020950",
+      "decoded": [
+        "lea ebx, [ebx]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 537004986,
+      "end": 537004992,
+      "bytes": "8d9b00000000",
+      "previous_address": "0x20020bb9",
+      "previous": "RET",
+      "following_aligned_entry": "0x20020bc0",
+      "decoded": [
+        "lea ebx, [ebx]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 537005204,
+      "end": 537005216,
+      "bytes": "05000000008da42400000000",
+      "previous_address": "0x20020c91",
+      "previous": "RET 0x4",
+      "following_aligned_entry": "0x20020ca0",
+      "decoded": [
+        "add eax, 0",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 537005398,
+      "end": 537005408,
+      "bytes": "8d49008da42400000000",
+      "previous_address": "0x20020d55",
+      "previous": "RET",
+      "following_aligned_entry": "0x20020d60",
+      "decoded": [
+        "lea ecx, [ecx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 537005478,
+      "end": 537005488,
+      "bytes": "8d49008da42400000000",
+      "previous_address": "0x20020da5",
+      "previous": "RET",
+      "following_aligned_entry": "0x20020db0",
+      "decoded": [
+        "lea ecx, [ecx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 537005499,
+      "end": 537005504,
+      "bytes": "0500000000",
+      "previous_address": "0x20020dba",
+      "previous": "RET",
+      "following_aligned_entry": "0x20020dc0",
+      "decoded": [
+        "add eax, 0"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 537007348,
+      "end": 537007360,
+      "bytes": "05000000008da42400000000",
+      "previous_address": "0x200214f3",
+      "previous": "RET",
+      "following_aligned_entry": "0x20021500",
+      "decoded": [
+        "add eax, 0",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 537007507,
+      "end": 537007520,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x20021592",
+      "previous": "RET",
+      "following_aligned_entry": "0x200215a0",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 537008473,
+      "end": 537008480,
+      "bytes": "8da42400000000",
+      "previous_address": "0x20021958",
+      "previous": "RET",
+      "following_aligned_entry": "0x20021960",
+      "decoded": [
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 537008582,
+      "end": 537008592,
+      "bytes": "8d49008da42400000000",
+      "previous_address": "0x200219c5",
+      "previous": "RET",
+      "following_aligned_entry": "0x200219d0",
+      "decoded": [
+        "lea ecx, [ecx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 537016292,
+      "end": 537016304,
+      "bytes": "05000000008da42400000000",
+      "previous_address": "0x200237e3",
+      "previous": "RET",
+      "following_aligned_entry": "0x200237f0",
+      "decoded": [
+        "add eax, 0",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 537018427,
+      "end": 537018432,
+      "bytes": "0500000000",
+      "previous_address": "0x20024038",
+      "previous": "RET 0x18",
+      "following_aligned_entry": "0x20024040",
+      "decoded": [
+        "add eax, 0"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 537018643,
+      "end": 537018656,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x20024112",
+      "previous": "RET",
+      "following_aligned_entry": "0x20024120",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 537018835,
+      "end": 537018848,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x200241d2",
+      "previous": "RET",
+      "following_aligned_entry": "0x200241e0",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 537019011,
+      "end": 537019024,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x20024282",
+      "previous": "RET",
+      "following_aligned_entry": "0x20024290",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 537020827,
+      "end": 537020832,
+      "bytes": "0500000000",
+      "previous_address": "0x20024996",
+      "previous": "JMP 0x20024336",
+      "following_aligned_entry": "0x200249a0",
+      "decoded": [
+        "add eax, 0"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 537021587,
+      "end": 537021600,
+      "bytes": "8d9b000000008da42400000000",
+      "previous_address": "0x20024c90",
+      "previous": "RET 0xc",
+      "following_aligned_entry": "0x20024ca0",
+      "decoded": [
+        "lea ebx, [ebx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    },
+    {
+      "start": 537022726,
+      "end": 537022736,
+      "bytes": "8d49008da42400000000",
+      "previous_address": "0x20025103",
+      "previous": "RET 0xc",
+      "following_aligned_entry": "0x20025110",
+      "decoded": [
+        "lea ecx, [ecx]",
+        "lea esp, [esp]"
+      ],
+      "direct_call_jump_or_data_references_into_run": 0
+    }
+  ]
+}

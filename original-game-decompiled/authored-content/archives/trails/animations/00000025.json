@@ -1,0 +1,88 @@
+{
+  "source": {
+    "type": "HCAn",
+    "id": 37,
+    "directory_type_order": 1,
+    "directory_member_order": 25,
+    "directory_entry_offset": 26727196,
+    "offset": 745277,
+    "size": 67,
+    "sha256": "de0543e06fea9d753d236428246ae668ff899a341b86f9b2bc6137a0c951f821",
+    "name": "critter_woodpecker",
+    "extracted_path": "original-game-decompiled/authored-content/archives/trails/members/HCAn_00000025.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+    "archive_sha256": "6d6e226c4dfc4587f51ac497cc2114d9e91e4d8b43a16676319b84bc563e7ea1"
+  },
+  "source_native_parser": "0x00451d30",
+  "source_native_event_dispatch": "0x00452f30",
+  "version": 2,
+  "default_frame_duration_ms": 66,
+  "default_depth": 175,
+  "flags": 1,
+  "image_origins": [
+    {
+      "x": 312,
+      "y": 220
+    },
+    {
+      "x": 312,
+      "y": 220
+    },
+    {
+      "x": 311,
+      "y": 221
+    }
+  ],
+  "sequences": [
+    {
+      "index": 0,
+      "flags": 0,
+      "frames": [
+        {
+          "index": 0,
+          "data_offset": 34,
+          "image_index": 1,
+          "flags": 2,
+          "duration_ms": 66,
+          "sequence_time_ms_without_external_changes": 0,
+          "notifies_owner": false,
+          "marks_sequence_complete": true,
+          "record_end_offset": 40
+        }
+      ],
+      "duration_ms_without_external_changes": 66
+    },
+    {
+      "index": 1,
+      "flags": 4,
+      "frames": [
+        {
+          "index": 0,
+          "data_offset": 46,
+          "image_index": 2,
+          "flags": 16,
+          "duration_ms": 66,
+          "sequence_time_ms_without_external_changes": 0,
+          "notifies_owner": false,
+          "marks_sequence_complete": false,
+          "sound_name": "woodpeck",
+          "record_end_offset": 61
+        },
+        {
+          "index": 1,
+          "data_offset": 61,
+          "image_index": 3,
+          "flags": 0,
+          "duration_ms": 66,
+          "sequence_time_ms_without_external_changes": 66,
+          "notifies_owner": false,
+          "marks_sequence_complete": false,
+          "record_end_offset": 67
+        }
+      ],
+      "duration_ms_without_external_changes": 132
+    }
+  ],
+  "parsed_bytes": 67,
+  "member_size": 67
+}

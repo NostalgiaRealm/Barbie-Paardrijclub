@@ -1,0 +1,159 @@
+{
+  "module": "d3drm16f_dll__0738af966c7d",
+  "source": "original/disc/DirectX/d3drm16f.dll",
+  "input_sha256": "0738af966c7d368f5a8358a1c099f7b9fc0e7b6518c8d1dfb0268036c5cc4c72",
+  "descriptors": [
+    {
+      "descriptor": 1414118810,
+      "name": "pow",
+      "arity": 2,
+      "table": 1414118826,
+      "count": 16,
+      "targets": [
+        1413829488,
+        1413829688,
+        1413834895,
+        1413829957,
+        1413829693,
+        1413829598,
+        1413834895,
+        1413829957,
+        1413834893,
+        1413834893,
+        1413834935,
+        1413834893,
+        1413829957,
+        1413829957,
+        1413834895,
+        1413829957
+      ],
+      "wrapper": 1413823472,
+      "dispatcher": 1413830139,
+      "dispatcher_name": "__ctrandisp2",
+      "header_hex": "03706f77000000000000000000021d00",
+      "proof": "MOV EDX selects Pascal-name/arity CRT descriptor then tail-jumps to named CRT trandisp helper; each 4**arity dispatch slot has an original HIGHLOW relocation to native executable bytes."
+    },
+    {
+      "descriptor": 1414118922,
+      "name": "log",
+      "arity": 1,
+      "table": 1414118938,
+      "count": 4,
+      "targets": [
+        1413829677,
+        1413829652,
+        1413834850,
+        1413829668
+      ],
+      "wrapper": 1413823482,
+      "dispatcher": 1413830523,
+      "dispatcher_name": "__ctrandisp1",
+      "header_hex": "036c6f67000000000000000000011a00",
+      "proof": "MOV EDX selects Pascal-name/arity CRT descriptor then tail-jumps to named CRT trandisp helper; each 4**arity dispatch slot has an original HIGHLOW relocation to native executable bytes."
+    },
+    {
+      "descriptor": 1414118890,
+      "name": "log10",
+      "arity": 1,
+      "table": 1414118906,
+      "count": 4,
+      "targets": [
+        1413829673,
+        1413829652,
+        1413834850,
+        1413829668
+      ],
+      "wrapper": 1413823492,
+      "dispatcher": 1413830523,
+      "dispatcher_name": "__ctrandisp1",
+      "header_hex": "056c6f67313000000000000000011b00",
+      "proof": "MOV EDX selects Pascal-name/arity CRT descriptor then tail-jumps to named CRT trandisp helper; each 4**arity dispatch slot has an original HIGHLOW relocation to native executable bytes."
+    },
+    {
+      "descriptor": 1414118954,
+      "name": "exp",
+      "arity": 1,
+      "table": 1414118970,
+      "count": 4,
+      "targets": [
+        1413829505,
+        1413834845,
+        1413834850,
+        1413829825
+      ],
+      "wrapper": 1413823499,
+      "dispatcher": 1413830523,
+      "dispatcher_name": "__ctrandisp1",
+      "header_hex": "03657870000000000000000000011400",
+      "proof": "MOV EDX selects Pascal-name/arity CRT descriptor then tail-jumps to named CRT trandisp helper; each 4**arity dispatch slot has an original HIGHLOW relocation to native executable bytes."
+    }
+  ],
+  "seeds": [
+    {
+      "address": 1413829488,
+      "name": "CRT_pow_case_0",
+      "descriptor": 1414118810,
+      "index": 0
+    },
+    {
+      "address": 1413829688,
+      "name": "CRT_pow_case_1",
+      "descriptor": 1414118810,
+      "index": 1
+    },
+    {
+      "address": 1413829957,
+      "name": "CRT_pow_case_15",
+      "descriptor": 1414118810,
+      "index": 15
+    },
+    {
+      "address": 1413829693,
+      "name": "CRT_pow_case_4",
+      "descriptor": 1414118810,
+      "index": 4
+    },
+    {
+      "address": 1413829598,
+      "name": "CRT_pow_case_5",
+      "descriptor": 1414118810,
+      "index": 5
+    },
+    {
+      "address": 1413829677,
+      "name": "CRT_log_case_0",
+      "descriptor": 1414118922,
+      "index": 0
+    },
+    {
+      "address": 1413829652,
+      "name": "CRT_log10_case_1",
+      "descriptor": 1414118890,
+      "index": 1
+    },
+    {
+      "address": 1413829668,
+      "name": "CRT_log10_case_3",
+      "descriptor": 1414118890,
+      "index": 3
+    },
+    {
+      "address": 1413829673,
+      "name": "CRT_log10_case_0",
+      "descriptor": 1414118890,
+      "index": 0
+    },
+    {
+      "address": 1413829505,
+      "name": "CRT_exp_case_0",
+      "descriptor": 1414118954,
+      "index": 0
+    },
+    {
+      "address": 1413829825,
+      "name": "CRT_exp_case_3",
+      "descriptor": 1414118954,
+      "index": 3
+    }
+  ]
+}

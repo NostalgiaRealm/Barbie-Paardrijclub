@@ -1,0 +1,3 @@
+start	end	kind	label	evidence
+20026859	2002685b	bytes	crt_alignment_20026859	Exact LEA ECX,[ECX] alignment after prior RET and before existing bounded compiler dispatch table at 2002685c. No original call or data pointer enters this identity instruction; its false function caused fabricated decoding into pointer cells.
+2001e36e	2001e36f	bytes	cpu_alignment_2001e36e	Exact MOV EDI,EDI identity alignment after RET at 2001e36d and before CPU-probe function 2001e370; no original call or data pointer enters it.

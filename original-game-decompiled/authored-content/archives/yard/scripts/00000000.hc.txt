@@ -1,0 +1,14 @@
+Reconstructed HC script 'intro' (analysis pseudocode)
+Source: original-game-decompiled/original/disc/Resources/yard.omt SCR/0; SHA-256 047fbe946fbcf4a2c7edd1bae818447e6255cca4821113c1b54aadca2320caff
+Types/branch targets derive from original v5 bytecode. Actions link to native handlers.
+Reachability and playback are not established by this disassembly.
+
+  delay_milliseconds(milliseconds=3400)  # opcode @000e, native 0x45b7a0
+  start_animation_sequence(wait=1, animation='barbieIntro', sequence=2)  # opcode @0020, native 0x45a88f
+  start_animation_sequence(wait=1, animation='barbieIntro', sequence=1)  # opcode @0032, native 0x45a88f
+  start_animation_sequence(wait=0, animation='barbieIntro', sequence=2)  # opcode @0044, native 0x45a88f
+  wait_for_sound(sound='DB04072')  # opcode @004a, native 0x45b399
+  play_sound(wait=0, sound='dismount', channel=-1, volume=-1, queue=0, preempt=0)  # opcode @006e, native 0x45b2fd
+  start_animation_sequence(wait=1, animation='barbieIntro', sequence=3)  # opcode @0080, native 0x45a88f
+  application_command_and_yield(name='stable')  # opcode @0086, native 0x45b7cc
+  END

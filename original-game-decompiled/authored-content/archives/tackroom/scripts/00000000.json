@@ -1,0 +1,143 @@
+{
+  "version": 5,
+  "code_start": 8,
+  "symbol_table_offset": 36,
+  "symbols": [
+    {
+      "index": 0,
+      "type": 1,
+      "name": "ScrollRight",
+      "offset": 40
+    },
+    {
+      "index": 1,
+      "type": 1,
+      "name": "tackTourEnded",
+      "offset": 63
+    }
+  ],
+  "parsed_bytes": 88,
+  "trailing_bytes": 0,
+  "trailing_hex": "",
+  "status": "all-opcode-boundaries-and-native-handlers-recovered; see native handlers for exact behavior",
+  "member": {
+    "type": "SCR ",
+    "id": 0,
+    "directory_type_order": 8,
+    "directory_member_order": 0,
+    "directory_entry_offset": 7985687,
+    "offset": 339824,
+    "size": 88,
+    "sha256": "8682dae7ae8a5390ac60b5e133b3e69aaf6bb4dfa39426a372c550914ca8c64f",
+    "name": "TackRoom",
+    "extracted_path": "original-game-decompiled/authored-content/archives/tackroom/members/SCR_00000000.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/tackroom.omt",
+    "archive_sha256": "84dab297d42cd3c3750ecf92626f3f4eb2b75e9c4b7e03bfa20d2c6a1f1c4025"
+  },
+  "instructions": [
+    {
+      "offset": 8,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": 750.0,
+      "raw_hex": "010000803b44"
+    },
+    {
+      "offset": 14,
+      "opcode": 95,
+      "label": "DELAY_MILLISECONDS",
+      "handler_address": "0x45b7a0",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "5f00"
+    },
+    {
+      "offset": 16,
+      "opcode": 3,
+      "label": "PUSH_SYMBOL_INDEX",
+      "handler_address": "0x459e1e",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 0,
+      "symbol": {
+        "index": 0,
+        "type": 1,
+        "name": "ScrollRight",
+        "offset": 40
+      },
+      "raw_hex": "03000000"
+    },
+    {
+      "offset": 20,
+      "opcode": 93,
+      "label": "SEND_EVENT_TO_OWNER",
+      "handler_address": "0x45b746",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "5d00"
+    },
+    {
+      "offset": 22,
+      "opcode": 1,
+      "label": "PUSH_FLOAT32",
+      "handler_address": "0x459db5",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 4,
+      "semantics_status": "named-from-native-instructions",
+      "float32": 1250.0,
+      "raw_hex": "010000409c44"
+    },
+    {
+      "offset": 28,
+      "opcode": 95,
+      "label": "DELAY_MILLISECONDS",
+      "handler_address": "0x45b7a0",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "5f00"
+    },
+    {
+      "offset": 30,
+      "opcode": 3,
+      "label": "PUSH_SYMBOL_INDEX",
+      "handler_address": "0x459e1e",
+      "dispatch_function": "0x459cf0",
+      "table_address": "0x459f14",
+      "operand_bytes": 2,
+      "semantics_status": "named-from-native-instructions",
+      "int16": 1,
+      "symbol": {
+        "index": 1,
+        "type": 1,
+        "name": "tackTourEnded",
+        "offset": 63
+      },
+      "raw_hex": "03000100"
+    },
+    {
+      "offset": 34,
+      "opcode": 93,
+      "label": "SEND_EVENT_TO_OWNER",
+      "handler_address": "0x45b746",
+      "dispatch_function": "0x45b560",
+      "table_address": "0x45ba64",
+      "operand_bytes": 0,
+      "semantics_status": "named-from-native-instructions",
+      "raw_hex": "5d00"
+    }
+  ]
+}

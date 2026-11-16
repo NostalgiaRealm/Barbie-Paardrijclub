@@ -1,0 +1,20 @@
+Reconstructed HC script 'dismount' (analysis pseudocode)
+Source: original-game-decompiled/original/disc/Resources/trails.omt SCR/12; SHA-256 be35cdd39ac30975843c9a7a283c44f4b76973ee5b8ebc09825e21b17a20c4c3
+Types/branch targets derive from original v5 bytecode. Actions link to native handlers.
+Reachability and playback are not established by this disassembly.
+
+  strvar['hMountRun'] = ''  # opcode @0010, native 0x45a591
+  var['fancy'] = 0  # opcode @001e, native 0x459f5f
+  send_event_to_owner(event='initHMountRun')  # opcode @0026, native 0x45b746
+  start_animation_sequence(wait=0, animation='bMountRun', sequence=5)  # opcode @0038, native 0x45a88f
+  if not (var['fancy']): goto L005c  # opcode @0042, native 0x459e72
+  start_animation_sequence(wait=0, animation='fancyMountRun', sequence=5)  # opcode @0054, native 0x45a88f
+  goto L005c  # opcode @005a, native 0x459eaf
+L005c:
+  start_animation_sequence(wait=0, animation=symbol[0:'hMountRun'], sequence=5)  # opcode @006c, native 0x45a88f
+  play_sound(wait=0, sound='dismount', channel=-1, volume=-1, queue=0, preempt=0)  # opcode @0090, native 0x45b2fd
+  delay_milliseconds(milliseconds=3500)  # opcode @0098, native 0x45b7a0
+  play_sound(wait=1, sound='breath', channel=-1, volume=-1, queue=0, preempt=0)  # opcode @00bc, native 0x45b2fd
+  delay_milliseconds(milliseconds=1000)  # opcode @00c4, native 0x45b7a0
+  play_sound(wait=1, sound='blow', channel=-1, volume=-1, queue=0, preempt=0)  # opcode @00e8, native 0x45b2fd
+  END

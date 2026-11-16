@@ -1,0 +1,23 @@
+{
+  "module_id": "decompress_dll__2ae4169f721b",
+  "source": "extracted/inno-complete/embedded/decompress.dll",
+  "source_sha256": "2ae4169f721beb389a661e6dbb18bc84ef38556af1f46807da9d87aec2a6f06f",
+  "dos_image_file_offset": 64,
+  "dos_entry_file_offset": 64,
+  "native_header_offset": 208,
+  "relocation_count": 0,
+  "header_cs": 0,
+  "header_ip": 0,
+  "header_ss": 0,
+  "header_sp": 184,
+  "code_size": 14,
+  "instruction_count": 7,
+  "code_sha256": "9aa2d7dfd1aababa3338bc0b1ddc0c68c9c1c5b94e32ab192f0b8dbb64827ece",
+  "preserved_stub_sha256": "9310007a1b73176051dbda2405ca05d1b227540031fae3d1404a9a5f636358d3",
+  "message_segment_offset": 14,
+  "message": "This program cannot be run in DOS mode.\r\r\n",
+  "message_terminator_segment_offset": 56,
+  "terminal_instruction": "INT21 AX=4c01",
+  "unresolved_code_paths": 0,
+  "reconstruction": "dos-stubs/decompress_dll__2ae4169f721b/reconstructed.c"
+}

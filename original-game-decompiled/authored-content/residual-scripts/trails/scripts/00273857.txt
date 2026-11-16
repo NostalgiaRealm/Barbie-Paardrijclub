@@ -1,0 +1,111 @@
+HC script v5: None
+Source: original-game-decompiled/original/disc/Resources/trails.omt SCR / None, offset 0x273857
+SHA-256: 7a27a40de22a3d93cd577f0a5e65876e1fed69d4de6f3ac9381af70f57fe5c29
+Reconstructed bytecode disassembly. Native opcode names are analyst labels.
+
+0008: PUSH_SYMBOL_INDEX 1 ('', type 1) ; handler 0x459e1e in 0x459cf0
+000c: PUSH_SYMBOL_INDEX 0 ('hAmbient', type 2) ; handler 0x459e1e in 0x459cf0
+0010: ASSIGN_STRING ; handler 0x45a591 in 0x45a570
+0012: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0014: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+001a: PUSH_SYMBOL_INDEX 2 ('fancy', type 0) ; handler 0x459e1e in 0x459cf0
+001e: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+0020: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0022: PUSH_SYMBOL_INDEX 3 ('initAmbient', type 1) ; handler 0x459e1e in 0x459cf0
+0026: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+0028: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+002e: PUSH_INT16 376 ; handler 0x459dda in 0x459cf0
+0032: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+0034: PUSH_FLOAT32 8 ; handler 0x459db5 in 0x459cf0
+003a: RANDOM_INTEGER_1_TO_N ; handler 0x45a12b in 0x459f40
+003c: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0042: SUBTRACT_FLOAT ; handler 0x459fd9 in 0x459f40
+0044: PUSH_SYMBOL_INDEX 4 ('r', type 0) ; handler 0x459e1e in 0x459cf0
+0048: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+004a: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+004c: LOAD_SYMBOL_FLOAT 4 ('r', type 0) ; handler 0x459df4 in 0x459cf0
+0050: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0056: EQUAL ; handler 0x45a1ea in 0x459f40
+0058: PUSH_INT16 206 ; handler 0x459dda in 0x459cf0
+005c: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+005e: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0064: PUSH_SYMBOL_INDEX 5 ('pants', type 1) ; handler 0x459e1e in 0x459cf0
+0068: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+006e: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+0074: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+007a: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0080: PLAY_SOUND ; handler 0x45b2fd in 0x45b200
+0082: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0088: PUSH_SYMBOL_INDEX 0 ('hAmbient', type 2) ; handler 0x459e1e in 0x459cf0
+008c: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0092: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+0094: LOAD_SYMBOL_FLOAT 2 ('fancy', type 0) ; handler 0x459df4 in 0x459cf0
+0098: PUSH_INT16 182 ; handler 0x459dda in 0x459cf0
+009c: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+009e: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00a4: PUSH_SYMBOL_INDEX 6 ('ambientFancy', type 1) ; handler 0x459e1e in 0x459cf0
+00a8: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00ae: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+00b0: PUSH_INT16 182 ; handler 0x459dda in 0x459cf0
+00b4: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+00b6: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+00bc: PUSH_SYMBOL_INDEX 7 ('ambientBarbie', type 1) ; handler 0x459e1e in 0x459cf0
+00c0: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00c6: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+00c8: PUSH_INT16 370 ; handler 0x459dda in 0x459cf0
+00cc: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+00ce: LOAD_SYMBOL_FLOAT 4 ('r', type 0) ; handler 0x459df4 in 0x459cf0
+00d2: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+00d8: EQUAL ; handler 0x45a1ea in 0x459f40
+00da: PUSH_INT16 300 ; handler 0x459dda in 0x459cf0
+00de: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+00e0: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00e6: PUSH_SYMBOL_INDEX 0 ('hAmbient', type 2) ; handler 0x459e1e in 0x459cf0
+00ea: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+00f0: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+00f2: LOAD_SYMBOL_FLOAT 2 ('fancy', type 0) ; handler 0x459df4 in 0x459cf0
+00f6: PUSH_INT16 276 ; handler 0x459dda in 0x459cf0
+00fa: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+00fc: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0102: PUSH_SYMBOL_INDEX 6 ('ambientFancy', type 1) ; handler 0x459e1e in 0x459cf0
+0106: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+010c: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+010e: PUSH_INT16 276 ; handler 0x459dda in 0x459cf0
+0112: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+0114: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+011a: PUSH_SYMBOL_INDEX 7 ('ambientBarbie', type 1) ; handler 0x459e1e in 0x459cf0
+011e: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0124: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+0126: PUSH_INT16 370 ; handler 0x459dda in 0x459cf0
+012a: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+012c: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0132: PUSH_SYMBOL_INDEX 0 ('hAmbient', type 2) ; handler 0x459e1e in 0x459cf0
+0136: PUSH_FLOAT32 2 ; handler 0x459db5 in 0x459cf0
+013c: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+013e: LOAD_SYMBOL_FLOAT 2 ('fancy', type 0) ; handler 0x459df4 in 0x459cf0
+0142: PUSH_INT16 352 ; handler 0x459dda in 0x459cf0
+0146: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+0148: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+014e: PUSH_SYMBOL_INDEX 6 ('ambientFancy', type 1) ; handler 0x459e1e in 0x459cf0
+0152: PUSH_FLOAT32 2 ; handler 0x459db5 in 0x459cf0
+0158: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+015a: PUSH_INT16 352 ; handler 0x459dda in 0x459cf0
+015e: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+0160: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0166: PUSH_SYMBOL_INDEX 7 ('ambientBarbie', type 1) ; handler 0x459e1e in 0x459cf0
+016a: PUSH_FLOAT32 2 ; handler 0x459db5 in 0x459cf0
+0170: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+0172: PUSH_INT16 40 ; handler 0x459dda in 0x459cf0
+0176: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+
+SYMBOL TABLE
+  0: type=2 name='hAmbient'
+  1: type=1 name=''
+  2: type=0 name='fancy'
+  3: type=1 name='initAmbient'
+  4: type=0 name='r'
+  5: type=1 name='pants'
+  6: type=1 name='ambientFancy'
+  7: type=1 name='ambientBarbie'
+
+Bytes after parsed symbol table: 0; preserved in JSON/raw member, not executed as part of declared bytecode.

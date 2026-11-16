@@ -1,0 +1,27 @@
+{
+  "uninstall_log_records": 59,
+  "uninstall_log_fully_decoded": true,
+  "inf_files": 33,
+  "inf_statements": 1328,
+  "manual_sha256": "8473eb14cc2427a4b6ee02da7a2ee9e977eca2a1199ee37797db98f07b38adbc",
+  "manual_checks": [
+    {
+      "command": [
+        "pdfinfo",
+        "-js"
+      ],
+      "output": "manual-javascript.txt",
+      "returncode": 0
+    },
+    {
+      "command": [
+        "pdfdetach",
+        "-list"
+      ],
+      "output": "manual-embedded-files.txt",
+      "returncode": 0
+    }
+  ],
+  "manual_has_no_javascript_or_embedded_files": true,
+  "winhelp_coverage": "winhelp/coverage.json (separate format-specific recovery)"
+}

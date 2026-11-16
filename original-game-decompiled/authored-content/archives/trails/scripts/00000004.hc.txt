@@ -1,0 +1,24 @@
+Reconstructed HC script 'RunRight' (analysis pseudocode)
+Source: original-game-decompiled/original/disc/Resources/trails.omt SCR/4; SHA-256 004f7aaa284ce714c7caf7df6714340a2177f4ecd527c5b85ac663cddc76e4d3
+Types/branch targets derive from original v5 bytecode. Actions link to native handlers.
+Reachability and playback are not established by this disassembly.
+
+  strvar['hTurnRight'] = ''  # opcode @0010, native 0x45a591
+  var['fancy'] = 0  # opcode @001e, native 0x459f5f
+  send_event_to_owner(event='initHTurnRight')  # opcode @0026, native 0x45b746
+  start_animation_sequence(wait=0, animation='bTurnRight', sequence=0)  # opcode @0038, native 0x45a88f
+  if not (var['fancy']): goto L005c  # opcode @0042, native 0x459e72
+  start_animation_sequence(wait=0, animation='fTurnRight', sequence=0)  # opcode @0054, native 0x45a88f
+  goto L005c  # opcode @005a, native 0x459eaf
+L005c:
+  start_animation_sequence(wait=0, animation=symbol[0:'hTurnRight'], sequence=0)  # opcode @006c, native 0x45a88f
+  var['r'] = random_integer_1_to_n(2)  # opcode @007a, native 0x459f5f
+  if not ((var['r'] == 1)): goto L009c  # opcode @008e, native 0x459e72
+  send_event_to_owner(event='voice dbe3033a')  # opcode @0094, native 0x45b746
+  goto L00a2  # opcode @009a, native 0x459eaf
+L009c:
+  send_event_to_owner(event='voice dbe3033b')  # opcode @00a0, native 0x45b746
+L00a2:
+  delay_milliseconds(milliseconds=1000)  # opcode @00a8, native 0x45b7a0
+  play_sound(wait=1, sound='road2', channel=-1, volume=-1, queue=0, preempt=0)  # opcode @00cc, native 0x45b2fd
+  END

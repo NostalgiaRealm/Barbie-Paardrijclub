@@ -1,0 +1,194 @@
+{
+  "source": {
+    "type": "SCR ",
+    "id": 3,
+    "directory_type_order": 7,
+    "directory_member_order": 3,
+    "directory_entry_offset": 26733292,
+    "offset": 1572576,
+    "size": 437,
+    "sha256": "10ce39de94cd9422386e468ac1c57d1bd414b5b6101dba286598cf86b8ba96f7",
+    "name": "PagerDelay",
+    "extracted_path": "original-game-decompiled/authored-content/archives/trails/members/SCR_00000003.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+    "archive_sha256": "6d6e226c4dfc4587f51ac497cc2114d9e91e4d8b43a16676319b84bc563e7ea1"
+  },
+  "statements": [
+    {
+      "offset": 18,
+      "text": "var['delay'] = 0",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 32,
+      "text": "var['talking'] = 0",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 46,
+      "text": "var['busy'] = 0",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 60,
+      "text": "var['first_time'] = 1",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 68,
+      "text": "send_event_to_owner(event='initPagerDelay')",
+      "handler": "0x45b746",
+      "details": {
+        "call": "send_event_to_owner",
+        "arguments": {
+          "event": {
+            "text": "'initPagerDelay'",
+            "literal": "initPagerDelay",
+            "symbol": {
+              "index": 4,
+              "type": 1,
+              "name": "initPagerDelay",
+              "offset": 283
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 94,
+      "text": "if not (((var['delay'] - 250) > 0)): goto L0074",
+      "handler": "0x459e72",
+      "details": null
+    },
+    {
+      "offset": 108,
+      "text": "delay_milliseconds(milliseconds=(var['delay'] - 250))",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "(var['delay'] - 250)",
+            "literal": null,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 114,
+      "text": "goto L0000",
+      "handler": "0x459eaf",
+      "details": null
+    },
+    {
+      "offset": 120,
+      "text": "delay_milliseconds(milliseconds=var['delay'])",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "var['delay']",
+            "literal": null,
+            "symbol": {
+              "index": 0,
+              "type": 0,
+              "name": "delay",
+              "offset": 227
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 148,
+      "text": "if not ((var['first_time'] or (var['talking'] or var['busy']))): goto L00b8",
+      "handler": "0x459e72",
+      "details": null
+    },
+    {
+      "offset": 160,
+      "text": "var['first_time'] = 0",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 170,
+      "text": "delay_milliseconds(milliseconds=250)",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "250",
+            "literal": 250.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 176,
+      "text": "send_event_to_owner(event='PagerOKToGo')",
+      "handler": "0x45b746",
+      "details": {
+        "call": "send_event_to_owner",
+        "arguments": {
+          "event": {
+            "text": "'PagerOKToGo'",
+            "literal": "PagerOKToGo",
+            "symbol": {
+              "index": 6,
+              "type": 1,
+              "name": "PagerOKToGo",
+              "offset": 188
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 182,
+      "text": "goto L0080",
+      "handler": "0x459eaf",
+      "details": null
+    }
+  ],
+  "branches": [
+    {
+      "from": 94,
+      "to": 116
+    },
+    {
+      "from": 114,
+      "to": 0
+    },
+    {
+      "from": 148,
+      "to": 184
+    },
+    {
+      "from": 182,
+      "to": 128
+    }
+  ],
+  "source_anomalies": [
+    {
+      "path": "original-game-decompiled/authored-content/archives/trails/scripts/00000003.json",
+      "source_sha256": "10ce39de94cd9422386e468ac1c57d1bd414b5b6101dba286598cf86b8ba96f7",
+      "branch": {
+        "from": 114,
+        "to": 0
+      },
+      "status": "original-bytecode-anomaly; decoded exactly, not repaired",
+      "evidence": "At member offset 0x6e opcode 2 pushes int16 zero; opcode 9 at 0x72 jumps to member offset 0 (the v5 header), not code offset 8. Native 0x459cf0 uses member-base-relative jumps. The header then supplies opcode 5 and unknown opcode 0; its default branch terminates execution. Native 0x432880 and 0x4331e0 start this script with nonzero delay; detailed runtime reachability remains unobserved."
+    }
+  ],
+  "max_linear_expression_stack": 3,
+  "analysis_status": "static expression reconstruction; no runtime execution"
+}

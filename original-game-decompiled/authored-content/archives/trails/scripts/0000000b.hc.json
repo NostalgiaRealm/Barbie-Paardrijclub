@@ -1,0 +1,162 @@
+{
+  "source": {
+    "type": "SCR ",
+    "id": 11,
+    "directory_type_order": 7,
+    "directory_member_order": 11,
+    "directory_entry_offset": 26733388,
+    "offset": 288145,
+    "size": 187,
+    "sha256": "f3632b46bfcda06ae2d6cac1894bfc8adfaf9f87f5bc75a1d8c5a0c7741c6fe1",
+    "name": "bridgeFrog",
+    "extracted_path": "original-game-decompiled/authored-content/archives/trails/members/SCR_0000000b.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+    "archive_sha256": "6d6e226c4dfc4587f51ac497cc2114d9e91e4d8b43a16676319b84bc563e7ea1"
+  },
+  "statements": [
+    {
+      "offset": 42,
+      "text": "play_sound(wait=0, sound='croak2', channel=-1, volume=-1, queue=0, preempt=0)",
+      "handler": "0x45b2fd",
+      "details": {
+        "call": "play_sound",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "sound": {
+            "text": "'croak2'",
+            "literal": "croak2",
+            "symbol": {
+              "index": 0,
+              "type": 1,
+              "name": "croak2",
+              "offset": 128
+            }
+          },
+          "channel": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "volume": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "queue": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "preempt": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 60,
+      "text": "start_animation_sequence(wait=1, animation='coinFrog', sequence=0)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'coinFrog'",
+            "literal": "coinFrog",
+            "symbol": {
+              "index": 1,
+              "type": 1,
+              "name": "coinFrog",
+              "offset": 108
+            }
+          },
+          "sequence": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 96,
+      "text": "play_sound(wait=1, sound='frogJump2', channel=-1, volume=-1, queue=0, preempt=0)",
+      "handler": "0x45b2fd",
+      "details": {
+        "call": "play_sound",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "sound": {
+            "text": "'frogJump2'",
+            "literal": "frogJump2",
+            "symbol": {
+              "index": 2,
+              "type": 1,
+              "name": "frogJump2",
+              "offset": 146
+            }
+          },
+          "channel": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "volume": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "queue": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "preempt": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 102,
+      "text": "application_command_and_yield(name='leapfrog')",
+      "handler": "0x45b7cc",
+      "details": {
+        "call": "application_command_and_yield",
+        "arguments": {
+          "name": {
+            "text": "'leapfrog'",
+            "literal": "leapfrog",
+            "symbol": {
+              "index": 3,
+              "type": 1,
+              "name": "leapfrog",
+              "offset": 167
+            }
+          }
+        }
+      }
+    }
+  ],
+  "branches": [],
+  "source_anomalies": [],
+  "max_linear_expression_stack": 6,
+  "analysis_status": "static expression reconstruction; no runtime execution"
+}

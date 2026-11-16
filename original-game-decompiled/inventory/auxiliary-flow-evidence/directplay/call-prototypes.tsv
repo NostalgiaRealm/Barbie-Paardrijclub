@@ -1,0 +1,4 @@
+owner	site	convention	result	args	evidence
+7005a110	7005a11c	__stdcall	void	p32,u32	Original RtlZeroMemory call pushes address and4 with no caller cleanup; later stack references require callee to pop8.
+7005a000	7005a01d	__stdcall	u32	u32,u32,p32	Original pushes arg3/arg2/arg1 then calls selected table+2c; next instruction plainRET, requiring callee pop12; resultEAX propagated to signed status test.
+7005a000	7005a026	__stdcall	u32	u32,u32,p32	Second branch of same three-argument function-table+2c contract; next instruction plainRET.

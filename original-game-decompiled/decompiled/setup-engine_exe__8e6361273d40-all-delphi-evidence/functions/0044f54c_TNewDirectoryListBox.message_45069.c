@@ -1,0 +1,18 @@
+
+/* ==== TNewDirectoryListBox.message_45069 @ 0044f54c ==== 
+ * signature: undefined __register TNewDirectoryListBox.message_45069(int * param_1)
+ * body: 0044f54c-0044f564
+ * note: Name source: TNewDirectoryListBox.message_45069
+ */
+
+/* Name source: TNewDirectoryListBox.message_45069 */
+
+void TNewDirectoryListBox_message_45069(int *param_1)
+
+{
+  FUN_0044ee54((int)param_1);
+  TWinControl_message_45069(param_1);
+  return;
+}
+
+

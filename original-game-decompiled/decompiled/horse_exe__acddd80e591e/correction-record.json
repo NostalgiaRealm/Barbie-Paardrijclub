@@ -1,0 +1,50 @@
+{
+  "tag": "whole-crt-copy-graphs",
+  "input_snapshots": [
+    {
+      "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/auxiliary-crt-copies/horse_exe__acddd80e591e/data.tsv",
+      "snapshot": "correction-inputs/data-0-data.tsv",
+      "sha256": "16ce4b8d086e10bafddf043465d511084f4d53bfa1714264953b98618f457437"
+    },
+    {
+      "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/auxiliary-crt-copies/horse_exe__acddd80e591e/join.tsv",
+      "snapshot": "correction-inputs/join-0-join.tsv",
+      "sha256": "478786c425d5a853b95302ccb7b3b8dd0a1436a85e7b45275f023e637cb038c3"
+    }
+  ],
+  "inputs": {
+    "call_prototypes": [],
+    "graph": [],
+    "manual_calls": [],
+    "jumps": [],
+    "data": [
+      "inventory/auxiliary-crt-copies/horse_exe__acddd80e591e/data.tsv"
+    ],
+    "code": [],
+    "seeds": null
+  },
+  "log": "logs/ghidra/horse_exe__acddd80e591e.whole-crt-copy-graphs.log",
+  "summary": {
+    "program": "Horse.exe",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "windows",
+    "image_base": "00400000",
+    "ghidra_version": "12.1.4",
+    "functions": 316,
+    "decompiled": 316,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 205,
+    "instructions": 16100,
+    "executable_bytes": 49152,
+    "executable_bytes_without_instructions": 3289,
+    "gap_padding_bytes": 2627,
+    "gap_defined_data_bytes": 244,
+    "gap_ambiguous_bytes": 12,
+    "instruction_bytes_outside_functions": 4,
+    "unreachable_after_noreturn_regions": 0,
+    "unreachable_after_noreturn_bytes": 0,
+    "error_bookmarks": 9
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "tag": "native-dsound-abi",
+  "input_snapshots": [
+    {
+      "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/auxiliary-output-abis/dxsetup-dsound-calls.tsv",
+      "snapshot": "correction-inputs/call-prototypes-0-dxsetup-dsound-calls.tsv",
+      "sha256": "2929f7b541cf3ce355c7e4ddad88e3d359182803c0f7f820eaf89f507ccf5900"
+    }
+  ],
+  "inputs": {
+    "call_prototypes": [
+      "inventory/auxiliary-output-abis/dxsetup-dsound-calls.tsv"
+    ],
+    "graph": [],
+    "manual_calls": [],
+    "jumps": [],
+    "data": [],
+    "code": [],
+    "seeds": null
+  },
+  "log": "logs/ghidra/dxsetup_exe__b898b864fea6.native-dsound-abi.log",
+  "summary": {
+    "program": "dxsetup.exe",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "windows",
+    "image_base": "00400000",
+    "ghidra_version": "12.1.4",
+    "functions": 156,
+    "decompiled": 156,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 1746,
+    "instructions": 5306,
+    "executable_bytes": 16384,
+    "executable_bytes_without_instructions": 818,
+    "gap_padding_bytes": 737,
+    "gap_defined_data_bytes": 81,
+    "gap_ambiguous_bytes": 0,
+    "instruction_bytes_outside_functions": 7,
+    "unreachable_after_noreturn_regions": 0,
+    "unreachable_after_noreturn_bytes": 0,
+    "error_bookmarks": 1
+  }
+}

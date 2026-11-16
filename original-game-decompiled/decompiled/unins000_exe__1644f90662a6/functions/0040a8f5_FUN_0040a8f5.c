@@ -1,0 +1,395 @@
+
+/* ==== FUN_0040a8f5 @ 0040a8f5 ==== 
+ * signature: undefined __register FUN_0040a8f5(void)
+ * body: 0040a8f5-0040aa24
+ */
+
+void FUN_0040a8f5(void)
+
+{
+  ushort uVar1;
+  char *pcVar2;
+  char cVar3;
+  uint uVar4;
+  int iVar5;
+  undefined4 uVar6;
+  LPCSTR lpPathName;
+  LSTATUS LVar7;
+  undefined4 uVar8;
+  undefined *dwItem1;
+  undefined4 extraout_ECX;
+  int extraout_ECX_00;
+  int extraout_ECX_01;
+  int extraout_ECX_02;
+  int extraout_ECX_03;
+  int extraout_ECX_04;
+  int extraout_ECX_05;
+  HKEY extraout_ECX_06;
+  HKEY extraout_ECX_07;
+  HKEY extraout_ECX_08;
+  HKEY extraout_ECX_09;
+  HKEY extraout_ECX_10;
+  HKEY extraout_ECX_11;
+  HKEY extraout_ECX_12;
+  HKEY extraout_ECX_13;
+  HKEY pHVar9;
+  undefined4 extraout_EDX;
+  undefined4 extraout_EDX_00;
+  undefined4 extraout_EDX_01;
+  undefined4 extraout_EDX_02;
+  undefined4 extraout_EDX_03;
+  undefined4 extraout_EDX_04;
+  undefined4 extraout_EDX_05;
+  undefined4 extraout_EDX_06;
+  undefined4 extraout_EDX_07;
+  int *piVar10;
+  int iVar11;
+  int unaff_EBP;
+  INT IVar12;
+  undefined4 *in_FS_OFFSET;
+  bool bVar13;
+  undefined1 uVar14;
+  undefined4 in_stack_00000000;
+  LPCVOID dwItem2;
+  code *pcStack00000008;
+  LPDWORD pDVar15;
+  
+  piVar10 = (int *)(*(int *)(unaff_EBP + -8) + 0xc);
+  *piVar10 = *piVar10 + -1;
+  uVar8 = **(undefined4 **)(unaff_EBP + -0x78);
+  FUN_004025a4(*(int *)(unaff_EBP + -0x78));
+  *(undefined4 *)(unaff_EBP + -0x78) = uVar8;
+  *(undefined4 *)(*(int *)(unaff_EBP + -8) + 8) = *(undefined4 *)(unaff_EBP + -0x78);
+  if (*(int *)(unaff_EBP + -0x78) == 0) {
+    *(undefined4 *)(*(int *)(unaff_EBP + -8) + 4) = 0;
+    (**(code **)(**(int **)(unaff_EBP + -8) + 8))
+              (*(int **)(unaff_EBP + -8),*(undefined4 *)(unaff_EBP + -0x74),
+               *(undefined4 *)(*(int *)(unaff_EBP + -8) + 0xc));
+    if (*(char *)(unaff_EBP + -0x62) != '\0') {
+      ImportThunk_0040721c(0x8000000,0,(LPCVOID)0x0,(LPCVOID)0x0);
+    }
+    if (*(int *)(unaff_EBP + -0x60) != 0) {
+      (**(code **)(unaff_EBP + -0x60))();
+      iVar11 = *(int *)(*(int *)(unaff_EBP + -0x6c) + 8);
+      if (-1 < iVar11 + -1) {
+        *(undefined4 *)(unaff_EBP + -0x80) = 0;
+        do {
+          FUN_00409848(*(int *)(unaff_EBP + -0x6c),*(int *)(unaff_EBP + -0x80),
+                       (int *)(unaff_EBP + -0x88));
+          FUN_00409b40(*(uint **)(unaff_EBP + -0x88),*(int *)(unaff_EBP + -0x70),0);
+          *(int *)(unaff_EBP + -0x80) = *(int *)(unaff_EBP + -0x80) + 1;
+          iVar11 = iVar11 + -1;
+        } while (iVar11 != 0);
+      }
+    }
+    *in_FS_OFFSET = in_stack_00000000;
+    pcStack00000008 = FUN_0040aa2f;
+    TObject_Free(*(int **)(unaff_EBP + -0x6c));
+    TObject_Free(*(int **)(unaff_EBP + -0x70));
+    iVar11 = *(int *)(*(int *)(unaff_EBP + -0xc) + 8);
+    if (-1 < iVar11 + -1) {
+      *(undefined4 *)(unaff_EBP + -0x80) = 0;
+      do {
+        FUN_00409848(*(int *)(unaff_EBP + -0xc),*(int *)(unaff_EBP + -0x80),
+                     (int *)(unaff_EBP + -0x88));
+        uVar8 = FUN_004072d0(*(LPCSTR *)(unaff_EBP + -0x88));
+        if ((char)uVar8 != '\0') {
+          dwItem2 = (LPCVOID)0x0;
+          FUN_00409848(*(int *)(unaff_EBP + -0xc),*(int *)(unaff_EBP + -0x80),
+                       (int *)(unaff_EBP + -0x88));
+          dwItem1 = FUN_004034b0(*(undefined **)(unaff_EBP + -0x88));
+          ImportThunk_0040721c(0x1000,0x1001,dwItem1,dwItem2);
+        }
+        *(int *)(unaff_EBP + -0x80) = *(int *)(unaff_EBP + -0x80) + 1;
+        iVar11 = iVar11 + -1;
+      } while (iVar11 != 0);
+    }
+    TObject_Free(*(int **)(unaff_EBP + -0x68));
+    TObject_Free(*(int **)(unaff_EBP + -0xc));
+    return;
+  }
+  (**(code **)(**(int **)(unaff_EBP + -8) + 8))
+            (*(int **)(unaff_EBP + -8),*(undefined4 *)(unaff_EBP + -0x74),
+             *(undefined4 *)(*(int *)(unaff_EBP + -8) + 0xc));
+  iVar11 = unaff_EBP;
+  FUN_0040a124(*(int *)(unaff_EBP + -0x78),extraout_EDX,extraout_ECX,unaff_EBP);
+  uVar8 = 0;
+  pDVar15 = (LPDWORD)*in_FS_OFFSET;
+  *in_FS_OFFSET = &stack0xfffffff4;
+  uVar1 = *(ushort *)(*(int *)(unaff_EBP + -0x78) + 0x10);
+  uVar4 = (uint)uVar1;
+  if (uVar4 < 0x87) {
+    if (uVar4 == 0x86) {
+      iVar11 = FUN_00407900(*(HKEY *)(*(int *)(unaff_EBP + -0x78) + 8),
+                            *(LPCSTR *)(unaff_EBP + -0x5c));
+      if ((iVar11 != 0) && (iVar11 != 2)) {
+        *(undefined1 *)(unaff_EBP + -0x61) = 0;
+      }
+      goto LAB_0040a8b5;
+    }
+    if (uVar4 < 0x83) {
+      if (uVar4 == 0x82) {
+        FUN_0040320c((int *)(unaff_EBP + -0x7c),*(int *)(unaff_EBP + -0x30));
+        if ((*(char *)(unaff_EBP + -1) != '\0') ||
+           (pHVar9 = extraout_ECX_06, *(int *)(unaff_EBP + -0x7c) == 0)) {
+          FUN_0040320c((int *)(unaff_EBP + -0x7c),*(int *)(unaff_EBP + -0x34));
+          pHVar9 = extraout_ECX_07;
+        }
+        if ((*(char *)(unaff_EBP + -1) == '\0') &&
+           ((*(byte *)(*(int *)(unaff_EBP + -0x78) + 8) & 1) != 0)) {
+          uVar14 = (*(byte *)(*(int *)(unaff_EBP + -0x78) + 8) & 8) == 0;
+          if (!(bool)uVar14) {
+            FUN_00408d50(*(undefined **)(unaff_EBP + -0x34));
+          }
+          FUN_004033fc(*(uint **)(unaff_EBP + -0x7c),*(uint **)(unaff_EBP + -0x34));
+          if (!(bool)uVar14) {
+            uVar4 = *(uint *)(*(int *)(unaff_EBP + -0x78) + 8);
+            cVar3 = FUN_00409f60(*(LPCSTR *)(unaff_EBP + -0x7c),(uVar4 & 0x20) != 0,
+                                 (uVar4 & 0x80) != 0,(uVar4 & 0x100) != 0,unaff_EBP);
+            if (cVar3 == '\0') {
+              *(undefined1 *)(unaff_EBP + -0x61) = 0;
+            }
+          }
+          goto LAB_0040a8b5;
+        }
+        if ((*(byte *)(*(int *)(unaff_EBP + -0x78) + 8) & 8) != 0) {
+          cVar3 = FUN_00408d50(*(undefined **)(unaff_EBP + -0x34));
+          if (cVar3 == '\0') goto LAB_0040a8b5;
+          uVar8 = FUN_004072bc(*(LPCSTR *)(unaff_EBP + -0x7c));
+          bVar13 = (char)uVar8 == '\0';
+          if ((bVar13) ||
+             ((FUN_004033fc(*(uint **)(unaff_EBP + -0x7c),*(uint **)(unaff_EBP + -0x34)),
+              pHVar9 = extraout_ECX_08, bVar13 &&
+              (cVar3 = (**(code **)**(undefined4 **)(unaff_EBP + -8))
+                                 (*(undefined4 **)(unaff_EBP + -8),
+                                  *(undefined4 *)(unaff_EBP + -0x34)), pHVar9 = extraout_ECX_09,
+              cVar3 == '\0')))) goto LAB_0040a8b5;
+        }
+        bVar13 = (*(byte *)(*(int *)(unaff_EBP + -0x78) + 8) & 0x10) == 0;
+        if ((!bVar13) &&
+           (FUN_004033fc(*(uint **)(unaff_EBP + -0x7c),*(uint **)(unaff_EBP + -0x34)),
+           pHVar9 = extraout_ECX_10, bVar13)) {
+          FUN_00409560(*(LPCSTR *)(unaff_EBP + -0x34),'\x01');
+          pHVar9 = extraout_ECX_11;
+        }
+        bVar13 = (*(byte *)(*(int *)(unaff_EBP + -0x78) + 8) & 0x40) == 0;
+        if ((!bVar13) &&
+           (FUN_004033fc(*(uint **)(unaff_EBP + -0x7c),*(uint **)(unaff_EBP + -0x34)),
+           pHVar9 = extraout_ECX_12, bVar13)) {
+          FUN_004098c8(*(undefined **)(unaff_EBP + -0x34));
+          pHVar9 = extraout_ECX_13;
+        }
+        if ((*(byte *)(*(int *)(unaff_EBP + -0x78) + 8) & 4) != 0) {
+          FUN_004096dc(*(undefined **)(unaff_EBP + -0x2c),*(undefined **)(unaff_EBP + -0x28),pHVar9)
+          ;
+        }
+        if ((*(char *)(unaff_EBP + -1) != '\0') ||
+           ((*(byte *)(*(int *)(unaff_EBP + -0x78) + 8) & 2) == 0)) {
+          uVar4 = *(uint *)(*(int *)(unaff_EBP + -0x78) + 8);
+          cVar3 = FUN_00409f60(*(LPCSTR *)(unaff_EBP + -0x7c),(uVar4 & 0x20) != 0,
+                               (uVar4 & 0x80) != 0,(uVar4 & 0x100) != 0,unaff_EBP);
+          if (cVar3 == '\0') {
+            *(undefined1 *)(unaff_EBP + -0x61) = 0;
+          }
+        }
+        goto LAB_0040a8b5;
+      }
+      if (uVar4 == 1) {
+        FUN_0040320c((int *)(unaff_EBP + -0x8c),0x40aa80);
+        FUN_004032f4((int *)(unaff_EBP + -0x8c),*(undefined4 **)(unaff_EBP + -0x34));
+        FUN_00407fa8(0xa9,*(undefined4 *)(unaff_EBP + -0x8c),(int *)(unaff_EBP + -0x88));
+        iVar11 = FUN_004061c0(0x404e50,CONCAT31((int3)((uint)extraout_EDX_00 >> 8),1),
+                              *(undefined4 **)(unaff_EBP + -0x88));
+        FUN_00402e94(iVar11);
+        goto LAB_0040a8b5;
+      }
+      if (uVar4 - 0x10 < 2) goto LAB_0040a8b5;
+      if (uVar4 == 0x80) {
+        if (*(char *)(unaff_EBP + -1) != '\0') {
+          piVar10 = *(int **)(unaff_EBP + -0x78);
+          do {
+            if ((short)piVar10[4] == 0x80) {
+              *(undefined2 *)(piVar10 + 4) = 0xfff0;
+              FUN_0040a124((int)piVar10,uVar8,iVar11,unaff_EBP);
+              if ((*(int *)(unaff_EBP + -0x28) == 0) ||
+                 (iVar5 = FUN_00409864(*(int *)(unaff_EBP + -0x68),*(uint **)(unaff_EBP + -0x28)),
+                 iVar11 = extraout_ECX_00, uVar8 = extraout_EDX_01, iVar5 == -1)) {
+                IVar12 = 1;
+                uVar4 = piVar10[2];
+                if ((uVar4 & 8) == 0) {
+                  if ((uVar4 & 0x10) == 0) {
+                    if ((uVar4 & 0x40) != 0) {
+                      IVar12 = 0;
+                    }
+                  }
+                  else {
+                    IVar12 = 3;
+                  }
+                }
+                else {
+                  IVar12 = 7;
+                }
+                if ((uVar4 & 4) == 0) {
+                  if (((*(byte *)(piVar10 + 2) & 0x20) == 0) ||
+                     (uVar6 = FUN_004072bc(*(LPCSTR *)(unaff_EBP + -0x34)), iVar11 = extraout_ECX_01
+                     , uVar8 = extraout_EDX_02, (char)uVar6 != '\0')) {
+                    pDVar15 = (LPDWORD)(unaff_EBP + -0x80);
+                    cVar3 = FUN_00409028(*(LPCSTR *)(unaff_EBP + -0x34),*(int *)(unaff_EBP + -0x30),
+                                         *(undefined **)(unaff_EBP + -0x2c),pDVar15,FUN_00409e38,
+                                         (WORD)IVar12,(piVar10[2] & 2U) != 0,(piVar10[2] & 1U) == 0)
+                    ;
+                    iVar11 = extraout_ECX_02;
+                    uVar8 = extraout_EDX_03;
+                    if (cVar3 == '\0') {
+                      *(undefined1 *)(unaff_EBP + -0x61) = 0;
+                    }
+                  }
+                }
+                else if (((*(byte *)(piVar10 + 2) & 0x20) == 0) ||
+                        (uVar6 = FUN_004072e4(*(LPCSTR *)(unaff_EBP + -0x34)),
+                        iVar11 = extraout_ECX_03, uVar8 = extraout_EDX_04, (char)uVar6 != '\0')) {
+                  pDVar15 = (LPDWORD)(unaff_EBP + -0x80);
+                  cVar3 = FUN_004092c0(*(LPCSTR *)(unaff_EBP + -0x34),
+                                       *(undefined **)(unaff_EBP + -0x30),
+                                       *(undefined **)(unaff_EBP + -0x2c),pDVar15,IVar12);
+                  iVar11 = extraout_ECX_04;
+                  uVar8 = extraout_EDX_05;
+                  if (cVar3 == '\0') {
+                    *(undefined1 *)(unaff_EBP + -0x61) = 0;
+                  }
+                }
+                if (*(int *)(unaff_EBP + -0x28) != 0) {
+                  FUN_00409794(*(int *)(unaff_EBP + -0x68),*(undefined4 **)(unaff_EBP + -0x28));
+                  iVar11 = extraout_ECX_05;
+                  uVar8 = extraout_EDX_06;
+                }
+              }
+            }
+            piVar10 = (int *)*piVar10;
+          } while (piVar10 != (int *)0x0);
+        }
+        goto LAB_0040a8b5;
+      }
+      if (uVar4 == 0x81) {
+        if ((*(char *)(unaff_EBP + -1) != '\0') ||
+           ((*(byte *)(*(int *)(unaff_EBP + -0x78) + 8) & 1) == 0)) {
+          FUN_00407638((int *)(unaff_EBP + -0x88));
+          lpPathName = FUN_004034b0(*(undefined **)(unaff_EBP + -0x88));
+          ImportThunk_00404bcc(lpPathName);
+          uVar4 = *(uint *)(*(int *)(unaff_EBP + -0x78) + 8);
+          cVar3 = FUN_00408b24(*(LPCSTR *)(unaff_EBP + -0x34),(uVar4 & 2) != 0,(uVar4 & 4) != 0,
+                               unaff_EBP + -0x70,FUN_00409e24,(uVar4 & 8) != 0);
+          if ((cVar3 != '\0') &&
+             ((uVar4 = *(uint *)(*(int *)(unaff_EBP + -0x78) + 8), (uVar4 & 2) != 0 &&
+              ((uVar4 & 0x10) != 0)))) {
+            ImportThunk_0040721c(0x10,1,*(LPCVOID *)(unaff_EBP + -0x5c),(LPCVOID)0x0);
+            FUN_0040709c(*(LPCSTR *)(unaff_EBP + -0x34),(int *)(unaff_EBP + -0x8c));
+            FUN_00407540(*(LPCSTR *)(unaff_EBP + -0x8c),(int *)(unaff_EBP + -0x88));
+            FUN_004097c4(*(int *)(unaff_EBP + -0xc),*(uint **)(unaff_EBP + -0x88));
+          }
+        }
+        goto LAB_0040a8b5;
+      }
+    }
+    else {
+      if (uVar4 == 0x83) goto LAB_0040a8b5;
+      if (uVar4 == 0x84) {
+        pcVar2 = *(char **)(unaff_EBP + -0x5c);
+        FUN_00402824((char *)(unaff_EBP + -0x18c),pcVar2);
+        uVar4 = *(byte *)(unaff_EBP + -0x18c) + 1;
+        bVar13 = uVar4 == 0;
+        FUN_004026d4((int *)(unaff_EBP + -0x18c),(int *)(DelphiData_0040aa78 + 0x18),uVar4);
+        if (bVar13) {
+          ImportThunk_00404c0c
+                    (*(LPCSTR *)(unaff_EBP + -0x58),*(LPCSTR *)(unaff_EBP + -0x54),(LPCSTR)0x0);
+        }
+        else {
+          ImportThunk_00404c04
+                    (*(LPCSTR *)(unaff_EBP + -0x58),*(LPCSTR *)(unaff_EBP + -0x54),(LPCSTR)0x0,
+                     pcVar2);
+        }
+        goto LAB_0040a8b5;
+      }
+      if (uVar4 == 0x85) {
+        if (((*(byte *)(*(int *)(unaff_EBP + -0x78) + 8) & 1) == 0) ||
+           (bVar13 = FUN_00409cc4(*(LPCSTR *)(unaff_EBP + -0x58),*(LPCSTR *)(unaff_EBP + -0x5c)),
+           bVar13)) {
+          pcVar2 = *(char **)(unaff_EBP + -0x5c);
+          FUN_00402824((char *)(unaff_EBP + -0x18c),pcVar2);
+          uVar4 = *(byte *)(unaff_EBP + -0x18c) + 1;
+          bVar13 = uVar4 == 0;
+          FUN_004026d4((int *)(unaff_EBP + -0x18c),(int *)(DelphiData_0040aa78 + 0x18),uVar4);
+          if (bVar13) {
+            ImportThunk_00404c0c(*(LPCSTR *)(unaff_EBP + -0x58),(LPCSTR)0x0,(LPCSTR)0x0);
+          }
+          else {
+            ImportThunk_00404c04(*(LPCSTR *)(unaff_EBP + -0x58),(LPCSTR)0x0,(LPCSTR)0x0,pcVar2);
+          }
+        }
+        goto LAB_0040a8b5;
+      }
+    }
+  }
+  else if (uVar4 < 0x8b) {
+    if (uVar4 == 0x8a) {
+      FUN_00408d50(*(undefined **)(unaff_EBP + -0x34));
+      goto LAB_0040a8b5;
+    }
+    if (uVar4 == 0x87) {
+      LVar7 = ImportThunk_00404a54
+                        (*(HKEY *)(*(int *)(unaff_EBP + -0x78) + 8),*(LPCSTR *)(unaff_EBP + -0x5c),0
+                         ,2,(PHKEY)(unaff_EBP + -0x84));
+      if (LVar7 == 0) {
+        LVar7 = ImportThunk_00404a6c
+                          (*(HKEY *)(unaff_EBP + -0x84),*(LPCSTR *)(unaff_EBP + -0x58),0,1,
+                           &DAT_0040d23c,1);
+        if (LVar7 != 0) {
+          *(undefined1 *)(unaff_EBP + -0x61) = 0;
+        }
+        ImportThunk_00404a24(*(HKEY *)(unaff_EBP + -0x84));
+      }
+      goto LAB_0040a8b5;
+    }
+    if (uVar4 == 0x88) {
+      LVar7 = FUN_00407a00(*(HKEY *)(*(int *)(unaff_EBP + -0x78) + 8),*(LPCSTR *)(unaff_EBP + -0x5c)
+                          );
+      if (((LVar7 != 0) && (LVar7 != 2)) && (LVar7 != 0x91)) {
+        *(undefined1 *)(unaff_EBP + -0x61) = 0;
+      }
+      goto LAB_0040a8b5;
+    }
+    if (uVar4 == 0x89) {
+      LVar7 = ImportThunk_00404a54
+                        (*(HKEY *)(*(int *)(unaff_EBP + -0x78) + 8),*(LPCSTR *)(unaff_EBP + -0x5c),0
+                         ,3,(PHKEY)(unaff_EBP + -0x84));
+      if (((LVar7 == 0) &&
+          (bVar13 = FUN_00407880(*(HKEY *)(unaff_EBP + -0x84),*(LPCSTR *)(unaff_EBP + -0x58)),
+          bVar13)) &&
+         (LVar7 = ImportThunk_00404a3c(*(HKEY *)(unaff_EBP + -0x84),*(LPCSTR *)(unaff_EBP + -0x58)),
+         LVar7 != 0)) {
+        *(undefined1 *)(unaff_EBP + -0x61) = 0;
+      }
+      goto LAB_0040a8b5;
+    }
+  }
+  else {
+    if (uVar4 == 0x8b) {
+      *(undefined1 *)(unaff_EBP + -0x62) = 1;
+      goto LAB_0040a8b5;
+    }
+    if ((uVar4 == 0x8c) || (uVar4 == 0xfff0)) goto LAB_0040a8b5;
+  }
+  *(uint *)(unaff_EBP + -0x194) = (uint)uVar1;
+  *(undefined1 *)(unaff_EBP + -400) = 0;
+  FUN_00405aa4(DelphiData_0040aa78 + 0x24,unaff_EBP + -0x194,0,(int *)(unaff_EBP + -0x8c));
+  FUN_00407fa8(0xa9,*(undefined4 *)(unaff_EBP + -0x8c),(int *)(unaff_EBP + -0x88));
+  iVar11 = FUN_004061c0(0x404e50,CONCAT31((int3)((uint)extraout_EDX_07 >> 8),1),
+                        *(undefined4 **)(unaff_EBP + -0x88));
+  FUN_00402e94(iVar11);
+LAB_0040a8b5:
+  *in_FS_OFFSET = pDVar15;
+  FUN_0040a8f5();
+  return;
+}
+
+

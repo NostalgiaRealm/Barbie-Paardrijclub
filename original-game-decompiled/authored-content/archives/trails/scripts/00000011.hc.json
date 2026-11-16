@@ -1,0 +1,330 @@
+{
+  "source": {
+    "type": "SCR ",
+    "id": 17,
+    "directory_type_order": 7,
+    "directory_member_order": 17,
+    "directory_entry_offset": 26733460,
+    "offset": 1612057,
+    "size": 410,
+    "sha256": "f973272ff2387a9853c18db50ed277c1b26134f234abe3a93eff56925d175a92",
+    "name": "mount",
+    "extracted_path": "original-game-decompiled/authored-content/archives/trails/members/SCR_00000011.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+    "archive_sha256": "6d6e226c4dfc4587f51ac497cc2114d9e91e4d8b43a16676319b84bc563e7ea1"
+  },
+  "statements": [
+    {
+      "offset": 16,
+      "text": "strvar['hMountRun'] = ''",
+      "handler": "0x45a591",
+      "details": null
+    },
+    {
+      "offset": 30,
+      "text": "var['fancy'] = 0",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 38,
+      "text": "send_event_to_owner(event='initHMountRun')",
+      "handler": "0x45b746",
+      "details": {
+        "call": "send_event_to_owner",
+        "arguments": {
+          "event": {
+            "text": "'initHMountRun'",
+            "literal": "initHMountRun",
+            "symbol": {
+              "index": 3,
+              "type": 1,
+              "name": "initHMountRun",
+              "offset": 368
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 56,
+      "text": "start_animation_sequence(wait=0, animation='bMountRun', sequence=0)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'bMountRun'",
+            "literal": "bMountRun",
+            "symbol": {
+              "index": 4,
+              "type": 1,
+              "name": "bMountRun",
+              "offset": 250
+            }
+          },
+          "sequence": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 74,
+      "text": "start_animation_sequence(wait=0, animation=symbol[0:'hMountRun'], sequence=0)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "symbol[0:'hMountRun']",
+            "literal": null,
+            "symbol": {
+              "index": 0,
+              "type": 2,
+              "name": "hMountRun",
+              "offset": 347
+            }
+          },
+          "sequence": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 84,
+      "text": "if not (var['fancy']): goto L006e",
+      "handler": "0x459e72",
+      "details": null
+    },
+    {
+      "offset": 102,
+      "text": "start_animation_sequence(wait=0, animation='fancyMountRun', sequence=0)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'fancyMountRun'",
+            "literal": "fancyMountRun",
+            "symbol": {
+              "index": 5,
+              "type": 1,
+              "name": "fancyMountRun",
+              "offset": 322
+            }
+          },
+          "sequence": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 108,
+      "text": "goto L006e",
+      "handler": "0x459eaf",
+      "details": null
+    },
+    {
+      "offset": 144,
+      "text": "play_sound(wait=0, sound='mount', channel=-1, volume=-1, queue=0, preempt=0)",
+      "handler": "0x45b2fd",
+      "details": {
+        "call": "play_sound",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "sound": {
+            "text": "'mount'",
+            "literal": "mount",
+            "symbol": {
+              "index": 6,
+              "type": 1,
+              "name": "mount",
+              "offset": 393
+            }
+          },
+          "channel": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "volume": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "queue": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "preempt": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 152,
+      "text": "delay_milliseconds(milliseconds=3500)",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "3500",
+            "literal": 3500.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 188,
+      "text": "play_sound(wait=1, sound='breath', channel=-1, volume=-1, queue=0, preempt=0)",
+      "handler": "0x45b2fd",
+      "details": {
+        "call": "play_sound",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "sound": {
+            "text": "'breath'",
+            "literal": "breath",
+            "symbol": {
+              "index": 7,
+              "type": 1,
+              "name": "breath",
+              "offset": 287
+            }
+          },
+          "channel": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "volume": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "queue": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "preempt": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 196,
+      "text": "delay_milliseconds(milliseconds=1000)",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "1000",
+            "literal": 1000.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 232,
+      "text": "play_sound(wait=1, sound='blow', channel=-1, volume=-1, queue=0, preempt=0)",
+      "handler": "0x45b2fd",
+      "details": {
+        "call": "play_sound",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "sound": {
+            "text": "'blow'",
+            "literal": "blow",
+            "symbol": {
+              "index": 8,
+              "type": 1,
+              "name": "blow",
+              "offset": 271
+            }
+          },
+          "channel": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "volume": {
+            "text": "-1",
+            "literal": -1.0,
+            "symbol": null
+          },
+          "queue": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "preempt": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    }
+  ],
+  "branches": [
+    {
+      "from": 84,
+      "to": 110
+    },
+    {
+      "from": 108,
+      "to": 110
+    }
+  ],
+  "source_anomalies": [],
+  "max_linear_expression_stack": 6,
+  "analysis_status": "static expression reconstruction; no runtime execution"
+}

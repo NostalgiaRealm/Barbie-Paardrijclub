@@ -1,0 +1,23 @@
+{
+  "module_id": "brc_exe__8ee045a38189",
+  "source": "original/disc/brc.exe",
+  "source_sha256": "8ee045a381892bb0d9777b55aacd5e5894ef8110fad609204d6450d70e604782",
+  "dos_image_file_offset": 64,
+  "dos_entry_file_offset": 64,
+  "native_header_offset": 224,
+  "relocation_count": 0,
+  "header_cs": 0,
+  "header_ip": 0,
+  "header_ss": 0,
+  "header_sp": 184,
+  "code_size": 14,
+  "instruction_count": 7,
+  "code_sha256": "9aa2d7dfd1aababa3338bc0b1ddc0c68c9c1c5b94e32ab192f0b8dbb64827ece",
+  "preserved_stub_sha256": "83ae2e8c1e5f0b96488f858939802e05ed75ae17425778c5dd839a89c4b28bd2",
+  "message_segment_offset": 14,
+  "message": "This program cannot be run in DOS mode.\r\r\n",
+  "message_terminator_segment_offset": 56,
+  "terminal_instruction": "INT21 AX=4c01",
+  "unresolved_code_paths": 0,
+  "reconstruction": "dos-stubs/brc_exe__8ee045a38189/reconstructed.c"
+}

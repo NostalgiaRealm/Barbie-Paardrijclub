@@ -1,0 +1,49 @@
+Reconstructed HC script 'CarouselWalk' (analysis pseudocode)
+Source: original-game-decompiled/original/disc/Resources/carousel.omt SCR/0; SHA-256 277c00d05f8d60f921fe96e887304a03fa855cfa4bbef52c214b42d48fe4b933
+Types/branch targets derive from original v5 bytecode. Actions link to native handlers.
+Reachability and playback are not established by this disassembly.
+
+  var['cycles'] = 0  # opcode @0012, native 0x459f5f
+  var['direction'] = 0  # opcode @0020, native 0x459f5f
+  var['lastDirection'] = 0  # opcode @002e, native 0x459f5f
+  send_event_to_owner(event='initWalk')  # opcode @0036, native 0x45b746
+  if not ((var['lastDirection'] == 0)): goto L006a  # opcode @0048, native 0x459e72
+  animation_transform_vtable_08(animation='barbieWalkOutSide', x=negate(66), y=0, z=-1)  # opcode @0062, native 0x45adfe
+  goto L009a  # opcode @0068, native 0x459eaf
+L006a:
+  if not ((var['lastDirection'] == 1)): goto L009a  # opcode @007a, native 0x459e72
+  animation_transform_vtable_08(animation='barbieWalkOutSide', x=34, y=0, z=-1)  # opcode @0092, native 0x45adfe
+  goto L009a  # opcode @0098, native 0x459eaf
+L009a:
+  send_event_to_owner(event='hideWalkAmb')  # opcode @009e, native 0x45b746
+  if not ((var['direction'] == 0)): goto L0168  # opcode @00b0, native 0x459e72
+  start_animation_sequence(wait=1, animation='barbieWalkOutside', sequence=3)  # opcode @00c2, native 0x45a88f
+  animation_transform_vtable_08(animation='barbieWalkOutSide', x=negate(66), y=0, z=-1)  # opcode @00dc, native 0x45adfe
+  var['i'] = 0  # opcode @00e8, native 0x459f5f
+  goto L0106  # opcode @00f0, native 0x459eaf
+L00f2:
+  var['i'] = (1 + var['i'])  # opcode @0102, native 0x459f5f
+L0106:
+  if not (((var['cycles'] - 1) >= var['i'])): goto L0150  # opcode @011c, native 0x459e72
+  start_animation_sequence(wait=1, animation='barbieWalkOutside', sequence=4)  # opcode @012e, native 0x45a88f
+  animation_transform_vtable_08(animation='barbieWalkOutSide', x=negate(132), y=0, z=-1)  # opcode @0148, native 0x45adfe
+  goto L00f2  # opcode @014e, native 0x459eaf
+L0150:
+  start_animation_sequence(wait=1, animation='barbieWalkOutside', sequence=5)  # opcode @0160, native 0x45a88f
+  goto L0214  # opcode @0166, native 0x459eaf
+L0168:
+  start_animation_sequence(wait=1, animation='barbieWalkOutside', sequence=0)  # opcode @0178, native 0x45a88f
+  animation_transform_vtable_08(animation='barbieWalkOutSide', x=98, y=0, z=-1)  # opcode @0190, native 0x45adfe
+  var['i'] = 0  # opcode @019c, native 0x459f5f
+  goto L01ba  # opcode @01a4, native 0x459eaf
+L01a6:
+  var['i'] = (1 + var['i'])  # opcode @01b6, native 0x459f5f
+L01ba:
+  if not (((var['cycles'] - 1) >= var['i'])): goto L0202  # opcode @01d0, native 0x459e72
+  start_animation_sequence(wait=1, animation='barbieWalkOutside', sequence=1)  # opcode @01e2, native 0x45a88f
+  animation_transform_vtable_08(animation='barbieWalkOutSide', x=132, y=0, z=-1)  # opcode @01fa, native 0x45adfe
+  goto L01a6  # opcode @0200, native 0x459eaf
+L0202:
+  start_animation_sequence(wait=1, animation='barbieWalkOutside', sequence=2)  # opcode @0212, native 0x45a88f
+L0214:
+  END

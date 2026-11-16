@@ -1,0 +1,53 @@
+{
+  "module": "unins000_exe__2d1bd6f59111",
+  "input_sha256": "2d1bd6f59111be067ebcf14b618bebcd97da627004d8b67bc33a1c70ae875116",
+  "canonical_c_sha256": "b39941bdfbc68b945f97529e76bc2175b2a565e0953033163872045d2107f110",
+  "original_assembly_sha256": "e7fd9c2e797a5a713a73ac75bda93ecda06b67357fc4e9f6cb475a017918de72",
+  "diagnostics": [
+    {
+      "function": "00418fa0",
+      "address": null,
+      "warning": "Control flow encountered bad instruction data",
+      "classification": "packed-state-boundary",
+      "status": "preserved-diagnostic",
+      "evidence": "Original unpacking stub transfers into dynamically restored code. Exact emulation/checksums and byte-equal unpacked peer establish this boundary; packed bytes cannot describe post-unpack instructions. See canonical upx-state-boundary.json.",
+      "original_function": "inventory/auxiliary-runtime-flow/unins000_exe__2d1bd6f59111/original-warning-functions.asm#00418fa0",
+      "c_file": "functions/00418fa0_entry.c",
+      "c_sha256": "b59b616fb72daa9404617b8b3b6a46acceadea019b1ae587d81648bbf1fadfb5"
+    },
+    {
+      "function": "00418fa0",
+      "address": null,
+      "warning": "Bad instruction - Truncating control flow here",
+      "classification": "packed-state-boundary",
+      "status": "preserved-diagnostic",
+      "evidence": "Original unpacking stub transfers into dynamically restored code. Exact emulation/checksums and byte-equal unpacked peer establish this boundary; packed bytes cannot describe post-unpack instructions. See canonical upx-state-boundary.json.",
+      "original_function": "inventory/auxiliary-runtime-flow/unins000_exe__2d1bd6f59111/original-warning-functions.asm#00418fa0",
+      "c_file": "functions/00418fa0_entry.c",
+      "c_sha256": "b59b616fb72daa9404617b8b3b6a46acceadea019b1ae587d81648bbf1fadfb5"
+    },
+    {
+      "function": "00418fa0",
+      "address": null,
+      "warning": "Subroutine does not return",
+      "classification": "termination-or-nonlocal-transfer",
+      "status": "preserved-diagnostic",
+      "evidence": "Native terminal/control-transfer site retained. Byte coverage and independent instruction boundary ledger separately check continuations; no source omitted solely due to this diagnostic.",
+      "original_function": "inventory/auxiliary-runtime-flow/unins000_exe__2d1bd6f59111/original-warning-functions.asm#00418fa0",
+      "c_file": "functions/00418fa0_entry.c",
+      "c_sha256": "b59b616fb72daa9404617b8b3b6a46acceadea019b1ae587d81648bbf1fadfb5"
+    },
+    {
+      "function": "00418fa0",
+      "address": null,
+      "warning": "halt-baddata-needs-disposition",
+      "classification": "packed-state-boundary",
+      "status": "preserved-diagnostic",
+      "evidence": "Original unpacking stub transfers into dynamically restored code. Exact emulation/checksums and byte-equal unpacked peer establish this boundary; packed bytes cannot describe post-unpack instructions. See canonical upx-state-boundary.json.",
+      "original_function": "inventory/auxiliary-runtime-flow/unins000_exe__2d1bd6f59111/original-warning-functions.asm#00418fa0",
+      "c_file": "functions/00418fa0_entry.c",
+      "c_sha256": "b59b616fb72daa9404617b8b3b6a46acceadea019b1ae587d81648bbf1fadfb5"
+    }
+  ],
+  "open": []
+}

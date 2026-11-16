@@ -1,0 +1,492 @@
+{
+  "reference": {
+    "url": "https://raw.githubusercontent.com/wine-mirror/wine/f3c34daaeb1515728a9d059805e51b80194f61d9/dlls/kernel32/kernel32.spec",
+    "path": "tools/analysis/wine-reference/kernel32.spec",
+    "sha256": "caf1dec92368268fdac5f40ba3fbdcdb5216c5ab70ed8c2fd54b77f899acd357",
+    "declaration": "@ stdcall RtlZeroMemory(ptr long) ntdll.RtlZeroMemory"
+  },
+  "modules": [
+    {
+      "module": "ddraw_dll__6b01b98490cc",
+      "input_sha256": "6b01b98490ccbd9614e6ac45f0ca86241c4588b9a2786026d271a731ab82009f",
+      "calls": [
+        {
+          "owner": "baaa1d50",
+          "site": "baaa1df5",
+          "original_call_bytes": "ffd5",
+          "iat": "baadd4ac",
+          "original_register_load": [
+            "baaa1def 8b2dacd4adba mov ebp, dword ptr [0xbaadd4ac]"
+          ]
+        },
+        {
+          "owner": "baaa1ec0",
+          "site": "baaa1efd",
+          "original_call_bytes": "ff15acd4adba",
+          "iat": "baadd4ac",
+          "original_register_load": []
+        },
+        {
+          "owner": "baaa1f70",
+          "site": "baaa1f8e",
+          "original_call_bytes": "ff15acd4adba",
+          "iat": "baadd4ac",
+          "original_register_load": []
+        },
+        {
+          "owner": "baaa2000",
+          "site": "baaa207f",
+          "original_call_bytes": "ffd5",
+          "iat": "baadd4ac",
+          "original_register_load": [
+            "baaa2079 8b2dacd4adba mov ebp, dword ptr [0xbaadd4ac]"
+          ]
+        },
+        {
+          "owner": "baaa45d0",
+          "site": "baaa466a",
+          "original_call_bytes": "ff15acd4adba",
+          "iat": "baadd4ac",
+          "original_register_load": []
+        },
+        {
+          "owner": "baaa49a0",
+          "site": "baaa49bc",
+          "original_call_bytes": "ffd3",
+          "iat": "baadd4ac",
+          "original_register_load": [
+            "baaa49ac 8b1dacd4adba mov ebx, dword ptr [0xbaadd4ac]"
+          ]
+        },
+        {
+          "owner": "baaa49a0",
+          "site": "baaa49df",
+          "original_call_bytes": "ffd3",
+          "iat": "baadd4ac",
+          "original_register_load": [
+            "baaa49ac 8b1dacd4adba mov ebx, dword ptr [0xbaadd4ac]"
+          ]
+        },
+        {
+          "owner": "baaa5630",
+          "site": "baaa568f",
+          "original_call_bytes": "ff15acd4adba",
+          "iat": "baadd4ac",
+          "original_register_load": []
+        },
+        {
+          "owner": "baaa5980",
+          "site": "baaa5bb6",
+          "original_call_bytes": "ffd5",
+          "iat": "baadd4ac",
+          "original_register_load": [
+            "baaa5bad 8b2dacd4adba mov ebp, dword ptr [0xbaadd4ac]"
+          ]
+        },
+        {
+          "owner": "baaa5980",
+          "site": "baaa5c2c",
+          "original_call_bytes": "ffd5",
+          "iat": "baadd4ac",
+          "original_register_load": [
+            "baaa5bad 8b2dacd4adba mov ebp, dword ptr [0xbaadd4ac]"
+          ]
+        },
+        {
+          "owner": "baaacb80",
+          "site": "baaacc05",
+          "original_call_bytes": "ff15acd4adba",
+          "iat": "baadd4ac",
+          "original_register_load": []
+        },
+        {
+          "owner": "baaad870",
+          "site": "baaadbab",
+          "original_call_bytes": "ff15acd4adba",
+          "iat": "baadd4ac",
+          "original_register_load": []
+        },
+        {
+          "owner": "baab1480",
+          "site": "baab148c",
+          "original_call_bytes": "ff15acd4adba",
+          "iat": "baadd4ac",
+          "original_register_load": []
+        },
+        {
+          "owner": "baab3cb0",
+          "site": "baab3cce",
+          "original_call_bytes": "ffd6",
+          "iat": "baadd4ac",
+          "original_register_load": [
+            "baab3cc7 8b35acd4adba mov esi, dword ptr [0xbaadd4ac]"
+          ]
+        },
+        {
+          "owner": "baab3cb0",
+          "site": "baab3cd6",
+          "original_call_bytes": "ffd6",
+          "iat": "baadd4ac",
+          "original_register_load": [
+            "baab3cc7 8b35acd4adba mov esi, dword ptr [0xbaadd4ac]"
+          ]
+        },
+        {
+          "owner": "baac0090",
+          "site": "baac00b8",
+          "original_call_bytes": "ff15acd4adba",
+          "iat": "baadd4ac",
+          "original_register_load": []
+        },
+        {
+          "owner": "baac5bd0",
+          "site": "baac5be1",
+          "original_call_bytes": "ff15acd4adba",
+          "iat": "baadd4ac",
+          "original_register_load": []
+        }
+      ]
+    },
+    {
+      "module": "dinput_dll__5640f0652e2e",
+      "input_sha256": "5640f0652e2e76f0546244d10ab09fabfc56928e3748068acc0941194c71c46e",
+      "calls": [
+        {
+          "owner": "70003a00",
+          "site": "70003a24",
+          "original_call_bytes": "ff15a8120170",
+          "iat": "700112a8",
+          "original_register_load": []
+        },
+        {
+          "owner": "70003a80",
+          "site": "70003aa5",
+          "original_call_bytes": "ffd5",
+          "iat": "700112a8",
+          "original_register_load": [
+            "70003a9e 8b2da8120170 mov ebp, dword ptr [0x700112a8]"
+          ]
+        },
+        {
+          "owner": "70006cb0",
+          "site": "70006e43",
+          "original_call_bytes": "ff15a8120170",
+          "iat": "700112a8",
+          "original_register_load": []
+        },
+        {
+          "owner": "70006cb0",
+          "site": "70006e5d",
+          "original_call_bytes": "ffd5",
+          "iat": "700112a8",
+          "original_register_load": [
+            "70006e57 8b2da8120170 mov ebp, dword ptr [0x700112a8]"
+          ]
+        },
+        {
+          "owner": "7000ad20",
+          "site": "7000ae60",
+          "original_call_bytes": "ff15a8120170",
+          "iat": "700112a8",
+          "original_register_load": []
+        },
+        {
+          "owner": "7000e440",
+          "site": "7000e49f",
+          "original_call_bytes": "ff15a8120170",
+          "iat": "700112a8",
+          "original_register_load": []
+        }
+      ]
+    },
+    {
+      "module": "dplayx_dll__d31af8884552",
+      "input_sha256": "d31af8884552fd839661df03b16c0205d35ecdc610e278c2c12c616f28f38924",
+      "calls": [
+        {
+          "owner": "7004ceb0",
+          "site": "7004cfbc",
+          "original_call_bytes": "ff1560820670",
+          "iat": "70068260",
+          "original_register_load": []
+        },
+        {
+          "owner": "7004ea96",
+          "site": "7004ec4c",
+          "original_call_bytes": "ff1560820670",
+          "iat": "70068260",
+          "original_register_load": []
+        },
+        {
+          "owner": "70057d50",
+          "site": "70057d73",
+          "original_call_bytes": "ff1560820670",
+          "iat": "70068260",
+          "original_register_load": []
+        },
+        {
+          "owner": "70059380",
+          "site": "700593b1",
+          "original_call_bytes": "ff1560820670",
+          "iat": "70068260",
+          "original_register_load": []
+        },
+        {
+          "owner": "70059380",
+          "site": "700593be",
+          "original_call_bytes": "ff1560820670",
+          "iat": "70068260",
+          "original_register_load": []
+        },
+        {
+          "owner": "70059380",
+          "site": "70059487",
+          "original_call_bytes": "ff1560820670",
+          "iat": "70068260",
+          "original_register_load": []
+        },
+        {
+          "owner": "70059cb0",
+          "site": "70059cd0",
+          "original_call_bytes": "ff1560820670",
+          "iat": "70068260",
+          "original_register_load": []
+        },
+        {
+          "owner": "70059e80",
+          "site": "70059e8d",
+          "original_call_bytes": "ff1560820670",
+          "iat": "70068260",
+          "original_register_load": []
+        },
+        {
+          "owner": "70059ee0",
+          "site": "70059eed",
+          "original_call_bytes": "ff1560820670",
+          "iat": "70068260",
+          "original_register_load": []
+        },
+        {
+          "owner": "7005a110",
+          "site": "7005a11c",
+          "original_call_bytes": "ff1560820670",
+          "iat": "70068260",
+          "original_register_load": []
+        }
+      ]
+    },
+    {
+      "module": "dpmodemx_dll__576dc305a96c",
+      "input_sha256": "576dc305a96cb7285a5f483f8b88d9a9d0de337866d7bc5f55de1c2095ab9a63",
+      "calls": [
+        {
+          "owner": "700316c0",
+          "site": "700316ee",
+          "original_call_bytes": "ff15c4710370",
+          "iat": "700371c4",
+          "original_register_load": []
+        },
+        {
+          "owner": "70031870",
+          "site": "700318df",
+          "original_call_bytes": "ffd5",
+          "iat": "700371c4",
+          "original_register_load": [
+            "700318d9 8b2dc4710370 mov ebp, dword ptr [0x700371c4]"
+          ]
+        },
+        {
+          "owner": "70031870",
+          "site": "700318fb",
+          "original_call_bytes": "ffd5",
+          "iat": "700371c4",
+          "original_register_load": [
+            "700318d9 8b2dc4710370 mov ebp, dword ptr [0x700371c4]"
+          ]
+        },
+        {
+          "owner": "70031ba0",
+          "site": "70031bab",
+          "original_call_bytes": "ff15c4710370",
+          "iat": "700371c4",
+          "original_register_load": []
+        },
+        {
+          "owner": "70031c20",
+          "site": "70031c2e",
+          "original_call_bytes": "ff15c4710370",
+          "iat": "700371c4",
+          "original_register_load": []
+        },
+        {
+          "owner": "70032be0",
+          "site": "70032c06",
+          "original_call_bytes": "ff15c4710370",
+          "iat": "700371c4",
+          "original_register_load": []
+        },
+        {
+          "owner": "70033720",
+          "site": "7003375a",
+          "original_call_bytes": "ff15c4710370",
+          "iat": "700371c4",
+          "original_register_load": []
+        }
+      ]
+    },
+    {
+      "module": "dsetup_dll__cd0f1ac4d000",
+      "input_sha256": "cd0f1ac4d0009fcae4faded0d106a0c5acd0c3bf17a048314230a05f2d429f39",
+      "calls": [
+        {
+          "owner": "10001570",
+          "site": "1000185e",
+          "original_call_bytes": "ff1510930010",
+          "iat": "10009310",
+          "original_register_load": []
+        }
+      ]
+    },
+    {
+      "module": "dsound_dll__1d535bcbbd64",
+      "input_sha256": "1d535bcbbd643534f5d5b7118fae69621ec31e270398ced1adaa782b59731c29",
+      "calls": [
+        {
+          "owner": "beaf1e80",
+          "site": "beaf1ec7",
+          "original_call_bytes": "ff1564f3b0be",
+          "iat": "beb0f364",
+          "original_register_load": []
+        },
+        {
+          "owner": "beaf35c0",
+          "site": "beaf35d0",
+          "original_call_bytes": "ff1564f3b0be",
+          "iat": "beb0f364",
+          "original_register_load": []
+        },
+        {
+          "owner": "beaf8440",
+          "site": "beaf844b",
+          "original_call_bytes": "ff1564f3b0be",
+          "iat": "beb0f364",
+          "original_register_load": []
+        },
+        {
+          "owner": "beaf9b40",
+          "site": "beaf9b4d",
+          "original_call_bytes": "ff1564f3b0be",
+          "iat": "beb0f364",
+          "original_register_load": []
+        },
+        {
+          "owner": "beafa670",
+          "site": "beafa75b",
+          "original_call_bytes": "ffd7",
+          "iat": "beb0f364",
+          "original_register_load": [
+            "beafa755 8b3d64f3b0be mov edi, dword ptr [0xbeb0f364]"
+          ]
+        },
+        {
+          "owner": "beafa670",
+          "site": "beafa7e1",
+          "original_call_bytes": "ffd7",
+          "iat": "beb0f364",
+          "original_register_load": [
+            "beafa755 8b3d64f3b0be mov edi, dword ptr [0xbeb0f364]"
+          ]
+        },
+        {
+          "owner": "beafb000",
+          "site": "beafb03e",
+          "original_call_bytes": "ff1564f3b0be",
+          "iat": "beb0f364",
+          "original_register_load": []
+        },
+        {
+          "owner": "beafb450",
+          "site": "beafb565",
+          "original_call_bytes": "ff1564f3b0be",
+          "iat": "beb0f364",
+          "original_register_load": []
+        },
+        {
+          "owner": "beafb740",
+          "site": "beafb834",
+          "original_call_bytes": "ff1564f3b0be",
+          "iat": "beb0f364",
+          "original_register_load": []
+        },
+        {
+          "owner": "beafb740",
+          "site": "beafb933",
+          "original_call_bytes": "ff1564f3b0be",
+          "iat": "beb0f364",
+          "original_register_load": []
+        },
+        {
+          "owner": "beb00cc0",
+          "site": "beb00cee",
+          "original_call_bytes": "ff1564f3b0be",
+          "iat": "beb0f364",
+          "original_register_load": []
+        }
+      ]
+    },
+    {
+      "module": "dxsetup_exe__b898b864fea6",
+      "input_sha256": "b898b864fea6b4e3abf0f0bd994b2f02269b7eba9ae6322b2dd0da23cd253404",
+      "calls": [
+        {
+          "owner": "00401320",
+          "site": "00401330",
+          "original_call_bytes": "ff1580924000",
+          "iat": "00409280",
+          "original_register_load": []
+        },
+        {
+          "owner": "004013c0",
+          "site": "004013f0",
+          "original_call_bytes": "ff1580924000",
+          "iat": "00409280",
+          "original_register_load": []
+        },
+        {
+          "owner": "00401770",
+          "site": "0040179d",
+          "original_call_bytes": "ff1580924000",
+          "iat": "00409280",
+          "original_register_load": []
+        }
+      ]
+    },
+    {
+      "module": "dxtool_exe__585a37e08678",
+      "input_sha256": "585a37e08678a08e531387179375c216314dd5de9dcc07e6655528d647a69a3e",
+      "calls": [
+        {
+          "owner": "00402820",
+          "site": "0040290e",
+          "original_call_bytes": "ff150ca24000",
+          "iat": "0040a20c",
+          "original_register_load": []
+        },
+        {
+          "owner": "00402820",
+          "site": "0040299c",
+          "original_call_bytes": "ff150ca24000",
+          "iat": "0040a20c",
+          "original_register_load": []
+        },
+        {
+          "owner": "00402f80",
+          "site": "00402f90",
+          "original_call_bytes": "ff150ca24000",
+          "iat": "0040a20c",
+          "original_register_load": []
+        }
+      ]
+    }
+  ]
+}

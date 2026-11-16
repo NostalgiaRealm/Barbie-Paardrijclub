@@ -1,0 +1,54 @@
+{
+  "module": "dpwsock_dll__90e28f9d5b7d",
+  "input_sha256": "90e28f9d5b7d5f8c84b29b85b8ac94792524f31f0fbcfb93f4e9d1d9cc2f2a49",
+  "records": [
+    {
+      "start": "0x10001060",
+      "end_exclusive": "0x1000106c",
+      "name": "seh_scope_1060",
+      "bytes": "ffffffff8a2c0010902c0010",
+      "sha256": "b0ce0f59b465b11314ea66131c66506ea9be774b5e789f4578bb713cd4754bb9",
+      "proof": "Original MSVC scope-table record: previous try level -1, executable filter pointer, executable handler pointer. Native SEH registration pushes this exact table base; the second dpwsock record is the next level in its two-record table.",
+      "fields": [
+        "0xffffffff",
+        "0x10002c8a",
+        "0x10002c90"
+      ],
+      "registration": [
+        "10002abb  6860100010           PUSH 0x10001060"
+      ]
+    },
+    {
+      "start": "0x10001070",
+      "end_exclusive": "0x1000107c",
+      "name": "seh_scope_1070",
+      "bytes": "ffffffff673000106d300010",
+      "sha256": "519f99f0319549689851b17b37efedb51a314b2e16f34aa8a15338320e7f2054",
+      "proof": "Original MSVC scope-table record: previous try level -1, executable filter pointer, executable handler pointer. Native SEH registration pushes this exact table base; the second dpwsock record is the next level in its two-record table.",
+      "fields": [
+        "0xffffffff",
+        "0x10003067",
+        "0x1000306d"
+      ],
+      "registration": [
+        "10002d7b  6870100010           PUSH 0x10001070"
+      ]
+    },
+    {
+      "start": "0x1000107c",
+      "end_exclusive": "0x10001088",
+      "name": "seh_scope_107c",
+      "bytes": "fffffffff9300010ff300010",
+      "sha256": "2d1f69bb3ba61ee83a1bcd1e410d1452964cc6fb609a6f26eb8bce163c589d14",
+      "proof": "Original MSVC scope-table record: previous try level -1, executable filter pointer, executable handler pointer. Native SEH registration pushes this exact table base; the second dpwsock record is the next level in its two-record table.",
+      "fields": [
+        "0xffffffff",
+        "0x100030f9",
+        "0x100030ff"
+      ],
+      "registration": [
+        "10002d7b  6870100010           PUSH 0x10001070"
+      ]
+    }
+  ]
+}

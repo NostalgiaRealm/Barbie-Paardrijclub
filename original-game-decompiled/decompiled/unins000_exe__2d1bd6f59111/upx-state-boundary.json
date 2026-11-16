@@ -1,0 +1,20 @@
+{
+  "module": "unins000_exe__2d1bd6f59111",
+  "packed_sha256": "2d1bd6f59111be067ebcf14b618bebcd97da627004d8b67bc33a1c70ae875116",
+  "entry": "00418fa0",
+  "native_transfer_instruction": "004190ef",
+  "restored_entry": "0040c518",
+  "corresponding_unpacked_module": "unins000_exe__1644f90662a6",
+  "unpacked_sha256": "1644f90662a659b5a2be6a18ff3127a79ee4463b7906d2ece1b37586788e66ee",
+  "target_export": "decompiled/unins000_exe__1644f90662a6/functions/0040c518_entry.c",
+  "decoder_emulation_proof": "inventory/upx-layer-evidence/unins000_exe__2d1bd6f59111/proof.json",
+  "boundary": "The packed-file analysis contains compressed bytes at the future entry address. Original stub decompresses and filters the bytes before its final JMP. The one halt_baddata in generated C is this runtime-restored-code boundary, not an unexported native stub instruction. Decoder/filter checksums and restored executable section byte identity are verified independently. Both original states remain separately indexed.",
+  "bookmark_dispositions": [
+    {
+      "address": "004190ef",
+      "category": "Bad Instruction",
+      "comment": "Disassembly not permitted within uninitialized memory block (flow from 004190ef)",
+      "reason": "Bookmark is at the exact original final JMP instruction; its restored target lies in the uninitialized unpack workspace in this packed-file state. Independently verified peer export supplies restored target code."
+    }
+  ]
+}

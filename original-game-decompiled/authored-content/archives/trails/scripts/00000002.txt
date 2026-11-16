@@ -1,0 +1,94 @@
+HC script v5: 'M5Payoff'
+Source: original-game-decompiled/original/disc/Resources/trails.omt SCR / 2, offset 0x103583
+SHA-256: 2f99f8f7921ef31322cb5848f521784f3fb12b3f4323a64c6dc5f981d88a7d89
+Reconstructed bytecode disassembly. Native opcode names are analyst labels.
+
+0008: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+000e: PUSH_SYMBOL_INDEX 0 ('delay', type 0) ; handler 0x459e1e in 0x459cf0
+0012: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+0014: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0016: PUSH_SYMBOL_INDEX 1 ('initM5Payoff', type 1) ; handler 0x459e1e in 0x459cf0
+001a: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+001c: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0022: PUSH_SYMBOL_INDEX 2 ('bridle', type 1) ; handler 0x459e1e in 0x459cf0
+0026: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+002c: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+0032: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0038: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+003e: PLAY_SOUND ; handler 0x45b2fd in 0x45b200
+0040: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0046: PUSH_SYMBOL_INDEX 3 ('m5 myster horse', type 1) ; handler 0x459e1e in 0x459cf0
+004a: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0050: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+0052: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0058: PUSH_SYMBOL_INDEX 4 ('mystery2', type 1) ; handler 0x459e1e in 0x459cf0
+005c: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+0062: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+0068: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+006e: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0074: PLAY_SOUND ; handler 0x45b2fd in 0x45b200
+0076: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+007c: PUSH_SYMBOL_INDEX 5 ('mysgrass', type 1) ; handler 0x459e1e in 0x459cf0
+0080: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+0086: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+008c: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0092: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0098: PLAY_SOUND ; handler 0x45b2fd in 0x45b200
+009a: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+00a0: PUSH_SYMBOL_INDEX 6 ('breath', type 1) ; handler 0x459e1e in 0x459cf0
+00a4: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+00aa: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+00b0: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00b6: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00bc: PLAY_SOUND ; handler 0x45b2fd in 0x45b200
+00be: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+00c4: PUSH_SYMBOL_INDEX 7 ('breath2', type 1) ; handler 0x459e1e in 0x459cf0
+00c8: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+00ce: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+00d4: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00da: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00e0: PLAY_SOUND ; handler 0x45b2fd in 0x45b200
+00e2: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+00e8: PUSH_SYMBOL_INDEX 8 ('mystwhin', type 1) ; handler 0x459e1e in 0x459cf0
+00ec: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+00f2: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+00f8: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00fe: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0104: PLAY_SOUND ; handler 0x45b2fd in 0x45b200
+0106: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+010c: PUSH_SYMBOL_INDEX 9 ('blow', type 1) ; handler 0x459e1e in 0x459cf0
+0110: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+0116: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+011c: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0122: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0128: PLAY_SOUND ; handler 0x45b2fd in 0x45b200
+012a: LOAD_SYMBOL_FLOAT 0 ('delay', type 0) ; handler 0x459df4 in 0x459cf0
+012e: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+0130: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0136: PUSH_SYMBOL_INDEX 3 ('m5 myster horse', type 1) ; handler 0x459e1e in 0x459cf0
+013a: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0140: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+0142: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0148: PUSH_SYMBOL_INDEX 10 ('trotoff', type 1) ; handler 0x459e1e in 0x459cf0
+014c: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+0152: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+0158: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+015e: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0164: PLAY_SOUND ; handler 0x45b2fd in 0x45b200
+0166: PUSH_FLOAT32 250 ; handler 0x459db5 in 0x459cf0
+016c: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+
+SYMBOL TABLE
+  0: type=0 name='delay'
+  1: type=1 name='initM5Payoff'
+  2: type=1 name='bridle'
+  3: type=1 name='m5 myster horse'
+  4: type=1 name='mystery2'
+  5: type=1 name='mysgrass'
+  6: type=1 name='breath'
+  7: type=1 name='breath2'
+  8: type=1 name='mystwhin'
+  9: type=1 name='blow'
+ 10: type=1 name='trotoff'
+
+Bytes after parsed symbol table: 0; preserved in JSON/raw member, not executed as part of declared bytecode.

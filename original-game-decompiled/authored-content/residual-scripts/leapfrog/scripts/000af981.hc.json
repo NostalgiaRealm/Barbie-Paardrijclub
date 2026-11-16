@@ -1,0 +1,437 @@
+{
+  "source": {
+    "archive": "original-game-decompiled/original/disc/Resources/leapfrog.omt",
+    "archive_sha256": "3b62f2dc8e59774984218735c2b2d1ee5c084c6ce9101ce719bd696e95d44595",
+    "type": "SCR-remnant",
+    "id": null,
+    "name": null,
+    "offset": 719233,
+    "size": 436,
+    "sha256": "a1d79bbd4506e84c46f0895e8dd23a674008bd1edbcad8d72d915fac66d1c0a7",
+    "extracted_path": "original-game-decompiled/authored-content/residual-scripts/leapfrog/scripts/000af981.bin",
+    "status": "unindexed-remnant; not a current directory member",
+    "containing_regions": [
+      {
+        "kind": "free-block",
+        "offset": 719227,
+        "size": 442,
+        "sha256": "0d538469a979d53fa9f3d1751bb74f289d5f2a14bfffcc58c1af07eddbd78382"
+      }
+    ]
+  },
+  "statements": [
+    {
+      "offset": 28,
+      "text": "var['r'] = (random_integer_1_to_n(1500) + 1000)",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 36,
+      "text": "delay_milliseconds(milliseconds=var['r'])",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "var['r']",
+            "literal": null,
+            "symbol": {
+              "index": 0,
+              "type": 0,
+              "name": "r",
+              "offset": 423
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 50,
+      "text": "var['r'] = random_integer_1_to_n(3)",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 70,
+      "text": "if not ((var['r'] == 2)): goto L0054",
+      "handler": "0x459e72",
+      "details": null
+    },
+    {
+      "offset": 76,
+      "text": "send_event_to_owner(event='duck')",
+      "handler": "0x45b746",
+      "details": {
+        "call": "send_event_to_owner",
+        "arguments": {
+          "event": {
+            "text": "'duck'",
+            "literal": "duck",
+            "symbol": {
+              "index": 1,
+              "type": 1,
+              "name": "duck",
+              "offset": 390
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 82,
+      "text": "goto L005a",
+      "handler": "0x459eaf",
+      "details": null
+    },
+    {
+      "offset": 88,
+      "text": "send_event_to_owner(event='babyduck')",
+      "handler": "0x45b746",
+      "details": {
+        "call": "send_event_to_owner",
+        "arguments": {
+          "event": {
+            "text": "'babyduck'",
+            "literal": "babyduck",
+            "symbol": {
+              "index": 2,
+              "type": 1,
+              "name": "babyduck",
+              "offset": 370
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 110,
+      "text": "var['r'] = (random_integer_1_to_n(1500) + 500)",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 118,
+      "text": "delay_milliseconds(milliseconds=var['r'])",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "var['r']",
+            "literal": null,
+            "symbol": {
+              "index": 0,
+              "type": 0,
+              "name": "r",
+              "offset": 423
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 132,
+      "text": "var['r'] = random_integer_1_to_n(4)",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 152,
+      "text": "if not ((var['r'] == 2)): goto L00a6",
+      "handler": "0x459e72",
+      "details": null
+    },
+    {
+      "offset": 158,
+      "text": "send_event_to_owner(event='babyduck')",
+      "handler": "0x45b746",
+      "details": {
+        "call": "send_event_to_owner",
+        "arguments": {
+          "event": {
+            "text": "'babyduck'",
+            "literal": "babyduck",
+            "symbol": {
+              "index": 2,
+              "type": 1,
+              "name": "babyduck",
+              "offset": 370
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 164,
+      "text": "goto L00ca",
+      "handler": "0x459eaf",
+      "details": null
+    },
+    {
+      "offset": 182,
+      "text": "if not ((var['r'] == 3)): goto L00c4",
+      "handler": "0x459e72",
+      "details": null
+    },
+    {
+      "offset": 188,
+      "text": "send_event_to_owner(event='frog2')",
+      "handler": "0x45b746",
+      "details": {
+        "call": "send_event_to_owner",
+        "arguments": {
+          "event": {
+            "text": "'frog2'",
+            "literal": "frog2",
+            "symbol": {
+              "index": 3,
+              "type": 1,
+              "name": "frog2",
+              "offset": 406
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 194,
+      "text": "goto L00ca",
+      "handler": "0x459eaf",
+      "details": null
+    },
+    {
+      "offset": 200,
+      "text": "send_event_to_owner(event='duck')",
+      "handler": "0x45b746",
+      "details": {
+        "call": "send_event_to_owner",
+        "arguments": {
+          "event": {
+            "text": "'duck'",
+            "literal": "duck",
+            "symbol": {
+              "index": 1,
+              "type": 1,
+              "name": "duck",
+              "offset": 390
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 222,
+      "text": "var['r'] = (random_integer_1_to_n(1500) + 500)",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 230,
+      "text": "delay_milliseconds(milliseconds=var['r'])",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "var['r']",
+            "literal": null,
+            "symbol": {
+              "index": 0,
+              "type": 0,
+              "name": "r",
+              "offset": 423
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 244,
+      "text": "var['r'] = random_integer_1_to_n(3)",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 264,
+      "text": "if not ((var['r'] == 2)): goto L0116",
+      "handler": "0x459e72",
+      "details": null
+    },
+    {
+      "offset": 270,
+      "text": "send_event_to_owner(event='babyduck')",
+      "handler": "0x45b746",
+      "details": {
+        "call": "send_event_to_owner",
+        "arguments": {
+          "event": {
+            "text": "'babyduck'",
+            "literal": "babyduck",
+            "symbol": {
+              "index": 2,
+              "type": 1,
+              "name": "babyduck",
+              "offset": 370
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 276,
+      "text": "goto L011c",
+      "handler": "0x459eaf",
+      "details": null
+    },
+    {
+      "offset": 282,
+      "text": "send_event_to_owner(event='duck')",
+      "handler": "0x45b746",
+      "details": {
+        "call": "send_event_to_owner",
+        "arguments": {
+          "event": {
+            "text": "'duck'",
+            "literal": "duck",
+            "symbol": {
+              "index": 1,
+              "type": 1,
+              "name": "duck",
+              "offset": 390
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 304,
+      "text": "var['r'] = (random_integer_1_to_n(1500) + 500)",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 312,
+      "text": "delay_milliseconds(milliseconds=var['r'])",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "var['r']",
+            "literal": null,
+            "symbol": {
+              "index": 0,
+              "type": 0,
+              "name": "r",
+              "offset": 423
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 326,
+      "text": "var['r'] = random_integer_1_to_n(3)",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 346,
+      "text": "if not ((var['r'] == 2)): goto L0168",
+      "handler": "0x459e72",
+      "details": null
+    },
+    {
+      "offset": 352,
+      "text": "send_event_to_owner(event='duck')",
+      "handler": "0x45b746",
+      "details": {
+        "call": "send_event_to_owner",
+        "arguments": {
+          "event": {
+            "text": "'duck'",
+            "literal": "duck",
+            "symbol": {
+              "index": 1,
+              "type": 1,
+              "name": "duck",
+              "offset": 390
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 358,
+      "text": "goto L016e",
+      "handler": "0x459eaf",
+      "details": null
+    },
+    {
+      "offset": 364,
+      "text": "send_event_to_owner(event='babyduck')",
+      "handler": "0x45b746",
+      "details": {
+        "call": "send_event_to_owner",
+        "arguments": {
+          "event": {
+            "text": "'babyduck'",
+            "literal": "babyduck",
+            "symbol": {
+              "index": 2,
+              "type": 1,
+              "name": "babyduck",
+              "offset": 370
+            }
+          }
+        }
+      }
+    }
+  ],
+  "branches": [
+    {
+      "from": 70,
+      "to": 84
+    },
+    {
+      "from": 82,
+      "to": 90
+    },
+    {
+      "from": 152,
+      "to": 166
+    },
+    {
+      "from": 164,
+      "to": 202
+    },
+    {
+      "from": 182,
+      "to": 196
+    },
+    {
+      "from": 194,
+      "to": 202
+    },
+    {
+      "from": 264,
+      "to": 278
+    },
+    {
+      "from": 276,
+      "to": 284
+    },
+    {
+      "from": 346,
+      "to": 360
+    },
+    {
+      "from": 358,
+      "to": 366
+    }
+  ],
+  "source_anomalies": [],
+  "max_linear_expression_stack": 2,
+  "analysis_status": "static expression reconstruction; no runtime execution"
+}

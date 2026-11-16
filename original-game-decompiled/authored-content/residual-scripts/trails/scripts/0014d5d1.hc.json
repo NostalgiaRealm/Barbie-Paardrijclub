@@ -1,0 +1,246 @@
+{
+  "source": {
+    "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+    "archive_sha256": "6d6e226c4dfc4587f51ac497cc2114d9e91e4d8b43a16676319b84bc563e7ea1",
+    "type": "SCR-remnant",
+    "id": null,
+    "name": null,
+    "offset": 1365457,
+    "size": 271,
+    "sha256": "4afa916e44fd1e8b0deae418ab5c3b2b566386f7d28dc3806edc914f3a1af378",
+    "extracted_path": "original-game-decompiled/authored-content/residual-scripts/trails/scripts/0014d5d1.bin",
+    "status": "unindexed-remnant; not a current directory member",
+    "containing_regions": [
+      {
+        "kind": "free-block",
+        "offset": 1365457,
+        "size": 355,
+        "sha256": "c5746197e2f7174ad9ee8c74ecabfa8823b3418b594382e3062ecb52f50d7fa2"
+      }
+    ]
+  },
+  "statements": [
+    {
+      "offset": 12,
+      "text": "send_event_to_owner(event='initWalkAmb')",
+      "handler": "0x45b746",
+      "details": {
+        "call": "send_event_to_owner",
+        "arguments": {
+          "event": {
+            "text": "'initWalkAmb'",
+            "literal": "initWalkAmb",
+            "symbol": {
+              "index": 0,
+              "type": 1,
+              "name": "initWalkAmb",
+              "offset": 235
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 24,
+      "text": "if not (1): goto L00cc",
+      "handler": "0x459e72",
+      "details": null
+    },
+    {
+      "offset": 46,
+      "text": "var['r'] = (random_integer_1_to_n(4) - 1)",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 66,
+      "text": "if not ((var['r'] < 3)): goto L0062",
+      "handler": "0x459e72",
+      "details": null
+    },
+    {
+      "offset": 90,
+      "text": "start_animation_sequence(wait=1, animation='barbie ambients', sequence=(var['r'] + 5))",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'barbie ambients'",
+            "literal": "barbie ambients",
+            "symbol": {
+              "index": 2,
+              "type": 1,
+              "name": "barbie ambients",
+              "offset": 208
+            }
+          },
+          "sequence": {
+            "text": "(var['r'] + 5)",
+            "literal": null,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 96,
+      "text": "goto L00c6",
+      "handler": "0x459eaf",
+      "details": null
+    },
+    {
+      "offset": 118,
+      "text": "var['r'] = (random_integer_1_to_n(6) - 1)",
+      "handler": "0x459f5f",
+      "details": null
+    },
+    {
+      "offset": 138,
+      "text": "if not ((var['r'] == 5)): goto L00b6",
+      "handler": "0x459e72",
+      "details": null
+    },
+    {
+      "offset": 156,
+      "text": "start_animation_sequence(wait=1, animation='barbie ambients', sequence=8)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'barbie ambients'",
+            "literal": "barbie ambients",
+            "symbol": {
+              "index": 2,
+              "type": 1,
+              "name": "barbie ambients",
+              "offset": 208
+            }
+          },
+          "sequence": {
+            "text": "8",
+            "literal": 8.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 174,
+      "text": "start_animation_sequence(wait=1, animation='barbie ambients', sequence=9)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'barbie ambients'",
+            "literal": "barbie ambients",
+            "symbol": {
+              "index": 2,
+              "type": 1,
+              "name": "barbie ambients",
+              "offset": 208
+            }
+          },
+          "sequence": {
+            "text": "9",
+            "literal": 9.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 180,
+      "text": "goto L00c6",
+      "handler": "0x459eaf",
+      "details": null
+    },
+    {
+      "offset": 196,
+      "text": "start_animation_sequence(wait=1, animation='barbie ambients', sequence=var['r'])",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'barbie ambients'",
+            "literal": "barbie ambients",
+            "symbol": {
+              "index": 2,
+              "type": 1,
+              "name": "barbie ambients",
+              "offset": 208
+            }
+          },
+          "sequence": {
+            "text": "var['r']",
+            "literal": null,
+            "symbol": {
+              "index": 1,
+              "type": 0,
+              "name": "r",
+              "offset": 258
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 202,
+      "text": "goto L000e",
+      "handler": "0x459eaf",
+      "details": null
+    }
+  ],
+  "branches": [
+    {
+      "from": 24,
+      "to": 204
+    },
+    {
+      "from": 66,
+      "to": 98
+    },
+    {
+      "from": 96,
+      "to": 198
+    },
+    {
+      "from": 138,
+      "to": 182
+    },
+    {
+      "from": 180,
+      "to": 198
+    },
+    {
+      "from": 202,
+      "to": 14
+    }
+  ],
+  "source_anomalies": [],
+  "max_linear_expression_stack": 4,
+  "analysis_status": "static expression reconstruction; no runtime execution"
+}

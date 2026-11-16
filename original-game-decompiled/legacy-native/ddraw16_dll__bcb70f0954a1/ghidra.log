@@ -1,0 +1,1203 @@
+2026-11-13 18:00:19 INFO  (LoggingInitialization) Using log config file: jar:file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-11-13 18:00:19 INFO  (LoggingInitialization) Using log file: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/ddraw16_dll__bcb70f0954a1/ghidra.log  
+2026-11-13 18:00:19 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-11-13 18:00:19 INFO  (Preferences) Loading user preferences: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/settings/ghidra/ghidra_12.1.4_PUBLIC/preferences  
+2026-11-13 18:00:19 INFO  (ClassSearcher) Searching for classes...  
+2026-11-13 18:00:20 INFO  (ClassSearcher) Class search complete (855 ms)  
+2026-11-13 18:00:20 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-11-13 18:00:20 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-11-13 18:00:20 INFO  (SecureRandomFactory) Random Number Generator initialization complete: NativePRNGNonBlocking  
+2026-11-13 18:00:20 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-11-13 18:00:20 INFO  (FileCacheMaintenanceDaemon) Starting cache cleanup: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/cache/ghidra/fscache2  
+2026-11-13 18:00:20 INFO  (FileCacheMaintenanceDaemon) Finished cache cleanup, estimated storage used: 0  
+2026-11-13 18:00:21 INFO  (AnalyzeHeadless) Headless startup complete (1681 ms)  
+2026-11-13 18:00:21 INFO  (ClassSearcher) Class searcher loaded 59 extension points (20 false positives)  
+2026-11-13 18:00:21 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_lx_loader/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts  
+2026-11-13 18:00:21 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-11-13 18:00:21 INFO  (HeadlessAnalyzer) Creating project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/ddraw16_dll__bcb70f0954a1  
+2026-11-13 18:00:21 DEBUG (DefaultProjectManager) No tools found; Installing default tools  
+2026-11-13 18:00:21 DEBUG (DefaultProjectManager) 	no recent project directories found  
+2026-11-13 18:00:21 INFO  (DefaultProject) Creating project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/ddraw16_dll__bcb70f0954a1  
+2026-11-13 18:00:21 INFO  (HeadlessAnalyzer) REPORT: Processing input files:   
+2026-11-13 18:00:21 INFO  (HeadlessAnalyzer)      project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/ddraw16_dll__bcb70f0954a1  
+2026-11-13 18:00:21 INFO  (HeadlessAnalyzer) IMPORTING: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/ddraw16.dll  
+2026-11-13 18:00:21 DEBUG (PortableExecutable) Expected InvalidNTHeaderException, ignoring  
+2026-11-13 18:00:22 INFO  (ProgramLoader) Using Loader: New Executable (NE)  
+2026-11-13 18:00:22 INFO  (ProgramLoader) Using Language/Compiler: x86:LE:16:Protected Mode:default  
+2026-11-13 18:00:22 INFO  (ProgramLoader) Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64]  
+2026-11-13 18:00:22 INFO  (ProgramLoader) Additional info:
+Loading file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/ddraw16.dll?MD5=ea0f41832b54d6f913f4dc22bdfefa68...
+------------------------------------------------
+
+Searching 7 paths for library DIBENG...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library GDI...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library KERNEL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library USER...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library VER...
+Library not found.
+------------------------------------------------
+
+Applying /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/kernel.exports
+Unable to locate symbol [Ordinal_149] in [/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/kernel.exports]. Please verify the version is correct.
+Unable to locate symbol [Ordinal_217] in [/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/kernel.exports]. Please verify the version is correct.
+Unable to locate symbol [Ordinal_220] in [/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/kernel.exports]. Please verify the version is correct.
+Unable to locate symbol [Ordinal_225] in [/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/kernel.exports]. Please verify the version is correct.
+Unable to locate symbol [Ordinal_226] in [/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/kernel.exports]. Please verify the version is correct.
+Unable to locate symbol [Ordinal_358] in [/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/kernel.exports]. Please verify the version is correct.
+Unable to locate symbol [Ordinal_359] in [/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/kernel.exports]. Please verify the version is correct.
+Unable to locate symbol [Ordinal_439] in [/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/kernel.exports]. Please verify the version is correct.
+Unable to locate symbol [Ordinal_440] in [/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/kernel.exports]. Please verify the version is correct.
+Unable to locate symbol [Ordinal_449] in [/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/kernel.exports]. Please verify the version is correct.
+Unable to locate symbol [Ordinal_631] in [/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/kernel.exports]. Please verify the version is correct.
+Unable to locate symbol [Ordinal_651] in [/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/kernel.exports]. Please verify the version is correct.
+Applying /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/user.exports
+Unable to locate symbol [Ordinal_389] in [/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/user.exports]. Please verify the version is correct.
+Unable to locate symbol [Ordinal_609] in [/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/user.exports]. Please verify the version is correct.
+Unable to locate symbol [Ordinal_620] in [/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/user.exports]. Please verify the version is correct.
+Applying /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/gdi.exports
+Unable to locate symbol [Ordinal_489] in [/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/gdi.exports]. Please verify the version is correct.
+Unable to locate symbol [Ordinal_602] in [/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/gdi.exports]. Please verify the version is correct.
+Unable to locate symbol [Ordinal_606] in [/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/gdi.exports]. Please verify the version is correct.
+Applying /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/ver.exports
+Linking the External Programs of 'ddraw16.dll' to imported libraries...
+  [KERNEL] -> not found in project
+  [DIBENG] -> not found in project
+  [USER] -> not found in project
+  [GDI] -> not found in project
+  [VER] -> not found in project
+------------------------------------------------
+
+  
+2026-11-13 18:00:22 INFO  (HeadlessAnalyzer) IMPORTING: Loaded 0 additional files  
+2026-11-13 18:00:22 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/ddraw16.dll  
+2026-11-13 18:00:23 DEBUG (FidAnalyzer) No FID Libraries apply for language x86:LE:16:Protected Mode  
+2026-11-13 18:00:23 INFO  (PackedDatabaseCache) Packed database cache: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/cache/ghidra/packed-db-cache  
+2026-11-13 18:00:23 DEBUG (PackedDatabaseCache) Caching packed database: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/typeinfo/generic/generic_clib.gdt  
+2026-11-13 18:00:23 DEBUG (PackedDatabase) Unpacking database /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/typeinfo/generic/generic_clib.gdt -> /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/cache/ghidra/packed-db-cache/pdb263BCF93/db.1.gbf  
+2026-11-13 18:00:23 DEBUG (PackedDatabaseCache) Cache update completed: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/typeinfo/generic/generic_clib.gdt  
+2026-11-13 18:00:24 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: generic_clib  
+2026-11-13 18:00:24 INFO  (AutoAnalysisManager) -----------------------------------------------------
+    ASCII Strings                              0.234 secs
+    Apply Data Archives                        0.623 secs
+    Call Convention ID                         0.002 secs
+    Call-Fixup Installer                       0.004 secs
+    Create Address Tables                      0.011 secs
+    Create Function                            0.043 secs
+    Data Reference                             0.000 secs
+    Decompiler Switch Analysis                 0.007 secs
+    Demangler GNU                              0.029 secs
+    Disassemble                                0.154 secs
+    Disassemble Entry Points                   0.088 secs
+    Embedded Media                             0.008 secs
+    External Entry References                  0.000 secs
+    Function ID                                0.011 secs
+    Function Start Search                      0.006 secs
+    Non-Returning Functions - Discovered       0.017 secs
+    Reference                                  0.005 secs
+    Scalar Operand References                  0.071 secs
+    Segmented X86 Calling Conventions          0.022 secs
+    Shared Return Calls                        0.015 secs
+    Stack                                      0.329 secs
+    Subroutine References                      0.011 secs
+    X86 Function Callee Purge                  0.019 secs
+    x86 Constant Reference Analyzer            0.237 secs
+-----------------------------------------------------
+     Total Time   1 secs
+-----------------------------------------------------
+  
+2026-11-13 18:00:24 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/ddraw16.dll  
+2026-11-13 18:00:24 INFO  (HeadlessAnalyzer) REPORT: Execute script: ExportModule.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/ddraw16_dll__bcb70f0954a1/exports' '1' '1'   
+2026-11-13 18:00:25 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/ExportModule.java  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0000, pcode error at 1070:0000: Unable to disassemble EXTERNAL block location: 1070:0000  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0004, pcode error at 1070:0004: Unable to disassemble EXTERNAL block location: 1070:0004  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0008, pcode error at 1070:0008: Unable to disassemble EXTERNAL block location: 1070:0008  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:000c, pcode error at 1070:000c: Unable to disassemble EXTERNAL block location: 1070:000c  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0010, pcode error at 1070:0010: Unable to disassemble EXTERNAL block location: 1070:0010  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0014, pcode error at 1070:0014: Unable to disassemble EXTERNAL block location: 1070:0014  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0018, pcode error at 1070:0018: Unable to disassemble EXTERNAL block location: 1070:0018  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:001c, pcode error at 1070:001c: Unable to disassemble EXTERNAL block location: 1070:001c  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0020, pcode error at 1070:0020: Unable to disassemble EXTERNAL block location: 1070:0020  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0024, pcode error at 1070:0024: Unable to disassemble EXTERNAL block location: 1070:0024  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0028, pcode error at 1070:0028: Unable to disassemble EXTERNAL block location: 1070:0028  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:002c, pcode error at 1070:002c: Unable to disassemble EXTERNAL block location: 1070:002c  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0030, pcode error at 1070:0030: Unable to disassemble EXTERNAL block location: 1070:0030  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0034, pcode error at 1070:0034: Unable to disassemble EXTERNAL block location: 1070:0034  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0038, pcode error at 1070:0038: Unable to disassemble EXTERNAL block location: 1070:0038  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:003c, pcode error at 1070:003c: Unable to disassemble EXTERNAL block location: 1070:003c  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0040, pcode error at 1070:0040: Unable to disassemble EXTERNAL block location: 1070:0040  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0044, pcode error at 1070:0044: Unable to disassemble EXTERNAL block location: 1070:0044  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0048, pcode error at 1070:0048: Unable to disassemble EXTERNAL block location: 1070:0048  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:004c, pcode error at 1070:004c: Unable to disassemble EXTERNAL block location: 1070:004c  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0050, pcode error at 1070:0050: Unable to disassemble EXTERNAL block location: 1070:0050  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0054, pcode error at 1070:0054: Unable to disassemble EXTERNAL block location: 1070:0054  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0058, pcode error at 1070:0058: Unable to disassemble EXTERNAL block location: 1070:0058  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:005c, pcode error at 1070:005c: Unable to disassemble EXTERNAL block location: 1070:005c  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0060, pcode error at 1070:0060: Unable to disassemble EXTERNAL block location: 1070:0060  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0064, pcode error at 1070:0064: Unable to disassemble EXTERNAL block location: 1070:0064  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0068, pcode error at 1070:0068: Unable to disassemble EXTERNAL block location: 1070:0068  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:006c, pcode error at 1070:006c: Unable to disassemble EXTERNAL block location: 1070:006c  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0070, pcode error at 1070:0070: Unable to disassemble EXTERNAL block location: 1070:0070  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0074, pcode error at 1070:0074: Unable to disassemble EXTERNAL block location: 1070:0074  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0078, pcode error at 1070:0078: Unable to disassemble EXTERNAL block location: 1070:0078  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:007c, pcode error at 1070:007c: Unable to disassemble EXTERNAL block location: 1070:007c  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0080, pcode error at 1070:0080: Unable to disassemble EXTERNAL block location: 1070:0080  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0084, pcode error at 1070:0084: Unable to disassemble EXTERNAL block location: 1070:0084  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0088, pcode error at 1070:0088: Unable to disassemble EXTERNAL block location: 1070:0088  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:008c, pcode error at 1070:008c: Unable to disassemble EXTERNAL block location: 1070:008c  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0090, pcode error at 1070:0090: Unable to disassemble EXTERNAL block location: 1070:0090  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0094, pcode error at 1070:0094: Unable to disassemble EXTERNAL block location: 1070:0094  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0098, pcode error at 1070:0098: Unable to disassemble EXTERNAL block location: 1070:0098  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:009c, pcode error at 1070:009c: Unable to disassemble EXTERNAL block location: 1070:009c  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:00a0, pcode error at 1070:00a0: Unable to disassemble EXTERNAL block location: 1070:00a0  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:00a4, pcode error at 1070:00a4: Unable to disassemble EXTERNAL block location: 1070:00a4  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:00a8, pcode error at 1070:00a8: Unable to disassemble EXTERNAL block location: 1070:00a8  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:00ac, pcode error at 1070:00ac: Unable to disassemble EXTERNAL block location: 1070:00ac  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:00b0, pcode error at 1070:00b0: Unable to disassemble EXTERNAL block location: 1070:00b0  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:00b4, pcode error at 1070:00b4: Unable to disassemble EXTERNAL block location: 1070:00b4  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:00b8, pcode error at 1070:00b8: Unable to disassemble EXTERNAL block location: 1070:00b8  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:00bc, pcode error at 1070:00bc: Unable to disassemble EXTERNAL block location: 1070:00bc  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:00c0, pcode error at 1070:00c0: Unable to disassemble EXTERNAL block location: 1070:00c0  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:00c4, pcode error at 1070:00c4: Unable to disassemble EXTERNAL block location: 1070:00c4  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:00c8, pcode error at 1070:00c8: Unable to disassemble EXTERNAL block location: 1070:00c8  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:00cc, pcode error at 1070:00cc: Unable to disassemble EXTERNAL block location: 1070:00cc  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:00d0, pcode error at 1070:00d0: Unable to disassemble EXTERNAL block location: 1070:00d0  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:00d4, pcode error at 1070:00d4: Unable to disassemble EXTERNAL block location: 1070:00d4  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:00d8, pcode error at 1070:00d8: Unable to disassemble EXTERNAL block location: 1070:00d8  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:00dc, pcode error at 1070:00dc: Unable to disassemble EXTERNAL block location: 1070:00dc  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:00e0, pcode error at 1070:00e0: Unable to disassemble EXTERNAL block location: 1070:00e0  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:00e4, pcode error at 1070:00e4: Unable to disassemble EXTERNAL block location: 1070:00e4  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:00e8, pcode error at 1070:00e8: Unable to disassemble EXTERNAL block location: 1070:00e8  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:00ec, pcode error at 1070:00ec: Unable to disassemble EXTERNAL block location: 1070:00ec  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:00f0, pcode error at 1070:00f0: Unable to disassemble EXTERNAL block location: 1070:00f0  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:00f4, pcode error at 1070:00f4: Unable to disassemble EXTERNAL block location: 1070:00f4  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:00f8, pcode error at 1070:00f8: Unable to disassemble EXTERNAL block location: 1070:00f8  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:00fc, pcode error at 1070:00fc: Unable to disassemble EXTERNAL block location: 1070:00fc  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0100, pcode error at 1070:0100: Unable to disassemble EXTERNAL block location: 1070:0100  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0104, pcode error at 1070:0104: Unable to disassemble EXTERNAL block location: 1070:0104  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0108, pcode error at 1070:0108: Unable to disassemble EXTERNAL block location: 1070:0108  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:010c, pcode error at 1070:010c: Unable to disassemble EXTERNAL block location: 1070:010c  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0110, pcode error at 1070:0110: Unable to disassemble EXTERNAL block location: 1070:0110  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0114, pcode error at 1070:0114: Unable to disassemble EXTERNAL block location: 1070:0114  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0118, pcode error at 1070:0118: Unable to disassemble EXTERNAL block location: 1070:0118  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:011c, pcode error at 1070:011c: Unable to disassemble EXTERNAL block location: 1070:011c  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0120, pcode error at 1070:0120: Unable to disassemble EXTERNAL block location: 1070:0120  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0124, pcode error at 1070:0124: Unable to disassemble EXTERNAL block location: 1070:0124  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0128, pcode error at 1070:0128: Unable to disassemble EXTERNAL block location: 1070:0128  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:012c, pcode error at 1070:012c: Unable to disassemble EXTERNAL block location: 1070:012c  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0130, pcode error at 1070:0130: Unable to disassemble EXTERNAL block location: 1070:0130  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0134, pcode error at 1070:0134: Unable to disassemble EXTERNAL block location: 1070:0134  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0138, pcode error at 1070:0138: Unable to disassemble EXTERNAL block location: 1070:0138  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:013c, pcode error at 1070:013c: Unable to disassemble EXTERNAL block location: 1070:013c  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0140, pcode error at 1070:0140: Unable to disassemble EXTERNAL block location: 1070:0140  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0144, pcode error at 1070:0144: Unable to disassemble EXTERNAL block location: 1070:0144  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0148, pcode error at 1070:0148: Unable to disassemble EXTERNAL block location: 1070:0148  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:014c, pcode error at 1070:014c: Unable to disassemble EXTERNAL block location: 1070:014c  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0150, pcode error at 1070:0150: Unable to disassemble EXTERNAL block location: 1070:0150  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0154, pcode error at 1070:0154: Unable to disassemble EXTERNAL block location: 1070:0154  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0158, pcode error at 1070:0158: Unable to disassemble EXTERNAL block location: 1070:0158  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:015c, pcode error at 1070:015c: Unable to disassemble EXTERNAL block location: 1070:015c  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0160, pcode error at 1070:0160: Unable to disassemble EXTERNAL block location: 1070:0160  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0164, pcode error at 1070:0164: Unable to disassemble EXTERNAL block location: 1070:0164  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0168, pcode error at 1070:0168: Unable to disassemble EXTERNAL block location: 1070:0168  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:016c, pcode error at 1070:016c: Unable to disassemble EXTERNAL block location: 1070:016c  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0170, pcode error at 1070:0170: Unable to disassemble EXTERNAL block location: 1070:0170  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0174, pcode error at 1070:0174: Unable to disassemble EXTERNAL block location: 1070:0174  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0178, pcode error at 1070:0178: Unable to disassemble EXTERNAL block location: 1070:0178  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:017c, pcode error at 1070:017c: Unable to disassemble EXTERNAL block location: 1070:017c  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0180, pcode error at 1070:0180: Unable to disassemble EXTERNAL block location: 1070:0180  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0184, pcode error at 1070:0184: Unable to disassemble EXTERNAL block location: 1070:0184  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0188, pcode error at 1070:0188: Unable to disassemble EXTERNAL block location: 1070:0188  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:018c, pcode error at 1070:018c: Unable to disassemble EXTERNAL block location: 1070:018c  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0190, pcode error at 1070:0190: Unable to disassemble EXTERNAL block location: 1070:0190  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0194, pcode error at 1070:0194: Unable to disassemble EXTERNAL block location: 1070:0194  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:0198, pcode error at 1070:0198: Unable to disassemble EXTERNAL block location: 1070:0198  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:019c, pcode error at 1070:019c: Unable to disassemble EXTERNAL block location: 1070:019c  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:01a0, pcode error at 1070:01a0: Unable to disassemble EXTERNAL block location: 1070:01a0  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:01a4, pcode error at 1070:01a4: Unable to disassemble EXTERNAL block location: 1070:01a4  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:01a8, pcode error at 1070:01a8: Unable to disassemble EXTERNAL block location: 1070:01a8  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:01ac, pcode error at 1070:01ac: Unable to disassemble EXTERNAL block location: 1070:01ac  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:01b0, pcode error at 1070:01b0: Unable to disassemble EXTERNAL block location: 1070:01b0  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:01b4, pcode error at 1070:01b4: Unable to disassemble EXTERNAL block location: 1070:01b4  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:01b8, pcode error at 1070:01b8: Unable to disassemble EXTERNAL block location: 1070:01b8  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:01bc, pcode error at 1070:01bc: Unable to disassemble EXTERNAL block location: 1070:01bc  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:01c0, pcode error at 1070:01c0: Unable to disassemble EXTERNAL block location: 1070:01c0  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:01c4, pcode error at 1070:01c4: Unable to disassemble EXTERNAL block location: 1070:01c4  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:01c8, pcode error at 1070:01c8: Unable to disassemble EXTERNAL block location: 1070:01c8  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:01cc, pcode error at 1070:01cc: Unable to disassemble EXTERNAL block location: 1070:01cc  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:01d0, pcode error at 1070:01d0: Unable to disassemble EXTERNAL block location: 1070:01d0  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:01d4, pcode error at 1070:01d4: Unable to disassemble EXTERNAL block location: 1070:01d4  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:01d8, pcode error at 1070:01d8: Unable to disassemble EXTERNAL block location: 1070:01d8  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:01dc, pcode error at 1070:01dc: Unable to disassemble EXTERNAL block location: 1070:01dc  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:01e0, pcode error at 1070:01e0: Unable to disassemble EXTERNAL block location: 1070:01e0  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:01e4, pcode error at 1070:01e4: Unable to disassemble EXTERNAL block location: 1070:01e4  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:01e8, pcode error at 1070:01e8: Unable to disassemble EXTERNAL block location: 1070:01e8  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:01ec, pcode error at 1070:01ec: Unable to disassemble EXTERNAL block location: 1070:01ec  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:01f0, pcode error at 1070:01f0: Unable to disassemble EXTERNAL block location: 1070:01f0  
+2026-11-13 18:00:26 WARN  (DecompileCallback) Decompiling 1070:01f4, pcode error at 1070:01f4: Unable to disassemble EXTERNAL block location: 1070:01f4  
+2026-11-13 18:00:26 INFO  (GhidraScript) ExportModule.java> EXPORT COMPLETE functions=279 decompiled=279 assembly_only=0 out=/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/ddraw16_dll__bcb70f0954a1/exports  
+2026-11-13 18:00:26 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/ddraw16.dll  
+2026-11-13 18:00:26 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/ddraw16.dll  
+2026-11-13 18:00:26 INFO  (LocalFileSystem) /ddraw16.dll: file created (rick)  
+2026-11-13 18:00:26 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for: /ddraw16.dll (ddraw16_dll__bcb70f0954a1:/ddraw16.dll)  
+2026-11-13 18:00:26 INFO  (HeadlessAnalyzer) REPORT: Import succeeded  
+2026-11-13 18:06:45 INFO  (LoggingInitialization) Using log config file: jar:file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-11-13 18:06:45 INFO  (LoggingInitialization) Using log file: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/ddraw16_dll__bcb70f0954a1/ghidra.log  
+2026-11-13 18:06:45 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-11-13 18:06:45 INFO  (Preferences) Loading user preferences: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/settings/ghidra/ghidra_12.1.4_PUBLIC/preferences  
+2026-11-13 18:06:45 INFO  (ClassSearcher) Searching for classes...  
+2026-11-13 18:06:45 INFO  (ClassSearcher) Class search complete (795 ms)  
+2026-11-13 18:06:45 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-11-13 18:06:45 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-11-13 18:06:45 INFO  (SecureRandomFactory) Random Number Generator initialization complete: NativePRNGNonBlocking  
+2026-11-13 18:06:45 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-11-13 18:06:46 INFO  (AnalyzeHeadless) Headless startup complete (1571 ms)  
+2026-11-13 18:06:46 INFO  (ClassSearcher) Class searcher loaded 59 extension points (20 false positives)  
+2026-11-13 18:06:46 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_lx_loader/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts  
+2026-11-13 18:06:46 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-11-13 18:06:46 INFO  (HeadlessAnalyzer) Opening existing project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/ddraw16_dll__bcb70f0954a1  
+2026-11-13 18:06:46 INFO  (HeadlessProject) Opening project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/ddraw16_dll__bcb70f0954a1  
+2026-11-13 18:06:47 INFO  (HeadlessAnalyzer) REPORT: Processing project file: /ddraw16.dll  
+2026-11-13 18:06:47 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: /ddraw16.dll  
+2026-11-13 18:06:48 DEBUG (FidAnalyzer) No FID Libraries apply for language x86:LE:16:Protected Mode  
+2026-11-13 18:06:48 INFO  (PackedDatabaseCache) Packed database cache: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/cache/ghidra/packed-db-cache  
+2026-11-13 18:06:48 DEBUG (PackedDatabaseCache) Using cached packed database: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/typeinfo/generic/generic_clib.gdt  
+2026-11-13 18:06:48 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: generic_clib  
+2026-11-13 18:06:48 INFO  (AutoAnalysisManager) -----------------------------------------------------
+    ASCII Strings                              0.182 secs
+    Apply Data Archives                        0.546 secs
+    Call Convention ID                         0.001 secs
+    Call-Fixup Installer                       0.006 secs
+    Create Address Tables                      0.031 secs
+    Create Function                            0.000 secs
+    Data Reference                             0.007 secs
+    Decompiler Switch Analysis                 0.009 secs
+    Demangler GNU                              0.014 secs
+    Disassemble Entry Points                   0.042 secs
+    Embedded Media                             0.010 secs
+    External Entry References                  0.001 secs
+    Function ID                                0.010 secs
+    Function Start Search                      0.027 secs
+    Non-Returning Functions - Discovered       0.044 secs
+    Reference                                  0.009 secs
+    Scalar Operand References                  0.063 secs
+    Segmented X86 Calling Conventions          0.023 secs
+    Shared Return Calls                        0.023 secs
+    Stack                                      0.073 secs
+    Subroutine References                      0.029 secs
+    X86 Function Callee Purge                  0.006 secs
+    x86 Constant Reference Analyzer            0.269 secs
+-----------------------------------------------------
+     Total Time   1 secs
+-----------------------------------------------------
+  
+2026-11-13 18:06:48 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: /ddraw16.dll  
+2026-11-13 18:06:48 INFO  (HeadlessAnalyzer) REPORT: Execute script: legacy_native_recover_ne.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/ddraw16_dll__bcb70f0954a1/exports' '1'   
+2026-11-13 18:06:50 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_recover_ne.java  
+2026-11-13 18:06:50 INFO  (GhidraScript) legacy_native_recover_ne.java> RECOVERGAPS prepass removed_padding=0 switch_parents_fixed=0 unreachable_regions=0  
+2026-11-13 18:06:50 INFO  (GhidraScript) legacy_native_recover_ne.java> RECOVERGAPS seeds=0 orphan=0 prologue=0 fragment=0  
+2026-11-13 18:06:50 INFO  (HeadlessAnalyzer) REPORT: Execute script: ExportModule.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/ddraw16_dll__bcb70f0954a1/exports' '1' '1'   
+2026-11-13 18:06:50 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/ExportModule.java  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0000, pcode error at 1070:0000: Unable to disassemble EXTERNAL block location: 1070:0000  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0004, pcode error at 1070:0004: Unable to disassemble EXTERNAL block location: 1070:0004  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0008, pcode error at 1070:0008: Unable to disassemble EXTERNAL block location: 1070:0008  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:000c, pcode error at 1070:000c: Unable to disassemble EXTERNAL block location: 1070:000c  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0010, pcode error at 1070:0010: Unable to disassemble EXTERNAL block location: 1070:0010  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0014, pcode error at 1070:0014: Unable to disassemble EXTERNAL block location: 1070:0014  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0018, pcode error at 1070:0018: Unable to disassemble EXTERNAL block location: 1070:0018  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:001c, pcode error at 1070:001c: Unable to disassemble EXTERNAL block location: 1070:001c  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0020, pcode error at 1070:0020: Unable to disassemble EXTERNAL block location: 1070:0020  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0024, pcode error at 1070:0024: Unable to disassemble EXTERNAL block location: 1070:0024  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0028, pcode error at 1070:0028: Unable to disassemble EXTERNAL block location: 1070:0028  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:002c, pcode error at 1070:002c: Unable to disassemble EXTERNAL block location: 1070:002c  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0030, pcode error at 1070:0030: Unable to disassemble EXTERNAL block location: 1070:0030  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0034, pcode error at 1070:0034: Unable to disassemble EXTERNAL block location: 1070:0034  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0038, pcode error at 1070:0038: Unable to disassemble EXTERNAL block location: 1070:0038  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:003c, pcode error at 1070:003c: Unable to disassemble EXTERNAL block location: 1070:003c  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0040, pcode error at 1070:0040: Unable to disassemble EXTERNAL block location: 1070:0040  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0044, pcode error at 1070:0044: Unable to disassemble EXTERNAL block location: 1070:0044  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0048, pcode error at 1070:0048: Unable to disassemble EXTERNAL block location: 1070:0048  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:004c, pcode error at 1070:004c: Unable to disassemble EXTERNAL block location: 1070:004c  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0050, pcode error at 1070:0050: Unable to disassemble EXTERNAL block location: 1070:0050  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0054, pcode error at 1070:0054: Unable to disassemble EXTERNAL block location: 1070:0054  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0058, pcode error at 1070:0058: Unable to disassemble EXTERNAL block location: 1070:0058  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:005c, pcode error at 1070:005c: Unable to disassemble EXTERNAL block location: 1070:005c  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0060, pcode error at 1070:0060: Unable to disassemble EXTERNAL block location: 1070:0060  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0064, pcode error at 1070:0064: Unable to disassemble EXTERNAL block location: 1070:0064  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0068, pcode error at 1070:0068: Unable to disassemble EXTERNAL block location: 1070:0068  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:006c, pcode error at 1070:006c: Unable to disassemble EXTERNAL block location: 1070:006c  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0070, pcode error at 1070:0070: Unable to disassemble EXTERNAL block location: 1070:0070  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0074, pcode error at 1070:0074: Unable to disassemble EXTERNAL block location: 1070:0074  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0078, pcode error at 1070:0078: Unable to disassemble EXTERNAL block location: 1070:0078  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:007c, pcode error at 1070:007c: Unable to disassemble EXTERNAL block location: 1070:007c  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0080, pcode error at 1070:0080: Unable to disassemble EXTERNAL block location: 1070:0080  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0084, pcode error at 1070:0084: Unable to disassemble EXTERNAL block location: 1070:0084  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0088, pcode error at 1070:0088: Unable to disassemble EXTERNAL block location: 1070:0088  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:008c, pcode error at 1070:008c: Unable to disassemble EXTERNAL block location: 1070:008c  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0090, pcode error at 1070:0090: Unable to disassemble EXTERNAL block location: 1070:0090  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0094, pcode error at 1070:0094: Unable to disassemble EXTERNAL block location: 1070:0094  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0098, pcode error at 1070:0098: Unable to disassemble EXTERNAL block location: 1070:0098  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:009c, pcode error at 1070:009c: Unable to disassemble EXTERNAL block location: 1070:009c  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:00a0, pcode error at 1070:00a0: Unable to disassemble EXTERNAL block location: 1070:00a0  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:00a4, pcode error at 1070:00a4: Unable to disassemble EXTERNAL block location: 1070:00a4  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:00a8, pcode error at 1070:00a8: Unable to disassemble EXTERNAL block location: 1070:00a8  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:00ac, pcode error at 1070:00ac: Unable to disassemble EXTERNAL block location: 1070:00ac  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:00b0, pcode error at 1070:00b0: Unable to disassemble EXTERNAL block location: 1070:00b0  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:00b4, pcode error at 1070:00b4: Unable to disassemble EXTERNAL block location: 1070:00b4  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:00b8, pcode error at 1070:00b8: Unable to disassemble EXTERNAL block location: 1070:00b8  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:00bc, pcode error at 1070:00bc: Unable to disassemble EXTERNAL block location: 1070:00bc  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:00c0, pcode error at 1070:00c0: Unable to disassemble EXTERNAL block location: 1070:00c0  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:00c4, pcode error at 1070:00c4: Unable to disassemble EXTERNAL block location: 1070:00c4  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:00c8, pcode error at 1070:00c8: Unable to disassemble EXTERNAL block location: 1070:00c8  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:00cc, pcode error at 1070:00cc: Unable to disassemble EXTERNAL block location: 1070:00cc  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:00d0, pcode error at 1070:00d0: Unable to disassemble EXTERNAL block location: 1070:00d0  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:00d4, pcode error at 1070:00d4: Unable to disassemble EXTERNAL block location: 1070:00d4  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:00d8, pcode error at 1070:00d8: Unable to disassemble EXTERNAL block location: 1070:00d8  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:00dc, pcode error at 1070:00dc: Unable to disassemble EXTERNAL block location: 1070:00dc  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:00e0, pcode error at 1070:00e0: Unable to disassemble EXTERNAL block location: 1070:00e0  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:00e4, pcode error at 1070:00e4: Unable to disassemble EXTERNAL block location: 1070:00e4  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:00e8, pcode error at 1070:00e8: Unable to disassemble EXTERNAL block location: 1070:00e8  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:00ec, pcode error at 1070:00ec: Unable to disassemble EXTERNAL block location: 1070:00ec  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:00f0, pcode error at 1070:00f0: Unable to disassemble EXTERNAL block location: 1070:00f0  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:00f4, pcode error at 1070:00f4: Unable to disassemble EXTERNAL block location: 1070:00f4  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:00f8, pcode error at 1070:00f8: Unable to disassemble EXTERNAL block location: 1070:00f8  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:00fc, pcode error at 1070:00fc: Unable to disassemble EXTERNAL block location: 1070:00fc  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0100, pcode error at 1070:0100: Unable to disassemble EXTERNAL block location: 1070:0100  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0104, pcode error at 1070:0104: Unable to disassemble EXTERNAL block location: 1070:0104  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0108, pcode error at 1070:0108: Unable to disassemble EXTERNAL block location: 1070:0108  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:010c, pcode error at 1070:010c: Unable to disassemble EXTERNAL block location: 1070:010c  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0110, pcode error at 1070:0110: Unable to disassemble EXTERNAL block location: 1070:0110  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0114, pcode error at 1070:0114: Unable to disassemble EXTERNAL block location: 1070:0114  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0118, pcode error at 1070:0118: Unable to disassemble EXTERNAL block location: 1070:0118  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:011c, pcode error at 1070:011c: Unable to disassemble EXTERNAL block location: 1070:011c  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0120, pcode error at 1070:0120: Unable to disassemble EXTERNAL block location: 1070:0120  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0124, pcode error at 1070:0124: Unable to disassemble EXTERNAL block location: 1070:0124  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0128, pcode error at 1070:0128: Unable to disassemble EXTERNAL block location: 1070:0128  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:012c, pcode error at 1070:012c: Unable to disassemble EXTERNAL block location: 1070:012c  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0130, pcode error at 1070:0130: Unable to disassemble EXTERNAL block location: 1070:0130  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0134, pcode error at 1070:0134: Unable to disassemble EXTERNAL block location: 1070:0134  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0138, pcode error at 1070:0138: Unable to disassemble EXTERNAL block location: 1070:0138  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:013c, pcode error at 1070:013c: Unable to disassemble EXTERNAL block location: 1070:013c  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0140, pcode error at 1070:0140: Unable to disassemble EXTERNAL block location: 1070:0140  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0144, pcode error at 1070:0144: Unable to disassemble EXTERNAL block location: 1070:0144  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0148, pcode error at 1070:0148: Unable to disassemble EXTERNAL block location: 1070:0148  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:014c, pcode error at 1070:014c: Unable to disassemble EXTERNAL block location: 1070:014c  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0150, pcode error at 1070:0150: Unable to disassemble EXTERNAL block location: 1070:0150  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0154, pcode error at 1070:0154: Unable to disassemble EXTERNAL block location: 1070:0154  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0158, pcode error at 1070:0158: Unable to disassemble EXTERNAL block location: 1070:0158  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:015c, pcode error at 1070:015c: Unable to disassemble EXTERNAL block location: 1070:015c  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0160, pcode error at 1070:0160: Unable to disassemble EXTERNAL block location: 1070:0160  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0164, pcode error at 1070:0164: Unable to disassemble EXTERNAL block location: 1070:0164  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0168, pcode error at 1070:0168: Unable to disassemble EXTERNAL block location: 1070:0168  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:016c, pcode error at 1070:016c: Unable to disassemble EXTERNAL block location: 1070:016c  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0170, pcode error at 1070:0170: Unable to disassemble EXTERNAL block location: 1070:0170  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0174, pcode error at 1070:0174: Unable to disassemble EXTERNAL block location: 1070:0174  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0178, pcode error at 1070:0178: Unable to disassemble EXTERNAL block location: 1070:0178  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:017c, pcode error at 1070:017c: Unable to disassemble EXTERNAL block location: 1070:017c  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0180, pcode error at 1070:0180: Unable to disassemble EXTERNAL block location: 1070:0180  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0184, pcode error at 1070:0184: Unable to disassemble EXTERNAL block location: 1070:0184  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0188, pcode error at 1070:0188: Unable to disassemble EXTERNAL block location: 1070:0188  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:018c, pcode error at 1070:018c: Unable to disassemble EXTERNAL block location: 1070:018c  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0190, pcode error at 1070:0190: Unable to disassemble EXTERNAL block location: 1070:0190  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0194, pcode error at 1070:0194: Unable to disassemble EXTERNAL block location: 1070:0194  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:0198, pcode error at 1070:0198: Unable to disassemble EXTERNAL block location: 1070:0198  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:019c, pcode error at 1070:019c: Unable to disassemble EXTERNAL block location: 1070:019c  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:01a0, pcode error at 1070:01a0: Unable to disassemble EXTERNAL block location: 1070:01a0  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:01a4, pcode error at 1070:01a4: Unable to disassemble EXTERNAL block location: 1070:01a4  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:01a8, pcode error at 1070:01a8: Unable to disassemble EXTERNAL block location: 1070:01a8  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:01ac, pcode error at 1070:01ac: Unable to disassemble EXTERNAL block location: 1070:01ac  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:01b0, pcode error at 1070:01b0: Unable to disassemble EXTERNAL block location: 1070:01b0  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:01b4, pcode error at 1070:01b4: Unable to disassemble EXTERNAL block location: 1070:01b4  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:01b8, pcode error at 1070:01b8: Unable to disassemble EXTERNAL block location: 1070:01b8  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:01bc, pcode error at 1070:01bc: Unable to disassemble EXTERNAL block location: 1070:01bc  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:01c0, pcode error at 1070:01c0: Unable to disassemble EXTERNAL block location: 1070:01c0  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:01c4, pcode error at 1070:01c4: Unable to disassemble EXTERNAL block location: 1070:01c4  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:01c8, pcode error at 1070:01c8: Unable to disassemble EXTERNAL block location: 1070:01c8  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:01cc, pcode error at 1070:01cc: Unable to disassemble EXTERNAL block location: 1070:01cc  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:01d0, pcode error at 1070:01d0: Unable to disassemble EXTERNAL block location: 1070:01d0  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:01d4, pcode error at 1070:01d4: Unable to disassemble EXTERNAL block location: 1070:01d4  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:01d8, pcode error at 1070:01d8: Unable to disassemble EXTERNAL block location: 1070:01d8  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:01dc, pcode error at 1070:01dc: Unable to disassemble EXTERNAL block location: 1070:01dc  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:01e0, pcode error at 1070:01e0: Unable to disassemble EXTERNAL block location: 1070:01e0  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:01e4, pcode error at 1070:01e4: Unable to disassemble EXTERNAL block location: 1070:01e4  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:01e8, pcode error at 1070:01e8: Unable to disassemble EXTERNAL block location: 1070:01e8  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:01ec, pcode error at 1070:01ec: Unable to disassemble EXTERNAL block location: 1070:01ec  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:01f0, pcode error at 1070:01f0: Unable to disassemble EXTERNAL block location: 1070:01f0  
+2026-11-13 18:06:51 WARN  (DecompileCallback) Decompiling 1070:01f4, pcode error at 1070:01f4: Unable to disassemble EXTERNAL block location: 1070:01f4  
+2026-11-13 18:06:51 INFO  (GhidraScript) ExportModule.java> EXPORT COMPLETE functions=279 decompiled=279 assembly_only=0 out=/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/ddraw16_dll__bcb70f0954a1/exports  
+2026-11-13 18:06:51 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: /ddraw16.dll  
+2026-11-13 18:06:51 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: /ddraw16.dll  
+2026-11-13 18:06:51 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for processed file: /ddraw16.dll  
+2026-11-13 18:08:02 INFO  (LoggingInitialization) Using log config file: jar:file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-11-13 18:08:02 INFO  (LoggingInitialization) Using log file: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/ddraw16_dll__bcb70f0954a1/ghidra.log  
+2026-11-13 18:08:02 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-11-13 18:08:02 INFO  (Preferences) Loading user preferences: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/settings/ghidra/ghidra_12.1.4_PUBLIC/preferences  
+2026-11-13 18:08:02 INFO  (ClassSearcher) Searching for classes...  
+2026-11-13 18:08:03 INFO  (ClassSearcher) Class search complete (679 ms)  
+2026-11-13 18:08:03 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-11-13 18:08:03 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-11-13 18:08:03 INFO  (SecureRandomFactory) Random Number Generator initialization complete: NativePRNGNonBlocking  
+2026-11-13 18:08:03 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-11-13 18:08:03 INFO  (AnalyzeHeadless) Headless startup complete (1482 ms)  
+2026-11-13 18:08:03 INFO  (ClassSearcher) Class searcher loaded 59 extension points (20 false positives)  
+2026-11-13 18:08:04 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_lx_loader/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts  
+2026-11-13 18:08:04 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-11-13 18:08:04 INFO  (HeadlessAnalyzer) Opening existing project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/ddraw16_dll__bcb70f0954a1  
+2026-11-13 18:08:04 INFO  (HeadlessProject) Opening project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/ddraw16_dll__bcb70f0954a1  
+2026-11-13 18:08:04 INFO  (HeadlessAnalyzer) REPORT: Processing input files:   
+2026-11-13 18:08:04 INFO  (HeadlessAnalyzer)      project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/ddraw16_dll__bcb70f0954a1  
+2026-11-13 18:08:04 INFO  (HeadlessAnalyzer) IMPORTING: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/ddraw16.dll  
+2026-11-13 18:08:04 DEBUG (PortableExecutable) Expected InvalidNTHeaderException, ignoring  
+2026-11-13 18:08:04 INFO  (ProgramLoader) Using Loader: New Executable (NE)  
+2026-11-13 18:08:04 INFO  (ProgramLoader) Using Language/Compiler: x86:LE:16:Protected Mode:default  
+2026-11-13 18:08:04 INFO  (ProgramLoader) Using Library Search Path: [., /bin, /lib, /lib64, /lib/x86_64-linux-gnu, /lib/aarch64-linux-gnu, /usr/bin, /usr/lib, /usr/X11R6/bin, /usr/X11R6/lib, /usr/java/packages/lib, /usr/lib64]  
+2026-11-13 18:08:05 INFO  (ProgramLoader) Additional info:
+Loading file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/ddraw16.dll?MD5=ea0f41832b54d6f913f4dc22bdfefa68...
+------------------------------------------------
+
+Searching 7 paths for library DIBENG...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library GDI...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library KERNEL...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library USER...
+Library not found.
+------------------------------------------------
+
+Searching 7 paths for library VER...
+Library not found.
+------------------------------------------------
+
+Applying /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/kernel.exports
+Unable to locate symbol [Ordinal_149] in [/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/kernel.exports]. Please verify the version is correct.
+Unable to locate symbol [Ordinal_217] in [/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/kernel.exports]. Please verify the version is correct.
+Unable to locate symbol [Ordinal_220] in [/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/kernel.exports]. Please verify the version is correct.
+Unable to locate symbol [Ordinal_225] in [/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/kernel.exports]. Please verify the version is correct.
+Unable to locate symbol [Ordinal_226] in [/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/kernel.exports]. Please verify the version is correct.
+Unable to locate symbol [Ordinal_358] in [/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/kernel.exports]. Please verify the version is correct.
+Unable to locate symbol [Ordinal_359] in [/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/kernel.exports]. Please verify the version is correct.
+Unable to locate symbol [Ordinal_439] in [/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/kernel.exports]. Please verify the version is correct.
+Unable to locate symbol [Ordinal_440] in [/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/kernel.exports]. Please verify the version is correct.
+Unable to locate symbol [Ordinal_449] in [/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/kernel.exports]. Please verify the version is correct.
+Unable to locate symbol [Ordinal_631] in [/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/kernel.exports]. Please verify the version is correct.
+Unable to locate symbol [Ordinal_651] in [/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/kernel.exports]. Please verify the version is correct.
+Applying /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/user.exports
+Unable to locate symbol [Ordinal_389] in [/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/user.exports]. Please verify the version is correct.
+Unable to locate symbol [Ordinal_609] in [/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/user.exports]. Please verify the version is correct.
+Unable to locate symbol [Ordinal_620] in [/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/user.exports]. Please verify the version is correct.
+Applying /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/gdi.exports
+Unable to locate symbol [Ordinal_489] in [/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/gdi.exports]. Please verify the version is correct.
+Unable to locate symbol [Ordinal_602] in [/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/gdi.exports]. Please verify the version is correct.
+Unable to locate symbol [Ordinal_606] in [/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/gdi.exports]. Please verify the version is correct.
+Applying /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/symbols/win16/ver.exports
+Linking the External Programs of 'ddraw16.dll' to imported libraries...
+  [KERNEL] -> not found in project
+  [DIBENG] -> not found in project
+  [USER] -> not found in project
+  [GDI] -> not found in project
+  [VER] -> not found in project
+------------------------------------------------
+
+  
+2026-11-13 18:08:05 INFO  (HeadlessAnalyzer) IMPORTING: Loaded 0 additional files  
+2026-11-13 18:08:05 INFO  (LocalFileSystem) /ddraw16.dll: file deleted (rick)  
+2026-11-13 18:08:05 INFO  (GhidraFileData) Deleted local file ddraw16.dll  
+2026-11-13 18:08:05 WARN  (HeadlessAnalyzer) REPORT: Removed conflicting program file from project: /ddraw16.dll  
+2026-11-13 18:08:05 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/ddraw16.dll  
+2026-11-13 18:08:06 DEBUG (FidAnalyzer) No FID Libraries apply for language x86:LE:16:Protected Mode  
+2026-11-13 18:08:06 INFO  (PackedDatabaseCache) Packed database cache: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/cache/ghidra/packed-db-cache  
+2026-11-13 18:08:06 DEBUG (PackedDatabaseCache) Using cached packed database: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/typeinfo/generic/generic_clib.gdt  
+2026-11-13 18:08:06 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: generic_clib  
+2026-11-13 18:08:07 INFO  (AutoAnalysisManager) -----------------------------------------------------
+    ASCII Strings                              0.227 secs
+    Apply Data Archives                        0.477 secs
+    Call Convention ID                         0.001 secs
+    Call-Fixup Installer                       0.005 secs
+    Create Address Tables                      0.011 secs
+    Create Function                            0.046 secs
+    Data Reference                             0.000 secs
+    Decompiler Switch Analysis                 0.005 secs
+    Demangler GNU                              0.016 secs
+    Disassemble                                0.163 secs
+    Disassemble Entry Points                   0.088 secs
+    Embedded Media                             0.008 secs
+    External Entry References                  0.000 secs
+    Function ID                                0.010 secs
+    Function Start Search                      0.007 secs
+    Non-Returning Functions - Discovered       0.019 secs
+    Reference                                  0.005 secs
+    Scalar Operand References                  0.071 secs
+    Segmented X86 Calling Conventions          0.024 secs
+    Shared Return Calls                        0.017 secs
+    Stack                                      0.252 secs
+    Subroutine References                      0.013 secs
+    X86 Function Callee Purge                  0.019 secs
+    x86 Constant Reference Analyzer            0.254 secs
+-----------------------------------------------------
+     Total Time   1 secs
+-----------------------------------------------------
+  
+2026-11-13 18:08:07 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/ddraw16.dll  
+2026-11-13 18:08:07 INFO  (HeadlessAnalyzer) REPORT: Execute script: legacy_native_recover_ne.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/ddraw16_dll__bcb70f0954a1/exports' '0'   
+2026-11-13 18:08:09 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_recover_ne.java  
+2026-11-13 18:08:09 INFO  (GhidraScript) legacy_native_recover_ne.java> RECOVERGAPS prepass removed_padding=0 switch_parents_fixed=0 unreachable_regions=0  
+2026-11-13 18:08:09 INFO  (GhidraScript) legacy_native_recover_ne.java> RECOVERGAPS seeds=0 orphan=5 prologue=14 fragment=0  
+2026-11-13 18:08:09 INFO  (HeadlessAnalyzer) REPORT: Execute script: ExportModule.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/ddraw16_dll__bcb70f0954a1/exports' '1' '1'   
+2026-11-13 18:08:09 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/ExportModule.java  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0000, pcode error at 1070:0000: Unable to disassemble EXTERNAL block location: 1070:0000  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0004, pcode error at 1070:0004: Unable to disassemble EXTERNAL block location: 1070:0004  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0008, pcode error at 1070:0008: Unable to disassemble EXTERNAL block location: 1070:0008  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:000c, pcode error at 1070:000c: Unable to disassemble EXTERNAL block location: 1070:000c  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0010, pcode error at 1070:0010: Unable to disassemble EXTERNAL block location: 1070:0010  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0014, pcode error at 1070:0014: Unable to disassemble EXTERNAL block location: 1070:0014  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0018, pcode error at 1070:0018: Unable to disassemble EXTERNAL block location: 1070:0018  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:001c, pcode error at 1070:001c: Unable to disassemble EXTERNAL block location: 1070:001c  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0020, pcode error at 1070:0020: Unable to disassemble EXTERNAL block location: 1070:0020  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0024, pcode error at 1070:0024: Unable to disassemble EXTERNAL block location: 1070:0024  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0028, pcode error at 1070:0028: Unable to disassemble EXTERNAL block location: 1070:0028  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:002c, pcode error at 1070:002c: Unable to disassemble EXTERNAL block location: 1070:002c  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0030, pcode error at 1070:0030: Unable to disassemble EXTERNAL block location: 1070:0030  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0034, pcode error at 1070:0034: Unable to disassemble EXTERNAL block location: 1070:0034  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0038, pcode error at 1070:0038: Unable to disassemble EXTERNAL block location: 1070:0038  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:003c, pcode error at 1070:003c: Unable to disassemble EXTERNAL block location: 1070:003c  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0040, pcode error at 1070:0040: Unable to disassemble EXTERNAL block location: 1070:0040  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0044, pcode error at 1070:0044: Unable to disassemble EXTERNAL block location: 1070:0044  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0048, pcode error at 1070:0048: Unable to disassemble EXTERNAL block location: 1070:0048  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:004c, pcode error at 1070:004c: Unable to disassemble EXTERNAL block location: 1070:004c  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0050, pcode error at 1070:0050: Unable to disassemble EXTERNAL block location: 1070:0050  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0054, pcode error at 1070:0054: Unable to disassemble EXTERNAL block location: 1070:0054  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0058, pcode error at 1070:0058: Unable to disassemble EXTERNAL block location: 1070:0058  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:005c, pcode error at 1070:005c: Unable to disassemble EXTERNAL block location: 1070:005c  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0060, pcode error at 1070:0060: Unable to disassemble EXTERNAL block location: 1070:0060  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0064, pcode error at 1070:0064: Unable to disassemble EXTERNAL block location: 1070:0064  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0068, pcode error at 1070:0068: Unable to disassemble EXTERNAL block location: 1070:0068  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:006c, pcode error at 1070:006c: Unable to disassemble EXTERNAL block location: 1070:006c  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0070, pcode error at 1070:0070: Unable to disassemble EXTERNAL block location: 1070:0070  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0074, pcode error at 1070:0074: Unable to disassemble EXTERNAL block location: 1070:0074  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0078, pcode error at 1070:0078: Unable to disassemble EXTERNAL block location: 1070:0078  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:007c, pcode error at 1070:007c: Unable to disassemble EXTERNAL block location: 1070:007c  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0080, pcode error at 1070:0080: Unable to disassemble EXTERNAL block location: 1070:0080  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0084, pcode error at 1070:0084: Unable to disassemble EXTERNAL block location: 1070:0084  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0088, pcode error at 1070:0088: Unable to disassemble EXTERNAL block location: 1070:0088  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:008c, pcode error at 1070:008c: Unable to disassemble EXTERNAL block location: 1070:008c  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0090, pcode error at 1070:0090: Unable to disassemble EXTERNAL block location: 1070:0090  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0094, pcode error at 1070:0094: Unable to disassemble EXTERNAL block location: 1070:0094  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0098, pcode error at 1070:0098: Unable to disassemble EXTERNAL block location: 1070:0098  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:009c, pcode error at 1070:009c: Unable to disassemble EXTERNAL block location: 1070:009c  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:00a0, pcode error at 1070:00a0: Unable to disassemble EXTERNAL block location: 1070:00a0  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:00a4, pcode error at 1070:00a4: Unable to disassemble EXTERNAL block location: 1070:00a4  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:00a8, pcode error at 1070:00a8: Unable to disassemble EXTERNAL block location: 1070:00a8  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:00ac, pcode error at 1070:00ac: Unable to disassemble EXTERNAL block location: 1070:00ac  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:00b0, pcode error at 1070:00b0: Unable to disassemble EXTERNAL block location: 1070:00b0  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:00b4, pcode error at 1070:00b4: Unable to disassemble EXTERNAL block location: 1070:00b4  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:00b8, pcode error at 1070:00b8: Unable to disassemble EXTERNAL block location: 1070:00b8  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:00bc, pcode error at 1070:00bc: Unable to disassemble EXTERNAL block location: 1070:00bc  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:00c0, pcode error at 1070:00c0: Unable to disassemble EXTERNAL block location: 1070:00c0  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:00c4, pcode error at 1070:00c4: Unable to disassemble EXTERNAL block location: 1070:00c4  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:00c8, pcode error at 1070:00c8: Unable to disassemble EXTERNAL block location: 1070:00c8  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:00cc, pcode error at 1070:00cc: Unable to disassemble EXTERNAL block location: 1070:00cc  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:00d0, pcode error at 1070:00d0: Unable to disassemble EXTERNAL block location: 1070:00d0  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:00d4, pcode error at 1070:00d4: Unable to disassemble EXTERNAL block location: 1070:00d4  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:00d8, pcode error at 1070:00d8: Unable to disassemble EXTERNAL block location: 1070:00d8  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:00dc, pcode error at 1070:00dc: Unable to disassemble EXTERNAL block location: 1070:00dc  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:00e0, pcode error at 1070:00e0: Unable to disassemble EXTERNAL block location: 1070:00e0  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:00e4, pcode error at 1070:00e4: Unable to disassemble EXTERNAL block location: 1070:00e4  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:00e8, pcode error at 1070:00e8: Unable to disassemble EXTERNAL block location: 1070:00e8  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:00ec, pcode error at 1070:00ec: Unable to disassemble EXTERNAL block location: 1070:00ec  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:00f0, pcode error at 1070:00f0: Unable to disassemble EXTERNAL block location: 1070:00f0  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:00f4, pcode error at 1070:00f4: Unable to disassemble EXTERNAL block location: 1070:00f4  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:00f8, pcode error at 1070:00f8: Unable to disassemble EXTERNAL block location: 1070:00f8  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:00fc, pcode error at 1070:00fc: Unable to disassemble EXTERNAL block location: 1070:00fc  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0100, pcode error at 1070:0100: Unable to disassemble EXTERNAL block location: 1070:0100  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0104, pcode error at 1070:0104: Unable to disassemble EXTERNAL block location: 1070:0104  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0108, pcode error at 1070:0108: Unable to disassemble EXTERNAL block location: 1070:0108  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:010c, pcode error at 1070:010c: Unable to disassemble EXTERNAL block location: 1070:010c  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0110, pcode error at 1070:0110: Unable to disassemble EXTERNAL block location: 1070:0110  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0114, pcode error at 1070:0114: Unable to disassemble EXTERNAL block location: 1070:0114  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0118, pcode error at 1070:0118: Unable to disassemble EXTERNAL block location: 1070:0118  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:011c, pcode error at 1070:011c: Unable to disassemble EXTERNAL block location: 1070:011c  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0120, pcode error at 1070:0120: Unable to disassemble EXTERNAL block location: 1070:0120  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0124, pcode error at 1070:0124: Unable to disassemble EXTERNAL block location: 1070:0124  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0128, pcode error at 1070:0128: Unable to disassemble EXTERNAL block location: 1070:0128  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:012c, pcode error at 1070:012c: Unable to disassemble EXTERNAL block location: 1070:012c  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0130, pcode error at 1070:0130: Unable to disassemble EXTERNAL block location: 1070:0130  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0134, pcode error at 1070:0134: Unable to disassemble EXTERNAL block location: 1070:0134  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0138, pcode error at 1070:0138: Unable to disassemble EXTERNAL block location: 1070:0138  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:013c, pcode error at 1070:013c: Unable to disassemble EXTERNAL block location: 1070:013c  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0140, pcode error at 1070:0140: Unable to disassemble EXTERNAL block location: 1070:0140  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0144, pcode error at 1070:0144: Unable to disassemble EXTERNAL block location: 1070:0144  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0148, pcode error at 1070:0148: Unable to disassemble EXTERNAL block location: 1070:0148  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:014c, pcode error at 1070:014c: Unable to disassemble EXTERNAL block location: 1070:014c  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0150, pcode error at 1070:0150: Unable to disassemble EXTERNAL block location: 1070:0150  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0154, pcode error at 1070:0154: Unable to disassemble EXTERNAL block location: 1070:0154  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0158, pcode error at 1070:0158: Unable to disassemble EXTERNAL block location: 1070:0158  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:015c, pcode error at 1070:015c: Unable to disassemble EXTERNAL block location: 1070:015c  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0160, pcode error at 1070:0160: Unable to disassemble EXTERNAL block location: 1070:0160  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0164, pcode error at 1070:0164: Unable to disassemble EXTERNAL block location: 1070:0164  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0168, pcode error at 1070:0168: Unable to disassemble EXTERNAL block location: 1070:0168  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:016c, pcode error at 1070:016c: Unable to disassemble EXTERNAL block location: 1070:016c  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0170, pcode error at 1070:0170: Unable to disassemble EXTERNAL block location: 1070:0170  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0174, pcode error at 1070:0174: Unable to disassemble EXTERNAL block location: 1070:0174  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0178, pcode error at 1070:0178: Unable to disassemble EXTERNAL block location: 1070:0178  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:017c, pcode error at 1070:017c: Unable to disassemble EXTERNAL block location: 1070:017c  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0180, pcode error at 1070:0180: Unable to disassemble EXTERNAL block location: 1070:0180  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0184, pcode error at 1070:0184: Unable to disassemble EXTERNAL block location: 1070:0184  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0188, pcode error at 1070:0188: Unable to disassemble EXTERNAL block location: 1070:0188  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:018c, pcode error at 1070:018c: Unable to disassemble EXTERNAL block location: 1070:018c  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0190, pcode error at 1070:0190: Unable to disassemble EXTERNAL block location: 1070:0190  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0194, pcode error at 1070:0194: Unable to disassemble EXTERNAL block location: 1070:0194  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:0198, pcode error at 1070:0198: Unable to disassemble EXTERNAL block location: 1070:0198  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:019c, pcode error at 1070:019c: Unable to disassemble EXTERNAL block location: 1070:019c  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:01a0, pcode error at 1070:01a0: Unable to disassemble EXTERNAL block location: 1070:01a0  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:01a4, pcode error at 1070:01a4: Unable to disassemble EXTERNAL block location: 1070:01a4  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:01a8, pcode error at 1070:01a8: Unable to disassemble EXTERNAL block location: 1070:01a8  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:01ac, pcode error at 1070:01ac: Unable to disassemble EXTERNAL block location: 1070:01ac  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:01b0, pcode error at 1070:01b0: Unable to disassemble EXTERNAL block location: 1070:01b0  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:01b4, pcode error at 1070:01b4: Unable to disassemble EXTERNAL block location: 1070:01b4  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:01b8, pcode error at 1070:01b8: Unable to disassemble EXTERNAL block location: 1070:01b8  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:01bc, pcode error at 1070:01bc: Unable to disassemble EXTERNAL block location: 1070:01bc  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:01c0, pcode error at 1070:01c0: Unable to disassemble EXTERNAL block location: 1070:01c0  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:01c4, pcode error at 1070:01c4: Unable to disassemble EXTERNAL block location: 1070:01c4  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:01c8, pcode error at 1070:01c8: Unable to disassemble EXTERNAL block location: 1070:01c8  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:01cc, pcode error at 1070:01cc: Unable to disassemble EXTERNAL block location: 1070:01cc  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:01d0, pcode error at 1070:01d0: Unable to disassemble EXTERNAL block location: 1070:01d0  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:01d4, pcode error at 1070:01d4: Unable to disassemble EXTERNAL block location: 1070:01d4  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:01d8, pcode error at 1070:01d8: Unable to disassemble EXTERNAL block location: 1070:01d8  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:01dc, pcode error at 1070:01dc: Unable to disassemble EXTERNAL block location: 1070:01dc  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:01e0, pcode error at 1070:01e0: Unable to disassemble EXTERNAL block location: 1070:01e0  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:01e4, pcode error at 1070:01e4: Unable to disassemble EXTERNAL block location: 1070:01e4  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:01e8, pcode error at 1070:01e8: Unable to disassemble EXTERNAL block location: 1070:01e8  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:01ec, pcode error at 1070:01ec: Unable to disassemble EXTERNAL block location: 1070:01ec  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:01f0, pcode error at 1070:01f0: Unable to disassemble EXTERNAL block location: 1070:01f0  
+2026-11-13 18:08:10 WARN  (DecompileCallback) Decompiling 1070:01f4, pcode error at 1070:01f4: Unable to disassemble EXTERNAL block location: 1070:01f4  
+2026-11-13 18:08:10 INFO  (GhidraScript) ExportModule.java> EXPORT COMPLETE functions=298 decompiled=298 assembly_only=0 out=/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/ddraw16_dll__bcb70f0954a1/exports  
+2026-11-13 18:08:10 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/ddraw16.dll  
+2026-11-13 18:08:10 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: file:///home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/original/disc/DirectX/ddraw16.dll  
+2026-11-13 18:08:10 INFO  (LocalFileSystem) /ddraw16.dll: file created (rick)  
+2026-11-13 18:08:10 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for: /ddraw16.dll (ddraw16_dll__bcb70f0954a1:/ddraw16.dll)  
+2026-11-13 18:08:10 INFO  (HeadlessAnalyzer) REPORT: Import succeeded  
+2026-11-13 18:13:24 INFO  (LoggingInitialization) Using log config file: jar:file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-11-13 18:13:24 INFO  (LoggingInitialization) Using log file: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/ddraw16_dll__bcb70f0954a1/ghidra.log  
+2026-11-13 18:13:24 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-11-13 18:13:24 INFO  (Preferences) Loading user preferences: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/settings/ghidra/ghidra_12.1.4_PUBLIC/preferences  
+2026-11-13 18:13:24 INFO  (ClassSearcher) Searching for classes...  
+2026-11-13 18:13:25 INFO  (ClassSearcher) Class search complete (737 ms)  
+2026-11-13 18:13:25 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-11-13 18:13:25 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-11-13 18:13:25 INFO  (SecureRandomFactory) Random Number Generator initialization complete: NativePRNGNonBlocking  
+2026-11-13 18:13:25 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-11-13 18:13:25 INFO  (AnalyzeHeadless) Headless startup complete (1522 ms)  
+2026-11-13 18:13:25 INFO  (ClassSearcher) Class searcher loaded 59 extension points (20 false positives)  
+2026-11-13 18:13:25 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_lx_loader/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts  
+2026-11-13 18:13:25 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-11-13 18:13:25 INFO  (HeadlessAnalyzer) Opening existing project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/ddraw16_dll__bcb70f0954a1  
+2026-11-13 18:13:26 INFO  (HeadlessProject) Opening project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/ddraw16_dll__bcb70f0954a1  
+2026-11-13 18:13:26 INFO  (HeadlessAnalyzer) REPORT: Processing project file: /ddraw16.dll  
+2026-11-13 18:13:27 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: /ddraw16.dll  
+2026-11-13 18:13:28 DEBUG (FidAnalyzer) No FID Libraries apply for language x86:LE:16:Protected Mode  
+2026-11-13 18:13:28 INFO  (PackedDatabaseCache) Packed database cache: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/cache/ghidra/packed-db-cache  
+2026-11-13 18:13:28 DEBUG (PackedDatabaseCache) Using cached packed database: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/typeinfo/generic/generic_clib.gdt  
+2026-11-13 18:13:28 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: generic_clib  
+2026-11-13 18:13:28 INFO  (AutoAnalysisManager) -----------------------------------------------------
+    ASCII Strings                              0.206 secs
+    Apply Data Archives                        0.511 secs
+    Call Convention ID                         0.001 secs
+    Call-Fixup Installer                       0.007 secs
+    Create Address Tables                      0.011 secs
+    Create Function                            0.000 secs
+    Data Reference                             0.008 secs
+    Decompiler Switch Analysis                 0.270 secs
+    Demangler GNU                              0.028 secs
+    Disassemble Entry Points                   0.040 secs
+    Embedded Media                             0.009 secs
+    External Entry References                  0.000 secs
+    Function ID                                0.010 secs
+    Function Start Search                      0.008 secs
+    Non-Returning Functions - Discovered       0.049 secs
+    Reference                                  0.012 secs
+    Scalar Operand References                  0.085 secs
+    Segmented X86 Calling Conventions          0.032 secs
+    Shared Return Calls                        0.047 secs
+    Stack                                      0.079 secs
+    Subroutine References                      0.039 secs
+    X86 Function Callee Purge                  0.006 secs
+    x86 Constant Reference Analyzer            0.341 secs
+-----------------------------------------------------
+     Total Time   1 secs
+-----------------------------------------------------
+  
+2026-11-13 18:13:28 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: /ddraw16.dll  
+2026-11-13 18:13:28 INFO  (HeadlessAnalyzer) REPORT: Execute script: legacy_native_ne_annotations.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/ddraw16_dll__bcb70f0954a1/ne-gap-annotations.json'   
+2026-11-13 18:13:29 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_ne_annotations.java  
+2026-11-13 18:13:29 INFO  (HeadlessAnalyzer) REPORT: Execute script: legacy_native_recover_ne.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/ddraw16_dll__bcb70f0954a1/exports' '0'   
+2026-11-13 18:13:30 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_recover_ne.java  
+2026-11-13 18:13:30 INFO  (GhidraScript) legacy_native_recover_ne.java> RECOVERGAPS prepass removed_padding=0 switch_parents_fixed=0 unreachable_regions=0  
+2026-11-13 18:13:30 INFO  (GhidraScript) legacy_native_recover_ne.java> RECOVERGAPS seeds=0 orphan=0 prologue=0 fragment=0  
+2026-11-13 18:13:30 INFO  (HeadlessAnalyzer) REPORT: Execute script: ExportModule.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/ddraw16_dll__bcb70f0954a1/exports' '1' '1'   
+2026-11-13 18:13:30 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/ExportModule.java  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0000, pcode error at 1070:0000: Unable to disassemble EXTERNAL block location: 1070:0000  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0004, pcode error at 1070:0004: Unable to disassemble EXTERNAL block location: 1070:0004  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0008, pcode error at 1070:0008: Unable to disassemble EXTERNAL block location: 1070:0008  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:000c, pcode error at 1070:000c: Unable to disassemble EXTERNAL block location: 1070:000c  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0010, pcode error at 1070:0010: Unable to disassemble EXTERNAL block location: 1070:0010  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0014, pcode error at 1070:0014: Unable to disassemble EXTERNAL block location: 1070:0014  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0018, pcode error at 1070:0018: Unable to disassemble EXTERNAL block location: 1070:0018  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:001c, pcode error at 1070:001c: Unable to disassemble EXTERNAL block location: 1070:001c  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0020, pcode error at 1070:0020: Unable to disassemble EXTERNAL block location: 1070:0020  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0024, pcode error at 1070:0024: Unable to disassemble EXTERNAL block location: 1070:0024  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0028, pcode error at 1070:0028: Unable to disassemble EXTERNAL block location: 1070:0028  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:002c, pcode error at 1070:002c: Unable to disassemble EXTERNAL block location: 1070:002c  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0030, pcode error at 1070:0030: Unable to disassemble EXTERNAL block location: 1070:0030  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0034, pcode error at 1070:0034: Unable to disassemble EXTERNAL block location: 1070:0034  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0038, pcode error at 1070:0038: Unable to disassemble EXTERNAL block location: 1070:0038  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:003c, pcode error at 1070:003c: Unable to disassemble EXTERNAL block location: 1070:003c  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0040, pcode error at 1070:0040: Unable to disassemble EXTERNAL block location: 1070:0040  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0044, pcode error at 1070:0044: Unable to disassemble EXTERNAL block location: 1070:0044  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0048, pcode error at 1070:0048: Unable to disassemble EXTERNAL block location: 1070:0048  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:004c, pcode error at 1070:004c: Unable to disassemble EXTERNAL block location: 1070:004c  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0050, pcode error at 1070:0050: Unable to disassemble EXTERNAL block location: 1070:0050  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0054, pcode error at 1070:0054: Unable to disassemble EXTERNAL block location: 1070:0054  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0058, pcode error at 1070:0058: Unable to disassemble EXTERNAL block location: 1070:0058  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:005c, pcode error at 1070:005c: Unable to disassemble EXTERNAL block location: 1070:005c  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0060, pcode error at 1070:0060: Unable to disassemble EXTERNAL block location: 1070:0060  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0064, pcode error at 1070:0064: Unable to disassemble EXTERNAL block location: 1070:0064  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0068, pcode error at 1070:0068: Unable to disassemble EXTERNAL block location: 1070:0068  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:006c, pcode error at 1070:006c: Unable to disassemble EXTERNAL block location: 1070:006c  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0070, pcode error at 1070:0070: Unable to disassemble EXTERNAL block location: 1070:0070  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0074, pcode error at 1070:0074: Unable to disassemble EXTERNAL block location: 1070:0074  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0078, pcode error at 1070:0078: Unable to disassemble EXTERNAL block location: 1070:0078  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:007c, pcode error at 1070:007c: Unable to disassemble EXTERNAL block location: 1070:007c  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0080, pcode error at 1070:0080: Unable to disassemble EXTERNAL block location: 1070:0080  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0084, pcode error at 1070:0084: Unable to disassemble EXTERNAL block location: 1070:0084  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0088, pcode error at 1070:0088: Unable to disassemble EXTERNAL block location: 1070:0088  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:008c, pcode error at 1070:008c: Unable to disassemble EXTERNAL block location: 1070:008c  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0090, pcode error at 1070:0090: Unable to disassemble EXTERNAL block location: 1070:0090  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0094, pcode error at 1070:0094: Unable to disassemble EXTERNAL block location: 1070:0094  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0098, pcode error at 1070:0098: Unable to disassemble EXTERNAL block location: 1070:0098  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:009c, pcode error at 1070:009c: Unable to disassemble EXTERNAL block location: 1070:009c  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:00a0, pcode error at 1070:00a0: Unable to disassemble EXTERNAL block location: 1070:00a0  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:00a4, pcode error at 1070:00a4: Unable to disassemble EXTERNAL block location: 1070:00a4  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:00a8, pcode error at 1070:00a8: Unable to disassemble EXTERNAL block location: 1070:00a8  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:00ac, pcode error at 1070:00ac: Unable to disassemble EXTERNAL block location: 1070:00ac  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:00b0, pcode error at 1070:00b0: Unable to disassemble EXTERNAL block location: 1070:00b0  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:00b4, pcode error at 1070:00b4: Unable to disassemble EXTERNAL block location: 1070:00b4  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:00b8, pcode error at 1070:00b8: Unable to disassemble EXTERNAL block location: 1070:00b8  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:00bc, pcode error at 1070:00bc: Unable to disassemble EXTERNAL block location: 1070:00bc  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:00c0, pcode error at 1070:00c0: Unable to disassemble EXTERNAL block location: 1070:00c0  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:00c4, pcode error at 1070:00c4: Unable to disassemble EXTERNAL block location: 1070:00c4  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:00c8, pcode error at 1070:00c8: Unable to disassemble EXTERNAL block location: 1070:00c8  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:00cc, pcode error at 1070:00cc: Unable to disassemble EXTERNAL block location: 1070:00cc  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:00d0, pcode error at 1070:00d0: Unable to disassemble EXTERNAL block location: 1070:00d0  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:00d4, pcode error at 1070:00d4: Unable to disassemble EXTERNAL block location: 1070:00d4  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:00d8, pcode error at 1070:00d8: Unable to disassemble EXTERNAL block location: 1070:00d8  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:00dc, pcode error at 1070:00dc: Unable to disassemble EXTERNAL block location: 1070:00dc  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:00e0, pcode error at 1070:00e0: Unable to disassemble EXTERNAL block location: 1070:00e0  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:00e4, pcode error at 1070:00e4: Unable to disassemble EXTERNAL block location: 1070:00e4  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:00e8, pcode error at 1070:00e8: Unable to disassemble EXTERNAL block location: 1070:00e8  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:00ec, pcode error at 1070:00ec: Unable to disassemble EXTERNAL block location: 1070:00ec  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:00f0, pcode error at 1070:00f0: Unable to disassemble EXTERNAL block location: 1070:00f0  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:00f4, pcode error at 1070:00f4: Unable to disassemble EXTERNAL block location: 1070:00f4  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:00f8, pcode error at 1070:00f8: Unable to disassemble EXTERNAL block location: 1070:00f8  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:00fc, pcode error at 1070:00fc: Unable to disassemble EXTERNAL block location: 1070:00fc  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0100, pcode error at 1070:0100: Unable to disassemble EXTERNAL block location: 1070:0100  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0104, pcode error at 1070:0104: Unable to disassemble EXTERNAL block location: 1070:0104  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0108, pcode error at 1070:0108: Unable to disassemble EXTERNAL block location: 1070:0108  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:010c, pcode error at 1070:010c: Unable to disassemble EXTERNAL block location: 1070:010c  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0110, pcode error at 1070:0110: Unable to disassemble EXTERNAL block location: 1070:0110  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0114, pcode error at 1070:0114: Unable to disassemble EXTERNAL block location: 1070:0114  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0118, pcode error at 1070:0118: Unable to disassemble EXTERNAL block location: 1070:0118  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:011c, pcode error at 1070:011c: Unable to disassemble EXTERNAL block location: 1070:011c  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0120, pcode error at 1070:0120: Unable to disassemble EXTERNAL block location: 1070:0120  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0124, pcode error at 1070:0124: Unable to disassemble EXTERNAL block location: 1070:0124  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0128, pcode error at 1070:0128: Unable to disassemble EXTERNAL block location: 1070:0128  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:012c, pcode error at 1070:012c: Unable to disassemble EXTERNAL block location: 1070:012c  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0130, pcode error at 1070:0130: Unable to disassemble EXTERNAL block location: 1070:0130  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0134, pcode error at 1070:0134: Unable to disassemble EXTERNAL block location: 1070:0134  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0138, pcode error at 1070:0138: Unable to disassemble EXTERNAL block location: 1070:0138  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:013c, pcode error at 1070:013c: Unable to disassemble EXTERNAL block location: 1070:013c  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0140, pcode error at 1070:0140: Unable to disassemble EXTERNAL block location: 1070:0140  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0144, pcode error at 1070:0144: Unable to disassemble EXTERNAL block location: 1070:0144  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0148, pcode error at 1070:0148: Unable to disassemble EXTERNAL block location: 1070:0148  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:014c, pcode error at 1070:014c: Unable to disassemble EXTERNAL block location: 1070:014c  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0150, pcode error at 1070:0150: Unable to disassemble EXTERNAL block location: 1070:0150  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0154, pcode error at 1070:0154: Unable to disassemble EXTERNAL block location: 1070:0154  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0158, pcode error at 1070:0158: Unable to disassemble EXTERNAL block location: 1070:0158  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:015c, pcode error at 1070:015c: Unable to disassemble EXTERNAL block location: 1070:015c  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0160, pcode error at 1070:0160: Unable to disassemble EXTERNAL block location: 1070:0160  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0164, pcode error at 1070:0164: Unable to disassemble EXTERNAL block location: 1070:0164  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0168, pcode error at 1070:0168: Unable to disassemble EXTERNAL block location: 1070:0168  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:016c, pcode error at 1070:016c: Unable to disassemble EXTERNAL block location: 1070:016c  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0170, pcode error at 1070:0170: Unable to disassemble EXTERNAL block location: 1070:0170  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0174, pcode error at 1070:0174: Unable to disassemble EXTERNAL block location: 1070:0174  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0178, pcode error at 1070:0178: Unable to disassemble EXTERNAL block location: 1070:0178  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:017c, pcode error at 1070:017c: Unable to disassemble EXTERNAL block location: 1070:017c  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0180, pcode error at 1070:0180: Unable to disassemble EXTERNAL block location: 1070:0180  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0184, pcode error at 1070:0184: Unable to disassemble EXTERNAL block location: 1070:0184  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0188, pcode error at 1070:0188: Unable to disassemble EXTERNAL block location: 1070:0188  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:018c, pcode error at 1070:018c: Unable to disassemble EXTERNAL block location: 1070:018c  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0190, pcode error at 1070:0190: Unable to disassemble EXTERNAL block location: 1070:0190  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0194, pcode error at 1070:0194: Unable to disassemble EXTERNAL block location: 1070:0194  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:0198, pcode error at 1070:0198: Unable to disassemble EXTERNAL block location: 1070:0198  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:019c, pcode error at 1070:019c: Unable to disassemble EXTERNAL block location: 1070:019c  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:01a0, pcode error at 1070:01a0: Unable to disassemble EXTERNAL block location: 1070:01a0  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:01a4, pcode error at 1070:01a4: Unable to disassemble EXTERNAL block location: 1070:01a4  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:01a8, pcode error at 1070:01a8: Unable to disassemble EXTERNAL block location: 1070:01a8  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:01ac, pcode error at 1070:01ac: Unable to disassemble EXTERNAL block location: 1070:01ac  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:01b0, pcode error at 1070:01b0: Unable to disassemble EXTERNAL block location: 1070:01b0  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:01b4, pcode error at 1070:01b4: Unable to disassemble EXTERNAL block location: 1070:01b4  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:01b8, pcode error at 1070:01b8: Unable to disassemble EXTERNAL block location: 1070:01b8  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:01bc, pcode error at 1070:01bc: Unable to disassemble EXTERNAL block location: 1070:01bc  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:01c0, pcode error at 1070:01c0: Unable to disassemble EXTERNAL block location: 1070:01c0  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:01c4, pcode error at 1070:01c4: Unable to disassemble EXTERNAL block location: 1070:01c4  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:01c8, pcode error at 1070:01c8: Unable to disassemble EXTERNAL block location: 1070:01c8  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:01cc, pcode error at 1070:01cc: Unable to disassemble EXTERNAL block location: 1070:01cc  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:01d0, pcode error at 1070:01d0: Unable to disassemble EXTERNAL block location: 1070:01d0  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:01d4, pcode error at 1070:01d4: Unable to disassemble EXTERNAL block location: 1070:01d4  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:01d8, pcode error at 1070:01d8: Unable to disassemble EXTERNAL block location: 1070:01d8  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:01dc, pcode error at 1070:01dc: Unable to disassemble EXTERNAL block location: 1070:01dc  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:01e0, pcode error at 1070:01e0: Unable to disassemble EXTERNAL block location: 1070:01e0  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:01e4, pcode error at 1070:01e4: Unable to disassemble EXTERNAL block location: 1070:01e4  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:01e8, pcode error at 1070:01e8: Unable to disassemble EXTERNAL block location: 1070:01e8  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:01ec, pcode error at 1070:01ec: Unable to disassemble EXTERNAL block location: 1070:01ec  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:01f0, pcode error at 1070:01f0: Unable to disassemble EXTERNAL block location: 1070:01f0  
+2026-11-13 18:13:31 WARN  (DecompileCallback) Decompiling 1070:01f4, pcode error at 1070:01f4: Unable to disassemble EXTERNAL block location: 1070:01f4  
+2026-11-13 18:13:31 INFO  (GhidraScript) ExportModule.java> EXPORT COMPLETE functions=305 decompiled=305 assembly_only=0 out=/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/ddraw16_dll__bcb70f0954a1/exports  
+2026-11-13 18:13:31 INFO  (HeadlessAnalyzer) REPORT: Execute script: legacy_native_audit.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/ddraw16_dll__bcb70f0954a1'   
+2026-11-13 18:13:32 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_audit.java  
+2026-11-13 18:13:32 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: /ddraw16.dll  
+2026-11-13 18:13:32 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: /ddraw16.dll  
+2026-11-13 18:13:32 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for processed file: /ddraw16.dll  
+2026-11-13 18:18:07 INFO  (LoggingInitialization) Using log config file: jar:file:/home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Framework/Generic/lib/Generic.jar!/generic.log4j.xml  
+2026-11-13 18:18:07 INFO  (LoggingInitialization) Using log file: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/ddraw16_dll__bcb70f0954a1/ghidra.log  
+2026-11-13 18:18:07 DEBUG (GhidraObjectInputFilter) Including serial input filter: FileSystem/data/client.rmi.serial.filter  
+2026-11-13 18:18:07 INFO  (Preferences) Loading user preferences: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/settings/ghidra/ghidra_12.1.4_PUBLIC/preferences  
+2026-11-13 18:18:07 INFO  (ClassSearcher) Searching for classes...  
+2026-11-13 18:18:08 INFO  (ClassSearcher) Class search complete (864 ms)  
+2026-11-13 18:18:08 INFO  (DefaultSSLContextInitializer) Initializing SSL Context  
+2026-11-13 18:18:08 INFO  (SecureRandomFactory) Initializing Random Number Generator...  
+2026-11-13 18:18:08 INFO  (SecureRandomFactory) Random Number Generator initialization complete: NativePRNGNonBlocking  
+2026-11-13 18:18:08 INFO  (DefaultTrustManagerFactory) Trust manager disabled, cacerts have not been set  
+2026-11-13 18:18:09 INFO  (AnalyzeHeadless) Headless startup complete (1715 ms)  
+2026-11-13 18:18:09 INFO  (ClassSearcher) Class searcher loaded 59 extension points (20 false positives)  
+2026-11-13 18:18:09 INFO  (HeadlessAnalyzer) HEADLESS Script Paths:
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SwiftDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/VersionTracking/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/8051/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger-rmi-trace/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/MicrosoftCodeAnalyzer/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BSim/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Decompiler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FunctionID/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/WildcardAssembler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/DecompilerDependent/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/GnuDemangler/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/DATA/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/JVM/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/SystemEmulation/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/Atmel/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/FileFormats/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PyGhidra/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_lx_loader/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Debug/Debugger/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/PDB/ghidra_scripts
+    /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Processors/PIC/ghidra_scripts
+    /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/BytePatterns/ghidra_scripts  
+2026-11-13 18:18:09 INFO  (HeadlessAnalyzer) HEADLESS: execution starts  
+2026-11-13 18:18:09 INFO  (HeadlessAnalyzer) Opening existing project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/ddraw16_dll__bcb70f0954a1  
+2026-11-13 18:18:09 INFO  (HeadlessProject) Opening project: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/projects/ddraw16_dll__bcb70f0954a1  
+2026-11-13 18:18:10 INFO  (HeadlessAnalyzer) REPORT: Processing project file: /ddraw16.dll  
+2026-11-13 18:18:10 INFO  (HeadlessAnalyzer) ANALYZING all memory and code: /ddraw16.dll  
+2026-11-13 18:18:11 DEBUG (FidAnalyzer) No FID Libraries apply for language x86:LE:16:Protected Mode  
+2026-11-13 18:18:11 INFO  (PackedDatabaseCache) Packed database cache: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/cache/ghidra/packed-db-cache  
+2026-11-13 18:18:11 DEBUG (PackedDatabaseCache) Using cached packed database: /home/rick/Documents/dgVoodoo2_87_5_Decompiled/tools/ghidra_12.1.4_PUBLIC/Ghidra/Features/Base/data/typeinfo/generic/generic_clib.gdt  
+2026-11-13 18:18:12 INFO  (ApplyDataArchiveAnalyzer) Applied data type archive: generic_clib  
+2026-11-13 18:18:12 INFO  (AutoAnalysisManager) -----------------------------------------------------
+    ASCII Strings                              0.226 secs
+    Apply Data Archives                        0.474 secs
+    Call Convention ID                         0.002 secs
+    Call-Fixup Installer                       0.006 secs
+    Create Address Tables                      0.013 secs
+    Create Function                            0.000 secs
+    Data Reference                             0.009 secs
+    Decompiler Switch Analysis                 0.273 secs
+    Demangler GNU                              0.014 secs
+    Disassemble Entry Points                   0.043 secs
+    Embedded Media                             0.010 secs
+    External Entry References                  0.001 secs
+    Function ID                                0.011 secs
+    Function Start Search                      0.008 secs
+    Non-Returning Functions - Discovered       0.048 secs
+    Reference                                  0.014 secs
+    Scalar Operand References                  0.096 secs
+    Segmented X86 Calling Conventions          0.031 secs
+    Shared Return Calls                        0.042 secs
+    Stack                                      0.137 secs
+    Subroutine References                      0.045 secs
+    X86 Function Callee Purge                  0.006 secs
+    x86 Constant Reference Analyzer            0.347 secs
+-----------------------------------------------------
+     Total Time   1 secs
+-----------------------------------------------------
+  
+2026-11-13 18:18:12 INFO  (HeadlessAnalyzer) REPORT: Analysis succeeded for file: /ddraw16.dll  
+2026-11-13 18:18:12 INFO  (HeadlessAnalyzer) REPORT: Execute script: legacy_native_ne_annotations.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/ddraw16_dll__bcb70f0954a1/ne-gap-annotations.json'   
+2026-11-13 18:18:13 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_ne_annotations.java  
+2026-11-13 18:18:13 INFO  (HeadlessAnalyzer) REPORT: Execute script: legacy_native_recover_ne.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/ddraw16_dll__bcb70f0954a1/exports' '0'   
+2026-11-13 18:18:14 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_recover_ne.java  
+2026-11-13 18:18:14 INFO  (GhidraScript) legacy_native_recover_ne.java> RECOVERGAPS prepass removed_padding=0 switch_parents_fixed=0 unreachable_regions=0  
+2026-11-13 18:18:14 INFO  (GhidraScript) legacy_native_recover_ne.java> RECOVERGAPS seeds=0 orphan=0 prologue=0 fragment=0  
+2026-11-13 18:18:14 INFO  (HeadlessAnalyzer) REPORT: Execute script: ExportModule.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/ddraw16_dll__bcb70f0954a1/exports' '1' '1'   
+2026-11-13 18:18:14 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/scripts/ghidra/ExportModule.java  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0000, pcode error at 1070:0000: Unable to disassemble EXTERNAL block location: 1070:0000  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0004, pcode error at 1070:0004: Unable to disassemble EXTERNAL block location: 1070:0004  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0008, pcode error at 1070:0008: Unable to disassemble EXTERNAL block location: 1070:0008  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:000c, pcode error at 1070:000c: Unable to disassemble EXTERNAL block location: 1070:000c  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0010, pcode error at 1070:0010: Unable to disassemble EXTERNAL block location: 1070:0010  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0014, pcode error at 1070:0014: Unable to disassemble EXTERNAL block location: 1070:0014  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0018, pcode error at 1070:0018: Unable to disassemble EXTERNAL block location: 1070:0018  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:001c, pcode error at 1070:001c: Unable to disassemble EXTERNAL block location: 1070:001c  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0020, pcode error at 1070:0020: Unable to disassemble EXTERNAL block location: 1070:0020  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0024, pcode error at 1070:0024: Unable to disassemble EXTERNAL block location: 1070:0024  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0028, pcode error at 1070:0028: Unable to disassemble EXTERNAL block location: 1070:0028  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:002c, pcode error at 1070:002c: Unable to disassemble EXTERNAL block location: 1070:002c  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0030, pcode error at 1070:0030: Unable to disassemble EXTERNAL block location: 1070:0030  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0034, pcode error at 1070:0034: Unable to disassemble EXTERNAL block location: 1070:0034  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0038, pcode error at 1070:0038: Unable to disassemble EXTERNAL block location: 1070:0038  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:003c, pcode error at 1070:003c: Unable to disassemble EXTERNAL block location: 1070:003c  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0040, pcode error at 1070:0040: Unable to disassemble EXTERNAL block location: 1070:0040  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0044, pcode error at 1070:0044: Unable to disassemble EXTERNAL block location: 1070:0044  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0048, pcode error at 1070:0048: Unable to disassemble EXTERNAL block location: 1070:0048  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:004c, pcode error at 1070:004c: Unable to disassemble EXTERNAL block location: 1070:004c  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0050, pcode error at 1070:0050: Unable to disassemble EXTERNAL block location: 1070:0050  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0054, pcode error at 1070:0054: Unable to disassemble EXTERNAL block location: 1070:0054  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0058, pcode error at 1070:0058: Unable to disassemble EXTERNAL block location: 1070:0058  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:005c, pcode error at 1070:005c: Unable to disassemble EXTERNAL block location: 1070:005c  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0060, pcode error at 1070:0060: Unable to disassemble EXTERNAL block location: 1070:0060  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0064, pcode error at 1070:0064: Unable to disassemble EXTERNAL block location: 1070:0064  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0068, pcode error at 1070:0068: Unable to disassemble EXTERNAL block location: 1070:0068  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:006c, pcode error at 1070:006c: Unable to disassemble EXTERNAL block location: 1070:006c  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0070, pcode error at 1070:0070: Unable to disassemble EXTERNAL block location: 1070:0070  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0074, pcode error at 1070:0074: Unable to disassemble EXTERNAL block location: 1070:0074  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0078, pcode error at 1070:0078: Unable to disassemble EXTERNAL block location: 1070:0078  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:007c, pcode error at 1070:007c: Unable to disassemble EXTERNAL block location: 1070:007c  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0080, pcode error at 1070:0080: Unable to disassemble EXTERNAL block location: 1070:0080  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0084, pcode error at 1070:0084: Unable to disassemble EXTERNAL block location: 1070:0084  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0088, pcode error at 1070:0088: Unable to disassemble EXTERNAL block location: 1070:0088  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:008c, pcode error at 1070:008c: Unable to disassemble EXTERNAL block location: 1070:008c  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0090, pcode error at 1070:0090: Unable to disassemble EXTERNAL block location: 1070:0090  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0094, pcode error at 1070:0094: Unable to disassemble EXTERNAL block location: 1070:0094  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0098, pcode error at 1070:0098: Unable to disassemble EXTERNAL block location: 1070:0098  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:009c, pcode error at 1070:009c: Unable to disassemble EXTERNAL block location: 1070:009c  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:00a0, pcode error at 1070:00a0: Unable to disassemble EXTERNAL block location: 1070:00a0  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:00a4, pcode error at 1070:00a4: Unable to disassemble EXTERNAL block location: 1070:00a4  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:00a8, pcode error at 1070:00a8: Unable to disassemble EXTERNAL block location: 1070:00a8  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:00ac, pcode error at 1070:00ac: Unable to disassemble EXTERNAL block location: 1070:00ac  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:00b0, pcode error at 1070:00b0: Unable to disassemble EXTERNAL block location: 1070:00b0  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:00b4, pcode error at 1070:00b4: Unable to disassemble EXTERNAL block location: 1070:00b4  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:00b8, pcode error at 1070:00b8: Unable to disassemble EXTERNAL block location: 1070:00b8  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:00bc, pcode error at 1070:00bc: Unable to disassemble EXTERNAL block location: 1070:00bc  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:00c0, pcode error at 1070:00c0: Unable to disassemble EXTERNAL block location: 1070:00c0  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:00c4, pcode error at 1070:00c4: Unable to disassemble EXTERNAL block location: 1070:00c4  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:00c8, pcode error at 1070:00c8: Unable to disassemble EXTERNAL block location: 1070:00c8  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:00cc, pcode error at 1070:00cc: Unable to disassemble EXTERNAL block location: 1070:00cc  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:00d0, pcode error at 1070:00d0: Unable to disassemble EXTERNAL block location: 1070:00d0  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:00d4, pcode error at 1070:00d4: Unable to disassemble EXTERNAL block location: 1070:00d4  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:00d8, pcode error at 1070:00d8: Unable to disassemble EXTERNAL block location: 1070:00d8  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:00dc, pcode error at 1070:00dc: Unable to disassemble EXTERNAL block location: 1070:00dc  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:00e0, pcode error at 1070:00e0: Unable to disassemble EXTERNAL block location: 1070:00e0  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:00e4, pcode error at 1070:00e4: Unable to disassemble EXTERNAL block location: 1070:00e4  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:00e8, pcode error at 1070:00e8: Unable to disassemble EXTERNAL block location: 1070:00e8  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:00ec, pcode error at 1070:00ec: Unable to disassemble EXTERNAL block location: 1070:00ec  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:00f0, pcode error at 1070:00f0: Unable to disassemble EXTERNAL block location: 1070:00f0  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:00f4, pcode error at 1070:00f4: Unable to disassemble EXTERNAL block location: 1070:00f4  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:00f8, pcode error at 1070:00f8: Unable to disassemble EXTERNAL block location: 1070:00f8  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:00fc, pcode error at 1070:00fc: Unable to disassemble EXTERNAL block location: 1070:00fc  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0100, pcode error at 1070:0100: Unable to disassemble EXTERNAL block location: 1070:0100  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0104, pcode error at 1070:0104: Unable to disassemble EXTERNAL block location: 1070:0104  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0108, pcode error at 1070:0108: Unable to disassemble EXTERNAL block location: 1070:0108  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:010c, pcode error at 1070:010c: Unable to disassemble EXTERNAL block location: 1070:010c  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0110, pcode error at 1070:0110: Unable to disassemble EXTERNAL block location: 1070:0110  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0114, pcode error at 1070:0114: Unable to disassemble EXTERNAL block location: 1070:0114  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0118, pcode error at 1070:0118: Unable to disassemble EXTERNAL block location: 1070:0118  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:011c, pcode error at 1070:011c: Unable to disassemble EXTERNAL block location: 1070:011c  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0120, pcode error at 1070:0120: Unable to disassemble EXTERNAL block location: 1070:0120  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0124, pcode error at 1070:0124: Unable to disassemble EXTERNAL block location: 1070:0124  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0128, pcode error at 1070:0128: Unable to disassemble EXTERNAL block location: 1070:0128  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:012c, pcode error at 1070:012c: Unable to disassemble EXTERNAL block location: 1070:012c  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0130, pcode error at 1070:0130: Unable to disassemble EXTERNAL block location: 1070:0130  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0134, pcode error at 1070:0134: Unable to disassemble EXTERNAL block location: 1070:0134  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0138, pcode error at 1070:0138: Unable to disassemble EXTERNAL block location: 1070:0138  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:013c, pcode error at 1070:013c: Unable to disassemble EXTERNAL block location: 1070:013c  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0140, pcode error at 1070:0140: Unable to disassemble EXTERNAL block location: 1070:0140  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0144, pcode error at 1070:0144: Unable to disassemble EXTERNAL block location: 1070:0144  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0148, pcode error at 1070:0148: Unable to disassemble EXTERNAL block location: 1070:0148  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:014c, pcode error at 1070:014c: Unable to disassemble EXTERNAL block location: 1070:014c  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0150, pcode error at 1070:0150: Unable to disassemble EXTERNAL block location: 1070:0150  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0154, pcode error at 1070:0154: Unable to disassemble EXTERNAL block location: 1070:0154  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0158, pcode error at 1070:0158: Unable to disassemble EXTERNAL block location: 1070:0158  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:015c, pcode error at 1070:015c: Unable to disassemble EXTERNAL block location: 1070:015c  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0160, pcode error at 1070:0160: Unable to disassemble EXTERNAL block location: 1070:0160  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0164, pcode error at 1070:0164: Unable to disassemble EXTERNAL block location: 1070:0164  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0168, pcode error at 1070:0168: Unable to disassemble EXTERNAL block location: 1070:0168  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:016c, pcode error at 1070:016c: Unable to disassemble EXTERNAL block location: 1070:016c  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0170, pcode error at 1070:0170: Unable to disassemble EXTERNAL block location: 1070:0170  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0174, pcode error at 1070:0174: Unable to disassemble EXTERNAL block location: 1070:0174  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0178, pcode error at 1070:0178: Unable to disassemble EXTERNAL block location: 1070:0178  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:017c, pcode error at 1070:017c: Unable to disassemble EXTERNAL block location: 1070:017c  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0180, pcode error at 1070:0180: Unable to disassemble EXTERNAL block location: 1070:0180  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0184, pcode error at 1070:0184: Unable to disassemble EXTERNAL block location: 1070:0184  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0188, pcode error at 1070:0188: Unable to disassemble EXTERNAL block location: 1070:0188  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:018c, pcode error at 1070:018c: Unable to disassemble EXTERNAL block location: 1070:018c  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0190, pcode error at 1070:0190: Unable to disassemble EXTERNAL block location: 1070:0190  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0194, pcode error at 1070:0194: Unable to disassemble EXTERNAL block location: 1070:0194  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:0198, pcode error at 1070:0198: Unable to disassemble EXTERNAL block location: 1070:0198  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:019c, pcode error at 1070:019c: Unable to disassemble EXTERNAL block location: 1070:019c  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:01a0, pcode error at 1070:01a0: Unable to disassemble EXTERNAL block location: 1070:01a0  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:01a4, pcode error at 1070:01a4: Unable to disassemble EXTERNAL block location: 1070:01a4  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:01a8, pcode error at 1070:01a8: Unable to disassemble EXTERNAL block location: 1070:01a8  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:01ac, pcode error at 1070:01ac: Unable to disassemble EXTERNAL block location: 1070:01ac  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:01b0, pcode error at 1070:01b0: Unable to disassemble EXTERNAL block location: 1070:01b0  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:01b4, pcode error at 1070:01b4: Unable to disassemble EXTERNAL block location: 1070:01b4  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:01b8, pcode error at 1070:01b8: Unable to disassemble EXTERNAL block location: 1070:01b8  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:01bc, pcode error at 1070:01bc: Unable to disassemble EXTERNAL block location: 1070:01bc  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:01c0, pcode error at 1070:01c0: Unable to disassemble EXTERNAL block location: 1070:01c0  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:01c4, pcode error at 1070:01c4: Unable to disassemble EXTERNAL block location: 1070:01c4  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:01c8, pcode error at 1070:01c8: Unable to disassemble EXTERNAL block location: 1070:01c8  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:01cc, pcode error at 1070:01cc: Unable to disassemble EXTERNAL block location: 1070:01cc  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:01d0, pcode error at 1070:01d0: Unable to disassemble EXTERNAL block location: 1070:01d0  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:01d4, pcode error at 1070:01d4: Unable to disassemble EXTERNAL block location: 1070:01d4  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:01d8, pcode error at 1070:01d8: Unable to disassemble EXTERNAL block location: 1070:01d8  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:01dc, pcode error at 1070:01dc: Unable to disassemble EXTERNAL block location: 1070:01dc  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:01e0, pcode error at 1070:01e0: Unable to disassemble EXTERNAL block location: 1070:01e0  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:01e4, pcode error at 1070:01e4: Unable to disassemble EXTERNAL block location: 1070:01e4  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:01e8, pcode error at 1070:01e8: Unable to disassemble EXTERNAL block location: 1070:01e8  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:01ec, pcode error at 1070:01ec: Unable to disassemble EXTERNAL block location: 1070:01ec  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:01f0, pcode error at 1070:01f0: Unable to disassemble EXTERNAL block location: 1070:01f0  
+2026-11-13 18:18:15 WARN  (DecompileCallback) Decompiling 1070:01f4, pcode error at 1070:01f4: Unable to disassemble EXTERNAL block location: 1070:01f4  
+2026-11-13 18:18:15 INFO  (GhidraScript) ExportModule.java> EXPORT COMPLETE functions=305 decompiled=305 assembly_only=0 out=/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/ddraw16_dll__bcb70f0954a1/exports  
+2026-11-13 18:18:15 INFO  (HeadlessAnalyzer) REPORT: Execute script: legacy_native_audit.java '/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/legacy-native/ddraw16_dll__bcb70f0954a1'   
+2026-11-13 18:18:15 INFO  (HeadlessAnalyzer) SCRIPT: /home/rick/Documents/Rebuilds/Barbie Paardrijclub/tools/analysis/legacy_native_audit.java  
+2026-11-13 18:18:15 INFO  (HeadlessAnalyzer) ANALYZING changes made by post scripts: /ddraw16.dll  
+2026-11-13 18:18:15 INFO  (HeadlessAnalyzer) REPORT: Post-analysis succeeded for file: /ddraw16.dll  
+2026-11-13 18:18:15 INFO  (HeadlessAnalyzer) REPORT: Save succeeded for processed file: /ddraw16.dll  

@@ -1,0 +1,86 @@
+{
+  "module": "d3drm16f_dll__0738af966c7d",
+  "source": "original/disc/DirectX/d3drm16f.dll",
+  "sha256": "0738af966c7d368f5a8358a1c099f7b9fc0e7b6518c8d1dfb0268036c5cc4c72",
+  "records": [
+    {
+      "kind": "bytes",
+      "start": 1413846732,
+      "end_exclusive": 1413847040,
+      "bytes": "0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "reason": "All-zero bytes beyond original executable section VirtualSize up to FileAlignment-rounded SizeOfRawData are file padding.",
+      "proof": {
+        "section": ".text",
+        "virtual_size": 100044,
+        "raw_size": 100352
+      }
+    },
+    {
+      "kind": "bytes",
+      "start": 1414099305,
+      "end_exclusive": 1414099456,
+      "bytes": "00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "reason": "All-zero bytes beyond original executable section VirtualSize up to FileAlignment-rounded SizeOfRawData are file padding.",
+      "proof": {
+        "section": "CSEG",
+        "virtual_size": 250217,
+        "raw_size": 250368
+      }
+    },
+    {
+      "kind": "owned-unreachable-instruction",
+      "start": 1413867923,
+      "end_exclusive": 1413867925,
+      "bytes": "eb00",
+      "reason": "Original short JMP immediately after an unconditional JMP; target is existing native code. Retain compiled unreachable instruction in preceding triangle function body.",
+      "proof": {
+        "target": 1413867925,
+        "owner": "5445e224"
+      }
+    },
+    {
+      "kind": "owned-unreachable-instruction",
+      "start": 1413867965,
+      "end_exclusive": 1413867967,
+      "bytes": "eb1e",
+      "reason": "Original short JMP immediately after an unconditional JMP; target is existing native code. Retain compiled unreachable instruction in preceding triangle function body.",
+      "proof": {
+        "target": 1413867997,
+        "owner": "5445e224"
+      }
+    },
+    {
+      "kind": "bytes",
+      "start": 1413865932,
+      "end_exclusive": 1413865948,
+      "bytes": "00000000ff000000ffff0000ffffff00",
+      "reason": "Four exact byte-count masks0,FF,FFFF,FFFFFF. Native16-bit rasterizer uses entries0 and2 through CS:[ECX*8+5445e1cc] after AND ECX,3 and SHR ECX,1; unused odd mask entries remain retained constant data.",
+      "proof": {
+        "read_addresses": [
+          "5445e5ec",
+          "5445ea0f"
+        ]
+      }
+    },
+    {
+      "kind": "entry",
+      "start": 1413865948,
+      "end_exclusive": 1413865980,
+      "bytes": "8bfa0faf3dc0044a54033dd8044a548bf20faf35c4044a540335dc044a548b1d",
+      "reason": "Exact retained rasterizer code: row-address helper called from the triangle routine, and aligned register-save prologue after helper RET. Known caller to outer triangle entry is not claimed.",
+      "proof": {
+        "signature": "8bfa0faf3dc0044a54"
+      }
+    },
+    {
+      "kind": "entry",
+      "start": 1413866020,
+      "end_exclusive": 1413866052,
+      "bytes": "535556570683ec088b4c2424668b490281e1ffff0000890c248b4424208b90c8",
+      "reason": "Exact retained rasterizer code: row-address helper called from the triangle routine, and aligned register-save prologue after helper RET. Known caller to outer triangle entry is not claimed.",
+      "proof": {
+        "signature": "535556570683ec08"
+      }
+    }
+  ]
+}

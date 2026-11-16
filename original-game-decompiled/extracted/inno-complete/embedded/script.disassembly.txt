@@ -1,0 +1,112 @@
+external class TWizardForm;
+
+typedef AnyString = AnsiString
+typedef Boolean = U08
+typedef Integer = S32
+typedef LongInt = S32
+
+global WIZARDFORM: TWizardForm
+
+external function Length(S: AnyString): LongInt
+external function RegQueryStringValue(RootKey: Integer, SubKeyName: AnsiString, ValueName: AnsiString, *ResultStr: AnsiString): Boolean
+external function RegValueExists(RootKey: Integer, SubKeyName: AnsiString, ValueName: AnsiString): Boolean
+external function StrGet(*S: AnsiString, I: Integer): Char
+external function StrToInt(S: AnsiString): LongInt
+
+symbol F0
+begin
+  0x000  0  09                                 Ret
+end;
+
+function NOTDETECTDIRECTX(): U08
+begin
+  0x000  0  0b 05 00 00 00                     PushType      AnsiString
+  0x005  1  0b 05 00 00 00                     PushType      AnsiString
+  0x00A  2  00 00 ff ff ff 5f 01 0d 00 00 00 01Assign        ReturnValue := 1
+  0x016  2  00 00 01 00 00 60 01 05 00 00 00 1aAssign        LocalVar1 := 'SOFTWARE\\Microsoft\\DirectX'
+            00 00 00 53 4f 46 54 57 41 52 45 5c
+            4d 69 63 72 6f 73 6f 66 74 5c 44 69
+            72 65 63 74 58                     
+  0x03F  2  0b 0d 00 00 00                     PushType      U08
+  0x044  3  0b 05 00 00 00                     PushType      AnsiString
+  0x049  4  00 00 04 00 00 60 01 05 00 00 00 07Assign        LocalVar4 := 'Version'
+            00 00 00 56 65 72 73 69 6f 6e      
+  0x05F  4  0b 05 00 00 00                     PushType      AnsiString
+  0x064  5  00 00 05 00 00 60 00 01 00 00 60   Assign        LocalVar5 := LocalVar1
+  0x06F  5  0b 07 00 00 00                     PushType      S32
+  0x074  6  00 00 06 00 00 60 01 07 00 00 00 02Assign        LocalVar6 := -2147483646
+            00 00 80                           
+  0x083  6  03 00 03 00 00 60                  PushVar       LocalVar3
+  0x089  7  05 02 00 00 00                     Call          RegValueExists
+  0x08E  7  04                                 Pop
+  0x08F  6  04                                 Pop
+  0x090  5  04                                 Pop
+  0x091  4  04                                 Pop
+  0x092  3  11 00 03 00 00 60 01               SetFlag       !LocalVar3
+  0x099  3  04                                 Pop
+  0x09A  2  12 4c 01 00 00                     JumpFlag      JumpDestination01
+  0x09F  2  00 00 02 00 00 60 01 05 00 00 00 00Assign        LocalVar2 := ''
+            00 00 00                           
+  0x0AE  2  0b 0d 00 00 00                     PushType      U08
+  0x0B3  3  0b 00 00 00 00                     PushType      Pointer
+  0x0B8  4  0e 00 04 00 00 60 00 02 00 00 60   SetPtr        LocalVar4 := LocalVar2
+  0x0C3  4  0b 05 00 00 00                     PushType      AnsiString
+  0x0C8  5  00 00 05 00 00 60 01 05 00 00 00 07Assign        LocalVar5 := 'Version'
+            00 00 00 56 65 72 73 69 6f 6e      
+  0x0DE  5  0b 05 00 00 00                     PushType      AnsiString
+  0x0E3  6  00 00 06 00 00 60 00 01 00 00 60   Assign        LocalVar6 := LocalVar1
+  0x0EE  6  0b 07 00 00 00                     PushType      S32
+  0x0F3  7  00 00 07 00 00 60 01 07 00 00 00 02Assign        LocalVar7 := -2147483646
+            00 00 80                           
+  0x102  7  03 00 03 00 00 60                  PushVar       LocalVar3
+  0x108  8  05 03 00 00 00                     Call          RegQueryStringValue
+  0x10D  8  04                                 Pop
+  0x10E  7  04                                 Pop
+  0x10F  6  04                                 Pop
+  0x110  5  04                                 Pop
+  0x111  4  04                                 Pop
+  0x112  3  04                                 Pop
+  0x113  2  0b 0d 00 00 00                     PushType      U08
+  0x118  3  0b 07 00 00 00                     PushType      S32
+  0x11D  4  0b 05 00 00 00                     PushType      AnsiString
+  0x122  5  00 00 05 00 00 60 00 02 00 00 60   Assign        LocalVar5 := LocalVar2
+  0x12D  5  03 00 04 00 00 60                  PushVar       LocalVar4
+  0x133  6  05 04 00 00 00                     Call          Length
+  0x138  6  04                                 Pop
+  0x139  5  04                                 Pop
+  0x13A  4  0c 00 00 03 00 00 60 00 04 00 00 60Compare       LocalVar3 := LocalVar4 >= 4
+            01 07 00 00 00 04 00 00 00         
+  0x14F  4  04                                 Pop
+  0x150  3  11 00 03 00 00 60 01               SetFlag       !LocalVar3
+  0x157  3  04                                 Pop
+  0x158  2  12 8e 00 00 00                     JumpFlag      JumpDestination01
+  0x15D  2  0b 0d 00 00 00                     PushType      U08
+  0x162  3  0b 07 00 00 00                     PushType      S32
+  0x167  4  0b 05 00 00 00                     PushType      AnsiString
+  0x16C  5  0b 0b 00 00 00                     PushType      Char
+  0x171  6  0b 07 00 00 00                     PushType      S32
+  0x176  7  00 00 07 00 00 60 01 07 00 00 00 04Assign        LocalVar7 := 4
+            00 00 00                           
+  0x185  7  0b 00 00 00 00                     PushType      Pointer
+  0x18A  8  0e 00 08 00 00 60 00 02 00 00 60   SetPtr        LocalVar8 := LocalVar2
+  0x195  8  03 00 06 00 00 60                  PushVar       LocalVar6
+  0x19B  9  05 06 00 00 00                     Call          StrGet
+  0x1A0  9  04                                 Pop
+  0x1A1  8  04                                 Pop
+  0x1A2  7  04                                 Pop
+  0x1A3  6  00 00 05 00 00 60 00 06 00 00 60   Assign        LocalVar5 := LocalVar6
+  0x1AE  6  04                                 Pop
+  0x1AF  5  03 00 04 00 00 60                  PushVar       LocalVar4
+  0x1B5  6  05 05 00 00 00                     Call          StrToInt
+  0x1BA  6  04                                 Pop
+  0x1BB  5  04                                 Pop
+  0x1BC  4  0c 00 00 03 00 00 60 00 04 00 00 60Compare       LocalVar3 := LocalVar4 >= 5
+            01 07 00 00 00 05 00 00 00         
+  0x1D1  4  04                                 Pop
+  0x1D2  3  11 00 03 00 00 60 01               SetFlag       !LocalVar3
+  0x1D9  3  04                                 Pop
+  0x1DA  2  12 0c 00 00 00                     JumpFlag      JumpDestination01
+  0x1DF  2  00 00 ff ff ff 5f 01 0d 00 00 00 00Assign        ReturnValue := 0
+JumpDestination01:
+  0x1EB  2  09                                 Ret
+end;

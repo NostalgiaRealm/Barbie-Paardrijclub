@@ -1,0 +1,22 @@
+Reconstructed HC script 'preload' (analysis pseudocode)
+Source: original-game-decompiled/original/disc/Resources/common.omt SCR/3; SHA-256 f725f130e240ed53bc660c3aaff5ff3d65a5af328d7c2a9640af7fbb13f9fc23
+Types/branch targets derive from original v5 bytecode. Actions link to native handlers.
+Reachability and playback are not established by this disassembly.
+
+  delay_milliseconds(milliseconds=1)  # opcode @000e, native 0x45b7a0
+  var['done'] = 0  # opcode @001a, native 0x459f5f
+  strvar['animName'] = ''  # opcode @0026, native 0x45a591
+L002a:
+  if not (not(var['done'])): goto L0086  # opcode @0034, native 0x459e72
+  send_event_to_owner(event='preload_getnext')  # opcode @003a, native 0x45b746
+  if not (compare_ignore_case(symbol[1:'animName'], '')): goto L006a  # opcode @004a, native 0x459e72
+  start_animation_sequence(wait=0, animation=symbol[1:'animName'], sequence=0)  # opcode @005c, native 0x45a88f
+  hide_animation(animation=symbol[1:'animName'])  # opcode @0062, native 0x45add2
+  goto L0078  # opcode @0068, native 0x459eaf
+L006a:
+  var['done'] = 1  # opcode @0074, native 0x459f5f
+L0078:
+  delay_milliseconds(milliseconds=100)  # opcode @007e, native 0x45b7a0
+  goto L002a  # opcode @0084, native 0x459eaf
+L0086:
+  END

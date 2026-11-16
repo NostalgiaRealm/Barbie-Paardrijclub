@@ -1,0 +1,16 @@
+Reconstructed HC script 'racejump' (analysis pseudocode)
+Source: original-game-decompiled/original/disc/Resources/race.omt SCR/5; SHA-256 bce864df85c2391125b9741e6f6a24a1b390828b7a1468e2fba0ee6e99ef7346
+Types/branch targets derive from original v5 bytecode. Actions link to native handlers.
+Reachability and playback are not established by this disassembly.
+
+  strvar['horse'] = ''  # opcode @0010, native 0x45a591
+  var['fancy'] = 0  # opcode @001e, native 0x459f5f
+  var['jumpseq'] = 0  # opcode @002c, native 0x459f5f
+  send_event_to_owner(event='initRace')  # opcode @0034, native 0x45b746
+  start_animation_sequence(wait=0, animation='raceBarbie', sequence=var['jumpseq'])  # opcode @0044, native 0x45a88f
+  if not (var['fancy']): goto L0066  # opcode @004e, native 0x459e72
+  start_animation_sequence(wait=0, animation='raceFancy', sequence=var['jumpseq'])  # opcode @005e, native 0x45a88f
+  goto L0066  # opcode @0064, native 0x459eaf
+L0066:
+  start_animation_sequence(wait=1, animation=symbol[0:'horse'], sequence=var['jumpseq'])  # opcode @0074, native 0x45a88f
+  END

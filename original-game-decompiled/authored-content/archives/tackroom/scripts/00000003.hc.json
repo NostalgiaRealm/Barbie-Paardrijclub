@@ -1,0 +1,497 @@
+{
+  "source": {
+    "type": "SCR ",
+    "id": 3,
+    "directory_type_order": 8,
+    "directory_member_order": 3,
+    "directory_entry_offset": 7985723,
+    "offset": 374140,
+    "size": 337,
+    "sha256": "41c950d6e6843b6257b118b2baf1cd32df804c2a1cd02d7c1912bcd9a0d35c2d",
+    "name": "TackTour",
+    "extracted_path": "original-game-decompiled/authored-content/archives/tackroom/members/SCR_00000003.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/tackroom.omt",
+    "archive_sha256": "84dab297d42cd3c3750ecf92626f3f4eb2b75e9c4b7e03bfa20d2c6a1f1c4025"
+  },
+  "statements": [
+    {
+      "offset": 14,
+      "text": "delay_milliseconds(milliseconds=2500)",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "2500",
+            "literal": 2500.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 20,
+      "text": "send_event_to_owner(event='toolbartour')",
+      "handler": "0x45b746",
+      "details": {
+        "call": "send_event_to_owner",
+        "arguments": {
+          "event": {
+            "text": "'toolbartour'",
+            "literal": "toolbartour",
+            "symbol": {
+              "index": 0,
+              "type": 1,
+              "name": "toolbartour",
+              "offset": 314
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 28,
+      "text": "delay_milliseconds(milliseconds=5500)",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "5500",
+            "literal": 5500.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 46,
+      "text": "start_animation_sequence(wait=0, animation='toolbartour', sequence=0)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'toolbartour'",
+            "literal": "toolbartour",
+            "symbol": {
+              "index": 0,
+              "type": 1,
+              "name": "toolbartour",
+              "offset": 314
+            }
+          },
+          "sequence": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 70,
+      "text": "animation_transform_vtable_08(animation='toolbartour', x=46, y=0, z=0)",
+      "handler": "0x45adfe",
+      "details": {
+        "call": "animation_transform_vtable_08",
+        "arguments": {
+          "animation": {
+            "text": "'toolbartour'",
+            "literal": "toolbartour",
+            "symbol": {
+              "index": 0,
+              "type": 1,
+              "name": "toolbartour",
+              "offset": 314
+            }
+          },
+          "x": {
+            "text": "46",
+            "literal": 46.0,
+            "symbol": null
+          },
+          "y": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "z": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 78,
+      "text": "delay_milliseconds(milliseconds=3000)",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "3000",
+            "literal": 3000.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 96,
+      "text": "start_animation_sequence(wait=0, animation='toolbartour', sequence=1)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'toolbartour'",
+            "literal": "toolbartour",
+            "symbol": {
+              "index": 0,
+              "type": 1,
+              "name": "toolbartour",
+              "offset": 314
+            }
+          },
+          "sequence": {
+            "text": "1",
+            "literal": 1.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 104,
+      "text": "delay_milliseconds(milliseconds=5000)",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "5000",
+            "literal": 5000.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 122,
+      "text": "start_animation_sequence(wait=0, animation='toolbartour', sequence=2)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'toolbartour'",
+            "literal": "toolbartour",
+            "symbol": {
+              "index": 0,
+              "type": 1,
+              "name": "toolbartour",
+              "offset": 314
+            }
+          },
+          "sequence": {
+            "text": "2",
+            "literal": 2.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 130,
+      "text": "delay_milliseconds(milliseconds=5000)",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "5000",
+            "literal": 5000.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 148,
+      "text": "start_animation_sequence(wait=0, animation='toolbartour', sequence=3)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'toolbartour'",
+            "literal": "toolbartour",
+            "symbol": {
+              "index": 0,
+              "type": 1,
+              "name": "toolbartour",
+              "offset": 314
+            }
+          },
+          "sequence": {
+            "text": "3",
+            "literal": 3.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 156,
+      "text": "delay_milliseconds(milliseconds=3000)",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "3000",
+            "literal": 3000.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 174,
+      "text": "start_animation_sequence(wait=0, animation='toolbartour', sequence=4)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'toolbartour'",
+            "literal": "toolbartour",
+            "symbol": {
+              "index": 0,
+              "type": 1,
+              "name": "toolbartour",
+              "offset": 314
+            }
+          },
+          "sequence": {
+            "text": "4",
+            "literal": 4.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 182,
+      "text": "delay_milliseconds(milliseconds=3000)",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "3000",
+            "literal": 3000.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 200,
+      "text": "start_animation_sequence(wait=0, animation='toolbartour', sequence=5)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'toolbartour'",
+            "literal": "toolbartour",
+            "symbol": {
+              "index": 0,
+              "type": 1,
+              "name": "toolbartour",
+              "offset": 314
+            }
+          },
+          "sequence": {
+            "text": "5",
+            "literal": 5.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 208,
+      "text": "delay_milliseconds(milliseconds=5000)",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "5000",
+            "literal": 5000.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 226,
+      "text": "start_animation_sequence(wait=0, animation='toolbartour', sequence=6)",
+      "handler": "0x45a88f",
+      "details": {
+        "call": "start_animation_sequence",
+        "arguments": {
+          "wait": {
+            "text": "0",
+            "literal": 0.0,
+            "symbol": null
+          },
+          "animation": {
+            "text": "'toolbartour'",
+            "literal": "toolbartour",
+            "symbol": {
+              "index": 0,
+              "type": 1,
+              "name": "toolbartour",
+              "offset": 314
+            }
+          },
+          "sequence": {
+            "text": "6",
+            "literal": 6.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 234,
+      "text": "delay_milliseconds(milliseconds=5000)",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "5000",
+            "literal": 5000.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 240,
+      "text": "remove_animation(animation='toolbartour')",
+      "handler": "0x45ac03",
+      "details": {
+        "call": "remove_animation",
+        "arguments": {
+          "animation": {
+            "text": "'toolbartour'",
+            "literal": "toolbartour",
+            "symbol": {
+              "index": 0,
+              "type": 1,
+              "name": "toolbartour",
+              "offset": 314
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 246,
+      "text": "send_event_to_owner(event='ScrollRight')",
+      "handler": "0x45b746",
+      "details": {
+        "call": "send_event_to_owner",
+        "arguments": {
+          "event": {
+            "text": "'ScrollRight'",
+            "literal": "ScrollRight",
+            "symbol": {
+              "index": 1,
+              "type": 1,
+              "name": "ScrollRight",
+              "offset": 266
+            }
+          }
+        }
+      }
+    },
+    {
+      "offset": 254,
+      "text": "delay_milliseconds(milliseconds=1250)",
+      "handler": "0x45b7a0",
+      "details": {
+        "call": "delay_milliseconds",
+        "arguments": {
+          "milliseconds": {
+            "text": "1250",
+            "literal": 1250.0,
+            "symbol": null
+          }
+        }
+      }
+    },
+    {
+      "offset": 260,
+      "text": "send_event_to_owner(event='tackTourEnded')",
+      "handler": "0x45b746",
+      "details": {
+        "call": "send_event_to_owner",
+        "arguments": {
+          "event": {
+            "text": "'tackTourEnded'",
+            "literal": "tackTourEnded",
+            "symbol": {
+              "index": 2,
+              "type": 1,
+              "name": "tackTourEnded",
+              "offset": 289
+            }
+          }
+        }
+      }
+    }
+  ],
+  "branches": [],
+  "source_anomalies": [],
+  "max_linear_expression_stack": 4,
+  "analysis_status": "static expression reconstruction; no runtime execution"
+}

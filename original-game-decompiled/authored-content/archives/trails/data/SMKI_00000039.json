@@ -1,0 +1,36 @@
+{
+  "source": {
+    "type": "SMKI",
+    "id": 57,
+    "directory_type_order": 3,
+    "directory_member_order": 48,
+    "directory_entry_offset": 26729660,
+    "offset": 108083,
+    "size": 18,
+    "sha256": "5cbf1e486fa4f7cf8c46ba72eff01ee02be48eda0bd35b98146971f18b790fa5",
+    "name": "rescue1",
+    "extracted_path": "original-game-decompiled/authored-content/archives/trails/members/SMKI_00000039.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/trails.omt",
+    "archive_sha256": "6d6e226c4dfc4587f51ac497cc2114d9e91e4d8b43a16676319b84bc563e7ea1"
+  },
+  "format": "ordered image metadata triples; unsigned16, unsigned16, signed16; big-endian",
+  "native_parser": "0x00451d30",
+  "entries": [
+    {
+      "field_0": 52,
+      "field_1": 26,
+      "field_2": 8
+    },
+    {
+      "field_0": 75,
+      "field_1": 52,
+      "field_2": 8
+    },
+    {
+      "field_0": 75,
+      "field_1": 52,
+      "field_2": 8
+    }
+  ],
+  "semantics": "First two values copied to loaded frame +0x52/+0x54. Third value read by native parser and discarded. Exact numeric values retained without inventing additional actions."
+}

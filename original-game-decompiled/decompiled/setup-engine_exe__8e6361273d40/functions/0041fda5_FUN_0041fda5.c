@@ -1,0 +1,48 @@
+
+/* ==== FUN_0041fda5 @ 0041fda5 ==== 
+ * signature: undefined FUN_0041fda5(void)
+ * body: 0041fda5-0041fdba
+ */
+
+void FUN_0041fda5(int param_1,int param_2)
+
+{
+  int iVar1;
+  
+  switch(*(undefined2 *)(param_2 + 4)) {
+  case 0:
+    TControlScrollBar_set_Position(param_1,*(int *)(param_1 + 0xc) - (uint)*(ushort *)(param_1 + 8))
+    ;
+    return;
+  case 1:
+    TControlScrollBar_set_Position(param_1,(uint)*(ushort *)(param_1 + 8) + *(int *)(param_1 + 0xc))
+    ;
+    return;
+  case 2:
+    iVar1 = FUN_0041fd0c(param_1);
+    TControlScrollBar_set_Position(param_1,*(int *)(param_1 + 0xc) - iVar1);
+    return;
+  case 3:
+    iVar1 = FUN_0041fd0c(param_1);
+    TControlScrollBar_set_Position(param_1,iVar1 + *(int *)(param_1 + 0xc));
+    return;
+  case 4:
+    TControlScrollBar_set_Position(param_1,(int)*(short *)(param_2 + 6));
+    return;
+  case 5:
+    if (*(char *)(param_1 + 0x1d) != '\0') {
+      TControlScrollBar_set_Position(param_1,(int)*(short *)(param_2 + 6));
+      return;
+    }
+    break;
+  case 6:
+    TControlScrollBar_set_Position(param_1,0);
+    return;
+  case 7:
+    TControlScrollBar_set_Position(param_1,*(int *)(param_1 + 0x14));
+    return;
+  }
+  return;
+}
+
+

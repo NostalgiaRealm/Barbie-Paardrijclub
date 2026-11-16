@@ -1,0 +1,14 @@
+
+/* ==== FUN_2bf74e17 @ 2bf74e17 ==== 
+ * signature: undefined __stdcall FUN_2bf74e17(void)
+ * body: 2bf74e17-2bf74e26
+ */
+
+void FUN_2bf74e17(void)
+
+{
+  FUN_2bf732bc(&DAT_2bf7d564,0x2bf7a010);
+  return;
+}
+
+

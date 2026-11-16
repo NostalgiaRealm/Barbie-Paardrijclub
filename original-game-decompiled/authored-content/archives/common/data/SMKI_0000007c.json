@@ -1,0 +1,36 @@
+{
+  "source": {
+    "type": "SMKI",
+    "id": 124,
+    "directory_type_order": 5,
+    "directory_member_order": 74,
+    "directory_entry_offset": 26085948,
+    "offset": 690246,
+    "size": 18,
+    "sha256": "e7cea50c1e09dddd4a804908063f41cb17c1fe3d1900b94b9fef1d8cc23a5094",
+    "name": "tbCameraOut",
+    "extracted_path": "original-game-decompiled/authored-content/archives/common/members/SMKI_0000007c.bin",
+    "archive": "original-game-decompiled/original/disc/Resources/common.omt",
+    "archive_sha256": "48b421b878fc69d7dc81ee5fbf643cf8e61883f97c78bcfb2d91c6198b668ae5"
+  },
+  "format": "ordered image metadata triples; unsigned16, unsigned16, signed16; big-endian",
+  "native_parser": "0x00451d30",
+  "entries": [
+    {
+      "field_0": 44,
+      "field_1": 32,
+      "field_2": 8
+    },
+    {
+      "field_0": 44,
+      "field_1": 32,
+      "field_2": 8
+    },
+    {
+      "field_0": 44,
+      "field_1": 32,
+      "field_2": 8
+    }
+  ],
+  "semantics": "First two values copied to loaded frame +0x52/+0x54. Third value read by native parser and discarded. Exact numeric values retained without inventing additional actions."
+}

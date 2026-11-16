@@ -1,0 +1,42 @@
+{
+  "tag": "exact-helper-tables",
+  "input_snapshots": [
+    {
+      "source": "/home/rick/Documents/Rebuilds/Barbie Paardrijclub/original-game-decompiled/inventory/helper-table-evidence/dsetup32_dll__cdfeaf5ff77f/data.tsv",
+      "snapshot": "correction-inputs/data-0-data.tsv",
+      "sha256": "33ab367649f3d90835a74e35ed58c9bd84f785cb15f03d1b6489e8644f1ecdd7"
+    }
+  ],
+  "inputs": {
+    "jumps": [],
+    "data": [
+      "inventory/helper-table-evidence/dsetup32_dll__cdfeaf5ff77f/data.tsv"
+    ],
+    "code": [],
+    "seeds": null
+  },
+  "log": "logs/ghidra/dsetup32_dll__cdfeaf5ff77f.exact-helper-tables.log",
+  "summary": {
+    "program": "dsetup32.dll",
+    "language": "x86:LE:32:default",
+    "compiler_spec": "windows",
+    "image_base": "10000000",
+    "ghidra_version": "12.1.4",
+    "functions": 232,
+    "decompiled": 232,
+    "assembly_only": 0,
+    "retried": 0,
+    "decompiled_with_fallback_style": 0,
+    "strings": 241,
+    "instructions": 9412,
+    "executable_bytes": 28672,
+    "executable_bytes_without_instructions": 2021,
+    "gap_padding_bytes": 1129,
+    "gap_defined_data_bytes": 84,
+    "gap_ambiguous_bytes": 353,
+    "instruction_bytes_outside_functions": 7,
+    "unreachable_after_noreturn_regions": 0,
+    "unreachable_after_noreturn_bytes": 0,
+    "error_bookmarks": 0
+  }
+}

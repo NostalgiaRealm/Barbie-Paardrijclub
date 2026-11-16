@@ -1,0 +1,828 @@
+{
+  "sites": [
+    {
+      "site": "10007849",
+      "exports": [
+        "10007840__SmackSoundCheck_0.c"
+      ],
+      "context": [
+        "10007831  c21000               RET 0x10",
+        "compiler_data_10007834:",
+        "10007834  db[12] ",
+        "",
+        "; ==== FUNCTION _SmackSoundCheck@0 entry=10007840 sig=undefined __stdcall _SmackSoundCheck@0(void)",
+        "10007840  a198420110           MOV EAX,[0x10014298]",
+        "10007845  85c0                 TEST EAX,EAX",
+        "10007847  7406                 JZ 0x1000784f",
+        "10007849  ff25885f0110         JMP dword ptr [0x10015f88]",
+        "1000784f  c3                   RET"
+      ]
+    },
+    {
+      "site": "1000cb3d",
+      "exports": [
+        "1000cb20_getSystemCP.c"
+      ],
+      "context": [
+        "1000cb1b  db[5] ",
+        "",
+        "; ==== FUNCTION getSystemCP entry=1000cb20 sig=int __cdecl getSystemCP(int param_1)",
+        "1000cb20  c705bc55011000000000 MOV dword ptr [0x100155bc],0x0",
+        "1000cb2a  8b442404             MOV EAX,dword ptr [ESP + 0x4]",
+        "1000cb2e  83f8fe               CMP EAX,-0x2",
+        "1000cb31  7510                 JNZ 0x1000cb43",
+        "1000cb33  c705bc55011001000000 MOV dword ptr [0x100155bc],0x1",
+        "1000cb3d  ff259c720110         JMP dword ptr [0x1001729c]",
+        "1000cb43  83f8fd               CMP EAX,-0x3"
+      ]
+    },
+    {
+      "site": "1000cb52",
+      "exports": [
+        "1000cb20_getSystemCP.c"
+      ],
+      "context": [
+        "1000cb2a  8b442404             MOV EAX,dword ptr [ESP + 0x4]",
+        "1000cb2e  83f8fe               CMP EAX,-0x2",
+        "1000cb31  7510                 JNZ 0x1000cb43",
+        "1000cb33  c705bc55011001000000 MOV dword ptr [0x100155bc],0x1",
+        "1000cb3d  ff259c720110         JMP dword ptr [0x1001729c]",
+        "1000cb43  83f8fd               CMP EAX,-0x3",
+        "1000cb46  7510                 JNZ 0x1000cb58",
+        "1000cb48  c705bc55011001000000 MOV dword ptr [0x100155bc],0x1",
+        "1000cb52  ff25ac720110         JMP dword ptr [0x100172ac]",
+        "1000cb58  83f8fc               CMP EAX,-0x4"
+      ]
+    },
+    {
+      "site": "1000e9cd",
+      "exports": [
+        "1000e8e0_FUN_1000e8e0.c",
+        "1000e925_thunk_FUN_1000e930.c",
+        "1000e927_FUN_1000e927.c",
+        "1000e930_FUN_1000e930.c"
+      ],
+      "context": [
+        "1000e9ad  a1684b0110           MOV EAX,[0x10014b68]",
+        "1000e9b2  8911                 MOV dword ptr [ECX],EDX",
+        "1000e9b4  8bd0                 MOV EDX,EAX",
+        "1000e9b6  8bc8                 MOV ECX,EAX",
+        "1000e9b8  81e2fc000000         AND EDX,0xfc",
+        "1000e9be  83e103               AND ECX,0x3",
+        "1000e9c1  8b92e04b0110         MOV EDX,dword ptr [EDX + 0x10014be0]",
+        "1000e9c7  8915544b0110         MOV dword ptr [0x10014b54],EDX",
+        "1000e9cd  ff248d404b0110       JMP dword ptr [ECX*0x4 + 0x10014b40]",
+        ""
+      ]
+    },
+    {
+      "site": "1000ee39",
+      "exports": [
+        "1000ed37_FUN_1000ed37.c",
+        "1000ed40_FUN_1000ed40.c",
+        "1000ed99_thunk_FUN_1000eda0.c",
+        "1000ed9b_FUN_1000ed9b.c",
+        "1000eda0_FUN_1000eda0.c"
+      ],
+      "context": [
+        "1000ee1c  892b                 MOV dword ptr [EBX],EBP",
+        "1000ee1e  8911                 MOV dword ptr [ECX],EDX",
+        "1000ee20  8bd0                 MOV EDX,EAX",
+        "1000ee22  8bc8                 MOV ECX,EAX",
+        "1000ee24  81e2fc000000         AND EDX,0xfc",
+        "1000ee2a  83e103               AND ECX,0x3",
+        "1000ee2d  8b92e04b0110         MOV EDX,dword ptr [EDX + 0x10014be0]",
+        "1000ee33  8915544b0110         MOV dword ptr [0x10014b54],EDX",
+        "1000ee39  ff248d404b0110       JMP dword ptr [ECX*0x4 + 0x10014b40]",
+        ""
+      ]
+    },
+    {
+      "site": "1000f41a",
+      "exports": [
+        "1000f1d1_thunk_FUN_1000f1e0.c",
+        "1000f1e0_FUN_1000f1e0.c",
+        "1000f486_thunk_FUN_1000f490.c",
+        "1000f490_FUN_1000f490.c",
+        "1000f4e3_smacker_decoder_1000f4e3.c"
+      ],
+      "context": [
+        "1000f3f4  894704               MOV dword ptr [EDI + 0x4],EAX",
+        "1000f3f7  033d504b0110         ADD EDI,dword ptr [0x10014b50]",
+        "1000f3fd  894704               MOV dword ptr [EDI + 0x4],EAX",
+        "1000f400  2b3d5c4b0110         SUB EDI,dword ptr [0x10014b5c]",
+        "1000f406  ff0d584b0110         DEC dword ptr [0x10014b58]",
+        "1000f40c  7412                 JZ 0x1000f420",
+        "1000f40e  ff0d544b0110         DEC dword ptr [0x10014b54]",
+        "1000f414  0f8516feffff         JNZ 0x1000f230",
+        "1000f41a  ff2520510110         JMP dword ptr [0x10015120]",
+        "1000f420  ff0d604b0110         DEC dword ptr [0x10014b60]"
+      ]
+    },
+    {
+      "site": "1000f444",
+      "exports": [
+        "1000f1d1_thunk_FUN_1000f1e0.c",
+        "1000f1e0_FUN_1000f1e0.c",
+        "1000f486_thunk_FUN_1000f490.c",
+        "1000f490_FUN_1000f490.c",
+        "1000f4e3_smacker_decoder_1000f4e3.c"
+      ],
+      "context": [
+        "1000f41a  ff2520510110         JMP dword ptr [0x10015120]",
+        "1000f420  ff0d604b0110         DEC dword ptr [0x10014b60]",
+        "1000f426  7428                 JZ 0x1000f450",
+        "1000f428  033d784b0110         ADD EDI,dword ptr [0x10014b78]",
+        "1000f42e  a1644b0110           MOV EAX,[0x10014b64]",
+        "1000f433  a3584b0110           MOV [0x10014b58],EAX",
+        "1000f438  ff0d544b0110         DEC dword ptr [0x10014b54]",
+        "1000f43e  0f85ecfdffff         JNZ 0x1000f230",
+        "1000f444  ff2520510110         JMP dword ptr [0x10015120]",
+        "compiler_data_1000f44a:"
+      ]
+    },
+    {
+      "site": "1000f704",
+      "exports": [
+        "1000f4f6_thunk_FUN_1000f500.c",
+        "1000f500_FUN_1000f500.c",
+        "1000f533_smacker_internal_entry_1000f533.c",
+        "1000f541_smacker_internal_entry_1000f541.c",
+        "1000f776_thunk_FUN_1000f780.c",
+        "1000f780_FUN_1000f780.c",
+        "1000f7d3_smacker_decoder_1000f7d3.c"
+      ],
+      "context": [
+        "1000f6de  895f04               MOV dword ptr [EDI + 0x4],EBX",
+        "1000f6e1  033d504b0110         ADD EDI,dword ptr [0x10014b50]",
+        "1000f6e7  895f04               MOV dword ptr [EDI + 0x4],EBX",
+        "1000f6ea  2b3d5c4b0110         SUB EDI,dword ptr [0x10014b5c]",
+        "1000f6f0  ff0d584b0110         DEC dword ptr [0x10014b58]",
+        "1000f6f6  7418                 JZ 0x1000f710",
+        "1000f6f8  ff0d544b0110         DEC dword ptr [0x10014b54]",
+        "1000f6fe  0f854cfeffff         JNZ 0x1000f550",
+        "1000f704  ff2520510110         JMP dword ptr [0x10015120]",
+        "compiler_data_1000f70a:"
+      ]
+    },
+    {
+      "site": "1000f734",
+      "exports": [
+        "1000f4f6_thunk_FUN_1000f500.c",
+        "1000f500_FUN_1000f500.c",
+        "1000f533_smacker_internal_entry_1000f533.c",
+        "1000f541_smacker_internal_entry_1000f541.c",
+        "1000f776_thunk_FUN_1000f780.c",
+        "1000f780_FUN_1000f780.c",
+        "1000f7d3_smacker_decoder_1000f7d3.c"
+      ],
+      "context": [
+        "1000f70a  db[6] ",
+        "1000f710  ff0d604b0110         DEC dword ptr [0x10014b60]",
+        "1000f716  7428                 JZ 0x1000f740",
+        "1000f718  033d784b0110         ADD EDI,dword ptr [0x10014b78]",
+        "1000f71e  a1644b0110           MOV EAX,[0x10014b64]",
+        "1000f723  a3584b0110           MOV [0x10014b58],EAX",
+        "1000f728  ff0d544b0110         DEC dword ptr [0x10014b54]",
+        "1000f72e  0f851cfeffff         JNZ 0x1000f550",
+        "1000f734  ff2520510110         JMP dword ptr [0x10015120]",
+        "compiler_data_1000f73a:"
+      ]
+    },
+    {
+      "site": "1000f8c3",
+      "exports": [
+        "1000f7e6_thunk_FUN_1000f7f0.c",
+        "1000f7f0_FUN_1000f7f0.c",
+        "1000f823_smacker_internal_entry_1000f823.c",
+        "1000f831_smacker_internal_entry_1000f831.c",
+        "1000f840_smacker_internal_entry_1000f840.c",
+        "1000f8c9_thunk_FUN_1000f8d0.c",
+        "1000f8d0_FUN_1000f8d0.c",
+        "1000f936_thunk_FUN_1000f940.c",
+        "1000f940_FUN_1000f940.c",
+        "1000f993_smacker_decoder_1000f993.c"
+      ],
+      "context": [
+        "1000f8a7  8bca                 MOV ECX,EDX",
+        "1000f8a9  f3ab                 STOSD.REP ES:EDI",
+        "1000f8ab  2b3d744b0110         SUB EDI,dword ptr [0x10014b74]",
+        "1000f8b1  d1ea                 SHR EDX,0x1",
+        "1000f8b3  2915584b0110         SUB dword ptr [0x10014b58],EDX",
+        "1000f8b9  7415                 JZ 0x1000f8d0",
+        "1000f8bb  2915544b0110         SUB dword ptr [0x10014b54],EDX",
+        "1000f8c1  7595                 JNZ 0x1000f858",
+        "1000f8c3  ff2520510110         JMP dword ptr [0x10015120]",
+        ""
+      ]
+    },
+    {
+      "site": "1000f8f6",
+      "exports": [
+        "1000f7e6_thunk_FUN_1000f7f0.c",
+        "1000f7f0_FUN_1000f7f0.c",
+        "1000f823_smacker_internal_entry_1000f823.c",
+        "1000f831_smacker_internal_entry_1000f831.c",
+        "1000f840_smacker_internal_entry_1000f840.c",
+        "1000f8c9_thunk_FUN_1000f8d0.c",
+        "1000f8d0_FUN_1000f8d0.c",
+        "1000f936_thunk_FUN_1000f940.c",
+        "1000f940_FUN_1000f940.c",
+        "1000f993_smacker_decoder_1000f993.c"
+      ],
+      "context": [
+        "; ==== FUNCTION FUN_1000f8d0 entry=1000f8d0 sig=undefined FUN_1000f8d0(void)",
+        "1000f8d0  ff0d604b0110         DEC dword ptr [0x10014b60]",
+        "1000f8d6  7428                 JZ 0x1000f900",
+        "1000f8d8  033d784b0110         ADD EDI,dword ptr [0x10014b78]",
+        "1000f8de  2915544b0110         SUB dword ptr [0x10014b54],EDX",
+        "1000f8e4  8b0d644b0110         MOV ECX,dword ptr [0x10014b64]",
+        "1000f8ea  890d584b0110         MOV dword ptr [0x10014b58],ECX",
+        "1000f8f0  0f8562ffffff         JNZ 0x1000f858",
+        "1000f8f6  ff2520510110         JMP dword ptr [0x10015120]",
+        "compiler_data_1000f8fc:"
+      ]
+    },
+    {
+      "site": "1000fb8e",
+      "exports": [
+        "1000f9a6_thunk_FUN_1000f9b0.c",
+        "1000f9b0_FUN_1000f9b0.c",
+        "1000f9e3_smacker_internal_entry_1000f9e3.c",
+        "1000f9f1_smacker_internal_entry_1000f9f1.c",
+        "1000fb94_thunk_FUN_1000fba0.c",
+        "1000fba0_FUN_1000fba0.c",
+        "1000fc06_thunk_FUN_1000fc10.c",
+        "1000fc10_FUN_1000fc10.c",
+        "1000fc63_smacker_decoder_1000fc63.c"
+      ],
+      "context": [
+        "1000fb66  c1e010               SHL EAX,0x10",
+        "1000fb69  668b044d70510110     MOV AX,word ptr [ECX*0x2 + 0x10015170]",
+        "1000fb71  894704               MOV dword ptr [EDI + 0x4],EAX",
+        "1000fb74  2b3d5c4b0110         SUB EDI,dword ptr [0x10014b5c]",
+        "1000fb7a  ff0d584b0110         DEC dword ptr [0x10014b58]",
+        "1000fb80  741e                 JZ 0x1000fba0",
+        "1000fb82  ff0d544b0110         DEC dword ptr [0x10014b54]",
+        "1000fb88  0f8572feffff         JNZ 0x1000fa00",
+        "1000fb8e  ff2520510110         JMP dword ptr [0x10015120]",
+        ""
+      ]
+    },
+    {
+      "site": "1000fbc4",
+      "exports": [
+        "1000f9a6_thunk_FUN_1000f9b0.c",
+        "1000f9b0_FUN_1000f9b0.c",
+        "1000f9e3_smacker_internal_entry_1000f9e3.c",
+        "1000f9f1_smacker_internal_entry_1000f9f1.c",
+        "1000fb94_thunk_FUN_1000fba0.c",
+        "1000fba0_FUN_1000fba0.c",
+        "1000fc06_thunk_FUN_1000fc10.c",
+        "1000fc10_FUN_1000fc10.c",
+        "1000fc63_smacker_decoder_1000fc63.c"
+      ],
+      "context": [
+        "; ==== FUNCTION FUN_1000fba0 entry=1000fba0 sig=undefined FUN_1000fba0(void)",
+        "1000fba0  ff0d604b0110         DEC dword ptr [0x10014b60]",
+        "1000fba6  7428                 JZ 0x1000fbd0",
+        "1000fba8  033d784b0110         ADD EDI,dword ptr [0x10014b78]",
+        "1000fbae  a1644b0110           MOV EAX,[0x10014b64]",
+        "1000fbb3  a3584b0110           MOV [0x10014b58],EAX",
+        "1000fbb8  ff0d544b0110         DEC dword ptr [0x10014b54]",
+        "1000fbbe  0f853cfeffff         JNZ 0x1000fa00",
+        "1000fbc4  ff2520510110         JMP dword ptr [0x10015120]",
+        "compiler_data_1000fbca:"
+      ]
+    },
+    {
+      "site": "1000fe28",
+      "exports": [
+        "1000fc76_thunk_FUN_1000fc80.c",
+        "1000fc80_FUN_1000fc80.c",
+        "1000fcb3_smacker_internal_entry_1000fcb3.c",
+        "1000fcc1_smacker_internal_entry_1000fcc1.c",
+        "1000fe96_thunk_FUN_1000fea0.c",
+        "1000fea0_FUN_1000fea0.c",
+        "1000fef3_smacker_decoder_1000fef3.c"
+      ],
+      "context": [
+        "1000fe00  c1e310               SHL EBX,0x10",
+        "1000fe03  668b1c4d70510110     MOV BX,word ptr [ECX*0x2 + 0x10015170]",
+        "1000fe0b  895f04               MOV dword ptr [EDI + 0x4],EBX",
+        "1000fe0e  2b3d5c4b0110         SUB EDI,dword ptr [0x10014b5c]",
+        "1000fe14  ff0d584b0110         DEC dword ptr [0x10014b58]",
+        "1000fe1a  7414                 JZ 0x1000fe30",
+        "1000fe1c  ff0d544b0110         DEC dword ptr [0x10014b54]",
+        "1000fe22  0f85a8feffff         JNZ 0x1000fcd0",
+        "1000fe28  ff2520510110         JMP dword ptr [0x10015120]",
+        "compiler_data_1000fe2e:"
+      ]
+    },
+    {
+      "site": "1000fe54",
+      "exports": [
+        "1000fc76_thunk_FUN_1000fc80.c",
+        "1000fc80_FUN_1000fc80.c",
+        "1000fcb3_smacker_internal_entry_1000fcb3.c",
+        "1000fcc1_smacker_internal_entry_1000fcc1.c",
+        "1000fe96_thunk_FUN_1000fea0.c",
+        "1000fea0_FUN_1000fea0.c",
+        "1000fef3_smacker_decoder_1000fef3.c"
+      ],
+      "context": [
+        "1000fe2e  db[2] ",
+        "1000fe30  ff0d604b0110         DEC dword ptr [0x10014b60]",
+        "1000fe36  7428                 JZ 0x1000fe60",
+        "1000fe38  033d784b0110         ADD EDI,dword ptr [0x10014b78]",
+        "1000fe3e  a1644b0110           MOV EAX,[0x10014b64]",
+        "1000fe43  a3584b0110           MOV [0x10014b58],EAX",
+        "1000fe48  ff0d544b0110         DEC dword ptr [0x10014b54]",
+        "1000fe4e  0f857cfeffff         JNZ 0x1000fcd0",
+        "1000fe54  ff2520510110         JMP dword ptr [0x10015120]",
+        "compiler_data_1000fe5a:"
+      ]
+    },
+    {
+      "site": "1000ff6f",
+      "exports": [
+        "1000ff06_thunk_FUN_1000ff10.c",
+        "1000ff10_FUN_1000ff10.c",
+        "1000ff3d_smacker_internal_entry_1000ff3d.c",
+        "1000ff4b_smacker_internal_entry_1000ff4b.c",
+        "1000ff75_thunk_FUN_1000ff80.c",
+        "1000ff80_FUN_1000ff80.c",
+        "1000ffa2_thunk_FUN_1000ffb0.c",
+        "1000ffb0_FUN_1000ffb0.c",
+        "1000ffe6_thunk_FUN_1000fff0.c",
+        "1000fff0_FUN_1000fff0.c",
+        "10010043_smacker_decoder_10010043.c"
+      ],
+      "context": [
+        "1000ff5a  3bd1                 CMP EDX,ECX",
+        "1000ff5c  7302                 JNC 0x1000ff60",
+        "1000ff5e  8bca                 MOV ECX,EDX",
+        "1000ff60  8d3ccf               LEA EDI,[EDI + ECX*0x8]",
+        "1000ff63  290d584b0110         SUB dword ptr [0x10014b58],ECX",
+        "1000ff69  7415                 JZ 0x1000ff80",
+        "1000ff6b  2bd1                 SUB EDX,ECX",
+        "1000ff6d  75e5                 JNZ 0x1000ff54",
+        "1000ff6f  ff2520510110         JMP dword ptr [0x10015120]",
+        ""
+      ]
+    },
+    {
+      "site": "1000ff9c",
+      "exports": [
+        "1000ff06_thunk_FUN_1000ff10.c",
+        "1000ff10_FUN_1000ff10.c",
+        "1000ff3d_smacker_internal_entry_1000ff3d.c",
+        "1000ff4b_smacker_internal_entry_1000ff4b.c",
+        "1000ff75_thunk_FUN_1000ff80.c",
+        "1000ff80_FUN_1000ff80.c",
+        "1000ffa2_thunk_FUN_1000ffb0.c",
+        "1000ffb0_FUN_1000ffb0.c",
+        "1000ffe6_thunk_FUN_1000fff0.c",
+        "1000fff0_FUN_1000fff0.c",
+        "10010043_smacker_decoder_10010043.c"
+      ],
+      "context": [
+        "; ==== FUNCTION FUN_1000ff80 entry=1000ff80 sig=undefined FUN_1000ff80(void)",
+        "1000ff80  ff0d604b0110         DEC dword ptr [0x10014b60]",
+        "1000ff86  7428                 JZ 0x1000ffb0",
+        "1000ff88  033d784b0110         ADD EDI,dword ptr [0x10014b78]",
+        "1000ff8e  a1644b0110           MOV EAX,[0x10014b64]",
+        "1000ff93  a3584b0110           MOV [0x10014b58],EAX",
+        "1000ff98  2bd1                 SUB EDX,ECX",
+        "1000ff9a  75b8                 JNZ 0x1000ff54",
+        "1000ff9c  ff2520510110         JMP dword ptr [0x10015120]",
+        ""
+      ]
+    },
+    {
+      "site": "1001011b",
+      "exports": [
+        "10010056_thunk_FUN_10010060.c",
+        "10010060_FUN_10010060.c",
+        "10010093_smacker_internal_entry_10010093.c",
+        "100100a1_smacker_internal_entry_100100a1.c",
+        "100100b0_smacker_internal_entry_100100b0.c",
+        "10010121_thunk_FUN_10010130.c",
+        "10010130_FUN_10010130.c",
+        "10010196_thunk_FUN_100101a0.c",
+        "100101a0_FUN_100101a0.c",
+        "100101f3_smacker_decoder_100101f3.c"
+      ],
+      "context": [
+        "100100ff  8bca                 MOV ECX,EDX",
+        "10010101  f3ab                 STOSD.REP ES:EDI",
+        "10010103  2b3d744b0110         SUB EDI,dword ptr [0x10014b74]",
+        "10010109  d1ea                 SHR EDX,0x1",
+        "1001010b  2915584b0110         SUB dword ptr [0x10014b58],EDX",
+        "10010111  741d                 JZ 0x10010130",
+        "10010113  2915544b0110         SUB dword ptr [0x10014b54],EDX",
+        "10010119  75ad                 JNZ 0x100100c8",
+        "1001011b  ff2520510110         JMP dword ptr [0x10015120]",
+        ""
+      ]
+    },
+    {
+      "site": "10010156",
+      "exports": [
+        "10010056_thunk_FUN_10010060.c",
+        "10010060_FUN_10010060.c",
+        "10010093_smacker_internal_entry_10010093.c",
+        "100100a1_smacker_internal_entry_100100a1.c",
+        "100100b0_smacker_internal_entry_100100b0.c",
+        "10010121_thunk_FUN_10010130.c",
+        "10010130_FUN_10010130.c",
+        "10010196_thunk_FUN_100101a0.c",
+        "100101a0_FUN_100101a0.c",
+        "100101f3_smacker_decoder_100101f3.c"
+      ],
+      "context": [
+        "; ==== FUNCTION FUN_10010130 entry=10010130 sig=undefined FUN_10010130(void)",
+        "10010130  ff0d604b0110         DEC dword ptr [0x10014b60]",
+        "10010136  7428                 JZ 0x10010160",
+        "10010138  033d784b0110         ADD EDI,dword ptr [0x10014b78]",
+        "1001013e  2915544b0110         SUB dword ptr [0x10014b54],EDX",
+        "10010144  8b0d644b0110         MOV ECX,dword ptr [0x10014b64]",
+        "1001014a  890d584b0110         MOV dword ptr [0x10014b58],ECX",
+        "10010150  0f8572ffffff         JNZ 0x100100c8",
+        "10010156  ff2520510110         JMP dword ptr [0x10015120]",
+        "compiler_data_1001015c:"
+      ]
+    },
+    {
+      "site": "100102dc",
+      "exports": [
+        "10010206_thunk_FUN_10010210.c",
+        "10010210_FUN_10010210.c",
+        "10010243_smacker_internal_entry_10010243.c",
+        "10010251_smacker_internal_entry_10010251.c",
+        "100102e2_thunk_FUN_100102f0.c",
+        "100102f0_FUN_100102f0.c",
+        "10010356_thunk_FUN_10010360.c",
+        "10010360_FUN_10010360.c",
+        "100103b3_smacker_decoder_100103b3.c"
+      ],
+      "context": [
+        "100102bc  891f                 MOV dword ptr [EDI],EBX",
+        "100102be  033d504b0110         ADD EDI,dword ptr [0x10014b50]",
+        "100102c4  891f                 MOV dword ptr [EDI],EBX",
+        "100102c6  2b3d5c4b0110         SUB EDI,dword ptr [0x10014b5c]",
+        "100102cc  ff0d584b0110         DEC dword ptr [0x10014b58]",
+        "100102d2  741c                 JZ 0x100102f0",
+        "100102d4  ff0d544b0110         DEC dword ptr [0x10014b54]",
+        "100102da  7584                 JNZ 0x10010260",
+        "100102dc  ff2520510110         JMP dword ptr [0x10015120]",
+        ""
+      ]
+    },
+    {
+      "site": "10010314",
+      "exports": [
+        "10010206_thunk_FUN_10010210.c",
+        "10010210_FUN_10010210.c",
+        "10010243_smacker_internal_entry_10010243.c",
+        "10010251_smacker_internal_entry_10010251.c",
+        "100102e2_thunk_FUN_100102f0.c",
+        "100102f0_FUN_100102f0.c",
+        "10010356_thunk_FUN_10010360.c",
+        "10010360_FUN_10010360.c",
+        "100103b3_smacker_decoder_100103b3.c"
+      ],
+      "context": [
+        "; ==== FUNCTION FUN_100102f0 entry=100102f0 sig=undefined FUN_100102f0(void)",
+        "100102f0  ff0d604b0110         DEC dword ptr [0x10014b60]",
+        "100102f6  7428                 JZ 0x10010320",
+        "100102f8  033d784b0110         ADD EDI,dword ptr [0x10014b78]",
+        "100102fe  a1644b0110           MOV EAX,[0x10014b64]",
+        "10010303  a3584b0110           MOV [0x10014b58],EAX",
+        "10010308  ff0d544b0110         DEC dword ptr [0x10014b54]",
+        "1001030e  0f854cffffff         JNZ 0x10010260",
+        "10010314  ff2520510110         JMP dword ptr [0x10015120]",
+        "compiler_data_1001031a:"
+      ]
+    },
+    {
+      "site": "10010488",
+      "exports": [
+        "100103c6_thunk_FUN_100103d0.c",
+        "100103d0_FUN_100103d0.c",
+        "10010403_smacker_internal_entry_10010403.c",
+        "10010411_smacker_internal_entry_10010411.c",
+        "100104f6_thunk_FUN_10010500.c",
+        "10010500_FUN_10010500.c",
+        "10010553_smacker_decoder_10010553.c"
+      ],
+      "context": [
+        "10010468  8907                 MOV dword ptr [EDI],EAX",
+        "1001046a  033d504b0110         ADD EDI,dword ptr [0x10014b50]",
+        "10010470  8907                 MOV dword ptr [EDI],EAX",
+        "10010472  2b3d5c4b0110         SUB EDI,dword ptr [0x10014b5c]",
+        "10010478  ff0d584b0110         DEC dword ptr [0x10014b58]",
+        "1001047e  7410                 JZ 0x10010490",
+        "10010480  ff0d544b0110         DEC dword ptr [0x10014b54]",
+        "10010486  7598                 JNZ 0x10010420",
+        "10010488  ff2520510110         JMP dword ptr [0x10015120]",
+        "compiler_data_1001048e:"
+      ]
+    },
+    {
+      "site": "100104b4",
+      "exports": [
+        "100103c6_thunk_FUN_100103d0.c",
+        "100103d0_FUN_100103d0.c",
+        "10010403_smacker_internal_entry_10010403.c",
+        "10010411_smacker_internal_entry_10010411.c",
+        "100104f6_thunk_FUN_10010500.c",
+        "10010500_FUN_10010500.c",
+        "10010553_smacker_decoder_10010553.c"
+      ],
+      "context": [
+        "1001048e  db[2] ",
+        "10010490  ff0d604b0110         DEC dword ptr [0x10014b60]",
+        "10010496  7428                 JZ 0x100104c0",
+        "10010498  033d784b0110         ADD EDI,dword ptr [0x10014b78]",
+        "1001049e  a1644b0110           MOV EAX,[0x10014b64]",
+        "100104a3  a3584b0110           MOV [0x10014b58],EAX",
+        "100104a8  ff0d544b0110         DEC dword ptr [0x10014b54]",
+        "100104ae  0f856cffffff         JNZ 0x10010420",
+        "100104b4  ff2520510110         JMP dword ptr [0x10015120]",
+        "compiler_data_100104ba:"
+      ]
+    },
+    {
+      "site": "10010631",
+      "exports": [
+        "10010566_thunk_FUN_10010570.c",
+        "10010570_FUN_10010570.c",
+        "100105a3_smacker_internal_entry_100105a3.c",
+        "100105b1_smacker_internal_entry_100105b1.c",
+        "100105c0_smacker_internal_entry_100105c0.c",
+        "10010637_thunk_FUN_10010640.c",
+        "10010640_FUN_10010640.c",
+        "100106a6_thunk_FUN_100106b0.c",
+        "100106b0_FUN_100106b0.c",
+        "10010703_smacker_decoder_10010703.c"
+      ],
+      "context": [
+        "10010615  03fb                 ADD EDI,EBX",
+        "10010617  8bca                 MOV ECX,EDX",
+        "10010619  f3ab                 STOSD.REP ES:EDI",
+        "1001061b  2b3d744b0110         SUB EDI,dword ptr [0x10014b74]",
+        "10010621  2915584b0110         SUB dword ptr [0x10014b58],EDX",
+        "10010627  7417                 JZ 0x10010640",
+        "10010629  2915544b0110         SUB dword ptr [0x10014b54],EDX",
+        "1001062f  7599                 JNZ 0x100105ca",
+        "10010631  ff2520510110         JMP dword ptr [0x10015120]",
+        ""
+      ]
+    },
+    {
+      "site": "10010666",
+      "exports": [
+        "10010566_thunk_FUN_10010570.c",
+        "10010570_FUN_10010570.c",
+        "100105a3_smacker_internal_entry_100105a3.c",
+        "100105b1_smacker_internal_entry_100105b1.c",
+        "100105c0_smacker_internal_entry_100105c0.c",
+        "10010637_thunk_FUN_10010640.c",
+        "10010640_FUN_10010640.c",
+        "100106a6_thunk_FUN_100106b0.c",
+        "100106b0_FUN_100106b0.c",
+        "10010703_smacker_decoder_10010703.c"
+      ],
+      "context": [
+        "; ==== FUNCTION FUN_10010640 entry=10010640 sig=undefined FUN_10010640(void)",
+        "10010640  ff0d604b0110         DEC dword ptr [0x10014b60]",
+        "10010646  7428                 JZ 0x10010670",
+        "10010648  033d784b0110         ADD EDI,dword ptr [0x10014b78]",
+        "1001064e  2915544b0110         SUB dword ptr [0x10014b54],EDX",
+        "10010654  8b0d644b0110         MOV ECX,dword ptr [0x10014b64]",
+        "1001065a  890d584b0110         MOV dword ptr [0x10014b58],ECX",
+        "10010660  0f8564ffffff         JNZ 0x100105ca",
+        "10010666  ff2520510110         JMP dword ptr [0x10015120]",
+        "compiler_data_1001066c:"
+      ]
+    },
+    {
+      "site": "1001155c",
+      "exports": [
+        "100114b0_FUN_100114b0.c",
+        "10011562_thunk_FUN_10011570.c",
+        "10011564_FUN_10011564.c",
+        "10011570_FUN_10011570.c",
+        "1001159a_FUN_1001159a.c",
+        "100115d6_thunk_FUN_100115e0.c",
+        "100115d8_FUN_100115d8.c",
+        "100115e0_FUN_100115e0.c"
+      ],
+      "context": [
+        "1001153c  8907                 MOV dword ptr [EDI],EAX",
+        "1001153e  033d504b0110         ADD EDI,dword ptr [0x10014b50]",
+        "10011544  891f                 MOV dword ptr [EDI],EBX",
+        "10011546  2b3d5c4b0110         SUB EDI,dword ptr [0x10014b5c]",
+        "1001154c  ff0d584b0110         DEC dword ptr [0x10014b58]",
+        "10011552  741c                 JZ 0x10011570",
+        "10011554  ff0d544b0110         DEC dword ptr [0x10014b54]",
+        "1001155a  75a4                 JNZ 0x10011500",
+        "1001155c  ff2520510110         JMP dword ptr [0x10015120]",
+        ""
+      ]
+    },
+    {
+      "site": "10011594",
+      "exports": [
+        "100114b0_FUN_100114b0.c",
+        "10011562_thunk_FUN_10011570.c",
+        "10011564_FUN_10011564.c",
+        "10011570_FUN_10011570.c",
+        "1001159a_FUN_1001159a.c",
+        "100115d6_thunk_FUN_100115e0.c",
+        "100115d8_FUN_100115d8.c",
+        "100115e0_FUN_100115e0.c"
+      ],
+      "context": [
+        "; ==== FUNCTION FUN_10011570 entry=10011570 sig=undefined1 * __fastcall FUN_10011570(undefined4 param_1, undefined4 param_2)",
+        "10011570  ff0d604b0110         DEC dword ptr [0x10014b60]",
+        "10011576  7428                 JZ 0x100115a0",
+        "10011578  033d784b0110         ADD EDI,dword ptr [0x10014b78]",
+        "1001157e  a1644b0110           MOV EAX,[0x10014b64]",
+        "10011583  a3584b0110           MOV [0x10014b58],EAX",
+        "10011588  ff0d544b0110         DEC dword ptr [0x10014b54]",
+        "1001158e  0f856cffffff         JNZ 0x10011500",
+        "10011594  ff2520510110         JMP dword ptr [0x10015120]",
+        ""
+      ]
+    },
+    {
+      "site": "100116e8",
+      "exports": [
+        "10011646_thunk_FUN_10011650.c",
+        "10011648_FUN_10011648.c",
+        "10011650_FUN_10011650.c",
+        "100116ee_FUN_100116ee.c",
+        "10011716_thunk_FUN_10011720.c",
+        "10011718_FUN_10011718.c",
+        "10011720_FUN_10011720.c",
+        "10011756_thunk_FUN_10011760.c",
+        "10011758_FUN_10011758.c",
+        "10011760_FUN_10011760.c"
+      ],
+      "context": [
+        "100116c4  033d504b0110         ADD EDI,dword ptr [0x10014b50]",
+        "100116ca  ff1500510110         CALL dword ptr [0x10015100]",
+        "100116d0  8907                 MOV dword ptr [EDI],EAX",
+        "100116d2  2b3d5c4b0110         SUB EDI,dword ptr [0x10014b5c]",
+        "100116d8  ff0d584b0110         DEC dword ptr [0x10014b58]",
+        "100116de  7410                 JZ 0x100116f0",
+        "100116e0  ff0d544b0110         DEC dword ptr [0x10014b54]",
+        "100116e6  75b8                 JNZ 0x100116a0",
+        "100116e8  ff2520510110         JMP dword ptr [0x10015120]",
+        ""
+      ]
+    },
+    {
+      "site": "10011710",
+      "exports": [
+        "10011646_thunk_FUN_10011650.c",
+        "10011648_FUN_10011648.c",
+        "10011650_FUN_10011650.c",
+        "100116ee_FUN_100116ee.c",
+        "10011716_thunk_FUN_10011720.c",
+        "10011718_FUN_10011718.c",
+        "10011720_FUN_10011720.c",
+        "10011756_thunk_FUN_10011760.c",
+        "10011758_FUN_10011758.c",
+        "10011760_FUN_10011760.c"
+      ],
+      "context": [
+        "100116ee  87db                 XCHG EBX,EBX",
+        "100116f0  ff0d604b0110         DEC dword ptr [0x10014b60]",
+        "100116f6  7428                 JZ 0x10011720",
+        "100116f8  033d784b0110         ADD EDI,dword ptr [0x10014b78]",
+        "100116fe  a1644b0110           MOV EAX,[0x10014b64]",
+        "10011703  a3584b0110           MOV [0x10014b58],EAX",
+        "10011708  ff0d544b0110         DEC dword ptr [0x10014b54]",
+        "1001170e  7590                 JNZ 0x100116a0",
+        "10011710  ff2520510110         JMP dword ptr [0x10015120]",
+        ""
+      ]
+    },
+    {
+      "site": "1001182f",
+      "exports": [
+        "100117c6_thunk_FUN_100117d0.c",
+        "100117c8_FUN_100117c8.c",
+        "100117d0_FUN_100117d0.c",
+        "10011835_thunk_FUN_10011840.c",
+        "10011837_FUN_10011837.c",
+        "10011840_FUN_10011840.c",
+        "10011862_thunk_FUN_10011870.c",
+        "10011864_FUN_10011864.c",
+        "10011870_FUN_10011870.c",
+        "100118a6_thunk_FUN_100118b0.c",
+        "100118a8_FUN_100118a8.c",
+        "100118b0_FUN_100118b0.c"
+      ],
+      "context": [
+        "1001181a  3bd1                 CMP EDX,ECX",
+        "1001181c  7302                 JNC 0x10011820",
+        "1001181e  8bca                 MOV ECX,EDX",
+        "10011820  8d3c8f               LEA EDI,[EDI + ECX*0x4]",
+        "10011823  290d584b0110         SUB dword ptr [0x10014b58],ECX",
+        "10011829  7415                 JZ 0x10011840",
+        "1001182b  2bd1                 SUB EDX,ECX",
+        "1001182d  75e5                 JNZ 0x10011814",
+        "1001182f  ff2520510110         JMP dword ptr [0x10015120]",
+        ""
+      ]
+    },
+    {
+      "site": "1001185c",
+      "exports": [
+        "100117c6_thunk_FUN_100117d0.c",
+        "100117c8_FUN_100117c8.c",
+        "100117d0_FUN_100117d0.c",
+        "10011835_thunk_FUN_10011840.c",
+        "10011837_FUN_10011837.c",
+        "10011840_FUN_10011840.c",
+        "10011862_thunk_FUN_10011870.c",
+        "10011864_FUN_10011864.c",
+        "10011870_FUN_10011870.c",
+        "100118a6_thunk_FUN_100118b0.c",
+        "100118a8_FUN_100118a8.c",
+        "100118b0_FUN_100118b0.c"
+      ],
+      "context": [
+        "; ==== FUNCTION FUN_10011840 entry=10011840 sig=undefined1 * __fastcall FUN_10011840(uint param_1, uint param_2)",
+        "10011840  ff0d604b0110         DEC dword ptr [0x10014b60]",
+        "10011846  7428                 JZ 0x10011870",
+        "10011848  033d784b0110         ADD EDI,dword ptr [0x10014b78]",
+        "1001184e  a1644b0110           MOV EAX,[0x10014b64]",
+        "10011853  a3584b0110           MOV [0x10014b58],EAX",
+        "10011858  2bd1                 SUB EDX,ECX",
+        "1001185a  75b8                 JNZ 0x10011814",
+        "1001185c  ff2520510110         JMP dword ptr [0x10015120]",
+        ""
+      ]
+    },
+    {
+      "site": "100119c9",
+      "exports": [
+        "10011916_thunk_FUN_10011920.c",
+        "10011918_FUN_10011918.c",
+        "10011920_FUN_10011920.c",
+        "100119cf_FUN_100119cf.c",
+        "100119f8_thunk_FUN_10011a00.c",
+        "100119fa_FUN_100119fa.c",
+        "10011a00_FUN_10011a00.c",
+        "10011a36_thunk_FUN_10011a40.c",
+        "10011a38_FUN_10011a38.c",
+        "10011a40_FUN_10011a40.c"
+      ],
+      "context": [
+        "100119ad  03fb                 ADD EDI,EBX",
+        "100119af  8bca                 MOV ECX,EDX",
+        "100119b1  f3ab                 STOSD.REP ES:EDI",
+        "100119b3  2b3d744b0110         SUB EDI,dword ptr [0x10014b74]",
+        "100119b9  2915584b0110         SUB dword ptr [0x10014b58],EDX",
+        "100119bf  740f                 JZ 0x100119d0",
+        "100119c1  2915544b0110         SUB dword ptr [0x10014b54],EDX",
+        "100119c7  75b1                 JNZ 0x1001197a",
+        "100119c9  ff2520510110         JMP dword ptr [0x10015120]",
+        ""
+      ]
+    },
+    {
+      "site": "100119f2",
+      "exports": [
+        "10011916_thunk_FUN_10011920.c",
+        "10011918_FUN_10011918.c",
+        "10011920_FUN_10011920.c",
+        "100119cf_FUN_100119cf.c",
+        "100119f8_thunk_FUN_10011a00.c",
+        "100119fa_FUN_100119fa.c",
+        "10011a00_FUN_10011a00.c",
+        "10011a36_thunk_FUN_10011a40.c",
+        "10011a38_FUN_10011a38.c",
+        "10011a40_FUN_10011a40.c"
+      ],
+      "context": [
+        "100119cf  90                   NOP",
+        "100119d0  ff0d604b0110         DEC dword ptr [0x10014b60]",
+        "100119d6  7428                 JZ 0x10011a00",
+        "100119d8  033d784b0110         ADD EDI,dword ptr [0x10014b78]",
+        "100119de  2915544b0110         SUB dword ptr [0x10014b54],EDX",
+        "100119e4  8b0d644b0110         MOV ECX,dword ptr [0x10014b64]",
+        "100119ea  890d584b0110         MOV dword ptr [0x10014b58],ECX",
+        "100119f0  7588                 JNZ 0x1001197a",
+        "100119f2  ff2520510110         JMP dword ptr [0x10015120]",
+        ""
+      ]
+    }
+  ],
+  "other": []
+}

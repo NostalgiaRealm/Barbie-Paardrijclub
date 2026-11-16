@@ -1,0 +1,46 @@
+{
+  "source": "original/disc/DirectX/dijoy.hlp",
+  "sha256": "05d319e57d459b7f5be7d93ef1138ee113d71f17ab5446512c548be6486f23b6",
+  "tool_repo": "https://github.com/pmachapman/helpdeco",
+  "tool_revision": "785273788af17fde4fba7df7162d547f8645d7d8",
+  "tool_license": "GPL-2.0-or-later; license and complete tool source retained under tools/analysis/helpdeco-source; analysis tool only",
+  "tool_build_model": "ILP32 (gcc -m32): int=4,long=4,pointer=4",
+  "compiler": "gcc (GCC) 16.2.1 20261029 (Red Hat 16.2.1-3)",
+  "tool_binary": "tools/analysis/helpdeco-ilp32/helpdeco",
+  "tool_binary_sha256": "11bec380c4ba1c95d673fa46903c8b63e3c16debc23d0367b142c82c4f9c5bd6",
+  "upstream_32bit_binary_sha256": "ab8fb60b9393f20727834cafcfbf1aa6cacee8f7acbf9961e67892d326d46c16",
+  "tool_patch": "tools/analysis/helpdeco-ilp32/no-browse-sentinel.patch",
+  "tool_patch_sha256": "5372a1c9b4a600e7739c11bacf9235545124290c9bb607539cf5f5b7a860abc9",
+  "patched_source": "tools/analysis/helpdeco-ilp32/src",
+  "patched_source_sha256": {
+    "compat.c": "89219d1bc865c4a779ec30b74e14de9493face8147648076b56d3ec071f0a902",
+    "compat.h": "32d9ef752ff34b905ab142d6024b46d5ec45fbf5c17675c94a81078036ddaa26",
+    "helpdec1.c": "6b5670ac3e925ab657afd936aaf6dc6e1db9d2727571537442693401b1cfd6fa",
+    "helpdeco.c": "8110619b690059242fa58ecf03181b129862ed0034e9ff79d4ca4841d0d9ad1b",
+    "helpdeco.h": "91dc78b7a61ee83e532ac76ba01d9b210d86a429a6cb1483e7df6162a25285ee",
+    "helper.h": "0e25e42afc87060276991bcbb5ad17f0fdcd864ef749a8c6061212e956171be1",
+    "splitmrb.c": "5ce97dafd38494dfe9017e867c5dd7c600bec35d44d8d7d7c51268348256ea8f",
+    "zapres.c": "e71a10f9b38fe85e19e303e4fa16ec773f73fd7011cdcc0d75663811022ebfd8"
+  },
+  "upstream_worktree_clean": true,
+  "build_command_file": "tools/analysis/helpdeco-ilp32/patched-build-command.json",
+  "independent_verifier": "tools/analysis/recover_winhelp.py",
+  "independent_verifier_sha256": "ff51c76b783ce8329ceab5f220d0b7a6c690a3445a36703cd339a8f21a0a85ad",
+  "corrections": [
+    {
+      "issue": "LP64 native long reads consume eight bytes for a four-byte WinHelp value",
+      "evidence": "unpatched LP64 SYSTEM dump CONTENTS=0x6E6F430000000000; independent SYSTEM type3 record is four zero bytes",
+      "resolution": "Build unchanged upstream source for32-bit ILP32; CONTENTS becomes0x00000000"
+    },
+    {
+      "issue": "Unsigned TOPICOFFSET sentinel FFFFFFFF satisfies later-topic ordering when both browse links are absent",
+      "evidence": "All50 independently decoded topic headers have BrowseBck=BrowseFor=FFFFFFFF; unpatched32-bit build still emits50 false Browse start diagnostics",
+      "resolution": "Two-site local guard skips browse-chain resolution when both fields equal UINT32_MAX; does not disable real browse links"
+    }
+  ],
+  "historical_runs": [
+    "history-lp64/",
+    "history-ilp32-unpatched/"
+  ],
+  "executed_help_macros": false
+}

@@ -1,0 +1,111 @@
+HC script v5: 'flippers'
+Source: original-game-decompiled/original/disc/Resources/applesort.omt SCR / 0, offset 0x1081cf
+SHA-256: 2df8db75e28a8a5dac103fb9fd6a5c785521b2c6c5380a3cdd63baa58378e79e
+Reconstructed bytecode disassembly. Native opcode names are analyst labels.
+
+0008: PUSH_SYMBOL_INDEX 1 ('', type 1) ; handler 0x459e1e in 0x459cf0
+000c: PUSH_SYMBOL_INDEX 0 ('flipper1', type 2) ; handler 0x459e1e in 0x459cf0
+0010: ASSIGN_STRING ; handler 0x45a591 in 0x45a570
+0012: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0014: PUSH_SYMBOL_INDEX 1 ('', type 1) ; handler 0x459e1e in 0x459cf0
+0018: PUSH_SYMBOL_INDEX 2 ('flipper2', type 2) ; handler 0x459e1e in 0x459cf0
+001c: ASSIGN_STRING ; handler 0x45a591 in 0x45a570
+001e: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0020: PUSH_SYMBOL_INDEX 1 ('', type 1) ; handler 0x459e1e in 0x459cf0
+0024: PUSH_SYMBOL_INDEX 3 ('flipper3', type 2) ; handler 0x459e1e in 0x459cf0
+0028: ASSIGN_STRING ; handler 0x45a591 in 0x45a570
+002a: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+002c: PUSH_SYMBOL_INDEX 1 ('', type 1) ; handler 0x459e1e in 0x459cf0
+0030: PUSH_SYMBOL_INDEX 4 ('flipper4', type 2) ; handler 0x459e1e in 0x459cf0
+0034: ASSIGN_STRING ; handler 0x45a591 in 0x45a570
+0036: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0038: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+003e: PUSH_SYMBOL_INDEX 5 ('seq1', type 0) ; handler 0x459e1e in 0x459cf0
+0042: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+0044: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0046: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+004c: PUSH_SYMBOL_INDEX 6 ('seq2', type 0) ; handler 0x459e1e in 0x459cf0
+0050: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+0052: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0054: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+005a: PUSH_SYMBOL_INDEX 7 ('seq3', type 0) ; handler 0x459e1e in 0x459cf0
+005e: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+0060: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0062: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0068: PUSH_SYMBOL_INDEX 8 ('seq4', type 0) ; handler 0x459e1e in 0x459cf0
+006c: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+006e: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0070: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0076: PUSH_SYMBOL_INDEX 9 ('delay', type 0) ; handler 0x459e1e in 0x459cf0
+007a: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+007c: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+007e: PUSH_SYMBOL_INDEX 10 ('initFlippers', type 1) ; handler 0x459e1e in 0x459cf0
+0082: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+0084: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+008a: PUSH_SYMBOL_INDEX 11 ('click', type 1) ; handler 0x459e1e in 0x459cf0
+008e: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+0094: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+009a: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00a0: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00a6: PLAY_SOUND ; handler 0x45b2fd in 0x45b200
+00a8: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00ae: PUSH_SYMBOL_INDEX 0 ('flipper1', type 2) ; handler 0x459e1e in 0x459cf0
+00b2: LOAD_SYMBOL_FLOAT 5 ('seq1', type 0) ; handler 0x459df4 in 0x459cf0
+00b6: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+00b8: LOAD_SYMBOL_FLOAT 9 ('delay', type 0) ; handler 0x459df4 in 0x459cf0
+00bc: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+00be: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00c4: PUSH_SYMBOL_INDEX 11 ('click', type 1) ; handler 0x459e1e in 0x459cf0
+00c8: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+00ce: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+00d4: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00da: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00e0: PLAY_SOUND ; handler 0x45b2fd in 0x45b200
+00e2: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00e8: PUSH_SYMBOL_INDEX 2 ('flipper2', type 2) ; handler 0x459e1e in 0x459cf0
+00ec: LOAD_SYMBOL_FLOAT 6 ('seq2', type 0) ; handler 0x459df4 in 0x459cf0
+00f0: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+00f2: LOAD_SYMBOL_FLOAT 9 ('delay', type 0) ; handler 0x459df4 in 0x459cf0
+00f6: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+00f8: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+00fe: PUSH_SYMBOL_INDEX 11 ('click', type 1) ; handler 0x459e1e in 0x459cf0
+0102: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+0108: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+010e: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0114: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+011a: PLAY_SOUND ; handler 0x45b2fd in 0x45b200
+011c: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0122: PUSH_SYMBOL_INDEX 3 ('flipper3', type 2) ; handler 0x459e1e in 0x459cf0
+0126: LOAD_SYMBOL_FLOAT 7 ('seq3', type 0) ; handler 0x459df4 in 0x459cf0
+012a: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+012c: LOAD_SYMBOL_FLOAT 9 ('delay', type 0) ; handler 0x459df4 in 0x459cf0
+0130: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+0132: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0138: PUSH_SYMBOL_INDEX 11 ('click', type 1) ; handler 0x459e1e in 0x459cf0
+013c: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+0142: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+0148: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+014e: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0154: PLAY_SOUND ; handler 0x45b2fd in 0x45b200
+0156: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+015c: PUSH_SYMBOL_INDEX 4 ('flipper4', type 2) ; handler 0x459e1e in 0x459cf0
+0160: LOAD_SYMBOL_FLOAT 8 ('seq4', type 0) ; handler 0x459df4 in 0x459cf0
+0164: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+0166: LOAD_SYMBOL_FLOAT 9 ('delay', type 0) ; handler 0x459df4 in 0x459cf0
+016a: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+
+SYMBOL TABLE
+  0: type=2 name='flipper1'
+  1: type=1 name=''
+  2: type=2 name='flipper2'
+  3: type=2 name='flipper3'
+  4: type=2 name='flipper4'
+  5: type=0 name='seq1'
+  6: type=0 name='seq2'
+  7: type=0 name='seq3'
+  8: type=0 name='seq4'
+  9: type=0 name='delay'
+ 10: type=1 name='initFlippers'
+ 11: type=1 name='click'
+
+Bytes after parsed symbol table: 0; preserved in JSON/raw member, not executed as part of declared bytecode.

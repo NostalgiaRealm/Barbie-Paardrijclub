@@ -1,0 +1,119 @@
+HC script v5: 'runoff'
+Source: original-game-decompiled/original/disc/Resources/trails.omt SCR / 19, offset 0xc550c
+SHA-256: 88c871fec5a1de2fdab9efd65997aca57bd462e4767e8be93ae348bac8fb05ae
+Reconstructed bytecode disassembly. Native opcode names are analyst labels.
+
+0008: PUSH_SYMBOL_INDEX 1 ('', type 1) ; handler 0x459e1e in 0x459cf0
+000c: PUSH_SYMBOL_INDEX 0 ('hMountRun', type 2) ; handler 0x459e1e in 0x459cf0
+0010: ASSIGN_STRING ; handler 0x45a591 in 0x45a570
+0012: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0014: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+001a: PUSH_SYMBOL_INDEX 2 ('fancy', type 0) ; handler 0x459e1e in 0x459cf0
+001e: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+0020: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+0022: PUSH_SYMBOL_INDEX 3 ('initHMountRun', type 1) ; handler 0x459e1e in 0x459cf0
+0026: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+0028: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+002e: PUSH_SYMBOL_INDEX 4 ('bMountRun', type 1) ; handler 0x459e1e in 0x459cf0
+0032: PUSH_FLOAT32 2 ; handler 0x459db5 in 0x459cf0
+0038: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+003a: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0040: PUSH_SYMBOL_INDEX 0 ('hMountRun', type 2) ; handler 0x459e1e in 0x459cf0
+0044: PUSH_FLOAT32 2 ; handler 0x459db5 in 0x459cf0
+004a: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+004c: LOAD_SYMBOL_FLOAT 2 ('fancy', type 0) ; handler 0x459df4 in 0x459cf0
+0050: PUSH_INT16 110 ; handler 0x459dda in 0x459cf0
+0054: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+0056: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+005c: PUSH_SYMBOL_INDEX 5 ('fancyMountRun', type 1) ; handler 0x459e1e in 0x459cf0
+0060: PUSH_FLOAT32 2 ; handler 0x459db5 in 0x459cf0
+0066: START_ANIMATION_SEQUENCE ; handler 0x45a88f in 0x45a870
+0068: PUSH_INT16 110 ; handler 0x459dda in 0x459cf0
+006c: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+006e: PUSH_FLOAT32 5 ; handler 0x459db5 in 0x459cf0
+0074: RANDOM_INTEGER_1_TO_N ; handler 0x45a12b in 0x459f40
+0076: PUSH_SYMBOL_INDEX 6 ('r', type 0) ; handler 0x459e1e in 0x459cf0
+007a: ASSIGN_SYMBOL_FLOAT ; handler 0x459f5f in 0x459f40
+007c: POP_FLOAT ; handler 0x459e3c in 0x459cf0
+007e: LOAD_SYMBOL_FLOAT 6 ('r', type 0) ; handler 0x459df4 in 0x459cf0
+0082: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0088: EQUAL ; handler 0x45a1ea in 0x459f40
+008a: PUSH_INT16 156 ; handler 0x459dda in 0x459cf0
+008e: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+0090: PUSH_SYMBOL_INDEX 7 ('voice dbe3033a', type 1) ; handler 0x459e1e in 0x459cf0
+0094: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+0096: PUSH_INT16 282 ; handler 0x459dda in 0x459cf0
+009a: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+009c: LOAD_SYMBOL_FLOAT 6 ('r', type 0) ; handler 0x459df4 in 0x459cf0
+00a0: PUSH_FLOAT32 2 ; handler 0x459db5 in 0x459cf0
+00a6: EQUAL ; handler 0x45a1ea in 0x459f40
+00a8: PUSH_INT16 186 ; handler 0x459dda in 0x459cf0
+00ac: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+00ae: PUSH_SYMBOL_INDEX 8 ('voice dbe3033b', type 1) ; handler 0x459e1e in 0x459cf0
+00b2: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+00b4: PUSH_INT16 282 ; handler 0x459dda in 0x459cf0
+00b8: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+00ba: LOAD_SYMBOL_FLOAT 6 ('r', type 0) ; handler 0x459df4 in 0x459cf0
+00be: PUSH_FLOAT32 3 ; handler 0x459db5 in 0x459cf0
+00c4: EQUAL ; handler 0x45a1ea in 0x459f40
+00c6: PUSH_INT16 216 ; handler 0x459dda in 0x459cf0
+00ca: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+00cc: PUSH_SYMBOL_INDEX 9 ('voice db04034', type 1) ; handler 0x459e1e in 0x459cf0
+00d0: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+00d2: PUSH_INT16 282 ; handler 0x459dda in 0x459cf0
+00d6: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+00d8: LOAD_SYMBOL_FLOAT 6 ('r', type 0) ; handler 0x459df4 in 0x459cf0
+00dc: PUSH_FLOAT32 4 ; handler 0x459db5 in 0x459cf0
+00e2: EQUAL ; handler 0x45a1ea in 0x459f40
+00e4: PUSH_INT16 246 ; handler 0x459dda in 0x459cf0
+00e8: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+00ea: PUSH_SYMBOL_INDEX 10 ('voice db04035', type 1) ; handler 0x459e1e in 0x459cf0
+00ee: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+00f0: PUSH_INT16 282 ; handler 0x459dda in 0x459cf0
+00f4: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+00f6: LOAD_SYMBOL_FLOAT 6 ('r', type 0) ; handler 0x459df4 in 0x459cf0
+00fa: PUSH_FLOAT32 5 ; handler 0x459db5 in 0x459cf0
+0100: EQUAL ; handler 0x45a1ea in 0x459f40
+0102: PUSH_INT16 282 ; handler 0x459dda in 0x459cf0
+0106: JUMP_IF_ZERO_FROM_STACK ; handler 0x459e72 in 0x459cf0
+0108: PUSH_SYMBOL_INDEX 11 ('SayHorseName', type 1) ; handler 0x459e1e in 0x459cf0
+010c: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+010e: PUSH_SYMBOL_INDEX 12 ('voice db04036', type 1) ; handler 0x459e1e in 0x459cf0
+0112: SEND_EVENT_TO_OWNER ; handler 0x45b746 in 0x45b560
+0114: PUSH_INT16 282 ; handler 0x459dda in 0x459cf0
+0118: JUMP_FROM_STACK ; handler 0x459eaf in 0x459cf0
+011a: PUSH_FLOAT32 1000 ; handler 0x459db5 in 0x459cf0
+0120: DELAY_MILLISECONDS ; handler 0x45b7a0 in 0x45b560
+0122: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+0128: PUSH_SYMBOL_INDEX 13 ('road2', type 1) ; handler 0x459e1e in 0x459cf0
+012c: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+0132: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+0138: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+013e: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0144: PLAY_SOUND ; handler 0x45b2fd in 0x45b200
+0146: PUSH_FLOAT32 1 ; handler 0x459db5 in 0x459cf0
+014c: PUSH_SYMBOL_INDEX 14 ('road10', type 1) ; handler 0x459e1e in 0x459cf0
+0150: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+0156: PUSH_FLOAT32 -1 ; handler 0x459db5 in 0x459cf0
+015c: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0162: PUSH_FLOAT32 0 ; handler 0x459db5 in 0x459cf0
+0168: PLAY_SOUND ; handler 0x45b2fd in 0x45b200
+
+SYMBOL TABLE
+  0: type=2 name='hMountRun'
+  1: type=1 name=''
+  2: type=0 name='fancy'
+  3: type=1 name='initHMountRun'
+  4: type=1 name='bMountRun'
+  5: type=1 name='fancyMountRun'
+  6: type=0 name='r'
+  7: type=1 name='voice dbe3033a'
+  8: type=1 name='voice dbe3033b'
+  9: type=1 name='voice db04034'
+ 10: type=1 name='voice db04035'
+ 11: type=1 name='SayHorseName'
+ 12: type=1 name='voice db04036'
+ 13: type=1 name='road2'
+ 14: type=1 name='road10'
+
+Bytes after parsed symbol table: 467; preserved in JSON/raw member, not executed as part of declared bytecode.

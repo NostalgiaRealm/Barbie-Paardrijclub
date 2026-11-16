@@ -1,0 +1,6439 @@
+{
+  "schema": 1,
+  "status": "all inventoried NE/LE images imported and exported; uncertainty retained",
+  "modules": [
+    {
+      "id": "mtrr_vxd__05f60a5d3f71",
+      "format": "LE",
+      "original_sha256": "05f60a5d3f71b7befa3186ed2d6c5f4fc3088efd778e8321570922c104977ff8",
+      "source": "original/disc/DirectX/Mtrr.vxd",
+      "source_verified_unchanged": true,
+      "project": "legacy-native/projects/mtrr_vxd__05f60a5d3f71.gpr",
+      "exports": "legacy-native/mtrr_vxd__05f60a5d3f71/exports",
+      "summary": {
+        "program": "Mtrr.vxd",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "gcc",
+        "image_base": "00000000",
+        "ghidra_version": "12.1.4",
+        "functions": 54,
+        "decompiled": 54,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 0,
+        "instructions": 1925,
+        "executable_bytes": 6963,
+        "executable_bytes_without_instructions": 775,
+        "gap_padding_bytes": 36,
+        "gap_defined_data_bytes": 612,
+        "gap_ambiguous_bytes": 15,
+        "instruction_bytes_outside_functions": 0,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 0
+      },
+      "mapped_functions": 54,
+      "synthetic_external_functions": 0,
+      "function_artifact_count": 54,
+      "semantic_warning_functions": [
+        {
+          "address": "0010038a",
+          "name": "gap_code_0010038a",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/0010038a_gap_code_0010038a.c"
+        },
+        {
+          "address": "0010038f",
+          "name": "gap_code_0010038f",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/0010038f_gap_code_0010038f.c"
+        },
+        {
+          "address": "00100394",
+          "name": "FUN_00100394",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00100394_FUN_00100394.c"
+        },
+        {
+          "address": "001003b7",
+          "name": "FUN_001003b7",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/001003b7_FUN_001003b7.c"
+        },
+        {
+          "address": "00100538",
+          "name": "relocation_candidate_00100538",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00100538_relocation_candidate_00100538.c"
+        },
+        {
+          "address": "0010054c",
+          "name": "relocation_candidate_0010054c",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/0010054c_relocation_candidate_0010054c.c"
+        },
+        {
+          "address": "0010055c",
+          "name": "relocation_candidate_0010055c",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/0010055c_relocation_candidate_0010055c.c"
+        },
+        {
+          "address": "00100560",
+          "name": "relocation_candidate_00100560",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00100560_relocation_candidate_00100560.c"
+        },
+        {
+          "address": "001005d0",
+          "name": "relocation_candidate_001005d0",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/001005d0_relocation_candidate_001005d0.c"
+        },
+        {
+          "address": "001005e8",
+          "name": "relocation_candidate_001005e8",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/001005e8_relocation_candidate_001005e8.c"
+        },
+        {
+          "address": "001005f8",
+          "name": "relocation_candidate_001005f8",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/001005f8_relocation_candidate_001005f8.c"
+        },
+        {
+          "address": "001005fe",
+          "name": "relocation_candidate_001005fe",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/001005fe_relocation_candidate_001005fe.c"
+        },
+        {
+          "address": "001012ee",
+          "name": "relocation_candidate_001012ee",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/001012ee_relocation_candidate_001012ee.c"
+        },
+        {
+          "address": "001012fa",
+          "name": "relocation_candidate_001012fa",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/001012fa_relocation_candidate_001012fa.c"
+        },
+        {
+          "address": "00101306",
+          "name": "relocation_candidate_00101306",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00101306_relocation_candidate_00101306.c"
+        },
+        {
+          "address": "00101312",
+          "name": "relocation_candidate_00101312",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00101312_relocation_candidate_00101312.c"
+        },
+        {
+          "address": "0010131e",
+          "name": "relocation_candidate_0010131e",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/0010131e_relocation_candidate_0010131e.c"
+        },
+        {
+          "address": "0010132a",
+          "name": "relocation_candidate_0010132a",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/0010132a_relocation_candidate_0010132a.c"
+        },
+        {
+          "address": "00101336",
+          "name": "gap_code_00101336",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00101336_gap_code_00101336.c"
+        },
+        {
+          "address": "0010133b",
+          "name": "FUN_0010133b",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/0010133b_FUN_0010133b.c"
+        },
+        {
+          "address": "0010136b",
+          "name": "FUN_0010136b",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/0010136b_FUN_0010136b.c"
+        },
+        {
+          "address": "001013a5",
+          "name": "FUN_001013a5",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/001013a5_FUN_001013a5.c"
+        },
+        {
+          "address": "00101405",
+          "name": "FUN_00101405",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00101405_FUN_00101405.c"
+        },
+        {
+          "address": "0020046c",
+          "name": "relocation_candidate_0020046c",
+          "markers": [
+            "in_CF"
+          ],
+          "file": "functions/0020046c_relocation_candidate_0020046c.c"
+        }
+      ],
+      "analysis_errors": [],
+      "unindexed_generated_functions_removed": [],
+      "mapped_object_count": 2,
+      "mapped_bytes": 6963,
+      "internal_fixup_sites": 130,
+      "all_loaded_bytes_verified": true,
+      "flow_discovered_instructions": 1925,
+      "vxd_service_sites": 2,
+      "unresolved_indirect_flows": [],
+      "ddb": {
+        "control": 1054220,
+        "v86_api": 0,
+        "protected_api": 0,
+        "services": 1050304,
+        "service_count": 2,
+        "win32_services": 0,
+        "address": 1050312,
+        "name": "MTRR    "
+      }
+    },
+    {
+      "id": "ddraw16_dll__bcb70f0954a1",
+      "format": "NE",
+      "original_sha256": "bcb70f0954a1a13ca3797ace20307ee1b127bd397919c9f3a1ad4271c93a00f1",
+      "source": "original/disc/DirectX/ddraw16.dll",
+      "source_verified_unchanged": true,
+      "project": "legacy-native/projects/ddraw16_dll__bcb70f0954a1.gpr",
+      "exports": "legacy-native/ddraw16_dll__bcb70f0954a1/exports",
+      "summary": {
+        "program": "ddraw16.dll",
+        "language": "x86:LE:16:Protected Mode",
+        "compiler_spec": "default",
+        "image_base": "0000:0000",
+        "ghidra_version": "12.1.4",
+        "functions": 305,
+        "decompiled": 305,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 27,
+        "instructions": 8110,
+        "executable_bytes": 22385,
+        "executable_bytes_without_instructions": 704,
+        "gap_padding_bytes": 152,
+        "gap_defined_data_bytes": 552,
+        "gap_ambiguous_bytes": 0,
+        "instruction_bytes_outside_functions": 0,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 0
+      },
+      "mapped_functions": 179,
+      "synthetic_external_functions": 126,
+      "function_artifact_count": 305,
+      "semantic_warning_functions": [
+        {
+          "address": "1000:0000",
+          "name": "entry",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1000_0000_entry.c"
+        },
+        {
+          "address": "1000:0016",
+          "name": "FUN_1000_0016",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1000_0016_FUN_1000_0016.c"
+        },
+        {
+          "address": "1000:024a",
+          "name": "recovered_shared_tail_024a",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1000_024a_recovered_shared_tail_024a.c"
+        },
+        {
+          "address": "1000:0257",
+          "name": "FUN_1000_0257",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1000_0257_FUN_1000_0257.c"
+        },
+        {
+          "address": "1008:0000",
+          "name": "FUN_1008_0000",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1008_0000_FUN_1008_0000.c"
+        },
+        {
+          "address": "1008:006e",
+          "name": "FUN_1008_006e",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1008_006e_FUN_1008_006e.c"
+        },
+        {
+          "address": "1010:030e",
+          "name": "FUN_1010_030e",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1010_030e_FUN_1010_030e.c"
+        },
+        {
+          "address": "1010:0330",
+          "name": "FUN_1010_0330",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1010_0330_FUN_1010_0330.c"
+        },
+        {
+          "address": "1018:0000",
+          "name": "FUN_1018_0000",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1018_0000_FUN_1018_0000.c"
+        },
+        {
+          "address": "1018:008c",
+          "name": "FUN_1018_008c",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1018_008c_FUN_1018_008c.c"
+        },
+        {
+          "address": "1018:00ba",
+          "name": "FUN_1018_00ba",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1018_00ba_FUN_1018_00ba.c"
+        },
+        {
+          "address": "1018:03c2",
+          "name": "FUN_1018_03c2",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1018_03c2_FUN_1018_03c2.c"
+        },
+        {
+          "address": "1020:0502",
+          "name": "FUN_1020_0502",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1020_0502_FUN_1020_0502.c"
+        },
+        {
+          "address": "1020:064e",
+          "name": "FUN_1020_064e",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1020_064e_FUN_1020_064e.c"
+        },
+        {
+          "address": "1020:0764",
+          "name": "FUN_1020_0764",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1020_0764_FUN_1020_0764.c"
+        },
+        {
+          "address": "1020:0884",
+          "name": "FUN_1020_0884",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1020_0884_FUN_1020_0884.c"
+        },
+        {
+          "address": "1020:095c",
+          "name": "FUN_1020_095c",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1020_095c_FUN_1020_095c.c"
+        },
+        {
+          "address": "1020:09a0",
+          "name": "FUN_1020_09a0",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1020_09a0_FUN_1020_09a0.c"
+        },
+        {
+          "address": "1020:09c8",
+          "name": "FUN_1020_09c8",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1020_09c8_FUN_1020_09c8.c"
+        },
+        {
+          "address": "1020:09fa",
+          "name": "FUN_1020_09fa",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1020_09fa_FUN_1020_09fa.c"
+        },
+        {
+          "address": "1020:0aea",
+          "name": "FUN_1020_0aea",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1020_0aea_FUN_1020_0aea.c"
+        },
+        {
+          "address": "1020:0b5a",
+          "name": "FUN_1020_0b5a",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1020_0b5a_FUN_1020_0b5a.c"
+        },
+        {
+          "address": "1028:0000",
+          "name": "FUN_1028_0000",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1028_0000_FUN_1028_0000.c"
+        },
+        {
+          "address": "1028:0020",
+          "name": "FUN_1028_0020",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1028_0020_FUN_1028_0020.c"
+        },
+        {
+          "address": "1028:007e",
+          "name": "FUN_1028_007e",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1028_007e_FUN_1028_007e.c"
+        },
+        {
+          "address": "1028:00a8",
+          "name": "FUN_1028_00a8",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1028_00a8_FUN_1028_00a8.c"
+        },
+        {
+          "address": "1028:00c8",
+          "name": "FUN_1028_00c8",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1028_00c8_FUN_1028_00c8.c"
+        },
+        {
+          "address": "1028:00e8",
+          "name": "FUN_1028_00e8",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1028_00e8_FUN_1028_00e8.c"
+        },
+        {
+          "address": "1028:0118",
+          "name": "FUN_1028_0118",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1028_0118_FUN_1028_0118.c"
+        },
+        {
+          "address": "1028:0134",
+          "name": "FUN_1028_0134",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1028_0134_FUN_1028_0134.c"
+        },
+        {
+          "address": "1028:0400",
+          "name": "FUN_1028_0400",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1028_0400_FUN_1028_0400.c"
+        },
+        {
+          "address": "1028:04d4",
+          "name": "FUN_1028_04d4",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1028_04d4_FUN_1028_04d4.c"
+        },
+        {
+          "address": "1028:05c4",
+          "name": "FUN_1028_05c4",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1028_05c4_FUN_1028_05c4.c"
+        },
+        {
+          "address": "1028:0814",
+          "name": "FUN_1028_0814",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1028_0814_FUN_1028_0814.c"
+        },
+        {
+          "address": "1028:0a6c",
+          "name": "FUN_1028_0a6c",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1028_0a6c_FUN_1028_0a6c.c"
+        },
+        {
+          "address": "1028:0b3c",
+          "name": "FUN_1028_0b3c",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1028_0b3c_FUN_1028_0b3c.c"
+        },
+        {
+          "address": "1028:0cc6",
+          "name": "FUN_1028_0cc6",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1028_0cc6_FUN_1028_0cc6.c"
+        },
+        {
+          "address": "1028:0dda",
+          "name": "FUN_1028_0dda",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1028_0dda_FUN_1028_0dda.c"
+        },
+        {
+          "address": "1028:12ee",
+          "name": "FUN_1028_12ee",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1028_12ee_FUN_1028_12ee.c"
+        },
+        {
+          "address": "1028:1a84",
+          "name": "FUN_1028_1a84",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1028_1a84_FUN_1028_1a84.c"
+        },
+        {
+          "address": "1028:1c3e",
+          "name": "FUN_1028_1c3e",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1028_1c3e_FUN_1028_1c3e.c"
+        },
+        {
+          "address": "1028:1c6c",
+          "name": "FUN_1028_1c6c",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1028_1c6c_FUN_1028_1c6c.c"
+        },
+        {
+          "address": "1028:1da8",
+          "name": "FUN_1028_1da8",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1028_1da8_FUN_1028_1da8.c"
+        },
+        {
+          "address": "1028:2070",
+          "name": "FUN_1028_2070",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1028_2070_FUN_1028_2070.c"
+        },
+        {
+          "address": "1040:008a",
+          "name": "FUN_1040_008a",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1040_008a_FUN_1040_008a.c"
+        },
+        {
+          "address": "1040:00b0",
+          "name": "FUN_1040_00b0",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1040_00b0_FUN_1040_00b0.c"
+        },
+        {
+          "address": "1040:018e",
+          "name": "FUN_1040_018e",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1040_018e_FUN_1040_018e.c"
+        },
+        {
+          "address": "1040:0278",
+          "name": "FUN_1040_0278",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1040_0278_FUN_1040_0278.c"
+        },
+        {
+          "address": "1040:054e",
+          "name": "FUN_1040_054e",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1040_054e_FUN_1040_054e.c"
+        },
+        {
+          "address": "1040:05a5",
+          "name": "FUN_1040_05a5",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1040_05a5_FUN_1040_05a5.c"
+        },
+        {
+          "address": "1040:06f0",
+          "name": "recovered_vga_mode_06f0",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1040_06f0_recovered_vga_mode_06f0.c"
+        },
+        {
+          "address": "1040:0749",
+          "name": "recovered_vga_mode_0749",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1040_0749_recovered_vga_mode_0749.c"
+        },
+        {
+          "address": "1048:0182",
+          "name": "FUN_1048_0182",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1048_0182_FUN_1048_0182.c"
+        },
+        {
+          "address": "1048:02c4",
+          "name": "FUN_1048_02c4",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1048_02c4_FUN_1048_02c4.c"
+        },
+        {
+          "address": "1050:01b4",
+          "name": "FUN_1050_01b4",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1050_01b4_FUN_1050_01b4.c"
+        },
+        {
+          "address": "1070:0000",
+          "name": "GETVERSION",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0000_GETVERSION.c"
+        },
+        {
+          "address": "1070:0004",
+          "name": "LOCALINIT",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0004_LOCALINIT.c"
+        },
+        {
+          "address": "1070:0008",
+          "name": "LOCALALLOC",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0008_LOCALALLOC.c"
+        },
+        {
+          "address": "1070:000c",
+          "name": "LOCALFREE",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_000c_LOCALFREE.c"
+        },
+        {
+          "address": "1070:0010",
+          "name": "GLOBALALLOC",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0010_GLOBALALLOC.c"
+        },
+        {
+          "address": "1070:0014",
+          "name": "GLOBALREALLOC",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0014_GLOBALREALLOC.c"
+        },
+        {
+          "address": "1070:0018",
+          "name": "GLOBALFREE",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0018_GLOBALFREE.c"
+        },
+        {
+          "address": "1070:001c",
+          "name": "GLOBALLOCK",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_001c_GLOBALLOCK.c"
+        },
+        {
+          "address": "1070:0020",
+          "name": "GLOBALUNLOCK",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0020_GLOBALUNLOCK.c"
+        },
+        {
+          "address": "1070:0024",
+          "name": "GLOBALHANDLE",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0024_GLOBALHANDLE.c"
+        },
+        {
+          "address": "1070:0028",
+          "name": "GETMODULEHANDLE",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0028_GETMODULEHANDLE.c"
+        },
+        {
+          "address": "1070:002c",
+          "name": "GETMODULEFILENAME",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_002c_GETMODULEFILENAME.c"
+        },
+        {
+          "address": "1070:0030",
+          "name": "GETPROCADDRESS",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0030_GETPROCADDRESS.c"
+        },
+        {
+          "address": "1070:0034",
+          "name": "GETPROFILEINT",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0034_GETPROFILEINT.c"
+        },
+        {
+          "address": "1070:0038",
+          "name": "LSTRLEN",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0038_LSTRLEN.c"
+        },
+        {
+          "address": "1070:003c",
+          "name": "SETERRORMODE",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_003c_SETERRORMODE.c"
+        },
+        {
+          "address": "1070:0040",
+          "name": "WRITEPRIVATEPROFILESTRING",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0040_WRITEPRIVATEPROFILESTRING.c"
+        },
+        {
+          "address": "1070:0044",
+          "name": "Ordinal_149",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0044_Ordinal_149.c"
+        },
+        {
+          "address": "1070:0048",
+          "name": "ALLOCCSTODSALIAS",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0048_ALLOCCSTODSALIAS.c"
+        },
+        {
+          "address": "1070:004c",
+          "name": "__A000H",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_004c___A000H.c"
+        },
+        {
+          "address": "1070:0050",
+          "name": "ALLOCSELECTOR",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0050_ALLOCSELECTOR.c"
+        },
+        {
+          "address": "1070:0054",
+          "name": "FREESELECTOR",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0054_FREESELECTOR.c"
+        },
+        {
+          "address": "1070:0058",
+          "name": "GETSELECTORBASE",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0058_GETSELECTORBASE.c"
+        },
+        {
+          "address": "1070:005c",
+          "name": "SETSELECTORBASE",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_005c_SETSELECTORBASE.c"
+        },
+        {
+          "address": "1070:0060",
+          "name": "SETSELECTORLIMIT",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0060_SETSELECTORLIMIT.c"
+        },
+        {
+          "address": "1070:0064",
+          "name": "Ordinal_217",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0064_Ordinal_217.c"
+        },
+        {
+          "address": "1070:0068",
+          "name": "Ordinal_220",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0068_Ordinal_220.c"
+        },
+        {
+          "address": "1070:006c",
+          "name": "Ordinal_225",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_006c_Ordinal_225.c"
+        },
+        {
+          "address": "1070:0070",
+          "name": "Ordinal_226",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0070_Ordinal_226.c"
+        },
+        {
+          "address": "1070:0074",
+          "name": "ISBADREADPTR",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0074_ISBADREADPTR.c"
+        },
+        {
+          "address": "1070:0078",
+          "name": "ISBADWRITEPTR",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0078_ISBADWRITEPTR.c"
+        },
+        {
+          "address": "1070:007c",
+          "name": "ISBADCODEPTR",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_007c_ISBADCODEPTR.c"
+        },
+        {
+          "address": "1070:0080",
+          "name": "Ordinal_358",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0080_Ordinal_358.c"
+        },
+        {
+          "address": "1070:0084",
+          "name": "Ordinal_359",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0084_Ordinal_359.c"
+        },
+        {
+          "address": "1070:0088",
+          "name": "Ordinal_439",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0088_Ordinal_439.c"
+        },
+        {
+          "address": "1070:008c",
+          "name": "Ordinal_440",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_008c_Ordinal_440.c"
+        },
+        {
+          "address": "1070:0090",
+          "name": "Ordinal_449",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0090_Ordinal_449.c"
+        },
+        {
+          "address": "1070:0094",
+          "name": "Ordinal_631",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0094_Ordinal_631.c"
+        },
+        {
+          "address": "1070:0098",
+          "name": "Ordinal_651",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0098_Ordinal_651.c"
+        },
+        {
+          "address": "1070:009c",
+          "name": "Ordinal_1",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_009c_Ordinal_1.c"
+        },
+        {
+          "address": "1070:00a0",
+          "name": "Ordinal_3",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_00a0_Ordinal_3.c"
+        },
+        {
+          "address": "1070:00a4",
+          "name": "Ordinal_27",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_00a4_Ordinal_27.c"
+        },
+        {
+          "address": "1070:00a8",
+          "name": "Ordinal_405",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_00a8_Ordinal_405.c"
+        },
+        {
+          "address": "1070:00ac",
+          "name": "KILLTIMER",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_00ac_KILLTIMER.c"
+        },
+        {
+          "address": "1070:00b0",
+          "name": "GETWINDOWRECT",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_00b0_GETWINDOWRECT.c"
+        },
+        {
+          "address": "1070:00b4",
+          "name": "FINDWINDOW",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_00b4_FINDWINDOW.c"
+        },
+        {
+          "address": "1070:00b8",
+          "name": "DESTROYWINDOW",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_00b8_DESTROYWINDOW.c"
+        },
+        {
+          "address": "1070:00bc",
+          "name": "REGISTERCLASS",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_00bc_REGISTERCLASS.c"
+        },
+        {
+          "address": "1070:00c0",
+          "name": "GETDC",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_00c0_GETDC.c"
+        },
+        {
+          "address": "1070:00c4",
+          "name": "RELEASEDC",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_00c4_RELEASEDC.c"
+        },
+        {
+          "address": "1070:00c8",
+          "name": "SETCURSOR",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_00c8_SETCURSOR.c"
+        },
+        {
+          "address": "1070:00cc",
+          "name": "SETRECT",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_00cc_SETRECT.c"
+        },
+        {
+          "address": "1070:00d0",
+          "name": "DEFWINDOWPROC",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_00d0_DEFWINDOWPROC.c"
+        },
+        {
+          "address": "1070:00d4",
+          "name": "POSTMESSAGE",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_00d4_POSTMESSAGE.c"
+        },
+        {
+          "address": "1070:00d8",
+          "name": "OPENCLIPBOARD",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_00d8_OPENCLIPBOARD.c"
+        },
+        {
+          "address": "1070:00dc",
+          "name": "CLOSECLIPBOARD",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_00dc_CLOSECLIPBOARD.c"
+        },
+        {
+          "address": "1070:00e0",
+          "name": "GETCLIPBOARDDATA",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_00e0_GETCLIPBOARDDATA.c"
+        },
+        {
+          "address": "1070:00e4",
+          "name": "GETSYSTEMMETRICS",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_00e4_GETSYSTEMMETRICS.c"
+        },
+        {
+          "address": "1070:00e8",
+          "name": "GETSYSCOLOR",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_00e8_GETSYSCOLOR.c"
+        },
+        {
+          "address": "1070:00ec",
+          "name": "ISCLIPBOARDFORMATAVAILABLE",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_00ec_ISCLIPBOARDFORMATAVAILABLE.c"
+        },
+        {
+          "address": "1070:00f0",
+          "name": "EQUALRECT",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_00f0_EQUALRECT.c"
+        },
+        {
+          "address": "1070:00f4",
+          "name": "GETWINDOW",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_00f4_GETWINDOW.c"
+        },
+        {
+          "address": "1070:00f8",
+          "name": "SELECTPALETTE",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_00f8_SELECTPALETTE.c"
+        },
+        {
+          "address": "1070:00fc",
+          "name": "REALIZEPALETTE",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_00fc_REALIZEPALETTE.c"
+        },
+        {
+          "address": "1070:0100",
+          "name": "GETDESKTOPWINDOW",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0100_GETDESKTOPWINDOW.c"
+        },
+        {
+          "address": "1070:0104",
+          "name": "LOCKWINDOWUPDATE",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0104_LOCKWINDOWUPDATE.c"
+        },
+        {
+          "address": "1070:0108",
+          "name": "SUBTRACTRECT",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0108_SUBTRACTRECT.c"
+        },
+        {
+          "address": "1070:010c",
+          "name": "Ordinal_389",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_010c_Ordinal_389.c"
+        },
+        {
+          "address": "1070:0110",
+          "name": "UNREGISTERCLASS",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0110_UNREGISTERCLASS.c"
+        },
+        {
+          "address": "1070:0114",
+          "name": "_WSPRINTF",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0114__WSPRINTF.c"
+        },
+        {
+          "address": "1070:0118",
+          "name": "CREATEWINDOWEX",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0118_CREATEWINDOWEX.c"
+        },
+        {
+          "address": "1070:011c",
+          "name": "LSTRCMPI",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_011c_LSTRCMPI.c"
+        },
+        {
+          "address": "1070:0120",
+          "name": "SYSTEMPARAMETERSINFO",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0120_SYSTEMPARAMETERSINFO.c"
+        },
+        {
+          "address": "1070:0124",
+          "name": "Ordinal_609",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0124_Ordinal_609.c"
+        },
+        {
+          "address": "1070:0128",
+          "name": "Ordinal_620",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0128_Ordinal_620.c"
+        },
+        {
+          "address": "1070:012c",
+          "name": "SETBKCOLOR",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_012c_SETBKCOLOR.c"
+        },
+        {
+          "address": "1070:0130",
+          "name": "SETBKMODE",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0130_SETBKMODE.c"
+        },
+        {
+          "address": "1070:0134",
+          "name": "SETTEXTCOLOR",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0134_SETTEXTCOLOR.c"
+        },
+        {
+          "address": "1070:0138",
+          "name": "PATBLT",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0138_PATBLT.c"
+        },
+        {
+          "address": "1070:013c",
+          "name": "SAVEDC",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_013c_SAVEDC.c"
+        },
+        {
+          "address": "1070:0140",
+          "name": "ESCAPE",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0140_ESCAPE.c"
+        },
+        {
+          "address": "1070:0144",
+          "name": "RESTOREDC",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0144_RESTOREDC.c"
+        },
+        {
+          "address": "1070:0148",
+          "name": "SELECTOBJECT",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0148_SELECTOBJECT.c"
+        },
+        {
+          "address": "1070:014c",
+          "name": "CREATEBITMAP",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_014c_CREATEBITMAP.c"
+        },
+        {
+          "address": "1070:0150",
+          "name": "CREATECOMPATIBLEBITMAP",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0150_CREATECOMPATIBLEBITMAP.c"
+        },
+        {
+          "address": "1070:0154",
+          "name": "CREATECOMPATIBLEDC",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0154_CREATECOMPATIBLEDC.c"
+        },
+        {
+          "address": "1070:0158",
+          "name": "CREATEDC",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0158_CREATEDC.c"
+        },
+        {
+          "address": "1070:015c",
+          "name": "CREATEPEN",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_015c_CREATEPEN.c"
+        },
+        {
+          "address": "1070:0160",
+          "name": "CREATERECTRGN",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0160_CREATERECTRGN.c"
+        },
+        {
+          "address": "1070:0164",
+          "name": "CREATESOLIDBRUSH",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0164_CREATESOLIDBRUSH.c"
+        },
+        {
+          "address": "1070:0168",
+          "name": "DELETEDC",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0168_DELETEDC.c"
+        },
+        {
+          "address": "1070:016c",
+          "name": "DELETEOBJECT",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_016c_DELETEOBJECT.c"
+        },
+        {
+          "address": "1070:0170",
+          "name": "GETBITMAPBITS",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0170_GETBITMAPBITS.c"
+        },
+        {
+          "address": "1070:0174",
+          "name": "GETBKCOLOR",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0174_GETBKCOLOR.c"
+        },
+        {
+          "address": "1070:0178",
+          "name": "GETDEVICECAPS",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0178_GETDEVICECAPS.c"
+        },
+        {
+          "address": "1070:017c",
+          "name": "GETOBJECT",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_017c_GETOBJECT.c"
+        },
+        {
+          "address": "1070:0180",
+          "name": "GETPIXEL",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0180_GETPIXEL.c"
+        },
+        {
+          "address": "1070:0184",
+          "name": "GETSTOCKOBJECT",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0184_GETSTOCKOBJECT.c"
+        },
+        {
+          "address": "1070:0188",
+          "name": "GETTEXTCOLOR",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0188_GETTEXTCOLOR.c"
+        },
+        {
+          "address": "1070:018c",
+          "name": "SELECTVISRGN",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_018c_SELECTVISRGN.c"
+        },
+        {
+          "address": "1070:0190",
+          "name": "SETBITMAPBITS",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0190_SETBITMAPBITS.c"
+        },
+        {
+          "address": "1070:0194",
+          "name": "DEATH",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0194_DEATH.c"
+        },
+        {
+          "address": "1070:0198",
+          "name": "RESURRECTION",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_0198_RESURRECTION.c"
+        },
+        {
+          "address": "1070:019c",
+          "name": "INQUIREVISRGN",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_019c_INQUIREVISRGN.c"
+        },
+        {
+          "address": "1070:01a0",
+          "name": "GETBITMAPDIMENSION",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_01a0_GETBITMAPDIMENSION.c"
+        },
+        {
+          "address": "1070:01a4",
+          "name": "SETBITMAPDIMENSION",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_01a4_SETBITMAPDIMENSION.c"
+        },
+        {
+          "address": "1070:01a8",
+          "name": "SETRECTRGN",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_01a8_SETRECTRGN.c"
+        },
+        {
+          "address": "1070:01ac",
+          "name": "SETHOOKFLAGS",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_01ac_SETHOOKFLAGS.c"
+        },
+        {
+          "address": "1070:01b0",
+          "name": "GDISELECTPALETTE",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_01b0_GDISELECTPALETTE.c"
+        },
+        {
+          "address": "1070:01b4",
+          "name": "GDIREALIZEPALETTE",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_01b4_GDIREALIZEPALETTE.c"
+        },
+        {
+          "address": "1070:01b8",
+          "name": "SETSYSTEMPALETTEUSE",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_01b8_SETSYSTEMPALETTEUSE.c"
+        },
+        {
+          "address": "1070:01bc",
+          "name": "GETSYSTEMPALETTEUSE",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_01bc_GETSYSTEMPALETTEUSE.c"
+        },
+        {
+          "address": "1070:01c0",
+          "name": "GETSYSTEMPALETTEENTRIES",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_01c0_GETSYSTEMPALETTEENTRIES.c"
+        },
+        {
+          "address": "1070:01c4",
+          "name": "SETDIBITS",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_01c4_SETDIBITS.c"
+        },
+        {
+          "address": "1070:01c8",
+          "name": "GETDIBITS",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_01c8_GETDIBITS.c"
+        },
+        {
+          "address": "1070:01cc",
+          "name": "CREATEDIBPATTERNBRUSH",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_01cc_CREATEDIBPATTERNBRUSH.c"
+        },
+        {
+          "address": "1070:01d0",
+          "name": "GDISEEGDIDO",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_01d0_GDISEEGDIDO.c"
+        },
+        {
+          "address": "1070:01d4",
+          "name": "SETOBJECTOWNER",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_01d4_SETOBJECTOWNER.c"
+        },
+        {
+          "address": "1070:01d8",
+          "name": "ISGDIOBJECT",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_01d8_ISGDIOBJECT.c"
+        },
+        {
+          "address": "1070:01dc",
+          "name": "MAKEOBJECTPRIVATE",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_01dc_MAKEOBJECTPRIVATE.c"
+        },
+        {
+          "address": "1070:01e0",
+          "name": "Ordinal_489",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_01e0_Ordinal_489.c"
+        },
+        {
+          "address": "1070:01e4",
+          "name": "Ordinal_602",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_01e4_Ordinal_602.c"
+        },
+        {
+          "address": "1070:01e8",
+          "name": "Ordinal_606",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_01e8_Ordinal_606.c"
+        },
+        {
+          "address": "1070:01ec",
+          "name": "GETFILEVERSIONINFOSIZE",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_01ec_GETFILEVERSIONINFOSIZE.c"
+        },
+        {
+          "address": "1070:01f0",
+          "name": "GETFILEVERSIONINFO",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_01f0_GETFILEVERSIONINFO.c"
+        },
+        {
+          "address": "1070:01f4",
+          "name": "VERQUERYVALUE",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1070_01f4_VERQUERYVALUE.c"
+        }
+      ],
+      "analysis_errors": [],
+      "unindexed_generated_functions_removed": []
+    },
+    {
+      "id": "devnode2_dll__f025772d17ad",
+      "format": "NE",
+      "original_sha256": "f025772d17ad5eddd2c741149f380176978425a85b0afd0ca3dacc5e2983bb21",
+      "source": "original/disc/DirectX/devnode2.dll",
+      "source_verified_unchanged": true,
+      "project": "legacy-native/projects/devnode2_dll__f025772d17ad.gpr",
+      "exports": "legacy-native/devnode2_dll__f025772d17ad/exports",
+      "summary": {
+        "program": "devnode2.dll",
+        "language": "x86:LE:16:Protected Mode",
+        "compiler_spec": "default",
+        "image_base": "0000:0000",
+        "ghidra_version": "12.1.4",
+        "functions": 61,
+        "decompiled": 61,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 27,
+        "instructions": 1227,
+        "executable_bytes": 2854,
+        "executable_bytes_without_instructions": 69,
+        "gap_padding_bytes": 16,
+        "gap_defined_data_bytes": 53,
+        "gap_ambiguous_bytes": 0,
+        "instruction_bytes_outside_functions": 0,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 1
+      },
+      "mapped_functions": 41,
+      "synthetic_external_functions": 20,
+      "function_artifact_count": 61,
+      "semantic_warning_functions": [
+        {
+          "address": "1000:00d2",
+          "name": "FUN_1000_00d2",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1000_00d2_FUN_1000_00d2.c"
+        },
+        {
+          "address": "1000:013c",
+          "name": "GETDISPLAYINFO16CALL",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1000_013c_GETDISPLAYINFO16CALL.c"
+        },
+        {
+          "address": "1000:02c4",
+          "name": "GETMONITORINFO16CALL",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1000_02c4_GETMONITORINFO16CALL.c"
+        },
+        {
+          "address": "1010:0012",
+          "name": "recovered_runtime_gate_0012",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1010_0012_recovered_runtime_gate_0012.c"
+        },
+        {
+          "address": "1010:002e",
+          "name": "entry",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1010_002e_entry.c"
+        },
+        {
+          "address": "1010:0034",
+          "name": "recovered_runtime_gate_0034",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1010_0034_recovered_runtime_gate_0034.c"
+        },
+        {
+          "address": "1010:0042",
+          "name": "FUN_1010_0042",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1010_0042_FUN_1010_0042.c"
+        },
+        {
+          "address": "1010:0054",
+          "name": "entry",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1010_0054_entry.c"
+        },
+        {
+          "address": "1010:0172",
+          "name": "FUN_1010_0172",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1010_0172_FUN_1010_0172.c"
+        },
+        {
+          "address": "1010:0242",
+          "name": "FUN_1010_0242",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1010_0242_FUN_1010_0242.c"
+        },
+        {
+          "address": "1010:0376",
+          "name": "recovered_runtime_error_0376",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1010_0376_recovered_runtime_error_0376.c"
+        },
+        {
+          "address": "1010:0380",
+          "name": "FUN_1010_0380",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1010_0380_FUN_1010_0380.c"
+        },
+        {
+          "address": "1010:04da",
+          "name": "FUN_1010_04da",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1010_04da_FUN_1010_04da.c"
+        },
+        {
+          "address": "1010:04ea",
+          "name": "FUN_1010_04ea",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1010_04ea_FUN_1010_04ea.c"
+        },
+        {
+          "address": "1030:0000",
+          "name": "FATALEXIT",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0000_FATALEXIT.c"
+        },
+        {
+          "address": "1030:0004",
+          "name": "GETVERSION",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0004_GETVERSION.c"
+        },
+        {
+          "address": "1030:0008",
+          "name": "LOCALINIT",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0008_LOCALINIT.c"
+        },
+        {
+          "address": "1030:000c",
+          "name": "LOCALALLOC",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_000c_LOCALALLOC.c"
+        },
+        {
+          "address": "1030:0010",
+          "name": "LOCALREALLOC",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0010_LOCALREALLOC.c"
+        },
+        {
+          "address": "1030:0014",
+          "name": "LOCALFREE",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0014_LOCALFREE.c"
+        },
+        {
+          "address": "1030:0018",
+          "name": "LOCALSIZE",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0018_LOCALSIZE.c"
+        },
+        {
+          "address": "1030:001c",
+          "name": "GLOBALREALLOC",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_001c_GLOBALREALLOC.c"
+        },
+        {
+          "address": "1030:0020",
+          "name": "GLOBALSIZE",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0020_GLOBALSIZE.c"
+        },
+        {
+          "address": "1030:0024",
+          "name": "LOCKSEGMENT",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0024_LOCKSEGMENT.c"
+        },
+        {
+          "address": "1030:0028",
+          "name": "UNLOCKSEGMENT",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0028_UNLOCKSEGMENT.c"
+        },
+        {
+          "address": "1030:002c",
+          "name": "GETMODULEUSAGE",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_002c_GETMODULEUSAGE.c"
+        },
+        {
+          "address": "1030:0030",
+          "name": "INITTASK",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0030_INITTASK.c"
+        },
+        {
+          "address": "1030:0034",
+          "name": "DOS3CALL",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0034_DOS3CALL.c"
+        },
+        {
+          "address": "1030:0038",
+          "name": "__AHINCR",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0038___AHINCR.c"
+        },
+        {
+          "address": "1030:003c",
+          "name": "GETDOSENVIRONMENT",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_003c_GETDOSENVIRONMENT.c"
+        },
+        {
+          "address": "1030:0040",
+          "name": "FATALAPPEXIT",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0040_FATALAPPEXIT.c"
+        },
+        {
+          "address": "1030:0044",
+          "name": "__WINFLAGS",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0044___WINFLAGS.c"
+        },
+        {
+          "address": "1030:0048",
+          "name": "Ordinal_651",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0048_Ordinal_651.c"
+        },
+        {
+          "address": "1030:004c",
+          "name": "MESSAGEBOX",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_004c_MESSAGEBOX.c"
+        }
+      ],
+      "analysis_errors": [
+        {
+          "address": "1010:0023",
+          "category": "Bad Instruction",
+          "comment": "Could not follow disassembly flow into non-existing memory at 1031:002b (flow from 1010:0023)",
+          "current_instruction": "CALLF 0x1031:002b"
+        }
+      ],
+      "unindexed_generated_functions_removed": []
+    },
+    {
+      "id": "dinput_vxd__aec1233d8bf1",
+      "format": "LE",
+      "original_sha256": "aec1233d8bf1d1a3b92984aa1929a76f442178391334e347693ae2f72a57f8b6",
+      "source": "original/disc/DirectX/dinput.vxd",
+      "source_verified_unchanged": true,
+      "project": "legacy-native/projects/dinput_vxd__aec1233d8bf1.gpr",
+      "exports": "legacy-native/dinput_vxd__aec1233d8bf1/exports",
+      "summary": {
+        "program": "dinput.vxd",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "gcc",
+        "image_base": "00000000",
+        "ghidra_version": "12.1.4",
+        "functions": 88,
+        "decompiled": 88,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 0,
+        "instructions": 1081,
+        "executable_bytes": 4173,
+        "executable_bytes_without_instructions": 1169,
+        "gap_padding_bytes": 32,
+        "gap_defined_data_bytes": 1137,
+        "gap_ambiguous_bytes": 0,
+        "instruction_bytes_outside_functions": 0,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 3
+      },
+      "mapped_functions": 88,
+      "synthetic_external_functions": 0,
+      "function_artifact_count": 88,
+      "semantic_warning_functions": [
+        {
+          "address": "001002b3",
+          "name": "gap_code_001002b3",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/001002b3_gap_code_001002b3.c"
+        },
+        {
+          "address": "001002b5",
+          "name": "gap_code_001002b5",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/001002b5_gap_code_001002b5.c"
+        },
+        {
+          "address": "001002bb",
+          "name": "relocation_candidate_001002bb",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/001002bb_relocation_candidate_001002bb.c"
+        },
+        {
+          "address": "001002c6",
+          "name": "relocation_candidate_001002c6",
+          "markers": [
+            "unaff_",
+            "in_CF"
+          ],
+          "file": "functions/001002c6_relocation_candidate_001002c6.c"
+        },
+        {
+          "address": "001002f8",
+          "name": "relocation_candidate_001002f8",
+          "markers": [
+            "in_CF"
+          ],
+          "file": "functions/001002f8_relocation_candidate_001002f8.c"
+        },
+        {
+          "address": "00100302",
+          "name": "relocation_candidate_00100302",
+          "markers": [
+            "in_CF"
+          ],
+          "file": "functions/00100302_relocation_candidate_00100302.c"
+        },
+        {
+          "address": "00100350",
+          "name": "sub_00100350",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00100350_sub_00100350.c"
+        },
+        {
+          "address": "00100395",
+          "name": "relocation_candidate_00100395",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00100395_relocation_candidate_00100395.c"
+        },
+        {
+          "address": "001003f1",
+          "name": "sub_001003f1",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/001003f1_sub_001003f1.c"
+        },
+        {
+          "address": "0010044e",
+          "name": "sub_0010044e",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/0010044e_sub_0010044e.c"
+        },
+        {
+          "address": "00100460",
+          "name": "sub_00100460",
+          "markers": [
+            "unaff_",
+            "in_CF"
+          ],
+          "file": "functions/00100460_sub_00100460.c"
+        },
+        {
+          "address": "001004e7",
+          "name": "relocation_candidate_001004e7",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/001004e7_relocation_candidate_001004e7.c"
+        },
+        {
+          "address": "00100541",
+          "name": "VxD_control",
+          "markers": [
+            "Could not recover",
+            "unaff_"
+          ],
+          "file": "functions/00100541_VxD_control.c"
+        },
+        {
+          "address": "00100564",
+          "name": "gap_code_00100564",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00100564_gap_code_00100564.c"
+        },
+        {
+          "address": "00100566",
+          "name": "gap_code_00100566",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/00100566_gap_code_00100566.c"
+        },
+        {
+          "address": "0010056c",
+          "name": "relocation_candidate_0010056c",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/0010056c_relocation_candidate_0010056c.c"
+        },
+        {
+          "address": "0010057a",
+          "name": "relocation_candidate_0010057a",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/0010057a_relocation_candidate_0010057a.c"
+        },
+        {
+          "address": "001005cc",
+          "name": "relocation_candidate_001005cc",
+          "markers": [
+            "in_CF"
+          ],
+          "file": "functions/001005cc_relocation_candidate_001005cc.c"
+        },
+        {
+          "address": "001005f8",
+          "name": "relocation_candidate_001005f8",
+          "markers": [
+            "in_CF"
+          ],
+          "file": "functions/001005f8_relocation_candidate_001005f8.c"
+        },
+        {
+          "address": "00100604",
+          "name": "gap_code_00100604",
+          "markers": [
+            "in_CF"
+          ],
+          "file": "functions/00100604_gap_code_00100604.c"
+        },
+        {
+          "address": "00100606",
+          "name": "gap_code_00100606",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/00100606_gap_code_00100606.c"
+        },
+        {
+          "address": "0010060c",
+          "name": "relocation_candidate_0010060c",
+          "markers": [
+            "in_CF"
+          ],
+          "file": "functions/0010060c_relocation_candidate_0010060c.c"
+        },
+        {
+          "address": "00100622",
+          "name": "relocation_candidate_00100622",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00100622_relocation_candidate_00100622.c"
+        },
+        {
+          "address": "00100646",
+          "name": "gap_code_00100646",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/00100646_gap_code_00100646.c"
+        },
+        {
+          "address": "00100648",
+          "name": "gap_code_00100648",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/00100648_gap_code_00100648.c"
+        },
+        {
+          "address": "0010064e",
+          "name": "relocation_candidate_0010064e",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/0010064e_relocation_candidate_0010064e.c"
+        },
+        {
+          "address": "00100664",
+          "name": "gap_code_00100664",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/00100664_gap_code_00100664.c"
+        },
+        {
+          "address": "00100666",
+          "name": "gap_code_00100666",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/00100666_gap_code_00100666.c"
+        },
+        {
+          "address": "0010066c",
+          "name": "relocation_candidate_0010066c",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/0010066c_relocation_candidate_0010066c.c"
+        },
+        {
+          "address": "00100685",
+          "name": "relocation_candidate_00100685",
+          "markers": [
+            "in_CF"
+          ],
+          "file": "functions/00100685_relocation_candidate_00100685.c"
+        },
+        {
+          "address": "00100702",
+          "name": "gap_code_00100702",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/00100702_gap_code_00100702.c"
+        },
+        {
+          "address": "00100704",
+          "name": "gap_code_00100704",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/00100704_gap_code_00100704.c"
+        },
+        {
+          "address": "0010070a",
+          "name": "relocation_candidate_0010070a",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/0010070a_relocation_candidate_0010070a.c"
+        },
+        {
+          "address": "00200000",
+          "name": "sub_00200000",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00200000_sub_00200000.c"
+        },
+        {
+          "address": "00300103",
+          "name": "relocation_candidate_00300103",
+          "markers": [
+            "in_CF"
+          ],
+          "file": "functions/00300103_relocation_candidate_00300103.c"
+        },
+        {
+          "address": "00300150",
+          "name": "sub_00300150",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00300150_sub_00300150.c"
+        },
+        {
+          "address": "003001c1",
+          "name": "FUN_003001c1",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/003001c1_FUN_003001c1.c"
+        },
+        {
+          "address": "003001e7",
+          "name": "relocation_candidate_003001e7",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/003001e7_relocation_candidate_003001e7.c"
+        },
+        {
+          "address": "003001f8",
+          "name": "relocation_candidate_003001f8",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/003001f8_relocation_candidate_003001f8.c"
+        },
+        {
+          "address": "0030024b",
+          "name": "relocation_candidate_0030024b",
+          "markers": [
+            "in_CF"
+          ],
+          "file": "functions/0030024b_relocation_candidate_0030024b.c"
+        },
+        {
+          "address": "0030028d",
+          "name": "relocation_candidate_0030028d",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/0030028d_relocation_candidate_0030028d.c"
+        },
+        {
+          "address": "003002a5",
+          "name": "relocation_candidate_003002a5",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/003002a5_relocation_candidate_003002a5.c"
+        },
+        {
+          "address": "003002bd",
+          "name": "relocation_candidate_003002bd",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/003002bd_relocation_candidate_003002bd.c"
+        },
+        {
+          "address": "00300314",
+          "name": "relocation_candidate_00300314",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00300314_relocation_candidate_00300314.c"
+        },
+        {
+          "address": "003003a8",
+          "name": "relocation_candidate_003003a8",
+          "markers": [
+            "Could not recover",
+            "unaff_"
+          ],
+          "file": "functions/003003a8_relocation_candidate_003003a8.c"
+        },
+        {
+          "address": "00300404",
+          "name": "relocation_candidate_00300404",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00300404_relocation_candidate_00300404.c"
+        },
+        {
+          "address": "0030045e",
+          "name": "relocation_candidate_0030045e",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/0030045e_relocation_candidate_0030045e.c"
+        },
+        {
+          "address": "00300478",
+          "name": "relocation_candidate_00300478",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00300478_relocation_candidate_00300478.c"
+        },
+        {
+          "address": "003004a2",
+          "name": "relocation_candidate_003004a2",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/003004a2_relocation_candidate_003004a2.c"
+        },
+        {
+          "address": "003005e8",
+          "name": "relocation_candidate_003005e8",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/003005e8_relocation_candidate_003005e8.c"
+        },
+        {
+          "address": "0030066d",
+          "name": "relocation_candidate_0030066d",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/0030066d_relocation_candidate_0030066d.c"
+        },
+        {
+          "address": "003006ef",
+          "name": "relocation_candidate_003006ef",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/003006ef_relocation_candidate_003006ef.c"
+        },
+        {
+          "address": "0030076f",
+          "name": "sub_0030076f",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/0030076f_sub_0030076f.c"
+        },
+        {
+          "address": "00400000",
+          "name": "relocation_candidate_00400000",
+          "markers": [
+            "unaff_",
+            "in_CF"
+          ],
+          "file": "functions/00400000_relocation_candidate_00400000.c"
+        }
+      ],
+      "analysis_errors": [
+        {
+          "address": "0010039f",
+          "category": "Bad Instruction",
+          "comment": "Unable to resolve constructor at 0010039f (flow from 00100371)"
+        },
+        {
+          "address": "0030014a",
+          "category": "Bad Instruction",
+          "comment": "Failed to disassemble at 0030014a due to conflicting instruction at 0030014e (flow from 00300148)"
+        },
+        {
+          "address": "00100393",
+          "category": "Bad Instruction",
+          "comment": "Failed to disassemble at 00100393 due to conflicting instruction (flow from 00100393)"
+        }
+      ],
+      "unindexed_generated_functions_removed": [],
+      "mapped_object_count": 4,
+      "mapped_bytes": 4173,
+      "internal_fixup_sites": 151,
+      "all_loaded_bytes_verified": true,
+      "flow_discovered_instructions": 1082,
+      "vxd_service_sites": 87,
+      "unresolved_indirect_flows": [
+        {
+          "address": 1049280,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "dword ptr [0x10005c]"
+        },
+        {
+          "address": 1049378,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [ecx + 4]"
+        },
+        {
+          "address": 1049419,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [ecx]"
+        },
+        {
+          "address": 1049461,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "ebp"
+        },
+        {
+          "address": 1049964,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [0x100070]"
+        },
+        {
+          "address": 1050124,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [0x100100]"
+        },
+        {
+          "address": 1050206,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "dword ptr [0x100104]"
+        },
+        {
+          "address": 1050239,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "dword ptr [0x100108]"
+        },
+        {
+          "address": 1050415,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "dword ptr [0x100284]"
+        },
+        {
+          "address": 3146361,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [ecx]"
+        },
+        {
+          "address": 3146375,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [ecx + 4]"
+        },
+        {
+          "address": 3146709,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "dword ptr [edx + ecx*8]"
+        },
+        {
+          "address": 3147549,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "ebx"
+        },
+        {
+          "address": 1049269,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "dword ptr [0x10005c]"
+        },
+        {
+          "address": 1049958,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "dword ptr [0x100070]"
+        },
+        {
+          "address": 1050118,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "dword ptr [0x100100]"
+        },
+        {
+          "address": 1050184,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "dword ptr [0x100104]"
+        },
+        {
+          "address": 1050214,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "dword ptr [0x100108]"
+        },
+        {
+          "address": 1050372,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "dword ptr [0x100284]"
+        }
+      ],
+      "ddb": {
+        "control": 1049921,
+        "v86_api": 0,
+        "protected_api": 0,
+        "services": 0,
+        "service_count": 0,
+        "win32_services": 0,
+        "address": 1048576,
+        "name": "DINPUT  "
+      }
+    },
+    {
+      "id": "dsetup16_dll__e6f7d2e60c6c",
+      "format": "NE",
+      "original_sha256": "e6f7d2e60c6c4745a85245d356a5a8fbb7f74f7793dd2b1ba22d7e9a54f68db7",
+      "source": "original/disc/DirectX/dsetup16.dll",
+      "source_verified_unchanged": true,
+      "project": "legacy-native/projects/dsetup16_dll__e6f7d2e60c6c.gpr",
+      "exports": "legacy-native/dsetup16_dll__e6f7d2e60c6c/exports",
+      "summary": {
+        "program": "dsetup16.dll",
+        "language": "x86:LE:16:Protected Mode",
+        "compiler_spec": "default",
+        "image_base": "0000:0000",
+        "ghidra_version": "12.1.4",
+        "functions": 200,
+        "decompiled": 200,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 28,
+        "instructions": 6600,
+        "executable_bytes": 17091,
+        "executable_bytes_without_instructions": 713,
+        "gap_padding_bytes": 128,
+        "gap_defined_data_bytes": 585,
+        "gap_ambiguous_bytes": 0,
+        "instruction_bytes_outside_functions": 0,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 1
+      },
+      "mapped_functions": 134,
+      "synthetic_external_functions": 66,
+      "function_artifact_count": 200,
+      "semantic_warning_functions": [
+        {
+          "address": "1000:0012",
+          "name": "recovered_runtime_gate_0012",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1000_0012_recovered_runtime_gate_0012.c"
+        },
+        {
+          "address": "1000:002e",
+          "name": "entry",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1000_002e_entry.c"
+        },
+        {
+          "address": "1000:0034",
+          "name": "recovered_runtime_gate_0034",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1000_0034_recovered_runtime_gate_0034.c"
+        },
+        {
+          "address": "1000:0042",
+          "name": "FUN_1000_0042",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1000_0042_FUN_1000_0042.c"
+        },
+        {
+          "address": "1000:0054",
+          "name": "entry",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1000_0054_entry.c"
+        },
+        {
+          "address": "1000:029a",
+          "name": "FUN_1000_029a",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1000_029a_FUN_1000_029a.c"
+        },
+        {
+          "address": "1000:02ba",
+          "name": "FUN_1000_02ba",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1000_02ba_FUN_1000_02ba.c"
+        },
+        {
+          "address": "1000:02f2",
+          "name": "FUN_1000_02f2",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1000_02f2_FUN_1000_02f2.c"
+        },
+        {
+          "address": "1000:030a",
+          "name": "FUN_1000_030a",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1000_030a_FUN_1000_030a.c"
+        },
+        {
+          "address": "1000:0666",
+          "name": "FUN_1000_0666",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1000_0666_FUN_1000_0666.c"
+        },
+        {
+          "address": "1000:070e",
+          "name": "FUN_1000_070e",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1000_070e_FUN_1000_070e.c"
+        },
+        {
+          "address": "1000:0772",
+          "name": "FUN_1000_0772",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1000_0772_FUN_1000_0772.c"
+        },
+        {
+          "address": "1000:0842",
+          "name": "FUN_1000_0842",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1000_0842_FUN_1000_0842.c"
+        },
+        {
+          "address": "1000:09da",
+          "name": "FUN_1000_09da",
+          "markers": [
+            "in_CF"
+          ],
+          "file": "functions/1000_09da_FUN_1000_09da.c"
+        },
+        {
+          "address": "1000:09e7",
+          "name": "FUN_1000_09e7",
+          "markers": [
+            "in_CF"
+          ],
+          "file": "functions/1000_09e7_FUN_1000_09e7.c"
+        },
+        {
+          "address": "1000:09f9",
+          "name": "FUN_1000_09f9",
+          "markers": [
+            "in_CF"
+          ],
+          "file": "functions/1000_09f9_FUN_1000_09f9.c"
+        },
+        {
+          "address": "1000:0d32",
+          "name": "FUN_1000_0d32",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1000_0d32_FUN_1000_0d32.c"
+        },
+        {
+          "address": "1000:0f02",
+          "name": "FUN_1000_0f02",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1000_0f02_FUN_1000_0f02.c"
+        },
+        {
+          "address": "1000:0fd4",
+          "name": "FUN_1000_0fd4",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1000_0fd4_FUN_1000_0fd4.c"
+        },
+        {
+          "address": "1000:1120",
+          "name": "FUN_1000_1120",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1000_1120_FUN_1000_1120.c"
+        },
+        {
+          "address": "1000:11ce",
+          "name": "recovered_stack_entry_11ce",
+          "markers": [
+            "Unable to track",
+            "unaff_"
+          ],
+          "file": "functions/1000_11ce_recovered_stack_entry_11ce.c"
+        },
+        {
+          "address": "1000:11d5",
+          "name": "FUN_1000_11d5",
+          "markers": [
+            "Unable to track",
+            "unaff_"
+          ],
+          "file": "functions/1000_11d5_FUN_1000_11d5.c"
+        },
+        {
+          "address": "1000:124b",
+          "name": "FUN_1000_124b",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1000_124b_FUN_1000_124b.c"
+        },
+        {
+          "address": "1000:12c8",
+          "name": "FUN_1000_12c8",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1000_12c8_FUN_1000_12c8.c"
+        },
+        {
+          "address": "1000:1326",
+          "name": "recovered_shared_tail_1326",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1000_1326_recovered_shared_tail_1326.c"
+        },
+        {
+          "address": "1000:1333",
+          "name": "FUN_1000_1333",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1000_1333_FUN_1000_1333.c"
+        },
+        {
+          "address": "1000:138a",
+          "name": "recovered_stack_near_138a",
+          "markers": [
+            "Could not recover",
+            "unaff_"
+          ],
+          "file": "functions/1000_138a_recovered_stack_near_138a.c"
+        },
+        {
+          "address": "1000:13aa",
+          "name": "recovered_stack_far_13aa",
+          "markers": [
+            "Unable to track",
+            "Could not recover",
+            "unaff_"
+          ],
+          "file": "functions/1000_13aa_recovered_stack_far_13aa.c"
+        },
+        {
+          "address": "1000:13e4",
+          "name": "recovered_runtime_error_13e4",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1000_13e4_recovered_runtime_error_13e4.c"
+        },
+        {
+          "address": "1000:13ee",
+          "name": "FUN_1000_13ee",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1000_13ee_FUN_1000_13ee.c"
+        },
+        {
+          "address": "1000:1430",
+          "name": "FUN_1000_1430",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1000_1430_FUN_1000_1430.c"
+        },
+        {
+          "address": "1000:157d",
+          "name": "FUN_1000_157d",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1000_157d_FUN_1000_157d.c"
+        },
+        {
+          "address": "1000:1624",
+          "name": "FUN_1000_1624",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1000_1624_FUN_1000_1624.c"
+        },
+        {
+          "address": "1000:1648",
+          "name": "FUN_1000_1648",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1000_1648_FUN_1000_1648.c"
+        },
+        {
+          "address": "1000:1754",
+          "name": "FUN_1000_1754",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1000_1754_FUN_1000_1754.c"
+        },
+        {
+          "address": "1000:17b2",
+          "name": "FUN_1000_17b2",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1000_17b2_FUN_1000_17b2.c"
+        },
+        {
+          "address": "1008:0194",
+          "name": "FUN_1008_0194",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1008_0194_FUN_1008_0194.c"
+        },
+        {
+          "address": "1008:0688",
+          "name": "FUN_1008_0688",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1008_0688_FUN_1008_0688.c"
+        },
+        {
+          "address": "1008:06f2",
+          "name": "FUN_1008_06f2",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1008_06f2_FUN_1008_06f2.c"
+        },
+        {
+          "address": "1008:0740",
+          "name": "FUN_1008_0740",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1008_0740_FUN_1008_0740.c"
+        },
+        {
+          "address": "1008:0876",
+          "name": "FUN_1008_0876",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1008_0876_FUN_1008_0876.c"
+        },
+        {
+          "address": "1008:0904",
+          "name": "FUN_1008_0904",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1008_0904_FUN_1008_0904.c"
+        },
+        {
+          "address": "1008:095e",
+          "name": "FUN_1008_095e",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1008_095e_FUN_1008_095e.c"
+        },
+        {
+          "address": "1008:0a9c",
+          "name": "FUN_1008_0a9c",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1008_0a9c_FUN_1008_0a9c.c"
+        },
+        {
+          "address": "1008:0b90",
+          "name": "FUN_1008_0b90",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1008_0b90_FUN_1008_0b90.c"
+        },
+        {
+          "address": "1008:0fb4",
+          "name": "FUN_1008_0fb4",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1008_0fb4_FUN_1008_0fb4.c"
+        },
+        {
+          "address": "1008:101c",
+          "name": "FUN_1008_101c",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1008_101c_FUN_1008_101c.c"
+        },
+        {
+          "address": "1008:10ee",
+          "name": "FUN_1008_10ee",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1008_10ee_FUN_1008_10ee.c"
+        },
+        {
+          "address": "1008:11c4",
+          "name": "FUN_1008_11c4",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1008_11c4_FUN_1008_11c4.c"
+        },
+        {
+          "address": "1008:134c",
+          "name": "FUN_1008_134c",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1008_134c_FUN_1008_134c.c"
+        },
+        {
+          "address": "1008:18de",
+          "name": "FUN_1008_18de",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1008_18de_FUN_1008_18de.c"
+        },
+        {
+          "address": "1008:1918",
+          "name": "FUN_1008_1918",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1008_1918_FUN_1008_1918.c"
+        },
+        {
+          "address": "1008:1a06",
+          "name": "FUN_1008_1a06",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1008_1a06_FUN_1008_1a06.c"
+        },
+        {
+          "address": "1008:1ff8",
+          "name": "FUN_1008_1ff8",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1008_1ff8_FUN_1008_1ff8.c"
+        },
+        {
+          "address": "1008:226a",
+          "name": "FUN_1008_226a",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1008_226a_FUN_1008_226a.c"
+        },
+        {
+          "address": "1008:2304",
+          "name": "FUN_1008_2304",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1008_2304_FUN_1008_2304.c"
+        },
+        {
+          "address": "1008:236e",
+          "name": "FUN_1008_236e",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1008_236e_FUN_1008_236e.c"
+        },
+        {
+          "address": "1008:242a",
+          "name": "FUN_1008_242a",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1008_242a_FUN_1008_242a.c"
+        },
+        {
+          "address": "1008:2572",
+          "name": "FUN_1008_2572",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1008_2572_FUN_1008_2572.c"
+        },
+        {
+          "address": "1008:27ea",
+          "name": "CHECKVMCPDVERSION",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/1008_27ea_CHECKVMCPDVERSION.c"
+        },
+        {
+          "address": "1030:0000",
+          "name": "FATALEXIT",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0000_FATALEXIT.c"
+        },
+        {
+          "address": "1030:0004",
+          "name": "GETVERSION",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0004_GETVERSION.c"
+        },
+        {
+          "address": "1030:0008",
+          "name": "LOCALINIT",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0008_LOCALINIT.c"
+        },
+        {
+          "address": "1030:000c",
+          "name": "GLOBALALLOC",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_000c_GLOBALALLOC.c"
+        },
+        {
+          "address": "1030:0010",
+          "name": "GLOBALREALLOC",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0010_GLOBALREALLOC.c"
+        },
+        {
+          "address": "1030:0014",
+          "name": "GLOBALFREE",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0014_GLOBALFREE.c"
+        },
+        {
+          "address": "1030:0018",
+          "name": "GLOBALLOCK",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0018_GLOBALLOCK.c"
+        },
+        {
+          "address": "1030:001c",
+          "name": "GLOBALUNLOCK",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_001c_GLOBALUNLOCK.c"
+        },
+        {
+          "address": "1030:0020",
+          "name": "GLOBALSIZE",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0020_GLOBALSIZE.c"
+        },
+        {
+          "address": "1030:0024",
+          "name": "LOCKSEGMENT",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0024_LOCKSEGMENT.c"
+        },
+        {
+          "address": "1030:0028",
+          "name": "GETMODULEUSAGE",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0028_GETMODULEUSAGE.c"
+        },
+        {
+          "address": "1030:002c",
+          "name": "GETPROCADDRESS",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_002c_GETPROCADDRESS.c"
+        },
+        {
+          "address": "1030:0030",
+          "name": "LSTRCPY",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0030_LSTRCPY.c"
+        },
+        {
+          "address": "1030:0034",
+          "name": "LSTRCAT",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0034_LSTRCAT.c"
+        },
+        {
+          "address": "1030:0038",
+          "name": "LSTRLEN",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0038_LSTRLEN.c"
+        },
+        {
+          "address": "1030:003c",
+          "name": "INITTASK",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_003c_INITTASK.c"
+        },
+        {
+          "address": "1030:0040",
+          "name": "LOADLIBRARY",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0040_LOADLIBRARY.c"
+        },
+        {
+          "address": "1030:0044",
+          "name": "FREELIBRARY",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0044_FREELIBRARY.c"
+        },
+        {
+          "address": "1030:0048",
+          "name": "DOS3CALL",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0048_DOS3CALL.c"
+        },
+        {
+          "address": "1030:004c",
+          "name": "GETPRIVATEPROFILESTRING",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_004c_GETPRIVATEPROFILESTRING.c"
+        },
+        {
+          "address": "1030:0050",
+          "name": "WRITEPRIVATEPROFILESTRING",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0050_WRITEPRIVATEPROFILESTRING.c"
+        },
+        {
+          "address": "1030:0054",
+          "name": "GETDOSENVIRONMENT",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0054_GETDOSENVIRONMENT.c"
+        },
+        {
+          "address": "1030:0058",
+          "name": "GETWINDOWSDIRECTORY",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0058_GETWINDOWSDIRECTORY.c"
+        },
+        {
+          "address": "1030:005c",
+          "name": "GETSYSTEMDIRECTORY",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_005c_GETSYSTEMDIRECTORY.c"
+        },
+        {
+          "address": "1030:0060",
+          "name": "FATALAPPEXIT",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0060_FATALAPPEXIT.c"
+        },
+        {
+          "address": "1030:0064",
+          "name": "Ordinal_145",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0064_Ordinal_145.c"
+        },
+        {
+          "address": "1030:0068",
+          "name": "Ordinal_146",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0068_Ordinal_146.c"
+        },
+        {
+          "address": "1030:006c",
+          "name": "__WINFLAGS",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_006c___WINFLAGS.c"
+        },
+        {
+          "address": "1030:0070",
+          "name": "Ordinal_216",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0070_Ordinal_216.c"
+        },
+        {
+          "address": "1030:0074",
+          "name": "Ordinal_217",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0074_Ordinal_217.c"
+        },
+        {
+          "address": "1030:0078",
+          "name": "Ordinal_220",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0078_Ordinal_220.c"
+        },
+        {
+          "address": "1030:007c",
+          "name": "Ordinal_222",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_007c_Ordinal_222.c"
+        },
+        {
+          "address": "1030:0080",
+          "name": "Ordinal_225",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0080_Ordinal_225.c"
+        },
+        {
+          "address": "1030:0084",
+          "name": "Ordinal_226",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0084_Ordinal_226.c"
+        },
+        {
+          "address": "1030:0088",
+          "name": "Ordinal_413",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0088_Ordinal_413.c"
+        },
+        {
+          "address": "1030:008c",
+          "name": "Ordinal_414",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_008c_Ordinal_414.c"
+        },
+        {
+          "address": "1030:0090",
+          "name": "Ordinal_415",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0090_Ordinal_415.c"
+        },
+        {
+          "address": "1030:0094",
+          "name": "Ordinal_631",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0094_Ordinal_631.c"
+        },
+        {
+          "address": "1030:0098",
+          "name": "Ordinal_651",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0098_Ordinal_651.c"
+        },
+        {
+          "address": "1030:009c",
+          "name": "GLOBALADDATOM",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_009c_GLOBALADDATOM.c"
+        },
+        {
+          "address": "1030:00a0",
+          "name": "GLOBALDELETEATOM",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_00a0_GLOBALDELETEATOM.c"
+        },
+        {
+          "address": "1030:00a4",
+          "name": "GLOBALGETATOMNAME",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_00a4_GLOBALGETATOMNAME.c"
+        },
+        {
+          "address": "1030:00a8",
+          "name": "_WSPRINTF",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_00a8__WSPRINTF.c"
+        },
+        {
+          "address": "1030:00ac",
+          "name": "LSTRCMP",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_00ac_LSTRCMP.c"
+        },
+        {
+          "address": "1030:00b0",
+          "name": "LSTRCMPI",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_00b0_LSTRCMPI.c"
+        },
+        {
+          "address": "1030:00b4",
+          "name": "Ordinal_2",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_00b4_Ordinal_2.c"
+        },
+        {
+          "address": "1030:00b8",
+          "name": "Ordinal_4",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_00b8_Ordinal_4.c"
+        },
+        {
+          "address": "1030:00bc",
+          "name": "Ordinal_38",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_00bc_Ordinal_38.c"
+        },
+        {
+          "address": "1030:00c0",
+          "name": "Ordinal_101",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_00c0_Ordinal_101.c"
+        },
+        {
+          "address": "1030:00c4",
+          "name": "Ordinal_110",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_00c4_Ordinal_110.c"
+        },
+        {
+          "address": "1030:00c8",
+          "name": "Ordinal_200",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_00c8_Ordinal_200.c"
+        },
+        {
+          "address": "1030:00cc",
+          "name": "Ordinal_201",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_00cc_Ordinal_201.c"
+        },
+        {
+          "address": "1030:00d0",
+          "name": "Ordinal_202",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_00d0_Ordinal_202.c"
+        },
+        {
+          "address": "1030:00d4",
+          "name": "Ordinal_203",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_00d4_Ordinal_203.c"
+        },
+        {
+          "address": "1030:00d8",
+          "name": "Ordinal_208",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_00d8_Ordinal_208.c"
+        },
+        {
+          "address": "1030:00dc",
+          "name": "Ordinal_211",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_00dc_Ordinal_211.c"
+        },
+        {
+          "address": "1030:00e0",
+          "name": "Ordinal_213",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_00e0_Ordinal_213.c"
+        },
+        {
+          "address": "1030:00e4",
+          "name": "Ordinal_300",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_00e4_Ordinal_300.c"
+        },
+        {
+          "address": "1030:00e8",
+          "name": "Ordinal_304",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_00e8_Ordinal_304.c"
+        },
+        {
+          "address": "1030:00ec",
+          "name": "Ordinal_305",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_00ec_Ordinal_305.c"
+        },
+        {
+          "address": "1030:00f0",
+          "name": "Ordinal_308",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_00f0_Ordinal_308.c"
+        },
+        {
+          "address": "1030:00f4",
+          "name": "Ordinal_319",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_00f4_Ordinal_319.c"
+        },
+        {
+          "address": "1030:00f8",
+          "name": "Ordinal_508",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_00f8_Ordinal_508.c"
+        },
+        {
+          "address": "1030:00fc",
+          "name": "GETFILEVERSIONINFOSIZE",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_00fc_GETFILEVERSIONINFOSIZE.c"
+        },
+        {
+          "address": "1030:0100",
+          "name": "GETFILEVERSIONINFO",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0100_GETFILEVERSIONINFO.c"
+        },
+        {
+          "address": "1030:0104",
+          "name": "VERQUERYVALUE",
+          "markers": [
+            "halt_baddata",
+            "Bad instruction",
+            "bad instruction"
+          ],
+          "file": "functions/1030_0104_VERQUERYVALUE.c"
+        }
+      ],
+      "analysis_errors": [
+        {
+          "address": "1000:0023",
+          "category": "Bad Instruction",
+          "comment": "Could not follow disassembly flow into non-existing memory at 1031:0037 (flow from 1000:0023)",
+          "current_instruction": "CALLF 0x1031:0037"
+        }
+      ],
+      "unindexed_generated_functions_removed": []
+    },
+    {
+      "id": "dsound_vxd__83e77010e7b9",
+      "format": "LE",
+      "original_sha256": "83e77010e7b9769125ace4b2ceb03d652c6a71c52161b03dafe700b60e1b15e2",
+      "source": "original/disc/DirectX/dsound.vxd",
+      "source_verified_unchanged": true,
+      "project": "legacy-native/projects/dsound_vxd__83e77010e7b9.gpr",
+      "exports": "legacy-native/dsound_vxd__83e77010e7b9/exports",
+      "summary": {
+        "program": "dsound.vxd",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "gcc",
+        "image_base": "00000000",
+        "ghidra_version": "12.1.4",
+        "functions": 354,
+        "decompiled": 354,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 0,
+        "instructions": 15473,
+        "executable_bytes": 44333,
+        "executable_bytes_without_instructions": 2301,
+        "gap_padding_bytes": 46,
+        "gap_defined_data_bytes": 2137,
+        "gap_ambiguous_bytes": 50,
+        "instruction_bytes_outside_functions": 0,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 1
+      },
+      "mapped_functions": 354,
+      "synthetic_external_functions": 0,
+      "function_artifact_count": 354,
+      "semantic_warning_functions": [
+        {
+          "address": "00100c30",
+          "name": "VxD_control",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00100c30_VxD_control.c"
+        },
+        {
+          "address": "00100cb1",
+          "name": "relocation_candidate_00100cb1",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00100cb1_relocation_candidate_00100cb1.c"
+        },
+        {
+          "address": "00100cd1",
+          "name": "relocation_candidate_00100cd1",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00100cd1_relocation_candidate_00100cd1.c"
+        },
+        {
+          "address": "00102d88",
+          "name": "relocation_candidate_00102d88",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00102d88_relocation_candidate_00102d88.c"
+        },
+        {
+          "address": "00102dd8",
+          "name": "relocation_candidate_00102dd8",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00102dd8_relocation_candidate_00102dd8.c"
+        },
+        {
+          "address": "00102ea4",
+          "name": "sub_00102ea4",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00102ea4_sub_00102ea4.c"
+        },
+        {
+          "address": "00103008",
+          "name": "FUN_00103008",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00103008_FUN_00103008.c"
+        },
+        {
+          "address": "00103100",
+          "name": "FUN_00103100",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00103100_FUN_00103100.c"
+        },
+        {
+          "address": "001031f4",
+          "name": "FUN_001031f4",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/001031f4_FUN_001031f4.c"
+        },
+        {
+          "address": "001032a4",
+          "name": "FUN_001032a4",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/001032a4_FUN_001032a4.c"
+        },
+        {
+          "address": "00103334",
+          "name": "relocation_candidate_00103334",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/00103334_relocation_candidate_00103334.c"
+        },
+        {
+          "address": "00103344",
+          "name": "relocation_candidate_00103344",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/00103344_relocation_candidate_00103344.c"
+        },
+        {
+          "address": "00103364",
+          "name": "relocation_candidate_00103364",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/00103364_relocation_candidate_00103364.c"
+        },
+        {
+          "address": "00103374",
+          "name": "relocation_candidate_00103374",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/00103374_relocation_candidate_00103374.c"
+        },
+        {
+          "address": "00103388",
+          "name": "relocation_candidate_00103388",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/00103388_relocation_candidate_00103388.c"
+        },
+        {
+          "address": "0010339c",
+          "name": "relocation_candidate_0010339c",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/0010339c_relocation_candidate_0010339c.c"
+        },
+        {
+          "address": "001033ac",
+          "name": "relocation_candidate_001033ac",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/001033ac_relocation_candidate_001033ac.c"
+        },
+        {
+          "address": "001033bc",
+          "name": "relocation_candidate_001033bc",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/001033bc_relocation_candidate_001033bc.c"
+        },
+        {
+          "address": "001033d0",
+          "name": "relocation_candidate_001033d0",
+          "markers": [
+            "in_CF"
+          ],
+          "file": "functions/001033d0_relocation_candidate_001033d0.c"
+        },
+        {
+          "address": "00200094",
+          "name": "relocation_candidate_00200094",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/00200094_relocation_candidate_00200094.c"
+        },
+        {
+          "address": "002000a4",
+          "name": "relocation_candidate_002000a4",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/002000a4_relocation_candidate_002000a4.c"
+        },
+        {
+          "address": "002000b4",
+          "name": "relocation_candidate_002000b4",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/002000b4_relocation_candidate_002000b4.c"
+        },
+        {
+          "address": "002000c4",
+          "name": "relocation_candidate_002000c4",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/002000c4_relocation_candidate_002000c4.c"
+        },
+        {
+          "address": "002000d8",
+          "name": "relocation_candidate_002000d8",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/002000d8_relocation_candidate_002000d8.c"
+        },
+        {
+          "address": "002000e8",
+          "name": "relocation_candidate_002000e8",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/002000e8_relocation_candidate_002000e8.c"
+        },
+        {
+          "address": "002000fc",
+          "name": "relocation_candidate_002000fc",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/002000fc_relocation_candidate_002000fc.c"
+        },
+        {
+          "address": "00200114",
+          "name": "relocation_candidate_00200114",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/00200114_relocation_candidate_00200114.c"
+        },
+        {
+          "address": "003000ac",
+          "name": "relocation_candidate_003000ac",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/003000ac_relocation_candidate_003000ac.c"
+        },
+        {
+          "address": "00306450",
+          "name": "sub_00306450",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00306450_sub_00306450.c"
+        },
+        {
+          "address": "00306620",
+          "name": "VxD_service_0001",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00306620_VxD_service_0001.c"
+        }
+      ],
+      "analysis_errors": [
+        {
+          "address": "00305c45",
+          "category": "Bad Instruction",
+          "comment": "Unable to resolve constructor at 00305c45 (flow from 00305c43)"
+        }
+      ],
+      "unindexed_generated_functions_removed": [],
+      "mapped_object_count": 4,
+      "mapped_bytes": 45781,
+      "internal_fixup_sites": 853,
+      "all_loaded_bytes_verified": true,
+      "flow_discovered_instructions": 15473,
+      "vxd_service_sites": 74,
+      "unresolved_indirect_flows": [
+        {
+          "address": 1052250,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "eax"
+        },
+        {
+          "address": 1052426,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "ebx"
+        },
+        {
+          "address": 1060266,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "ebx"
+        },
+        {
+          "address": 1061198,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "edx"
+        },
+        {
+          "address": 1061261,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "edx"
+        },
+        {
+          "address": 1061360,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "edx"
+        },
+        {
+          "address": 1061443,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "edx"
+        },
+        {
+          "address": 1061606,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "edx"
+        },
+        {
+          "address": 1061697,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "edx"
+        },
+        {
+          "address": 1061712,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "edx"
+        },
+        {
+          "address": 1061745,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "edx"
+        },
+        {
+          "address": 1061765,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "edx"
+        },
+        {
+          "address": 1061786,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "edx"
+        },
+        {
+          "address": 1061800,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "edx"
+        },
+        {
+          "address": 1061817,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "edx"
+        },
+        {
+          "address": 1061836,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "edx"
+        },
+        {
+          "address": 2097313,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "edx"
+        },
+        {
+          "address": 2097328,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "edx"
+        },
+        {
+          "address": 2097345,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "edx"
+        },
+        {
+          "address": 2097364,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "edx"
+        },
+        {
+          "address": 2097381,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "edx"
+        },
+        {
+          "address": 2097401,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "edx"
+        },
+        {
+          "address": 2097416,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "edx"
+        },
+        {
+          "address": 2097446,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "edx"
+        },
+        {
+          "address": 3145880,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax]"
+        },
+        {
+          "address": 3145913,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0xc]"
+        },
+        {
+          "address": 3145923,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0x14]"
+        },
+        {
+          "address": 3145945,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0x28]"
+        },
+        {
+          "address": 3145958,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0x2c]"
+        },
+        {
+          "address": 3146014,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0xc]"
+        },
+        {
+          "address": 3146140,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0x10]"
+        },
+        {
+          "address": 3146181,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [edi + 0x24]"
+        },
+        {
+          "address": 3146270,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0x20]"
+        },
+        {
+          "address": 3146292,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 4]"
+        },
+        {
+          "address": 3146329,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 8]"
+        },
+        {
+          "address": 3146366,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0xc]"
+        },
+        {
+          "address": 3146398,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0x10]"
+        },
+        {
+          "address": 3146433,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0x14]"
+        },
+        {
+          "address": 3146468,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0x18]"
+        },
+        {
+          "address": 3146503,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0x1c]"
+        },
+        {
+          "address": 3146538,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0x20]"
+        },
+        {
+          "address": 3146585,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0x24]"
+        },
+        {
+          "address": 3146618,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0x28]"
+        },
+        {
+          "address": 3146739,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax]"
+        },
+        {
+          "address": 3146775,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 4]"
+        },
+        {
+          "address": 3146810,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 8]"
+        },
+        {
+          "address": 3146850,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0xc]"
+        },
+        {
+          "address": 3146885,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0x10]"
+        },
+        {
+          "address": 3146922,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0x14]"
+        },
+        {
+          "address": 3146954,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0x18]"
+        },
+        {
+          "address": 3146986,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0x1c]"
+        },
+        {
+          "address": 3147018,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0x28]"
+        },
+        {
+          "address": 3149075,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [ebx + 0x24]"
+        },
+        {
+          "address": 3149922,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0x1c]"
+        },
+        {
+          "address": 3149967,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [esi + 0x2c]"
+        },
+        {
+          "address": 3150127,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0x30]"
+        },
+        {
+          "address": 3150235,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0x1c]"
+        },
+        {
+          "address": 3150286,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0x30]"
+        },
+        {
+          "address": 3150434,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [ebx + 0x20]"
+        },
+        {
+          "address": 3168374,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 8]"
+        },
+        {
+          "address": 3168485,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0xc]"
+        },
+        {
+          "address": 3168551,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0x10]"
+        },
+        {
+          "address": 3168594,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0x14]"
+        },
+        {
+          "address": 3168635,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0x18]"
+        },
+        {
+          "address": 3168676,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0x1c]"
+        },
+        {
+          "address": 3168717,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0x20]"
+        },
+        {
+          "address": 3168763,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0x24]"
+        },
+        {
+          "address": 3168816,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0x28]"
+        },
+        {
+          "address": 3168855,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0x2c]"
+        },
+        {
+          "address": 3170812,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax]"
+        },
+        {
+          "address": 3170849,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 4]"
+        },
+        {
+          "address": 3170887,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 8]"
+        },
+        {
+          "address": 3170984,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0xc]"
+        },
+        {
+          "address": 3171071,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0x10]"
+        },
+        {
+          "address": 3171129,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0x14]"
+        },
+        {
+          "address": 3171561,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax]"
+        },
+        {
+          "address": 3171778,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0x14]"
+        },
+        {
+          "address": 3171812,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0x18]"
+        },
+        {
+          "address": 3171846,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0x1c]"
+        },
+        {
+          "address": 3171868,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0x20]"
+        },
+        {
+          "address": 1061535,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "edx"
+        },
+        {
+          "address": 3145827,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0x2c]"
+        },
+        {
+          "address": 3147702,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0x18]"
+        },
+        {
+          "address": 3147730,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0x14]"
+        },
+        {
+          "address": 3149861,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0x1c]"
+        },
+        {
+          "address": 3150038,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [ebx + 0x30]"
+        },
+        {
+          "address": 3150045,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [ebx + 0x18]"
+        },
+        {
+          "address": 3171746,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [ebx + 0x10]"
+        },
+        {
+          "address": 3171643,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0xc]"
+        },
+        {
+          "address": 3171699,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0xc]"
+        },
+        {
+          "address": 3149589,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0x2c]"
+        },
+        {
+          "address": 3149621,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [ebx + 0x30]"
+        },
+        {
+          "address": 3149740,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [ebx + 0x24]"
+        }
+      ],
+      "ddb": {
+        "control": 1051696,
+        "v86_api": 1051713,
+        "protected_api": 1051713,
+        "services": 1049148,
+        "service_count": 4,
+        "win32_services": 0,
+        "address": 1049164,
+        "name": "DSOUND  "
+      }
+    },
+    {
+      "id": "msanalog_vxd__dcb4129d786f",
+      "format": "LE",
+      "original_sha256": "dcb4129d786f7551fa66093de950ad80e2b1f026ac830957b213fb7b4f0aeb0b",
+      "source": "original/disc/DirectX/msanalog.vxd",
+      "source_verified_unchanged": true,
+      "project": "legacy-native/projects/msanalog_vxd__dcb4129d786f.gpr",
+      "exports": "legacy-native/msanalog_vxd__dcb4129d786f/exports",
+      "summary": {
+        "program": "msanalog.vxd",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "gcc",
+        "image_base": "00000000",
+        "ghidra_version": "12.1.4",
+        "functions": 41,
+        "decompiled": 41,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 0,
+        "instructions": 1726,
+        "executable_bytes": 5910,
+        "executable_bytes_without_instructions": 359,
+        "gap_padding_bytes": 8,
+        "gap_defined_data_bytes": 315,
+        "gap_ambiguous_bytes": 12,
+        "instruction_bytes_outside_functions": 0,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 0
+      },
+      "mapped_functions": 41,
+      "synthetic_external_functions": 0,
+      "function_artifact_count": 41,
+      "semantic_warning_functions": [
+        {
+          "address": "00100100",
+          "name": "relocation_candidate_00100100",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00100100_relocation_candidate_00100100.c"
+        },
+        {
+          "address": "00100101",
+          "name": "relocation_candidate_00100101",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00100101_relocation_candidate_00100101.c"
+        },
+        {
+          "address": "00100118",
+          "name": "relocation_candidate_00100118",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00100118_relocation_candidate_00100118.c"
+        },
+        {
+          "address": "00100187",
+          "name": "relocation_candidate_00100187",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00100187_relocation_candidate_00100187.c"
+        },
+        {
+          "address": "0030019f",
+          "name": "relocation_candidate_0030019f",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/0030019f_relocation_candidate_0030019f.c"
+        },
+        {
+          "address": "00300297",
+          "name": "relocation_candidate_00300297",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00300297_relocation_candidate_00300297.c"
+        },
+        {
+          "address": "003002cb",
+          "name": "sub_003002cb",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/003002cb_sub_003002cb.c"
+        },
+        {
+          "address": "0030036c",
+          "name": "sub_0030036c",
+          "markers": [
+            "in_CF"
+          ],
+          "file": "functions/0030036c_sub_0030036c.c"
+        },
+        {
+          "address": "00300ce7",
+          "name": "relocation_candidate_00300ce7",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00300ce7_relocation_candidate_00300ce7.c"
+        },
+        {
+          "address": "00500034",
+          "name": "sub_00500034",
+          "markers": [
+            "unaff_",
+            "in_CF"
+          ],
+          "file": "functions/00500034_sub_00500034.c"
+        }
+      ],
+      "analysis_errors": [],
+      "unindexed_generated_functions_removed": [],
+      "mapped_object_count": 5,
+      "mapped_bytes": 5930,
+      "internal_fixup_sites": 250,
+      "all_loaded_bytes_verified": true,
+      "flow_discovered_instructions": 1726,
+      "vxd_service_sites": 15,
+      "unresolved_indirect_flows": [
+        {
+          "address": 3145839,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [0x100004]"
+        },
+        {
+          "address": 3145882,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [0x100004]"
+        },
+        {
+          "address": 3146844,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [0x100010]"
+        }
+      ],
+      "ddb": {
+        "control": 1048788,
+        "v86_api": 0,
+        "protected_api": 0,
+        "services": 0,
+        "service_count": 0,
+        "win32_services": 0,
+        "address": 1048608,
+        "name": "MSANALOG"
+      }
+    },
+    {
+      "id": "vjoyd_vxd__4d00959d7763",
+      "format": "LE",
+      "original_sha256": "4d00959d7763a8786643e2005d7b95b5a86b09cbc94d86eda6db36a7a001347c",
+      "source": "original/disc/DirectX/vjoyd.vxd",
+      "source_verified_unchanged": true,
+      "project": "legacy-native/projects/vjoyd_vxd__4d00959d7763.gpr",
+      "exports": "legacy-native/vjoyd_vxd__4d00959d7763/exports",
+      "summary": {
+        "program": "vjoyd.vxd",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "gcc",
+        "image_base": "00000000",
+        "ghidra_version": "12.1.4",
+        "functions": 109,
+        "decompiled": 109,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 29,
+        "instructions": 6173,
+        "executable_bytes": 23604,
+        "executable_bytes_without_instructions": 4567,
+        "gap_padding_bytes": 7,
+        "gap_defined_data_bytes": 4452,
+        "gap_ambiguous_bytes": 36,
+        "instruction_bytes_outside_functions": 0,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 0
+      },
+      "mapped_functions": 109,
+      "synthetic_external_functions": 0,
+      "function_artifact_count": 109,
+      "semantic_warning_functions": [
+        {
+          "address": "001010dc",
+          "name": "VxD_control",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/001010dc_VxD_control.c"
+        },
+        {
+          "address": "00200010",
+          "name": "relocation_candidate_00200010",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/00200010_relocation_candidate_00200010.c"
+        },
+        {
+          "address": "00200024",
+          "name": "relocation_candidate_00200024",
+          "markers": [
+            "in_CF"
+          ],
+          "file": "functions/00200024_relocation_candidate_00200024.c"
+        },
+        {
+          "address": "00200050",
+          "name": "relocation_candidate_00200050",
+          "markers": [
+            "in_CF"
+          ],
+          "file": "functions/00200050_relocation_candidate_00200050.c"
+        },
+        {
+          "address": "00300109",
+          "name": "relocation_candidate_00300109",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00300109_relocation_candidate_00300109.c"
+        },
+        {
+          "address": "0030018b",
+          "name": "VxD_service_0012",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/0030018b_VxD_service_0012.c"
+        },
+        {
+          "address": "0030039e",
+          "name": "relocation_candidate_0030039e",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/0030039e_relocation_candidate_0030039e.c"
+        },
+        {
+          "address": "003003b5",
+          "name": "relocation_candidate_003003b5",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/003003b5_relocation_candidate_003003b5.c"
+        },
+        {
+          "address": "003003d0",
+          "name": "relocation_candidate_003003d0",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/003003d0_relocation_candidate_003003d0.c"
+        },
+        {
+          "address": "003003e1",
+          "name": "relocation_candidate_003003e1",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/003003e1_relocation_candidate_003003e1.c"
+        },
+        {
+          "address": "003003f6",
+          "name": "VxD_protected_api",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/003003f6_VxD_protected_api.c"
+        },
+        {
+          "address": "0030040f",
+          "name": "relocation_candidate_0030040f",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/0030040f_relocation_candidate_0030040f.c"
+        },
+        {
+          "address": "00300418",
+          "name": "relocation_candidate_00300418",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00300418_relocation_candidate_00300418.c"
+        },
+        {
+          "address": "0030043d",
+          "name": "relocation_candidate_0030043d",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/0030043d_relocation_candidate_0030043d.c"
+        },
+        {
+          "address": "0030045f",
+          "name": "relocation_candidate_0030045f",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/0030045f_relocation_candidate_0030045f.c"
+        },
+        {
+          "address": "00300481",
+          "name": "relocation_candidate_00300481",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00300481_relocation_candidate_00300481.c"
+        }
+      ],
+      "analysis_errors": [],
+      "unindexed_generated_functions_removed": [],
+      "mapped_object_count": 5,
+      "mapped_bytes": 24562,
+      "internal_fixup_sites": 740,
+      "all_loaded_bytes_verified": true,
+      "flow_discovered_instructions": 6173,
+      "vxd_service_sites": 46,
+      "unresolved_indirect_flows": [
+        {
+          "address": 3146455,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "eax"
+        },
+        {
+          "address": 3146468,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "eax"
+        },
+        {
+          "address": 3146489,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "eax"
+        },
+        {
+          "address": 3146533,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "eax"
+        },
+        {
+          "address": 3146511,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "eax"
+        },
+        {
+          "address": 3146558,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "eax"
+        },
+        {
+          "address": 3146580,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "eax"
+        },
+        {
+          "address": 3146604,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "eax"
+        },
+        {
+          "address": 3146626,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "eax"
+        },
+        {
+          "address": 3146649,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "eax"
+        },
+        {
+          "address": 2097185,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "ecx"
+        },
+        {
+          "address": 3149449,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0x10]"
+        },
+        {
+          "address": 3150696,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax]"
+        },
+        {
+          "address": 3150998,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 8]"
+        },
+        {
+          "address": 3151263,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax]"
+        },
+        {
+          "address": 3151301,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 8]"
+        },
+        {
+          "address": 3151923,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [edi + 8]"
+        },
+        {
+          "address": 3152096,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [ebx + 8]"
+        },
+        {
+          "address": 3156391,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 8]"
+        },
+        {
+          "address": 3149311,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [edi + 8]"
+        },
+        {
+          "address": 3150572,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax]"
+        },
+        {
+          "address": 3150783,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [edi + 8]"
+        },
+        {
+          "address": 3151014,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0xc]"
+        },
+        {
+          "address": 3151047,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0xc]"
+        },
+        {
+          "address": 3151313,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0xc]"
+        },
+        {
+          "address": 3151346,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0xc]"
+        },
+        {
+          "address": 3151362,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [ebx]"
+        },
+        {
+          "address": 3151592,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax]"
+        },
+        {
+          "address": 3151711,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 8]"
+        },
+        {
+          "address": 3151941,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [edi + 0xc]"
+        },
+        {
+          "address": 3152209,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0xc]"
+        },
+        {
+          "address": 3153557,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0x10]"
+        },
+        {
+          "address": 3156402,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0xc]"
+        },
+        {
+          "address": 3150803,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [edi + 0xc]"
+        },
+        {
+          "address": 3151723,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 0xc]"
+        },
+        {
+          "address": 3151985,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [ebx + 0xc]"
+        },
+        {
+          "address": 3153570,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 8]"
+        },
+        {
+          "address": 3154053,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [ebx + 0x10]"
+        },
+        {
+          "address": 3159680,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 4]"
+        },
+        {
+          "address": 3160211,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [esi + 0x10]"
+        },
+        {
+          "address": 3163909,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 4]"
+        },
+        {
+          "address": 3150835,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [ebx + 0xc]"
+        },
+        {
+          "address": 3151805,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [ebx + 0xc]"
+        },
+        {
+          "address": 3151821,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [ebx]"
+        },
+        {
+          "address": 3154072,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 8]"
+        },
+        {
+          "address": 3159374,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax]"
+        },
+        {
+          "address": 3159742,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 4]"
+        },
+        {
+          "address": 3160248,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [ebx + 4]"
+        },
+        {
+          "address": 3164000,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 4]"
+        },
+        {
+          "address": 3164480,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 8]"
+        },
+        {
+          "address": 3163527,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [edi + 4]"
+        },
+        {
+          "address": 3161130,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 4]"
+        },
+        {
+          "address": 3160590,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 4]"
+        },
+        {
+          "address": 3160631,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [ebx + 4]"
+        },
+        {
+          "address": 3160527,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [ebx + 4]"
+        },
+        {
+          "address": 3163630,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 4]"
+        },
+        {
+          "address": 3161276,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 4]"
+        },
+        {
+          "address": 3160676,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [ebx + 4]"
+        },
+        {
+          "address": 3160725,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 4]"
+        },
+        {
+          "address": 3160786,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 4]"
+        },
+        {
+          "address": 3160847,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 4]"
+        },
+        {
+          "address": 3160905,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 4]"
+        },
+        {
+          "address": 3160963,
+          "reason": "indirect-flow",
+          "mnemonic": "call",
+          "operands": "dword ptr [eax + 4]"
+        }
+      ],
+      "ddb": {
+        "control": 1052892,
+        "v86_api": 0,
+        "protected_api": 3146742,
+        "services": 1052736,
+        "service_count": 19,
+        "win32_services": 0,
+        "address": 1052812,
+        "name": "vjoyd   "
+      }
+    },
+    {
+      "id": "vmcpd_nec__4a4d16d9ec42",
+      "format": "LE",
+      "original_sha256": "4a4d16d9ec4205e9a427d4c834ad18755f6129d9f5ed8cdb293642f78fe1298c",
+      "source": "original/disc/DirectX/vmcpd.nec",
+      "source_verified_unchanged": true,
+      "project": "legacy-native/projects/vmcpd_nec__4a4d16d9ec42.gpr",
+      "exports": "legacy-native/vmcpd_nec__4a4d16d9ec42/exports",
+      "summary": {
+        "program": "vmcpd.nec",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "gcc",
+        "image_base": "00000000",
+        "ghidra_version": "12.1.4",
+        "functions": 45,
+        "decompiled": 45,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 0,
+        "instructions": 906,
+        "executable_bytes": 3091,
+        "executable_bytes_without_instructions": 462,
+        "gap_padding_bytes": 0,
+        "gap_defined_data_bytes": 462,
+        "gap_ambiguous_bytes": 0,
+        "instruction_bytes_outside_functions": 0,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 1
+      },
+      "mapped_functions": 45,
+      "synthetic_external_functions": 0,
+      "function_artifact_count": 45,
+      "semantic_warning_functions": [
+        {
+          "address": "00100000",
+          "name": "VxD_control",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00100000_VxD_control.c"
+        },
+        {
+          "address": "00100053",
+          "name": "VxD_protected_api",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00100053_VxD_protected_api.c"
+        },
+        {
+          "address": "001000e2",
+          "name": "VxD_service_0002",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/001000e2_VxD_service_0002.c"
+        },
+        {
+          "address": "001000fa",
+          "name": "VxD_service_0003",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/001000fa_VxD_service_0003.c"
+        },
+        {
+          "address": "0010012b",
+          "name": "VxD_service_0004",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/0010012b_VxD_service_0004.c"
+        },
+        {
+          "address": "0010025b",
+          "name": "sub_0010025b",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/0010025b_sub_0010025b.c"
+        },
+        {
+          "address": "00100280",
+          "name": "relocation_candidate_00100280",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00100280_relocation_candidate_00100280.c"
+        },
+        {
+          "address": "001002dd",
+          "name": "relocation_candidate_001002dd",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/001002dd_relocation_candidate_001002dd.c"
+        },
+        {
+          "address": "001003f1",
+          "name": "FUN_001003f1",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/001003f1_FUN_001003f1.c"
+        },
+        {
+          "address": "0010041d",
+          "name": "sub_0010041d",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/0010041d_sub_0010041d.c"
+        },
+        {
+          "address": "0010041e",
+          "name": "relocation_candidate_0010041e",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/0010041e_relocation_candidate_0010041e.c"
+        },
+        {
+          "address": "00100429",
+          "name": "VxD_service_0007",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00100429_VxD_service_0007.c"
+        },
+        {
+          "address": "00100531",
+          "name": "gap_code_00100531",
+          "markers": [
+            "Could not recover",
+            "in_CF"
+          ],
+          "file": "functions/00100531_gap_code_00100531.c"
+        },
+        {
+          "address": "00100533",
+          "name": "gap_code_00100533",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/00100533_gap_code_00100533.c"
+        },
+        {
+          "address": "00100539",
+          "name": "relocation_candidate_00100539",
+          "markers": [
+            "Could not recover",
+            "in_CF"
+          ],
+          "file": "functions/00100539_relocation_candidate_00100539.c"
+        },
+        {
+          "address": "00100547",
+          "name": "gap_code_00100547",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/00100547_gap_code_00100547.c"
+        },
+        {
+          "address": "00100549",
+          "name": "gap_code_00100549",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/00100549_gap_code_00100549.c"
+        },
+        {
+          "address": "0010054f",
+          "name": "relocation_candidate_0010054f",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/0010054f_relocation_candidate_0010054f.c"
+        },
+        {
+          "address": "0010057d",
+          "name": "gap_code_0010057d",
+          "markers": [
+            "Could not recover",
+            "in_CF"
+          ],
+          "file": "functions/0010057d_gap_code_0010057d.c"
+        },
+        {
+          "address": "0010057f",
+          "name": "gap_code_0010057f",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/0010057f_gap_code_0010057f.c"
+        },
+        {
+          "address": "00100585",
+          "name": "relocation_candidate_00100585",
+          "markers": [
+            "Could not recover",
+            "in_CF"
+          ],
+          "file": "functions/00100585_relocation_candidate_00100585.c"
+        },
+        {
+          "address": "00100619",
+          "name": "sub_00100619",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00100619_sub_00100619.c"
+        },
+        {
+          "address": "00100663",
+          "name": "relocation_candidate_00100663",
+          "markers": [
+            "Could not recover",
+            "unaff_"
+          ],
+          "file": "functions/00100663_relocation_candidate_00100663.c"
+        },
+        {
+          "address": "00100689",
+          "name": "relocation_candidate_00100689",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/00100689_relocation_candidate_00100689.c"
+        },
+        {
+          "address": "0010069b",
+          "name": "relocation_candidate_0010069b",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/0010069b_relocation_candidate_0010069b.c"
+        },
+        {
+          "address": "001006c1",
+          "name": "relocation_candidate_001006c1",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/001006c1_relocation_candidate_001006c1.c"
+        },
+        {
+          "address": "001006f6",
+          "name": "relocation_candidate_001006f6",
+          "markers": [
+            "Could not recover",
+            "unaff_",
+            "in_CF"
+          ],
+          "file": "functions/001006f6_relocation_candidate_001006f6.c"
+        },
+        {
+          "address": "001007a8",
+          "name": "VxD_service_0009",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/001007a8_VxD_service_0009.c"
+        },
+        {
+          "address": "00500033",
+          "name": "sub_00500033",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00500033_sub_00500033.c"
+        }
+      ],
+      "analysis_errors": [
+        {
+          "address": "0020006a",
+          "category": "Bad Instruction",
+          "comment": "Failed to disassemble at 0020006a due to conflicting instruction at 0020006e (flow from 00200068)"
+        }
+      ],
+      "unindexed_generated_functions_removed": [],
+      "mapped_object_count": 5,
+      "mapped_bytes": 3107,
+      "internal_fixup_sites": 151,
+      "all_loaded_bytes_verified": true,
+      "flow_discovered_instructions": 907,
+      "vxd_service_sites": 48,
+      "unresolved_indirect_flows": [
+        {
+          "address": 1050220,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "dword ptr [0x1008d4]"
+        },
+        {
+          "address": 1050258,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "dword ptr [0x1008d8]"
+        },
+        {
+          "address": 1050276,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "dword ptr [0x1008dc]"
+        },
+        {
+          "address": 1049907,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "dword ptr [0x1008bc]"
+        },
+        {
+          "address": 1049929,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "dword ptr [0x1008c4]"
+        },
+        {
+          "address": 1049983,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "dword ptr [0x1008c0]"
+        },
+        {
+          "address": 1049921,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "dword ptr [0x1008bc]"
+        },
+        {
+          "address": 1049975,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "dword ptr [0x1008c4]"
+        },
+        {
+          "address": 1049997,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "dword ptr [0x1008c0]"
+        },
+        {
+          "address": 1050530,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "dword ptr [0x1008d0]"
+        }
+      ],
+      "ddb": {
+        "control": 1048576,
+        "v86_api": 0,
+        "protected_api": 1048659,
+        "services": 1050664,
+        "service_count": 12,
+        "win32_services": 0,
+        "address": 1050712,
+        "name": "VMCPD   "
+      }
+    },
+    {
+      "id": "vmcpd_x86__42c3e21497fa",
+      "format": "LE",
+      "original_sha256": "42c3e21497fa0750807abcaf6dc5ba293a5997f2529f4c2110778159e29e3541",
+      "source": "original/disc/DirectX/vmcpd.x86",
+      "source_verified_unchanged": true,
+      "project": "legacy-native/projects/vmcpd_x86__42c3e21497fa.gpr",
+      "exports": "legacy-native/vmcpd_x86__42c3e21497fa/exports",
+      "summary": {
+        "program": "vmcpd.x86",
+        "language": "x86:LE:32:default",
+        "compiler_spec": "gcc",
+        "image_base": "00000000",
+        "ghidra_version": "12.1.4",
+        "functions": 43,
+        "decompiled": 43,
+        "assembly_only": 0,
+        "retried": 0,
+        "decompiled_with_fallback_style": 0,
+        "strings": 0,
+        "instructions": 866,
+        "executable_bytes": 2867,
+        "executable_bytes_without_instructions": 410,
+        "gap_padding_bytes": 0,
+        "gap_defined_data_bytes": 410,
+        "gap_ambiguous_bytes": 0,
+        "instruction_bytes_outside_functions": 0,
+        "unreachable_after_noreturn_regions": 0,
+        "unreachable_after_noreturn_bytes": 0,
+        "error_bookmarks": 0
+      },
+      "mapped_functions": 43,
+      "synthetic_external_functions": 0,
+      "function_artifact_count": 43,
+      "semantic_warning_functions": [
+        {
+          "address": "00100000",
+          "name": "VxD_control",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00100000_VxD_control.c"
+        },
+        {
+          "address": "00100053",
+          "name": "VxD_protected_api",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00100053_VxD_protected_api.c"
+        },
+        {
+          "address": "001000e2",
+          "name": "VxD_service_0002",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/001000e2_VxD_service_0002.c"
+        },
+        {
+          "address": "001000fa",
+          "name": "VxD_service_0003",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/001000fa_VxD_service_0003.c"
+        },
+        {
+          "address": "0010012b",
+          "name": "VxD_service_0004",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/0010012b_VxD_service_0004.c"
+        },
+        {
+          "address": "0010025b",
+          "name": "sub_0010025b",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/0010025b_sub_0010025b.c"
+        },
+        {
+          "address": "00100280",
+          "name": "relocation_candidate_00100280",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00100280_relocation_candidate_00100280.c"
+        },
+        {
+          "address": "001002e5",
+          "name": "relocation_candidate_001002e5",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/001002e5_relocation_candidate_001002e5.c"
+        },
+        {
+          "address": "0010040f",
+          "name": "sub_0010040f",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/0010040f_sub_0010040f.c"
+        },
+        {
+          "address": "0010043b",
+          "name": "sub_0010043b",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/0010043b_sub_0010043b.c"
+        },
+        {
+          "address": "0010043c",
+          "name": "relocation_candidate_0010043c",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/0010043c_relocation_candidate_0010043c.c"
+        },
+        {
+          "address": "00100447",
+          "name": "VxD_service_0007",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00100447_VxD_service_0007.c"
+        },
+        {
+          "address": "0010054f",
+          "name": "gap_code_0010054f",
+          "markers": [
+            "Could not recover",
+            "in_CF"
+          ],
+          "file": "functions/0010054f_gap_code_0010054f.c"
+        },
+        {
+          "address": "00100551",
+          "name": "gap_code_00100551",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/00100551_gap_code_00100551.c"
+        },
+        {
+          "address": "00100557",
+          "name": "relocation_candidate_00100557",
+          "markers": [
+            "Could not recover",
+            "in_CF"
+          ],
+          "file": "functions/00100557_relocation_candidate_00100557.c"
+        },
+        {
+          "address": "00100565",
+          "name": "gap_code_00100565",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/00100565_gap_code_00100565.c"
+        },
+        {
+          "address": "00100567",
+          "name": "gap_code_00100567",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/00100567_gap_code_00100567.c"
+        },
+        {
+          "address": "0010056d",
+          "name": "relocation_candidate_0010056d",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/0010056d_relocation_candidate_0010056d.c"
+        },
+        {
+          "address": "0010059b",
+          "name": "gap_code_0010059b",
+          "markers": [
+            "Could not recover",
+            "in_CF"
+          ],
+          "file": "functions/0010059b_gap_code_0010059b.c"
+        },
+        {
+          "address": "0010059d",
+          "name": "gap_code_0010059d",
+          "markers": [
+            "Could not recover"
+          ],
+          "file": "functions/0010059d_gap_code_0010059d.c"
+        },
+        {
+          "address": "001005a3",
+          "name": "relocation_candidate_001005a3",
+          "markers": [
+            "Could not recover",
+            "in_CF"
+          ],
+          "file": "functions/001005a3_relocation_candidate_001005a3.c"
+        },
+        {
+          "address": "0010064d",
+          "name": "sub_0010064d",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/0010064d_sub_0010064d.c"
+        },
+        {
+          "address": "00100697",
+          "name": "relocation_candidate_00100697",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00100697_relocation_candidate_00100697.c"
+        },
+        {
+          "address": "0010071a",
+          "name": "relocation_candidate_0010071a",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/0010071a_relocation_candidate_0010071a.c"
+        },
+        {
+          "address": "00100734",
+          "name": "VxD_service_0009",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00100734_VxD_service_0009.c"
+        },
+        {
+          "address": "00200000",
+          "name": "relocation_candidate_00200000",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00200000_relocation_candidate_00200000.c"
+        },
+        {
+          "address": "00500033",
+          "name": "sub_00500033",
+          "markers": [
+            "unaff_"
+          ],
+          "file": "functions/00500033_sub_00500033.c"
+        }
+      ],
+      "analysis_errors": [],
+      "unindexed_generated_functions_removed": [],
+      "mapped_object_count": 5,
+      "mapped_bytes": 2885,
+      "internal_fixup_sites": 125,
+      "all_loaded_bytes_verified": true,
+      "flow_discovered_instructions": 867,
+      "vxd_service_sites": 41,
+      "unresolved_indirect_flows": [
+        {
+          "address": 1049937,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "dword ptr [0x100848]"
+        },
+        {
+          "address": 1049959,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "dword ptr [0x100850]"
+        },
+        {
+          "address": 1050013,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "dword ptr [0x10084c]"
+        },
+        {
+          "address": 1049951,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "dword ptr [0x100848]"
+        },
+        {
+          "address": 1050005,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "dword ptr [0x100850]"
+        },
+        {
+          "address": 1050027,
+          "reason": "indirect-flow",
+          "mnemonic": "jmp",
+          "operands": "dword ptr [0x10084c]"
+        }
+      ],
+      "ddb": {
+        "control": 1048576,
+        "v86_api": 0,
+        "protected_api": 1048659,
+        "services": 1050548,
+        "service_count": 12,
+        "win32_services": 0,
+        "address": 1050596,
+        "name": "VMCPD   "
+      }
+    }
+  ],
+  "limitations": [
+    "Function recovery is a static-analysis estimate, not a proof of original function identities or a buildable source tree.",
+    "Ghidra output counts include synthetic NE import thunks; mapped and synthetic counts are separated below.",
+    "VxD operating-system services, port I/O, register-based return conventions and overlapping instructions are not fully modeled as ordinary C.",
+    "LE addresses are deterministic analysis addresses. They are not a captured Windows 9x runtime layout.",
+    "Independent LE byte verification covers object loading and applied internal fixups, not all runtime behavior."
+  ],
+  "totals": {
+    "mapped_functions": 1088,
+    "synthetic_external_functions": 212,
+    "function_artifact_count": 1300,
+    "modules": 10,
+    "functions": 1300,
+    "pseudocode": 1300,
+    "assembly_only": 0,
+    "ambiguous_executable_bytes": 113,
+    "analysis_error_bookmarks": 7
+  }
+}

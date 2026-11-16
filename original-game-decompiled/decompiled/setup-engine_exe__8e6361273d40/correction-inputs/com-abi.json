@@ -1,0 +1,36 @@
+{
+  "input_sha256": "8e6361273d4023693458b7d722633f243ad16f1efc0ee2c7e02f17a54794bb0a",
+  "original_GUIDs": {
+    "0x47b758": "0000010b-0000-0000-c000-000000000046",
+    "0x47b768": "00021401-0000-0000-c000-000000000046",
+    "0x47b778": "000214ee-0000-0000-c000-000000000046"
+  },
+  "interfaces": [
+    {
+      "interface": "IShellLinkA",
+      "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/shobjidl.h",
+      "header_sha256": "20d23f1f83289ca07d4a6ed5a701bc4342afae40f78fb6883b13fcea9715e25e",
+      "vtable_declaration": "typedef struct IShellLinkAVtbl {\n    BEGIN_INTERFACE\n\n    /*** IUnknown methods ***/\n    HRESULT (STDMETHODCALLTYPE *QueryInterface)(\n        IShellLinkA *This,\n        REFIID riid,\n        void **ppvObject);\n\n    ULONG (STDMETHODCALLTYPE *AddRef)(\n        IShellLinkA *This);\n\n    ULONG (STDMETHODCALLTYPE *Release)(\n        IShellLinkA *This);\n\n    /*** IShellLinkA methods ***/\n    HRESULT (STDMETHODCALLTYPE *GetPath)(\n        IShellLinkA *This,\n        LPSTR pszFile,\n        int cch,\n        WIN32_FIND_DATAA *pfd,\n        DWORD fFlags);\n\n    HRESULT (STDMETHODCALLTYPE *GetIDList)(\n        IShellLinkA *This,\n        PIDLIST_ABSOLUTE *ppidl);\n\n    HRESULT (STDMETHODCALLTYPE *SetIDList)(\n        IShellLinkA *This,\n        PCIDLIST_ABSOLUTE pidl);\n\n    HRESULT (STDMETHODCALLTYPE *GetDescription)(\n        IShellLinkA *This,\n        LPSTR pszName,\n        int cch);\n\n    HRESULT (STDMETHODCALLTYPE *SetDescription)(\n        IShellLinkA *This,\n        LPCSTR pszName);\n\n    HRESULT (STDMETHODCALLTYPE *GetWorkingDirectory)(\n        IShellLinkA *This,\n        LPSTR pszDir,\n        int cch);\n\n    HRESULT (STDMETHODCALLTYPE *SetWorkingDirectory)(\n        IShellLinkA *This,\n        LPCSTR pszDir);\n\n    HRESULT (STDMETHODCALLTYPE *GetArguments)(\n        IShellLinkA *This,\n        LPSTR pszArgs,\n        int cch);\n\n    HRESULT (STDMETHODCALLTYPE *SetArguments)(\n        IShellLinkA *This,\n        LPCSTR pszArgs);\n\n    HRESULT (STDMETHODCALLTYPE *GetHotkey)(\n        IShellLinkA *This,\n        WORD *pwHotkey);\n\n    HRESULT (STDMETHODCALLTYPE *SetHotkey)(\n        IShellLinkA *This,\n        WORD wHotkey);\n\n    HRESULT (STDMETHODCALLTYPE *GetShowCmd)(\n        IShellLinkA *This,\n        int *piShowCmd);\n\n    HRESULT (STDMETHODCALLTYPE *SetShowCmd)(\n        IShellLinkA *This,\n        int iShowCmd);\n\n    HRESULT (STDMETHODCALLTYPE *GetIconLocation)(\n        IShellLinkA *This,\n        LPSTR pszIconPath,\n        int cch,\n        int *piIcon);\n\n    HRESULT (STDMETHODCALLTYPE *SetIconLocation)(\n        IShellLinkA *This,\n        LPCSTR pszIconPath,\n        int iIcon);\n\n    HRESULT (STDMETHODCALLTYPE *SetRelativePath)(\n        IShellLinkA *This,\n        LPCSTR pszPathRel,\n        DWORD dwReserved);\n\n    HRESULT (STDMETHODCALLTYPE *Resolve)(\n        IShellLinkA *This,\n        HWND hwnd,\n        DWORD fFlags);\n\n    HRESULT (STDMETHODCALLTYPE *SetPath)(\n        IShellLinkA *This,\n        LPCSTR pszFile);\n\n    END_INTERFACE\n"
+    },
+    {
+      "interface": "IPersistFile",
+      "header": "/usr/x86_64-w64-mingw32/sys-root/mingw/include/objidl.h",
+      "header_sha256": "f65b3d779a71f076780b6ae8abc387246b70d0acff6fabb4bf4b6c82144f8d3b",
+      "vtable_declaration": "typedef struct IPersistFileVtbl {\n    BEGIN_INTERFACE\n\n    /*** IUnknown methods ***/\n    HRESULT (STDMETHODCALLTYPE *QueryInterface)(\n        IPersistFile *This,\n        REFIID riid,\n        void **ppvObject);\n\n    ULONG (STDMETHODCALLTYPE *AddRef)(\n        IPersistFile *This);\n\n    ULONG (STDMETHODCALLTYPE *Release)(\n        IPersistFile *This);\n\n    /*** IPersist methods ***/\n    HRESULT (STDMETHODCALLTYPE *GetClassID)(\n        IPersistFile *This,\n        CLSID *pClassID);\n\n    /*** IPersistFile methods ***/\n    HRESULT (STDMETHODCALLTYPE *IsDirty)(\n        IPersistFile *This);\n\n    HRESULT (STDMETHODCALLTYPE *Load)(\n        IPersistFile *This,\n        LPCOLESTR pszFileName,\n        DWORD dwMode);\n\n    HRESULT (STDMETHODCALLTYPE *Save)(\n        IPersistFile *This,\n        LPCOLESTR pszFileName,\n        WINBOOL fRemember);\n\n    HRESULT (STDMETHODCALLTYPE *SaveCompleted)(\n        IPersistFile *This,\n        LPCOLESTR pszFileName);\n\n    HRESULT (STDMETHODCALLTYPE *GetCurFile)(\n        IPersistFile *This,\n        LPOLESTR *ppszFileName);\n\n    END_INTERFACE\n"
+    }
+  ],
+  "native_calls": {
+    "00457331": "IShellLinkA::SetPath(this,char*)",
+    "00457343": "IShellLinkA::SetArguments(this,char*)",
+    "00457358": "IShellLinkA::SetWorkingDirectory(this,char*)",
+    "00457371": "IShellLinkA::SetIconLocation(this,char*,int)",
+    "0045737e": "IShellLinkA::SetShowCmd(this,int)",
+    "00457393": "IShellLinkA::SetDescription(this,char*)",
+    "004573a8": "IShellLinkA::SetHotkey(this,WORD)",
+    "004573ba": "IUnknown::QueryInterface(this,REFIID,void**)",
+    "004573e3": "IPersistFile::Save(this,wchar_t*,BOOL)",
+    "00457416": "IPersistFile::Release(this)",
+    "0045741f": "IShellLinkA::Release(this)"
+  },
+  "verification": "GUIDs, vtable offsets, and exact PUSH argument counts match the local SDK declarations and original com-create-query-save-release.asm. All these native methods use stdcall."
+}
