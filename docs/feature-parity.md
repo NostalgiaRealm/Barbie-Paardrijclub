@@ -1,6 +1,6 @@
 # Feature and content parity
 
-This is the discovered original-content inventory and implementation ledger. All native gameplay functions and original authored archives are retained in the Wasm build, with shared browser host adapters implemented. Local Chrome has followed the normal options/sign-in/horse/pager route into race and returned to the tackroom and normal exit. General gameplay verification is restricted to race; non-race validation below is static source evidence or controlled audio execution, not a campaign playthrough. Performance and deployment status are tracked separately in [validation](validation.md) and [hosting](hosting.md).
+This is the discovered original-content inventory and implementation ledger. All native gameplay functions and original authored archives are retained in the Wasm build, with shared browser host adapters implemented. Local Chrome has followed the normal options/sign-in/horse/pager route into race and returned to the tackroom and normal exit. Race was the only activity tested through completion. Version 1.0.1 also exercised cutscene skipping during navigation to the race. Its focused browser and native checks are recorded in the [skip report](../evidence/skip/completion.json). Performance and deployment status are tracked separately in [validation](validation.md) and [hosting](hosting.md).
 
 The exhaustive [machine content inventory](../original-game-decompiled/authored-content/content-inventory.json) preserves all 4,124 members in all 56 archives, all 734 animation objects, all 54 active scripts, source identities, and native name-reference candidates. The [readable inventory](../original-game-decompiled/authored-content/CONTENT_INVENTORY.md) lists every archive and active script. Unindexed old remnants are separately retained and are not counted as game features.
 
@@ -10,24 +10,24 @@ All 27 distinct scene names below are explicit cases in native factory `0x004124
 
 | Native scene | Recovered role | Original evidence | Implemented | Browser verified |
 |---|---|---|---|---|
-| `MattelLogoNode` | Mattel logo | `0x00420e40`; Static factory/constructor; original startup observed | Original native code/data retained; shared host adapters implemented | Observed in local Chrome startup |
-| `HCLogoNode` | HumanCode logo | `0x004198b0`; Static factory/constructor; original startup observed | Original native code/data retained; shared host adapters implemented | Observed in local Chrome startup |
-| `BarbieSoftLogoNode` | Barbie Software logo | `0x00409f40`; Static factory/constructor; original startup observed | Original native code/data retained; shared host adapters implemented | Observed in local Chrome startup |
-| `preferences` | Preferences | `0x00421520`; Static factory/constructor; original startup observed | Original native code/data retained; shared host adapters implemented | Observed in local Chrome startup |
+| `MattelLogoNode` | Mattel logo | `0x00420e40`; Static factory/constructor; original startup observed | Original native code/data retained; shared host adapters implemented | Startup observed and two-second skip accepted in local and public Chrome |
+| `HCLogoNode` | HumanCode logo | `0x004198b0`; Static factory/constructor; original startup observed | Original native code/data retained; shared host adapters implemented | Startup observed and two-second skip accepted in local and public Chrome |
+| `BarbieSoftLogoNode` | Barbie Software logo | `0x00409f40`; Static factory/constructor; original startup observed | Original native code/data retained; shared host adapters implemented | Startup observed and two-second skip accepted in local and public Chrome |
+| `preferences` | Preferences | `0x00421520`; Static factory/constructor; original startup observed | Original native code/data retained; shared host adapters implemented | Original Dutch options observed in Chrome |
 | `signin` | Player sign-in | `0x004274c0`; Static factory/constructor; original startup observed | Original native code/data retained; shared host adapters implemented | Normal sign-in/name confirmation observed in Chrome |
 | `stable` | Stable / horse choice | `0x00429e80`; Static factory/constructor | Original native code/data retained; shared host adapters implemented | Horse selection/name route observed; all 60 name cues additionally tested through controlled native selectors |
-| `tackroom` | Tack room | `0x0042c170`; Static factory/constructor | Original native code/data retained; shared host adapters implemented | Entered normally, pager invitation, return from race and exit observed |
+| `tackroom` | Tack room | `0x0042c170`; Static factory/constructor | Original native code/data retained; shared host adapters implemented | First tackroom tutorial skipped, pager invitation accepted, return from race and exit observed |
 | `bulletinboard` | Bulletin board | `0x0040de80`; Static factory/constructor | Original native code/data retained; shared host adapters implemented | Not tested |
 | `grooming` | Grooming | `0x00413c50`; Static factory/constructor | Original native code/data retained; shared host adapters implemented | Not tested |
 | `carousel` | Carousel / chest / quilt scene | `0x0040f9d0`; Static factory/constructor | Original native code/data retained; shared host adapters implemented | Not tested |
 | `applesort` | Apple sorting activity | `0x00401580`; Static factory/constructor | Original native code/data retained; shared host adapters implemented | Not tested |
 | `leapfrog` | Frog activity | `0x0041f1e0`; Static factory/constructor | Original native code/data retained; shared host adapters implemented | Not tested |
-| `yard` | Yard | `0x0043d0f0`; Static factory/constructor | Original native code/data retained; shared host adapters implemented | Not tested |
+| `yard` | Yard | `0x0043d0f0`; Static factory/constructor | Original native code/data retained; shared host adapters implemented | Courtyard introduction skipped to stable in local and public Chrome |
 | `vinegame` | Vine activity | `0x0043c410`; Static factory/constructor | Original native code/data retained; shared host adapters implemented | Not tested |
 | `bellgame` | Bell activity | `0x0040a8d0`; Static factory/constructor | Original native code/data retained; shared host adapters implemented | Not tested |
 | `opendoor` | Door movie scene | `0x00421050`; Static factory/constructor | Original native code/data retained; shared host adapters implemented | Not tested |
 | `finalpayoff` | Final payoff scene | `0x004119a0`; Static factory/constructor | Original native code/data retained; shared host adapters implemented | Not tested |
-| `intromovie` | Introduction movie | `0x0041e980`; Static factory/constructor | Original native code/data retained; shared host adapters implemented | No scene navigation; full 420-frame original Intro passed isolated native/browser audio-video timing capture |
+| `intromovie` | Introduction movie | `0x0041e980`; Static factory/constructor | Original native code/data retained; shared host adapters implemented | Intro skipped to the courtyard in local and public Chrome. A separate capture checked audio/video timing across all 420 frames |
 | `race` | Race | `0x00422e90`; Static factory/constructor | Original native code/data retained; shared host adapters implemented | Selected activity: starting line/countdown/motion and normal return observed; performance report separate |
 | `appleW` | Apple West trail | `0x0040a240`; Static factory/constructor | Original native code/data retained; shared host adapters implemented | No gameplay test; controlled native trail ambient/movement/voice cases passed |
 | `cottageL` | Cottage Way Loop trail | `0x0040a3a0`; Static factory/constructor | Original native code/data retained; shared host adapters implemented | No gameplay test; controlled native trail ambient/movement/voice cases passed |

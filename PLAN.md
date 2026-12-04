@@ -25,7 +25,6 @@ Steps 1–7 record the completed original browser/icon releases and desktop vers
 - The input scope check also includes all 33 INF files, 59 installed uninstall-log actions and the controller help file's macros. The manual contains no JavaScript or embedded files. Whole-input executable-header scanning found two embedded native payloads; both exactly match already inventoried helper DLLs, including the shell helper's trailing data.
 - Source media inventory has995 WAV members and14 video sources with audio. Full source/native playback, original placement and required browser-output checks pass; `docs/audio-cue-map.json` and `evidence/audio-host/completion.json` bind the final evidence.
 - The user restored SSH access and performed the prepared one-time administrator setup for initial release `20261113T194124Z`, with only one Barbie include added to the shared site. The current published skip release is `20261113T235712Z`; its public delivery and focused browser/race checks pass without another server-configuration change.
-- REA server's native Ghidra provider lacks `GHIDRA_INSTALL_DIR`; installed `ghidra-headless` can perform retained exports directly without changing global configuration.
 
 ## Continuation constraints
 

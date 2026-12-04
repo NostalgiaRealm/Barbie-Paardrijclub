@@ -26,4 +26,4 @@ Every current script instruction is decoded, but some exact operation names inte
 
 Do not normalize the `PagerDelay` jump-to-header, substitute `mysteryf`, discard `pause`/`spause`, or incorporate unindexed residual scripts as current behavior. Those findings are recorded separately and require original reachability/call-state evidence before any port-specific decision.
 
-General gameplay observation remains limited to the one representative activity required by `docs/request.txt`; full-game audio cue checks are a separate explicit exception. Asset inventory and decompilation are not gameplay tests. Browser implementation and verification statuses in this subtree are currently not started/none.
+General gameplay observation remains limited to the one representative activity required by `docs/request.txt`; full-game audio cue checks are a separate explicit exception. Asset inventory and decompilation are not gameplay tests. For the implemented port, consult the [audio validation report](../../docs/audio-validation.md) and the [release verification record](../../evidence/skip/completion.json).

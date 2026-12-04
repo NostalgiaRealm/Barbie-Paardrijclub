@@ -67,7 +67,7 @@ The supplied `trails.omt` SCR/3 `PagerDelay` has a literal jump to offset zero, 
 
 Sound arguments use **queue then preempt**, proven by native log-string selection and list operations. The toolbar voice helper preempts channel14. Parameter9 is a millisecond seek position, not playback rate. Thirteen owner-event calls request voice audio; nine leapfrog duck/babyduck/frog2 event sites explicitly dispatch no audio because frame records supply those effects. Preserve these negative cases.
 
-The four silent WAV records named `pause`/`spause` are original source assets and are retained. All 995 WAV records are structurally readable; all 14 audio-bearing Smacker files decode completely. These source checks do not establish correct scene placement, runtime timing, synchronization or browser playback. The full-game cue map and live dispatch checks belong to the continuing port/audio work.
+The four silent WAV records named `pause`/`spause` are original source assets and are retained. All 995 WAV records are structurally readable; all 14 audio-bearing Smacker files decode completely. These source checks do not establish correct scene placement, runtime timing, synchronization or browser playback. The [audio validation report](../../docs/audio-validation.md) links the completed whole-game cue map, controlled dispatch checks and browser playback measurements.
 
 ## Format-reference provenance
 

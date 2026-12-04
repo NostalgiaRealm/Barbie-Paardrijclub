@@ -41,7 +41,7 @@ The focused reports under `evidence/skip/` cover the changed input and native co
 
 ## Host and scope
 
-Existing SSH alias `Debian` connects as`rick`. In this desktop session the restored agent socket is `/run/user/1000/gcr/ssh`; it contains no credential material and is session-specific.
+The recorded publication used the SSH alias `Debian` as `rick`. The command below uses the agent socket from that desktop session. If the current shell already has a working agent, use `ssh -o BatchMode=yes Debian 'id -un'`.
 
 ```sh
 SSH_AUTH_SOCK=/run/user/1000/gcr/ssh ssh -o BatchMode=yes Debian 'id -un'
@@ -49,7 +49,7 @@ SSH_AUTH_SOCK=/run/user/1000/gcr/ssh ssh -o BatchMode=yes Debian 'id -un'
 
 Nginx1.26.3 serves the existing hostname and certificate. No DNS/TLS change was needed. The shared parent `/var/www/games.nostalgiarealm.com` remains root-owned0755. Only the new Barbie container is`rick:www-data`0755.
 
-The original read-only snapshot is `evidence/hosting/read-only-2026-11-13.json`. At that time both Barbie URLs returned404 and the site SHA-256 was `33e54e49f7405d65a7628f507083810b79881bf5e81d79d9e53c0098fda1e8bb`. After the user's administrator setup, the site hash is `ed7daf9eb73daa9822cb0f2a94545aa2858ff039c5a5c10f823484704d5a3ddf`. Removing exactly the inserted include reproduces the original hash. The snippet hash is `45660ec6aa71848a33b71052b925fe6852851effe5c9f5093dbe594501a744fa`.
+The original read-only snapshot is `evidence/hosting/read-only-2026-11-13.json`. At that time both Barbie URLs returned404 and the site SHA-256 was `33e54e49f7405d65a7628f507083810b79881bf5e81d79d9e53c0098fda1e8bb`. Immediately after the initial setup, the site hash was `ed7daf9eb73daa9822cb0f2a94545aa2858ff039c5a5c10f823484704d5a3ddf`. Removing exactly the inserted include reproduces the original hash. The original snippet hash was `45660ec6aa71848a33b71052b925fe6852851effe5c9f5093dbe594501a744fa`.
 
 Reference procedures were read from A2 `docs/hosting.md` and Maisy `docs/hosting.md`, `tools/deploy-website.sh`, and `tools/server-setup-website.sh`. Their files and live game locations were not changed.
 

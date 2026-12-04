@@ -1,9 +1,6 @@
 # Reference notes: audio, input, performance, and hosting
 
-Read-only reference inspection on 2026-11-13. No reference project, original
-media, browser save, or remote host was changed. These are reuse candidates and
-recorded reference behavior, not Barbie findings or runtime validation. Barbie's
-mandatory complete-decompilation prerequisite remains in force.
+These notes record the other ports as inspected on 13 November 2026, before Barbie's decompilation was complete. For Barbie's selected implementations and test results, see the [audio validation](audio-validation.md), [riding controls](riding-controls.md), [race measurements](performance-validation.md) and [hosting guide](hosting.md).
 
 ## Source boundaries
 
@@ -161,59 +158,9 @@ speed, altered timing gates, or fewer effects/rays without Barbie evidence.
 Record browser/host/GPU, raw frame intervals and sustained slow sections. These
 are emulated profiles, not claims about physical phones.
 
-## Established deployment route
+## Hosting references
 
-Current local evidence is in `A2 Racer 4/docs/hosting.md` and
-`Maisy's Playhouse (1999)/docs/hosting.md`, corroborated by Superkarts and KAO
-deployment scripts. Remote access, DNS, TLS and current Nginx configuration
-were not checked during this reference-only task.
-
-| Item | Established reference |
-| --- | --- |
-| SSH target | Alias `Debian` in user's SSH configuration |
-| Server software | Nginx |
-| Existing site file | `/etc/nginx/sites-available/games.nostalgiarealm.com` |
-| Parent document root | `/var/www/games.nostalgiarealm.com` |
-| Existing game ownership | `rick`, writable without sudo after setup; Nginx reads |
-| Barbie destination to verify/create | `/var/www/games.nostalgiarealm.com/barbiepaardrijclub` |
-| Barbie public address | `https://games.nostalgiarealm.com/barbiepaardrijclub/` |
-
-Maisy's 2026-11-11 status records a working plain SSH agent at
-`SSH_AUTH_SOCK=/run/user/1000/ssh-agent.socket`; the desktop keyring agent refused
-to sign. This is an access troubleshooting clue, not evidence of present access.
-No key material or credential values are copied into this project.
-
-`Maisy's Playhouse (1999)/tools/deploy-website.sh` verifies runtime inputs,
-uses content comparisons and `rsync -azL --checksum --no-owner --no-group
---delete-delay --delay-updates --chmod=D755,F644 --mkpath`, then compares public
-hashes and range responses. Its destination guard only accepts paths ending
-`/maisysplayhouse`; adapt that guard to Barbie in a new project-local script.
-Do not invoke the reference script for Barbie, because it builds and deploys
-the reference game. `-L` follows staged symlinks, so a Barbie release manifest
-must validate every selected publication file before upload.
-
-`tools/server-setup-website.sh` in the same reference uses a backed-up edit of
-the existing site, narrowly scoped slash redirect and game locations,
-`nginx -t`, and restore-on-validation-failure before reloading. Its insertion
-markers and `rsync --delete` staging step require adaptation to observed current
-configuration. Its update script's delayed rsync is not a complete atomic
-release directory with retained rollback. Barbie's stronger request calls for
-a new staging/release directory, verification, atomic game-only switch, and
-retained prior Barbie release rather than merely copying this script verbatim.
-
-Only add headers required by the chosen Barbie runtime. The Maisy worker needs
-SharedArrayBuffer and uses per-game COOP/COEP/CORP; A2 does not establish that
-Barbie needs those headers. Restrict any service worker to Barbie's subpath.
-Keep `application/wasm`, normal module MIME types, `.wav` mapping if used, genuine
-404s, slash redirect preserving query, and cache revalidation for stable names.
-Do not gzip range-read binary archives; compress text and Wasm where useful.
-
-Public checks must verify exact bare/slash URLs, valid TLS, direct reload,
-matching release hashes, correct MIME and non-HTML bodies, needed headers and
-range bytes, one representative activity with input/audio, plus every deployed
-referenced audio asset's completeness/decodability. Publish runtime only; exclude
-ISO, Wine prefix, native binaries unless explicitly part of required runtime,
-decompilation databases, tools, analysis, and secrets. Do not alter other games.
+A2 and Maisy documented the existing Debian Nginx site. Maisy's deployment scripts checked the game-specific destination, compared public hashes and verified byte ranges. Barbie implements its release staging, atomic publication and rollback in `tools/deploy/`. Use the [Barbie hosting guide](hosting.md) for the deployed route, Nginx headers and release procedure.
 
 ## Licenses and provenance
 
@@ -234,7 +181,3 @@ decompilation databases, tools, analysis, and secrets. Do not alter other games.
   are reused. No such artwork has been copied in this task.
 - Original game media retain their own ownership; reference notices are not
   evidence of a universal redistribution grant for Barbie media.
-
-No port code or runtime assets were created by this reference task. The next
-step is to use these findings only after Barbie's own decompilation inventory,
-authored-data formats, and complete native exports are reconciled.

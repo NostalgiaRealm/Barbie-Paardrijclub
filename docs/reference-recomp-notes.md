@@ -1,6 +1,6 @@
 # Reference implementation notes
 
-Read-only inspection on 2026-11-13. These notes concern reusable tooling and observed source structure; they establish no Barbie architecture, behavior, parity, or port feasibility. Neither reference repository was modified or executed, and no Barbie host or WebAssembly was built.
+These notes record the reference tools and source structure inspected on 13 November 2026. Barbie's implemented pipeline and module coverage are documented in the [recompiler guide](recompiler.md) and [decompilation coverage](decompilation-coverage.md).
 
 ## Reference identities and boundaries
 
@@ -108,15 +108,7 @@ Do not copy A2's `replacements.py` or race wrapper wholesale. It contains origin
 
 ## Hosting reference
 
-Both documents identify SSH target `Debian`, Nginx site `/etc/nginx/sites-available/games.nostalgiarealm.com`, and runtime directories beneath `/var/www/games.nostalgiarealm.com/`. Existing game directories are owned by `rick`. These are documented reference values; current access and Barbie destination still need inspection.
-
-- `tools/deploy-website.sh` builds and rsyncs only `dist/`, guards the game-specific destination suffix, and compares live files with local SHA-256.
-- First setup uses a user-owned staging upload and a narrow Nginx location with configuration backup and `nginx -t` rollback before reload.
-- Maisy requires byte ranges and isolation headers; A2 requires byte ranges and suitable Wasm/WAV MIME types. Both avoid gzip on archive data read by ranges.
-- Maisy's hosting notes report `SSH_AUTH_SOCK=/run/user/1000/ssh-agent.socket` because the desktop keyring agent refused signing. This is a pointer for troubleshooting, not proof of current authentication.
-- Neither deploy script retains a complete release-directory rollback by itself. Barbie's request calls for release staging plus rollback of any prior Barbie deployment, so adapt that procedure explicitly rather than mirroring blindly.
-
-Only the finished validated Barbie runtime/assets may be uploaded. Do not copy these reference scripts unchanged: they guard and target their own game paths.
+A2 and Maisy supplied examples of runtime-only uploads, destination checks and byte-range verification. Barbie uses its own scoped deployment scripts and retained release directories. The [hosting guide](hosting.md) gives the implemented procedure.
 
 ## Provenance and licensing
 
@@ -140,6 +132,6 @@ Four packed inputs retain their true original unpacker entry, verified compresse
 
 The independently decoded PE boundary audit compares original instruction bytes and direct CALL/JMP targets with the current listing; its report carries the listing hash, so later exports invalidate it. `audit_native_seeds.py` additionally checks every explicit metadata/dispatch-derived entry. These checks found and repaired calls and VMT entries landing inside falsely decoded instructions even after Ghidra reported no failed functions.
 
-To refresh coverage after the last coordinated export, use the analysis Python environment for `classify_native_gaps.py`, `classify_native_termination.py`, `classify_crt_termination.py`, and `audit_instruction_boundaries.py`, passing `original-game-decompiled` to each. Then run `reconcile_native_coverage.py` with the same root. Inspect `inventory/native-unresolved.json`, not only the export totals. Evidence-backed dispositions live in `inventory/native-resolution-parts/`. The current module counts and unresolved state are deliberately kept in `COVERAGE_REPORT.native.md` rather than duplicated here. Authored-content and archive/install inventory reconciliation remain separate prerequisites.
+To refresh coverage after the last coordinated export, use the analysis Python environment for `classify_native_gaps.py`, `classify_native_termination.py`, `classify_crt_termination.py`, and `audit_instruction_boundaries.py`, passing `original-game-decompiled` to each. Then run `reconcile_native_coverage.py` with the same root. Inspect `inventory/native-unresolved.json`, not only the export totals. Evidence-backed dispositions live in `inventory/native-resolution-parts/`. The current module counts and unresolved state are deliberately kept in `COVERAGE_REPORT.native.md` rather than duplicated here. The [decompilation completion record](../original-game-decompiled/inventory/decompilation-completion.json) includes the separate authored-content and archive/install reconciliation.
 
 The auxiliary C-flow completion is documented in `docs/auxiliary-native-analysis.md`. Exact output-pointer and calling-convention corrections restore code omitted despite complete C-file counts. The reusable correction runner now validates required stage-audit files before promotion, and supports exact native function/call signatures, finite dispatch overrides, instruction-graph unions, manual calls, returning helpers and removal of stale internal-JMP flow overrides. Auxiliary warning dispositions and 330 supplemental C exports are hash-bound to the current canonical files.

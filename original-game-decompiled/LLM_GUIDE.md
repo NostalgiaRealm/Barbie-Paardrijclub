@@ -1,6 +1,6 @@
-# Decompilation continuation guide
+# Decompilation guide
 
-Read `../docs/request.txt`, `README.md`, `COVERAGE_REPORT.md`, `COVERAGE_REPORT.native.md`, and `inventory/native-unresolved.json`. The user explicitly requires full decompilation before any browser host, recompilation or prototype. Continue independent analysis when a module is blocked; do not relax this prerequisite.
+Read `../docs/request.txt`, `README.md`, `COVERAGE_REPORT.md`, `COVERAGE_REPORT.native.md`, and `inventory/native-unresolved.json`. The [closure record](inventory/decompilation-completion.json) documents completion of the decompilation before port implementation began.
 
 ## Evidence and ownership
 
@@ -21,6 +21,6 @@ The native reconciler merges `inventory/native-coverage-resolutions.json` and `i
 
 Do not count synthetic imports, breakpoint padding or alternate x86 entry fragments as exact original authored function totals. Preserve them and report categories. A Ghidra warning is evidence to investigate, not automatically a failure or automatically harmless.
 
-## Current continuation
+## Port and validation records
 
-All inventoried native modules and authored-code formats are recovered and reconciled; the closure record binds the current native-flow evidence and canonical exports. The authored structural recovery is complete, with the original `PagerDelay` malformed branch retained and labelled. Whole-game audio semantic mapping continues independently. Browser implementation now proceeds outside this directory. No gameplay benchmark or validated release exists yet. The project-root plan and coverage reports are the current phase authority.
+The closure record covers all inventoried native modules and authored-code formats, including the original malformed `PagerDelay` branch. The browser port and desktop packages have shipped. Use the [release record](../evidence/skip/completion.json) for version 1.0.1, the [audio validation report](../docs/audio-validation.md) for whole-game cue coverage, and the [performance report](../docs/performance-validation.md) for the selected race. The [project README](../README.md) explains the distinction between canvas presentations and unique game pictures.

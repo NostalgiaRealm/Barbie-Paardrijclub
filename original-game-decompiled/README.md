@@ -48,8 +48,8 @@ python3 original-game-decompiled/scripts/reconcile_native_coverage.py original-g
 python3 original-game-decompiled/scripts/reconcile_decompilation.py
 ```
 
-Use the retained correction logs and analysis scripts to reproduce the canonical corrected export, rather than replacing it with an initial uncorrected import. Authored recovery commands are in `authored-content/README.md`; NE/LE commands and verification are in `legacy-native/` and their analysis tools. The installed `ghidra-headless` runner is used directly because the REA server currently lacks its Ghidra installation setting. No global server setting was changed.
+Use the retained correction logs and analysis scripts to reproduce the canonical corrected export, rather than replacing it with an initial uncorrected import. Authored recovery commands are in `authored-content/README.md`; NE/LE commands and verification are in `legacy-native/` and their analysis tools. The recorded exports used the installed `ghidra-headless` runner directly.
 
 ## Boundaries
 
-This directory is never release output. It contains no generated browser Wasm or browser host. Do not publish it. Inputs stay unchanged; analysis corrections modify only Ghidra databases and generated analysis files. The full module inventory and all code-bearing formats must be reconciled before the project’s browser implementation begins. Coverage does not establish runtime parity, audio placement or performance.
+This directory is never release output. It contains no generated browser Wasm or browser host. Do not publish it. Inputs stay unchanged; analysis corrections modify only Ghidra databases and generated analysis files. The full module and format reconciliation preceded browser implementation. The [project README](../README.md) links to the subsequent playback, race and release checks.

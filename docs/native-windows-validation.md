@@ -16,32 +16,23 @@ Evidence is in `evidence/native/windows/metadata.json`, `report.json`, `renderer
 
 The A2 Racer 4 and RedCat SuperKarts desktop records were consulted read-only. Their existing Windows records establish cross-package creation/metadata rather than a proven Wine runtime test, so this project does not inherit a Windows-execution claim from them.
 
-## Isolation and reproduction
+## Running the current checker
 
-The check uses only:
+The November 1.0.0 observation is retained under `evidence/native/windows/`. For a new build, the checker reads the version from `desktop/release.json`. It writes to `evidence/native/<version>/windows/` and creates its disposable Wine prefix at `temp_work/native-test-wine-prefix-<version>/`. The unversioned prefix from the original test is no longer needed.
 
-- Wine prefix: `temp_work/native-test-wine-prefix/`.
-- Windows user-data override: `C:\barbie-native-test-user-data`, inside that prefix.
-- A separate Xvfb display allocated with `-displayfd`, closed by the check's owner afterward.
-- Evidence: `evidence/native/windows/`.
-
-The original-game `wine-prefix/`, the user's default `~/.wine`, browser saves and other Wine installations are not selected. The harness records before/after registry hashes for both protected prefixes. Runtime Wine menu/desktop integration is disabled for this test process. The harness does not disable Electron's sandbox, renderer sandbox, or web security, and does not change production build flags.
-
-From the project root:
+The installer metadata check reads the packaged installer directly. The optional Wine test launches the unpacked executable with its own Xvfb display and `C:\barbie-native-test-user-data` inside the test prefix. It checks registry hashes in the protected original-game and default user prefixes before and after the run. The two invocations below are for a **new release checkout** with its own evidence directory. Reusing an existing release's evidence directory can overwrite its retained reports.
 
 ```sh
-python3 tools/native/check-windows.py --prepare-only
-python3 tools/native/check-windows.py --exe native-builds/1.0.0/win-unpacked/barbiepaardrijclub.exe
-python3 tools/native/check-windows.py --installer native-builds/1.0.0/Barbie-Paardrijclub-1.0.0-win-x64.exe
+version=$(node -p "require('./desktop/release.json').version")
+python3 tools/native/check-windows.py --installer "native-builds/$version/Barbie-Paardrijclub-$version-win-x64.exe"
+python3 tools/native/check-windows.py --exe "native-builds/$version/win-unpacked/barbiepaardrijclub.exe"
 ```
 
-The `--installer` operation is static-only and does not start Wine or create a display.
-
-Preparation is idempotent only for a prefix bearing this test's exact ownership marker. An existing unrecognized directory is rejected. The runtime helper terminates only its own Wine prefix/server and owned display, retaining the logs and prefix for diagnosis.
+The Wine helper recognizes its prefix by an ownership marker. It creates a missing prefix and rejects an unrecognized existing directory. Closing its Wine server and display leaves the output reports available in the versioned evidence directory.
 
 ## What the check establishes
 
-Before launch, `metadata.json` checks the PE architecture/GUI subsystem, fixed 1.0.0 file/product version, product name and embedded icon-group payloads against `desktop/icons/windows.ico`.
+Before launch, `metadata.json` checks the PE architecture/GUI subsystem, file and product versions from the selected release, product name and embedded icon-group payloads against `desktop/icons/windows.ico`.
 
 The actual packaged executable is launched normally with diagnostic logging, an ephemeral loopback debugging endpoint, `--game-debug` and the isolated Windows user-data override. It has 35 seconds to expose that endpoint. If it cannot start under Wine, the failure is retained; startup is not forced through sandbox-disabling flags.
 
