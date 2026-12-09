@@ -25,7 +25,15 @@ export function installThreads(m, host) {
       }
     }}],
   ]);
-  const done = t => { for(const e of host.handles.values())if(e.type==='mutex'&&e.owner===t.id){e.owner=0;e.depth=0;e.abandoned=true;}t.exited=true; t.exitCode=0; t.due=Infinity; if(t.stack){host.heap.release(t.stack);t.stack=0;} };
+  const done = t => {
+    for (const e of host.handles.values()) if (e.type === 'mutex' && e.owner === t.id) {
+      e.owner = 0; e.depth = 0; e.abandoned = true;
+    }
+    t.exited = true; t.exitCode = 0; t.due = Infinity;
+    if (t.stack) { host.heap.release(t.stack); t.stack = 0; }
+    // Open handles retain the exit status independently of the scheduler.
+    threads.delete(t);
+  };
   const consumeEvent = h => {
     const e=host.handles.get(h);
     if (!e || e.type!=='event') return null;

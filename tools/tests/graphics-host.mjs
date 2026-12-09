@@ -2,15 +2,16 @@
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { installGdi32 } from '../../source/host/gdi32.js';
+import { installUser32 } from '../../source/host/user32.js';
 import { installDirectDraw } from '../../source/host/directdraw.js';
 import { Heap } from '../../source/host/kernel32.js';
 
 const memory = new ArrayBuffer(32 * 1024 * 1024);
 const u8 = new Uint8Array(memory), u16 = new Uint16Array(memory), u32 = new Uint32Array(memory), i32 = new Int32Array(memory);
 const imports = new Map(), thunks = new Map(), callbacks = new Map();
-let low = 0x20000, thunk = 0xf0000000, token = 0, completed = 0, waits = 0, printed = 0;
+let low = 0x20000, thunk = 0xf0000000, token = 0, completed = 0, waits = 0, printed = 0, atom = 0;
 const m = {
-  u8, u16, u32, i32,
+  u8, u16, u32, i32, bound: new Set(), bindRaw() {},
   api(name, count, fn) { imports.set(name, { count, fn }); },
   makeThunk(name, pop, fn) { const p = thunk++; thunks.set(p, { name, pop, fn }); return p; },
   lowAlloc(n) { const p = low; low = (low + n + 15) & ~15; return p; },
@@ -23,9 +24,9 @@ const host = {
   screen: { width: 640, height: 480, pixels: new Uint8Array(640 * 480), palette: new Uint32Array(256), markDirty() {}, paletteChanged() {}, present() { return ++token; }, flipStatus(t) { return completed >= t; }, waitForFlip(t) { waits++; completed = t; } },
   text: { metrics: () => ({ height: 12, ascent: 9, descent: 3, internalLeading: 0, aveWidth: 6, maxWidth: 8 }), width: (f, s) => s.length * 6, raster: (f, s) => ({ w: s.length * 6, h: 12, alpha: new Uint8Array(s.length * 72).fill(255) }) },
   latin1At: (p, n) => String.fromCharCode(...u8.subarray(p, p + n)),
-  log() {}, canPrint: () => true, printPage() { printed++; },
+  log() {}, addAsyncSource() {}, addAtom() { return ++atom; }, canPrint: () => true, printPage() { printed++; },
 };
-installGdi32(m, host); installDirectDraw(m, host);
+installGdi32(m, host); installUser32(m, host); installDirectDraw(m, host);
 const importEvidence = JSON.parse(readFileSync(new URL('./graphics-imports.json', import.meta.url), 'utf8'));
 for (const name of importEvidence.imports) assert(imports.has(name), 'original static import bound: ' + name);
 const alloc = (n = 128) => host.heap.alloc(n, true);
@@ -127,6 +128,29 @@ const compatData = host.gdi.get(compatible).s.data; compatData.set([1, 2, 3, 0, 
 const dibBytes = alloc(8);
 assert.equal(call('GDI32.DLL!GetDIBits', display, compatible, 0, 2, dibBytes, info, 0), 2);
 assert.deepEqual([...u8.subarray(dibBytes, dibBytes + 8)], [4, 5, 6, 0, 1, 2, 3, 0], 'GetDIBits returns bottom-up DWORD-aligned rows');
+
+// The lazy stock bitmap belongs to its DC, even when a caller's bitmap is selected at teardown.
+const objectCount = host.gdi.size, desktop = call('USER32.DLL!GetDesktopWindow'), ps = alloc(64);
+for (let i = 0; i < 256; i++) {
+  const memoryDC = call('GDI32.DLL!CreateCompatibleDC', display);
+  assert.equal(call('GDI32.DLL!SaveDC', memoryDC), 1);
+  const initial = call('GDI32.DLL!SelectObject', memoryDC, compatible);
+  assert(initial && host.gdi.has(initial));
+  assert.equal(call('GDI32.DLL!RestoreDC', memoryDC, -1), 1);
+  assert.equal(call('GDI32.DLL!GetCurrentObject', memoryDC, 7), initial);
+  if (i % 2) assert.equal(call('GDI32.DLL!SelectObject', memoryDC, compatible), initial);
+  assert.equal(call('GDI32.DLL!DeleteDC', memoryDC), 1);
+  assert(!host.gdi.has(initial), 'discard the DC-owned bitmap');
+  assert(host.gdi.has(compatible), 'retain the caller-owned bitmap');
+  const screenDC = call('USER32.DLL!GetDC', 0);
+  assert(call('GDI32.DLL!GetCurrentObject', screenDC, 7));
+  assert.equal(call('USER32.DLL!ReleaseDC', 0, screenDC), 1);
+  const paintDC = call('USER32.DLL!BeginPaint', desktop, ps);
+  assert(call('GDI32.DLL!GetCurrentObject', paintDC, 7));
+  assert.equal(call('USER32.DLL!EndPaint', desktop, ps), 1);
+  assert.equal(host.gdi.size, objectCount, 'DC churn leaves no extra objects');
+}
+
 const lp = alloc(12); u16[lp >> 1] = 0x300; u16[(lp + 2) >> 1] = 2; u8[lp + 8] = 255;
 const pal = call('GDI32.DLL!CreatePalette', lp);
 assert.equal(call('GDI32.DLL!SetPaletteEntries', pal, 1, 1, changed), 1);

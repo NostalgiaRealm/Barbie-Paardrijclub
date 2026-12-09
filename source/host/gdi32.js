@@ -226,11 +226,18 @@ export function installGdi32(m, host) {
     const s = { kind: 'ddb', w: 1, h: 1, bpp: 1, stride: 4, data: new Uint8Array(4), topDown: true, colors: null, cver: 1 };
     return newDC(s, { mem: true });
   });
-  m.api(G + 'DeleteDC', 1, (h) => { objs.delete(h); return 1; });
+  host.deleteDC = (h) => {
+    // The lazy default bitmap belongs to this DC. A selected bitmap can belong to the caller.
+    const dc = objs.get(h);
+    if (dc?.defBitmap) objs.delete(dc.defBitmap);
+    objs.delete(h);
+    return 1;
+  };
+  m.api(G + 'DeleteDC', 1, host.deleteDC);
   m.api(G + 'SaveDC', 1, (h) => {
     const dc = DC(h);
     if (!dc) return 0;
-    const { saved, h: _h, ...rest } = dc;
+    const { saved, h: _h, defBitmap: _defBitmap, ...rest } = dc;
     dc.saved.push({ ...rest, clip: dc.clip ? dc.clip.map((r) => r.slice()) : null });
     return dc.saved.length;
   });

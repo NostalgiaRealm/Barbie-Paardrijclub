@@ -9,139 +9,180 @@ export const GAME_EXE = GAME_DIR + '\\Barbie Riding Club.exe';
 export const RESOURCE_DIR = 'C:\\Games\\BarbiePaardrijclub\\Resources';
 
 /**
- * Heap for every allocation API. Small blocks come from per-size free lists; large blocks from an
- * address-ordered free list with coalescing, so scene loads and unloads do not grow memory forever.
- * Block header (16 bytes before the pointer): [capacity, requested size, magic, 0].
+ * One address-ordered list of free [start, end) spans for the fixed Wasm arena.
+ * Ordinary blocks start low, virtual reservations start high. Both can reuse
+ * holes left by the other, including holes between still-live CRT regions.
+ * Ordinary block headers contain [capacity, requested size, magic, 0].
  */
 export class Heap {
   constructor(m, base, limit) {
     this.m = m;
-    this.bump = base;
-    this.highWater = base;
+    this.base = base;
     this.limit = limit;
-    this.small = new Map();
-    this.large = [];            // free blocks [addr, size] sorted by addr (addr = header start)
-    this.pageBump = limit;
-    this.bytesInUse = 0;
+    this.spans = [[base, limit]];
+    this.regions = new Map();
+    this.bytesInUse = 0; // ordinary payload capacity, excluding headers and virtual reservations
+    this.freeBytes = limit - base;
+    this.peakBytes = 0; // includes block headers and all outstanding virtual reservations
   }
 
-  alloc(size, zero = false) {
-    const m = this.m;
-    const n = Math.max(16, (size + 15) & ~15);
-    let p = 0;
-    let fresh = false;
-    if (n <= 1024) {
-      const list = this.small.get(n);
-      if (list && list.length) p = list.pop();
+  get largestFreeSpan() {
+    return this.spans.reduce((max, [start, end]) => Math.max(max, end - start), 0);
+  }
+
+  // Diagnostic used by the native CRT probes. Regions can have holes between them.
+  get pageBump() {
+    let bottom = this.limit;
+    for (const start of this.regions.keys()) bottom = Math.min(bottom, start);
+    return bottom;
+  }
+
+  lowerBound(addr) {
+    let lo = 0, hi = this.spans.length;
+    while (lo < hi) {
+      const mid = (lo + hi) >>> 1;
+      if (this.spans[mid][0] < addr) lo = mid + 1; else hi = mid;
+    }
+    return lo;
+  }
+
+  take(i, start, end) {
+    this.freeBytes -= end - start;
+    this.peakBytes = Math.max(this.peakBytes, this.limit - this.base - this.freeBytes);
+    const span = this.spans[i];
+    if (start === span[0]) {
+      if (end === span[1]) this.spans.splice(i, 1);
+      else span[0] = end;
     } else {
-      const L = this.large;
-      let best = -1;
-      for (let k = 0; k < L.length; k++) {
-        if (L[k][1] >= n + 16 && (best < 0 || L[k][1] < L[best][1])) {
-          best = k;
-          if (L[k][1] === n + 16) break;
-        }
-      }
-      if (best >= 0) {
-        const blk = L[best];
-        p = blk[0] + 16;
-        const rest = blk[1] - (n + 16);
-        if (rest >= 1024 + 32) {
-          blk[0] += n + 16;
-          blk[1] = rest;
-          m.u32[(p - 16) >> 2] = n;
-        } else {
-          L.splice(best, 1);
-          m.u32[(p - 16) >> 2] = blk[1] - 16;
-        }
+      if (end < span[1]) this.spans.splice(i + 1, 0, [end, span[1]]);
+      span[1] = start;
+    }
+  }
+
+  giveBack(start, end) {
+    this.freeBytes += end - start;
+    const i = this.lowerBound(start);
+    const prev = this.spans[i - 1], next = this.spans[i];
+    if (next && end === next[0]) {
+      end = next[1];
+      this.spans.splice(i, 1);
+    }
+    if (prev && prev[1] === start) prev[1] = end;
+    else this.spans.splice(i, 0, [start, end]);
+  }
+
+  // Internal host callers require a valid pointer. Guest APIs can handle NULL.
+  alloc(size, zero = false) {
+    const p = this.tryAlloc(size, zero);
+    if (!p) throw new Error('out of game memory (requested ' + size + ', free ' + this.freeBytes + ')');
+    return p;
+  }
+
+  tryAlloc(size, zero = false) {
+    if (!Number.isInteger(size) || size < 0 || size > this.limit - this.base) return 0;
+    const n = Math.max(16, Math.ceil(size / 16) * 16);
+    let best = -1, available = Infinity;
+    for (let i = 0; i < this.spans.length; i++) {
+      const span = this.spans[i], len = span[1] - span[0];
+      if (len >= n + 16 && len < available) {
+        best = i;
+        available = len;
+        if (len === n + 16) break;
       }
     }
-    if (!p) {
-      p = this.bump + 16;
-      this.bump = p + n;
-      if (this.bump >= this.pageBump) throw new Error('out of game memory (heap ' + (this.bytesInUse >> 20) + ' MB in use)');
-      m.u32[(p - 16) >> 2] = n;
-      // memory above the high-water mark has never been handed out and is still zero
-      fresh = p - 16 >= this.highWater;
-      if (this.bump > this.highWater) this.highWater = this.bump;
-    }
-    m.u32[(p - 12) >> 2] = size;
-    m.u32[(p - 8) >> 2] = 0x48454150;
-    this.bytesInUse += m.u32[(p - 16) >> 2];
-    if (zero && !fresh) m.u8.fill(0, p, p + n);
+    if (best < 0) return 0;
+    const start = this.spans[best][0], p = start + 16;
+    this.take(best, start, p + n);
+    const { u32, u8 } = this.m;
+    u32[start >>> 2] = n;
+    u32[(p - 12) >>> 2] = size;
+    u32[(p - 8) >>> 2] = 0x48454150;
+    u32[(p - 4) >>> 2] = 0;
+    this.bytesInUse += n;
+    if (zero) u8.fill(0, p, p + n);
     return p;
   }
 
   valid(p) {
-    return p > 16 && p < this.bump && this.m.u32[(p - 8) >> 2] === 0x48454150;
+    return p >= this.base + 16 && p < this.limit && !(p & 15) && this.m.u32[(p - 8) >>> 2] === 0x48454150;
   }
 
   sizeOf(p) {
-    return this.m.u32[(p - 12) >> 2];
+    return this.m.u32[(p - 12) >>> 2];
   }
 
   release(p) {
-    if (!p) return;
-    const m = this.m;
-    if (!this.valid(p)) return;   // double free or foreign pointer: ignore, as HeapFree fails softly
-    const n = m.u32[(p - 16) >> 2];
-    m.u32[(p - 8) >> 2] = 0;
+    if (!this.valid(p)) return;
+    const n = this.m.u32[(p - 16) >>> 2];
+    this.m.u32[(p - 8) >>> 2] = 0;
     this.bytesInUse -= n;
-    if (n <= 1024) {
-      let list = this.small.get(n);
-      if (!list) this.small.set(n, list = []);
-      list.push(p);
-      return;
-    }
-    const L = this.large;
-    const a = p - 16;
-    let lo = 0;
-    let hi = L.length;
-    while (lo < hi) {
-      const mid = (lo + hi) >> 1;
-      if (L[mid][0] < a) lo = mid + 1; else hi = mid;
-    }
-    let blk = [a, n + 16];
-    if (lo < L.length && a + blk[1] === L[lo][0]) {
-      blk[1] += L[lo][1];
-      L.splice(lo, 1);
-    }
-    if (lo > 0 && L[lo - 1][0] + L[lo - 1][1] === a) {
-      L[lo - 1][1] += blk[1];
-      blk = L[lo - 1];
-    } else {
-      L.splice(lo, 0, blk);
-    }
-    if (blk[0] + blk[1] === this.bump) {
-      // the top block goes back to the bump area
-      this.bump = blk[0];
-      L.splice(L.indexOf(blk), 1);
-    }
+    this.giveBack(p - 16, p + n);
   }
 
-  realloc(p, size, zero = false) {
-    const m = this.m;
-    const cap = m.u32[(p - 16) >> 2];
-    const oldSize = m.u32[(p - 12) >> 2];
-    if (size <= cap) {
-      m.u32[(p - 12) >> 2] = size;
-      if (zero && size > oldSize) m.u8.fill(0, p + oldSize, p + size);
-      return p;
+  realloc(p, size, zero = false, inPlaceOnly = false) {
+    if (!this.valid(p) || !Number.isInteger(size) || size < 0 || size > this.limit - this.base) return 0;
+    const { u8, u32 } = this.m;
+    const cap = u32[(p - 16) >>> 2], oldSize = this.sizeOf(p);
+    const n = Math.max(16, Math.ceil(size / 16) * 16);
+    if (n < cap) this.giveBack(p + n, p + cap);
+    if (n > cap) {
+      const i = this.lowerBound(p + cap), next = this.spans[i];
+      if (next && next[0] === p + cap && next[1] >= p + n) {
+        this.take(i, p + cap, p + n);
+      } else {
+        const q = inPlaceOnly ? 0 : this.tryAlloc(size);
+        if (!q) return 0;
+        u8.copyWithin(q, p, p + oldSize);
+        if (zero) u8.fill(0, q + oldSize, q + size);
+        this.release(p);
+        return q;
+      }
     }
-    const q = this.alloc(Math.max(size, size < 65536 ? size * 2 : size + (size >> 2)), false);
-    m.u32[(q - 12) >> 2] = size;
-    m.u8.copyWithin(q, p, p + Math.min(oldSize, size));
-    if (zero) m.u8.fill(0, q + oldSize, q + size);
-    this.release(p);
-    return q;
+    this.bytesInUse += n - cap;
+    u32[(p - 16) >>> 2] = n;
+    u32[(p - 12) >>> 2] = size;
+    if (zero && size > oldSize) u8.fill(0, p + oldSize, p + size);
+    return p;
   }
 
-  /** Page-aligned block for VirtualAlloc, zero on first use. */
+  // The CRT reserves 1 MiB regions, then commits/decommits 32 KiB groups.
+  // Wasm is already backed, so commit only validates ownership. Decommit
+  // clears pages, while MEM_RELEASE returns the entire reservation.
   pages(size) {
-    const n = (size + 0xFFFF) & ~0xFFFF;
-    this.pageBump -= n;
-    if (this.pageBump <= this.bump) throw new Error('out of game memory (pages)');
-    return this.pageBump;
+    if (!Number.isInteger(size) || size <= 0 || size > this.limit - this.base) return 0;
+    const n = Math.ceil(size / 65536) * 65536;
+    for (let i = this.spans.length - 1; i >= 0; i--) {
+      const [lo, hi] = this.spans[i];
+      const end = Math.floor(hi / 65536) * 65536, start = end - n;
+      if (start < lo) continue;
+      this.take(i, start, end);
+      this.regions.set(start, end);
+      this.m.u8.fill(0, start, end);
+      return start;
+    }
+    return 0;
+  }
+
+  containsPages(addr, size) {
+    if (size <= 0) return false;
+    for (const [start, end] of this.regions) {
+      if (addr >= start && addr + size <= end) return true;
+    }
+    return false;
+  }
+
+  freePages(addr, size, type) {
+    const end = this.regions.get(addr);
+    if (type === 0x8000 && end && size === 0) {
+      this.regions.delete(addr);
+      this.giveBack(addr, end);
+      return true;
+    }
+    if (type !== 0x4000) return false;
+    if (size === 0 && end) size = end - addr;
+    if (!this.containsPages(addr, size)) return false;
+    this.m.u8.fill(0, Math.floor(addr / 4096) * 4096, Math.ceil((addr + size) / 4096) * 4096);
+    return true;
   }
 }
 
@@ -258,7 +299,7 @@ export function installKernel32(m, host) {
     return 0;
   });
   m.api(K + 'GlobalMemoryStatus', 1, (p) => {
-    const free = Math.max(0, heap.pageBump - heap.bump);
+    const free = heap.freeBytes;
     u32[p >> 2] = 32;
     u32[(p + 4) >> 2] = 50;
     u32[(p + 8) >> 2] = 64 << 20;
@@ -295,14 +336,23 @@ export function installKernel32(m, host) {
   // --- heap -------------------------------------------------------------------
   m.api(K + 'HeapCreate', 3, () => 1);
   m.api(K + 'HeapDestroy', 1, () => 1);
-  m.api(K + 'HeapAlloc', 3, (h, flags, size) => heap.alloc(size, (flags & 8) !== 0));
+  m.api(K + 'HeapAlloc', 3, (h, flags, size) => heap.tryAlloc(size, (flags & 8) !== 0));
   m.api(K + 'HeapFree', 3, (h, flags, p) => { heap.release(p); return 1; });
-  m.api(K + 'HeapReAlloc', 4, (h, flags, p, size) => heap.realloc(p, size, (flags & 8) !== 0));
+  m.api(K + 'HeapReAlloc', 4, (h, flags, p, size) => heap.realloc(p, size, (flags & 8) !== 0, (flags & 16) !== 0));
   m.api(K + 'HeapSize', 3, (h, flags, p) => heap.sizeOf(p));
-  m.api(K + 'VirtualAlloc', 4, (addr, size) => (addr || heap.pages(size)));
+  m.api(K + 'VirtualAlloc', 4, (addr, size, type) => {
+    if (!size || !(type & 0x3000)) { setErr(87); return 0; }
+    if (addr) {
+      if ((type & 0x3000) === 0x1000 && heap.containsPages(addr, size)) return Math.floor(addr / 4096) * 4096;
+      setErr(487); return 0;
+    }
+    const p = heap.pages(size);
+    if (!p) setErr(8);
+    return p;
+  });
   m.api(K + 'VirtualFree', 3, (addr, size, type) => {
-    if (type & 0x4000 && size) u8.fill(0, addr, addr + size);
-    return 1;
+    if (heap.freePages(addr, size, type)) return 1;
+    setErr(487); return 0;
   });
 
   // Global/Local memory. GMEM_MOVEABLE (2) blocks get a real handle: an 8-byte entry
@@ -315,14 +365,13 @@ export function installKernel32(m, host) {
   const isHandle = (h) => h >= HT_BASE && h < HT_END;
   const gAlloc = (flags, size) => {
     const zero = (flags & 0x40) !== 0;
-    if (!(flags & 2)) return heap.alloc(size, zero);
-    let h = htFree.pop();
-    if (!h) {
-      h = htNext;
-      htNext += 8;
-      if (htNext > HT_END) throw new Error('out of memory handles');
-    }
-    u32[h >> 2] = heap.alloc(size, zero);
+    if ((flags & 2) && !htFree.length && htNext >= HT_END) { setErr(8); return 0; }
+    const p = heap.tryAlloc(size, zero);
+    if (!p) { setErr(8); return 0; }
+    if (!(flags & 2)) return p;
+    const h = htFree.pop() || htNext;
+    if (h === htNext) htNext += 8;
+    u32[h >> 2] = p;
     u32[(h + 4) >> 2] = 0;
     return h;
   };
@@ -339,6 +388,7 @@ export function installKernel32(m, host) {
   const gFree = (h) => {
     if (!h) return 0;
     if (isHandle(h)) {
+      if (!u32[h >> 2]) return h;
       heap.release(u32[h >> 2]);
       u32[h >> 2] = 0;
       htFree.push(h);
@@ -352,11 +402,12 @@ export function installKernel32(m, host) {
   const gReAlloc = (h, size, flags) => {
     if (flags & 0x80) return h;             // GMEM_MODIFY: only attributes change
     const zero = (flags & 0x40) !== 0;
-    if (isHandle(h)) {
-      u32[h >> 2] = u32[h >> 2] ? heap.realloc(u32[h >> 2], size, zero) : heap.alloc(size, zero);
-      return h;
-    }
-    return heap.realloc(h, size, zero);
+    const movable = isHandle(h);
+    const next = heap.realloc(movable ? u32[h >> 2] : h, size, zero);
+    if (!next) { setErr(8); return 0; }
+    if (!movable) return next;
+    u32[h >> 2] = next;
+    return h;
   };
   const gHandle = (p) => {
     // pointer -> handle: scan is rare (GlobalHandle is used by the C runtime's GlobalFreePtr style macros)

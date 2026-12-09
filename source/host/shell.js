@@ -24,10 +24,9 @@ export function installShell(m, host) {
     notices.add(name); host.log?.(text); host.notice?.(name, text);
   };
   function alloc(size) {
-    if (size > 0x7fffffef) return 0;
-    const n = Math.max(16, (size + 15) & ~15);
-    if (!(heap.small.get(n)?.length || heap.large.some((b) => b[1] >= n + 16)) && heap.bump + 16 + n >= heap.pageBump) return 0;
-    const p = heap.alloc(size, true); allocations.set(p, { size }); return p;
+    const p = heap.tryAlloc(size, true);
+    if (p) allocations.set(p, { size });
+    return p;
   }
   function free(p) { if (allocations.delete(p)) heap.release(p); }
   function realloc(p, size) {
@@ -53,7 +52,7 @@ export function installShell(m, host) {
     ['Alloc', 1, alloc], ['Realloc', 2, realloc], ['Free', 1, (p) => { free(p); return 0; }],
     ['GetSize', 1, (p) => allocations.get(p)?.size ?? 0xffffffff],
     ['DidAlloc', 1, (p) => p ? Number(allocations.has(p)) : -1],
-    // Heap.release already coalesces large adjacent free blocks immediately.
+    // Heap.release already coalesces adjacent free blocks immediately.
     ['HeapMinimize', 0, () => 0],
   ];
   methods.forEach(([name, count, fn], index) => {

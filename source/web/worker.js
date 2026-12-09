@@ -3,7 +3,7 @@
 // stays responsive because nothing of the game runs on it; it only presents the shared frame
 // buffer, plays submitted sound and feeds input into a shared ring.
 import { createGame } from '../host/runtime.js';
-import { RangeReader } from '../host/vfs.js';
+import { RangeCache, RangeReader } from '../host/vfs.js';
 import { RING as AUDIO_RING } from '../host/audio-ring.js';
 
 const CTRL = { WAKE: 0, IN_WRITE: 1, IN_READ: 2, PAUSED: 3, FRAME: 4, STOP: 5, ANSWER: 6, PALETTE: 7, DIRTY: 8, PRESENTED: 9, SAVED: 10, SAVE_ERROR: 11 };
@@ -37,8 +37,9 @@ function fetchSync(url, start, len) {
   if (start !== undefined) x.setRequestHeader('Range', `bytes=${start}-${start + len - 1}`);
   x.send();
   if (x.status !== 200 && x.status !== 206) throw new Error(`fetch ${url}: HTTP ${x.status}`);
-  let buf = new Uint8Array(x.response);
-  if (start !== undefined && x.status === 200 && buf.length > len) buf = buf.subarray(start, start + len);   // server ignored Range
+  const buf = new Uint8Array(x.response);
+  // When the server ignores Range, RangeReader copies just this view into the cache.
+  if (start !== undefined && x.status === 200) return buf.subarray(start, start + len);
   return buf;
 }
 
@@ -46,10 +47,10 @@ function fetchSync(url, start, len) {
 const textCanvas = new OffscreenCanvas(8, 8);
 const textCtx = textCanvas.getContext('2d', { willReadFrequently: true });
 const FACE = { 'system': 'Arial, Helvetica, sans-serif', 'ms sans serif': 'Arial, Helvetica, sans-serif', 'courier new': '"Courier New", Courier, monospace', 'courier': '"Courier New", Courier, monospace', 'arial': 'Arial, Helvetica, sans-serif', 'times new roman': '"Times New Roman", Times, serif', 'fixedsys': '"Courier New", monospace', 'terminal': '"Courier New", monospace' };
-const fontCache = new Map();
+// Let DeleteObject release the metrics along with its GDI font.
+const fontCache = new WeakMap();
 const cssFont = (f) => {
-  const key = f.h;
-  let c = fontCache.get(key);
+  let c = fontCache.get(f);
   if (c && c.height === f.height && c.face === f.face && c.weight === f.weight) return c;
   // lfHeight < 0 asks for a character height (em); > 0 for a cell height (em + internal leading)
   const em = Math.max(4, Math.round(f.cell ? f.height * 0.87 : f.height));
@@ -60,7 +61,7 @@ const cssFont = (f) => {
   const ascent = Math.ceil(mm.fontBoundingBoxAscent || em * 0.9);
   const descent = Math.ceil(mm.fontBoundingBoxDescent || em * 0.25);
   c = { css, em, ascent, descent, height: f.height, face: f.face, weight: f.weight, ave: Math.round(textCtx.measureText('abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ').width / 52), max: Math.ceil(textCtx.measureText('W').width) };
-  fontCache.set(key, c);
+  fontCache.set(f, c);
   return c;
 };
 const text = {
@@ -101,12 +102,13 @@ async function start(init) {
   const wasm = await WebAssembly.compileStreaming(wasmBuf).catch(async () => WebAssembly.compile(await (await fetch(baseUrl + 'game/barbie.wasm')).arrayBuffer()));
   post({ t: 'status', s: 'Spelgegevens laden…' });
   const files = [];
+  const rangeCache = new RangeCache();
   for (const f of manifest.files) {
     if (f.mode === 'whole') {
       const data = new Uint8Array(await (await fetch(baseUrl + f.url)).arrayBuffer());
       files.push({ path: f.path, data, readOnly: true });
     } else if (f.mode === 'range') {
-      files.push({ path: f.path, size: f.size, reader: new RangeReader(f.size, (off, len) => fetchSync(baseUrl + f.url, off, len), 1 << 18, 64) });
+      files.push({ path: f.path, size: f.size, reader: new RangeReader(f.size, (off, len) => fetchSync(baseUrl + f.url, off, len), 1 << 18, rangeCache) });
     } else {
       // listed only: the player enumerates and loads these by name; their code is in barbie.wasm
       files.push({ path: f.path, size: f.size, reader: { read() { throw new Error('placeholder file read: ' + f.path); } } });
@@ -115,6 +117,8 @@ async function start(init) {
   for (const [path, data] of init.saved || []) files.push({ path, data: new Uint8Array(data), persist: true });
   let presented = 0;
   let saveSerial = 0;
+  // Only this worker can access the cell. Input cannot interrupt a native Sleep.
+  const sleepCell = new Int32Array(new SharedArrayBuffer(4));
   const platform = {
     log,
     nowMs: now,
@@ -122,10 +126,8 @@ async function start(init) {
     sleep: (ms) => {
       checkPause();
       const end = performance.now() + ms;
-      // a private wait: input must not cut a Sleep short
-      const cell = new Int32Array(new SharedArrayBuffer(4));
       let left = ms;
-      while (left > 0) { Atomics.wait(cell, 0, 0, left); left = end - performance.now(); }
+      while (left > 0) { Atomics.wait(sleepCell, 0, 0, left); left = end - performance.now(); }
       checkPause();
     },
     waitForInput: (ms) => waitWake(ms),

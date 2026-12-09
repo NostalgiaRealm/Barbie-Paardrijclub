@@ -110,6 +110,7 @@ export class Vfs {
     const f = this.files.get(path);
     if (!f || f.readOnly) return false;
     this.files.delete(path);
+    this.display.delete(path);
     if (f.persist && this.onPersist) this.onPersist(path, null);
     return true;
   }
@@ -118,6 +119,7 @@ export class Vfs {
     const f = this.files.get(a);
     if (!f || f.readOnly) return false;
     this.files.delete(a);
+    this.display.delete(a);
     f.path = b;
     this.files.set(b, f);
     this.display.set(b, b.split('\\').pop());
@@ -153,42 +155,71 @@ export class Vfs {
   }
 }
 
-/**
- * Block cache over a synchronous range fetcher: fetch(offset, length) -> Uint8Array.
- * Keeps at most maxBlocks blocks of blockSize bytes (LRU), so a 295 MB file costs a few MB.
- */
+// Share one byte budget across mounted files. Evict whole fetches because all
+// blocks in a read-ahead request share the same underlying ArrayBuffer.
+export class RangeCache {
+  constructor(maxBytes = 16 * 1024 * 1024) {
+    if (!Number.isSafeInteger(maxBytes) || maxBytes <= 0) throw new RangeError('invalid range cache size');
+    this.maxBytes = maxBytes;
+    this.bytes = 0;
+    this.groups = new Set();
+  }
+
+  touch(group) {
+    this.groups.delete(group);
+    this.groups.add(group);
+  }
+
+  add(group) {
+    this.groups.add(group);
+    this.bytes += group.data.byteLength;
+    while (this.bytes > this.maxBytes) {
+      const oldest = this.groups.values().next().value;
+      this.groups.delete(oldest);
+      this.bytes -= oldest.data.byteLength;
+      for (let j = 0; j < oldest.count; j++) oldest.blocks.delete(oldest.first + j);
+    }
+  }
+}
+
+/** Synchronous fetch(offset, length) -> Uint8Array. Standalone readers accept a block limit. */
 export class RangeReader {
-  constructor(size, fetch, blockSize = 1 << 18, maxBlocks = 48) {
+  constructor(size, fetch, blockSize = 1 << 18, cache = 48) {
     this.size = size;
     this.fetch = fetch;
     this.blockSize = blockSize;
-    this.maxBlocks = maxBlocks;
+    this.cache = typeof cache === 'number' ? new RangeCache(cache * blockSize) : cache;
+    if (!Number.isSafeInteger(blockSize) || blockSize <= 0 || blockSize > this.cache.maxBytes)
+      throw new RangeError('invalid range block size');
+    this.readAhead = Math.min(4, Math.floor(this.cache.maxBytes / blockSize));
     this.blocks = new Map();
     this.bytesFetched = 0;
     this.requests = 0;
   }
 
   block(k) {
-    let b = this.blocks.get(k);
-    if (b) {
-      this.blocks.delete(k);
-      this.blocks.set(k, b);
-      return b;
+    const hit = this.blocks.get(k);
+    if (hit) {
+      this.cache.touch(hit);
+      const offset = (k - hit.first) * this.blockSize;
+      return hit.data.subarray(offset, offset + this.blockSize);
     }
     const off = k * this.blockSize;
+    if (off < 0 || off >= this.size) throw new Error('read past end of file');
     // read ahead: sequential streaming of scene data benefits from larger requests
     let run = 1;
-    while (run < 4 && !this.blocks.has(k + run) && (k + run) * this.blockSize < this.size) run++;
+    while (run < this.readAhead && !this.blocks.has(k + run) && (k + run) * this.blockSize < this.size) run++;
     const len = Math.min(run * this.blockSize, this.size - off);
-    const data = this.fetch(off, len);
+    let data = this.fetch(off, len);
+    if (data.byteLength !== len) throw new Error(`expected ${len} range bytes, received ${data.byteLength}`);
+    // A view into an HTTP 200 response could otherwise pin the entire file.
+    if (data.buffer.byteLength !== len) data = new Uint8Array(data);
     this.bytesFetched += len;
     this.requests++;
-    for (let j = 0; j < run; j++) {
-      const piece = data.subarray(j * this.blockSize, Math.min((j + 1) * this.blockSize, len));
-      this.blocks.set(k + j, piece);
-    }
-    while (this.blocks.size > this.maxBlocks) this.blocks.delete(this.blocks.keys().next().value);
-    return this.blocks.get(k);
+    const group = { blocks: this.blocks, first: k, count: run, data };
+    for (let j = 0; j < run; j++) this.blocks.set(k + j, group);
+    this.cache.add(group);
+    return data.subarray(0, this.blockSize);
   }
 
   read(pos, n, dst, dstOff) {

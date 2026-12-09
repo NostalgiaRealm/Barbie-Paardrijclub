@@ -24,6 +24,34 @@ Binary persistence uses IndexedDB and acknowledges original file writes only aft
 
 Final shared-ring baseline and calibrated page/worker 8× captures pass the 29 bounded checks in `evidence/performance/race-ring-verification.json`. They sustain 60.041/59.994 actual canvas compositions/s and 11.583/11.540 native publications/s at full 1600×720 resolution. All complete slowed one-second presentation bins have at least 59 compositions; the worst interval is 25.625 ms. **This is not 30 unique native game pictures/s**: the original reference averages 10.96 changed pictures/s, and a separate final slowed pixel-hash window averages 10.36/s. Both real mixed-audio recordings fully decode with no interior joint-channel near-silence lasting 2 ms or more; persistent hardware voices advance at the output clock with zero reported errors/retries. Mixed Opus recordings cannot exclude a masked single-voice omission, so native Lock/Unlock checks and independent browser output/stall tests provide separate corroboration. Final focus pause/resume and normal stable return/quit pass. The earlier PCM-message bridge's 116 underruns remain documented as failed historical evidence. See `docs/performance-validation.md` for calibration, the unthrottled audio-thread headroom measurement, exact audio thresholds and limits. This is local validation; publication is a separate check. Do not add another gameplay activity, broad device/browser matrix, final critic or separate final review.
 
+## Heap capacity and long sessions
+
+The local runtime has 192 MiB of fixed WebAssembly memory. The first 24 MiB hold the program and runtime structures. Ordinary allocations and virtual reservations share the remaining **168 MiB**. The host now returns released reservations to the same pool as freed ordinary blocks. The headless summary includes both kinds of allocation, headers, the peak and the largest free span.
+
+The original C runtime repeatedly allocated and freed 3,200 small blocks while two guard allocations stayed live. Before the fix, the host lost 3 MiB per round and failed on round 56. The updated host passed 1,024 rounds in Node 24 and a headless Chrome 158 worker. It reclaimed all 3,072 transient 1 MiB reservations. The guards stayed intact and free space returned to its starting value after each round.
+
+The size tests allocate empty blocks through that same compiled allocator. They use the recorded sizes of archive members and selected movies, including some resources that would normally be streamed or used separately.
+
+| Simulated load | Heap used | Largest free span |
+|---|---:|---:|
+| Ending, credits, tackroom and shared resources | 80.06 MiB | 87.94 MiB |
+| Trail, horse, animation and shared resources | 129.54 MiB | 38.46 MiB |
+
+Across 32 passes over all 56 archives, the test kept shared resources allocated and loaded the next group before releasing the previous group. All 1,600 transitions completed. Each pass returned to one free span of the same size. These checks support keeping the current capacity. Actual decoded buffers and the peak during an uninterrupted playthrough remain unmeasured.
+
+The browser file cache has a separate 16 MiB budget shared by all files. Three synthetic scans of the 384 mounted file sizes each ended with 15.65 MiB retained. The limit covers cached buffers only. Other browser allocations and temporary network responses are outside that budget.
+
+Run the checks from the project root. The cache test can also run without the manifest argument using synthetic sizes.
+
+```sh
+node tools/tests/heap.mjs
+node tools/tests/heap-native.mjs
+node tools/tests/range-cache.mjs dist/barbiepaardrijclub/game/files.json
+node tools/tests/graphics-host.mjs
+node tools/tests/threads-host.mjs
+node tools/tests/shell-host.mjs
+```
+
 ## Public deployment checks
 
 Release 1.0.1 (`20261113T235712Z`) passed all 416 public file checks. The browser test skipped the three startup logos, intro movie, courtyard introduction and tackroom tutorial, then finished the race, returned to the stable and quit through Stoppen. The 57-second audio recording decoded successfully. [Public acceptance record](../evidence/hosting/skip-update/completion.json)

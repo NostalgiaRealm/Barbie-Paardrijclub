@@ -663,7 +663,7 @@ export function installUser32(m, host) {
     return dc;
   });
   m.api(U + 'GetWindowDC', 1, getDC);
-  m.api(U + 'ReleaseDC', 2, (h, hdc) => { host.gdi.delete(hdc); return 1; });
+  m.api(U + 'ReleaseDC', 2, (h, hdc) => host.deleteDC(hdc));
   const eraseBkgnd = (w, hdc) => {
     w.erase = false;
     return send(w.hwnd, WM.ERASEBKGND, hdc, 0);
@@ -681,7 +681,7 @@ export function installUser32(m, host) {
     wr(ps + 8, upd[0], upd[1], upd[2], upd[3]);
     return hdc;
   });
-  m.api(U + 'EndPaint', 2, (h, ps) => { host.gdi.delete(u32[ps >> 2]); return 1; });
+  m.api(U + 'EndPaint', 2, (h, ps) => host.deleteDC(u32[ps >> 2]));
   m.api(U + 'InvalidateRect', 3, (h, p, erase) => {
     const w = h ? W(h) : null;
     if (!w) { if (!h) for (const c of desktop.children) if (c.visible) invalidateTree(c); return 1; }
@@ -770,7 +770,7 @@ export function installUser32(m, host) {
       case WM.CLOSE: destroy(w); return 0;
       case WM.PAINT: {
         // validate; classes without a paint handler show their background
-        if (w.erase) { const hdc = windowDC(w, w.update); eraseBkgnd(w, hdc); host.gdi.delete(hdc); }
+        if (w.erase) { const hdc = windowDC(w, w.update); eraseBkgnd(w, hdc); host.deleteDC(hdc); }
         w.update = null;
         return 0;
       }

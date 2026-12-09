@@ -10,7 +10,7 @@ import path from 'node:path';
 import zlib from 'node:zlib';
 import { fileURLToPath } from 'node:url';
 import { createGame } from '../source/host/runtime.js';
-import { RangeReader } from '../source/host/vfs.js';
+import { RangeCache, RangeReader } from '../source/host/vfs.js';
 import { gameFiles } from './game-files.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -80,10 +80,11 @@ const text = {
   },
 };
 
+const rangeCache = new RangeCache();
 const fileReader = (p) => {
   const fd = fs.openSync(p, 'r');
   const size = fs.fstatSync(fd).size;
-  return { size, reader: new RangeReader(size, (off, len) => { const b = Buffer.alloc(len); fs.readSync(fd, b, 0, len, off); return new Uint8Array(b.buffer, b.byteOffset, len); }) };
+  return { size, reader: new RangeReader(size, (off, len) => { const b = Buffer.alloc(len); fs.readSync(fd, b, 0, len, off); return new Uint8Array(b.buffer, b.byteOffset, len); }, 1 << 18, rangeCache) };
 };
 const settingsFile = path.join(outDir, 'settings.json');
 const savedDir = path.join(outDir, 'saved');
@@ -188,5 +189,8 @@ if (audioChunks.length && audioFmt) {
   hdr.write('data', 36); hdr.writeUInt32LE(data.length, 40);
   fs.writeFileSync(path.join(outDir, 'audio.wav'), Buffer.concat([hdr, data]));
 }
-console.log(`wall ${(Date.now() - t0) / 1000}s, virtual ${(vt / 1000).toFixed(2)}s, presents ${presents}, audio ${stats.audioSubmits} buffers / ${stats.audioBytes} bytes, heap in use ${(host.heap.bytesInUse / 1048576).toFixed(1)} MB, missing libraries: ${[...host.missingLibraries].join(' ') || 'none'}`);
+const { base, limit, freeBytes, peakBytes, largestFreeSpan } = host.heap;
+const mib = (bytes) => (bytes / 1048576).toFixed(2);
+console.log(`heap ${mib(limit - base - freeBytes)} MiB in use, peak ${mib(peakBytes)} MiB, largest free span ${mib(largestFreeSpan)} MiB, file cache ${mib(rangeCache.bytes)} MiB`);
+console.log(`wall ${(Date.now() - t0) / 1000}s, virtual ${(vt / 1000).toFixed(2)}s, presents ${presents}, audio ${stats.audioSubmits} buffers / ${stats.audioBytes} bytes, missing libraries: ${[...host.missingLibraries].join(' ') || 'none'}`);
 if (apiCounts.size) console.log([...apiCounts].sort((a, b) => b[1] - a[1]).slice(0, 60).map(([k, v]) => `${v} ${k}`).join('\n'));
