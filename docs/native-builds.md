@@ -1,25 +1,23 @@
-# Desktop builds — version 1.0.1
+# Desktop builds — version 1.0.2
 
-The Windows, Linux and macOS applications bundle the Dutch Barbie Paardrijclub game, original icon and manual for offline use with Electron 45.3.2. Version 1.0.1 adds the same two-second hold-to-skip control used by the RedCat Spookkasteel port: hold **E**, hold the on-screen **Overslaan** button, or hold **X / Square** on a supported gamepad while the skip control is visible. Releasing early cancels the hold; each new scene requires a fresh press.
-
-These applications package the existing static x86-to-Wasm game. Original assets, Wasm, audio rendering, simulation timing, save format and icon are unchanged. The original animation cadence still applies; approximately 60 canvas presentations can include repeated original game pictures. The scoped change is documented in `docs/skip-native-evidence.md` and `evidence/skip/runtime-delta.json`.
+Version **1.0.2** fixes a memory leak during long sessions and caps the shared file cache at 16 MiB. [Play in the browser](https://games.nostalgiarealm.com/barbiepaardrijclub/) or [download the offline game](https://github.com/NostalgiaRealm/Barbie-Paardrijclub/releases/tag/v1.0.2). The packages include the original game data and manual. Saves and hold-to-skip controls are unchanged.
 
 ## Artifacts and validation
 
-All six packages are in `native-builds/1.0.1/`. Their sizes and SHA-256 hashes are recorded in `release-manifest.json` and `SHA256SUMS.txt` beside them.
+All six packages are in `native-builds/1.0.2/`. Their sizes and SHA-256 hashes are recorded in `release-manifest.json` and `SHA256SUMS.txt` beside them.
 
-| Platform | Artifact | Validation for 1.0.1 |
+| Platform | Artifact | Validation for 1.0.2 |
 |---|---|---|
-| Linux x64 | `Barbie-Paardrijclub-1.0.1-linux-x86_64.AppImage` | Extracted payload, strict launcher, original icons and version; actual sandboxed opening-logo and Intro skip smoke |
-| Linux x64 | `Barbie-Paardrijclub-1.0.1-linux-x64.tar.gz` | Complete archived runtime and application payload |
-| Windows x64 | `Barbie-Paardrijclub-1.0.1-win-x64.exe` | NSIS CRC, extracted embedded payload, version and original icon resources; installer not executed |
-| Windows x64 | `Barbie-Paardrijclub-1.0.1-win-x64.zip` | Complete archived runtime/application payload and executable metadata; not executed on Windows |
-| macOS Intel | `Barbie-Paardrijclub-1.0.1-mac-x64.zip` | Runtime, icon, version, archive symlinks, code signatures and sealed resources; no Mac execution |
-| macOS Apple Silicon | `Barbie-Paardrijclub-1.0.1-mac-arm64.zip` | Runtime, icon, version, archive symlinks, code signatures and sealed resources; no Mac execution |
+| Linux x64 | `Barbie-Paardrijclub-1.0.2-linux-x86_64.AppImage` | Extracted payload, strict launcher, original icons and version; sandboxed startup, three logo skips and sign-in |
+| Linux x64 | `Barbie-Paardrijclub-1.0.2-linux-x64.tar.gz` | Complete archived runtime and application payload |
+| Windows x64 | `Barbie-Paardrijclub-1.0.2-win-x64.exe` | NSIS CRC, extracted embedded payload, version and original icon resources; installer not executed |
+| Windows x64 | `Barbie-Paardrijclub-1.0.2-win-x64.zip` | Complete archived runtime/application payload and executable metadata; not executed on Windows |
+| macOS Intel | `Barbie-Paardrijclub-1.0.2-mac-x64.zip` | Runtime, icon, version, archive symlinks, code signatures and sealed resources; no Mac execution |
+| macOS Apple Silicon | `Barbie-Paardrijclub-1.0.2-mac-arm64.zip` | Runtime, icon, version, archive symlinks, code signatures and sealed resources; no Mac execution |
 
-Windows packages are unsigned. macOS packages are ad-hoc signed without an Apple Developer ID or notarization. The Mac checks independently verify code-page hashes, special slots, nested code links, required entitlements and resource seals on Linux; they do not establish Apple Gatekeeper acceptance or actual Mac gameplay. No fresh Wine or Windows-host execution is claimed for 1.0.1.
+Windows packages are unsigned. macOS packages are ad-hoc signed without an Apple Developer ID or notarization. The Mac checks independently verify code-page hashes, special slots, nested code links, required entitlements and resource seals on Linux; they do not establish Apple Gatekeeper acceptance or actual Mac gameplay. No fresh Wine or Windows-host execution is claimed for 1.0.2.
 
-`evidence/native/1.0.1/packaging/final-verification-summary.json` records final package verification. `evidence/native/1.0.1/linux/summary.json` records the actual AppImage smoke and its limits. The six 1.0.0 artifacts remain byte-for-byte unchanged, with their original manifests and evidence retained. Historical documentation is preserved in `docs/native-builds-1.0.0.md`.
+`evidence/native/1.0.2/packaging/final-verification-summary.json` records final package verification. `evidence/native/1.0.2/linux/summary.json` records the actual AppImage smoke and its limits. All twelve 1.0.0 and 1.0.1 artifacts remain byte-for-byte unchanged, with their original manifests and evidence retained. Historical documentation is preserved in `docs/native-builds-1.0.0.md`.
 
 ## Running a package
 
@@ -28,15 +26,15 @@ On Windows, run the `.exe` installer, or extract the entire portable ZIP and ope
 On Linux, from the artifact folder:
 
 ```sh
-chmod +x Barbie-Paardrijclub-1.0.1-linux-x86_64.AppImage
-./Barbie-Paardrijclub-1.0.1-linux-x86_64.AppImage --appimage-extract-and-run
+chmod +x Barbie-Paardrijclub-1.0.2-linux-x86_64.AppImage
+./Barbie-Paardrijclub-1.0.2-linux-x86_64.AppImage --appimage-extract-and-run
 ```
 
 The checked extract-and-run path needs no FUSE mount. The archive is an alternative:
 
 ```sh
-tar -xzf Barbie-Paardrijclub-1.0.1-linux-x64.tar.gz
-./Barbie-Paardrijclub-1.0.1-linux-x64/barbiepaardrijclub
+tar -xzf Barbie-Paardrijclub-1.0.2-linux-x64.tar.gz
+./Barbie-Paardrijclub-1.0.2-linux-x64/barbiepaardrijclub
 ```
 
 Keep the extracted folder intact and run as your normal user. The AppImage launcher retains Electron's sandbox and has no automatic sandbox-disabling fallback.
@@ -70,9 +68,9 @@ npm ci
 ELECTRON_BUILDER_COMPRESSION_LEVEL=6 npm run native:build
 ```
 
-Electron 45.3.2 and electron-builder 26.18.0 are pinned. `desktop/release.json` pins version 1.0.1 to `release-skip/runtime/`, all 416 runtime files, and manifest SHA-256 `0cf0ecd2e7f58fbfe695d4c6405a45a5e4d8ba0144e98776dc2bd1c9320e935f`. Packagers verify those exact inputs before building and do not regenerate the browser game. The desktop archive contains only the shell, window icon and package metadata; evidence, test profiles and development dependencies do not ship.
+Electron 45.3.2 and electron-builder 26.18.0 are pinned. `desktop/release.json` pins version 1.0.2 to `release-memory/runtime/`, all 416 runtime files, and manifest SHA-256 `87c2a8e455b6aa5dd094a54d683bb64ef3b3366bf1b3724ec14da5c57997711e`. Packagers verify those exact inputs before building and do not regenerate the browser game. The desktop archive contains only the shell, window icon and package metadata; evidence, test profiles and development dependencies do not ship.
 
-Optional selections remain `--linux`, `--win`, `--mac`, `--mac --arm64`, and `--linux --dir` after `npm run native:build --`. Output is scoped to `native-builds/1.0.1/`; new evidence is under `evidence/native/1.0.1/`. The final build retained the completed AppImage while replacing an unfinished slow level-9 tar compression with level 6. Remaining archives also used level 6; both logs are retained. This changes archive compression, not runtime bytes.
+Optional selections remain `--linux`, `--win`, `--mac`, `--mac --arm64`, and `--linux --dir` after `npm run native:build --`. Output is scoped to `native-builds/1.0.2/`; new evidence is under `evidence/native/1.0.2/`. The final build retained the completed AppImage while replacing an unfinished slow level-9 tar compression with level 6. Remaining archives also used level 6; both logs are retained. This changes archive compression, not runtime bytes.
 
 `electron-builder.json` selects `desktop/icons/windows.ico`, `desktop/icons/macos.icns` and `desktop/icons/linux/`. These retain original 16/32px artwork and explicitly enlarge it with nearest-neighbor scaling for larger icon slots. The browser favicon is the unchanged original ICO. Icon provenance remains in `docs/app-icon.md`, `docs/native-icons.md` and the original icon manifests.
 
@@ -80,8 +78,4 @@ The pinned rcodesign 0.29.0 helper applies Mac ad-hoc signatures without using a
 
 ## Evidence boundaries
 
-The final 1.0.1 AppImage was launched with `chromiumSandbox: true`, no `--no-sandbox`, renderer `NoNewPrivs: 1` and `Seccomp: 2`. Its stable local origin, SharedArrayBuffer, cross-origin isolation, absent renderer Node access, version and original icon were verified. Actual two-second E holds skipped all three logos and Intro; ordinary preferences/name entry worked, the yard received a fresh token, and Intro's audio device was removed. There were no page errors. The isolated window/profile/display were cleaned up. This focused run did not repeat native Race, manual, save transfer or normal in-game quit; the test window was destroyed after the smoke.
-
-The exact frozen browser candidate separately passed local and public selected-Race completion, return, Stoppen, audio capture/decoding, and focused skip checks. Other owner/cleanup cases and UI input/cancellation paths have scoped native/browser fixtures. No new full campaign, physical controller matrix or physical audio listening is claimed. Earlier full-audio/performance evidence applies only to unchanged engine/media bytes; no fresh 8x claim is made.
-
-Version 1.0.0's broader native manual, save persistence/transfer, Race/audio and close checks remain historical baseline evidence for the unchanged desktop shell. They are not relabeled as new 1.0.1 executions.
+The Linux AppImage ran in a fresh sandboxed profile using `--appimage-extract-and-run` because FUSE was unavailable. The test skipped three logos and reached Preferences and Sign In. Windows and macOS checks covered the packages without running them on those operating systems. Earlier gameplay, save and audio checks remain historical evidence.

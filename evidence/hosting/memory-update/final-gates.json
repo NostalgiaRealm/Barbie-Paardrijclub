@@ -1,0 +1,141 @@
+{
+  "status": "complete",
+  "releaseManifestSha256": "87c2a8e455b6aa5dd094a54d683bb64ef3b3366bf1b3724ec14da5c57997711e",
+  "checks": {
+    "audio": {
+      "status": "complete",
+      "evidence": [
+        {
+          "path": "evidence/audio-host/completion.json",
+          "sha256": "3238286f7eeca7de5730424904ff942e9fb83019dc4704d5434b0a2efb8c013f"
+        },
+        {
+          "path": "docs/audio-cue-map.json",
+          "sha256": "77f54b854c3c0add5a7686fcc25cfcf062d00a6a5cc6c436897b9ce22b8a9c7a"
+        },
+        {
+          "path": "evidence/audio-host/av-measurements.json",
+          "sha256": "858a0066523b9d0a45d40143d6b2801a8340577934b32e7bbc208310bc60ac8a"
+        },
+        {
+          "path": "evidence/audio-host/directsound-worklet/kernel.json",
+          "sha256": "f93d4a5ed1a6b4feec26bd73c162f6fbfa048b854daf4c2ed80764f962581b78"
+        },
+        {
+          "path": "evidence/audio-host/directsound-worklet/browser/measurements.json",
+          "sha256": "3ad5141743cf327a20656f928eef5ae44e346c88b29698fdd5850684d6dbab5b"
+        },
+        {
+          "path": "evidence/browser/focus-pause-resume-ring.json",
+          "sha256": "d8da413ba00a1b4c2357214cb4b95a046025cd7d2bbf2d22550c9843135efde2"
+        },
+        {
+          "path": "evidence/skip/runtime-delta.json",
+          "sha256": "e2e731be215a50ebe820c699c68c83c6b3911ec7f72866718b97bd17045fdc73"
+        },
+        {
+          "path": "evidence/skip/native.json",
+          "sha256": "0a02371f3baa5be0c640dccbc879ff1004209206ca2e6d02cc0850f989cbffb8"
+        },
+        {
+          "path": "evidence/skip/ui/verification.json",
+          "sha256": "14a86af98696f214522fde25ecba6665280751e0932b1d8f3844793af217fb29"
+        },
+        {
+          "path": "evidence/skip/browser/verification.json",
+          "sha256": "5912414f666c58e2dbba8260ecf158d1e2a841f90756865fd29d5ec060dacd3b"
+        },
+        {
+          "path": "evidence/skip/browser/audio-decode.log",
+          "sha256": "71537ac5037851035673f244fd6015673ad8da57e9e4a08a4b6d0eb56ebfcde0"
+        },
+        {
+          "path": "evidence/hosting/memory-update/runtime-delta.json",
+          "sha256": "307e50f7afd003c1d57bf2018e0fb3555ab515952d5a423e51dc825afca1c2e8"
+        },
+        {
+          "path": "evidence/hosting/memory-update/memory-checks.json",
+          "sha256": "f3583a6f92750b098f84ce7dd73494c341f5c847b162b6337aa50ada0565de5f"
+        },
+        {
+          "path": "evidence/hosting/memory-update/local-browser.json",
+          "sha256": "b28cb2b5a2b71d621f20a17e9f4074deffb44171391d4a48eb70bf1e5b7f4cbf"
+        }
+      ],
+      "reuseReason": "Historical audio checks are retained for the unchanged game and media, WebAssembly, clock, presentation and audio renderer. Version 1.0.2 changes host allocation, resource lifetimes and read caching. Current checks cover the seven-file delta, native allocator and resource pressure, cache content and budget, host objects and Chrome startup. No new full-game audio or throttled race benchmark is claimed."
+    },
+    "performance": {
+      "status": "complete",
+      "evidence": [
+        {
+          "path": "evidence/performance/race-ring-verification.json",
+          "sha256": "09bfc7d1b328e563d596a7dcac78119acb6c03016da68d02850a62505ef03c76"
+        },
+        {
+          "path": "evidence/performance/worklet-cost/summary.json",
+          "sha256": "971667a0a3c442e0dbfef8139da0428a3f724d99635a20a1a3a36f5e3144269c"
+        },
+        {
+          "path": "evidence/performance/worklet-cost/report.json",
+          "sha256": "22c97c5306b17d35ef8eb50ca3859d1283e2f5f69aa4dff1738e4252828e3790"
+        },
+        {
+          "path": "evidence/performance/worker-throttle/calibration-adaptive-500.json",
+          "sha256": "ef12cc08acb9a020789fdd57db56991a10f05136cb79e541db97e2ebb5cbfbd4"
+        },
+        {
+          "path": "evidence/skip/runtime-delta.json",
+          "sha256": "e2e731be215a50ebe820c699c68c83c6b3911ec7f72866718b97bd17045fdc73"
+        },
+        {
+          "path": "evidence/skip/native.json",
+          "sha256": "0a02371f3baa5be0c640dccbc879ff1004209206ca2e6d02cc0850f989cbffb8"
+        },
+        {
+          "path": "evidence/skip/ui/verification.json",
+          "sha256": "14a86af98696f214522fde25ecba6665280751e0932b1d8f3844793af217fb29"
+        },
+        {
+          "path": "evidence/skip/browser/verification.json",
+          "sha256": "5912414f666c58e2dbba8260ecf158d1e2a841f90756865fd29d5ec060dacd3b"
+        },
+        {
+          "path": "evidence/skip/browser/audio-decode.log",
+          "sha256": "71537ac5037851035673f244fd6015673ad8da57e9e4a08a4b6d0eb56ebfcde0"
+        },
+        {
+          "path": "evidence/hosting/memory-update/runtime-delta.json",
+          "sha256": "307e50f7afd003c1d57bf2018e0fb3555ab515952d5a423e51dc825afca1c2e8"
+        },
+        {
+          "path": "evidence/hosting/memory-update/memory-checks.json",
+          "sha256": "f3583a6f92750b098f84ce7dd73494c341f5c847b162b6337aa50ada0565de5f"
+        },
+        {
+          "path": "evidence/hosting/memory-update/local-browser.json",
+          "sha256": "b28cb2b5a2b71d621f20a17e9f4074deffb44171391d4a48eb70bf1e5b7f4cbf"
+        }
+      ],
+      "reuseReason": "Historical performance checks are retained for the unchanged game and media, WebAssembly, clock, presentation and audio renderer. Version 1.0.2 changes host allocation, resource lifetimes and read caching. Current checks cover the seven-file delta, native allocator and resource pressure, cache content and budget, host objects and Chrome startup. No new full-game audio or throttled race benchmark is claimed."
+    },
+    "memory": {
+      "status": "complete",
+      "evidence": [
+        {
+          "path": "evidence/hosting/memory-update/runtime-delta.json",
+          "sha256": "307e50f7afd003c1d57bf2018e0fb3555ab515952d5a423e51dc825afca1c2e8"
+        },
+        {
+          "path": "evidence/hosting/memory-update/memory-checks.json",
+          "sha256": "f3583a6f92750b098f84ce7dd73494c341f5c847b162b6337aa50ada0565de5f"
+        },
+        {
+          "path": "evidence/hosting/memory-update/local-browser.json",
+          "sha256": "b28cb2b5a2b71d621f20a17e9f4074deffb44171391d4a48eb70bf1e5b7f4cbf"
+        }
+      ]
+    }
+  },
+  "scope": "Requested cutscene/video skip update. Guarded original completion plus hold UI, unchanged assets/engine and targeted integration checks.",
+  "performanceInterpretation": "59.99 canvas redraws/s repeats approximately10–12 original gameplay pictures/s. Not60FPS gameplay; no30 unique gameplay FPS claim. No new8x measurement in this update."
+}

@@ -1,0 +1,47 @@
+{
+  "artifact": "native-builds/1.0.2/Barbie-Paardrijclub-1.0.2-linux-x86_64.AppImage",
+  "artifactSha256": "40233bc3a4c806d92d4344be181328a0da1ca4a1f86953c50ecd93c529dd5c16",
+  "driver": "Xvfb with Playwright Electron",
+  "temporaryFreshProfile": true,
+  "acceptedSkips": [
+    "Mattel",
+    "Human Code",
+    "Barbie Software"
+  ],
+  "errors": [],
+  "scope": "Muted AppImage launch, initial logo skips, Preferences and Sign In. No game progression or normal exit validation.",
+  "version": "1.0.2",
+  "packaged": true,
+  "muted": true,
+  "sandbox": true,
+  "webSecurity": true,
+  "nodeIntegration": false,
+  "contextIsolation": true,
+  "noSandbox": false,
+  "noNewPrivs": 1,
+  "seccomp": 2,
+  "web": {
+    "url": "barbie://game/barbiepaardrijclub/?debug&log",
+    "crossOriginIsolated": true,
+    "sharedArrayBuffer": "function",
+    "require": "undefined",
+    "process": "undefined"
+  },
+  "firstFrame": 9,
+  "preferencesFrame": 2344,
+  "final": {
+    "running": true,
+    "paused": false,
+    "frame": 2570,
+    "crash": false,
+    "nodes": [
+      "MattelLogoNode",
+      "HCLogoNode",
+      "BarbieSoftLogoNode",
+      "preferences",
+      "signin"
+    ]
+  },
+  "status": "passed",
+  "closed": true
+}

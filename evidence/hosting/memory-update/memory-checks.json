@@ -1,0 +1,158 @@
+{
+  "status": "passed",
+  "checkedUtc": "2026-12-09T23:39:46.916007+00:00",
+  "manifestSha256": "87c2a8e455b6aa5dd094a54d683bb64ef3b3366bf1b3724ec14da5c57997711e",
+  "version": "1.0.2",
+  "tests": {
+    "heap": {
+      "script": {
+        "path": "tools/tests/heap.mjs",
+        "sha256": "867804b1db059e36f9ca9c9759927b22bd4a0040966d2021ad2614db50b57d19"
+      },
+      "result": {
+        "result": "pass",
+        "mixedAllocations": 65536,
+        "freeBytes": 4194304
+      }
+    },
+    "heap-native": {
+      "script": {
+        "path": "tools/tests/heap-native.mjs",
+        "sha256": "db0ccb1dff961bd488c82ca7db541b909be631d3ea2b7919536395a7704fe6dc"
+      },
+      "result": {
+        "result": "pass",
+        "capacity": 176160768,
+        "cycles": 1024,
+        "allocations": 3276800,
+        "initialRegions": 1,
+        "peakRegions": 4,
+        "reserves": 3072,
+        "releases": 3072,
+        "reservedBytes": 3221225472,
+        "maxRetainedBytes": 0,
+        "initialFree": 175094992,
+        "sizeOnly": {
+          "ending": {
+            "allocations": 1579,
+            "payloadBytes": 82912034,
+            "usedBytes": 83944160,
+            "freeBytes": 92216608,
+            "largestFreeSpan": 92216608,
+            "freeAfterRelease": 175094992
+          },
+          "trail": {
+            "allocations": 2037,
+            "payloadBytes": 134826234,
+            "usedBytes": 135828128,
+            "freeBytes": 40332640,
+            "largestFreeSpan": 40332640,
+            "freeAfterRelease": 175094992
+          }
+        },
+        "rotation": {
+          "passes": 32,
+          "archives": 56,
+          "members": 4124,
+          "transitions": 1600,
+          "leastFree": 93295328
+        },
+        "peakBytes": 135828128
+      }
+    },
+    "range-cache": {
+      "script": {
+        "path": "tools/tests/range-cache.mjs",
+        "sha256": "affdd56396497f53adbdc1da705f242fdc57ba8fc2012393e35d76fc9319cd09"
+      },
+      "result": {
+        "result": "pass",
+        "mounts": 384,
+        "passes": 3,
+        "bytesPerPass": 617801183,
+        "peakBytes": 16777216,
+        "retainedBytes": 16412693
+      }
+    },
+    "graphics-host": {
+      "script": {
+        "path": "tools/tests/graphics-host.mjs",
+        "sha256": "9d68dab1594aee1f39595910eb860b0d9b77f35e1142e69176ec13c670bdf689"
+      },
+      "result": {
+        "result": "pass",
+        "staticImports": 53,
+        "assertions": "native COM stack cleanup; enumeration; flip ownership; palette mutation; DC leases, reacquisition, and disposal; pitch; keyed copies; GetDIBits; printer cancellation",
+        "sharedThunks": 111,
+        "stats": {
+          "flips": 1,
+          "copies": 1,
+          "fills": 0,
+          "locks": 4,
+          "dcAcquires": 3,
+          "paletteUpdates": 2,
+          "statusPolls": 1,
+          "unsupported": []
+        }
+      }
+    },
+    "shell-host": {
+      "script": {
+        "path": "tools/tests/shell-host.mjs",
+        "sha256": "fdc742f3977a743037c4194091c7cb129b9a2641b82a3ad00206133b6b8596e2"
+      },
+      "result": {
+        "result": "pass",
+        "scope": "isolated shell services; no gameplay or OS desktop writes",
+        "sharedCOMThunks": 9,
+        "tests": [
+          "original ABI stack cleanup",
+          "allocation/reallocation/free",
+          "virtual desktop PIDL lifetime",
+          "per-native-thread COM init count",
+          "ShellLink real failure/null output/notice once",
+          "Smacker missing DisplayDib fallback"
+        ]
+      }
+    },
+    "threads-host": {
+      "script": {
+        "path": "tools/tests/threads-host.mjs",
+        "sha256": "fe42840ba5b68794537f5450a8df341137f4b289c0e0e585f0775163532276fd"
+      },
+      "result": {
+        "result": "pass",
+        "cycles": 256,
+        "scheduled": 0,
+        "handles": 0
+      }
+    },
+    "riding-controls": {
+      "script": {
+        "path": "tools/tests/riding-controls.mjs",
+        "sha256": "44da261b04b77978c2b9759bd00c633654c60b7ba3adc1fabf1a3df6223f634f"
+      },
+      "result": {
+        "result": "pass",
+        "scope": "isolated riding input adapter; no gameplay",
+        "contracts": [
+          "original keys and WM_CHAR",
+          "multi-source holds",
+          "cancel without jump",
+          "disconnect/reconnect",
+          "deadzone hysteresis",
+          "input ring backpressure",
+          "Dutch text and composition"
+        ]
+      }
+    },
+    "cutscene-skip": {
+      "script": {
+        "path": "tools/tests/cutscene-skip.mjs",
+        "sha256": "e9f54948d0205e5ff312b778a82e0eadbc2bb31bc885928033783c1dd269bb94"
+      },
+      "passed": 7,
+      "failed": 0
+    }
+  }
+}

@@ -4,11 +4,17 @@ Public address: **https://games.nostalgiarealm.com/barbiepaardrijclub**. Canonic
 
 ## Current publication
 
+Version 1.0.2 is live as `20261209T233702Z`. The website and desktop packages use the same 416-file runtime in `release-memory/`. Only seven JavaScript files changed. The previous release is `20261113T235712Z` (1.0.1).
+
+See `evidence/hosting/memory-update/` for the file comparison, gates, public checks and Chrome startup test. All 415 non-HTML files matched exactly. Nginx inserts 16 social preview tags in the HTML through `game-previews.conf`. Both the folder and index responses matched the exact insertion from the server’s `game-previews-map.conf` before `</head>`. The unmodified checker expects raw HTML, so the 1.0.2 delivery check used that configured HTTP representation for the index after verifying the original on-disk hash.
+
+## Previous publication
+
 **The version 1.0.1 skip update `20261113T235712Z` is published and public acceptance passed. All six updated desktop builds and their bounded acceptance checks are complete.** Immutable `release-skip/` retains all 416 runtime files (645,468,475 bytes), manifest and checksums. The manifest SHA-256 is `0cf0ecd2e7f58fbfe695d4c6405a45a5e4d8ba0144e98776dc2bd1c9320e935f`, also bound in `desktop/release.json` for version 1.0.1 packaging. Do not present the original icon update's unchanged-runtime proof or test reports as validation of changed skip code.
 
 `evidence/hosting/skip-update/public-integrity.json` passes all 416 full public hashes/sizes, TLS, query-preserving redirect, direct reload, MIME/isolation/revalidation headers, byte ranges, gzip Wasm integrity and missing/private-path 404 checks. `browser.json` records actual sandboxed Chrome accepting two-second holds for all three logos, the intro video, YardIntro and TackTour, followed by the selected race finish, stable return and Stoppen, with zero errors. The 57-second race audio capture decoded successfully (`audio-decode.log`). The same local browser flow passed before publication; `completion.json` binds the public acceptance evidence. These focused checks do not claim another calibrated 8× performance measurement or whole-game audio audit.
 
-The remote `current` link is `releases/20261113T235712Z`; `previous` is the original-icon release `releases/20261113T210724Z`. The older full-runtime release remains retained. To roll back only the current skip update, use `python3 tools/deploy/deploy-release.py rollback --package release-skip`.
+At publication the remote `current` link was `releases/20261113T235712Z`; `previous` is the original-icon release `releases/20261113T210724Z`. The older full-runtime release remains retained.
 
 ## Retained earlier publication evidence
 
@@ -96,7 +102,7 @@ The worker and independent audio reader require SharedArrayBuffer/cross-origin i
 
 Rebuild from maintained source after a relevant change. Run affected checks, preserving the user's one-race general gameplay limit. Full-game audio checks remain the explicit separate requirement when mappings/shared playback/assets change. Do not replace the existing `release/` candidate; choose a fresh output directory and timestamped release ID.
 
-The published skip update is frozen in `release-skip/`; do not reuse that directory for another candidate. It is immutable; never overwrite it to conceal a changed binding. Final gates must identify which checks were rerun and which unchanged-asset evidence is inherited, without presenting historical whole-game audio or 8× results as new measurements.
+The memory update is frozen in `release-memory/`; do not reuse that directory for another candidate. It is immutable; never overwrite it to conceal a changed binding. Final gates must identify which checks were rerun and which unchanged-asset evidence is inherited, without presenting historical whole-game audio or 8× results as new measurements.
 
 ```sh
 node tools/build.mjs
@@ -142,7 +148,7 @@ Run the public checker above and the same selected race through real public navi
 If a release fails a public check, roll back only that still-current release:
 
 ```sh
-python3 tools/deploy/deploy-release.py rollback --package release-skip
+python3 tools/deploy/deploy-release.py rollback --package release-memory
 ```
 
 The helper refuses to undo a newer concurrent publication, validates the retained previous release and changes only`current`. On first publication it removes only`current`, returning Barbie to404 while preserving release/evidence bytes. It does not restore shared Nginx configuration for a runtime-only failure. The35 local transaction fixtures are retained in`evidence/hosting/local-release-transactions.json`; they cover extra/link rejection, staging/promotion, retained-release validation, rollback and concurrency refusal.

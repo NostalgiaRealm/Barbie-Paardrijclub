@@ -1,0 +1,141 @@
+{
+  "status": "passed",
+  "version": "1.0.2",
+  "artifacts": [
+    {
+      "file": "Barbie-Paardrijclub-1.0.2-linux-x64.tar.gz",
+      "bytes": 667260502,
+      "sha256": "4ac68c22f4778f4c9ddb753a70c20f7f698d18c705bc1ef8c8dcd35d2235a9af"
+    },
+    {
+      "file": "Barbie-Paardrijclub-1.0.2-linux-x86_64.AppImage",
+      "bytes": 665568359,
+      "sha256": "40233bc3a4c806d92d4344be181328a0da1ca4a1f86953c50ecd93c529dd5c16"
+    },
+    {
+      "file": "Barbie-Paardrijclub-1.0.2-mac-arm64.zip",
+      "bytes": 664279992,
+      "sha256": "b1e35921024a47fcc2d4635b98992330c2c6c2ee593389a31d79a79ab4c0f174"
+    },
+    {
+      "file": "Barbie-Paardrijclub-1.0.2-mac-x64.zip",
+      "bytes": 670216317,
+      "sha256": "f96c9604e2c254a285c6f048225d2d576c266570c9a010f3295ceaf9769438eb"
+    },
+    {
+      "file": "Barbie-Paardrijclub-1.0.2-win-x64.exe",
+      "bytes": 633603521,
+      "sha256": "bd766aa9d914dd055a8717c7a1c55171456eb549902756e75c6a5fad4c43abe7"
+    },
+    {
+      "file": "Barbie-Paardrijclub-1.0.2-win-x64.zip",
+      "bytes": 700602677,
+      "sha256": "316705906624a20fc18d8abbf55ef2ec08e11b9c052ffc61021ba8d5263e74f6"
+    }
+  ],
+  "runtime": {
+    "files": 416,
+    "bytes": 645472380,
+    "treeSha256": "ae1e800b1fc88371ebf2a82130779a75138547008bea3785375d93051a115a55",
+    "releaseId": "20261209T233702Z",
+    "manifestSha256": "87c2a8e455b6aa5dd094a54d683bb64ef3b3366bf1b3724ec14da5c57997711e"
+  },
+  "macOS": [
+    {
+      "arch": "arm64",
+      "status": "passed",
+      "codePages": 55538,
+      "specialSlots": 42,
+      "nestedCodeLinks": 10,
+      "sealedResourceHashes": 655,
+      "signedBinaries": 14
+    },
+    {
+      "arch": "x64",
+      "status": "passed",
+      "codePages": 56968,
+      "specialSlots": 42,
+      "nestedCodeLinks": 10,
+      "sealedResourceHashes": 655,
+      "signedBinaries": 14
+    }
+  ],
+  "archiveChecks": [
+    {
+      "file": "Barbie-Paardrijclub-1.0.2-linux-x64.tar.gz",
+      "platform": "linux",
+      "arch": "x64",
+      "filesChecked": 489,
+      "runtimeFiles": 416,
+      "symlinksChecked": 0,
+      "asarSha256": "73c1e59e5f393edc99128dfe1ce4414235ef6b9e0621c2c244ee39d06bb9cfb5",
+      "status": "passed",
+      "signedBinariesChecked": 0
+    },
+    {
+      "file": "Barbie-Paardrijclub-1.0.2-mac-arm64.zip",
+      "platform": "darwin",
+      "arch": "arm64",
+      "filesChecked": 685,
+      "runtimeFiles": 416,
+      "symlinksChecked": 14,
+      "asarSha256": "73c1e59e5f393edc99128dfe1ce4414235ef6b9e0621c2c244ee39d06bb9cfb5",
+      "originalIconVerified": true,
+      "status": "passed",
+      "signedBinariesChecked": 14,
+      "macMetadata": {
+        "CFBundleIdentifier": "com.nostalgiarealm.barbiepaardrijclub",
+        "CFBundleShortVersionString": "1.0.2",
+        "CFBundleVersion": "1.0.2",
+        "LSMinimumSystemVersion": "13.0",
+        "CFBundleIconFile": "icon.icns"
+      }
+    },
+    {
+      "file": "Barbie-Paardrijclub-1.0.2-mac-x64.zip",
+      "platform": "darwin",
+      "arch": "x64",
+      "filesChecked": 685,
+      "runtimeFiles": 416,
+      "symlinksChecked": 14,
+      "asarSha256": "73c1e59e5f393edc99128dfe1ce4414235ef6b9e0621c2c244ee39d06bb9cfb5",
+      "originalIconVerified": true,
+      "status": "passed",
+      "signedBinariesChecked": 14,
+      "macMetadata": {
+        "CFBundleIdentifier": "com.nostalgiarealm.barbiepaardrijclub",
+        "CFBundleShortVersionString": "1.0.2",
+        "CFBundleVersion": "1.0.2",
+        "LSMinimumSystemVersion": "13.0",
+        "CFBundleIconFile": "icon.icns"
+      }
+    },
+    {
+      "file": "Barbie-Paardrijclub-1.0.2-win-x64.zip",
+      "platform": "win32",
+      "arch": "x64",
+      "filesChecked": 489,
+      "runtimeFiles": 416,
+      "symlinksChecked": 0,
+      "asarSha256": "73c1e59e5f393edc99128dfe1ce4414235ef6b9e0621c2c244ee39d06bb9cfb5",
+      "status": "passed",
+      "signedBinariesChecked": 0
+    }
+  ],
+  "linux": "Sandboxed AppImage via extract-and-run through Sign In. No errors.",
+  "windows": "Static payload, icon, version and installer integrity checks. No Windows execution.",
+  "priorReleasesVerified": [
+    "1.0.0",
+    "1.0.1"
+  ],
+  "githubUploadDigestsVerified": {
+    "Barbie-Paardrijclub-1.0.2-linux-x64.tar.gz": "4ac68c22f4778f4c9ddb753a70c20f7f698d18c705bc1ef8c8dcd35d2235a9af",
+    "Barbie-Paardrijclub-1.0.2-linux-x86_64.AppImage": "40233bc3a4c806d92d4344be181328a0da1ca4a1f86953c50ecd93c529dd5c16",
+    "Barbie-Paardrijclub-1.0.2-mac-arm64.zip": "b1e35921024a47fcc2d4635b98992330c2c6c2ee593389a31d79a79ab4c0f174",
+    "Barbie-Paardrijclub-1.0.2-mac-x64.zip": "f96c9604e2c254a285c6f048225d2d576c266570c9a010f3295ceaf9769438eb",
+    "Barbie-Paardrijclub-1.0.2-win-x64.exe": "bd766aa9d914dd055a8717c7a1c55171456eb549902756e75c6a5fad4c43abe7",
+    "Barbie-Paardrijclub-1.0.2-win-x64.zip": "316705906624a20fc18d8abbf55ef2ec08e11b9c052ffc61021ba8d5263e74f6",
+    "release-manifest.json": "da6b7ae19953c725346de9aecfecd8dd05ce40a0b18311851614db33f7cf7720",
+    "SHA256SUMS.txt": "adeeb596254dc2c2dd7e18f29637493f216e760614dff39a0f9e7d705bf39727"
+  }
+}

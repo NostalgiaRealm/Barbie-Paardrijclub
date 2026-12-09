@@ -54,6 +54,8 @@ node tools/tests/shell-host.mjs
 
 ## Public deployment checks
 
+Version 1.0.2 passed all 416 delivery checks, including the configured Nginx social preview insertion. A fresh Chrome profile skipped three opening logos with no errors. The sandboxed Linux AppImage reached sign-in. See `evidence/hosting/memory-update/` and `evidence/native/1.0.2/`.
+
 Release 1.0.1 (`20261113T235712Z`) passed all 416 public file checks. The browser test skipped the three startup logos, intro movie, courtyard introduction and tackroom tutorial, then finished the race, returned to the stable and quit through Stoppen. The 57-second audio recording decoded successfully. [Public acceptance record](../evidence/hosting/skip-update/completion.json)
 
 ### Initial release
