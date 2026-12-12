@@ -4,7 +4,7 @@ Public address: **https://games.nostalgiarealm.com/barbiepaardrijclub**. Canonic
 
 ## Current publication
 
-The live browser game uses the mouse capture update `20261212T102832Z`. Its 416-file runtime is in `release-mouse-capture/`. The prior website build `20261209T233702Z` is the rollback target and supplies the published 1.0.2 desktop downloads.
+The live browser game and version 1.0.3 desktop downloads share the 416-file runtime in `release-mouse-capture/` from web release `20261212T102832Z`. The website rollback target is the earlier build `20261209T233702Z`, which also supplied the 1.0.2 desktop downloads. [Desktop packages and verification](native-builds.md)
 
 The game captures the mouse on Play and keeps its position within the original 640×480 play area. Esc or switching away pauses mouse play. **Verder spelen** restores capture. The [public browser test](../evidence/hosting/mouse-capture/browser.json) verified both cursor bounds, pause and recapture, the Teresa race, the return to the tackroom and normal quit. The [delivery check](../evidence/hosting/mouse-capture/public-integrity.json) verified all 416 public runtime files, including both HTML entry points with the configured social preview tags.
 

@@ -1,0 +1,79 @@
+{
+  "version": "1.0.3",
+  "artifact": "native-builds/1.0.3/Barbie-Paardrijclub-1.0.3-linux-x86_64.AppImage",
+  "driver": "Xvfb with Playwright Electron",
+  "freshProfile": true,
+  "muted": true,
+  "startedUtc": "2026-12-12T10:41:48.977Z",
+  "acceptedSkips": [
+    "Mattel",
+    "Human Code",
+    "Barbie Software"
+  ],
+  "checks": [
+    "Play captures the game canvas",
+    "Three opening logos skipped and Preferences reached under capture",
+    "Real game worker consumes clamped mouse coordinates at both corners",
+    "Escape pauses and Verder spelen restores capture",
+    "Switching to a second window pauses and returning with Verder spelen restores capture",
+    "Captured click on Preferences OK opens the original Sign-In screen",
+    "Normal window close from a paused game exits cleanly"
+  ],
+  "errors": [],
+  "artifactSha256": "50dddeb727651e01b8d04072555bb13f7f17eb9bb48938965f3abaa0fed4f44d",
+  "electron": {
+    "version": "1.0.3",
+    "packaged": true,
+    "sandbox": true,
+    "webSecurity": true,
+    "nodeIntegration": false,
+    "contextIsolation": true,
+    "noSandbox": false,
+    "rendererNoNewPrivs": 1,
+    "rendererSeccomp": 2
+  },
+  "web": {
+    "url": "barbie://game/barbiepaardrijclub/?debug&log",
+    "crossOriginIsolated": true,
+    "sharedArrayBuffer": "function",
+    "require": "undefined",
+    "process": "undefined"
+  },
+  "nativeCornerMotion": [
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      639,
+      479,
+      0
+    ]
+  ],
+  "nativeClick": [
+    [
+      2,
+      530,
+      370,
+      0
+    ],
+    [
+      3,
+      530,
+      370,
+      0
+    ]
+  ],
+  "exit": {
+    "code": 0,
+    "signal": null,
+    "requestedFrom": "Mouse pause at Sign-In via BrowserWindow.close()"
+  },
+  "finishedUtc": "2026-12-12T10:42:06.481Z",
+  "status": "passed",
+  "scope": "Actual Linux x64 package tested offline and muted through Sign-In. Pointer bounds, pause, recapture and native close exercised in a fresh profile.",
+  "launchMode": "--appimage-extract-and-run"
+}

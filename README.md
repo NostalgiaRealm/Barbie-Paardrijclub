@@ -1,18 +1,18 @@
 # Barbie Paardrijclub
 
-Version **1.0.2** fixes a memory leak during long sessions and caps the shared file cache at 16 MiB. [Play in the browser](https://games.nostalgiarealm.com/barbiepaardrijclub/) or [download the offline game](https://github.com/NostalgiaRealm/Barbie-Paardrijclub/releases/tag/v1.0.2). The Dutch CD-ROM game uses static x86-to-WebAssembly recompilation.
+Version **1.0.3** keeps the mouse inside the game picture during play. The Windows, Linux and macOS downloads use the same game runtime as the website. [Play in the browser](https://games.nostalgiarealm.com/barbiepaardrijclub/) or [download the offline game](https://github.com/NostalgiaRealm/Barbie-Paardrijclub/releases/tag/v1.0.3).
 
 Performance clarification: the measured 59.99 canvas presentations/s repeat original game pictures, which change about 10–12 times/s. This is not 60 FPS gameplay and does not establish 30 unique gameplay frames/s; the earlier overall performance-goal completion claim was too broad. The original timing is unchanged, including in the desktop builds.
 
 The six offline packages include the game data, original icon and manual. Choose Windows x64 (installer or ZIP), Linux x64 (AppImage or tar.gz), or macOS (Intel or Apple silicon ZIP). See [native builds](docs/native-builds.md) for installation, saves and verification. The game retains the same save format and two-second skip controls.
 
-The [memory tests](docs/validation.md#heap-capacity-and-long-sessions) passed 1,024 allocation cycles and 1,600 simulated resource transitions. The Linux AppImage reached sign-in. Windows and macOS verification was static.
+Version 1.0.2 fixed a long-session memory leak and capped the shared file cache at 16 MiB. Its checks covered 1,024 allocation cycles and 1,600 simulated resource transitions. [Memory test results](docs/validation.md#heap-capacity-and-long-sessions)
 
 The browser favicon and desktop applications use the original disc/executable artwork. `assets/icons/` retains the canonical ICO and original 16/32px PNGs. `desktop/icons/` supplies desktop containers and explicit nearest-neighbor enlargements needed by modern platforms, without new artwork. See [icon provenance](docs/app-icon.md) and [desktop icon formats](docs/native-icons.md).
 
 ## Mouse capture
 
-In the browser, clicking **Spelen** captures the mouse and keeps the cursor within the game picture. Press **Esc** to pause and use the toolbar. Click **Verder spelen** to capture the mouse again after pausing or switching windows.
+Click **Spelen** to capture the mouse in the browser or desktop app. The cursor stays inside the original 640×480 play area, including between clicks and during drags. Press **Esc** to pause and use the toolbar. Switching windows also pauses mouse play. Click **Verder spelen** to resume and capture the mouse again.
 
 ## Skipping scenes and videos
 
@@ -78,6 +78,7 @@ Focused development checks:
 ```bash
 node tools/tests/graphics-host.mjs
 node tools/tests/riding-controls.mjs
+node tools/tests/mouse-capture-browser.mjs
 node tools/tests/shell-host.mjs
 node tools/tests/eh-native.mjs
 node tools/tests/storage-browser.mjs
@@ -97,6 +98,6 @@ node tools/run-headless.mjs --seconds 6 --shots 3 --out evidence/browser/startup
 
 `storage-browser.mjs` requires the local server above. The headless diagnostic runner uses a virtual clock and placeholder text rasterization; it is not browser parity or performance evidence. All-game audio mapping checks remain separate from native asset decoding. Reproduction and hash-bound reports are in `docs/audio-validation.md` and `docs/directsound-worklet.md`. The sole selected gameplay activity is race; see `docs/validation.md` and `docs/performance-validation.md`. Chrome's page throttle does not slow its game worker or realtime audio thread; the calibrated worker slowdown and separate audio processing budget are documented explicitly.
 
-The website uses the mouse capture update in `release-mouse-capture/`. The downloadable 1.0.2 desktop builds use `release-memory/`, which also provides the website rollback. See [hosting](docs/hosting.md) for deployment and verification.
+The website and version 1.0.3 desktop builds use `release-mouse-capture/`. The prior desktop release and website rollback use `release-memory/`. [Hosting and verification](docs/hosting.md)
 
 `evidence/release/completion.json` retains the initial release's evidence:67 native inputs/45,458 recovered entries, all995 WAVs/14 audio videos/1,198 cue cases, the selected race measurement and412 original runtime files. Apply the FPS interpretation correction above to its historical overall completion claim. General gameplay remains race-only. Temporary test browsers/servers are closed after validation; use the launch commands above for a local preview.

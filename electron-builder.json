@@ -12,7 +12,7 @@
   "afterPack": "tools/native/after-pack.mjs",
   "files": ["electron/**/*", "desktop/icons/icon.png", "package.json", "!node_modules/**"],
   "extraResources": [
-    { "from": "release-memory/runtime", "to": "game/barbiepaardrijclub", "filter": ["**/*"] }
+    { "from": "release-mouse-capture/runtime", "to": "game/barbiepaardrijclub", "filter": ["**/*"] }
   ],
   "linux": {
     "target": ["AppImage", "tar.gz"],
