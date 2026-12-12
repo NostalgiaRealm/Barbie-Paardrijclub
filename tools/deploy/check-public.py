@@ -54,9 +54,39 @@ def verify_file(row):
         require(mime != 'text/html', 'HTML masquerades as an asset: ' + row['path'])
     return {'path': row['path'], 'size': len(body), 'sha256': row['sha256'], 'mime': mime, 'isolation': True}
 
-def check(package, output):
+def preview_representation(package, index, preview_map):
+    # Read the expected bytes from the server configuration, independently of HTTP.
+    key = rb'~^/barbiepaardrijclub/(index\.html)?$'
+    values = []
+    for line in preview_map.read_bytes().splitlines():
+        fields = line.split(maxsplit=1)
+        if fields and fields[0] == key:
+            require(len(fields) == 2, 'Missing Nginx preview value')
+            values.append(fields[1])
+    require(len(values) == 1, 'Expected exactly one Barbie entry in the Nginx preview map')
+    match = re.fullmatch(rb"'((?:<meta (?:name|property)=\"[^\"<>]+\" content=\"[^\"<>]*\">)+)';", values[0].strip())
+    require(match is not None, 'Unsupported Nginx preview entry')
+    tags = match[1]
+    raw = safe_file(package / 'runtime', 'index.html').read_bytes()
+    require(raw.count(b'</head>') == 1, 'Expected one </head> insertion point')
+    served = raw.replace(b'</head>', tags + b'</head>', 1)
+    digest = hashlib.sha256(served).hexdigest()
+    return {**index, 'size': len(served), 'sha256': digest}, {
+        'filter': "sub_filter '</head>' '$nr_game_og</head>';",
+        'previewMetaTags': tags.count(b'<meta '), 'previewSha256': hashlib.sha256(tags).hexdigest(),
+        'onDiskBytes': index['size'], 'onDiskSha256': index['sha256'],
+        'servedBytes': len(served), 'servedSha256': digest,
+    }
+
+def check(package, output, preview_map=None):
     package = Path(package).resolve()
     manifest = validate_package(package)
+    rows = manifest['runtimeFiles']
+    index = next(x for x in rows if x['path'] == 'index.html')
+    preview = None
+    if preview_map is not None:
+        index, preview = preview_representation(package, index, preview_map)
+        rows = [index if row['path'] == 'index.html' else row for row in rows]
     bare = PUBLIC_BASE.rstrip('/')
     status, headers, body = read(bare + '?release-check=1', redirect=False)
     require(status in (301, 308) and urljoin(bare, headers.get('Location', '')) == PUBLIC_BASE + '?release-check=1',
@@ -65,9 +95,8 @@ def check(package, output):
         code, _, _ = read(PUBLIC_BASE + suffix, redirect=False)
         require(code == 404, 'Private/missing path unexpectedly served: ' + suffix)
     with ThreadPoolExecutor(max_workers=4) as executor:
-        records = list(executor.map(verify_file, manifest['runtimeFiles']))
+        records = list(executor.map(verify_file, rows))
     # A direct folder reload must return the same exact index bytes.
-    index = next(x for x in manifest['runtimeFiles'] if x['path'] == 'index.html')
     status, headers, body = read(PUBLIC_BASE)
     require(status == 200 and hashlib.sha256(body).hexdigest() == index['sha256'], 'Canonical folder/index mismatch')
     isolation(headers)
@@ -96,7 +125,9 @@ def check(package, output):
               'tlsCertificateValidated': True, 'queryPreservingRedirect': True, 'directReload': True,
               'missingAndPrivatePaths404': True, 'runtimeFiles': records, 'byteRanges': ranges,
               'wasmGzipBytes': len(compressed), 'sourceAudioArchives': manifest['sourceAudioArchives'],
-              'audioIntegrityMeaning': 'Every deployed runtime file is byte-identical to the locally validated release. Native decode/cue results apply to these same original archive/video bytes; this is separate from public browser playback.'}
+              'audioIntegrityMeaning': 'The complete original archives and videos match the locally validated release. Browser playback is checked separately.'}
+    if preview is not None:
+        report['indexPreview'] = {**preview, 'bothUrlsMatched': True}
     output = Path(output)
     output.parent.mkdir(parents=True, exist_ok=True)
     write_json(output, report)
@@ -107,5 +138,6 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--package', type=Path, default=ROOT / 'release')
     parser.add_argument('--output', type=Path, default=ROOT / 'evidence/hosting/public-integrity.json')
+    parser.add_argument('--nginx-preview-map', type=Path, help='Verify the exact social tags inserted in index.html from this Nginx map')
     args = parser.parse_args()
-    print(json.dumps(check(args.package, args.output), indent=2))
+    print(json.dumps(check(args.package, args.output, args.nginx_preview_map), indent=2))

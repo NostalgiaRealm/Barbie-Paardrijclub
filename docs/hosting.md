@@ -4,11 +4,17 @@ Public address: **https://games.nostalgiarealm.com/barbiepaardrijclub**. Canonic
 
 ## Current publication
 
-Version 1.0.2 is live as `20261209T233702Z`. The website and desktop packages use the same 416-file runtime in `release-memory/`. Only seven JavaScript files changed. The previous release is `20261113T235712Z` (1.0.1).
+The live browser game uses the mouse capture update `20261212T102832Z`. Its 416-file runtime is in `release-mouse-capture/`. The prior website build `20261209T233702Z` is the rollback target and supplies the published 1.0.2 desktop downloads.
+
+The game captures the mouse on Play and keeps its position within the original 640×480 play area. Esc or switching away pauses mouse play. **Verder spelen** restores capture. The [public browser test](../evidence/hosting/mouse-capture/browser.json) verified both cursor bounds, pause and recapture, the Teresa race, the return to the tackroom and normal quit. The [delivery check](../evidence/hosting/mouse-capture/public-integrity.json) verified all 416 public runtime files, including both HTML entry points with the configured social preview tags.
+
+## Version 1.0.2
+
+The memory update was published as `20261209T233702Z`. The website and desktop packages then shared the 416-file runtime in `release-memory/`. Seven JavaScript files changed from the 1.0.1 release `20261113T235712Z`.
 
 See `evidence/hosting/memory-update/` for the file comparison, gates, public checks and Chrome startup test. All 415 non-HTML files matched exactly. Nginx inserts 16 social preview tags in the HTML through `game-previews.conf`. Both the folder and index responses matched the exact insertion from the server’s `game-previews-map.conf` before `</head>`. The unmodified checker expects raw HTML, so the 1.0.2 delivery check used that configured HTTP representation for the index after verifying the original on-disk hash.
 
-## Previous publication
+## Version 1.0.1
 
 **The version 1.0.1 skip update `20261113T235712Z` is published and public acceptance passed. All six updated desktop builds and their bounded acceptance checks are complete.** Immutable `release-skip/` retains all 416 runtime files (645,468,475 bytes), manifest and checksums. The manifest SHA-256 is `0cf0ecd2e7f58fbfe695d4c6405a45a5e4d8ba0144e98776dc2bd1c9320e935f`, also bound in `desktop/release.json` for version 1.0.1 packaging. Do not present the original icon update's unchanged-runtime proof or test reports as validation of changed skip code.
 
@@ -35,7 +41,7 @@ Initial publication records (retained unchanged):
 - `evidence/hosting/public-integrity.json`: all public runtime bytes and delivery checks.
 - `evidence/hosting/browser-race/verification.json`: actual public navigation, input, audio, save import and normal-exit evidence.
 
-The icon update used the same scoped helpers with `--package release-icon --gates evidence/hosting/icon-update/final-gates.json`; its `upload.json`, `publish.json`, `public-integrity.json` and `browser-icon.json` are under `evidence/hosting/icon-update/`. It is no longer the current release: use `release-skip` for a rollback of the current publication, which returns only this game to the retained original-icon release.
+The icon update used the same scoped helpers with `--package release-icon --gates evidence/hosting/icon-update/final-gates.json`; its `upload.json`, `publish.json`, `public-integrity.json` and `browser-icon.json` are under `evidence/hosting/icon-update/`. The skip update retained this original-icon release as its rollback target at the time.
 
 No original ISO, Wine prefix, decompilation databases, development tools or private evidence is served. Other games retain their directories and configuration. No service worker is installed.
 
@@ -102,7 +108,7 @@ The worker and independent audio reader require SharedArrayBuffer/cross-origin i
 
 Rebuild from maintained source after a relevant change. Run affected checks, preserving the user's one-race general gameplay limit. Full-game audio checks remain the explicit separate requirement when mappings/shared playback/assets change. Do not replace the existing `release/` candidate; choose a fresh output directory and timestamped release ID.
 
-The memory update is frozen in `release-memory/`; do not reuse that directory for another candidate. It is immutable; never overwrite it to conceal a changed binding. Final gates must identify which checks were rerun and which unchanged-asset evidence is inherited, without presenting historical whole-game audio or 8× results as new measurements.
+Each release archive is frozen. Choose a new directory for the next candidate and preserve `release-memory/` and `release-mouse-capture/`. Final gates must identify which checks were rerun and which unchanged-asset evidence is inherited, without presenting historical whole-game audio or 8× results as new measurements.
 
 ```sh
 node tools/build.mjs
@@ -143,12 +149,20 @@ Publication replaces`current` atomically and retains the prior release in`previo
 
 ## Public acceptance and rollback
 
-Run the public checker above and the same selected race through real public navigation/input/audio. Retain request errors, served runtime hashes, original native audio dispatch/playback observations and normal return/quit evidence. Do not introduce another general gameplay activity or broad browser/device campaign. Public exact hashes connect all audio assets to their full local native decode and mapping checks; actual browser playback remains separate evidence.
+For the current hosting configuration, read the active game preview map from the server. Pass the copy to the checker so it can verify both HTML entry points including the metadata Nginx inserts.
+
+```sh
+mkdir -p temp_work
+ssh -o BatchMode=yes Debian 'cat /etc/nginx/conf.d/game-previews-map.conf' > temp_work/game-previews-map.conf
+python3 tools/deploy/check-public.py --package release-mouse-capture --nginx-preview-map temp_work/game-previews-map.conf --output evidence/hosting/mouse-capture/public-integrity.json
+```
+
+Run the selected race through real public navigation/input/audio. Retain request errors, served runtime hashes, original native audio dispatch/playback observations and normal return/quit evidence. Do not introduce another general gameplay activity or broad browser/device campaign. Public exact hashes connect all audio assets to their full local native decode and mapping checks; actual browser playback remains separate evidence.
 
 If a release fails a public check, roll back only that still-current release:
 
 ```sh
-python3 tools/deploy/deploy-release.py rollback --package release-memory
+python3 tools/deploy/deploy-release.py rollback --package release-mouse-capture
 ```
 
 The helper refuses to undo a newer concurrent publication, validates the retained previous release and changes only`current`. On first publication it removes only`current`, returning Barbie to404 while preserving release/evidence bytes. It does not restore shared Nginx configuration for a runtime-only failure. The35 local transaction fixtures are retained in`evidence/hosting/local-release-transactions.json`; they cover extra/link rejection, staging/promotion, retained-release validation, rollback and concurrency refusal.

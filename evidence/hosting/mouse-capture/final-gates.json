@@ -1,0 +1,57 @@
+{
+  "status": "complete",
+  "releaseManifestSha256": "315ac15e287fd24ff47dbee132c76976e4e4ee9f20ee415be66782f3f0ebcace",
+  "sourceCommit": "fad548868697ef87a029a9fef8b15b42c0e03ffb",
+  "scope": "Mouse capture web update",
+  "checks": {
+    "mouseCapture": {
+      "status": "complete",
+      "evidence": [
+        {
+          "path": "evidence/hosting/mouse-capture/runtime-delta.json",
+          "sha256": "bbc7140cb18581655e0e189da6200a86dd575cbbdd46410e1d78d90eca370a30"
+        },
+        {
+          "path": "evidence/hosting/mouse-capture/local-checks.json",
+          "sha256": "fa733331425ab60198c4c54ba6a78161daefb9ef59bb5c3c5d8223f3fe9a2c03"
+        }
+      ]
+    },
+    "audio": {
+      "status": "complete",
+      "evidence": [
+        {
+          "path": "evidence/hosting/memory-update/final-gates.json",
+          "sha256": "c97822889922cc67c4fad6c3a30ff91bc90c723012073876711bd99461e31a7f"
+        },
+        {
+          "path": "evidence/hosting/mouse-capture/runtime-delta.json",
+          "sha256": "bbc7140cb18581655e0e189da6200a86dd575cbbdd46410e1d78d90eca370a30"
+        },
+        {
+          "path": "evidence/hosting/mouse-capture/local-checks.json",
+          "sha256": "fa733331425ab60198c4c54ba6a78161daefb9ef59bb5c3c5d8223f3fe9a2c03"
+        }
+      ],
+      "scope": "Prior release measurements apply to the byte-identical Wasm game, original resources and audio worklet. The current checks exercise mouse capture, pause and input. Full audio measurements and calibrated frame timing were last measured in earlier releases."
+    },
+    "performance": {
+      "status": "complete",
+      "evidence": [
+        {
+          "path": "evidence/hosting/memory-update/final-gates.json",
+          "sha256": "c97822889922cc67c4fad6c3a30ff91bc90c723012073876711bd99461e31a7f"
+        },
+        {
+          "path": "evidence/hosting/mouse-capture/runtime-delta.json",
+          "sha256": "bbc7140cb18581655e0e189da6200a86dd575cbbdd46410e1d78d90eca370a30"
+        },
+        {
+          "path": "evidence/hosting/mouse-capture/local-checks.json",
+          "sha256": "fa733331425ab60198c4c54ba6a78161daefb9ef59bb5c3c5d8223f3fe9a2c03"
+        }
+      ],
+      "scope": "Prior release measurements apply to the byte-identical Wasm game, original resources and audio worklet. The current checks exercise mouse capture, pause and input. Full audio measurements and calibrated frame timing were last measured in earlier releases."
+    }
+  }
+}

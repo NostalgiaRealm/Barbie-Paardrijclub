@@ -10,6 +10,10 @@ The [memory tests](docs/validation.md#heap-capacity-and-long-sessions) passed 1,
 
 The browser favicon and desktop applications use the original disc/executable artwork. `assets/icons/` retains the canonical ICO and original 16/32px PNGs. `desktop/icons/` supplies desktop containers and explicit nearest-neighbor enlargements needed by modern platforms, without new artwork. See [icon provenance](docs/app-icon.md) and [desktop icon formats](docs/native-icons.md).
 
+## Mouse capture
+
+In the browser, clicking **Spelen** captures the mouse and keeps the cursor within the game picture. Press **Esc** to pause and use the toolbar. Click **Verder spelen** to capture the mouse again after pausing or switching windows.
+
 ## Skipping scenes and videos
 
 The 1.0.1 update uses the RedCat Spookkasteel hold method: hold **E**, controller **X / □** (standard button 2), or the on-screen **Overslaan · 2 s** button continuously for two seconds. The ring shows progress. Releasing early cancels the hold; release all skip controls before starting another hold in the next scene. Pausing, losing focus or opening a panel also cancels progress.
@@ -93,6 +97,6 @@ node tools/run-headless.mjs --seconds 6 --shots 3 --out evidence/browser/startup
 
 `storage-browser.mjs` requires the local server above. The headless diagnostic runner uses a virtual clock and placeholder text rasterization; it is not browser parity or performance evidence. All-game audio mapping checks remain separate from native asset decoding. Reproduction and hash-bound reports are in `docs/audio-validation.md` and `docs/directsound-worklet.md`. The sole selected gameplay activity is race; see `docs/validation.md` and `docs/performance-validation.md`. Chrome's page throttle does not slow its game worker or realtime audio thread; the calibrated worker slowdown and separate audio processing budget are documented explicitly.
 
-The website and version 1.0.2 desktop builds share the frozen `release-memory/` runtime. See [hosting](docs/hosting.md) for deployment, delivery checks and rollback. Version 1.0.1 remains available for rollback in `release-skip/`.
+The website uses the mouse capture update in `release-mouse-capture/`. The downloadable 1.0.2 desktop builds use `release-memory/`, which also provides the website rollback. See [hosting](docs/hosting.md) for deployment and verification.
 
 `evidence/release/completion.json` retains the initial release's evidence:67 native inputs/45,458 recovered entries, all995 WAVs/14 audio videos/1,198 cue cases, the selected race measurement and412 original runtime files. Apply the FPS interpretation correction above to its historical overall completion claim. General gameplay remains race-only. Temporary test browsers/servers are closed after validation; use the launch commands above for a local preview.

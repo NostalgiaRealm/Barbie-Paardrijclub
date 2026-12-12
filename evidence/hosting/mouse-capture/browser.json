@@ -1,0 +1,305 @@
+{
+  "url": "https://games.nostalgiarealm.com/barbiepaardrijclub/",
+  "releaseId": "20261212T102832Z",
+  "startedUtc": "2026-12-12T10:29:49.821Z",
+  "checks": [
+    "Secure cross-origin isolation",
+    "Play captures the game canvas",
+    "Worker consumes both clamped corner movements with capture active",
+    "Escape pauses and Resume restores capture",
+    "Captured click enters the original sign-in screen",
+    "Saved rider reaches tackroom with white horse",
+    "Teresa race starts using the captured mouse",
+    "Native race advances during seven keyboard events under capture",
+    "Teresa race reaches the finish",
+    "Original stable control returns the rider to the tackroom",
+    "Stoppen and ja close the native game and release capture and audio",
+    "Four browser response hashes match the frozen release",
+    "Recorded race audio decodes and contains signal"
+  ],
+  "input": [
+    {
+      "target": [
+        530,
+        370
+      ],
+      "events": [
+        [
+          2,
+          530,
+          370,
+          0
+        ],
+        [
+          3,
+          530,
+          370,
+          0
+        ]
+      ]
+    },
+    {
+      "target": [
+        155,
+        108
+      ],
+      "events": [
+        [
+          2,
+          156,
+          108,
+          0
+        ],
+        [
+          3,
+          156,
+          108,
+          0
+        ]
+      ]
+    },
+    {
+      "target": [
+        444,
+        453
+      ],
+      "events": [
+        [
+          2,
+          444,
+          453,
+          0
+        ]
+      ]
+    },
+    {
+      "target": [
+        310,
+        450
+      ],
+      "events": [
+        [
+          2,
+          310,
+          450,
+          0
+        ],
+        [
+          3,
+          310,
+          450,
+          0
+        ]
+      ]
+    },
+    {
+      "target": [
+        308,
+        277
+      ],
+      "events": [
+        [
+          2,
+          308,
+          277,
+          0
+        ],
+        [
+          3,
+          308,
+          277,
+          0
+        ]
+      ]
+    },
+    {
+      "target": [
+        514,
+        273
+      ],
+      "events": [
+        [
+          2,
+          514,
+          273,
+          0
+        ],
+        [
+          3,
+          514,
+          273,
+          0
+        ]
+      ]
+    },
+    {
+      "target": [
+        110,
+        450
+      ],
+      "events": [
+        [
+          2,
+          110,
+          450,
+          0
+        ],
+        [
+          3,
+          110,
+          450,
+          0
+        ]
+      ]
+    },
+    {
+      "target": [
+        110,
+        450
+      ],
+      "events": [
+        [
+          2,
+          110,
+          450,
+          0
+        ]
+      ]
+    },
+    {
+      "target": [
+        583,
+        450
+      ],
+      "events": [
+        [
+          2,
+          584,
+          450,
+          0
+        ],
+        [
+          3,
+          584,
+          450,
+          0
+        ]
+      ]
+    },
+    {
+      "target": [
+        214,
+        265
+      ],
+      "events": [
+        [
+          2,
+          214,
+          265,
+          0
+        ]
+      ]
+    }
+  ],
+  "errors": [],
+  "http": {
+    "200": 30,
+    "206": 88,
+    "304": 16
+  },
+  "modules": {
+    "src/web/style.css": "1ca2ee55cfc6bbc771dd1cc24551b2231680a87df4079401e45acad0b0afeded",
+    "src/web/main.js": "69a78891430c6e5da1397aae8d99c251ad2bd7cd758d25f9feac0581d69a7dfd",
+    "src/web/worker.js": "4c26bc68dd447fa07b71eb494ec1a3ab97de3b75b0e6bb4e0c0fe2cb69c1a3ed",
+    "src/host/user32.js": "0d914e3b14668b174c8182506530c61175c33a392bf23bd103ddacd050f30d67"
+  },
+  "browser": "159.0.8154.58",
+  "chromiumSandbox": true,
+  "importedSaveFiles": 22,
+  "skipped": [
+    "Mattel",
+    "Human Code",
+    "Barbie Software",
+    "Introductie"
+  ],
+  "cornerMoves": [
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      639,
+      479,
+      0
+    ]
+  ],
+  "race": {
+    "durationMs": 24001.709999993443,
+    "inputEvents": 7,
+    "nativeUpdates": 280,
+    "test": "tools/performance/race-sequence.mjs",
+    "actions": [
+      {
+        "t": 1,
+        "key": "ArrowUp",
+        "action": "down"
+      },
+      {
+        "t": 5,
+        "key": "Enter",
+        "action": "tap"
+      },
+      {
+        "t": 8,
+        "key": "Enter",
+        "action": "tap"
+      },
+      {
+        "t": 11,
+        "key": "Enter",
+        "action": "tap"
+      },
+      {
+        "t": 14,
+        "key": "ArrowUp",
+        "action": "up"
+      },
+      {
+        "t": 16,
+        "key": "ArrowDown",
+        "action": "down"
+      },
+      {
+        "t": 20,
+        "key": "ArrowDown",
+        "action": "up"
+      }
+    ],
+    "audio": {
+      "seconds": 24.0,
+      "channels": 2,
+      "sampleRate": 48000,
+      "rms": 0.09979615272427775,
+      "peak": 0.9837487936019897,
+      "encodedSha256": "a0138188954bcde6565bb5eff47a0dedfd746d5bfcb0c2abad27251672350a5b",
+      "decodedFloatSha256": "648616f245b1a1a14e54c4b9f20b2d2f513705d07e09fb223b44451b965c9e01",
+      "interiorQuietIntervalsOfAtLeast2msAtMinus60dB": 0,
+      "hardwareErrors": 0,
+      "eventErrors": 0
+    }
+  },
+  "exit": {
+    "running": false,
+    "locked": false,
+    "audioDevices": 0,
+    "directSoundDevices": 0
+  },
+  "finishedUtc": "2026-12-12T10:34:10.897Z",
+  "status": "passed",
+  "manifestSha256": "315ac15e287fd24ff47dbee132c76976e4e4ee9f20ee415be66782f3f0ebcace",
+  "scope": "Fresh headless Chrome profile at the canonical public URL and its debug query. Trusted mouse, keyboard and normal save import. A read-only observer sampled the game input ring after the worker consumed events.",
+  "inputFormat": "Ring samples are [event, x, y, button] with 1 for move, 2 for down and 3 for up. Some transition clicks can report only the down record before the new scene finishes loading."
+}

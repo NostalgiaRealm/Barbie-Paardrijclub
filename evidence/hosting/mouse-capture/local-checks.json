@@ -1,0 +1,30 @@
+{
+  "result": "pass",
+  "tests": [
+    {
+      "command": "node tools/tests/mouse-capture-browser.mjs",
+      "exit": 0,
+      "output": "{\"result\":\"pass\",\"browser\":\"159.0.8154.58\",\"scope\":\"trusted mouse and touch input with a fixture game worker\"}"
+    },
+    {
+      "command": "node tools/tests/riding-controls.mjs",
+      "exit": 0,
+      "output": "{\"result\":\"pass\",\"scope\":\"isolated riding input adapter; no gameplay\",\"contracts\":[\"original keys and WM_CHAR\",\"multi-source holds\",\"cancel without jump\",\"disconnect/reconnect\",\"deadzone hysteresis\",\"input ring backpressure\",\"Dutch text and composition\"]}"
+    },
+    {
+      "command": "node --test tools/tests/cutscene-skip.mjs",
+      "exit": 0,
+      "output": "✔ one continuous real-time two-second hold skips exactly once until release (0.806355ms)\n✔ early release and pause cancel progress rather than accumulate separate holds (0.186199ms)\n✔ a held key across scene changes, null gaps and reused tokens must be released (0.166069ms)\n✔ pre-held controls are not armed when a cutscene becomes eligible (1.071762ms)\n✔ all simultaneously held inputs must release before the consumed press rearms (0.185469ms)\n✔ cancellation retains release ownership, ignores disabled time and invalid timestamps (0.187898ms)\n✔ text editing targets are excluded without browser-specific constructors (0.314138ms)\nℹ tests 7\nℹ suites 0\nℹ pass 7\nℹ fail 0\nℹ cancelled 0\nℹ skipped 0\nℹ todo 0\nℹ duration_ms 60.344435"
+    },
+    {
+      "command": "node tools/tests/graphics-host.mjs",
+      "exit": 0,
+      "output": "{\"result\":\"pass\",\"staticImports\":53,\"assertions\":\"native COM stack cleanup; enumeration; flip ownership; palette mutation; DC leases, reacquisition, and disposal; pitch; keyed copies; GetDIBits; printer cancellation\",\"sharedThunks\":111,\"stats\":{\"flips\":1,\"copies\":1,\"fills\":0,\"locks\":4,\"dcAcquires\":3,\"paletteUpdates\":2,\"statusPolls\":1,\"unsupported\":[]}}"
+    },
+    {
+      "command": "node tools/tests/shell-host.mjs",
+      "exit": 0,
+      "output": "{\"result\":\"pass\",\"scope\":\"isolated shell services; no gameplay or OS desktop writes\",\"sharedCOMThunks\":9,\"tests\":[\"original ABI stack cleanup\",\"allocation/reallocation/free\",\"virtual desktop PIDL lifetime\",\"per-native-thread COM init count\",\"ShellLink real failure/null output/notice once\",\"Smacker missing DisplayDib fallback\"]}"
+    }
+  ]
+}
