@@ -24,7 +24,7 @@ export { GameExit, GAME_DIR };
  *   text: {metrics(font), width(font, str), raster(font, str)},
  *   settings: Map, saveSettings(), persistFile(path, data|null),
  *   messageBox(text, caption, type) -> id, beep(), showHelp(file), canPrint(), printPage(surface, name, n),
- *   cursorChanged(cursor|null, visible)
+ *   cursorChanged(cursor|null, visible), cursorPositionChanged?(x, y)
  * }
  */
 export async function createGame({ wasm, meta, codeMap, platform, files, options = {} }) {
@@ -68,6 +68,7 @@ export async function createGame({ wasm, meta, codeMap, platform, files, options
     canPrint: () => platform.canPrint(),
     printPage: (s, name, n) => platform.printPage(s, name, n),
     cursorChanged: (c, visible) => platform.cursorChanged(c, visible),
+    cursorPositionChanged: platform.cursorPositionChanged,
     showDialog: (spec) => platform.showDialog(spec),
     hideDialog: (hwnd) => platform.hideDialog(hwnd),
     notice: (kind, message) => platform.notice ? platform.notice(kind, message) : platform.log(message),

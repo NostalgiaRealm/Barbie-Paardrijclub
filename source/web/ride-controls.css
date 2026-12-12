@@ -1,5 +1,6 @@
 /* Logical-pixel controls are independent of game render resolution and scale. */
 .ride-controls { position: absolute; inset: 0; pointer-events: none; }
+.mouse-captured .ride-controls { inset: auto; top: var(--scene-top); left: var(--scene-left); width: var(--scene-width); height: var(--scene-height); }
 .ride-controls *, .ride-settings * { box-sizing: border-box; }
 .ride-pads[hidden], .ride-text-panel[hidden], .ride-help[hidden] { display: none; }
 .ride-directions, .ride-actions { position: absolute; z-index: 4; bottom: max(12px, env(safe-area-inset-bottom)); gap: 6px; display: grid; }

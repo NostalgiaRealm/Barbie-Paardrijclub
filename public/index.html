@@ -14,12 +14,13 @@
 <div id="app">
   <div id="stage">
     <canvas id="screen" width="640" height="480" tabindex="0" aria-label="Barbie Paardrijclub"></canvas>
-    <div id="vcursor" hidden></div>
+    <div id="cursor-clip" aria-hidden="true"><div id="vcursor" hidden></div></div>
     <div id="start" class="overlay">
       <div class="card">
         <h1>Barbie Paardrijclub</h1>
         <p class="sub">De oorspronkelijke Nederlandse cd-romgame</p>
         <button id="play" class="primary" disabled>Laden…</button>
+        <p class="mouse-hint sub">De muis blijft in het spel. Druk op Esc om te pauzeren en de muis vrij te geven.</p>
         <p id="status" class="status"></p>
       </div>
     </div>
@@ -30,7 +31,7 @@
         <div id="dlg-buttons" class="row"></div>
       </div>
     </div>
-    <div id="paused" class="overlay" hidden><div class="card"><h2>Gepauzeerd</h2><button id="resume" class="primary">Verder spelen</button></div></div>
+    <div id="paused" class="overlay" hidden><div class="card"><h2>Gepauzeerd</h2><p id="mouse-status" class="sub" role="status"></p><button id="resume" class="primary">Verder spelen</button></div></div>
   </div>
   <div id="bar" role="toolbar" aria-label="Browserbediening">
     <button id="b-text" title="Naam typen">⌨</button>

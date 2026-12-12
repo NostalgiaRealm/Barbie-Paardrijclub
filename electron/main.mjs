@@ -67,12 +67,16 @@ function attachGracefulClose(window) {
         if (!(await nativeState()).running) { finish(); return; }
         if (window.isMinimized()) window.restore();
         window.show(); window.focus();
-        // Resume the browser's focus pause before delivering the original native
-        // WM_CLOSE. Native writes wait for IndexedDB commit before native exit.
+        // Resume the game before sending WM_CLOSE so pending saves can finish.
+        // Frozen runtimes through 1.0.2 use focus and the original input events.
         await bounded(window.webContents.executeJavaScript(`
-          window.dispatchEvent(new Event('focus'));
-          window.__game.pushInput(6);
-          window.__game.pushInput(7);
+          if (window.__game.requestClose) {
+            window.__game.requestClose();
+          } else {
+            window.dispatchEvent(new Event('focus'));
+            window.__game.pushInput(6);
+            window.__game.pushInput(7);
+          }
         `, true), 2500);
         const deadline = Date.now() + 15000;
         while (!window.isDestroyed() && Date.now() < deadline) {
@@ -157,10 +161,16 @@ if (!app.requestSingleInstanceLock()) {
     const paths = gamePaths({ packaged: app.isPackaged, appPath: app.getAppPath(), resourcesPath: process.resourcesPath });
     await assertGameRuntime(paths);
     protocol.handle(GAME_SCHEME, await createGameProtocolHandler(paths));
-    session.defaultSession.setPermissionRequestHandler((contents, permission, callback) =>
-      callback(permission === 'fullscreen' && isGameNavigation(contents?.getURL())));
-    session.defaultSession.setPermissionCheckHandler((contents, permission) =>
-      permission === 'fullscreen' && isGameNavigation(contents?.getURL()));
+    const allowGamePermission = (contents, permission, details) => {
+      if (!isGameNavigation(contents?.getURL())) return false;
+      if (permission === 'fullscreen') return true;
+      return permission === 'pointerLock' && contents === mainWindow?.webContents &&
+        details.isMainFrame && isGameNavigation(details.requestingUrl);
+    };
+    session.defaultSession.setPermissionRequestHandler((contents, permission, callback, details) =>
+      callback(allowGamePermission(contents, permission, details)));
+    session.defaultSession.setPermissionCheckHandler((contents, permission, _origin, details) =>
+      allowGamePermission(contents, permission, details));
     // The packaged game has no network dependency, updater or remote document.
     // File inputs use user-selected File objects; arbitrary file:// loads remain blocked.
     session.defaultSession.webRequest.onBeforeRequest({ urls: ['http://*/*', 'https://*/*', 'ws://*/*', 'wss://*/*', 'file://*/*'] },

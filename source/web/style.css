@@ -5,11 +5,16 @@ body { overflow: hidden; -webkit-user-select: none; user-select: none; -webkit-t
 #app { position: fixed; inset: 0; }
 #stage { position: absolute; inset: 0; overflow: hidden; background: #000; }
 #screen { position: absolute; left: 0; top: 0; display: block; touch-action: none; outline: none; background: #000; }
-#vcursor { position: absolute; width: 0; height: 0; pointer-events: none; z-index: 3; }
-#vcursor::after { content: ""; position: absolute; left: -2px; top: -2px; width: 22px; height: 22px;
-  background: no-repeat 0 0 / contain var(--cursor-img, none); filter: drop-shadow(0 0 2px #000); }
+#cursor-clip { position: absolute; left: var(--scene-left); top: var(--scene-top); width: var(--scene-width);
+  height: var(--scene-height); overflow: hidden; pointer-events: none; z-index: 3; }
+.mouse-captured #cursor-clip { z-index: 5; }
+#vcursor { position: absolute; width: 0; height: 0; }
+@media not (any-pointer: fine) { .mouse-hint { display: none; } }
+#vcursor::after { content: ""; position: absolute; left: var(--cursor-left); top: var(--cursor-top); width: var(--cursor-width); height: var(--cursor-height);
+  background: no-repeat 0 0 / contain var(--cursor-img, none); }
 #vcursor.plain::after { width: 0; height: 0; border-left: 14px solid #fff; border-bottom: 14px solid transparent; filter: drop-shadow(0 0 2px #000); background: none; left: 0; top: 0; }
 #bar { position: absolute; z-index: 4; display: flex; gap: 6px; align-items: center; padding: 6px; }
+#app:has(#paused:not([hidden])) #bar { z-index: 6; }
 #bar button { width: 36px; height: 36px; border: 0; border-radius: 8px; background: var(--panel); color: var(--ink); font-size: 18px; line-height: 1; cursor: pointer; }
 #bar button[aria-pressed="true"] { background: var(--accent); color: #000; }
 #res { font-size: 10px; color: var(--dim); white-space: nowrap; }

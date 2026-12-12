@@ -224,12 +224,15 @@ async function start(init) {
     hideDialog: (hwnd) => post({ t: 'dialog', close: hwnd }),
     notice: (kind, message) => post({ t: 'notice', kind, message }),
     cutsceneChanged: (scene) => post({ t: 'cutscene', scene }),
+    cursorPositionChanged: (x, y) => post({ t: 'cursor-position', x, y }),
     cutsceneResult: (result) => { if (init.debug) post({ t: 'skip-result', ...result }); },
     cursorChanged: (c, visible) => {
-      if (!c || !visible) post({ t: 'cursor', none: !visible });
+      if (!c || !visible) post({ t: 'cursor', none: true });
       else if (c.css) post({ t: 'cursor', css: c.css });
-      else post({ t: 'cursor', key: c.key, w: c.w, h: c.h, hx: c.hx, hy: c.hy, rgba: c.sent ? null : c.rgba });
-      if (c && c.rgba) c.sent = true;
+      else {
+        post({ t: 'cursor', key: c.key, w: c.w, h: c.h, hx: c.hx, hy: c.hy, rgba: c.sent ? null : c.rgba });
+        c.sent = true;
+      }
     },
   };
   const game = await createGame({ wasm, meta, codeMap: new Uint8Array(codeMap), platform, files });

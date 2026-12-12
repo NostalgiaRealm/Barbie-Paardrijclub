@@ -96,6 +96,11 @@ function layout() {
   const w = Math.round(SW * fit), h = Math.round(SH * fit);
   scene = { x: Math.floor((bw - w) / 2), y: Math.floor((bh - h) / 2), w, h };
   sceneCss = { x: scene.x * cw / bw, y: scene.y * ch / bh, w: w * cw / bw, h: h * ch / bh };
+  const sceneStyle = document.documentElement.style;
+  sceneStyle.setProperty('--scene-left', sceneCss.x + 'px');
+  sceneStyle.setProperty('--scene-top', sceneCss.y + 'px');
+  sceneStyle.setProperty('--scene-width', sceneCss.w + 'px');
+  sceneStyle.setProperty('--scene-height', sceneCss.h + 'px');
   // the toolbar sits on the letterbox bars when there is room, else it floats small in a corner
   const side = sceneCss.x, below = ch - (sceneCss.y + sceneCss.h);
   bar.dataset.mode = side >= 46 ? 'side' : below >= 46 ? 'bottom' : 'float';
@@ -103,6 +108,7 @@ function layout() {
   $('s-info').textContent = `Beeld ${bw}×${bh}, spel ${w}×${h} pixels. De oorspronkelijke vormgeving is 640×480. Schermdichtheid ${dpr}×, beeldschaal ${ui.scale}%.`;
   needRedraw = true;
   cursorScaleChanged();
+  placeVirtualCursor();
 }
 
 function draw() {
@@ -151,16 +157,93 @@ const toScene = (e) => {
 };
 let activePointer = null;
 let pointerPos = { x: SW >> 1, y: SH >> 1 };
+let mouseSession = false, lockRequested = false;
+let movieCursorTimer = 0;
+let mouseX = pointerPos.x, mouseY = pointerPos.y;
+const mouseLocked = () => document.pointerLockElement === canvas;
+const panelOpen = () => ride?.textEntryOpen || ['settings', 'help', 'dialog', 'notice'].some(id => !$(id).hidden);
+const usesMouse = e => e.pointerType ? e.pointerType === 'mouse' : !e.sourceCapabilities?.firesTouchEvents && matchMedia('(any-pointer: fine)').matches;
+
+function releaseMouse() {
+  lockRequested = false;
+  if (mouseLocked()) document.exitPointerLock();
+}
+function pauseForMouse(message = 'Klik op Verder spelen om de muis weer vast te zetten.') {
+  lockRequested = false;
+  if (!mouseSession) return;
+  userPaused = true;
+  $('mouse-status').textContent = message;
+  if (running) { setPaused(true); $('paused').hidden = false; }
+}
+function onMouseLockError() {
+  if (lockRequested && !mouseLocked()) pauseForMouse('De muis is vrij. Klik op Verder spelen en sta muisvergrendeling toe.');
+}
+function requestMouse() {
+  if (!mouseSession || mouseLocked() || lockRequested || panelOpen()) return;
+  if (!canvas.requestPointerLock) {
+    pauseForMouse('Deze browser kan de muis niet vastzetten. Gebruik een browser met muisvergrendeling of de desktopversie.');
+    return;
+  }
+  lockRequested = true;
+  try { canvas.requestPointerLock()?.catch(onMouseLockError); } catch { onMouseLockError(); }
+}
+document.addEventListener('pointerlockerror', onMouseLockError);
+document.addEventListener('pointerlockchange', () => {
+  document.body.classList.toggle('mouse-captured', mouseLocked());
+  if (mouseLocked()) {
+    if (!lockRequested || panelOpen()) { releaseMouse(); return; }
+    if (document.hidden || !document.hasFocus()) { suspendInput(); return; }
+    mouseX = pointerPos.x; mouseY = pointerPos.y;
+    if (running) { userPaused = false; setPaused(false); canvas.focus({ preventScroll: true }); }
+  } else if (lockRequested) {
+    pauseForMouse();
+  }
+  placeVirtualCursor();
+});
+canvas.addEventListener('mousemove', e => {
+  if (!running || paused || !mouseLocked()) return;
+  if (pad.active) { pad.active = false; mouseX = pointerPos.x; mouseY = pointerPos.y; }
+  // Keep fractional game coordinates between events, including at non-native zoom.
+  mouseX = Math.max(0, Math.min(SW - 1, mouseX + e.movementX * SW / sceneCss.w));
+  mouseY = Math.max(0, Math.min(SH - 1, mouseY + e.movementY * SH / sceneCss.h));
+  pointerPos = { x: Math.floor(mouseX), y: Math.floor(mouseY) };
+  // Reveal the pointer to aim at Overslaan, then let the movie hide it again.
+  if (nativeCutscene && currentCursor.none && (e.movementX || e.movementY)) {
+    clearTimeout(movieCursorTimer);
+    movieCursorTimer = setTimeout(() => { movieCursorTimer = 0; placeVirtualCursor(); }, 1500);
+  }
+  placeVirtualCursor();
+  pushInput(1, pointerPos.x, pointerPos.y);
+});
 const btn = (e) => (e.button === 2 ? 2 : e.button === 1 ? 1 : 0);
 canvas.addEventListener('pointerdown', (e) => {
-  if (!running) return;
+  if (!running || paused || panelOpen()) return;
   e.preventDefault();
   canvas.focus({ preventScroll: true });
   ensureAudio();
-  const p = toScene(e);
-  if (!p.inside) return;
+  const locked = e.pointerType === 'mouse' && mouseLocked();
+  const p = locked ? pointerPos : toScene(e);
+  if (!locked && !p.inside) return;
+  if (e.pointerType === 'mouse' && !locked) {
+    mouseSession = true;
+    pointerPos = p;
+    requestMouse();
+    return;
+  }
   hideVirtualCursor();
   pointerPos = p;
+  if (locked && e.button === 0 && !activePointer && (nativeCutscene || ride.mode === 'riding')) {
+    // Pointer Lock sends every event to the canvas. Hit-test the game's HTML
+    // controls at the virtual hotspot before forwarding a click to Windows.
+    const r = canvas.getBoundingClientRect();
+    const target = document.elementFromPoint(r.left + sceneCss.x + p.x * sceneCss.w / SW,
+      r.top + sceneCss.y + p.y * sceneCss.h / SH)?.closest('button');
+    if (target?.classList.contains('cutscene-skip-button') && cutsceneSkip.pressPointer(e)) return;
+    if (target?.classList.contains('ride-button') && ride.pressCapturedButton(target)) {
+      activePointer = { id: e.pointerId, riding: true };
+      return;
+    }
+  }
   if (e.pointerType === 'touch' && ui.hover) { pushInput(1, p.x, p.y); activePointer = { id: e.pointerId, hover: true }; }
   else {
     if (activePointer) return;                         // one pressing pointer at a time
@@ -168,10 +251,10 @@ canvas.addEventListener('pointerdown', (e) => {
     pushInput(2, p.x, p.y, btn(e));
     activePointer = { id: e.pointerId, button: btn(e) };
   }
-  try { canvas.setPointerCapture(e.pointerId); } catch (err) { /* not capturable */ }
+  if (!locked) try { canvas.setPointerCapture(e.pointerId); } catch (err) { /* not capturable */ }
 });
 canvas.addEventListener('pointermove', (e) => {
-  if (!running) return;
+  if (!running || paused || panelOpen() || (e.pointerType === 'mouse' && (mouseSession || mouseLocked()))) return;
   if (activePointer && e.pointerId !== activePointer.id) return;
   if (e.pointerType === 'touch' && !activePointer) return;
   const p = toScene(e);
@@ -181,7 +264,8 @@ canvas.addEventListener('pointermove', (e) => {
 });
 const release = (e, cancelled) => {
   if (!activePointer || e.pointerId !== activePointer.id) return;
-  const p = toScene(e);
+  if (activePointer.riding) { ride.releaseCapturedButton(cancelled); activePointer = null; return; }
+  const p = e.pointerType === 'mouse' && mouseLocked() ? pointerPos : toScene(e);
   pointerPos = p;
   if (!activePointer.hover) {
     if (cancelled) pushInput(6);                       // release without a click position
@@ -206,10 +290,14 @@ function cancelInput() {
   cutsceneSkip?.cancel('input-cancel');
 }
 function setCutscene(scene) {
-  if (scene?.token !== nativeCutscene?.token) releaseGameInput();
+  if (scene?.token !== nativeCutscene?.token) {
+    clearTimeout(movieCursorTimer); movieCursorTimer = 0;
+    releaseGameInput();
+  }
   nativeCutscene = scene;
   cutsceneSkip.setScene(scene ? { ...scene, label: scene.label || scene.name } : null);
   document.body.classList.toggle('cutscene-active', !!scene);
+  placeVirtualCursor();
 }
 window.addEventListener('blur', cancelInput);
 window.addEventListener('gamepaddisconnected', cancelInput);
@@ -230,6 +318,7 @@ const charOf = (e) => {
 };
 const typing = (e) => e.target instanceof HTMLInputElement || e.target instanceof HTMLSelectElement || e.target instanceof HTMLTextAreaElement;
 window.addEventListener('keydown', (e) => {
+  if (e.code === 'Escape' && mouseLocked()) { document.exitPointerLock(); return; }
   if (cutsceneSkip?.consumeKey(e)) return;
   if (!running || paused || typing(e) || ride.textEntryOpen || !$('settings').hidden || !$('help').hidden || !$('dialog').hidden) return;
   if (e.code === 'F11' || e.code === 'F12' || (e.ctrlKey && ['KeyR', 'KeyL', 'KeyT', 'KeyW'].includes(e.code)) || e.metaKey) return;   // leave browser keys alone
@@ -239,18 +328,21 @@ window.addEventListener('keydown', (e) => {
 });
 window.addEventListener('keyup', (e) => {
   if (cutsceneSkip?.consumeKey(e)) return;
-  if (!running || typing(e)) return;
+  if (!running || paused || typing(e)) return;
   pushInput(5, vkOf(e));
 });
 
 // --- controller: a virtual pointer -----------------------------------------------------
 const vcursor = $('vcursor');
 const pad = { active: false, buttons: [], lastT: 0, fx: SW / 2, fy: SH / 2 };
-const hideVirtualCursor = () => { if (pad.active) { pad.active = false; vcursor.hidden = true; } };
+const hideVirtualCursor = () => { if (pad.active) { pad.active = false; placeVirtualCursor(); } };
 function placeVirtualCursor() {
-  vcursor.hidden = false;
-  vcursor.style.left = (sceneCss.x + pointerPos.x * sceneCss.w / SW) + 'px';
-  vcursor.style.top = (sceneCss.y + pointerPos.y * sceneCss.h / SH) + 'px';
+  const locked = mouseLocked();
+  vcursor.hidden = !running || paused || !(pad.active || locked) ||
+    (currentCursor.none && !(locked && movieCursorTimer));
+  if (vcursor.hidden) return;
+  vcursor.style.left = (pointerPos.x * sceneCss.w / SW) + 'px';
+  vcursor.style.top = (pointerPos.y * sceneCss.h / SH) + 'px';
 }
 function pollGamepad(t, pads = navigator.getGamepads?.() || []) {
   let gp = null;
@@ -297,19 +389,24 @@ function cursorUrl(c, scale) {
   tmp.getContext('2d').putImageData(new ImageData(new Uint8ClampedArray(base.rgba), base.w, base.h), 0, 0);
   g.imageSmoothingEnabled = false;
   g.drawImage(tmp, 0, 0, cv.width, cv.height);
-  const out = { url: cv.toDataURL('image/png'), hx: base.hx * scale, hy: base.hy * scale };
+  const out = { url: cv.toDataURL('image/png'), hx: base.hx * scale, hy: base.hy * scale, w: cv.width, h: cv.height };
   cursorImages.set(key, out);
   return out;
 }
 function applyCursor() {
   const c = currentCursor;
+  placeVirtualCursor();
   if (c.none) { canvas.style.cursor = 'none'; vcursor.classList.add('plain'); return; }
   if (c.css) { canvas.style.cursor = c.css; vcursor.classList.add('plain'); return; }
   const img = cursorUrl(c, cursorScale);
-  if (!img) { canvas.style.cursor = 'default'; return; }
+  if (!img) { canvas.style.cursor = 'default'; vcursor.classList.add('plain'); return; }
   canvas.style.cursor = `url(${img.url}) ${img.hx} ${img.hy}, default`;
   vcursor.classList.remove('plain');
   vcursor.style.setProperty('--cursor-img', `url(${img.url})`);
+  vcursor.style.setProperty('--cursor-left', -img.hx + 'px');
+  vcursor.style.setProperty('--cursor-top', -img.hy + 'px');
+  vcursor.style.setProperty('--cursor-width', img.w + 'px');
+  vcursor.style.setProperty('--cursor-height', img.h + 'px');
 }
 function cursorScaleChanged() {
   // browsers refuse cursor images above 128 px: scale with the scene, but stay inside that
@@ -356,7 +453,7 @@ function directSoundError(message) {
     Atomics.notify(control, AUDIO_RING.READY);
   }
   if (worker) { worker.terminate(); worker = null; }
-  running = false; stopAudio();
+  running = false; endMouseSession(); stopAudio();
   statusEl.textContent = 'De geluidsuitvoer is gestopt. Herlaad de pagina om opnieuw te spelen.';
   $('start').hidden = false; $('play').disabled = true;
 }
@@ -479,11 +576,46 @@ function setPaused(p) {
   Atomics.notify(ctrl, CTRL.PAUSED);
   if (actx) { if (p) actx.suspend(); else actx.resume(); }
   $('paused').hidden = !(p && userPaused);
+  placeVirtualCursor();
 }
-document.addEventListener('visibilitychange', () => { if (!userPaused) setPaused(document.hidden); });
-window.addEventListener('blur', () => { if (!userPaused) setPaused(true); });
+function suspendInput() {
+  if (mouseSession && !panelOpen()) { releaseMouse(); pauseForMouse(); }
+  else if (!userPaused) setPaused(true);
+}
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) suspendInput(); else if (!userPaused) setPaused(false);
+});
+window.addEventListener('blur', suspendInput);
 window.addEventListener('focus', () => { if (!userPaused) setPaused(document.hidden); });
-$('resume').addEventListener('click', () => { userPaused = false; setPaused(false); });
+$('resume').addEventListener('click', e => {
+  mouseSession = usesMouse(e);
+  if (mouseSession) requestMouse();
+  else { userPaused = false; setPaused(false); }
+});
+
+function endMouseSession() {
+  mouseSession = userPaused = false;
+  releaseMouse();
+  pad.active = false;
+  $('paused').hidden = true;
+  placeVirtualCursor();
+}
+
+// An HTML dialog needs the system cursor. The native worker must also be able
+// to process the dialog response and text typed through the on-screen controls.
+function syncPanelCapture() {
+  if (!running || !mouseSession) return;
+  if (panelOpen()) {
+    releaseMouse();
+    if (userPaused && (ride?.textEntryOpen || !$('dialog').hidden)) { userPaused = false; setPaused(false); }
+  } else if (!userPaused && !document.hidden && document.hasFocus()) {
+    requestMouse();
+  }
+}
+const panelObserver = new MutationObserver(syncPanelCapture);
+for (const id of ['settings', 'help', 'dialog', 'notice']) {
+  panelObserver.observe($(id), { attributes: true, attributeFilter: ['hidden'] });
+}
 
 const MB_BUTTONS = [[['OK', 1]], [['OK', 1], ['Annuleren', 2]], [['Afbreken', 3], ['Opnieuw', 4], ['Negeren', 5]], [['Ja', 6], ['Nee', 7], ['Annuleren', 2]], [['Ja', 6], ['Nee', 7]], [['Opnieuw', 4], ['Annuleren', 2]]];
 function messageBox(msg) {
@@ -546,6 +678,13 @@ async function onWorkerMessage(e) {
   switch (msg.t) {
     case 'audio': onAudio(msg); break;
     case 'directsound': directSoundMessage(msg); break;
+    case 'cursor-position':
+      if (mouseSession || pad.active) {
+        pointerPos = { x: msg.x, y: msg.y };
+        mouseX = pad.fx = msg.x; mouseY = pad.fy = msg.y;
+        placeVirtualCursor();
+      }
+      break;
     case 'cursor':
       if (msg.rgba) cursorImages.set(msg.key + '#raw', { w: msg.w, h: msg.h, hx: msg.hx, hy: msg.hy, rgba: msg.rgba });
       currentCursor = msg;
@@ -555,7 +694,10 @@ async function onWorkerMessage(e) {
     case 'cutscene': setCutscene(msg.scene); break;
     case 'skip-result': lastSkipResult = { token: msg.token, accepted: msg.accepted }; break;
     case 'log': if (params.has('log')) console.log('[game]', msg.s); gameLog.push(msg.s); if (gameLog.length > 400) gameLog.shift(); break;
-    case 'running': running = true; $('start').hidden = true; canvas.focus({ preventScroll: true }); layout(); if (document.hidden) setPaused(true); break;
+    case 'running':
+      running = true; $('start').hidden = true; canvas.focus({ preventScroll: true }); layout();
+      if (userPaused || document.hidden) setPaused(true);
+      break;
     case 'settings': saveJson(LS.store, msg.entries); break;
     case 'persist': {
       const requestCtrl = ctrl;
@@ -575,6 +717,7 @@ async function onWorkerMessage(e) {
       setCutscene(null);
       stopAudio();
       running = false;
+      endMouseSession();
       $('start').hidden = false;
       $('play').disabled = false;
       $('play').textContent = 'Opnieuw spelen';
@@ -585,6 +728,7 @@ async function onWorkerMessage(e) {
       setCutscene(null);
       stopAudio();
       running = false;
+      endMouseSession();
       console.error('[game] crash', msg.message, msg.stack);
       $('start').hidden = false;
       $('play').disabled = false;
@@ -598,11 +742,14 @@ async function onWorkerMessage(e) {
 }
 const gameLog = [];
 
-async function startGame() {
+async function startGame(event) {
   setCutscene(null);
   lastSkipResult = null;
   $('play').disabled = true;
   stopAudio(); pendingInputs.length = 0; paused = userPaused = false;
+  mouseSession = usesMouse(event);
+  pointerPos = { x: SW >> 1, y: SH >> 1 };
+  requestMouse(); // Play supplies the gesture before any asynchronous loading.
   audioStats.submits = audioStats.seconds = audioStats.resets = 0;
   ensureAudio();
   await prepareDirectSound();
@@ -619,7 +766,7 @@ async function startGame() {
   const saved = await storage.files();
   worker = new Worker(new URL('./worker.js', import.meta.url), { type: 'module' });
   worker.onmessage = onWorkerMessage;
-  worker.onerror = (e) => { statusEl.textContent = 'Starten mislukt: ' + (e.message || e); $('play').disabled = false; };
+  worker.onerror = (e) => { running = false; endMouseSession(); statusEl.textContent = 'Starten mislukt: ' + (e.message || e); $('start').hidden = false; $('play').disabled = false; };
   worker.postMessage({ t: 'start', ctrl: ctrl.buffer, ring: ring.buffer, pixels: pixels.buffer, palette: palette.buffer, baseUrl, manifest, settings: loadJson(LS.store, []), saved, debug: params.has('debug') });
 }
 
@@ -716,7 +863,8 @@ $('b-full').addEventListener('click', () => {
   else if (el.requestFullscreen) el.requestFullscreen({ navigationUI: 'hide' }).catch(() => {});
   else if (el.webkitRequestFullscreen) el.webkitRequestFullscreen();
 });
-$('play').addEventListener('click', () => startGame().catch((error) => {
+$('play').addEventListener('click', e => startGame(e).catch((error) => {
+  endMouseSession();
   $('play').disabled = false; statusEl.textContent = 'Starten mislukt: ' + error.message;
 }));
 new ResizeObserver(layout).observe(stage);
@@ -735,7 +883,9 @@ window.__perf = {
     animationFrameIntervalsMs: perf.samples.slice(), drawTimesMs: perf.draws.slice(), nativeUpdateTimesMs: perf.nativeUpdates.slice(), nativeFrameCounters: perf.nativeFrames.slice() }; },
   info: () => ({ canvas: [canvas.width, canvas.height], scene, dpr: window.devicePixelRatio, ui: { ...ui } }),
 };
-window.__game = { pushInput, log: gameLog, state: () => ({ running, paused, cutscene: cutsceneSkip?.state(), lastSkipResult, frame: ctrl ? Atomics.load(ctrl, CTRL.FRAME) : 0, audio: { ...audioStats, context: actx ? actx.state : 'none', time: actx ? actx.currentTime : 0,
+window.__game = { pushInput, log: gameLog, requestClose() {
+  userPaused = false; setPaused(false); cancelInput(); pushInput(7);
+}, state: () => ({ running, paused, cutscene: cutsceneSkip?.state(), lastSkipResult, frame: ctrl ? Atomics.load(ctrl, CTRL.FRAME) : 0, audio: { ...audioStats, context: actx ? actx.state : 'none', time: actx ? actx.currentTime : 0,
   devices: [...devices.entries()].map(([handle,device])=>({handle,sources:device.sources.size,queuedSeconds:Math.max(0,device.next-(actx?.currentTime||0))})),
   directSound: [...directSoundDevices.entries()].map(([handle,{control,format}])=>({handle,format,status:ringStatus(control),cursor:ringCursor(control),
     renderedFrames:Atomics.load(control,AUDIO_RING.RENDERED_FRAMES)>>>0,snapshotRetries:Atomics.load(control,AUDIO_RING.SNAPSHOT_RETRIES)>>>0,
@@ -774,7 +924,7 @@ cutsceneSkip = createCutsceneSkip({
 ride = createRideControls({ pushInput, canvas, settings: ui, saveSettings: saveUi,
   isRunning: () => running && !paused && !nativeCutscene && $('settings').hidden && $('help').hidden && $('dialog').hidden,
   onModeChange: cancelInput,
-  onTextEntryChange: (open) => { if (open) { toggleSettings(false); $('help').hidden = true; } } });
+  onTextEntryChange: (open) => { if (open) { toggleSettings(false); $('help').hidden = true; } syncPanelCapture(); } });
 stage.append(ride.element);
 $('settings').insertBefore(ride.settingsElement, $('s-info'));
 syncControls();

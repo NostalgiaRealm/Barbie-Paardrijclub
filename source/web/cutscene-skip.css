@@ -7,6 +7,13 @@
   max-width: calc(100vw - 80px); pointer-events: none;
 }
 .cutscene-skip[hidden] { display: none; }
+.mouse-captured .cutscene-skip {
+  --skip-inset: min(calc(var(--scene-width) * .08), 58px);
+  right: calc(100% - var(--scene-left) - var(--scene-width) + var(--skip-inset));
+  bottom: calc(100% - var(--scene-top) - var(--scene-height) + var(--scene-height) * .18);
+  max-width: calc(var(--scene-width) - var(--skip-inset));
+}
+.mouse-captured .cutscene-skip-button { max-width: 100%; }
 .cutscene-active .ride-pads { display: none; }
 .cutscene-skip-button {
   display: flex; align-items: center; gap: 11px; min-height: 52px;

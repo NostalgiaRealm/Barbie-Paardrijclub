@@ -82,7 +82,8 @@ export function createCutsceneSkip({ onSkip, isEnabled = () => true, onConsume =
     svg.append(circle);
   }
   const symbol = make('b', '', 'E'); symbol.setAttribute('aria-hidden', 'true');
-  progress.append(svg, symbol); button.append(words, progress); element.append(button); doc.body.append(element);
+  progress.append(svg, symbol); button.append(words, progress); element.append(button);
+  (doc.getElementById('stage') || doc.body).append(element);
   const fill = svg.lastChild;
   function listen(target, type, listener, options) {
     target.addEventListener(type, listener, options);
@@ -155,14 +156,18 @@ export function createCutsceneSkip({ onSkip, isEnabled = () => true, onConsume =
     // must still consume repeats and observe its release through that panel.
     if (event.code === 'KeyE' && (hold.owned.has('keyboard') || type === 'keyup' && hold.held.has('keyboard'))) consumeKey(event);
   }, { capture: true });
-  listen(button, 'pointerdown', (event) => {
+  function pressPointer(event) {
     syncEnabled();
-    if (!hold.active || event.button !== 0 || pointers.has(event.pointerId)) return;
+    if (!hold.active || event.button !== 0 || pointers.has(event.pointerId)) return false;
     prevent(event); controller = false;
     const source = `pointer:${event.pointerId}`; pointers.set(event.pointerId, source);
-    try { button.setPointerCapture(event.pointerId); } catch { /* global release remains available */ }
+    if (!doc.pointerLockElement) {
+      try { button.setPointerCapture(event.pointerId); } catch { /* global release remains available */ }
+    }
     claim(source, true, { now: win.performance.now() });
-  });
+    return true;
+  }
+  listen(button, 'pointerdown', pressPointer);
   const releasePointer = (event, cancelled = false) => {
     const source = pointers.get(event.pointerId); if (!source) return;
     prevent(event); pointers.delete(event.pointerId);
@@ -208,7 +213,7 @@ export function createCutsceneSkip({ onSkip, isEnabled = () => true, onConsume =
       syncEnabled(); const token = hold.tick(timestamp); render();
       if (token !== null) onSkip(token);
     },
-    cancel, consumeKey,
+    cancel, consumeKey, pressPointer,
     pollGamepads(pads = win.navigator.getGamepads?.() || []) {
       syncEnabled(); const current = new Set(); let reserved = false;
       for (const pad of pads) {

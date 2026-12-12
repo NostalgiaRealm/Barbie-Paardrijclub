@@ -1,9 +1,6 @@
-import fs from 'node:fs';
 import path from 'node:path';
-import { createRequire } from 'node:module';
+import { chromium } from 'playwright';
 const root = path.resolve(import.meta.dirname, '../..');
-const require = createRequire(path.join(root, '../A2 Racer 4/node_modules/package.json'));
-const { chromium } = require('playwright');
 const browser = await chromium.connectOverCDP('http://127.0.0.1:9229');
 const context = browser.contexts()[0];
 let page = context.pages().find(p=>p.url().includes('localhost:8099/barbiepaardrijclub')) || context.pages()[0] || await context.newPage();
@@ -14,11 +11,29 @@ if(command==='open') { await page.setViewportSize({width:800,height:600}); await
 if(command==='start') await page.locator('#play').click();
 if(command==='click') {
  const [x,y]=process.argv.slice(3).map(Number);
- const box=await page.locator('#screen').boundingBox();
- const area=await page.evaluate(()=>window.__perf.info());
- const sx=box.x+(area.scene.x+x*area.scene.w/640)*box.width/area.canvas[0];
- const sy=box.y+(area.scene.y+y*area.scene.h/480)*box.height/area.canvas[1];
- await page.mouse.move(sx,sy);await page.mouse.down();await new Promise(r=>setTimeout(r,90));await page.mouse.up();
+ if (!Number.isInteger(x) || !Number.isInteger(y) || x < 0 || x >= 640 || y < 0 || y >= 480) {
+   throw new Error('click expects game coordinates x (0–639) and y (0–479)');
+ }
+ const {left, top, width, height, locked} = await page.locator('#screen').evaluate(canvas => {
+   const box = canvas.getBoundingClientRect();
+   const area = window.__perf.info();
+   const scaleX = box.width / area.canvas[0], scaleY = box.height / area.canvas[1];
+   return {left: box.left + area.scene.x * scaleX, top: box.top + area.scene.y * scaleY,
+     width: area.scene.w * scaleX, height: area.scene.h * scaleY, locked: document.pointerLockElement === canvas};
+ });
+ if (locked) {
+   // Each CLI invocation attaches a new mouse controller. Two moves establish
+   // a known CDP position and clamp the game's relative cursor to its origin.
+   const originX = -Math.ceil(width) - 1, originY = -Math.ceil(height) - 1;
+   await page.mouse.move(0, 0);
+   await page.mouse.move(originX, originY);
+   await page.mouse.move(originX + Math.ceil(x * width / 640), originY + Math.ceil(y * height / 480));
+ } else {
+   await page.mouse.move(left + (x + 0.5) * width / 640, top + (y + 0.5) * height / 480);
+ }
+ await page.mouse.down();
+ await page.waitForTimeout(90);
+ await page.mouse.up();
 }
 if(command==='key') await page.keyboard.press(process.argv[3]);
 if(command==='type') await page.keyboard.type(process.argv[3],{delay:90});

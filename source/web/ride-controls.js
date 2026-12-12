@@ -153,7 +153,7 @@ export function createRideControls({ pushInput, canvas, isRunning, settings = {}
     ['stop', 'Stop / ga', 'Stoppen of verdergaan op het ruiterpad (spatie)'],
   ]) {
     const button = make('button', `ride-button ride-${action}`, label);
-    button.type = 'button'; button.title = title; button.setAttribute('aria-label', title);
+    button.type = 'button'; button.title = title; button.dataset.action = action; button.setAttribute('aria-label', title);
     (action === 'jump' || action === 'stop' ? right : left).append(button);
     buttons.set(action, button); attachTouch(button, action);
   }
@@ -253,6 +253,12 @@ export function createRideControls({ pushInput, canvas, isRunning, settings = {}
   win.addEventListener('gamepaddisconnected', () => gamepad.cancel(), { signal });
   return {
     element, settingsElement, openTextEntry, closeTextEntry, setMode,
+    pressCapturedButton(button) {
+      if (!canRide() || !controls.contains(button)) return false;
+      input.press('locked-mouse', button.dataset.action);
+      return true;
+    },
+    releaseCapturedButton(cancelled) { input.release('locked-mouse', cancelled); },
     get mode() { return mode; }, get textEntryOpen() { return textOpen; },
     cancel() { cancel(); stopTyping(); },
     pollGamepads(pads = win.navigator.getGamepads?.() || []) {

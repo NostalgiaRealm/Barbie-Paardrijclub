@@ -593,6 +593,7 @@ export function installUser32(m, host) {
   m.api(U + 'SetCursorPos', 2, (x, y) => {
     cursorX = Math.max(0, Math.min(SW - 1, x | 0));
     cursorY = Math.max(0, Math.min(SH - 1, y | 0));
+    host.cursorPositionChanged?.(cursorX, cursorY);
     if (activeWin) queue.push({ hwnd: activeWin, msg: WM.MOUSEMOVE, wp: 0,
       lp: (cursorY << 16) | cursorX, x: cursorX, y: cursorY, time: host.nowMs() >>> 0 });
     return 1;
