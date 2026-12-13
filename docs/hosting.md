@@ -8,11 +8,11 @@ Web release `20261213T152255Z` uses the 417-file runtime in `release-mobile-cont
 
 Both public gameplay checks used Chrome touch emulation with the compiled game. The [fresh profile](../evidence/hosting/mobile-controls/browser-public.json) entered a rider name, skipped six eligible scenes with one tap each, changed speed on the trail, stopped and resumed after rotating to portrait. In [Teresa’s race](../evidence/hosting/mobile-controls/race-public.json), four taps on **Langzamer** lowered the speed from 230 to 190 in steps of 10. Holding it lowered the speed to 160. The test captured 9.12 seconds of stereo audio from the browser mix and verified a clean exit after the race. Physical phones and speaker output remain untested.
 
-The [publication record](../evidence/hosting/mobile-controls/publish.json) identifies the rollback target as `20261212T102832Z`. The desktop downloads remain at version 1.0.3.
+The [1.0.4 desktop packages](native-builds.md) use the same 417-file runtime. The [publication record](../evidence/hosting/mobile-controls/publish.json) identifies the website rollback target as `20261212T102832Z`.
 
 ## Mouse capture and desktop version 1.0.3
 
-Web release `20261212T102832Z` supplied the 416-file runtime in `release-mouse-capture/` for the [1.0.3 desktop packages](native-builds.md).
+Web release `20261212T102832Z` supplied the 416-file runtime in `release-mouse-capture/` for the [1.0.3 desktop packages](https://github.com/NostalgiaRealm/Barbie-Paardrijclub/releases/tag/v1.0.3).
 
 The game captures the mouse on Play and keeps its position within the original 640×480 play area. Esc or switching away pauses mouse play. **Verder spelen** restores capture. The [public browser test](../evidence/hosting/mouse-capture/browser.json) verified both cursor bounds, pause and recapture, the Teresa race, the return to the tackroom and normal quit. The [delivery check](../evidence/hosting/mouse-capture/public-integrity.json) verified all 416 public runtime files, including both HTML entry points with the configured social preview tags.
 

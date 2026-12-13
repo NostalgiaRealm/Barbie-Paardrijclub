@@ -1,0 +1,129 @@
+{
+  "status": "passed",
+  "version": "1.0.4",
+  "artifacts": [
+    {
+      "file": "Barbie-Paardrijclub-1.0.4-linux-x64.tar.gz",
+      "bytes": 667270414,
+      "sha256": "9cae643d73eaa7bd1d64eef8d24b79a4641393d9b3bb48eae41a0324ad884ba2"
+    },
+    {
+      "file": "Barbie-Paardrijclub-1.0.4-linux-x86_64.AppImage",
+      "bytes": 665576603,
+      "sha256": "dc075432a7ac4918115e5954169e306321db5bb3ead40ed1acd6fc7925ba6d4b"
+    },
+    {
+      "file": "Barbie-Paardrijclub-1.0.4-mac-arm64.zip",
+      "bytes": 664289095,
+      "sha256": "d8282286e22c463777a49c1b30cbe79acf8957bfadc58abb95834f248b445ed4"
+    },
+    {
+      "file": "Barbie-Paardrijclub-1.0.4-mac-x64.zip",
+      "bytes": 670225422,
+      "sha256": "fe20131ac82c75ec9c5c184ca2273d74e3c6780214444808f0cf9f92b8ce9d7b"
+    },
+    {
+      "file": "Barbie-Paardrijclub-1.0.4-win-x64.exe",
+      "bytes": 633612058,
+      "sha256": "31bb5ade203a3733584aaecd4176fd19baa7151e7c71490e43cc22ea1d1bbdf6"
+    },
+    {
+      "file": "Barbie-Paardrijclub-1.0.4-win-x64.zip",
+      "bytes": 700611646,
+      "sha256": "dd2727702454b482c60fe8e5d8a7a95b4f72992a99022443a4175201be752d0a"
+    }
+  ],
+  "runtime": {
+    "files": 417,
+    "bytes": 645500498,
+    "treeSha256": "ed8a5afca27f7b3ae9cfafafd575f785df1d1d4f017ceeb6438f1a51d3998f76",
+    "releaseId": "20261213T152255Z",
+    "manifestSha256": "6add88b13d93db442a2894bab1f6dfeb55d101b990988f462818ad7ae5cd9b34"
+  },
+  "macOS": [
+    {
+      "arch": "arm64",
+      "status": "passed",
+      "codePages": 55538,
+      "specialSlots": 42,
+      "nestedCodeLinks": 10,
+      "sealedResourceHashes": 656,
+      "signedBinaries": 14
+    },
+    {
+      "arch": "x64",
+      "status": "passed",
+      "codePages": 56968,
+      "specialSlots": 42,
+      "nestedCodeLinks": 10,
+      "sealedResourceHashes": 656,
+      "signedBinaries": 14
+    }
+  ],
+  "archiveChecks": [
+    {
+      "file": "Barbie-Paardrijclub-1.0.4-linux-x64.tar.gz",
+      "platform": "linux",
+      "arch": "x64",
+      "filesChecked": 490,
+      "runtimeFiles": 417,
+      "symlinksChecked": 0,
+      "asarSha256": "bb99b578c0354e4d68e97ea71671b16c05a6012fed9abb4769e98c8d3eb5aaa7",
+      "status": "passed",
+      "signedBinariesChecked": 0
+    },
+    {
+      "file": "Barbie-Paardrijclub-1.0.4-mac-arm64.zip",
+      "platform": "darwin",
+      "arch": "arm64",
+      "filesChecked": 686,
+      "runtimeFiles": 417,
+      "symlinksChecked": 14,
+      "asarSha256": "bb99b578c0354e4d68e97ea71671b16c05a6012fed9abb4769e98c8d3eb5aaa7",
+      "originalIconVerified": true,
+      "status": "passed",
+      "signedBinariesChecked": 14,
+      "macMetadata": {
+        "CFBundleIdentifier": "com.nostalgiarealm.barbiepaardrijclub",
+        "CFBundleShortVersionString": "1.0.4",
+        "CFBundleVersion": "1.0.4",
+        "LSMinimumSystemVersion": "13.0",
+        "CFBundleIconFile": "icon.icns"
+      }
+    },
+    {
+      "file": "Barbie-Paardrijclub-1.0.4-mac-x64.zip",
+      "platform": "darwin",
+      "arch": "x64",
+      "filesChecked": 686,
+      "runtimeFiles": 417,
+      "symlinksChecked": 14,
+      "asarSha256": "bb99b578c0354e4d68e97ea71671b16c05a6012fed9abb4769e98c8d3eb5aaa7",
+      "originalIconVerified": true,
+      "status": "passed",
+      "signedBinariesChecked": 14,
+      "macMetadata": {
+        "CFBundleIdentifier": "com.nostalgiarealm.barbiepaardrijclub",
+        "CFBundleShortVersionString": "1.0.4",
+        "CFBundleVersion": "1.0.4",
+        "LSMinimumSystemVersion": "13.0",
+        "CFBundleIconFile": "icon.icns"
+      }
+    },
+    {
+      "file": "Barbie-Paardrijclub-1.0.4-win-x64.zip",
+      "platform": "win32",
+      "arch": "x64",
+      "filesChecked": 490,
+      "runtimeFiles": 417,
+      "symlinksChecked": 0,
+      "asarSha256": "bb99b578c0354e4d68e97ea71671b16c05a6012fed9abb4769e98c8d3eb5aaa7",
+      "status": "passed",
+      "signedBinariesChecked": 0
+    }
+  ],
+  "windows": "Installer and portable archive checked for payload equivalence, original icon and version metadata.",
+  "linux": "AppImage launcher, original icons and complete game payload checked. See the separate Linux runtime report.",
+  "releaseManifestSha256": "f97af33a471e71f6f58c8e2d8984d763683ef6d579ce4898915d396a1b8d2dc4",
+  "checksumsSha256": "85fa66213983d9f50be3ae28e638c49b6246f4a72ebebb6c438c7c364c267560"
+}

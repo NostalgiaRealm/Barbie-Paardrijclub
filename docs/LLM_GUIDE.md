@@ -1,6 +1,6 @@
 # Continuation guide
 
-The website runs `20261213T152255Z` from `release-mobile-controls/`. The previous web release `20261212T102832Z` in `release-mouse-capture/` is the rollback target and supplies desktop version **1.0.3** in `desktop/release.json`. Run `npm run build` and serve the local site to test the mobile changes. See [Riding controls](riding-controls.md) for native input checks and [Hosting](hosting.md) for public verification.
+The website and desktop version **1.0.4** use `20261213T152255Z` from `release-mobile-controls/`. The previous web release `20261212T102832Z` in `release-mouse-capture/` is the rollback target. Run `npm run build` and serve the local site to test the mobile changes. See [Riding controls](riding-controls.md) for native input checks and [Hosting](hosting.md) for public verification.
 
 Performance interpretation correction: 59.99 is canvas presentations/s with repeated pictures. Original game animation remains about 10–12 new pictures/s; 30 unique gameplay frames/s has not been demonstrated. Read `docs/performance-validation.md` before reusing the historical overall completion claim. The icon request and original version 1.0.0 Windows, Linux and macOS packages are complete. The version 1.0.1 cutscene/video skip update is published and browser-verified; all six updated desktop builds and their bounded acceptance checks are complete. The desktop shell embeds the offline Wasm game and keeps its original timing. Use `assets/icons/manifest.json`, `desktop/icons/manifest.json` and `docs/app-icon.md`; larger desktop icons are explicit nearest-neighbor enlargements of the original art.
 
@@ -30,9 +30,10 @@ Focused tests are `tools/tests/cutscene-skip.mjs`, `cutscene-skip-browser.mjs` a
 | `desktop/icons/` | Derived desktop ICO/ICNS/Linux PNGs, explicit nearest-neighbor enlargement generator and bound provenance manifest |
 | `electron/` | Offline desktop shell, stable custom origin, secure local file protocol and original save-aware close behavior |
 | `electron-builder.json`, `tools/native/` | Desktop packaging, frozen-runtime verification, macOS ad-hoc signing and focused desktop checks |
-| `desktop/release.json` | Desktop version and frozen release selection for 1.0.3 in `release-mouse-capture/`, bound to the 416-file manifest |
+| `desktop/release.json` | Desktop version and frozen release selection for 1.0.4 in `release-mobile-controls/`, bound to the 417-file manifest |
 | `native-builds/1.0.0/` | Retained original desktop packages and their integrity/signing reports/checksums; do not overwrite |
 | `native-builds/1.0.1/` | Six completed desktop packages, artifact hashes and checksums; package integrity and focused Linux skip acceptance passed |
+| `native-builds/1.0.4/` | Six desktop downloads, `release-manifest.json` and `SHA256SUMS.txt` for the touch update |
 | `evidence/native/` | Actual desktop observations and separate Linux/Wine/platform validation limits; never include test profiles in an application |
 | `evidence/native/1.0.1/` | Updated package/signature validation, unchanged 1.0.0 hashes and focused actual Linux AppImage skip observations |
 | `tools/game-files.mjs` | Original runtime asset to DOS path / deployed URL mapping |
@@ -49,7 +50,7 @@ Focused tests are `tools/tests/cutscene-skip.mjs`, `cutscene-skip-browser.mjs` a
 | `release-skip/` | 1.0.1 skip release, 416 files, `20261113T235712Z` |
 | `release-memory/` | 1.0.2 memory release, 416 files, `20261209T233702Z` |
 | `release-mouse-capture/` | 1.0.3 desktop runtime and website rollback, 416 files, `20261212T102832Z` |
-| `release-mobile-controls/` | Live mobile controls web release, 417 files, `20261213T152255Z` |
+| `release-mobile-controls/` | Website and 1.0.4 desktop runtime, 417 files, `20261213T152255Z` |
 | `evidence/hosting/icon-update/` | Historical icon-update gates, unchanged-runtime proof, publication/public-byte checks and real browser favicon decode |
 | `evidence/hosting/skip-update/` | 1.0.1 release gates, upload/publication, all public bytes and actual sandboxed Chrome skip/race/audio acceptance |
 | `evidence/hosting/mobile-controls/` | Mobile release checks, publication, public file verification and Chrome touch tests |
@@ -62,7 +63,7 @@ The original main image is `brc.exe`, installed as `Barbie Riding Club.exe`; the
 
 Build with `node tools/build.mjs`, serve with `node tools/serve.mjs --port 8099`, and open `http://localhost:8099/barbiepaardrijclub/`. Always rebuild `dist` after host or web changes. The Node diagnostic runner uses a virtual clock and synthetic text rasterization; only an actual browser establishes browser rendering/audio behavior.
 
-Desktop development uses `npm run desktop` and reads `dist/barbiepaardrijclub/`. Release packaging uses `npm run native:build` and reads the frozen package selected by `desktop/release.json`, currently `release-mouse-capture/runtime/` for version 1.0.3. The descriptor is bound to the published manifest SHA-256 and 416-file count. The packager verifies the selected runtime, frozen manifest, wrapper allowlist, version and icon assets without rebuilding the web game. Preserve previous releases, manifests, game source and saves. Build only the needed targets using the options documented in `docs/native-builds.md`.
+Desktop development uses `npm run desktop` and reads `dist/barbiepaardrijclub/`. Release packaging uses `npm run native:build` and reads the frozen package selected by `desktop/release.json`, currently `release-mobile-controls/runtime/` for version 1.0.4. The descriptor is bound to the published manifest SHA-256 and 417-file count. The packager verifies the selected runtime, frozen manifest, wrapper allowlist, version and icon assets without rebuilding the web game. Preserve previous releases, manifests, game source and saves. Build only the needed targets using the options documented in `docs/native-builds.md`.
 
 Desktop saves use the stable `barbie://game/barbiepaardrijclub/` origin and platform profile named `Barbie Paardrijclub`; installation paths and version numbers do not enter the save origin. Browser-site and desktop profiles remain separate. To transfer progress, click **Spelen** first so the start overlay no longer covers the gear, then use the existing **Voortgang downloaden** / **Voortgang terugzetten** settings actions. Import stops the current worker and reloads, without requiring a gameplay activity. Use an absolute `BARBIE_USER_DATA` test override to avoid touching personal saves. Do not disable Chromium sandbox/web security to force a test environment to run. Only the exact local manual PDF omits COEP for Electron's built-in PDF viewer; retain isolation on the game, worker and audio resources.
 

@@ -1,10 +1,10 @@
 # Barbie Paardrijclub
 
-[Play in the browser](https://games.nostalgiarealm.com/barbiepaardrijclub/) with touch riding controls, a single name field and tap-to-skip. The [offline downloads for Windows, Linux and macOS](https://github.com/NostalgiaRealm/Barbie-Paardrijclub/releases/tag/v1.0.3) remain at **1.0.3**. Both editions keep the mouse inside the game picture during mouse play.
+[Play in the browser](https://games.nostalgiarealm.com/barbiepaardrijclub/) or [download version 1.0.4 for Windows, Linux or macOS](https://github.com/NostalgiaRealm/Barbie-Paardrijclub/releases/tag/v1.0.4). Both editions support touch riding controls, a single name field and tap-to-skip on touchscreens.
 
 Performance clarification: the measured 59.99 canvas presentations/s repeat original game pictures, which change about 10–12 times/s. This is not 60 FPS gameplay and does not establish 30 unique gameplay frames/s; the earlier overall performance-goal completion claim was too broad. The original timing is unchanged, including in the desktop builds.
 
-The six offline packages include the game data, original icon and manual. Choose Windows x64 (installer or ZIP), Linux x64 (AppImage or tar.gz), or macOS (Intel or Apple silicon ZIP). See [native builds](docs/native-builds.md) for installation, saves and verification. The game retains the same save format and two-second skip controls.
+The six offline packages include the game data, original icon and manual. Choose Windows x64 (installer or ZIP), Linux x64 (AppImage or tar.gz), or macOS (Intel or Apple silicon ZIP). Existing desktop saves carry over. See [native builds](docs/native-builds.md) for installation, saves and verification.
 
 Version 1.0.2 fixed a long-session memory leak and capped the shared file cache at 16 MiB. Its checks covered 1,024 allocation cycles and 1,600 simulated resource transitions. [Memory test results](docs/validation.md#heap-capacity-and-long-sessions)
 
@@ -14,13 +14,13 @@ The browser favicon and desktop applications use the original disc/executable ar
 
 Click **Spelen** to capture the mouse in the browser or desktop app. The cursor stays inside the original 640×480 play area, including between clicks and during drags. Press **Esc** to pause and use the toolbar. Switching windows also pauses mouse play. Click **Verder spelen** to resume and capture the mouse again.
 
-## Touch controls on the website
+## Touch controls
 
 Tap a new rider’s card to type a name. Choose **Klaar** or press Enter, then tap the house to continue. Tap the card again to edit.
 
 The riding buttons appear automatically on touchscreens. Tap **Sneller** or **Langzamer** for a small speed change, or hold to keep changing speed. The bar shows the game’s current speed. Release **Spring** to jump. On trails you can also steer, **Stop** and resume with **Verder**. The original riding preference is preserved. See [Riding controls](docs/riding-controls.md).
 
-During a skippable video or spoken introduction, tap once on the play area. A swipe or cancelled touch leaves the scene playing. The offline 1.0.3 packages retain the two-second hold on touch.
+During a skippable video or spoken introduction, tap once on the play area. A swipe or cancelled touch leaves the scene playing.
 
 ## Skipping scenes and videos
 
@@ -108,6 +108,6 @@ node tools/run-headless.mjs --seconds 6 --shots 3 --out evidence/browser/startup
 
 `storage-browser.mjs` requires the local server above. The headless diagnostic runner uses a virtual clock and placeholder text rasterization; it is not browser parity or performance evidence. All-game audio mapping checks remain separate from native asset decoding. Reproduction and hash-bound reports are in `docs/audio-validation.md` and `docs/directsound-worklet.md`. The sole selected gameplay activity is race; see `docs/validation.md` and `docs/performance-validation.md`. Chrome's page throttle does not slow its game worker or realtime audio thread; the calibrated worker slowdown and separate audio processing budget are documented explicitly.
 
-The website uses `release-mobile-controls/`. The 1.0.3 desktop builds and website rollback use `release-mouse-capture/`. [Hosting and verification](docs/hosting.md)
+The website and version 1.0.4 desktop builds use `release-mobile-controls/`. The 1.0.3 desktop builds and website rollback use `release-mouse-capture/`. [Hosting and verification](docs/hosting.md)
 
 `evidence/release/completion.json` retains the initial release's evidence:67 native inputs/45,458 recovered entries, all995 WAVs/14 audio videos/1,198 cue cases, the selected race measurement and412 original runtime files. Apply the FPS interpretation correction above to its historical overall completion claim. General gameplay remains race-only. Temporary test browsers/servers are closed after validation; use the launch commands above for a local preview.

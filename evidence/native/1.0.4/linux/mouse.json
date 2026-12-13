@@ -1,0 +1,102 @@
+{
+  "version": "1.0.4",
+  "artifact": "native-builds/1.0.4/Barbie-Paardrijclub-1.0.4-linux-x86_64.AppImage",
+  "artifactSha256": "dc075432a7ac4918115e5954169e306321db5bb3ead40ed1acd6fc7925ba6d4b",
+  "launchMode": "--appimage-extract-and-run",
+  "driver": "Xvfb with Playwright Electron",
+  "scope": "Linux x64 sandboxed, offline AppImage in a new profile. Mouse and keyboard through Sign In. No audio or riding checks in this run.",
+  "startedUtc": "2026-12-13T16:00:36.487Z",
+  "muted": true,
+  "status": "passed",
+  "holds": [
+    {
+      "name": "Mattel",
+      "source": "E",
+      "elapsedMsToAcceptance": 2024,
+      "accepted": true,
+      "nativeSkipEvents": 1,
+      "gameClicksOrKeys": 0
+    },
+    {
+      "name": "Human Code",
+      "source": "mouse",
+      "elapsedMsToAcceptance": 2031,
+      "accepted": true,
+      "nativeSkipEvents": 1,
+      "gameClicksOrKeys": 0
+    },
+    {
+      "name": "Barbie Software",
+      "source": "E",
+      "elapsedMsToAcceptance": 2027,
+      "accepted": true,
+      "nativeSkipEvents": 1,
+      "gameClicksOrKeys": 0
+    }
+  ],
+  "checks": [
+    "Spelen captures mouse on game canvas",
+    "Two-second E and mouse skip holds consumed once under capture with no click or key leakage",
+    "Worker reads clamped coordinates at opposite corners",
+    "Esc pauses and Verder spelen recaptures",
+    "Focus loss pauses and Verder spelen recaptures",
+    "Preferences click opens Sign In with no touch buttons or name panel over the game"
+  ],
+  "errors": [],
+  "freshProfile": true,
+  "electron": {
+    "version": "1.0.4",
+    "packaged": true,
+    "sandbox": true,
+    "webSecurity": true,
+    "nodeIntegration": false,
+    "contextIsolation": true,
+    "noSandbox": false,
+    "rendererNoNewPrivs": 1,
+    "rendererSeccomp": 2
+  },
+  "web": {
+    "url": "barbie://game/barbiepaardrijclub/?debug&log",
+    "crossOriginIsolated": true,
+    "sharedArrayBuffer": "function",
+    "require": "undefined",
+    "process": "undefined",
+    "touchPoints": 0,
+    "width": 1100,
+    "height": 752
+  },
+  "nativeCornerMotion": [
+    [
+      1,
+      0,
+      0,
+      0
+    ],
+    [
+      1,
+      639,
+      479,
+      0
+    ]
+  ],
+  "nativeClick": [
+    [
+      2,
+      530,
+      370,
+      0
+    ],
+    [
+      3,
+      530,
+      370,
+      0
+    ]
+  ],
+  "exit": {
+    "code": 0,
+    "signal": null,
+    "requestedFrom": "BrowserWindow.close() after pausing at Sign In"
+  },
+  "finishedUtc": "2026-12-13T16:00:58.986Z"
+}
