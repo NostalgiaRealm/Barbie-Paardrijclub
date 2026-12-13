@@ -1,0 +1,110 @@
+{
+  "result": "pass",
+  "scope": "Local regression suites using browser fixtures and controlled Wasm checks. These tests exclude physical phones and live site gameplay.",
+  "node": "v24.13.1",
+  "chrome": "159.0.8154.58",
+  "suites": {
+    "passed": 9,
+    "failed": 0
+  },
+  "tests": [
+    {
+      "command": "node tools/tests/riding-controls.mjs",
+      "exit": 0,
+      "result": "pass",
+      "scope": "Key mappings, touch speed pacing, cancellation, controller and text input",
+      "sha256": "25af43eace13ed18d9e299fd83ea4836755977d6a43aafe0c3b0014fd67185c7",
+      "reportedContracts": 7
+    },
+    {
+      "command": "node tools/tests/native-riding-controls.mjs",
+      "exit": 0,
+      "result": "pass",
+      "scope": "Compiled trail and race handlers on controlled scenes, including steering, speed steps, stop cleanup and preference restoration",
+      "sha256": "4113f43aa2d65b491f606308eb5bb0ff2d0bae1a99b1f20ef76b81df20b0c2e9"
+    },
+    {
+      "command": "node tools/tests/riding-controls-browser.mjs",
+      "exit": 0,
+      "result": "pass",
+      "scope": "Simulated multitouch, sliding, cancel, keyboard entry and name validation",
+      "sha256": "eb31d52a8f5ceda656a7557f00216a78bcf265dad92a25ad5692795b033dff1b",
+      "reportedChecks": 11,
+      "viewports": [
+        "800x360 DPR2",
+        "360x800 DPR2"
+      ]
+    },
+    {
+      "command": "node tools/tests/mouse-capture-browser.mjs",
+      "exit": 0,
+      "result": "pass",
+      "scope": "Pointer lock, touch targets, automatic button selection, name card and tap to skip with a fixture worker",
+      "sha256": "b6de67a5c5aa35a3f79cd3e95d5f81d435b271b564fbf56de856e0fda2225cbc",
+      "touchViewports": [
+        "640x480",
+        "568x320",
+        "844x390",
+        "360x800",
+        "320x568"
+      ]
+    },
+    {
+      "command": "node --test tools/tests/cutscene-skip.mjs",
+      "exit": 0,
+      "result": "pass",
+      "scope": "Hold timing, release barriers and text focus",
+      "sha256": "e9f54948d0205e5ff312b778a82e0eadbc2bb31bc885928033783c1dd269bb94",
+      "passed": 7,
+      "failed": 0
+    },
+    {
+      "command": "node tools/tests/cutscene-skip-browser.mjs",
+      "exit": 0,
+      "result": "pass",
+      "scope": "Touch skips, gesture cancellation, holds, keyboard and controller in the isolated scene UI",
+      "sha256": "c8715ea3197e206f988acdfffc45db35ec863f610091b68748d556cc3962e693",
+      "reportedChecks": 34,
+      "errors": []
+    },
+    {
+      "command": "node tools/tests/native-cutscene-skip.mjs",
+      "exit": 0,
+      "result": "pass",
+      "scope": "Original logo callbacks, movie cleanup, early yard tap, credits and tackroom tutorial",
+      "sha256": "0f7c1ded0c6e9260134ca597b0a001c9cd6c22a85550863c013b547cbc7c864a",
+      "reportedChecks": 8
+    },
+    {
+      "command": "node tools/tests/graphics-host.mjs",
+      "exit": 0,
+      "result": "pass",
+      "scope": "Display and drawing services",
+      "sha256": "9d68dab1594aee1f39595910eb860b0d9b77f35e1142e69176ec13c670bdf689",
+      "staticImports": 53
+    },
+    {
+      "command": "node tools/tests/shell-host.mjs",
+      "exit": 0,
+      "result": "pass",
+      "scope": "Shell services and COM lifetimes",
+      "sha256": "fdc742f3977a743037c4194091c7cb129b9a2641b82a3ad00206133b6b8596e2",
+      "reportedTests": 6
+    }
+  ],
+  "inputsSha256": {
+    "public/game/barbie.wasm": "f54b7bc2fc87faf8df4a81574ed228bb7803a5f475b33f9837bb7c99f41241c8",
+    "public/index.html": "edd2e6f7d02e8f4e46d4f00c747137e66f8c9450fdfd343de04b65d00ec1d4fe",
+    "source/web/main.js": "f1e4b9910e9db7b11169ccd0cf02e57194e426921b6a94ff50088522013041a0",
+    "source/web/worker.js": "4d537417e4461b098336419940e7259bbce402bdc692cd18a2a3c4abcc0e882e",
+    "source/web/cutscene-skip.js": "a1bd20fbb8bb650c22472ad988939fa7f22f94df52f42d8e87655022d1dcbc2f",
+    "source/web/cutscene-skip.css": "b0966b0d21ff416bced9815dbe3eb2d393604ed57853c3f5b19cbf763af2d024",
+    "source/web/ride-controls.js": "5fc313f7cfbda14dbedae26870d8e5e5a0425243dd7aa961b3c5a03ba8176532",
+    "source/web/ride-controls.css": "6c808750836460ef2c7bbf2bfa35760654f3043d627d7ad2ce32f1b4a9bd2956",
+    "source/web/style.css": "607d027f35f8a3e3148da9ae1fa89af6de58626d424fdeff7c9b3deedd8a5335",
+    "source/host/game-scene.js": "9d05f97422b32128ae880c1debf81e6435430e4463c7a4af22f6f03351dd0e60",
+    "source/host/runtime.js": "8644d2581cd0a3197ee10d15f330e7879147aa53d92b0cb6796553272b80b904",
+    "source/host/user32.js": "a11f0cf45955c441a6e6c75ef563c1dc67077311a243d61e8df81dc084e9b51a",
+    "source/host/cutscene-skip.js": "53e6f4207d798f8691037d46944b0f073a40ad79db0fdbe95b2dd3d1a62416d7"
+  }
+}

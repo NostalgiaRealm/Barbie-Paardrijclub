@@ -1,6 +1,6 @@
 # Barbie Paardrijclub
 
-Version **1.0.3** keeps the mouse inside the game picture during play. The Windows, Linux and macOS downloads use the same game runtime as the website. [Play in the browser](https://games.nostalgiarealm.com/barbiepaardrijclub/) or [download the offline game](https://github.com/NostalgiaRealm/Barbie-Paardrijclub/releases/tag/v1.0.3).
+[Play in the browser](https://games.nostalgiarealm.com/barbiepaardrijclub/) with touch riding controls, a single name field and tap-to-skip. The [offline downloads for Windows, Linux and macOS](https://github.com/NostalgiaRealm/Barbie-Paardrijclub/releases/tag/v1.0.3) remain at **1.0.3**. Both editions keep the mouse inside the game picture during mouse play.
 
 Performance clarification: the measured 59.99 canvas presentations/s repeat original game pictures, which change about 10–12 times/s. This is not 60 FPS gameplay and does not establish 30 unique gameplay frames/s; the earlier overall performance-goal completion claim was too broad. The original timing is unchanged, including in the desktop builds.
 
@@ -14,17 +14,17 @@ The browser favicon and desktop applications use the original disc/executable ar
 
 Click **Spelen** to capture the mouse in the browser or desktop app. The cursor stays inside the original 640×480 play area, including between clicks and during drags. Press **Esc** to pause and use the toolbar. Switching windows also pauses mouse play. Click **Verder spelen** to resume and capture the mouse again.
 
-## Touch controls in the current source
+## Touch controls on the website
 
 Tap a new rider’s card to type a name. Choose **Klaar** or press Enter, then tap the house to continue. Tap the card again to edit.
 
 The riding buttons appear automatically on touchscreens. Tap **Sneller** or **Langzamer** for a small speed change, or hold to keep changing speed. The bar shows the game’s current speed. Release **Spring** to jump. On trails you can also steer, **Stop** and resume with **Verder**. The original riding preference is preserved. See [Riding controls](docs/riding-controls.md).
 
-During a skippable video or spoken introduction, tap once on the play area. A swipe or cancelled touch leaves the scene playing. These mobile changes are in the development build. The published 1.0.3 packages retain the two-second hold on touch.
+During a skippable video or spoken introduction, tap once on the play area. A swipe or cancelled touch leaves the scene playing. The offline 1.0.3 packages retain the two-second hold on touch.
 
 ## Skipping scenes and videos
 
-The 1.0.1 update uses the RedCat Spookkasteel hold method: hold **E**, controller **X / □** (standard button 2), or the on-screen **Overslaan · 2 s** button continuously for two seconds. The ring shows progress. Releasing early cancels the hold; release all skip controls before starting another hold in the next scene. Pausing, losing focus or opening a panel also cancels progress.
+With a keyboard, controller or mouse, hold **E**, controller **X / □** (standard button 2), or the on-screen **Overslaan · 2 s** button for two seconds. The ring shows progress. Releasing early cancels the hold. Release all skip controls before starting another hold in the next scene. Pausing, losing focus or opening a panel also cancels progress.
 
 Skipping covers finite videos and logos, the scripted YardIntro, credits and the first tackroom tour (TackTour). Ambient loops, interactive animations and ordinary gameplay dialogue are excluded. The same scenes qualify on the web and desktop. Focused hold/UI and native completion checks are recorded under `evidence/skip/`. Local and public browser checks passed the three logos, intro video, YardIntro and TackTour, then the selected race, return and normal quit; the public 57-second audio recording decoded successfully. Desktop package and focused Linux skip checks are under `evidence/native/1.0.1/`. These checks do not constitute another full-game audio audit, calibrated 8× performance run, or Windows/macOS gameplay run.
 
@@ -108,6 +108,6 @@ node tools/run-headless.mjs --seconds 6 --shots 3 --out evidence/browser/startup
 
 `storage-browser.mjs` requires the local server above. The headless diagnostic runner uses a virtual clock and placeholder text rasterization; it is not browser parity or performance evidence. All-game audio mapping checks remain separate from native asset decoding. Reproduction and hash-bound reports are in `docs/audio-validation.md` and `docs/directsound-worklet.md`. The sole selected gameplay activity is race; see `docs/validation.md` and `docs/performance-validation.md`. Chrome's page throttle does not slow its game worker or realtime audio thread; the calibrated worker slowdown and separate audio processing budget are documented explicitly.
 
-The website and version 1.0.3 desktop builds use `release-mouse-capture/`. The prior desktop release and website rollback use `release-memory/`. [Hosting and verification](docs/hosting.md)
+The website uses `release-mobile-controls/`. The 1.0.3 desktop builds and website rollback use `release-mouse-capture/`. [Hosting and verification](docs/hosting.md)
 
 `evidence/release/completion.json` retains the initial release's evidence:67 native inputs/45,458 recovered entries, all995 WAVs/14 audio videos/1,198 cue cases, the selected race measurement and412 original runtime files. Apply the FPS interpretation correction above to its historical overall completion claim. General gameplay remains race-only. Temporary test browsers/servers are closed after validation; use the launch commands above for a local preview.

@@ -1,0 +1,78 @@
+{
+  "status": "complete",
+  "releaseManifestSha256": "6add88b13d93db442a2894bab1f6dfeb55d101b990988f462818ad7ae5cd9b34",
+  "sourceCommit": "fcba26862ef0cc53322f842e7ddad9cee4cc3a40",
+  "scope": "Web release for mobile riding controls, name entry and touch skip",
+  "checks": {
+    "mobileControls": {
+      "status": "complete",
+      "evidence": [
+        {
+          "path": "evidence/hosting/mobile-controls/runtime-delta.json",
+          "sha256": "f9eb5c3d8591055af4d919b46d0eaaa96a93c26945aecd3a3fb09c07abc0a8cd"
+        },
+        {
+          "path": "evidence/hosting/mobile-controls/regression.json",
+          "sha256": "cfc4d764af9f56d15996cabab47c40a14455848ff685287c4f4c1832e1defc40"
+        },
+        {
+          "path": "evidence/hosting/mobile-controls/browser-local.json",
+          "sha256": "f4f63e873914b0f83043d412549f8bafa71cb12b804178baa68fa77d0d7d6d1f"
+        }
+      ]
+    },
+    "deployment": {
+      "status": "complete",
+      "evidence": [
+        {
+          "path": "evidence/hosting/mobile-controls/release-transactions.json",
+          "sha256": "a40daa1a025faf13f9f84815682f921bca41001b9063a7b61f8346db157a847f"
+        }
+      ]
+    },
+    "audio": {
+      "status": "complete",
+      "evidence": [
+        {
+          "path": "evidence/hosting/mouse-capture/final-gates.json",
+          "sha256": "c4f46656f493bc9ace8c894cae2b6935dcb9bc67c7c0d74e5192dbcab0f1d1e7"
+        },
+        {
+          "path": "evidence/hosting/mobile-controls/runtime-delta.json",
+          "sha256": "f9eb5c3d8591055af4d919b46d0eaaa96a93c26945aecd3a3fb09c07abc0a8cd"
+        },
+        {
+          "path": "evidence/hosting/mobile-controls/regression.json",
+          "sha256": "cfc4d764af9f56d15996cabab47c40a14455848ff685287c4f4c1832e1defc40"
+        },
+        {
+          "path": "evidence/hosting/mobile-controls/browser-local.json",
+          "sha256": "f4f63e873914b0f83043d412549f8bafa71cb12b804178baa68fa77d0d7d6d1f"
+        }
+      ],
+      "scope": "The Wasm, audio worklet, sound host, original archives and videos match the prior validated release. The native skip checks cover completion and audio cleanup. Full audio measurements are inherited."
+    },
+    "performance": {
+      "status": "complete",
+      "evidence": [
+        {
+          "path": "evidence/hosting/mouse-capture/final-gates.json",
+          "sha256": "c4f46656f493bc9ace8c894cae2b6935dcb9bc67c7c0d74e5192dbcab0f1d1e7"
+        },
+        {
+          "path": "evidence/hosting/mobile-controls/runtime-delta.json",
+          "sha256": "f9eb5c3d8591055af4d919b46d0eaaa96a93c26945aecd3a3fb09c07abc0a8cd"
+        },
+        {
+          "path": "evidence/hosting/mobile-controls/regression.json",
+          "sha256": "cfc4d764af9f56d15996cabab47c40a14455848ff685287c4f4c1832e1defc40"
+        },
+        {
+          "path": "evidence/hosting/mobile-controls/browser-local.json",
+          "sha256": "f4f63e873914b0f83043d412549f8bafa71cb12b804178baa68fa77d0d7d6d1f"
+        }
+      ],
+      "scope": "The original game, frame presentation and audio scheduling are unchanged. Current tests cover touch input and scene transitions. Calibrated performance measurements refer to earlier releases. No new frame rate claim."
+    }
+  }
+}

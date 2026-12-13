@@ -4,7 +4,15 @@ Public address: **https://games.nostalgiarealm.com/barbiepaardrijclub**. Canonic
 
 ## Current publication
 
-The live browser game and version 1.0.3 desktop downloads share the 416-file runtime in `release-mouse-capture/` from web release `20261212T102832Z`. The website rollback target is the earlier build `20261209T233702Z`, which also supplied the 1.0.2 desktop downloads. [Desktop packages and verification](native-builds.md)
+Web release `20261213T152255Z` uses the 417-file runtime in `release-mobile-controls/`. It adds [touch riding controls](riding-controls.md), a single name field and one-tap skipping for eligible scenes. The [runtime comparison](../evidence/hosting/mobile-controls/runtime-delta.json) confirms that the compiled game and original media are unchanged. The [public delivery check](../evidence/hosting/mobile-controls/public-integrity.json) verified all 417 files, including both HTML entry points with the configured social preview tags.
+
+Both public gameplay checks used Chrome touch emulation with the compiled game. The [fresh profile](../evidence/hosting/mobile-controls/browser-public.json) entered a rider name, skipped six eligible scenes with one tap each, changed speed on the trail, stopped and resumed after rotating to portrait. In [Teresa’s race](../evidence/hosting/mobile-controls/race-public.json), four taps on **Langzamer** lowered the speed from 230 to 190 in steps of 10. Holding it lowered the speed to 160. The test captured 9.12 seconds of stereo audio from the browser mix and verified a clean exit after the race. Physical phones and speaker output remain untested.
+
+The [publication record](../evidence/hosting/mobile-controls/publish.json) identifies the rollback target as `20261212T102832Z`. The desktop downloads remain at version 1.0.3.
+
+## Mouse capture and desktop version 1.0.3
+
+Web release `20261212T102832Z` supplied the 416-file runtime in `release-mouse-capture/` for the [1.0.3 desktop packages](native-builds.md).
 
 The game captures the mouse on Play and keeps its position within the original 640×480 play area. Esc or switching away pauses mouse play. **Verder spelen** restores capture. The [public browser test](../evidence/hosting/mouse-capture/browser.json) verified both cursor bounds, pause and recapture, the Teresa race, the return to the tackroom and normal quit. The [delivery check](../evidence/hosting/mouse-capture/public-integrity.json) verified all 416 public runtime files, including both HTML entry points with the configured social preview tags.
 
@@ -108,7 +116,7 @@ The worker and independent audio reader require SharedArrayBuffer/cross-origin i
 
 Rebuild from maintained source after a relevant change. Run affected checks, preserving the user's one-race general gameplay limit. Full-game audio checks remain the explicit separate requirement when mappings/shared playback/assets change. Do not replace the existing `release/` candidate; choose a fresh output directory and timestamped release ID.
 
-Each release archive is frozen. Choose a new directory for the next candidate and preserve `release-memory/` and `release-mouse-capture/`. Final gates must identify which checks were rerun and which unchanged-asset evidence is inherited, without presenting historical whole-game audio or 8× results as new measurements.
+Each release archive is frozen. Choose a new directory for the next candidate and preserve `release-memory/`, `release-mouse-capture/` and `release-mobile-controls/`. Final gates must identify which checks were rerun and which unchanged-asset evidence is inherited, without presenting historical whole-game audio or 8× results as new measurements.
 
 ```sh
 node tools/build.mjs
@@ -154,7 +162,7 @@ For the current hosting configuration, read the active game preview map from the
 ```sh
 mkdir -p temp_work
 ssh -o BatchMode=yes Debian 'cat /etc/nginx/conf.d/game-previews-map.conf' > temp_work/game-previews-map.conf
-python3 tools/deploy/check-public.py --package release-mouse-capture --nginx-preview-map temp_work/game-previews-map.conf --output evidence/hosting/mouse-capture/public-integrity.json
+python3 tools/deploy/check-public.py --package release-mobile-controls --nginx-preview-map temp_work/game-previews-map.conf --output temp_work/public-integrity.json
 ```
 
 Run the selected race through real public navigation/input/audio. Retain request errors, served runtime hashes, original native audio dispatch/playback observations and normal return/quit evidence. Do not introduce another general gameplay activity or broad browser/device campaign. Public exact hashes connect all audio assets to their full local native decode and mapping checks; actual browser playback remains separate evidence.
@@ -162,7 +170,7 @@ Run the selected race through real public navigation/input/audio. Retain request
 If a release fails a public check, roll back only that still-current release:
 
 ```sh
-python3 tools/deploy/deploy-release.py rollback --package release-mouse-capture
+python3 tools/deploy/deploy-release.py rollback --package release-mobile-controls
 ```
 
 The helper refuses to undo a newer concurrent publication, validates the retained previous release and changes only`current`. On first publication it removes only`current`, returning Barbie to404 while preserving release/evidence bytes. It does not restore shared Nginx configuration for a runtime-only failure. The35 local transaction fixtures are retained in`evidence/hosting/local-release-transactions.json`; they cover extra/link rejection, staging/promotion, retained-release validation, rollback and concurrency refusal.

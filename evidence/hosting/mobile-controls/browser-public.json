@@ -1,0 +1,113 @@
+{
+  "result": "pass",
+  "scope": "Fresh temporary Chrome profile with mobile touch emulation and muted output. Compiled game startup, sign-in, skippable scenes and trail controls. Physical phones and audio quality were not assessed.",
+  "url": "https://games.nostalgiarealm.com/barbiepaardrijclub/?debug",
+  "browser": "159.0.8154.58",
+  "chromiumSandbox": true,
+  "viewport": [
+    "844x390 DPR2",
+    "360x800 DPR2"
+  ],
+  "crossOriginIsolated": true,
+  "assetSHA256": {
+    "src/host/cutscene-skip.js": "53e6f4207d798f8691037d46944b0f073a40ad79db0fdbe95b2dd3d1a62416d7",
+    "src/host/game-scene.js": "9d05f97422b32128ae880c1debf81e6435430e4463c7a4af22f6f03351dd0e60",
+    "src/web/cutscene-skip.css": "b0966b0d21ff416bced9815dbe3eb2d393604ed57853c3f5b19cbf763af2d024",
+    "src/web/cutscene-skip.js": "a1bd20fbb8bb650c22472ad988939fa7f22f94df52f42d8e87655022d1dcbc2f",
+    "src/web/main.js": "f1e4b9910e9db7b11169ccd0cf02e57194e426921b6a94ff50088522013041a0",
+    "src/web/ride-controls.css": "6c808750836460ef2c7bbf2bfa35760654f3043d627d7ad2ce32f1b4a9bd2956",
+    "src/web/ride-controls.js": "5fc313f7cfbda14dbedae26870d8e5e5a0425243dd7aa961b3c5a03ba8176532",
+    "src/web/worker.js": "4d537417e4461b098336419940e7259bbce402bdc692cd18a2a3c4abcc0e882e"
+  },
+  "httpResponses": {
+    "200": 30,
+    "206": 163
+  },
+  "singleTapSkips": [
+    {
+      "name": "Mattel",
+      "token": 1,
+      "accepted": true,
+      "msFromDetectionToTapEnd": 315
+    },
+    {
+      "name": "Human Code",
+      "token": 2,
+      "accepted": true,
+      "msFromDetectionToTapEnd": 316
+    },
+    {
+      "name": "Barbie Software",
+      "token": 3,
+      "accepted": true,
+      "msFromDetectionToTapEnd": 319
+    },
+    {
+      "name": "Introductie",
+      "token": 4,
+      "accepted": true,
+      "msFromDetectionToTapEnd": 316
+    },
+    {
+      "name": "Introductie op de binnenplaats",
+      "token": 5,
+      "accepted": true,
+      "msFromDetectionToTapEnd": 318
+    },
+    {
+      "name": "Uitleg van de zadelkamer",
+      "token": 6,
+      "accepted": true,
+      "msFromDetectionToTapEnd": 318
+    }
+  ],
+  "errors": [],
+  "releaseManifestSHA256": "6add88b13d93db442a2894bab1f6dfeb55d101b990988f462818ad7ae5cd9b34",
+  "signIn": {
+    "freshProfile": true,
+    "tappedNameCard": true,
+    "fieldFocused": true,
+    "submittedBy": "Klaar",
+    "nativeName": "Sanne",
+    "editorClosed": true,
+    "rideButtonsHidden": true,
+    "mouseCaptured": false
+  },
+  "trail": {
+    "landscapeButtons": [
+      "↑ Sneller",
+      "↓ Langzamer",
+      "Stop",
+      "Spring",
+      "←",
+      "→"
+    ],
+    "nativeSpeed": [
+      8,
+      9,
+      10,
+      9,
+      8
+    ],
+    "actions": [
+      "faster",
+      "faster",
+      "slower",
+      "slower"
+    ],
+    "afterHeldSlower": 2,
+    "stoppedButtons": [
+      "Verder"
+    ],
+    "portraitButtons": [
+      "↑ Sneller",
+      "↓ Langzamer",
+      "Stop",
+      "Spring",
+      "←",
+      "→"
+    ],
+    "resumedSpeed": 4
+  },
+  "durationSeconds": 82
+}
