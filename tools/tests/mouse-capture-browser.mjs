@@ -209,10 +209,51 @@ try {
   const touch = await browser.newPage({ hasTouch: true, isMobile: true, viewport: { width: 640, height: 480 } });
   touch.on('pageerror', error => errors.push(error.message));
   await touch.goto(url);
+  const touchWorker = touch.waitForEvent('worker');
   await touch.locator('#play').tap();
+  const mobile = await touchWorker;
   await touch.waitForFunction(() => window.__game?.state().running);
   await touch.locator('#screen').tap({ position: { x: 320, y: 240 } });
   assert.equal(await touch.evaluate(() => !!document.pointerLockElement), false, 'touch play keeps direct aiming');
+  const readTouch = () => mobile.evaluate(() => self.readInput());
+  const sceneChange = async state => {
+    await mobile.evaluate(state => self.postMessage({ t: 'controls', state }), state);
+    await touch.waitForFunction(kind => window.__game.state().controls?.kind === kind, state.kind);
+  };
+  await readTouch();
+  await sceneChange({ kind: 'signin', name: 'Sanne', focused: true });
+  await touch.touchscreen.tap(310, 220);
+  const field = touch.getByRole('textbox', { name: 'Naam clublid' });
+  assert.equal(await field.inputValue(), 'Sanne');
+  assert(await field.evaluate(el => document.activeElement === el));
+  assert.deepEqual((await readTouch()).filter(([type]) => type === 2 || type === 3), [],
+    'editing the card leaves native focus intact');
+  await touch.getByRole('button', { name: 'Annuleren' }).tap();
+  await sceneChange({ kind: 'race', speed: 210, limit: 300 });
+  assert.equal(await touch.locator('.ride-button:visible').count(), 3);
+  await touch.locator('.ride-slower').tap();
+  assert.deepEqual((await readTouch()).filter(([type]) => type === 4 || type === 5),
+    [[4, 40, 0, 80], [5, 40, 0, 80]]);
+  await sceneChange({ kind: 'trail', speed: 4, limit: 14 });
+  assert.equal(await touch.locator('.ride-button:visible').count(), 6);
+  for (const [width, height] of [[568, 320], [844, 390], [360, 800], [320, 568]]) {
+    await touch.setViewportSize({ width, height });
+    await touch.waitForFunction(width => document.querySelector('#screen').clientWidth === width, width);
+    assert(await touch.locator('.ride-button').evaluateAll(buttons => buttons.every(button => {
+      const { x, y, width, height } = button.getBoundingClientRect();
+      return width >= 44 && height >= 44 && document.elementFromPoint(x + width / 2, y + height / 2) === button;
+    })), `touch targets remain reachable at ${width}×${height}`);
+  }
+  await sceneChange({ kind: 'stopped' });
+  assert.deepEqual(await touch.locator('.ride-button:visible').allTextContents(), ['Verder']);
+  await sceneChange({ kind: 'other' });
+  assert(await touch.locator('.ride-pads').isHidden());
+  await readTouch();
+  await mobile.evaluate(() => self.postMessage({ t: 'cutscene', scene: { token: 42, name: 'Introductie' } }));
+  await touch.locator('.cutscene-skip-button').waitFor();
+  await touch.touchscreen.tap(160, 280);
+  assert.deepEqual((await readTouch()).filter(([type]) => [2, 3, 9].includes(type)), [[9, 42, 0, 0]],
+    'touch skips the current scene without clicking the game behind it');
   assert.deepEqual(errors, []);
   console.log(JSON.stringify({ result: 'pass', browser: browser.version(), scope: 'trusted mouse and touch input with a fixture game worker' }));
 } finally {

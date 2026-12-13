@@ -10,7 +10,7 @@ from urllib.parse import quote, unquote
 from release_common import *
 
 ROOT = Path(__file__).resolve().parents[2]
-HOST = ('audio.js audio-ring.js cutscene-skip.js directdraw.js eh.js gdi32.js kernel32.js machine.js runtime.js '
+HOST = ('audio.js audio-ring.js cutscene-skip.js directdraw.js eh.js game-scene.js gdi32.js kernel32.js machine.js runtime.js '
         'shell.js threads.js user32.js vfs.js winmm.js').split()
 WEB = 'cutscene-skip.js cutscene-skip.css directsound-worklet.js help.txt main.js ride-controls.css ride-controls.js storage.js style.css worker.js'.split()
 COMPILED = 'barbie.wasm barbie.meta.json barbie.codemap.bin'.split()

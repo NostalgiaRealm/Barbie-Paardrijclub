@@ -53,3 +53,11 @@ button.primary:disabled { opacity: .5; cursor: default; }
 
 a { color: #f6b3d9; }
 button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+@media (any-pointer: coarse) {
+  #bar button { width: 44px; height: 44px; flex-shrink: 0; touch-action: manipulation; }
+  #bar #res { display: none; }
+  #bar[data-mode="float"] { bottom: auto; top: env(safe-area-inset-top); transform: none; }
+  #app:has(.ride-pads:not([hidden])) #bar[data-mode="side"] { bottom: auto; }
+  #app:has(.ride-pads:not([hidden])) #b-hover, #app:has(.ride-pads:not([hidden])) #b-mute { display: none; }
+}

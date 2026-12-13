@@ -2,11 +2,12 @@
 // message loop, with GetMessage/Sleep style waits blocking this worker (Atomics.wait). The page
 // stays responsive because nothing of the game runs on it; it only presents the shared frame
 // buffer, plays submitted sound and feeds input into a shared ring.
+import { createTouchSpeed } from './ride-controls.js';
 import { createGame } from '../host/runtime.js';
 import { RangeCache, RangeReader } from '../host/vfs.js';
 import { RING as AUDIO_RING } from '../host/audio-ring.js';
 
-const CTRL = { WAKE: 0, IN_WRITE: 1, IN_READ: 2, PAUSED: 3, FRAME: 4, STOP: 5, ANSWER: 6, PALETTE: 7, DIRTY: 8, PRESENTED: 9, SAVED: 10, SAVE_ERROR: 11 };
+const CTRL = { WAKE: 0, IN_WRITE: 1, IN_READ: 2, PAUSED: 3, FRAME: 4, STOP: 5, ANSWER: 6, PALETTE: 7, DIRTY: 8, PRESENTED: 9, SAVED: 10, SAVE_ERROR: 11, RIDING: 12 };
 const RING = 256, REC = 6;
 let ctrl, ring, pixels, palette;
 let t0 = 0, pausedTotal = 0;
@@ -93,6 +94,8 @@ async function start(init) {
   baseUrl = init.baseUrl;
   const manifest = init.manifest;
   const settings = new Map(init.settings || []);
+  const touchSpeed = createTouchSpeed();
+  let controls;
   post({ t: 'status', s: 'Het oorspronkelijke spel laden…' });
   const [wasmBuf, meta, codeMap] = await Promise.all([
     fetch(baseUrl + 'game/barbie.wasm').then((r) => { if (!r.ok) throw new Error('barbie.wasm: HTTP ' + r.status); return r; }),
@@ -146,10 +149,12 @@ async function start(init) {
       paletteChanged: () => { Atomics.add(ctrl, CTRL.FRAME, 1); Atomics.add(ctrl, CTRL.PALETTE, 1); },
     },
     input: {
+      rideButtons: () => !!Atomics.load(ctrl, CTRL.RIDING),
+      controlsChanged: state => { controls = state; post({ t: 'controls', state }); },
       poll: () => {
         let r = Atomics.load(ctrl, CTRL.IN_READ);
         const w = Atomics.load(ctrl, CTRL.IN_WRITE);
-        if (r === w) return null;
+        if (r === w) return touchSpeed(null, controls, now());
         const out = [];
         while (r !== w) {
           const o = (r % RING) * REC;
@@ -157,8 +162,8 @@ async function start(init) {
           if (type === 1) out.push({ type: 'move', x: ring[o + 1], y: ring[o + 2] });
           else if (type === 2) out.push({ type: 'down', x: ring[o + 1], y: ring[o + 2], button: ring[o + 3] });
           else if (type === 3) out.push({ type: 'up', x: ring[o + 1], y: ring[o + 2], button: ring[o + 3] });
-          else if (type === 4) out.push({ type: 'keydown', vk: ring[o + 1], ch: ring[o + 2], scan: ring[o + 3] });
-          else if (type === 5) out.push({ type: 'keyup', vk: ring[o + 1], scan: ring[o + 3] });
+          else if (type === 4) out.push({ type: 'keydown', vk: ring[o + 1], ch: ring[o + 2], scan: ring[o + 3], paced: ring[o + 4] });
+          else if (type === 5) out.push({ type: 'keyup', vk: ring[o + 1], scan: ring[o + 3], paced: ring[o + 4] });
           else if (type === 6) out.push({ type: 'cancel' });
           else if (type === 7) out.push({ type: 'close' });
           else if (type === 8) out.push({ type: 'command', hwnd: ring[o + 1], id: ring[o + 2] });
@@ -166,7 +171,7 @@ async function start(init) {
           r = (r + 1) | 0;
         }
         Atomics.store(ctrl, CTRL.IN_READ, r);
-        return out;
+        return touchSpeed(out, controls, now());
       },
     },
     audio: {

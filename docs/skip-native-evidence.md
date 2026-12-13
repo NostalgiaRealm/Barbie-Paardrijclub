@@ -1,6 +1,6 @@
 # Native cutscene completion
 
-The browser hold control requests cooperative completion of exact foreground
+The browser requests cooperative completion of exact foreground
 content. The original Wasm, Smacker/Miles players, video files, scene scripts,
 simulation clock and saved-game format remain unchanged. This adapter is bound
 to original `brc.exe` SHA-256
@@ -12,7 +12,7 @@ called from asynchronous checkpoints. It emits `cutsceneChanged({token,kind,name
 or `cutsceneChanged(null)`. Requests are handled by the existing foreground input
 pump, wrapped in `Machine.withNativeContext`. They revalidate the current scene,
 owner, movie class, decoder, filename, finite playback and token before changing
-anything. A change, disappearance or observed rewind requires a fresh hold.
+anything. A change, disappearance or observed rewind requires a fresh tap or hold.
 
 The current scene is `*( *(0x80a36c) + 0xec )`; all image addresses are relocated
 using the verified main-module metadata. Existing scene associations are retained
@@ -63,7 +63,7 @@ owner's rules: for example Carousel starts MusicBox independently. No global
 sound reset or synthetic completion of unrelated voices is introduced.
 
 Intro's original input shortcuts (`0041f000`, `0041f070`) are gated on an existing
-perf.inf. This explicit hold feature also permits first-run skipping. The original
+perf.inf. This explicit skip feature also permits first-run skipping. The original
 intro destructor (`0041eba0`) retains its performance-summary/preferences handling;
 the adapter does not fabricate perf.inf or saved progress. Bell's progression is
 already awarded before its movie by `0040b730`; skipping does not award it again.
@@ -77,7 +77,7 @@ active, unpaused timer. A request invokes its ordinary expiry receiver with even
 `32e6`: `0040a1a0(scene+18, event, 0)` or Human Code's
 `0041a0b0(scene+18, event, 0)`. Those functions pause the timer and call the
 normal next-scene method `0040a170`. Scene destruction and audio handling remain
-original. The logo timer's start time participates in the hold identity.
+original. The logo timer's start time participates in the skip token.
 
 ## Authored scene sequences
 
@@ -94,7 +94,12 @@ Yard's opening story uses primary class `007f42bc` and native flag `00806020`.
 The adapter additionally requires the original input guards at scene+204 and
 scene+19c to be clear and the started `Intro` script to belong to this scene.
 It calls original receiver `0043db70(scene+18,32c9,0)`, whose intro branch selects
-`stable`. The original yard destructor `0043d9e0` stops Intro and its audio through
+`stable`. During entry, `0044b3c0` clears app+f8 after the activation callback.
+The skip hint can already be visible during this time. Calling the receiver then
+would lose the queued stable transition. The User32 input pump retains the
+request token while app+f8 is set and rechecks the owner and token before
+executing the request. Asynchronous polling never completes a scene.
+The original yard destructor `0043d9e0` stops Intro and its audio through
 the native paths. Ordinary interactive yard play is not eligible. The recovered
 yard Intro script naturally ends with the same stable application command.
 
@@ -179,4 +184,4 @@ shipped constructor selects the other branch.
 
 This is focused native integration evidence, not a claim of playing every activity
 or observing every movie owner in a campaign. It neither reads existing browser
-saves nor persists its fixture. The browser hold interaction is checked separately.
+saves nor persists its fixture. Browser touch and hold interactions are checked separately.

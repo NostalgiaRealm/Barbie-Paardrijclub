@@ -835,7 +835,8 @@ export function installUser32(m, host) {
   let lastClick = { time: -1e9, x: 0, y: 0, hwnd: 0, button: 0 };
   const mouseKeys = () => (keyState[1] & 0x80 ? 1 : 0) | (keyState[2] & 0x80 ? 2 : 0) | (keyState[0x10] & 0x80 ? 4 : 0) | (keyState[0x11] & 0x80 ? 8 : 0) | (keyState[4] & 0x80 ? 0x10 : 0);
   const pumpInput = () => {
-    host.cutscene?.poll();
+    host.cutscene?.pump();
+    host.pollControls?.();
     const events = host.input.poll();
     if (!events) return;
     for (const e of events) {
@@ -895,10 +896,9 @@ export function installUser32(m, host) {
         const c = dw && dw.children.find((x) => (x.id & 0xFFFF) === e.id);
         if (dw) queue.push({ hwnd: e.hwnd, msg: WM.COMMAND, wp: e.id & 0xFFFF, lp: c ? c.hwnd : 0, time });
       } else if (e.type === 'skip') {
-        // A completed deliberate hold targets one observed native scene instance.
+        // A completed skip gesture targets one observed native scene instance.
         // Its original owner performs the completion callbacks and cleanup.
-        const accepted = host.cutscene?.request(e.token) || false;
-        host.cutsceneResult?.({ token: e.token, accepted });
+        host.cutscene?.pump(e.token);
       } else if (e.type === 'close') {
         const top = desktop.children.find((c) => c.visible);
         if (top) queue.push({ hwnd: top.hwnd, msg: WM.CLOSE, wp: 0, lp: 0, time });

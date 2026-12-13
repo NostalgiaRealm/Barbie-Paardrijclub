@@ -57,10 +57,12 @@ export function isSkipTextTarget(target) {
   return !!target && (target.isContentEditable || !!target.closest?.('input, textarea, select, [contenteditable=""], [contenteditable="true"], [role="textbox"]'));
 }
 
-export function createCutsceneSkip({ onSkip, isEnabled = () => true, onConsume = () => {}, document: doc = globalThis.document }) {
+export function createCutsceneSkip({ canvas, onSkip, isEnabled = () => true, onConsume = () => {}, document: doc = globalThis.document }) {
   const win = doc.defaultView, hold = new CutsceneSkipHold();
   const listeners = [], pointers = new Map();
   let destroyed = false, scene = null, controller = false, previousVisible = false, renderedState = null;
+  let touchMode = win.matchMedia('(pointer: coarse)').matches;
+  let tap = null, submitted = false;
   const make = (tag, className, text) => {
     const el = doc.createElement(tag); if (className) el.className = className;
     if (text) el.textContent = text; return el;
@@ -89,14 +91,25 @@ export function createCutsceneSkip({ onSkip, isEnabled = () => true, onConsume =
     target.addEventListener(type, listener, options);
     listeners.push(() => target.removeEventListener(type, listener, options));
   }
-  function syncEnabled() { hold.setEnabled(!destroyed && !doc.hidden && isEnabled()); }
+  function syncEnabled() {
+    hold.setEnabled(!destroyed && !doc.hidden && isEnabled());
+    if (!hold.active) tap = null;
+  }
+  function submitSkip(token) {
+    // The worker can take a few frames to retire a scene after a skip.
+    if (submitted) return;
+    submitted = true;
+    onSkip(token);
+  }
   function render() {
     const visible = hold.active, ratio = hold.progress, holding = hold.held.size > 0 && !hold.blocked;
+    const showTap = touchMode && !controller && !holding;
     const sceneLabel = scene?.label || '';
     // Ordinary play has no skip UI. Do not rewrite hidden DOM on every frame.
     if (renderedState && renderedState.visible === visible && renderedState.ratio === ratio &&
-        renderedState.holding === holding && renderedState.controller === controller && renderedState.sceneLabel === sceneLabel) return;
-    renderedState = { visible, ratio, holding, controller, sceneLabel };
+        renderedState.holding === holding && renderedState.controller === controller &&
+        renderedState.showTap === showTap && renderedState.sceneLabel === sceneLabel) return;
+    renderedState = { visible, ratio, holding, controller, showTap, sceneLabel };
     if (element.hidden === visible) element.hidden = !visible;
     if (!visible && previousVisible && doc.activeElement === button) button.blur();
     previousVisible = visible;
@@ -104,11 +117,13 @@ export function createCutsceneSkip({ onSkip, isEnabled = () => true, onConsume =
     fill.style.strokeDashoffset = String(100 * (1 - hold.progress));
     progress.setAttribute('aria-valuenow', String(percent));
     button.dataset.holding = String(holding);
-    element.dataset.controller = String(controller);
+    element.dataset.tap = String(showTap);
+    label.textContent = showTap ? 'Tik op het scherm om over te slaan' : 'Overslaan · 2 s';
     hint.textContent = controller ? 'Houd X / □ ingedrukt' : 'Houd E ingedrukt';
     symbol.textContent = controller ? 'X / □' : 'E';
-    button.setAttribute('aria-label', `Overslaan: houd ${controller ? 'X of vierkant' : 'E'} of deze knop twee seconden ingedrukt`);
-    element.title = scene?.label ? `${scene.label} — twee seconden vasthouden om over te slaan` : 'Twee seconden vasthouden om over te slaan';
+    const help = showTap ? label.textContent : `Houd ${controller ? 'X of vierkant' : 'E'} of deze knop twee seconden ingedrukt om over te slaan`;
+    button.setAttribute('aria-label', help);
+    element.title = sceneLabel ? `${sceneLabel} — ${help}` : help;
   }
   function claim(source, down, options = {}) {
     const alreadyOwned = hold.owned.has(source);
@@ -118,6 +133,7 @@ export function createCutsceneSkip({ onSkip, isEnabled = () => true, onConsume =
   }
   function prevent(event) { event.preventDefault(); event.stopPropagation(); }
   function cancel(reason = 'cancel') {
+    tap = null;
     hold.cancel();
     // Pointer cancellation means the pointer no longer belongs to this control.
     // Keyboard/gamepad release barriers remain until a physical release is seen.
@@ -155,6 +171,38 @@ export function createCutsceneSkip({ onSkip, isEnabled = () => true, onConsume =
     // A focused settings/text panel can stop bubbling. An already-owned hold
     // must still consume repeats and observe its release through that panel.
     if (event.code === 'KeyE' && (hold.owned.has('keyboard') || type === 'keyup' && hold.held.has('keyboard'))) consumeKey(event);
+  }, { capture: true });
+  // Capture before the canvas translates a touch into native mouse events.
+  // Only release at the original location can skip, and only in the same scene.
+  listen(win, 'pointerdown', event => {
+    touchMode = event.pointerType === 'touch';
+    if (!touchMode) return;
+    controller = false;
+    if (!event.isPrimary) tap = null;
+    if (event.target !== canvas && !button.contains(event.target)) return;
+    syncEnabled();
+    if (!hold.active) return;
+    prevent(event);
+    if (!event.isPrimary || submitted || hold.held.size) return;
+    tap = { id: event.pointerId, x: event.clientX, y: event.clientY };
+    onConsume();
+    render();
+  }, { capture: true });
+  function trackTap(event) {
+    if (event.pointerId !== tap?.id) return;
+    prevent(event);
+    if (Math.hypot(event.clientX - tap.x, event.clientY - tap.y) > 14) tap = null;
+  }
+  listen(win, 'pointermove', trackTap, { capture: true });
+  listen(win, 'pointerup', event => {
+    trackTap(event);
+    syncEnabled();
+    if (event.pointerId !== tap?.id) return;
+    tap = null;
+    if (!hold.held.size) submitSkip(hold.token);
+  }, { capture: true });
+  for (const type of ['pointercancel', 'lostpointercapture']) listen(win, type, event => {
+    if (event.pointerId === tap?.id) tap = null;
   }, { capture: true });
   function pressPointer(event) {
     syncEnabled();
@@ -206,12 +254,15 @@ export function createCutsceneSkip({ onSkip, isEnabled = () => true, onConsume =
     setScene(value) {
       if (destroyed) return;
       const next = value && value.token !== null && value.token !== undefined ? value : null;
-      if (!Object.is(hold.token, next?.token ?? null)) cancel('scene');
+      if (!Object.is(hold.token, next?.token ?? null)) {
+        cancel('scene');
+        submitted = false;
+      }
       scene = next; hold.setScene(next?.token ?? null); syncEnabled(); render();
     },
     tick(timestamp = win.performance.now()) {
       syncEnabled(); const token = hold.tick(timestamp); render();
-      if (token !== null) onSkip(token);
+      if (token !== null) submitSkip(token);
     },
     cancel, consumeKey, pressPointer,
     pollGamepads(pads = win.navigator.getGamepads?.() || []) {

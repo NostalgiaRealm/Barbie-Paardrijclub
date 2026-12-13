@@ -1,0 +1,27 @@
+{
+  "result": "pass",
+  "scope": "isolated browser controls fixture; no gameplay",
+  "browser": "159.0.8154.58",
+  "viewports": [
+    "800x360 DPR2",
+    "360x800 DPR2"
+  ],
+  "checks": [
+    "three simultaneous touch contacts",
+    "cancel without jump",
+    "slide to steer and change speed",
+    "native Enter-release pair",
+    "Dutch text through original ANSI character events",
+    "one-step name entry by touch and keyboard",
+    "editing an existing draft",
+    "invalid and composing names stay local",
+    "cancel and Escape produce no game input",
+    "44px targets and portrait bounds",
+    "explicit pointer/riding selection"
+  ],
+  "screenshots": [
+    "isolated-landscape.png",
+    "isolated-text-entry.png",
+    "isolated-portrait.png"
+  ]
+}

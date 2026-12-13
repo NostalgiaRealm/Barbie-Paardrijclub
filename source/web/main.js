@@ -6,7 +6,7 @@ import { GameStorage } from './storage.js';
 import { createCutsceneSkip } from './cutscene-skip.js';
 import { RING as AUDIO_RING, ringStatus, ringCursor } from '../host/audio-ring.js';
 
-const CTRL = { WAKE: 0, IN_WRITE: 1, IN_READ: 2, PAUSED: 3, FRAME: 4, STOP: 5, ANSWER: 6, PALETTE: 7, DIRTY: 8, PRESENTED: 9, SAVED: 10, SAVE_ERROR: 11 };
+const CTRL = { WAKE: 0, IN_WRITE: 1, IN_READ: 2, PAUSED: 3, FRAME: 4, STOP: 5, ANSWER: 6, PALETTE: 7, DIRTY: 8, PRESENTED: 9, SAVED: 10, SAVE_ERROR: 11, RIDING: 12 };
 const RING = 256, REC = 6;
 const SW = 640, SH = 480;
 const $ = (id) => document.getElementById(id);
@@ -32,6 +32,15 @@ const saveUi = () => saveJson(LS.ui, ui);
 let ctrl = null, ring = null, pixels = null, palette = null, worker = null;
 let running = false, paused = false, userPaused = false, ride, cutsceneSkip;
 let nativeCutscene = null;
+let controls = null;
+function syncRideMode() {
+  if (ctrl) Atomics.store(ctrl, CTRL.RIDING, Number(ride.useButtons));
+}
+function setControls(state) {
+  controls = state;
+  ride.setScene(state);
+  $('b-text').hidden = !!state && state.name === undefined;
+}
 let lastSkipResult = null;
 const isolated = typeof SharedArrayBuffer !== 'undefined' && self.crossOriginIsolated;
 
@@ -232,7 +241,7 @@ canvas.addEventListener('pointerdown', (e) => {
   }
   hideVirtualCursor();
   pointerPos = p;
-  if (locked && e.button === 0 && !activePointer && (nativeCutscene || ride.mode === 'riding')) {
+  if (locked && e.button === 0 && !activePointer && (nativeCutscene || ride.useButtons)) {
     // Pointer Lock sends every event to the canvas. Hit-test the game's HTML
     // controls at the virtual hotspot before forwarding a click to Windows.
     const r = canvas.getBoundingClientRect();
@@ -244,18 +253,32 @@ canvas.addEventListener('pointerdown', (e) => {
       return;
     }
   }
-  if (e.pointerType === 'touch' && ui.hover) { pushInput(1, p.x, p.y); activePointer = { id: e.pointerId, hover: true }; }
+  const touch = e.pointerType === 'touch';
+  if (touch) ride.setTouch(true);
+  if (activePointer) return;
+  // SignIn already focuses a new name. Sending the field click to the game
+  // as well would remove that focus when editing a nonempty name.
+  const signin = touch && !ui.hover && controls?.kind === 'signin' && e.isPrimary;
+  if (signin && controls.name !== undefined && p.x >= 156 && p.x <= 484 && p.y >= 118 && p.y <= 345) {
+    activePointer = { id: e.pointerId, field: true, x: e.clientX, y: e.clientY };
+  } else if (touch && ui.hover) { pushInput(1, p.x, p.y); activePointer = { id: e.pointerId, hover: true }; }
   else {
-    if (activePointer) return;                         // one pressing pointer at a time
     pushInput(1, p.x, p.y);                            // position first: rollover and cursor logic see the pointer arrive
     pushInput(2, p.x, p.y, btn(e));
     activePointer = { id: e.pointerId, button: btn(e) };
+    if (signin && controls.name === undefined && Math.hypot(p.x - 305, p.y - 453) <= 23) {
+      Object.assign(activePointer, { newRider: true, x: e.clientX, y: e.clientY });
+    }
   }
   if (!locked) try { canvas.setPointerCapture(e.pointerId); } catch (err) { /* not capturable */ }
 });
 canvas.addEventListener('pointermove', (e) => {
   if (!running || paused || panelOpen() || (e.pointerType === 'mouse' && (mouseSession || mouseLocked()))) return;
   if (activePointer && e.pointerId !== activePointer.id) return;
+  if (activePointer?.field || activePointer?.newRider) {
+    if (Math.hypot(e.clientX - activePointer.x, e.clientY - activePointer.y) > 14) activePointer.moved = true;
+    if (activePointer.field) return;
+  }
   if (e.pointerType === 'touch' && !activePointer) return;
   const p = toScene(e);
   pointerPos = p;
@@ -267,12 +290,17 @@ const release = (e, cancelled) => {
   if (activePointer.riding) { ride.releaseCapturedButton(cancelled); activePointer = null; return; }
   const p = e.pointerType === 'mouse' && mouseLocked() ? pointerPos : toScene(e);
   pointerPos = p;
-  if (!activePointer.hover) {
+  const { field, newRider, moved, x, y } = activePointer;
+  if (!activePointer.hover && !field) {
     if (cancelled) pushInput(6);                       // release without a click position
     else pushInput(3, p.x, p.y, activePointer.button); // also when released outside the scene: coordinates are clamped
   }
   activePointer = null;
   try { canvas.releasePointerCapture(e.pointerId); } catch (err) { /* already released */ }
+  if (!cancelled && !moved && controls?.kind === 'signin' && (newRider || (field && controls.name !== undefined)) &&
+      Math.hypot(e.clientX - x, e.clientY - y) <= 14) {
+    ride.openTextEntry(newRider ? '' : controls.name);
+  }
 };
 canvas.addEventListener('pointerup', (e) => { e.preventDefault(); release(e, false); });
 canvas.addEventListener('pointercancel', (e) => release(e, true));
@@ -589,6 +617,7 @@ window.addEventListener('blur', suspendInput);
 window.addEventListener('focus', () => { if (!userPaused) setPaused(document.hidden); });
 $('resume').addEventListener('click', e => {
   mouseSession = usesMouse(e);
+  ride.setTouch(!mouseSession);
   if (mouseSession) requestMouse();
   else { userPaused = false; setPaused(false); }
 });
@@ -692,6 +721,7 @@ async function onWorkerMessage(e) {
       break;
     case 'status': statusEl.textContent = msg.s; break;
     case 'cutscene': setCutscene(msg.scene); break;
+    case 'controls': setControls(msg.state); break;
     case 'skip-result': lastSkipResult = { token: msg.token, accepted: msg.accepted }; break;
     case 'log': if (params.has('log')) console.log('[game]', msg.s); gameLog.push(msg.s); if (gameLog.length > 400) gameLog.shift(); break;
     case 'running':
@@ -748,6 +778,8 @@ async function startGame(event) {
   $('play').disabled = true;
   stopAudio(); pendingInputs.length = 0; paused = userPaused = false;
   mouseSession = usesMouse(event);
+  setControls(null);
+  ride.setTouch(!mouseSession);
   pointerPos = { x: SW >> 1, y: SH >> 1 };
   requestMouse(); // Play supplies the gesture before any asynchronous loading.
   audioStats.submits = audioStats.seconds = audioStats.resets = 0;
@@ -755,6 +787,7 @@ async function startGame(event) {
   await prepareDirectSound();
   statusEl.textContent = 'Spel starten…';
   ctrl = new Int32Array(new SharedArrayBuffer(64 * 4));
+  syncRideMode();
   ring = new Int32Array(new SharedArrayBuffer(RING * REC * 4));
   pixels = new Uint8Array(new SharedArrayBuffer(SW * SH));
   palette = new Uint32Array(new SharedArrayBuffer(256 * 4));
@@ -787,6 +820,7 @@ async function showHelp() {
 function syncControls() {
   $('s-res').value = ui.res; $('s-scale').value = ui.scale; $('o-scale').textContent = ui.scale + '%';
   $('s-smooth').value = ui.smooth; $('s-vol').value = ui.volume; $('o-vol').textContent = ui.volume + '%';
+  ride?.updateNameHint();
   $('s-hover').checked = ui.hover; $('s-pad').value = ui.pad; $('o-pad').textContent = ui.pad + '%';
   $('b-hover').setAttribute('aria-pressed', String(ui.hover));
   applyVolume();
@@ -885,7 +919,7 @@ window.__perf = {
 };
 window.__game = { pushInput, log: gameLog, requestClose() {
   userPaused = false; setPaused(false); cancelInput(); pushInput(7);
-}, state: () => ({ running, paused, cutscene: cutsceneSkip?.state(), lastSkipResult, frame: ctrl ? Atomics.load(ctrl, CTRL.FRAME) : 0, audio: { ...audioStats, context: actx ? actx.state : 'none', time: actx ? actx.currentTime : 0,
+}, state: () => ({ running, paused, controls, cutscene: cutsceneSkip?.state(), lastSkipResult, frame: ctrl ? Atomics.load(ctrl, CTRL.FRAME) : 0, audio: { ...audioStats, context: actx ? actx.state : 'none', time: actx ? actx.currentTime : 0,
   devices: [...devices.entries()].map(([handle,device])=>({handle,sources:device.sources.size,queuedSeconds:Math.max(0,device.next-(actx?.currentTime||0))})),
   directSound: [...directSoundDevices.entries()].map(([handle,{control,format}])=>({handle,format,status:ringStatus(control),cursor:ringCursor(control),
     renderedFrames:Atomics.load(control,AUDIO_RING.RENDERED_FRAMES)>>>0,snapshotRetries:Atomics.load(control,AUDIO_RING.SNAPSHOT_RETRIES)>>>0,
@@ -916,6 +950,7 @@ if (params.has('debug')) window.__audioCapture = {
 };
 
 cutsceneSkip = createCutsceneSkip({
+  canvas,
   onSkip: (token) => { lastSkipResult = null; pushInput(9, token); },
   onConsume: releaseGameInput,
   isEnabled: () => running && !paused && !document.hidden && !ride?.textEntryOpen &&
@@ -923,7 +958,7 @@ cutsceneSkip = createCutsceneSkip({
 });
 ride = createRideControls({ pushInput, canvas, settings: ui, saveSettings: saveUi,
   isRunning: () => running && !paused && !nativeCutscene && $('settings').hidden && $('help').hidden && $('dialog').hidden,
-  onModeChange: cancelInput,
+  onModeChange: () => { cancelInput(); syncRideMode(); },
   onTextEntryChange: (open) => { if (open) { toggleSettings(false); $('help').hidden = true; } syncPanelCapture(); } });
 stage.append(ride.element);
 $('settings').insertBefore(ride.settingsElement, $('s-info'));

@@ -3,25 +3,78 @@
 .mouse-captured .ride-controls { inset: auto; top: var(--scene-top); left: var(--scene-left); width: var(--scene-width); height: var(--scene-height); }
 .ride-controls *, .ride-settings * { box-sizing: border-box; }
 .ride-pads[hidden], .ride-text-panel[hidden], .ride-help[hidden] { display: none; }
-.ride-directions, .ride-actions { position: absolute; z-index: 4; bottom: max(12px, env(safe-area-inset-bottom)); gap: 6px; display: grid; }
-.ride-directions { left: max(10px, env(safe-area-inset-left)); grid-template-columns: repeat(3, 46px); grid-template-rows: repeat(2, 46px); }
-.ride-actions { right: max(10px, env(safe-area-inset-right)); grid-template-columns: 100px; grid-template-rows: repeat(2, 46px); }
-.ride-button { pointer-events: auto; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; border: 1px solid #fff9; border-radius: 12px; color: #fff; background: #20212fd9; box-shadow: 0 2px 5px #0008; font: 600 16px/1.15 system-ui, sans-serif; padding: 4px; }
+.ride-pads { --target: clamp(44px, 13vh, 58px); --bottom: max(14px, env(safe-area-inset-bottom)); }
+.ride-directions, .ride-actions { position: absolute; z-index: 4; bottom: var(--bottom); gap: 7px; display: grid; width: clamp(110px, 15vw, 138px); }
+.ride-directions { left: max(10px, env(safe-area-inset-left)); }
+.ride-actions { right: max(10px, env(safe-area-inset-right)); grid-template-columns: repeat(2, 1fr); }
+.ride-button { height: var(--target); pointer-events: auto; touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; border: 1px solid #fff9; border-radius: 14px; color: #fff; background: #252136e8; box-shadow: 0 2px 5px #0008; font: 650 15px/1.1 system-ui, sans-serif; padding: 2px; }
 .ride-button:focus-visible, .ride-text-panel button:focus-visible, .ride-text-open:focus-visible { outline: 3px solid #ffdb85; outline-offset: 2px; }
 .ride-button[data-pressed="true"], .ride-button:active { background: #b14580; border-color: #fff; }
-.ride-left { grid-area: 2 / 1; font-size: 26px; }
-.ride-faster { grid-area: 1 / 2; font-size: 26px; }
-.ride-right { grid-area: 2 / 3; font-size: 26px; }
-.ride-slower { grid-area: 2 / 2; font-size: 26px; }
+.ride-left, .ride-right { font-size: 26px; }
+.ride-jump { grid-column: span 2; background: #90386dea; font-size: 17px; }
+.ride-speed { width: 100%; height: 9px; accent-color: var(--accent, #f39acb); }
+.ride-speed::-webkit-progress-bar { background-color: #504663; border-radius: 6px; }
+.ride-speed::-webkit-progress-value { background: var(--accent, #f39acb); border-radius: 6px; }
+@media (orientation: portrait) {
+  .ride-pads { --bottom: calc(60px + env(safe-area-inset-bottom)); --target: clamp(44px, 6.5vh, 58px); }
+}
+@media (orientation: landscape) and (max-aspect-ratio: 2/1) {
+  .ride-pads { --bottom: max(15vh, env(safe-area-inset-bottom)); }
+}
+.mouse-captured .ride-pads { --bottom: 15%; }
 .ride-settings .ride-help { font-size: 12px; line-height: 1.5; color: var(--dim, #b9c3cf); margin: 6px 0 12px; }
 .ride-settings select { min-height: 44px; }
-.ride-text-open, .ride-text-panel button { min-height: 44px; color: #fff; background: #343344; border: 1px solid #ffffff60; border-radius: 8px; padding: 8px 12px; font: 14px system-ui, sans-serif; }
-.ride-text-panel { pointer-events: auto; position: fixed; z-index: 12; top: max(10px, env(safe-area-inset-top)); left: 50%; transform: translateX(-50%); width: min(460px, calc(100vw - 24px)); max-height: calc(100dvh - 24px); overflow: auto; border: 1px solid #ffffff70; border-radius: 12px; padding: 14px; color: #fff; background: #20212ff7; box-shadow: 0 5px 30px #000a; }
-.ride-text-panel h2 { font-size: 18px; margin: 0 0 6px; }
-.ride-text-panel p { font-size: 13px; margin: 6px 0 10px; }
-.ride-text-panel input { box-sizing: border-box; width: 100%; min-height: 44px; border: 1px solid #abb4bf; border-radius: 6px; padding: 8px; background: #fff; color: #111; font: 16px system-ui, sans-serif; user-select: text; -webkit-user-select: text; }
-.ride-text-row { display: flex; flex-wrap: wrap; gap: 6px; }
-.ride-text-panel button:disabled { opacity: .5; }
-.ride-text-status { min-height: 1.3em; }
-@media (orientation: portrait) { .ride-directions, .ride-actions { bottom: max(58px, env(safe-area-inset-bottom)); } }
-@media (max-height: 300px) { .ride-directions, .ride-actions { bottom: max(4px, env(safe-area-inset-bottom)); } }
+.ride-text-open, .ride-text-panel button { touch-action: manipulation; min-height: 44px; color: #fff; background: #343344; border: 1px solid #ffffff60; border-radius: 8px; padding: 8px 12px; font: 14px system-ui, sans-serif; }
+.ride-text-panel {
+  pointer-events: auto;
+  position: fixed;
+  z-index: 12;
+  top: max(10px, env(safe-area-inset-top));
+  left: 50%;
+  transform: translateX(-50%);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto 44px;
+  column-gap: 8px;
+  width: min(410px, calc(100vw - 20px));
+  margin: 0;
+  padding: 10px;
+  color: #fff;
+  background: var(--panel, #1c232b);
+  border: 1px solid #ffffff50;
+  border-radius: 14px;
+  box-shadow: 0 4px 18px #0008;
+}
+.ride-text-panel input {
+  width: 100%;
+  min-height: 44px;
+  border: 1px solid #abb4bf;
+  border-radius: 8px;
+  padding: 8px;
+  background: #fff;
+  color: #111;
+  font: 16px system-ui, sans-serif;
+  user-select: text;
+  -webkit-user-select: text;
+}
+.ride-text-panel .ride-text-confirm { background: var(--accent, #f39acb); color: #15151c; font-weight: 650; }
+.ride-text-panel .ride-text-close { font-size: 24px; line-height: 1; background: transparent; border: 0; padding: 0; }
+.ride-text-status { grid-column: 1 / -1; margin: 8px 0 0; font-size: 14px; }
+.ride-text-status:empty { display: none; }
+.ride-name-hint {
+  position: absolute;
+  left: 50%;
+  top: calc(var(--scene-top) + var(--scene-height) * .75);
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: 90%;
+  padding: 6px 12px;
+  border-radius: 12px;
+  background: #151c25e8;
+  color: #fff;
+  text-align: center;
+  font: 600 14px/1.25 system-ui, sans-serif;
+}
+@media (orientation: portrait) {
+  .ride-name-hint { top: calc(var(--scene-top) + var(--scene-height) + 10px); }
+}
+#app:has(.ride-text-panel:not([hidden])) :is(#bar, .ride-name-hint) { visibility: hidden; }

@@ -1,6 +1,6 @@
 // Isolated original-key contract and cancellation tests; no gameplay is run.
 import assert from 'node:assert/strict';
-import { createRidingInput, createRidingGamepad, ridingAxis, encodeGameText } from '../../source/web/ride-controls.js';
+import { createRidingInput, createRidingGamepad, createTouchSpeed, ridingAxis, encodeGameText } from '../../source/web/ride-controls.js';
 
 const events = [];
 let running = true, full = false;
@@ -44,4 +44,29 @@ assert.deepEqual(encodeGameText('e\u0301'), [233], 'composition is normalized be
 assert.deepEqual(encodeGameText('€ “pony”'), [128, 32, 147, 112, 111, 110, 121, 148]);
 assert.throws(() => encodeGameText('pony 🐴'), /dit teken/);
 assert.throws(() => encodeGameText('a\nb'), /dit teken/);
+// A quick tap can be delivered in one worker poll. It lasts exactly until a
+// speed step or the fallback deadline. Releasing a held button stops repeats.
+const down = { type: 'keydown', vk: 40, scan: 80 };
+const up = { ...down, type: 'keyup' };
+const poll = createTouchSpeed();
+const race = { kind: 'race', speed: 240 }, trail = { kind: 'trail', speed: 6 };
+input.press('finger', 'slower', true);
+input.release('finger');
+assert.deepEqual(take(), [[4, 40, 0, 80, 1], [5, 40, 0, 80, 1]]);
+const tap = [{ ...down, paced: 1 }, { ...up, paced: 1 }];
+assert.deepEqual(poll(tap, race, 0), [down]);
+assert.equal(poll(null, race, 200), null);
+assert.deepEqual(poll(null, { ...race, speed: 230 }, 201), [up]);
+assert.deepEqual(poll(tap, race, 300), [down]);
+assert.deepEqual(poll(null, race, 700), [up], 'limit cannot leave the key down');
+assert.deepEqual(poll([tap[0]], trail, 800), [down]);
+assert.deepEqual(poll(null, { ...trail, speed: 5 }, 801), [up]);
+assert.equal(poll(null, trail, 999), null);
+assert.deepEqual(poll(null, trail, 1060), [down]);
+assert.deepEqual(poll([tap[1]], trail, 1061), [up]);
+assert.equal(poll(null, trail, 1500), null);
+assert.deepEqual(poll(tap, trail, 2000), [down]);
+assert.deepEqual(poll(null, { kind: 'stopped' }, 2001), [up]);
+assert.deepEqual(poll([tap[0], { ...up, paced: -1 }], trail, 2100), [down, up]);
+assert.equal(poll(null, trail, 2600), null);
 console.log(JSON.stringify({ result: 'pass', scope: 'isolated riding input adapter; no gameplay', contracts: ['original keys and WM_CHAR', 'multi-source holds', 'cancel without jump', 'disconnect/reconnect', 'deadzone hysteresis', 'input ring backpressure', 'Dutch text and composition'] }));

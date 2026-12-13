@@ -7,7 +7,7 @@ import { createHash } from 'node:crypto';
 import { chromium } from 'playwright';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
-const out = path.join(root, 'evidence/skip/ui');
+const out = path.resolve(process.env.SKIP_UI_OUT || path.join(root, 'temp_work/skip-ui'));
 await mkdir(out, { recursive: true });
 const html = `<!doctype html><html lang="nl"><meta charset="utf-8"><title>Skip control fixture</title>
 <link rel="stylesheet" href="/cutscene-skip.css"><style>
@@ -20,7 +20,10 @@ import {createCutsceneSkip} from '/cutscene-skip.js';
 window.fakePads=[];
 Object.defineProperty(navigator,'getGamepads',{value:()=>window.fakePads,configurable:true});
 const f=window.fixture={enabled:true,skipped:[],forwarded:[],consumed:[],padSuppressed:false,keydownAt:0};
-const control=f.control=createCutsceneSkip({isEnabled:()=>f.enabled,onConsume:()=>f.consumed.push(performance.now()),onSkip:token=>f.skipped.push({token,at:performance.now(),heldFor:performance.now()-f.keydownAt})});
+const canvas=document.getElementById('original');
+f.nativeTaps=0;
+canvas.addEventListener('pointerdown',()=>f.nativeTaps++);
+const control=f.control=createCutsceneSkip({canvas,isEnabled:()=>f.enabled,onConsume:()=>f.consumed.push(performance.now()),onSkip:token=>f.skipped.push({token,at:performance.now(),heldFor:performance.now()-f.keydownAt})});
 f.scene=token=>control.setScene(token===null?null:{token,label:'Filmpje'});
 for(const type of ['keydown','keyup'])window.addEventListener(type,event=>{if(type==='keydown'&&event.code==='KeyE'&&!event.repeat)f.keydownAt=performance.now();if(!control.consumeKey(event))f.forwarded.push({type,code:event.code,repeat:event.repeat,target:event.target.id,ctrl:event.ctrlKey,meta:event.metaKey})});
 document.querySelector('#pause').onclick=()=>{f.enabled=false;control.cancel('pause')};
@@ -77,22 +80,39 @@ try {
   await page.locator('#original').focus(); await page.keyboard.down('Control'); await page.keyboard.press('e'); await page.keyboard.up('Control');
   check('Ctrl+E is not consumed as skip', (await state()).forwarded.some(event => event.code === 'KeyE' && event.ctrl));
   // Use Chromium's real touch injection, which generates pointer capture/cancel events.
-  const cdp = await context.newCDPSession(page); await cdp.send('Emulation.setTouchEmulationEnabled', { enabled: true, maxTouchPoints: 1 });
+  const cdp = await context.newCDPSession(page); await cdp.send('Emulation.setTouchEmulationEnabled', { enabled: true, maxTouchPoints: 2 });
   await setScene('touch');
   const box = await page.locator('.cutscene-skip-button').boundingBox();
   const touchPoint = { x: box.x + box.width / 2, y: box.y + box.height / 2, id: 1, radiusX: 2, radiusY: 2, force: 1 };
-  const touch = type => cdp.send('Input.dispatchTouchEvent', { type, touchPoints: type === 'touchStart' ? [touchPoint] : [] });
-  await touch('touchStart'); await page.waitForTimeout(600); current = await state();
-  check('real touch starts hold progress', current.progress > .15 && current.skipped.length === 3, current.progress);
-  await page.screenshot({ path: path.join(out, 'touch-progress.png') });
-  await touch('touchCancel'); await page.waitForTimeout(50);
-  check('touch cancellation resets progress', (await state()).progress === 0);
-  await touch('touchStart'); await page.waitForTimeout(2150);
-  check('real touch hold skips once', (await state()).skipped.length === 4);
-  await setScene('touch-next'); await page.waitForTimeout(2100);
-  check('held touch does not carry into following scene', (await state()).skipped.length === 4);
-  await touch('touchEnd'); await touch('touchStart'); await page.waitForTimeout(2150); await touch('touchEnd');
-  check('new touch after release can skip again', (await state()).skipped.length === 5);
+  const screenPoint = { x: 120, y: 170, id: 1 };
+  const touch = (type, ...touchPoints) => cdp.send('Input.dispatchTouchEvent', { type, touchPoints });
+  const tap = async point => { await touch('touchStart', point); await touch('touchEnd'); };
+  await tap(touchPoint);
+  check('quick touch on skip button requests the current scene', (await state()).skipped[3]?.token === 'touch');
+  check('touch prompt advertises a tap without a hold timer', (await page.locator('.cutscene-skip-button').innerText()).includes('Tik op het scherm'));
+  await tap(screenPoint);
+  check('second tap while the worker is still ending the same scene is consumed', (await state()).skipped.length === 4);
+  await setScene('touch-cancel');
+  await touch('touchStart', screenPoint); await touch('touchCancel');
+  await touch('touchStart', screenPoint); await touch('touchMove', { ...screenPoint, x: 240 });
+  await touch('touchMove', screenPoint); await touch('touchEnd');
+  await touch('touchStart', screenPoint);
+  await touch('touchStart', screenPoint, { x: 360, y: 170, id: 2 }); await touch('touchEnd');
+  check('cancelled touch, swipe and two-finger gesture leave the scene running', (await state()).skipped.length === 4);
+  await touch('touchStart', screenPoint); await setScene('touch-next'); await touch('touchEnd');
+  check('release after a scene transition cannot skip the following scene', (await state()).skipped.length === 4);
+  await touch('touchStart', screenPoint);
+  await page.evaluate(() => fixture.control.cancel('pause')); await touch('touchEnd');
+  check('pause cancels a pending tap', (await state()).skipped.length === 4);
+  const name = await page.locator('#name').boundingBox();
+  await tap({ x: name.x + 8, y: name.y + 8, id: 1 });
+  check('a touch outside the game can focus a text field without skipping', (await state()).skipped.length === 4 &&
+    await page.evaluate(() => document.activeElement.id === 'name'));
+  await tap(screenPoint);
+  check('one tap anywhere on the game screen skips the new scene', (await state()).skipped[4]?.token === 'touch-next');
+  check('skip touches never send a native mouse press', await page.evaluate(() => fixture.nativeTaps === 0));
+  await setScene(null); await tap(screenPoint);
+  check('ordinary gameplay still receives a touch press', await page.evaluate(() => fixture.nativeTaps === 1));
   await cdp.send('Emulation.setTouchEmulationEnabled', { enabled: false });
   await setScene(null);
   const pad = pressed => page.evaluate(down => { fakePads = [{ index: 0, id: 'skip-ui-test', connected: true, mapping: 'standard', buttons: Array.from({length:17},(_,i)=>({pressed:i===2&&down,value:i===2&&down?1:0})), axes:[0,0,0,0] }]; }, pressed);
@@ -112,6 +132,7 @@ try {
     check(`consumed ${key} repeat and release cannot leak after button hides`, !(await state()).forwarded.some(event => event.code === key));
   }
   await cdp.send('Emulation.setTouchEmulationEnabled', { enabled: true, maxTouchPoints: 1 });
+  await tap(screenPoint);
   await setScene('layout');
   for (const [name, width, height] of [['landscape', 800, 360], ['portrait', 360, 800]]) {
     await page.setViewportSize({ width, height }); await page.waitForTimeout(80);

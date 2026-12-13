@@ -14,11 +14,19 @@ The browser favicon and desktop applications use the original disc/executable ar
 
 Click **Spelen** to capture the mouse in the browser or desktop app. The cursor stays inside the original 640×480 play area, including between clicks and during drags. Press **Esc** to pause and use the toolbar. Switching windows also pauses mouse play. Click **Verder spelen** to resume and capture the mouse again.
 
+## Touch controls in the current source
+
+Tap a new rider’s card to type a name. Choose **Klaar** or press Enter, then tap the house to continue. Tap the card again to edit.
+
+The riding buttons appear automatically on touchscreens. Tap **Sneller** or **Langzamer** for a small speed change, or hold to keep changing speed. The bar shows the game’s current speed. Release **Spring** to jump. On trails you can also steer, **Stop** and resume with **Verder**. The original riding preference is preserved. See [Riding controls](docs/riding-controls.md).
+
+During a skippable video or spoken introduction, tap once on the play area. A swipe or cancelled touch leaves the scene playing. These mobile changes are in the development build. The published 1.0.3 packages retain the two-second hold on touch.
+
 ## Skipping scenes and videos
 
 The 1.0.1 update uses the RedCat Spookkasteel hold method: hold **E**, controller **X / □** (standard button 2), or the on-screen **Overslaan · 2 s** button continuously for two seconds. The ring shows progress. Releasing early cancels the hold; release all skip controls before starting another hold in the next scene. Pausing, losing focus or opening a panel also cancels progress.
 
-Skipping covers finite videos and logos, the scripted YardIntro, credits and the first tackroom tour (TackTour). Ambient loops, interactive animations and ordinary gameplay dialogue are excluded. The same controls apply to browser and desktop builds. Focused hold/UI and native completion checks are recorded under `evidence/skip/`. Local and public browser checks passed the three logos, intro video, YardIntro and TackTour, then the selected race, return and normal quit; the public 57-second audio recording decoded successfully. Desktop package and focused Linux skip checks are under `evidence/native/1.0.1/`. These checks do not constitute another full-game audio audit, calibrated 8× performance run, or Windows/macOS gameplay run.
+Skipping covers finite videos and logos, the scripted YardIntro, credits and the first tackroom tour (TackTour). Ambient loops, interactive animations and ordinary gameplay dialogue are excluded. The same scenes qualify on the web and desktop. Focused hold/UI and native completion checks are recorded under `evidence/skip/`. Local and public browser checks passed the three logos, intro video, YardIntro and TackTour, then the selected race, return and normal quit; the public 57-second audio recording decoded successfully. Desktop package and focused Linux skip checks are under `evidence/native/1.0.1/`. These checks do not constitute another full-game audio audit, calibrated 8× performance run, or Windows/macOS gameplay run.
 
 ## Original media and installation
 
@@ -78,6 +86,8 @@ Focused development checks:
 ```bash
 node tools/tests/graphics-host.mjs
 node tools/tests/riding-controls.mjs
+node tools/tests/native-riding-controls.mjs
+node tools/tests/riding-controls-browser.mjs
 node tools/tests/mouse-capture-browser.mjs
 node tools/tests/shell-host.mjs
 node tools/tests/eh-native.mjs

@@ -164,6 +164,29 @@ try {
   }
   put(app + 0xec, realScene);
   report.checks.push('Remaining exact foreground class/filename mappings and fullscreen finite completion; gameplay decoder names rejected');
+  // A tap can arrive while 0044b3c0 is still entering the courtyard. Exercise
+  // the original yard receiver against a controlled active Intro script.
+  const yard = host.heap.alloc(0x208, true), script = host.heap.alloc(0x70, true);
+  const tree = host.heap.alloc(24, true), entry = host.heap.alloc(24, true);
+  const oldTree = word(0x80a2e8), oldIntro = word(0x806020), pending = (app + 0xf8) >>> 1;
+  const oldPending = m.u16[pending], yardDestinations = [];
+  put(yard, 0x7f42bc); put(yard + 0x90, app); put(yard + 0x1b8, app);
+  put(script, 0x7f4920); put(script + 0x20, yard); put(script + 0x24, app); put(script + 0x34, 1);
+  put(tree + 4, entry); put(entry + 16, str('Intro')); put(entry + 20, script);
+  put(0x80a2e8, tree); put(0x806020, 1); put(app + 0xec, yard);
+  put(transitionSlot, m.makeThunk('skip-test-yard-destination', 8, esp => {
+    yardDestinations.push(m.cstr(word(esp + 4))); return 0;
+  }));
+  m.u16[pending] = 1;
+  host.cutscene.pump(host.cutscene.poll().token);
+  host.cutscene.pump();
+  assert.deepEqual(yardDestinations, [], 'an early tap waits for the current transition to finish');
+  m.u16[pending] = 0;
+  host.cutscene.pump(); host.cutscene.pump();
+  assert.deepEqual(yardDestinations, ['stable'], 'the original yard callback runs once after activation');
+  put(transitionSlot, transition); put(app + 0xec, realScene); m.u16[pending] = oldPending;
+  put(0x80a2e8, oldTree); put(0x806020, oldIntro); host.cutscene.poll();
+  report.checks.push('A tap during yard activation reaches the original stable transition once');
   // Actual credits constructor and authored script. Observe its final exit slot
   // so this fixture can assert ScriptEnded without shutting down the test runner.
   const creditsName = str('credits'), prefix = str('D:\\Resources\\'), archiveName = str('credits.omt');
@@ -255,6 +278,6 @@ try {
 }
 report.timeMs = time();
 report.wasmSha256 = createHash('sha256').update(fs.readFileSync(path.join(root, 'public/game/barbie.wasm'))).digest('hex');
-const destination = path.join(root, 'evidence/skip/native.json');
+const destination = process.env.SKIP_NATIVE_OUT || path.join(root, 'evidence/skip/native.json');
 fs.mkdirSync(path.dirname(destination), { recursive: true }); fs.writeFileSync(destination, JSON.stringify(report, null, 2) + '\n');
 console.log(JSON.stringify(report, null, 2));

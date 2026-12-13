@@ -31,12 +31,20 @@
 .cutscene-skip-track { stroke: #ffffff40; }
 .cutscene-skip-fill { stroke: #fff; stroke-dasharray: 100; stroke-dashoffset: 100; stroke-linecap: round; }
 .cutscene-skip-circle b { font-size: 11px; font-weight: 650; }
-@media (pointer: coarse) {
-  .cutscene-skip-key { display: none; }
-  .cutscene-skip:not([data-controller="true"]) .cutscene-skip-circle b { visibility: hidden; }
-  .cutscene-skip-button { min-height: 56px; }
+.cutscene-skip[data-tap="true"] .cutscene-skip-key,
+.cutscene-skip[data-tap="true"] .cutscene-skip-circle { display: none; }
+.cutscene-skip[data-tap="true"] .cutscene-skip-button {
+  min-height: 46px; max-width: 100%; padding: 8px 16px; text-wrap: balance;
 }
 @media (max-width: 420px) {
   .cutscene-skip { right: max(52px, calc(env(safe-area-inset-right) + 52px)); }
   .cutscene-skip-button { gap: 6px; padding-left: 11px; }
+}
+/* Use the space outside the picture on phones with wide letterboxing. */
+@media (orientation: portrait) {
+  .cutscene-skip[data-tap="true"] { left: 50%; right: auto; width: max-content; max-width: calc(100vw - 96px); transform: translateX(-50%); }
+}
+@media (min-aspect-ratio: 2/1) and (min-width: 740px) {
+  .cutscene-skip[data-tap="true"] { right: auto; left: max(10px, env(safe-area-inset-left)); width: calc(var(--scene-left, 164px) - 20px); }
+  .cutscene-skip[data-tap="true"] .cutscene-skip-button { border-radius: 16px; padding: 10px; }
 }

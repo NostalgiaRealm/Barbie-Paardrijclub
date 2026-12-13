@@ -1,6 +1,6 @@
 # Continuation guide
 
-Current release **1.0.2** uses `release-memory/` (website `20261209T233702Z`) and `native-builds/1.0.2/`. See `evidence/hosting/memory-update/` and `evidence/native/1.0.2/`. The immutable 1.0.1 release is the rollback target.
+The desktop pin is **1.0.3** in `desktop/release.json` and uses `release-mouse-capture/`. Mobile controls in the working source are newer than that frozen snapshot. Run `npm run build` and serve the local site to test them. See [Riding controls](riding-controls.md) for native input checks.
 
 Performance interpretation correction: 59.99 is canvas presentations/s with repeated pictures. Original game animation remains about 10–12 new pictures/s; 30 unique gameplay frames/s has not been demonstrated. Read `docs/performance-validation.md` before reusing the historical overall completion claim. The icon request and original version 1.0.0 Windows, Linux and macOS packages are complete. The version 1.0.1 cutscene/video skip update is published and browser-verified; all six updated desktop builds and their bounded acceptance checks are complete. The desktop shell embeds the offline Wasm game and keeps its original timing. Use `assets/icons/manifest.json`, `desktop/icons/manifest.json` and `docs/app-icon.md`; larger desktop icons are explicit nearest-neighbor enlargements of the original art.
 
@@ -10,7 +10,7 @@ Version 1.0.1 has six completed artifacts in `native-builds/1.0.1/`; all six 1.0
 
 Read `docs/request.txt`, `PLAN.md`, and the current separate decompilation coverage first. Full decompilation was completed before browser implementation. Previous public release `20261113T235712Z` is frozen in `release-skip/`: 416 runtime files, 645,468,475 bytes, manifest SHA-256 `0cf0ecd2e7f58fbfe695d4c6405a45a5e4d8ba0144e98776dc2bd1c9320e935f`. Its public integrity and actual sandboxed browser checks passed, recorded in `evidence/hosting/skip-update/`. The retained original-icon update `20261113T210724Z` is now the remote rollback target; the older full-runtime release remains retained, not the current rollback target. Historical unchanged-runtime and audio/performance results must not be relabeled as new skip-release tests. Retain the performance correction and limits on unplayed activities and physical-device coverage.
 
-The skip update follows RedCat Spookkasteel's continuous two-second hold: E, controller X/□ (standard button 2), or the touch **Overslaan · 2 s** button. Early release cancels progress; all skip inputs must be released before another scene can be skipped. Pause, focus loss, panels and scene changes also cancel progress. The host identifies finite movies/logos and the specific YardIntro, credits and TackTour sequences; do not extend eligibility to ambient loops, interactive animations or ordinary dialogue. TackTour is a blocking first-entry tutorial, not a generic voice-over. Keep completion, queued audio and original saved state coherent. The reference project remains read-only.
+On touch, a single tap on the canvas or skip button requests completion. A drag, second finger, pause or scene change cancels the gesture. Keyboard E, controller X/□ and mouse still use the continuous two-second hold. The host identifies finite movies/logos and the specific YardIntro, credits and TackTour sequences; do not extend eligibility to ambient loops, interactive animations or ordinary dialogue. TackTour is a blocking first-entry tutorial, not a generic voice-over. Keep completion, queued audio and original saved state coherent. The reference project remains read-only.
 
 Focused tests are `tools/tests/cutscene-skip.mjs`, `cutscene-skip-browser.mjs` and `native-cutscene-skip.mjs`; evidence is under `evidence/skip/`. Both local and public browser flows passed the three logo holds, intro, YardIntro and TackTour, then selected race completion, stable return and Stoppen. The public 57-second audio capture decoded successfully; the actual sandboxed Chrome report has zero errors. See `evidence/hosting/skip-update/browser.json`, `audio-decode.log` and the public aggregate `completion.json`. Desktop acceptance is separately bounded above. Do not claim another full-game audio audit, calibrated 8× performance run, or actual Windows/macOS gameplay run from these focused tests.
 
@@ -21,7 +21,7 @@ Focused tests are `tools/tests/cutscene-skip.mjs`, `cutscene-skip-browser.mjs` a
 | `wine-prefix/` | Dedicated original installation and a separate `C:\ReferenceBarbie` reference copy |
 | `source/host/` | Maintained OS bridge: machine/allocator/files/registry, User32 input/windows, GDI/DirectDraw, native scheduling, WinMM/DirectSound and exception bridge |
 | `source/web/` | Maintained browser page/worker, touch/gamepad input, settings, IndexedDB binary-save persistence (`storage.js`), audio output and presentation |
-| `source/web/cutscene-skip.js`, `source/web/cutscene-skip.css`, `source/host/cutscene-skip.js` | Shared hold UI and narrow original-native movie/script eligibility and completion; preserve input release barriers and original cleanup |
+| `source/web/cutscene-skip.js`, `source/web/cutscene-skip.css`, `source/host/cutscene-skip.js` | Touch and hold UI and narrow original-native movie/script eligibility and completion; preserve input release barriers and original cleanup |
 | `source/host/audio-ring.js`, `source/web/directsound-worklet.js` | Atomic native buffer mirror/commands and independent realtime DirectSound reader; preserve hardware-owned cursor/completion semantics |
 | `tools/recomp/` | Maintained static x86→Wasm compiler and independent original instruction/ABI evidence checks |
 | `public/game/` | Generated Wasm, metadata and code map; rebuild rather than editing |
@@ -30,7 +30,7 @@ Focused tests are `tools/tests/cutscene-skip.mjs`, `cutscene-skip-browser.mjs` a
 | `desktop/icons/` | Derived desktop ICO/ICNS/Linux PNGs, explicit nearest-neighbor enlargement generator and bound provenance manifest |
 | `electron/` | Offline desktop shell, stable custom origin, secure local file protocol and original save-aware close behavior |
 | `electron-builder.json`, `tools/native/` | Desktop packaging, frozen-runtime verification, macOS ad-hoc signing and focused desktop checks |
-| `desktop/release.json` | Desktop version and frozen release selection; 1.0.2 / `release-memory`, bound to the final 416-file manifest |
+| `desktop/release.json` | Desktop version and frozen release selection for 1.0.3 in `release-mouse-capture/`, bound to the 416-file manifest |
 | `native-builds/1.0.0/` | Retained original desktop packages and their integrity/signing reports/checksums; do not overwrite |
 | `native-builds/1.0.1/` | Six completed desktop packages, artifact hashes and checksums; package integrity and focused Linux skip acceptance passed |
 | `evidence/native/` | Actual desktop observations and separate Linux/Wine/platform validation limits; never include test profiles in an application |

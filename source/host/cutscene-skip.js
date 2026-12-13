@@ -1,7 +1,7 @@
 // Explicit, cooperative completion of the original foreground movie owners.
 // Offsets and native completion paths are tied to the verified BRC image; see
 // docs/skip-native-evidence.md. Never classify a decoder alone as a cutscene.
-const BRC_SHA256 = '8ee045a381892bb0d9777b55aacd5e5894ef8110fad609204d6450d70e604782';
+import { gameMemory, trailClasses } from './game-scene.js';
 const MOVIE = 0x7f45f0, FULLSCREEN = 0x7f1d54, TIMER = 0x7f3ac4;
 const owners = new Map([
   [0x7f204c, { name: 'Introductie', offset: 0x1c4, files: /^intro\.smk$/i }],
@@ -12,7 +12,7 @@ const owners = new Map([
   [0x7f39d4, { name: 'Paard voeren', offset: 0x268, fullscreen: true, feeding: true }],
 ]);
 // These seven trail subclasses share the exact +780 foreground drink owner.
-for (const vtable of [0x7f0780, 0x7f0990, 0x7f0a98, 0x7f0ca8, 0x7f0ba0, 0x7f0888, 0x7f0db0])
+for (const vtable of trailClasses)
   owners.set(vtable, { name: 'Paard laten drinken', offset: 0x780, drinking: true, files: /^drink(pal|wht|pnt|dpl)\.smk$/i });
 const logos = new Map([
   [0x7f2288, { name: 'Mattel', offset: 0xcc, callback: 0x40a1a0 }],
@@ -26,17 +26,12 @@ const scripts = new Map([
 const TACK_TOUR = { name: 'Uitleg van de zadelkamer', tour: true };
 
 export function installCutsceneSkip(m, host) {
-  const module = m.meta?.modules?.find(x => (x.file || '').split(/[\\/]/).at(-1).toLowerCase() === 'brc.exe');
-  const delta = module ? module.base - module.preferredBase : NaN;
-  if (module?.sha256 !== BRC_SHA256 || !Number.isInteger(delta) || (module.delta !== undefined && module.delta !== delta)) {
-    host.cutscene = { poll: () => null, request: () => false };
+  const memory = gameMemory(m);
+  if (!memory) {
+    host.cutscene = { poll: () => null, request: () => false, pump: () => {} };
     return;
   }
-  const loaded = p => (p + delta) >>> 0;
-  const original = p => (p - delta) >>> 0;
-  const valid = (p, n = 4) => Number.isInteger(p) && p >= 0x10000 && p + n <= m.u8.length;
-  const word = p => valid(p) ? m.view.getUint32(p, true) : 0;
-  const short = p => valid(p, 2) ? m.view.getUint16(p, true) : 0;
+  const { loaded, original, valid, word, short } = memory;
   function filename(p) {
     if (!valid(p)) return null;
     let s = '';
@@ -220,6 +215,22 @@ export function installCutsceneSkip(m, host) {
     }
     return true;
   }
-  host.cutscene = { poll, request };
+  // The yard intro can already be visible during scene initialization.
+  // 0044b3c0 clears app+f8 after activation, which would erase an early
+  // request to enter the stable. Keep only the token until the next safe
+  // input pump. request() revalidates it before running the native callback.
+  let pending = null;
+  function pump(token = pending) {
+    poll();
+    if (token === null) return;
+    if (current?.token === token && current.spec.yard && short(current.app + 0xf8)) {
+      pending = token;
+      return;
+    }
+    if (pending === token) pending = null;
+    const accepted = request(token);
+    host.cutsceneResult?.({ token, accepted });
+  }
+  host.cutscene = { poll, request, pump };
   host.addAsyncSource?.({ poll, nextDue: () => Infinity });
 }
