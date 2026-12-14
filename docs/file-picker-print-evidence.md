@@ -38,4 +38,12 @@ The actual Barbie entry is `0044eb00`, called by the bitmap print function `0044
 
 At `0044eb29`, Barbie passes a byte-packed 66-byte `PRINTDLG` with flags `0x500` (`PD_RETURNDEFAULT | PD_RETURNDC`). It frees `hDevNames`, locks `hDevMode`, writes landscape value 2 to the short at `DEVMODE+44`, invokes `ResetDCA` at `0044eb5e`, unlocks/frees `hDevMode`, and returns the DC. Its caller handles a null DC.
 
-The existing host contract supplies the browser printer's DEVMODE/DEVNAMES and DC; `ResetDCA` changes the print surface to landscape 3150×2400, and `EndPage` passes the rendered page to browser printing. The `user32.js` comment mentioning Maisy's `Bitmap.r32` addresses is inherited provenance, not Barbie's call-site evidence. The exact Barbie addresses above replace that explanation in documentation. Source comments and runtime bytes were left unchanged to preserve the current validation bindings. This source check is not a claim of a new print-output observation.
+The host supplies the browser printer's DEVMODE/DEVNAMES and DC. `ResetDCA` changes the print surface to landscape 3150×2400, and `EndPage` passes the rendered page to browser printing. The `user32.js` comment mentioning Maisy's `Bitmap.r32` addresses records the adapter's origin. The addresses above identify Barbie’s own print calls.
+
+## Print preview colors
+
+The [GDI host](../source/host/gdi32.js) stores each printer pixel in BGRA byte order. The [browser worker](../source/web/worker.js) swaps red and blue in the copy it transfers to the page. This preserves the printer surface and supplies the RGBA bytes that [ImageData](../source/web/main.js) consumes when creating the PNG for print preview.
+
+With the local build running, use `node tools/tests/print-preview-browser.mjs` for Playwright Firefox or add `--chrome` for Chrome. Install the matching Firefox with `npx playwright install firefox` if needed. Set `GAME_URL` to test a different local server. The [test](../tools/tests/print-preview-browser.mjs) calls the compiled function at `0044e690` with a small indexed bitmap and reads back the PNG in the print frame. It verifies the page dimensions, primary colors, two mixed colors, black and the white margin. It intercepts the print call before any job goes to a printer.
+
+The [local checks](../evidence/browser/print-preview/verification.json) also covered the actual club book and a framed photograph. In Firefox’s print dialog the book artwork changed from purple to the same pink as the game. The in-game screenshots stayed identical. The photograph’s blue ribbon also matched the original frame.

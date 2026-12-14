@@ -1,0 +1,200 @@
+{
+  "scope": "Local browser checks only. The system printer was not used.",
+  "baseline": {
+    "release": "20261213T152255Z",
+    "workerSha256": "4d537417e4461b098336419940e7259bbce402bdc692cd18a2a3c4abcc0e882e"
+  },
+  "workerSha256": "139d22d5a723e62ec7d8e5231990e7b3e1059f7f9c1d56d1155b57bee830a61a",
+  "colorChart": {
+    "test": "tools/tests/print-preview-browser.mjs",
+    "before": {
+      "browser": "firefox",
+      "version": "159.0",
+      "width": 3150,
+      "height": 2400,
+      "pixels": [
+        [
+          0,
+          0,
+          255,
+          255
+        ],
+        [
+          0,
+          255,
+          0,
+          255
+        ],
+        [
+          255,
+          0,
+          0,
+          255
+        ],
+        [
+          50,
+          139,
+          215,
+          255
+        ],
+        [
+          41,
+          36,
+          33,
+          255
+        ],
+        [
+          0,
+          0,
+          0,
+          255
+        ],
+        [
+          255,
+          255,
+          255,
+          255
+        ]
+      ]
+    },
+    "after": [
+      {
+        "browser": "firefox",
+        "version": "159.0",
+        "width": 3150,
+        "height": 2400,
+        "pixels": [
+          [
+            255,
+            0,
+            0,
+            255
+          ],
+          [
+            0,
+            255,
+            0,
+            255
+          ],
+          [
+            0,
+            0,
+            255,
+            255
+          ],
+          [
+            215,
+            139,
+            50,
+            255
+          ],
+          [
+            33,
+            36,
+            41,
+            255
+          ],
+          [
+            0,
+            0,
+            0,
+            255
+          ],
+          [
+            255,
+            255,
+            255,
+            255
+          ]
+        ]
+      },
+      {
+        "browser": "chromium",
+        "version": "159.0.8154.58",
+        "width": 3150,
+        "height": 2400,
+        "pixels": [
+          [
+            255,
+            0,
+            0,
+            255
+          ],
+          [
+            0,
+            255,
+            0,
+            255
+          ],
+          [
+            0,
+            0,
+            255,
+            255
+          ],
+          [
+            215,
+            139,
+            50,
+            255
+          ],
+          [
+            33,
+            36,
+            41,
+            255
+          ],
+          [
+            0,
+            0,
+            0,
+            255
+          ],
+          [
+            255,
+            255,
+            255,
+            255
+          ]
+        ]
+      }
+    ]
+  },
+  "firefoxDialog": {
+    "version": "159.0",
+    "page": "Club book",
+    "inGameScreenshotSha256BothRuns": "c0a4657a36755da5955becc75209f632239eb050fe590966212a36a2542b1d14",
+    "observation": "The print preview showed purple artwork before the fix and pink artwork matching the game after it."
+  },
+  "firefoxImageChecks": {
+    "version": "146.0.1",
+    "book": {
+      "page": "Barbie® Paardrijclub",
+      "exactPrintURL": true,
+      "width": 3150,
+      "height": 2400,
+      "comparedBytes": 30240000,
+      "incorrectBytes": 0
+    },
+    "photo": {
+      "page": "Barbie® Paardrijclub",
+      "exactPrintURL": true,
+      "width": 3150,
+      "height": 2400,
+      "comparedBytes": 30240000,
+      "incorrectBytes": 0
+    },
+    "bookPixelsMatchingAfterRedBlueSwap": 7560000,
+    "bookAccent": {
+      "screen": "#CA0E74",
+      "before": "#740ECA",
+      "after": "#CA0E74"
+    },
+    "photoRibbon": {
+      "screen": "#1100FF",
+      "before": "#FF0011",
+      "after": "#1100FF"
+    },
+    "limit": "The animated scene differs between photos. The ribbon comparison uses the static frame."
+  }
+}

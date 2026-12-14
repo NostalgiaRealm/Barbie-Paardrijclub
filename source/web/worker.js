@@ -224,7 +224,16 @@ async function start(init) {
     beep: () => post({ t: 'beep' }),
     showHelp: (file) => post({ t: 'help', file }),
     canPrint: () => true,
-    printPage: (s, name, n) => { const rgba = s.data.slice(); post({ t: 'print', w: s.w, h: s.h, rgba, name, n }, [rgba.buffer]); },
+    printPage: (s, name, n) => {
+      // GDI stores BGRA. Swap red and blue on the transferable copy for ImageData.
+      const rgba = s.data.slice();
+      for (let i = 0; i < rgba.length; i += 4) {
+        const blue = rgba[i];
+        rgba[i] = rgba[i + 2];
+        rgba[i + 2] = blue;
+      }
+      post({ t: 'print', w: s.w, h: s.h, rgba, name, n }, [rgba.buffer]);
+    },
     showDialog: (spec) => post({ t: 'dialog', spec }),
     hideDialog: (hwnd) => post({ t: 'dialog', close: hwnd }),
     notice: (kind, message) => post({ t: 'notice', kind, message }),
