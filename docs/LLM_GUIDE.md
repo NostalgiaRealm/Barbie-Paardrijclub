@@ -1,6 +1,6 @@
 # Continuation guide
 
-The website and desktop version **1.0.4** use `20261213T152255Z` from `release-mobile-controls/`. The previous web release `20261212T102832Z` in `release-mouse-capture/` is the rollback target. Run `npm run build` and serve the local site to test the mobile changes. See [Riding controls](riding-controls.md) for native input checks and [Hosting](hosting.md) for public verification.
+The website uses `20261214T002038Z` from `release-print-preview/`. Desktop version **1.0.4** and the website rollback use `20261213T152255Z` from `release-mobile-controls/`. Run `npm run build` and serve the local site to check [print preview colors](file-picker-print-evidence.md#print-preview-colors). See [Riding controls](riding-controls.md) for native input checks and [Hosting](hosting.md) for public verification.
 
 Performance interpretation correction: 59.99 is canvas presentations/s with repeated pictures. Original game animation remains about 10–12 new pictures/s; 30 unique gameplay frames/s has not been demonstrated. Read `docs/performance-validation.md` before reusing the historical overall completion claim. The icon request and original version 1.0.0 Windows, Linux and macOS packages are complete. The version 1.0.1 cutscene/video skip update is published and browser-verified; all six updated desktop builds and their bounded acceptance checks are complete. The desktop shell embeds the offline Wasm game and keeps its original timing. Use `assets/icons/manifest.json`, `desktop/icons/manifest.json` and `docs/app-icon.md`; larger desktop icons are explicit nearest-neighbor enlargements of the original art.
 
@@ -49,8 +49,10 @@ Focused tests are `tools/tests/cutscene-skip.mjs`, `cutscene-skip-browser.mjs` a
 | `release-icon/` | Retained original-icon update,413 files,`20261113T210724Z`; earlier icon release |
 | `release-skip/` | 1.0.1 skip release, 416 files, `20261113T235712Z` |
 | `release-memory/` | 1.0.2 memory release, 416 files, `20261209T233702Z` |
-| `release-mouse-capture/` | 1.0.3 desktop runtime and website rollback, 416 files, `20261212T102832Z` |
-| `release-mobile-controls/` | Website and 1.0.4 desktop runtime, 417 files, `20261213T152255Z` |
+| `release-mouse-capture/` | 1.0.3 desktop runtime, 416 files, `20261212T102832Z` |
+| `release-mobile-controls/` | 1.0.4 desktop runtime and website rollback, 417 files, `20261213T152255Z` |
+| `release-print-preview/` | Website print color update, 417 files, `20261214T002038Z` |
+| `evidence/hosting/print-preview/` | Print color checks, release comparison, deployment and public verification |
 | `evidence/hosting/icon-update/` | Historical icon-update gates, unchanged-runtime proof, publication/public-byte checks and real browser favicon decode |
 | `evidence/hosting/skip-update/` | 1.0.1 release gates, upload/publication, all public bytes and actual sandboxed Chrome skip/race/audio acceptance |
 | `evidence/hosting/mobile-controls/` | Mobile release checks, publication, public file verification and Chrome touch tests |

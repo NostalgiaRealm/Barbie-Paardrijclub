@@ -1,0 +1,132 @@
+{
+  "status": "passed",
+  "manifestSha256": "668e76f5c5f09f6c527ec5853f5633b4886cf16f6ed7cba789e7f8ad245caa02",
+  "printTests": [
+    {
+      "browser": "firefox",
+      "version": "159.0",
+      "width": 3150,
+      "height": 2400,
+      "pixels": [
+        [
+          255,
+          0,
+          0,
+          255
+        ],
+        [
+          0,
+          255,
+          0,
+          255
+        ],
+        [
+          0,
+          0,
+          255,
+          255
+        ],
+        [
+          215,
+          139,
+          50,
+          255
+        ],
+        [
+          33,
+          36,
+          41,
+          255
+        ],
+        [
+          0,
+          0,
+          0,
+          255
+        ],
+        [
+          255,
+          255,
+          255,
+          255
+        ]
+      ]
+    },
+    {
+      "browser": "chromium",
+      "version": "159.0.8154.58",
+      "width": 3150,
+      "height": 2400,
+      "pixels": [
+        [
+          255,
+          0,
+          0,
+          255
+        ],
+        [
+          0,
+          255,
+          0,
+          255
+        ],
+        [
+          0,
+          0,
+          255,
+          255
+        ],
+        [
+          215,
+          139,
+          50,
+          255
+        ],
+        [
+          33,
+          36,
+          41,
+          255
+        ],
+        [
+          0,
+          0,
+          0,
+          255
+        ],
+        [
+          255,
+          255,
+          255,
+          255
+        ]
+      ]
+    }
+  ],
+  "graphics": {
+    "result": "pass",
+    "staticImports": 53,
+    "assertions": "native COM stack cleanup; enumeration; flip ownership; palette mutation; DC leases, reacquisition, and disposal; pitch; keyed copies; GetDIBits; printer cancellation",
+    "sharedThunks": 111,
+    "stats": {
+      "flips": 1,
+      "copies": 1,
+      "fills": 0,
+      "locks": 4,
+      "dcAcquires": 3,
+      "paletteUpdates": 2,
+      "statusPolls": 1,
+      "unsupported": []
+    }
+  },
+  "tools": [
+    {
+      "path": "tools/tests/print-preview-browser.mjs",
+      "sha256": "5fd5458afc0735711435202f6e5ed3d97883460cf3deb9f9c9f0235d6de313c4"
+    },
+    {
+      "path": "tools/tests/graphics-host.mjs",
+      "sha256": "9d68dab1594aee1f39595910eb860b0d9b77f35e1142e69176ec13c670bdf689"
+    }
+  ]
+}

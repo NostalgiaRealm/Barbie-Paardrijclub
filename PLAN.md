@@ -15,7 +15,8 @@ Steps 1–7 record the completed original browser/icon releases and desktop vers
 
 9. **Version 1.0.2 memory fixes.** The website and six desktop packages shipped the verified memory fixes. See [validation](docs/validation.md).
 10. **Version 1.0.3 mouse capture.** The desktop packages used the same 416-file runtime as the website’s mouse capture update.
-11. **Version 1.0.4 touch controls.** All six desktop packages share the website’s 417-file runtime with touch speed controls, single-field name entry and one-tap skipping. See [native builds](docs/native-builds.md) and [web publication](docs/hosting.md).
+11. **Version 1.0.4 touch controls.** All six desktop packages use the 417-file mobile update with touch speed controls, single-field name entry and one-tap skipping. See [native builds](docs/native-builds.md).
+12. **Website print preview.** The [browser release](docs/hosting.md) corrects the red and blue channels in printed images. Desktop version 1.0.4 retains the previous runtime.
 
 ## Current findings
 

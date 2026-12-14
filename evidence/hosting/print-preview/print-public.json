@@ -1,0 +1,130 @@
+{
+  "browser": "Firefox",
+  "version": "159.0",
+  "url": "https://games.nostalgiarealm.com/barbiepaardrijclub/?debug",
+  "releaseId": "20261214T002038Z",
+  "manifestSha256": "668e76f5c5f09f6c527ec5853f5633b4886cf16f6ed7cba789e7f8ad245caa02",
+  "workerSha256": "139d22d5a723e62ec7d8e5231990e7b3e1059f7f9c1d56d1155b57bee830a61a",
+  "requests": {
+    "200": 29,
+    "206": 57,
+    "304": 3
+  },
+  "errors": [],
+  "gameScreenshotSha256": "c0a4657a36755da5955becc75209f632239eb050fe590966212a36a2542b1d14",
+  "previewScreenshotSha256": "4fe95d356bfd24837c6b5d2d4e52f3bc42a50df18e8ec9e1a0d3798d49f40390",
+  "status": "passed",
+  "scope": "Public game in a fresh Firefox profile with a test rider. Opened the club book and viewed the Firefox print dialog. No print job was sent.",
+  "previewComparison": {
+    "localReferenceSha256": "826dce9e4e20d304df709b3d9e675d7be9409e30f9bd666f196304fd6e98ab4d",
+    "rectangle": "457x350+218+113",
+    "differentPixels": 0,
+    "observation": "Club book artwork matches the pink in-game image."
+  },
+  "colorChart": {
+    "test": "tools/tests/print-preview-browser.mjs",
+    "scope": "Public worker, Wasm and print frame. A controlled bitmap replaces the game startup sequence and the test intercepts the print call.",
+    "results": [
+      {
+        "browser": "firefox",
+        "version": "159.0",
+        "width": 3150,
+        "height": 2400,
+        "pixels": [
+          [
+            255,
+            0,
+            0,
+            255
+          ],
+          [
+            0,
+            255,
+            0,
+            255
+          ],
+          [
+            0,
+            0,
+            255,
+            255
+          ],
+          [
+            215,
+            139,
+            50,
+            255
+          ],
+          [
+            33,
+            36,
+            41,
+            255
+          ],
+          [
+            0,
+            0,
+            0,
+            255
+          ],
+          [
+            255,
+            255,
+            255,
+            255
+          ]
+        ]
+      },
+      {
+        "browser": "chromium",
+        "version": "159.0.8154.58",
+        "width": 3150,
+        "height": 2400,
+        "pixels": [
+          [
+            255,
+            0,
+            0,
+            255
+          ],
+          [
+            0,
+            255,
+            0,
+            255
+          ],
+          [
+            0,
+            0,
+            255,
+            255
+          ],
+          [
+            215,
+            139,
+            50,
+            255
+          ],
+          [
+            33,
+            36,
+            41,
+            255
+          ],
+          [
+            0,
+            0,
+            0,
+            255
+          ],
+          [
+            255,
+            255,
+            255,
+            255
+          ]
+        ]
+      }
+    ]
+  }
+}

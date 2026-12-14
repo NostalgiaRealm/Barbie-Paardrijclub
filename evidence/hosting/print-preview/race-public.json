@@ -1,0 +1,89 @@
+{
+  "url": "https://games.nostalgiarealm.com/barbiepaardrijclub/",
+  "releaseId": "20261214T002038Z",
+  "manifestSha256": "668e76f5c5f09f6c527ec5853f5633b4886cf16f6ed7cba789e7f8ad245caa02",
+  "startedUtc": "2026-12-14T00:21:40.793Z",
+  "scope": "Public ?debug page, Teresa race in a fresh sandboxed Chrome profile with mobile emulation, touchscreen taps and CDP touch holds. The saved rider fixture was loaded using legacy storage migration. Audio was recorded from the browser master mix with hardware playback muted.",
+  "viewport": {
+    "width": 844,
+    "height": 390
+  },
+  "deviceScaleFactor": 2,
+  "seedFiles": 22,
+  "errors": [],
+  "http": {
+    "200": 30,
+    "206": 82
+  },
+  "modules": {
+    "src/web/main.js": "f1e4b9910e9db7b11169ccd0cf02e57194e426921b6a94ff50088522013041a0",
+    "src/web/ride-controls.js": "5fc313f7cfbda14dbedae26870d8e5e5a0425243dd7aa961b3c5a03ba8176532",
+    "src/web/cutscene-skip.js": "a1bd20fbb8bb650c22472ad988939fa7f22f94df52f42d8e87655022d1dcbc2f",
+    "src/web/worker.js": "139d22d5a723e62ec7d8e5231990e7b3e1059f7f9c1d56d1155b57bee830a61a",
+    "src/host/game-scene.js": "9d05f97422b32128ae880c1debf81e6435430e4463c7a4af22f6f03351dd0e60"
+  },
+  "skipped": [
+    "Mattel",
+    "Human Code",
+    "Barbie Software",
+    "Introductie"
+  ],
+  "race": {
+    "fasterHoldMs": 3800,
+    "slowerHoldMs": 2200,
+    "visibleButtons": [
+      "↑ Sneller",
+      "↓ Langzamer",
+      "Spring"
+    ],
+    "pointerLocked": false,
+    "initial": 70,
+    "afterFasterHold": 250,
+    "brakeTaps": [
+      230,
+      220,
+      210,
+      200
+    ],
+    "afterSlowerHold": 150,
+    "nativeUpdates": 78,
+    "measurementMs": 9063,
+    "audio": {
+      "seconds": 9.06,
+      "eventCounts": {
+        "capture-start": 1,
+        "directsound-remove": 4,
+        "directsound-removed": 4,
+        "directsound-register": 3,
+        "directsound-attached": 3,
+        "capture-stop": 1
+      },
+      "renderedFramesAtCaptureEnd": [
+        1125376,
+        542720,
+        493568,
+        159232
+      ],
+      "channels": 2,
+      "sampleRate": 48000,
+      "rms": 0.09713849111282559,
+      "peak": 0.8436376452445984,
+      "hardwareErrors": 0,
+      "encodedSha256": "f548fa8a7e1dde33d250598a11d0954cfdf48bc1871edb57e770b7ed8d55ee89"
+    },
+    "ridingButtonsHiddenAtFinish": true,
+    "originalInputSelection": "Muis",
+    "opponent": "Teresa",
+    "observed": "Both riders reached the pink flag and the toolbar returned. Tapping the stable icon returned to the stable. Stoppen opened the quit dialog and ja exited the game."
+  },
+  "browser": "159.0.8154.58",
+  "secureIsolation": true,
+  "exit": {
+    "running": false,
+    "crash": null,
+    "audioDevices": 0,
+    "directSoundDevices": 0
+  },
+  "finishedUtc": "2026-12-14T00:23:29.506Z",
+  "status": "passed"
+}

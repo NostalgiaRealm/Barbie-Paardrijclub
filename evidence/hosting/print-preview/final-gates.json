@@ -1,0 +1,91 @@
+{
+  "status": "complete",
+  "sourceCommit": "88e29f30ff22f39b958a5b422d457a300e949cdb",
+  "releaseManifestSha256": "668e76f5c5f09f6c527ec5853f5633b4886cf16f6ed7cba789e7f8ad245caa02",
+  "checks": {
+    "print": {
+      "status": "complete",
+      "scope": "Rechecked the original bitmap print function and PNG color samples in Firefox and Chrome, plus graphics host checks.",
+      "evidence": [
+        {
+          "path": "evidence/hosting/print-preview/runtime-delta.json",
+          "sha256": "c1ec543bff048f446db2d2b69279bcde4b02962064b5e18bec1a3aa40e7a927f"
+        },
+        {
+          "path": "evidence/hosting/print-preview/local-checks.json",
+          "sha256": "b94d08f8cd974ae65cbeed23eb14ea9367ea1018ac2b20a9c3cc6ef09e7fd58e"
+        },
+        {
+          "path": "evidence/browser/print-preview/verification.json",
+          "sha256": "d3c49527d53b59296de2100b2d882151ed89f6aaf145f5e6889eb16adac3ff98"
+        },
+        {
+          "path": "evidence/hosting/print-preview/release-transactions.json",
+          "sha256": "108dd64bbe0efba542dc02f0f63117dccc52ea820585f047dc66bc47a4cd7554"
+        }
+      ]
+    },
+    "deployment": {
+      "status": "complete",
+      "scope": "Local deployment transaction checks.",
+      "evidence": [
+        {
+          "path": "evidence/hosting/print-preview/release-transactions.json",
+          "sha256": "108dd64bbe0efba542dc02f0f63117dccc52ea820585f047dc66bc47a4cd7554"
+        }
+      ]
+    },
+    "audio": {
+      "status": "complete",
+      "scope": "The only executable change converts printer pixels before transfer. The prior audio checks apply to identical audio code, Wasm, archives and videos.",
+      "evidence": [
+        {
+          "path": "evidence/hosting/mobile-controls/final-gates.json",
+          "sha256": "ea9ba96bdb2d0c042ed4a504375dddd734de0360bb1f33132fb8384a2bffe828"
+        },
+        {
+          "path": "evidence/hosting/print-preview/runtime-delta.json",
+          "sha256": "c1ec543bff048f446db2d2b69279bcde4b02962064b5e18bec1a3aa40e7a927f"
+        },
+        {
+          "path": "evidence/hosting/print-preview/local-checks.json",
+          "sha256": "b94d08f8cd974ae65cbeed23eb14ea9367ea1018ac2b20a9c3cc6ef09e7fd58e"
+        },
+        {
+          "path": "evidence/browser/print-preview/verification.json",
+          "sha256": "d3c49527d53b59296de2100b2d882151ed89f6aaf145f5e6889eb16adac3ff98"
+        },
+        {
+          "path": "evidence/hosting/print-preview/release-transactions.json",
+          "sha256": "108dd64bbe0efba542dc02f0f63117dccc52ea820585f047dc66bc47a4cd7554"
+        }
+      ]
+    },
+    "performance": {
+      "status": "complete",
+      "scope": "The print-only change leaves frame handling, audio and game scheduling unchanged. Calibrated measurements are inherited from earlier releases.",
+      "evidence": [
+        {
+          "path": "evidence/hosting/mobile-controls/final-gates.json",
+          "sha256": "ea9ba96bdb2d0c042ed4a504375dddd734de0360bb1f33132fb8384a2bffe828"
+        },
+        {
+          "path": "evidence/hosting/print-preview/runtime-delta.json",
+          "sha256": "c1ec543bff048f446db2d2b69279bcde4b02962064b5e18bec1a3aa40e7a927f"
+        },
+        {
+          "path": "evidence/hosting/print-preview/local-checks.json",
+          "sha256": "b94d08f8cd974ae65cbeed23eb14ea9367ea1018ac2b20a9c3cc6ef09e7fd58e"
+        },
+        {
+          "path": "evidence/browser/print-preview/verification.json",
+          "sha256": "d3c49527d53b59296de2100b2d882151ed89f6aaf145f5e6889eb16adac3ff98"
+        },
+        {
+          "path": "evidence/hosting/print-preview/release-transactions.json",
+          "sha256": "108dd64bbe0efba542dc02f0f63117dccc52ea820585f047dc66bc47a4cd7554"
+        }
+      ]
+    }
+  }
+}
