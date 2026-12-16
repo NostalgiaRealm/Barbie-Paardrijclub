@@ -1,5 +1,7 @@
 # Barbie Paardrijclub
 
+**Full functional parity testing against the original has not been run.** This port is not 100% checked. Earlier checks covered parts of the game only. See [what was checked](docs/validation.md) and [the feature status](docs/feature-parity.md).
+
 [Play in the browser](https://games.nostalgiarealm.com/barbiepaardrijclub/) or [download version 1.0.4 for Windows, Linux or macOS](https://github.com/NostalgiaRealm/Barbie-Paardrijclub/releases/tag/v1.0.4). Both editions support touch riding controls, a single name field and tap-to-skip on touchscreens.
 
 Performance clarification: the measured 59.99 canvas presentations/s repeat original game pictures, which change about 10–12 times/s. This is not 60 FPS gameplay and does not establish 30 unique gameplay frames/s; the earlier overall performance-goal completion claim was too broad. The original timing is unchanged, including in the desktop builds.
