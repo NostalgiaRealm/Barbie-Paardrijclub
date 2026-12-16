@@ -1,0 +1,22 @@
+{
+  "$schema": "https://recomp.fyi/schema/v1.json",
+  "game": "Barbie Paardrijclub",
+  "wikidata": "Q63049638",
+  "system": "PC (Windows)",
+  "type": "recomp",
+  "original": {
+    "region": "Netherlands",
+    "revision": "1.1",
+    "sha1": "c3716dced28af19d071b463dd82af016bcc90e5c",
+    "files": [
+      { "name": "Mss32.dll", "sha1": "fad66471db54e6c3d80973dc9d1518dadf910727" },
+      { "name": "Smackw32.dll", "sha1": "97eb8b87be15b228c5498aebe9f384ec31d4570d" }
+    ]
+  },
+  "status": "released",
+  "targets": ["Browser", "Windows", "Linux", "macOS"],
+  "approach": "brc.exe and its Miles (Mss32.dll) and Smacker (Smackw32.dll) libraries statically recompiled from x86 to WebAssembly at build time; Windows services supplied by a browser worker; original OMT archives, audio and video read unmodified; Electron for the desktop builds",
+  "started": "2026-11-13",
+  "maintainers": [{ "name": "NostalgiaRealm", "link": "https://github.com/NostalgiaRealm" }],
+  "notes": "The Dutch CD-ROM v1.1 (volume label PAARD1_1; its Leesmij.txt gives support numbers for the Netherlands and Belgium). sha1 is that of brc.exe, installed as Barbie Riding Club.exe, the main program the recompiler is bound to; files lists the two libraries compiled with it. The Wikidata item is Barbie Riding Club, the English original of this localized game. All native game code and authored archives are in the build; in the port, the route from sign-in through the stable and tackroom into a race and back to exit was played, and the race is so far the only activity tested to completion. Touch riding controls, mouse capture and hold-to-skip are additions. The repository also holds a decompilation of the original modules (Ghidra output, not rebuildable source)."
+}
