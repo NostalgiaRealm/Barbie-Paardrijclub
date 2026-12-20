@@ -8,9 +8,21 @@ Fix every bug you find in the port, including defects inherited from the origina
 
 Record every difference you find between the original and the port in the parity report, even outside planned tests. Describe both behaviors, the affected edition and platform, the player impact and the reason if known. Include intentional changes, additions, omissions, fixes to original bugs and unresolved discrepancies. Link existing evidence, flag uncertain comparisons and update the status after fixes and retests. For each bug, include reproduction steps, the intended outcome and the verified fix. Add a regression check and replay the failing path through the next milestone, including save and reload where applicable. Verify that play can continue. Keep unresolved defects open even when the original has the same problem.
 
+### Testing scope
+
+[The shared testing rule](/home/rick/Documents/Work/Ports/preferences/functional-parity.md) (Rick, 2026-12-20) decides how much testing this port needs and overrides older requests for full functional parity. A change or release is done when no known crash, hang, softlock or progression blocker is open and these pass:
+
+- **Shared layers:** the existing checks below for loading, rendering, audio, input, skipping, saves and settings.
+- **Representative activity:** Teresa's race from a fresh profile with real inputs: sign-in, horse choice, tack room, the pager invitation, the race to the finish, back through the stable and Stoppen. Relaunch and check that the rider, horse and progress were kept.
+- **Smoke test:** enter the other activities and scenes briefly (grooming, apple sort, frog, vine, bell, carousel, bulletin board) where a save makes that cheap.
+- **Configurations:** Playwright Chromium, Firefox and WebKit; Android Chrome (touch riding, name field, tap-to-skip, both orientations, resize during play); each desktop package to its first screen, Windows in a fresh Wine prefix; fullscreen and resize.
+- **Website releases:** the upgrade below and the local request-limit test. **Memory and speed:** heap headroom at the heaviest transition and the slow-profile check in [performance validation](docs/performance-validation.md) on the race.
+
+Not required: every activity, trail or ending played through, a case per scene, long campaign jobs. Deeper testing only when Rick asks. README and release notes state plainly what was tested; never claim full parity.
+
 ### Website upgrades for returning players and open tabs
 
-Before publication, rehearse upgrades from every supported previous release on the same HTTPS origin and release URLs. Simulate an update locally for a first release. Use separate disposable persistent browser profiles with real HTTP and disk caching. Protect real saves. Test three paths on staging and again across the authorized live switch. Prepare the returning profiles and open tabs before switching. Keep local-only tasks on staging.
+Before publication, rehearse the upgrade from the previous release on the same HTTPS origin and release URLs. Simulate an update locally for a first release. Use separate disposable persistent browser profiles with real HTTP and disk caching. Protect real saves. Test three paths on staging and again across the authorized live switch. Prepare the returning profiles and open tabs before switching. Keep local-only tasks on staging.
 
 1. Launch the new build in a clean profile as a control.
 2. Play the old build, create a guest where supported, change settings, earn progress and save. Partially cache media through gameplay. Close the browser before the switch and reopen the same profile and URL afterwards.

@@ -1,6 +1,6 @@
 # Barbie Paardrijclub
 
-**Full functional parity testing against the original has not been run.** This port is not 100% checked. Earlier checks covered parts of the game only. See [what was checked](docs/validation.md) and [the feature status](docs/feature-parity.md).
+Tested: Teresa's race, from sign-in and horse choice through the race and back to quit, set against the original under Wine, in local and public Chrome with a resumed save; touch in Chrome's mobile emulation; the Windows package's launch screen under Wine. Other activities were not tested, nor WebKit or a real phone. See [what was checked](docs/validation.md) and [the feature status](docs/feature-parity.md).
 
 [Play in the browser](https://games.nostalgiarealm.com/barbiepaardrijclub/) or [download version 1.0.4 for Windows, Linux or macOS](https://github.com/NostalgiaRealm/Barbie-Paardrijclub/releases/tag/v1.0.4). Both editions support touch riding controls, a single name field and tap-to-skip on touchscreens.
 
