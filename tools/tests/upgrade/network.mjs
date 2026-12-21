@@ -177,6 +177,10 @@ async function observeCDP(page, output, phase, errors, closing) {
 export async function watch(page,{builds,out,phase,latest,stage}) {
   const ctx=page.context();
   const records = [],workers = [],errors = [],pending = new Set();
+  // The last read at Stoppen can be a revalidation of a smaller slice of
+  // a range we already checked. Retain the actual startup headers, scoped
+  // to this page and worker, never across profiles or reloads.
+  const cachedPrefixes = new WeakMap();
   let exiting=false;
   const wire = await observeCDP(page,join(out,'wire.jsonl'),phase,errors,()=>exiting);
   const recordError = e=>errors.push(e.message||String(e));
@@ -226,6 +230,8 @@ export async function watch(page,{builds,out,phase,latest,stage}) {
         if(!result.error) return result;
         const e=result.error;
         if(range && /closed|unavailable|target detached/i.test(e.message)) {
+          // A worker can close before the CDP completion reaches the page.
+          if(exiting) await new Promise(resolve=>setTimeout(resolve,300));
           // A worker can consume the response and terminate before Chrome
           // hands its buffer to DevTools. Require a completed browser read
           // and an independent hash of this exact unencoded server transfer.
@@ -238,6 +244,21 @@ export async function watch(page,{builds,out,phase,latest,stage}) {
             if(capture?.length===span.length) {
               record.proof='completed CDP load and streamed browser SHA-256';
               return capture;
+            }
+            if(exiting && completed.wireStatus===304 && completed.encoded===0 &&
+               record.etag && !record.etag.startsWith('W/') &&
+               completed.sent?.ifNoneMatch===record.etag && completed.received?.etag===record.etag &&
+               completed.received.lastModified===record.lastModified && completed.sent.range===range) {
+              const prior=records.findLast(r=>r.path===path && r.verified && r.etag===record.etag &&
+                r.lastModified===record.lastModified && r.start===span.start &&
+                (r.range===range || cachedPrefixes.get(r)?.length>=span.length));
+              if(prior) {
+                const hash=prior.range===range ? prior.sha256 :
+                  sha(cachedPrefixes.get(prior).subarray(0,span.length));
+                record.proof='CDP 304, same strong validator and previously verified browser bytes';
+                record.reusedRange=prior.range;
+                return {length:completed.decoded,hash};
+              }
             }
             if(exiting && span.length===file.size) {
               const accepted=await copiedBitmap(page,path);
@@ -279,6 +300,8 @@ export async function watch(page,{builds,out,phase,latest,stage}) {
       assert.equal(record.sha256,record.expectedSHA256,'wrong body '+path+' '+range);
     }
     record.verified=true;
+    if(range && span.start===0 && Buffer.isBuffer(body))
+      cachedPrefixes.set(record,Buffer.from(body.subarray(0,262144)));
   }
   ctx.on('response',response=>{
     if(!/^https?:/.test(response.url())) return;
