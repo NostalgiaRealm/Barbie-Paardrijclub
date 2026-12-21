@@ -12,7 +12,7 @@ const html = `<!doctype html><html><meta charset="utf-8"><meta name="viewport" c
 <script type="module">import {createRideControls} from '/ride-controls.js';window.events=[];window.running=true;window.ride=createRideControls({pushInput:(...e)=>{events.push(e);return true},canvas:document.querySelector('canvas'),isRunning:()=>running,settings:{controlMode:'riding'}});document.querySelector('#stage').append(ride.element);document.querySelector('#settings').append(ride.settingsElement);window.ready=true;</script></html>`;
 const server = http.createServer((req, res) => {
   if (req.url === '/') { res.setHeader('Content-Type', 'text/html'); res.end(html); }
-  else if (['/ride-controls.js', '/ride-controls.css'].includes(req.url)) {
+  else if (['/ride-controls.js', '/ride-controls.css', '/languages.js'].includes(req.url)) {
     res.setHeader('Content-Type', req.url.endsWith('.js') ? 'text/javascript' : 'text/css');
     res.end(fs.readFileSync(path.join(root, 'source/web', req.url.slice(1))));
   } else { res.writeHead(404); res.end(); }

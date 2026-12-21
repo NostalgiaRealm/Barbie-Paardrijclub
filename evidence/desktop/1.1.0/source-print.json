@@ -1,0 +1,126 @@
+{
+  "version": "1.1.0",
+  "system": "Linux x86-64, source Electron 45.3.2, private Xvfb display, CUPS disabled",
+  "desktop": {
+    "version": "1.1.0",
+    "packaged": false,
+    "sandbox": true,
+    "node": false
+  },
+  "executableSha256": "987e306bbab3d7d377a08d336a4002de3edaf790e4cfd2e941546fa6f21e1256",
+  "driver": "tools/native/check-linux-print.mjs --source",
+  "scope": "Printer enumeration failed without CUPS. The native PDF fallback opened the system Save dialog. Cancellation left no document. Saved pages were rasterized and checked for one landscape page and expected colors. Game and audio resumed after each in-game request. No physical printer or configured-printer dialog was tested.",
+  "chart": {
+    "status": "passed",
+    "tested": "2026-12-21T19:44:07.639Z",
+    "mode": "generated color chart via desktop bridge",
+    "results": [
+      {
+        "name": "cancel",
+        "cancel": true,
+        "state": {
+          "running": false,
+          "context": "none",
+          "result": "cancelled"
+        },
+        "action": "cancel",
+        "destination": "Save PDF"
+      },
+      {
+        "name": "chart",
+        "cancel": false,
+        "state": {
+          "running": false,
+          "context": "none",
+          "result": "printed"
+        },
+        "action": "pdf",
+        "destination": "Save PDF",
+        "bytes": 41311,
+        "sha256": "e78436d8483b6f22439bc1fd30fe929e9ba0816ed3985fc4a877207eba1a1b64",
+        "raster": [
+          1100,
+          778
+        ],
+        "rgb": [
+          [
+            254,
+            0,
+            0
+          ],
+          [
+            1,
+            254,
+            0
+          ],
+          [
+            0,
+            0,
+            254
+          ]
+        ]
+      }
+    ]
+  },
+  "game": {
+    "status": "passed",
+    "tested": "2026-12-21T19:47:09.612Z",
+    "mode": "Dutch game, imported disposable rider, touch emulation",
+    "results": [
+      {
+        "name": "cancel",
+        "cancel": true,
+        "state": {
+          "running": true,
+          "context": "running"
+        },
+        "action": "cancel",
+        "destination": "Save PDF"
+      },
+      {
+        "name": "book",
+        "cancel": false,
+        "state": {
+          "running": true,
+          "context": "running"
+        },
+        "action": "pdf",
+        "destination": "Save PDF",
+        "bytes": 406389,
+        "sha256": "e56cc2d6249583a2f3f05c0800cbdbeeb22116bc1068e429434e960298141e5f",
+        "raster": [
+          1100,
+          778
+        ],
+        "target": [
+          202,
+          14,
+          116
+        ],
+        "matchedPixels": 11888
+      },
+      {
+        "name": "photo",
+        "cancel": false,
+        "state": {
+          "running": true,
+          "context": "running"
+        },
+        "action": "pdf",
+        "destination": "Save PDF",
+        "bytes": 305692,
+        "sha256": "f2f82a97ee9ee7b1070452624feaf2939457edee495e8b226b2a048c331ff543",
+        "raster": [
+          1100,
+          778
+        ],
+        "target": [
+          17,
+          0,
+          255
+        ],
+        "matchedPixels": 5414
+      }
+    ]
+  }
+}

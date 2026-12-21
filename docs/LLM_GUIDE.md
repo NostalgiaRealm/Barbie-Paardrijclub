@@ -1,6 +1,6 @@
 # Continuation guide
 
-The website uses `20261214T002038Z` from `release-print-preview/`. Desktop version **1.0.4** and the website rollback use `20261213T152255Z` from `release-mobile-controls/`. Run `npm run build` and serve the local site to check [print preview colors](file-picker-print-evidence.md#print-preview-colors). See [Riding controls](riding-controls.md) for native input checks and [Hosting](hosting.md) for public verification.
+For version 1.1.0 read [AGENTS.md](../AGENTS.md), the [test record](functional-parity.md), [build and hosting steps](self-hosting.md) and [native build guide](native-builds.md). Use the generated export for both browser and Electron. The following notes describe how the older releases were produced.
 
 Performance interpretation correction: 59.99 is canvas presentations/s with repeated pictures. Original game animation remains about 10–12 new pictures/s; 30 unique gameplay frames/s has not been demonstrated. Read `docs/performance-validation.md` before reusing the historical overall completion claim. The icon request and original version 1.0.0 Windows, Linux and macOS packages are complete. The version 1.0.1 cutscene/video skip update is published and browser-verified; all six updated desktop builds and their bounded acceptance checks are complete. The desktop shell embeds the offline Wasm game and keeps its original timing. Use `assets/icons/manifest.json`, `desktop/icons/manifest.json` and `docs/app-icon.md`; larger desktop icons are explicit nearest-neighbor enlargements of the original art.
 
@@ -10,7 +10,7 @@ Version 1.0.1 has six completed artifacts in `native-builds/1.0.1/`; all six 1.0
 
 Read `docs/request.txt`, `PLAN.md`, and the current separate decompilation coverage first. Full decompilation was completed before browser implementation. Keep the historical release snapshots and evidence intact. Distinguish inherited audio and performance results from newly measured results. Retain the performance correction and limits on unplayed activities and physical-device coverage.
 
-On touch, a single tap on the canvas or skip button requests completion. A drag, second finger, pause or scene change cancels the gesture. Keyboard E, controller X/□ and mouse still use the continuous two-second hold. The host identifies finite movies/logos and the specific YardIntro, credits and TackTour sequences; do not extend eligibility to ambient loops, interactive animations or ordinary dialogue. TackTour is a blocking first-entry tutorial, not a generic voice-over. Keep completion, queued audio and original saved state coherent. The reference project remains read-only.
+Use E, X/□ or a tap to complete a movie or the current line. Only a pointer hold is required on the mouse movie button. See [current skip evidence](skip-native-evidence.md) and [original script corrections](original-anomalies.md).
 
 Focused tests are `tools/tests/cutscene-skip.mjs`, `cutscene-skip-browser.mjs` and `native-cutscene-skip.mjs`; evidence is under `evidence/skip/`. Both local and public browser flows passed the three logo holds, intro, YardIntro and TackTour, then selected race completion, stable return and Stoppen. The public 57-second audio capture decoded successfully; the actual sandboxed Chrome report has zero errors. See `evidence/hosting/skip-update/browser.json`, `audio-decode.log` and the public aggregate `completion.json`. Desktop acceptance is separately bounded above. Do not claim another full-game audio audit, calibrated 8× performance run, or actual Windows/macOS gameplay run from these focused tests.
 
@@ -30,7 +30,7 @@ Focused tests are `tools/tests/cutscene-skip.mjs`, `cutscene-skip-browser.mjs` a
 | `desktop/icons/` | Derived desktop ICO/ICNS/Linux PNGs, explicit nearest-neighbor enlargement generator and bound provenance manifest |
 | `electron/` | Offline desktop shell, stable custom origin, secure local file protocol and original save-aware close behavior |
 | `electron-builder.json`, `tools/native/` | Desktop packaging, frozen-runtime verification, macOS ad-hoc signing and focused desktop checks |
-| `desktop/release.json` | Desktop version and frozen release selection for 1.0.4 in `release-mobile-controls/`, bound to the 417-file manifest |
+| `desktop/release.json` | Selects version 1.1.0 and the generated desktop export manifest |
 | `native-builds/1.0.0/` | Retained original desktop packages and their integrity/signing reports/checksums; do not overwrite |
 | `native-builds/1.0.1/` | Six completed desktop packages, artifact hashes and checksums; package integrity and focused Linux skip acceptance passed |
 | `native-builds/1.0.4/` | Six desktop downloads, `release-manifest.json` and `SHA256SUMS.txt` for the touch update |
@@ -65,7 +65,7 @@ The original main image is `brc.exe`, installed as `Barbie Riding Club.exe`; the
 
 Build with `node tools/build.mjs`, serve with `node tools/serve.mjs --port 8099`, and open `http://localhost:8099/barbiepaardrijclub/`. Always rebuild `dist` after host or web changes. The Node diagnostic runner uses a virtual clock and synthetic text rasterization; only an actual browser establishes browser rendering/audio behavior.
 
-Desktop development uses `npm run desktop` and reads `dist/barbiepaardrijclub/`. Release packaging uses `npm run native:build` and reads the frozen package selected by `desktop/release.json`, currently `release-mobile-controls/runtime/` for version 1.0.4. The descriptor is bound to the published manifest SHA-256 and 417-file count. The packager verifies the selected runtime, frozen manifest, wrapper allowlist, version and icon assets without rebuilding the web game. Preserve previous releases, manifests, game source and saves. Build only the needed targets using the options documented in `docs/native-builds.md`.
+Desktop development uses `npm run desktop`. Personal releases use `npm run native:build` after `npm run build`. Both consume `dist/barbiepaardrijclub/`. See [desktop packaging](native-builds.md).
 
 Desktop saves use the stable `barbie://game/barbiepaardrijclub/` origin and platform profile named `Barbie Paardrijclub`; installation paths and version numbers do not enter the save origin. Browser-site and desktop profiles remain separate. To transfer progress, click **Spelen** first so the start overlay no longer covers the gear, then use the existing **Voortgang downloaden** / **Voortgang terugzetten** settings actions. Import stops the current worker and reloads, without requiring a gameplay activity. Use an absolute `BARBIE_USER_DATA` test override to avoid touching personal saves. Do not disable Chromium sandbox/web security to force a test environment to run. Only the exact local manual PDF omits COEP for Electron's built-in PDF viewer; retain isolation on the game, worker and audio resources.
 

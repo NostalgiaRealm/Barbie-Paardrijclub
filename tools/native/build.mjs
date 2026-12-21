@@ -10,7 +10,7 @@ const args = process.argv.slice(2);
 const allowed = new Set(['--linux', '--win', '--mac', '--x64', '--arm64', '--dir', '--help']);
 for (const arg of args) assert.ok(allowed.has(arg), `Unknown build option: ${arg}`);
 if (args.includes('--help')) {
-  console.log(`Usage: npm run native:build -- [--linux] [--win] [--mac] [--x64|--arm64] [--dir]\nDefaults: Linux x64 AppImage/tar.gz, Windows x64 NSIS/ZIP, macOS x64 + arm64 ZIP.\nUses the candidate pinned in desktop/release.json (${release.packagePath}/runtime), without rebuilding the web game. --dir emits unpacked apps only.`);
+  console.log(`Usage: npm run native:build -- [--linux] [--win] [--mac] [--x64|--arm64] [--dir]\nDefaults: Linux x64 AppImage/tar.gz, Windows x64 NSIS/ZIP, macOS x64 + arm64 ZIP.\nRun npm run build first. Packages the verified web export (${release.packagePath}). --dir emits unpacked apps only.`);
   process.exit(0);
 }
 const platforms = ['linux', 'win', 'mac'].filter(platform => args.includes(`--${platform}`));
@@ -26,8 +26,8 @@ for (const [dependency, version] of [['electron', '45.3.2'], ['electron-builder'
 }
 const runtime = await verifyRuntime(runtimeRoot);
 const builderConfig = JSON.parse(await readFile(path.join(project, 'electron-builder.json'), 'utf8'));
-assert.deepEqual(builderConfig.extraResources, [{ from: `${release.packagePath}/runtime`, to: 'game/barbiepaardrijclub', filter: ['**/*'] }],
-  'Packager input differs from the pinned browser candidate');
+assert.deepEqual(builderConfig.extraResources, [{ from: release.packagePath, to: 'game/barbiepaardrijclub', filter: ['**/*'] }],
+  'Packager input differs from the web export');
 const iconManifest = JSON.parse(await readFile(path.join(project, 'desktop/icons/manifest.json'), 'utf8'));
 for (const entry of [...iconManifest.sourceAssets, ...iconManifest.files]) {
   assert.equal(await hash(path.join(project, entry.path)), entry.sha256, `Icon differs from its manifest: ${entry.path}`);
@@ -45,6 +45,7 @@ function run(program, commandArgs, env) {
 
 const env = {
   ...process.env,
+  BARBIE_EXPORT_SHA256: runtime.manifestSha256,
   CSC_IDENTITY_AUTO_DISCOVERY: 'false', CSC_LINK: '', CSC_KEY_PASSWORD: '',
   WIN_CSC_LINK: '', WIN_CSC_KEY_PASSWORD: '',
   WINEPREFIX: path.join(project, 'temp_work/native-build-wine-prefix'),

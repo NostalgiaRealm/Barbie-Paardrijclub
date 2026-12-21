@@ -19,7 +19,9 @@ OUT = EVIDENCE / 'windows'
 PREFIX = ROOT / f'temp_work/native-test-wine-prefix-{VERSION}'
 MARKER = PREFIX / '.barbie-native-test-owned.json'
 USER_DATA_WINDOWS = r'C:\barbie-native-test-user-data'
-sha = lambda p: hashlib.sha256(Path(p).read_bytes()).hexdigest()
+def sha(file):
+    with Path(file).open('rb') as stream:
+        return hashlib.file_digest(stream, 'sha256').hexdigest()
 
 def write(name, value):
     (OUT / name).write_text(json.dumps(value, indent=2) + '\n')

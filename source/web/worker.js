@@ -2,6 +2,10 @@
 // message loop, with GetMessage/Sleep style waits blocking this worker (Atomics.wait). The page
 // stays responsive because nothing of the game runs on it; it only presents the shared frame
 // buffer, plays submitted sound and feeds input into a shared ring.
+import { sha256 } from '@noble/hashes/sha2';
+import { bytesToHex } from '@noble/hashes/utils';
+import { createDownloads } from './downloads.js';
+import { segmentReader } from './segments.js';
 import { createTouchSpeed } from './ride-controls.js';
 import { createGame } from '../host/runtime.js';
 import { RangeCache, RangeReader } from '../host/vfs.js';
@@ -30,19 +34,6 @@ const waitWake = (ms) => {
   if (ms > 0) Atomics.wait(ctrl, CTRL.WAKE, v, ms);
   checkPause();
 };
-
-function fetchSync(url, start, len) {
-  const x = new XMLHttpRequest();
-  x.open('GET', url, false);
-  x.responseType = 'arraybuffer';
-  if (start !== undefined) x.setRequestHeader('Range', `bytes=${start}-${start + len - 1}`);
-  x.send();
-  if (x.status !== 200 && x.status !== 206) throw new Error(`fetch ${url}: HTTP ${x.status}`);
-  const buf = new Uint8Array(x.response);
-  // When the server ignores Range, RangeReader copies just this view into the cache.
-  if (start !== undefined && x.status === 200) return buf.subarray(start, start + len);
-  return buf;
-}
 
 // --- text: canvas fonts stand in for the Windows font mapper --------------------------
 const textCanvas = new OffscreenCanvas(8, 8);
@@ -97,27 +88,58 @@ async function start(init) {
   const touchSpeed = createTouchSpeed();
   let controls;
   post({ t: 'status', s: 'Het oorspronkelijke spel laden…' });
-  const [wasmBuf, meta, codeMap] = await Promise.all([
-    fetch(baseUrl + 'game/barbie.wasm').then((r) => { if (!r.ok) throw new Error('barbie.wasm: HTTP ' + r.status); return r; }),
-    fetch(baseUrl + 'game/barbie.meta.json').then((r) => r.json()),
-    fetch(baseUrl + 'game/barbie.codemap.bin').then((r) => r.arrayBuffer()),
+  let waitingSince = null;
+  const downloads = createDownloads({
+    ctrl,
+    digest: data => bytesToHex(sha256(data)),
+    notify: state => {
+      if (state) waitingSince ??= performance.now();
+      else if (waitingSince !== null) {
+        pausedTotal += performance.now() - waitingSince;
+        waitingSince = null;
+      }
+      post({ t: 'download', state });
+    },
+  });
+  const runtime = manifest.runtime || {
+    wasm: { url: 'game/barbie.wasm', sha256: manifest.wasmSha256 },
+    meta: { url: 'game/barbie.meta.json' },
+    codeMap: { url: 'game/barbie.codemap.bin' },
+  };
+  const [wasm, meta, codeMap] = await Promise.all([
+    downloads.bytes(baseUrl + runtime.wasm.url, runtime.wasm).then(data => WebAssembly.compile(data)),
+    downloads.json(baseUrl + runtime.meta.url, { ...runtime.meta,
+      validate: data => Array.isArray(data?.modules) && (!runtime.wasm.sha256 || data.wasmSha256 === runtime.wasm.sha256) }),
+    downloads.bytes(baseUrl + runtime.codeMap.url, runtime.codeMap),
   ]);
-  const wasm = await WebAssembly.compileStreaming(wasmBuf).catch(async () => WebAssembly.compile(await (await fetch(baseUrl + 'game/barbie.wasm')).arrayBuffer()));
   post({ t: 'status', s: 'Spelgegevens laden…' });
   const files = [];
   const rangeCache = new RangeCache();
   for (const f of manifest.files) {
     if (f.mode === 'whole') {
-      const data = new Uint8Array(await (await fetch(baseUrl + f.url)).arrayBuffer());
+      const data = await downloads.bytes(baseUrl + f.url, f);
       files.push({ path: f.path, data, readOnly: true });
     } else if (f.mode === 'range') {
-      files.push({ path: f.path, size: f.size, reader: new RangeReader(f.size, (off, len) => fetchSync(baseUrl + f.url, off, len), 1 << 18, rangeCache) });
+      const reader = f.segments
+        ? segmentReader(downloads, baseUrl, manifest, f, rangeCache)
+        : new RangeReader(f.size, (off, len) => downloads.range(baseUrl + f.url, f, off, len), 1 << 18, rangeCache);
+      files.push({ path: f.path, size: f.size, reader });
     } else {
       // listed only: the player enumerates and loads these by name; their code is in barbie.wasm
       files.push({ path: f.path, size: f.size, reader: { read() { throw new Error('placeholder file read: ' + f.path); } } });
     }
   }
   for (const [path, data] of init.saved || []) files.push({ path, data: new Uint8Array(data), persist: true });
+  // Snapshot allocator counters only in diagnostics. The heap itself tracks
+  // its high-water mark on allocation, including between two screen updates.
+  let debugHeap;
+  function sampleHeap() {
+    if (!debugHeap) return;
+    Atomics.store(ctrl, 24, debugHeap.freeBytes);
+    Atomics.store(ctrl, 25, debugHeap.peakBytes);
+    Atomics.store(ctrl, 26, debugHeap.limit - debugHeap.base);
+    Atomics.store(ctrl, 27, rangeCache.bytes);
+  }
   let presented = 0;
   let saveSerial = 0;
   // Only this worker can access the cell. Input cannot interrupt a native Sleep.
@@ -139,7 +161,7 @@ async function start(init) {
     screen: {
       width: 640, height: 480, pixels, palette,
       markDirty: () => {},
-      present: () => { presented++; return Atomics.add(ctrl, CTRL.FRAME, 1) + 1; },
+      present: () => { if (init.debug) sampleHeap(); presented++; return Atomics.add(ctrl, CTRL.FRAME, 1) + 1; },
       flipStatus: (token) => Atomics.load(ctrl, CTRL.PRESENTED) >= token,
       waitForFlip: (token) => {
         checkPause();
@@ -249,9 +271,10 @@ async function start(init) {
       }
     },
   };
-  const game = await createGame({ wasm, meta, codeMap: new Uint8Array(codeMap), platform, files });
+  const game = await createGame({ wasm, meta, codeMap, platform, files,
+    options: { strings: manifest.strings, edition: manifest.edition } });
   if (game.host.unbound.length) log('unbound imports: ' + game.host.unbound.join(' '));
-  if (init.debug) { self.game = game; }
+  if (init.debug) { self.game = game; debugHeap = game.host.heap; sampleHeap(); }
   post({ t: 'running' });
   t0 = performance.now();
   pausedTotal = 0;

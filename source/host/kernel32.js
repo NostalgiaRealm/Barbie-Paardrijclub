@@ -996,8 +996,10 @@ export function installKernel32(m, host) {
 
   // --- profile files and registry: one persisted key/value store -----------------
   const store = host.settingsStore;      // Map<string,string>, persisted by the platform
-  // Installed edition's exact key/value names, recovered from the original.
-  const gameKey = 'HKLM\\SOFTWARE\\MATTEL\\BARBIE® PAARDRIJCLUB\\1.0';
+  // The executable opens the title returned by LoadStringA(5), including
+  // the edition's own registered-mark spelling and accents.
+  const gameTitle = host.options?.strings?.[5] || 'Barbie® Paardrijclub';
+  const gameKey = 'HKLM\\SOFTWARE\\MATTEL\\' + gameTitle.toUpperCase() + '\\1.0';
   const defaults = { 'CD PATH': 's:D:\\Resources', 'HD PATH': 's:' + RESOURCE_DIR,
     EXEPATH: 's:' + GAME_EXE, 'USE DIRECTDRAW': 'd:1' };
   for (const [name, value] of Object.entries(defaults)) store.set('reg|' + gameKey + '|' + name, value);

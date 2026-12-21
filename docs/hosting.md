@@ -2,7 +2,22 @@
 
 Public address: **https://games.nostalgiarealm.com/barbiepaardrijclub**. Canonical runtime base: `/barbiepaardrijclub/`.
 
-## Current publication
+## 1.1.0 browser export
+
+[Build and host a complete copy on a separate website](self-hosting.md). [Verification and known differences](functional-parity.md) covers the independent host, browser caches, the 1.1.0 switch and limited-server results. [Request and integrity controls](downloads.md) explain the reader. These steps use the existing Barbie-only SSH publisher. No new Nginx route or administrator setup is needed for the game.
+
+The production URL keeps all previous non-HTML runtime URLs for open tabs. The stable index uses a relative base of `./v/1.1.0/`. The standalone tree is also available under that version path. Publisher checks compare the previous manifest, preserve modification times only after checking content, and refuse a concurrent update of the current pointer. The generated research store and uncompressed input parts stay outside the game server.
+
+[Run the rehearsal](../tools/tests/upgrade/README.md) first. Use a fresh release directory, current server metadata and reviewed evidence. Obtain the previous release manifest digest and timestamps from the same directory in one SSH session.
+
+```sh
+ssh -o BatchMode=yes Debian 'cd /var/www/games.nostalgiarealm.com/barbiepaardrijclub/current && sha256sum manifest.json && find barbiepaardrijclub -type f -printf "%P\t%T@\n"' > temp_work/previous.tsv
+python3 tools/deploy/package-versioned.py --previous release-print-preview --package release-1.1.0 --previous-times temp_work/previous.tsv --evidence evidence/release/1.1.0/checks.json
+```
+
+Record hashes of the verified audio, gameplay, memory, loading and staged upgrade results in the schema 2 final gates file. The owner waived FPS benchmarking. Record that explicitly as `waived-by-owner`. Use the upload and publish steps below with this new package and its gates. Before publication prepare the returning and active profiles on the live site. Publish only after ready.json, signal the live runner and verify every public file, including the preview metadata. Recheck the public listing and both distribution sites.
+
+## December 14 print update and rollback target
 
 Web release `20261214T002038Z` in `release-print-preview/` corrects [print preview colors](file-picker-print-evidence.md#print-preview-colors). The worker converts the printer’s BGRA pixels to RGBA when sending a page to the browser. The [runtime comparison](../evidence/hosting/print-preview/runtime-delta.json) shows that only the worker and the build timestamp changed. The [public delivery check](../evidence/hosting/print-preview/public-integrity.json) verified all 417 files and both HTML entry points.
 
@@ -61,7 +76,7 @@ The icon update used the same scoped helpers with `--package release-icon --gate
 
 No original ISO, Wine prefix, decompilation databases, development tools or private evidence is served. Other games retain their directories and configuration. No service worker is installed.
 
-## Skip behavior and validation scope
+## Historical skip behavior and validation scope
 
 Version 1.0.1 adds a continuous two-second hold of **E**, controller **X / □** (standard button 2), or the touch **Overslaan · 2 s** control, following RedCat Spookkasteel's hold method. Releasing early cancels the attempt. All skip inputs must be released before a following scene can be skipped; pause, focus loss and panels also cancel progress. Finite movies/logos, YardIntro, credits and TackTour are eligible. Ambient loops, interactive animations and ordinary dialogue are excluded.
 
@@ -120,7 +135,7 @@ The worker and independent audio reader require SharedArrayBuffer/cross-origin i
 
 **Change 2026-11-16 (server-wide security headers).** The games site now includes `/etc/nginx/snippets/security-headers.conf` (HSTS, CSP, X-Frame-Options, X-Content-Type-Options, Referrer-Policy) at server level. Because nginx does not pass server-level `add_header` lines into a location that has its own, the Barbie location includes it again: one added line `include /etc/nginx/snippets/security-headers.conf;` after the four `add_header` lines in `tools/deploy/barbiepaardrijclub.conf` and in the installed snippet (both identical). New snippet: 888 bytes, SHA-256 `e281380526658f64c900fc11656a1ac6df663bae1e370413ee1a401bee39befe`; the hashes above and in `release*/manifest.json` describe the state before this change. Keep the line when the snippet is reinstalled; without it nginx raises no error, but Barbie's pages lose the security headers. Background: `Selfhost website/DigiAdvies/server-tls/README.md`.
 
-## Prepare another validated release
+## Historical unversioned package procedure
 
 Rebuild from maintained source after a relevant change. Run affected checks, preserving the user's one-race general gameplay limit. Full-game audio checks remain the explicit separate requirement when mappings/shared playback/assets change. Do not replace the existing `release/` candidate; choose a fresh output directory and timestamped release ID.
 

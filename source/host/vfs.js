@@ -1,6 +1,7 @@
 // Virtual drives for the recompiled game. C: contains its installed resources and
 // writable profile/preferences/photos; D: is the original PAARD1_1 disc content.
-// Large read-only files are never held whole: a reader object fetches byte ranges on demand.
+// Read-only files are accessed by range. The cache is bounded even when a host
+// ignores Range and returns an entire file.
 
 /** Upper-case absolute DOS path without trailing backslash (except a drive root). */
 export function normalizePath(p, cwd = 'C:\\') {
@@ -170,14 +171,18 @@ export class RangeCache {
     this.groups.add(group);
   }
 
+  remove(group) {
+    if (!this.groups.delete(group)) return;
+    this.bytes -= group.data.byteLength;
+    for (let j = 0; j < group.count; j++) group.blocks.delete(group.first + j);
+  }
+
   add(group) {
     this.groups.add(group);
     this.bytes += group.data.byteLength;
     while (this.bytes > this.maxBytes) {
       const oldest = this.groups.values().next().value;
-      this.groups.delete(oldest);
-      this.bytes -= oldest.data.byteLength;
-      for (let j = 0; j < oldest.count; j++) oldest.blocks.delete(oldest.first + j);
+      this.remove(oldest);
     }
   }
 }
@@ -212,14 +217,29 @@ export class RangeReader {
     const len = Math.min(run * this.blockSize, this.size - off);
     let data = this.fetch(off, len);
     if (data.byteLength !== len) throw new Error(`expected ${len} range bytes, received ${data.byteLength}`);
-    // A view into an HTTP 200 response could otherwise pin the entire file.
-    if (data.buffer.byteLength !== len) data = new Uint8Array(data);
-    this.bytesFetched += len;
+    // A verified full HTTP 200 response is a view into the whole file.
+    // Reuse it for further reads instead of downloading it once per block.
+    const full = data.buffer.byteLength === this.size && data.byteOffset === off;
+    this.bytesFetched += full ? this.size : len;
     this.requests++;
-    const group = { blocks: this.blocks, first: k, count: run, data };
-    for (let j = 0; j < run; j++) this.blocks.set(k + j, group);
+    let first = k;
+    if (full && this.size <= this.cache.maxBytes) {
+      for (const previous of new Set(this.blocks.values())) this.cache.remove(previous);
+      data = new Uint8Array(data.buffer);
+      first = 0;
+      run = Math.ceil(this.size / this.blockSize);
+    } else if (full) {
+      // Never pin a file larger than the cache. Use some of the additional
+      // bytes for sequential playback, leaving room for other open files.
+      const limit = Math.floor(this.cache.maxBytes / (2 * this.blockSize));
+      while (run < limit && !this.blocks.has(k + run) && (k + run) * this.blockSize < this.size) run++;
+      data = new Uint8Array(data.buffer, off, Math.min(this.size - off, run * this.blockSize)).slice();
+    } else if (data.buffer.byteLength !== len) data = new Uint8Array(data);
+    const group = { blocks: this.blocks, first, count: run, data };
+    for (let j = 0; j < run; j++) this.blocks.set(first + j, group);
     this.cache.add(group);
-    return data.subarray(0, this.blockSize);
+    const offset = (k - first) * this.blockSize;
+    return data.subarray(offset, offset + this.blockSize);
   }
 
   read(pos, n, dst, dstOff) {

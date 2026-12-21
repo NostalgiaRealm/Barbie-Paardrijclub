@@ -1,0 +1,16 @@
+# Barbie Paardrijclub 1.1.0 verification
+
+This is the working record for the update from website release `20261214T002038Z` and the v1.0.4 desktop applications. Keep earlier observations in the [content inventory](feature-parity.md), [host adaptations](intentional-differences.md) and [validation record](validation.md). An entry marked pending has no release result yet.
+
+## Scope
+
+Use a fresh Dutch profile for Teresa’s race and the first trail, then save, quit and relaunch. Check settings, progress, pictures, printing, music, speech, skipping and return to the stable. Open other activities where a shortcut or disposable save makes this practical. Check all language choices and platform launches separately. The owner waived FPS benchmarking for this game because the original animations advance at their own low rate. Keep the game clock unchanged. The optional FPS overlay is a display preference. No target for unique pictures or refresh rate is a release condition.
+
+## Distribution and differences
+
+- **Original media.** The Dutch game reads an installed subset and files from its CD. Version 1.0.4 could be played offline but a fresh clone omitted the disc resources. Run `npm ci` and `npm run build` in a clean checkout to exercise the replacement. The 1.1.0 export uses a shared, immutable store with byte ranges. Verify every reconstructed file with `node tools/tests/edition-content.mjs`, then play from a separate HTTPS origin. Clean-tag results pending.
+- **Language.** The original PC discs are separate. The launcher offers a language before play. Each edition uses its own game data, native message strings and independent saved files. The Dutch IndexedDB and legacy keys are unchanged. Import a Dutch backup on another edition to check rejection. Additional edition runtime checks pending.
+- **Controls.** The original has no port overlay. The earlier web version used a two-second hold on E and controller X/□ and a tap during selected scenes. A single press or tap now asks to complete the current line or movie. Verify no second action, immediate audio cleanup, intact choices and correct progression. The separate graphics counter defaults off. F9 toggles the settings button. The menu remains available by touch and controller.
+- **Printing.** Open a photo in the club book and print it. Desktop v1.0.4 contained the old worker that interpreted BGRA as RGBA, exchanging red and blue. The previous website update corrected this conversion in the worker. Check colors, orientation, cancel, retry and input after the dialog using the browser and the packaged system printing service. [Historical evidence](file-picker-print-evidence.md#print-preview-colors). New results pending.
+- **Original anomalies.** Compare `trails/PagerDelay`, `appleW/slowdown` and the race-start sound names against the localized inputs. [Native evidence](feature-parity.md#content-boundaries-and-preserved-original-anomalies). A missing lookup is not sufficient evidence for a particular replacement cue.
+- **Updates.** Before switching, stage two versions at the same HTTPS URL. Keep a clean control, a returning player's profile and an old tab. Verify new archive reads, media, save and relaunch with real caches. Repeat at publication with the live site. Simulated HTTP refusals belong only on the local server. [Loader checks](downloads.md). Results pending.

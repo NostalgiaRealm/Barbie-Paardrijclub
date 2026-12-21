@@ -18,7 +18,11 @@ const platform={log:s=>{logs.push(s);console.log(s);},nowMs:()=>{advance(.001);r
  audio:{latencyMs:0,open:(h,f)=>formats.set(h,{...f}),submit:(h,pcm,delay)=>chunks.push({h,time:clock,delay,format:formats.get(h),pcm:Buffer.from(pcm)}),reset:h=>events.push({kind:'reset',h,time:clock}),close:h=>events.push({kind:'close',h,time:clock}),setVolume:(l,r)=>events.push({kind:'volume',l,r,time:clock})},
  text:{metrics:()=>({height:16,ascent:12,descent:4,aveWidth:8,maxWidth:8}),width:(f,s)=>s.length*8,raster:()=>({w:1,h:1,alpha:new Uint8Array(1)})},settings:new Map(),saveSettings:()=>{},persistFile:()=>{},messageBox:()=>1,beep:()=>{},showHelp:()=>{},canPrint:()=>false,printPage:()=>{},cursorChanged:()=>{},showDialog:()=>{},hideDialog:()=>{}};
 if(driver==='ring'){ringDevice=nativeRingPlatform(platform.audio,formats,()=>clock);platform.audio.directSound=ringDevice.directSound;}
-const game=await createGame({wasm,meta,codeMap,platform,files:[]}),{m,host}=game;
+export const skipCatalog = process.env.SKIP_EDITION ? JSON.parse(fs.readFileSync(path.join(root,'game-inputs/catalog.json'))) : null;
+const edition = skipCatalog?.editions[process.env.SKIP_EDITION];
+if (skipCatalog) assert(edition?.edition, 'Unknown SKIP_EDITION');
+const options = edition && {edition:edition.edition,strings:edition.strings};
+const game=await createGame({wasm,meta,codeMap,platform,files:[],options}),{m,host}=game;
 m.traceApi=id=>{recentApi.push(m.thunkNames[id]);if(recentApi.length>30)recentApi.shift();};
 const module=meta.modules.find(x=>x.file.toLowerCase()==='mss32.dll'),smack=meta.modules.find(x=>x.file.toLowerCase()==='smackw32.dll');
 const exp=(mod,name)=>{const x=mod.exports.find(e=>e[1]===name);assert(x,'Missing native export '+name);return x[2];};

@@ -4,6 +4,7 @@ html, body { margin: 0; height: 100%; background: var(--bg); color: var(--ink); 
 body { overflow: hidden; -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
 #app { position: fixed; inset: 0; }
 #stage { position: absolute; inset: 0; overflow: hidden; background: #000; }
+#media-status { position: absolute; top: max(8px,env(safe-area-inset-top)); left: 50%; transform: translateX(-50%); pointer-events: none; background: #101418ed; color: white; font-size: 13px; padding: 6px 12px; border-radius: 12px; z-index: 2; }
 #screen { position: absolute; left: 0; top: 0; display: block; touch-action: none; outline: none; background: #000; }
 #cursor-clip { position: absolute; left: var(--scene-left); top: var(--scene-top); width: var(--scene-width);
   height: var(--scene-height); overflow: hidden; pointer-events: none; z-index: 3; }
@@ -61,3 +62,23 @@ button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
   #app:has(.ride-pads:not([hidden])) #bar[data-mode="side"] { bottom: auto; }
   #app:has(.ride-pads:not([hidden])) #b-hover, #app:has(.ride-pads:not([hidden])) #b-mute { display: none; }
 }
+
+.edition { display: flex; justify-content: center; align-items: center; gap: .75rem; margin: 12px auto 6px; }
+.edition select { background: #2a3440; color: var(--ink); border: 1px solid #576473; font: inherit; border-radius: 7px; padding: 8px; }
+#start { overflow: auto; box-sizing: border-box; padding: max(10px,env(safe-area-inset-top)) 12px max(14px,env(safe-area-inset-bottom)); }
+#start .card { margin: auto; }
+#start .mouse-hint { margin: 10px auto 0; }
+#start .status:empty { display: none; }
+#fps { position: absolute; top: max(6px, env(safe-area-inset-top)); left: max(6px, env(safe-area-inset-left)); color: #fff; background: #101418d9; padding: 3px 7px; font: 12px/1.3 monospace; border-radius: 4px; pointer-events: none; z-index: 3; }
+#download { z-index: 40; }
+#download-message { overflow-wrap: anywhere; }
+#download .card { max-width: min(82vw,410px); }
+#bar button[hidden] { display: none; }
+@media (max-height: 340px) {
+  #start .card { padding: 9px 14px; }
+  #start .card h1 { font-size: 19px; }
+  .edition { margin: 4px auto; }
+}
+/* Keep settings reachable before play, including when restoring progress. */
+#app:has(#start:not([hidden])) #bar { z-index: 6; }
+#app:has(#start:not([hidden])) #bar :is(#b-text,#b-hover,#res) { display:none; }

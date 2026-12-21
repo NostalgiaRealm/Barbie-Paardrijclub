@@ -6,13 +6,46 @@ function ready(token = 'scene:1') {
   const hold = new CutsceneSkipHold(); hold.setScene(token); hold.setEnabled(true); return hold;
 }
 
-test('one continuous real-time two-second hold skips exactly once until release', () => {
-  const hold = ready(); hold.setHeld('keyboard', true, { now: 10 });
+test('one continuous mouse hold skips a movie exactly once until release', () => {
+  const hold = ready(); hold.setHeld('pointer:1', true, { now: 10 });
   assert.equal(hold.tick(1009), null); assert.equal(hold.progress, 0.4995);
   assert.equal(hold.tick(2009), null); assert.equal(hold.tick(2010), 'scene:1');
   assert.equal(hold.tick(9000), null); assert.equal(hold.progress, 1);
-  assert.equal(hold.setHeld('keyboard', false), true); assert.equal(hold.progress, 0);
-  hold.setHeld('keyboard', true, { now: 10000 }); assert.equal(hold.tick(12000), 'scene:1');
+  assert.equal(hold.setHeld('pointer:1', false), true); assert.equal(hold.progress, 0);
+  hold.setHeld('pointer:1', true, { now: 10000 }); assert.equal(hold.tick(12000), 'scene:1');
+});
+
+test('a single press takes effect without a timing tick and cannot skip a following line', () => {
+  for (const source of ['keyboard', 'pad:0', 'button:Enter', 'pointer:1']) {
+    const hold = ready(0);
+    hold.setHeld(source, true);
+    assert.equal(hold.press(source), 0);
+    assert.equal(hold.press(source), null);
+    hold.setScene(1);
+    assert.equal(hold.press(source), null);
+    assert.equal(hold.tick(10000), null);
+    assert.ok(hold.setHeld(source, false));
+    hold.setHeld(source, true);
+    assert.equal(hold.press(source), 1);
+  }
+});
+
+test('a press cannot transfer ownership from typing or a suspended scene', () => {
+  const hold = ready();
+  hold.setHeld('keyboard', true, { claim: false });
+  assert.equal(hold.press('keyboard'), null);
+  assert.equal(hold.setHeld('keyboard', false), false);
+  hold.setEnabled(false);
+  hold.setHeld('pad:0', true);
+  hold.setEnabled(true);
+  assert.equal(hold.press('pad:0'), null);
+  hold.setHeld('pad:0', false);
+  hold.setHeld('keyboard', true);
+  hold.setHeld('pad:0', true);
+  assert.equal(hold.press('pad:0'), null);
+  hold.cancel();
+  hold.setHeld('pad:0', false);
+  assert.equal(hold.press('keyboard'), null);
 });
 
 test('early release and pause cancel progress rather than accumulate separate holds', () => {

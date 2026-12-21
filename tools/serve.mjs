@@ -40,4 +40,4 @@ http.createServer((req, res) => {
     if (req.method === 'HEAD') { res.end(); return; }
     fs.createReadStream(file).pipe(res);
   });
-}).listen(port, () => console.log(`serving ${root} at http://localhost:${port}/ (cross-origin isolation headers: ${coi ? 'on' : 'off'})`));
+}).listen(port, opt('host', '127.0.0.1'), () => console.log(`serving ${root} at http://localhost:${port}/ (cross-origin isolation headers: ${coi ? 'on' : 'off'})`));

@@ -1,3 +1,4 @@
+import { tr } from './languages.js';
 // Browser input adaptation only; original code owns movement, speed and actions.
 // Evidence and integration: docs/riding-controls.md. No reference game logic copied.
 export const RIDING_ACTIONS = Object.freeze({
@@ -254,15 +255,15 @@ export function createRideControls({ pushInput, canvas, isRunning, settings = {}
         kind === 'race' && ['left', 'right', 'stop'].includes(action);
     }
     const stop = buttons.get('stop');
-    stop.textContent = kind === 'stopped' ? 'Verder' : 'Stop';
-    stop.setAttribute('aria-label', kind === 'stopped' ? 'Verder rijden' : 'Stoppen op het ruiterpad');
+    stop.textContent = kind === 'stopped' ? tr('Verder') : tr('Stop');
+    stop.setAttribute('aria-label', kind === 'stopped' ? tr('Verder rijden') : tr('Stoppen op het ruiterpad'));
     meter.hidden = !scene?.limit || kind === 'stopped';
     explanation.hidden = padHelp.hidden = mode === 'pointer';
   }
   function updateNameHint() {
     nameHint.hidden = !touch || settings.hover || scene?.name === undefined;
     if (!nameHint.hidden) nameHint.textContent = scene.name ?
-      'Tik op het huisje om verder te gaan' : 'Tik op het kaartje om je naam te typen';
+      tr('Tik op het huisje om verder te gaan') : tr('Tik op het kaartje om je naam te typen');
   }
   function setScene(next) {
     const changed = scene?.kind !== next?.kind || scene?.limit !== next?.limit;
@@ -370,7 +371,7 @@ export function createRideControls({ pushInput, canvas, isRunning, settings = {}
         }
       }
     } catch (error) {
-      textStatus.textContent = error.message;
+      textStatus.textContent = tr(error.message);
       textInput.focus({ preventScroll: true });
       return;
     }

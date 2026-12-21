@@ -95,6 +95,11 @@ export function installUser32(m, host) {
   m.api(U + 'CharToOemA', 2, copyStr);
   m.api(U + 'OemToCharA', 2, copyStr);
   m.api(U + 'LoadStringA', 4, (hInst, id, buf, n) => {
+    // Load the localized PE's own strings on a shared engine. A missing
+    // entry stays absent (e.g. the English disc predates the language ID).
+    if (host.options?.strings && id > 0 && id < 16) {
+      return m.writeCStr(buf, host.options.strings[id] ?? '', n);
+    }
     const r = host.resource(hInst, (id >>> 4) + 1, 6);
     if (!r) { if (n) u8[buf] = 0; return 0; }
     let p = r.ptr;

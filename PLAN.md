@@ -18,6 +18,15 @@ Steps 1–7 record the completed original browser/icon releases and desktop vers
 11. **Version 1.0.4 touch controls.** All six desktop packages use the 417-file mobile update with touch speed controls, single-field name entry and one-tap skipping. See [native builds](docs/native-builds.md).
 12. **Website print preview.** The [browser release](docs/hosting.md) corrects the red and blue channels in printed images. Desktop version 1.0.4 retains the previous runtime.
 
+## Version 1.1.0
+
+The active goal covers the four supplied languages, public source builds, self-hosting, controls, print, download recovery, save continuity, package verification and publication on both repositories and the website. Use [the test and difference record](docs/functional-parity.md). The user waived the FPS benchmark for this game. Preserve original timing.
+
+1. Prepare and compare the four disc inventories, native programs, OMT scripts and media. Verify shared parts against every source file.
+2. Build from public inputs. Check the browser and desktop changes, gameplay, audio, saves, memory and loading.
+3. Rehearse the HTTPS switch and limited server. Check off-platform build limitations explicitly.
+4. Commit, verify clean source and personal packaging on both hosts, publish 1.1.0 and verify all downloads and the website switch.
+
 ## Current findings
 
 - Supplied ISO label: `PAARD1_1`. Dutch readme identifies CD-ROM v1.1.
@@ -29,7 +38,7 @@ Steps 1–7 record the completed original browser/icon releases and desktop vers
 - All 67 native inputs have retained analysis exports and projects. The ten NE/LE modules, 21 Direct3D modules, DirectDraw/Input/help, desktop horse and installer layers have undergone their format-specific corrections. Main game/Miles/Smacker and auxiliary indirect-flow reconciliation are complete, with exact original-byte corrections and hash-bound dispositions. Installer-engine metadata uses an older Delphi layout, recovered from its native helper routines.
 - The input scope check also includes all 33 INF files, 59 installed uninstall-log actions and the controller help file's macros. The manual contains no JavaScript or embedded files. Whole-input executable-header scanning found two embedded native payloads; both exactly match already inventoried helper DLLs, including the shell helper's trailing data.
 - Source media inventory has995 WAV members and14 video sources with audio. Full source/native playback, original placement and required browser-output checks pass; `docs/audio-cue-map.json` and `evidence/audio-host/completion.json` bind the final evidence.
-- The user restored SSH access and performed the prepared one-time administrator setup for initial release `20261113T194124Z`, with only one Barbie include added to the shared site. The current published skip release is `20261113T235712Z`; its public delivery and focused browser/race checks pass without another server-configuration change.
+- The user restored SSH access and performed the prepared one-time administrator setup for initial release `20261113T194124Z`, with only one Barbie include added to the shared site. The historical published skip release was `20261113T235712Z`; its public delivery and focused browser/race checks pass without another server-configuration change.
 
 ## Continuation constraints
 

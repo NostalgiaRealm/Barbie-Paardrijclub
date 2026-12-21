@@ -1,0 +1,28 @@
+# Barbie Paardrijclub 1.1.0
+
+[Play online](https://games.nostalgiarealm.com/barbiepaardrijclub/) · [GitHub downloads](https://github.com/NostalgiaRealm/Barbie-Paardrijclub/releases/tag/v1.1.0) · [GitLab downloads](https://gitlab.com/Nostalgia_Realm/Barbie-Paardrijclub/-/releases/v1.1.0)
+
+## What changes for players
+
+- Choose Dutch, English, French or Spanish before pressing Play. Each edition uses its own original pictures, voices, movies, text and save files. Existing Dutch riders stay in the Dutch edition. The manual is in Dutch.
+- During a movie or a spoken line, press E, press the controller's X or Square button, or tap once on the play area. A second press skips the next line. Choices wait for you. The mouse button retains the hold gesture for movies.
+- Press F9 to hide or restore the gear. Touch users can reopen settings with the menu button. The optional update counter is off by default. Animation timing is unchanged.
+- Click a saved rider's name or card to resume. Trying to enter the stable without a rider or with an empty name leaves sign-in usable.
+- Club book photographs use the corrected colors in the desktop edition too. Printing uses the system dialog. The browser continues to use its own print dialog.
+- If the host asks the game to wait, downloads pause together. The game validates the requested bytes before using them. On slow connections an on-screen message explains prolonged waits for new scenes.
+
+## Get the game
+
+Choose one [desktop download](native-builds.md#downloads-and-installation). The Windows x64 installer and ZIP, Linux x64 AppImage and tarball and Intel and Apple silicon macOS ZIPs include all four editions for offline play. Compare the chosen file against `SHA256SUMS.txt`. Windows apps are unsigned. The macOS bundles have ad hoc signatures, without Developer ID or notarization.
+
+[GitHub source](https://github.com/NostalgiaRealm/Barbie-Paardrijclub/tree/v1.1.0) · [GitLab source](https://gitlab.com/Nostalgia_Realm/Barbie-Paardrijclub/-/tree/v1.1.0)
+
+With Node 24, use `npm ci` and `npm run build`. Run `node tools/tests/edition-content.mjs` to verify the mounted files. Use `npm run serve` to play locally, or serve `dist/barbiepaardrijclub/` by following [independent hosting](self-hosting.md). For personal packages, install the [desktop prerequisites](native-builds.md#personal-builds-from-the-public-tag) and run `npm run native:build`. The [research restoration guide](editions.md) describes the separate, optional reconstruction of the original media and extracted data.
+
+## Verification
+
+The [test record](functional-parity.md) covers the selected activity, regressions, save compatibility and web upgrade. The release keeps the original fixed 4:3 presentation. No frame-rate benchmark was requested for this edition. The [known differences](original-anomalies.md) include six unresolved original sound names. The supplied discs have no matching clips. No replacement recordings have been guessed.
+
+The previous web release is `20261214T002038Z`. Keep it as the [rollback target](hosting.md) and preserve its non-index URLs for returning players. Desktop version 1.0.4 predates the website's print correction.
+
+Publication and package checks will be recorded against the immutable tag and the deployed manifest.

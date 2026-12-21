@@ -21,6 +21,8 @@ def verify(filename):
     runtime = set()
     signed_seen = set()
     result = {'file': filename.name, 'platform': platform, 'arch': arch, 'filesChecked': 0, 'runtimeFiles': 0, 'symlinksChecked': 0}
+    with filename.open('rb') as stream:
+        result['sha256'] = hashlib.file_digest(stream, 'sha256').hexdigest()
     metadata = {}
 
     def visit(name, stream, regular):
@@ -100,7 +102,9 @@ def verify(filename):
 
 names = [Path(name).resolve() for name in sys.argv[1:]]
 if not names:
-    names = sorted([*OUTPUT.glob('Barbie-Paardrijclub-*.zip'), *OUTPUT.glob('Barbie-Paardrijclub-*.tar.gz')])
+    names = [OUTPUT / f'Barbie-Paardrijclub-{VERSION}-{suffix}' for suffix in (
+        'linux-x64.tar.gz', 'mac-arm64.zip', 'mac-x64.zip', 'win-x64.zip'
+    )]
 results = [verify(name) for name in names]
 PACKAGING_EVIDENCE.mkdir(parents=True, exist_ok=True)
 (PACKAGING_EVIDENCE / 'archive-payload-checks.json').write_text(json.dumps(results, indent=2) + '\n')

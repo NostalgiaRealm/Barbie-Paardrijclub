@@ -1,4 +1,4 @@
-// Explicit, cooperative completion of the original foreground movie owners.
+// Cooperative completion of one foreground movie or one active spoken line.
 // Offsets and native completion paths are tied to the verified BRC image; see
 // docs/skip-native-evidence.md. Never classify a decoder alone as a cutscene.
 import { gameMemory, trailClasses } from './game-scene.js';
@@ -24,6 +24,8 @@ const scripts = new Map([
   [0x7f13d0, { name: 'Aftiteling', script: 'credits', callback: 0x411090 }],
 ]);
 const TACK_TOUR = { name: 'Uitleg van de zadelkamer', tour: true };
+const DIALOGUE = { name: 'Gesproken tekst' };
+const VOICE_QUEUE = 0x50 + 14 * 8; // Original 0041d190 / 0041d250.
 
 export function installCutsceneSkip(m, host) {
   const memory = gameMemory(m);
@@ -32,6 +34,22 @@ export function installCutsceneSkip(m, host) {
     return;
   }
   const { loaded, original, valid, word, short } = memory;
+  const englishTour = host.options?.edition === 'en';
+  if (englishTour) {
+    // The English CD uses the timed TackTour and one "toolbar" recording.
+    // The shared executable's localized fallback would also request missing
+    // db4073 and enqueue all four closing lines a second time. Retain the
+    // ordinary SoundEnded notification for the two script-owned cues.
+    const slot = loaded(0x7f39d4 + 0x80);
+    if (word(slot) !== loaded(0x42f430) || !m.isCode(loaded(0x41c3b0)))
+      throw new Error('Unsupported tack room speech handler');
+    const callback = m.makeThunk('TackTour::SoundEnded', 8, (esp, scene) => {
+      const cue = word(esp + 4), ended = word(esp + 8);
+      const scripted = /^(db9002|db02050n)$/i.test(filename(cue)?.name);
+      return m.call(loaded(scripted ? 0x41c3b0 : 0x42f430), [cue, ended], scene);
+    });
+    m.view.setUint32(slot, callback, true);
+  }
   function filename(p) {
     if (!valid(p)) return null;
     let s = '';
@@ -66,16 +84,48 @@ export function installCutsceneSkip(m, host) {
     }
     return 0;
   }
+  function finishTour(scene) {
+    // Cancel the authored timer before issuing its original tackTourEnded
+    // event. The event appends the four closing lines after any pending cue.
+    m.call(loaded(0x447590), [loaded(0x804398)], scene);
+    m.call(loaded(0x446c80), [loaded(0x8043a4)]);
+    m.call(loaded(0x42f230), [loaded(0x804398), loaded(0x8043c8)], scene);
+  }
+  function spokenLine(app, scene, vtable) {
+    // The native speech helpers set the speaking flag and queue on channel 14.
+    // A nonempty queue can also contain pending, stopped or silent records.
+    if (!word(app + VOICE_QUEUE + 4) || !valid(scene, 0x1bc) || word(scene + 0x90) !== app ||
+        word(scene + 0x1b8) !== app || !short(scene + 0x17c)) return null;
+    const head = word(app + VOICE_QUEUE), node = word(head), record = word(node + 8);
+    if (!valid(node, 12) || node === head || word(node + 4) !== head || !valid(record, 12)) return null;
+    const object = word(record + 8);
+    if (!valid(object, 0x2c) || original(word(object)) !== 0x7f4568 || word(object + 0x14) !== record ||
+        !word(object + 0x1c) || word(object + 0x24) !== 1 || (word(object + 0x28) & 15) !== 1 ||
+        word(word(object) + 0x20) !== loaded(0x44f4c0) || !m.isCode(loaded(0x44f4c0))) return null;
+    const cue = filename(word(object + 0xc))?.name;
+    if (!cue || /^(s?pause)$/i.test(cue)) return null;
+    return { app, scene, vtable, object, spec: DIALOGUE, kind: 'dialogue', cue,
+      key: `${scene}:voice:${node}:${object}:${cue}` };
+  }
   function inspect() {
     if (word(loaded(0x80a300))) return null; // Original application suspension.
     const app = word(loaded(0x80a36c));
     if (!valid(app, 0xf0)) return null;
     const scene = word(app + 0xec), vtable = original(word(scene));
-    if (vtable === 0x7f39d4 && word(loaded(0x80a0cc)) && valid(scene, 0x2a0) && word(scene + 0x90) === app && word(scene + 0x1b8) === app) {
-      // This native flag gates the whole blocking tour, including the shipped
-      // voice-chain fallback when the optional toolbar sound is unavailable.
+    const film = foreground(app, scene, vtable);
+    if (film && !film.spec.yard) return film;
+    // During the yard story a spoken line takes precedence over its animation.
+    // The fallback tack-room tour is a sequence of separate speech records.
+    const line = spokenLine(app, scene, vtable);
+    if (line) return line;
+    if (vtable === 0x7f39d4 && word(loaded(0x80a0cc)) && !word(app + VOICE_QUEUE + 4) &&
+        valid(scene, 0x2a0) && word(scene + 0x90) === app && word(scene + 0x1b8) === app &&
+        activeScript('tacktour', app, scene)) {
       return { app, scene, vtable, object: scene, spec: TACK_TOUR, kind: 'cutscene', key: `${scene}:tack-tour` };
     }
+    return film;
+  }
+  function foreground(app, scene, vtable) {
     const spec = owners.get(vtable) || logos.get(vtable) || scripts.get(vtable);
     if (!spec || !valid(scene, scripts.has(vtable) ? 0x208 : spec.offset + 4) || word(scene + 0x90) !== app) return null;
     if (scripts.has(vtable)) {
@@ -109,16 +159,6 @@ export function installCutsceneSkip(m, host) {
     return { app, scene, vtable, object, decoder, frame, file, spec, kind: 'video', key: `${scene}:${object}:${decoder}:${file?.name || ''}` };
   }
   let sequence = 0, current = null, published = null, completing = false, suppressedKey = null, keyEvent = 0;
-  function retireTourVoices(app) {
-    // Normal scheduler0044c7a0 retires one stopped head per channel per pass.
-    // Retire only while the tutorial channel's head is already stopped; do not
-    // leave stopped references in front of the optional final narration branch.
-    for (let n = 0; n < 64 && word(app + 0x54 + 14 * 8); n++) {
-      const head = word(app + 0x50 + 14 * 8), node = word(head), record = word(node + 8), sound = word(record + 8);
-      if (!valid(sound, 0x2c) || (word(sound + 0x28) & 10) !== 10) break;
-      m.call(loaded(0x44c7a0), [1], app);
-    }
-  }
   function poll() {
     // This method is safe at asynchronous host checkpoints: it only reads guest
     // memory. Native mutation happens exclusively in request(), at the input pump.
@@ -134,6 +174,7 @@ export function installCutsceneSkip(m, host) {
       sequence = sequence % 0x7fffffff + 1;
       current = { ...found, token: sequence };
       published = { token: sequence, kind: found.kind, name: found.spec.name };
+      if (found.cue) published.cue = found.cue;
       host.cutsceneChanged?.(published);
     } else current = { ...found, token: current.token };
     return published;
@@ -150,34 +191,23 @@ export function installCutsceneSkip(m, host) {
     try {
       m.withNativeContext(() => {
         const { object, scene, spec } = fresh;
-        if (spec.tour) {
-          m.call(loaded(0x447590), [loaded(0x804398)], scene); // Stop only TackTour.
-          // The original stop walks the channel's live queue. Original tour
-          // SoundEnded handlers append the finite successors before its sentinel,
-          // so they are stopped/completed in that same pass, including DB9059.
-          m.call(loaded(0x41d3a0), [], scene);
-          retireTourVoices(fresh.app);
-          if (word(loaded(0x80a0cc))) {
-            // The first scripted delay can precede any voice. Enter the original
-            // final narration-completion branch, then drain its four successors.
-            m.call(loaded(0x42f430), [loaded(0x804420)], scene);
-            m.call(loaded(0x41d3a0), [], scene);
-            retireTourVoices(fresh.app);
-          }
-          // Cached voices can already carry the native "completion delivered"
-          // flag. Once their queue is empty, deliver the tour's original final
-          // completion branch if it has not unlocked the room in this request.
-          if (word(loaded(0x80a0cc)) && !word(fresh.app + 0x54 + 14 * 8))
-            m.call(loaded(0x42f430), [loaded(0x8043b0)], scene);
-          // DB9002's completion can create this overlay during the drain.
-          // Remove it afterwards through the same original deferred removal API
-          // as the authored script, then normalize the final map highlight.
-          m.call(loaded(0x446c80), [loaded(0x8043a4)]);
-          const map = m.call(loaded(0x446bf0), [loaded(0x8014b4)]);
-          if (valid(map, 0xc8)) {
-            const animation = word(map + 0xc4), select = word(word(animation) + 4);
-            if (valid(animation) && m.isCode(select)) m.call(select, [0, 1], animation);
-          }
+        if (fresh.kind === 'dialogue') {
+          // Stop ONLY the playing record. Native Stop emits SoundEnded once and
+          // halts its Miles sample. The normal scheduler retires this record
+          // and starts any successor, including one appended by SoundEnded.
+          // Channel-wide 0044c550 would consume every successor in the same tap.
+          m.call(loaded(0x44f4c0), [], object);
+          if (englishTour && fresh.vtable === 0x7f39d4 && /^(toolbar|db02050n)$/i.test(fresh.cue) &&
+              word(fresh.app + 0xec) === scene && activeScript('tacktour', fresh.app, scene))
+            finishTour(scene);
+          if (fresh.vtable === 0x7f39d4 && /^db9059$/i.test(fresh.cue) &&
+              !word(loaded(0x80a0cc)) && word(fresh.app + 0xec) === scene)
+            m.call(loaded(0x446c80), [loaded(0x8043a4)]);
+        } else if (spec.tour) {
+          // Only the optional authored tour's silent interval qualifies here.
+          // Finish its animation through the native ending. Leave all four
+          // closing lines queued for their own normal playback or skip.
+          finishTour(scene);
         } else if (scripts.has(fresh.vtable)) {
           if (spec.yard) {
             // The original intro-only toolbar/back path selects stable. Its
@@ -207,7 +237,9 @@ export function installCutsceneSkip(m, host) {
             m.view.setUint32(object + 0xf8, 1, true);
         }
       });
-      suppressedKey = fresh.key;
+      // Stop clears the playing bit synchronously. A later repeat of a cue
+      // can reuse its native queue node and sound allocation.
+      suppressedKey = fresh.kind === 'dialogue' ? null : fresh.key;
     } finally {
       completing = false;
       current = null;

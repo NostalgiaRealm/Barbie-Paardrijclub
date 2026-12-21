@@ -1,0 +1,280 @@
+{
+  "edition": "fr",
+  "checks": [
+    "All three real startup logos accept their own immediate skip token and reach the original first menu",
+    "Original startup resolves the correct registry title BARBIE(R) AVENTURES ÉQUESTRES",
+    "Four preferences lines require four fresh presses, halt their actual Miles samples and preserve the menu",
+    "Real movie decoding, stable-token rejection, loop rejection, original completion event before finished flag, original owner/destructor/SmackClose and input restoration",
+    "Real fullscreen OpenDoor decoder, original finish-owner destination and original fullscreen destructor/SmackClose",
+    "Remaining exact foreground class/filename mappings and fullscreen finite completion; gameplay decoder names rejected",
+    "A tap during yard activation reaches the original stable transition once",
+    "Original credits constructor, native Escape handler, authored done loop, ScriptEnded and exactly one exit callback",
+    "Actual first-visit tackroom one skip per line through 13 speech callbacks, original unlock callback, no added visit, restored pan/toolbar and removed overlay",
+    "Original TackTour initial-silence cancellation preserves four closing lines and ongoing ambience",
+    "Yard intro reaches its original stable command after skipping both spoken lines separately"
+  ],
+  "native": [
+    {
+      "owner": "0040ba60",
+      "completion": "004488b0",
+      "destructor": "00450430",
+      "frameSkippedAt": 4,
+      "totalFrames": 333,
+      "events": [
+        {
+          "event": 107,
+          "file": "BellMH1.smk",
+          "finished": 0
+        }
+      ],
+      "closes": 1
+    },
+    {
+      "owner": "00421330",
+      "destructor": "0041a510",
+      "destinations": [
+        {
+          "scene": "carousel",
+          "flag": 1
+        }
+      ],
+      "closes": 1,
+      "transitionRecipient": "test witness; original destructor executed separately"
+    },
+    {
+      "script": "credits",
+      "request": "00411090",
+      "ended": "004110e0",
+      "exitCallbacks": 1
+    },
+    {
+      "tutorial": "TackTour fallback",
+      "visits": 1,
+      "callbacks": [
+        "DB9002",
+        "db4073",
+        "db4074",
+        "db4076",
+        "db4077",
+        "db4078",
+        "db4079",
+        "db4080",
+        "DB02050n",
+        "DB0560",
+        "DB0540",
+        "DB0541",
+        "DB9059"
+      ],
+      "blockingFlag": 0,
+      "overlayRemoved": true
+    },
+    {
+      "tutorial": "TackTour original initial-delay branch",
+      "visits": 1,
+      "blockingFlag": 0,
+      "scriptRunning": false,
+      "ambiencePreserved": true,
+      "stoppedVoices": [
+        "DB0560",
+        "DB0540",
+        "DB0541",
+        "DB9059"
+      ]
+    },
+    {
+      "script": "yard intro",
+      "skipped": [
+        "DB04072",
+        "DB04036"
+      ],
+      "commands": [
+        "stable"
+      ],
+      "commandRecipient": "test witness"
+    }
+  ],
+  "scope": "Original startup logos and preferences dialogue, controlled foreground movie fixtures, original completion/owner cleanup, no gameplay progression or existing saves.",
+  "input": "game-inputs/catalog.json",
+  "logos": [
+    {
+      "token": 1,
+      "kind": "cutscene",
+      "name": "Mattel",
+      "at": 1663.245999984743
+    },
+    {
+      "token": 2,
+      "kind": "cutscene",
+      "name": "Human Code",
+      "at": 2925.3850001503406
+    },
+    {
+      "token": 3,
+      "kind": "cutscene",
+      "name": "Barbie Software",
+      "at": 4187.246000403137
+    }
+  ],
+  "dialogue": [
+    {
+      "token": 4,
+      "cue": "db02048",
+      "sampleStopped": true
+    },
+    {
+      "token": 5,
+      "cue": "db02049",
+      "sampleStopped": true
+    },
+    {
+      "token": 6,
+      "cue": "db02045",
+      "sampleStopped": true
+    },
+    {
+      "token": 7,
+      "cue": "db02046",
+      "sampleStopped": true
+    },
+    {
+      "token": 26,
+      "cue": "DB9002",
+      "sampleStopped": true
+    },
+    {
+      "token": 27,
+      "cue": "db4073",
+      "sampleStopped": true
+    },
+    {
+      "token": 28,
+      "cue": "db4074",
+      "sampleStopped": true
+    },
+    {
+      "token": 29,
+      "cue": "db4076",
+      "sampleStopped": true
+    },
+    {
+      "token": 30,
+      "cue": "db4077",
+      "sampleStopped": true
+    },
+    {
+      "token": 31,
+      "cue": "db4078",
+      "sampleStopped": true
+    },
+    {
+      "token": 32,
+      "cue": "db4079",
+      "sampleStopped": true
+    },
+    {
+      "token": 33,
+      "cue": "db4080",
+      "sampleStopped": true
+    },
+    {
+      "token": 34,
+      "cue": "DB02050n",
+      "sampleStopped": true
+    },
+    {
+      "token": 35,
+      "cue": "DB0560",
+      "sampleStopped": true
+    },
+    {
+      "token": 36,
+      "cue": "DB0540",
+      "sampleStopped": true
+    },
+    {
+      "token": 37,
+      "cue": "DB0541",
+      "sampleStopped": true
+    },
+    {
+      "token": 38,
+      "cue": "DB9059",
+      "sampleStopped": true
+    },
+    {
+      "token": 40,
+      "cue": "DB0560",
+      "sampleStopped": true
+    },
+    {
+      "token": 41,
+      "cue": "DB0540",
+      "sampleStopped": true
+    },
+    {
+      "token": 42,
+      "cue": "DB0541",
+      "sampleStopped": true
+    },
+    {
+      "token": 43,
+      "cue": "DB9059",
+      "sampleStopped": true
+    },
+    {
+      "token": 45,
+      "cue": "DB04072",
+      "sampleStopped": true
+    },
+    {
+      "token": 47,
+      "cue": "DB04036",
+      "sampleStopped": true
+    }
+  ],
+  "status": "passed",
+  "timeMs": 28890.502000664164,
+  "wasmSha256": "f54b7bc2fc87faf8df4a81574ed228bb7803a5f475b33f9837bb7c99f41241c8",
+  "sources": [
+    {
+      "file": "source/host/cutscene-skip.js",
+      "sha256": "b6db33edca9511d3a773d42819c0914398b34799416eba6590e4be7331e1516c"
+    },
+    {
+      "file": "source/host/game-scene.js",
+      "sha256": "9d05f97422b32128ae880c1debf81e6435430e4463c7a4af22f6f03351dd0e60"
+    },
+    {
+      "file": "tools/tests/native-cutscene-skip.mjs",
+      "sha256": "9699364f2cbd8f371b832c01dd955a4f99d476bdab0a1ea6ae70009803210408"
+    },
+    {
+      "file": "tools/audio/native-harness.mjs",
+      "sha256": "aca0074edd22e96c2433f9760683bac1d99e0d9e21968cc03367f142f933556b"
+    },
+    {
+      "file": "game-inputs/catalog.json",
+      "sha256": "c6bf14fc80a3c5ff398f880c4e385673bb8a42a8729bcc27a40717fd18c01327"
+    },
+    {
+      "file": "source/web/segments.js",
+      "sha256": "2d3c9e46b96efe370461ae8372ed9b4e19b877df60340fe78c7b10db7f7fdf79"
+    },
+    {
+      "file": "source/host/kernel32.js",
+      "sha256": "162af389f90029c521f49e2d5954cdd93f47e44655cf483a520dd4c1be33f2ab"
+    },
+    {
+      "file": "source/host/user32.js",
+      "sha256": "803bf715b3d2a2c355d2d9e8c6677cf407d3f9400bc12b333610ff95a9786b24"
+    },
+    {
+      "file": "source/host/pager-delay.js",
+      "sha256": "3156dc0409fb2db6f32d8449f5f198823bdd3758b29f705a22d9bd69c85459f6"
+    },
+    {
+      "file": "source/host/runtime.js",
+      "sha256": "ce2e673f809e80a3819fe6612d3b7ceac7eebcaec44c660879f00a30eacc39dd"
+    }
+  ]
+}

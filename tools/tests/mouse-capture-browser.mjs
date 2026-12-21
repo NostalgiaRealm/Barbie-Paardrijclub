@@ -6,6 +6,7 @@ import { createServer } from 'node:http';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { chromium } from 'playwright';
+import { bundleEntry } from '../bundle.mjs';
 
 const root = fileURLToPath(new URL('../..', import.meta.url));
 const fixture = `
@@ -26,6 +27,7 @@ const fixture = `
     self.postMessage({ t: 'cursor', css: 'default' });
   };
 `;
+const worklet = await bundleEntry('directsound-worklet');
 const server = createServer(async (req, res) => {
   const { pathname } = new URL(req.url, 'http://localhost');
   res.setHeader('Cross-Origin-Opener-Policy', 'same-origin');
@@ -35,6 +37,9 @@ const server = createServer(async (req, res) => {
     if (pathname === '/') {
       type = 'text/html';
       data = await readFile(path.join(root, 'public/index.html'));
+    } else if (pathname === '/src/web/directsound-worklet.js') {
+      type = 'text/javascript';
+      data = worklet;
     } else if (pathname === '/src/web/worker.js') {
       type = 'text/javascript';
       data = fixture;
@@ -236,14 +241,38 @@ try {
     [[4, 40, 0, 80], [5, 40, 0, 80]]);
   await sceneChange({ kind: 'trail', speed: 4, limit: 14 });
   assert.equal(await touch.locator('.ride-button:visible').count(), 6);
-  for (const [width, height] of [[568, 320], [844, 390], [360, 800], [320, 568]]) {
+  const cdp = await touch.context().newCDPSession(touch);
+  const faster = await touch.locator('.ride-faster').boundingBox();
+  await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [
+    { x: faster.x + faster.width / 2, y: faster.y + faster.height / 2, id: 1 },
+  ] });
+  await mobile.evaluate(() => self.postMessage({ t: 'cutscene', scene: { kind: 'dialogue', token: 41, name: 'Gesproken tekst' } }));
+  const line = touch.locator('.cutscene-skip[data-dialogue=true] .cutscene-skip-button');
+  await line.waitFor();
+  await cdp.send('Input.dispatchTouchEvent', { type: 'touchEnd', touchPoints: [] });
+  assert.deepEqual((await readTouch()).filter(([type]) => [4, 5, 6].includes(type)),
+    [[4, 38, 0, 72], [5, 38, 0, 72]], 'speech starting mid-ride preserves held speed control');
+  for (const [width, height] of [[568, 320], [844, 390], [360, 800], [320, 568], [480, 360]]) {
     await touch.setViewportSize({ width, height });
     await touch.waitForFunction(width => document.querySelector('#screen').clientWidth === width, width);
     assert(await touch.locator('.ride-button').evaluateAll(buttons => buttons.every(button => {
       const { x, y, width, height } = button.getBoundingClientRect();
       return width >= 44 && height >= 44 && document.elementFromPoint(x + width / 2, y + height / 2) === button;
     })), `touch targets remain reachable at ${width}×${height}`);
+    assert(await line.evaluate(button => {
+      const box = button.getBoundingClientRect();
+      return [...document.querySelectorAll('.ride-button, #bar button')].every(other => {
+        const r = other.getBoundingClientRect();
+        return r.width === 0 || r.right <= box.left || r.left >= box.right || r.bottom <= box.top || r.top >= box.bottom;
+      });
+    }), `speech prompt avoids ride and toolbar controls at ${width}×${height}`);
   }
+  await readTouch();
+  await touch.touchscreen.tap(240, 180);
+  assert.deepEqual((await readTouch()).filter(([type]) => [2, 3, 6, 9].includes(type)), [[9, 41, 0, 0]],
+    'one tap skips the line without clicking through or interrupting steering');
+  await mobile.evaluate(() => self.postMessage({ t: 'cutscene', scene: null }));
+  await line.waitFor({ state: 'hidden' });
   await sceneChange({ kind: 'stopped' });
   assert.deepEqual(await touch.locator('.ride-button:visible').allTextContents(), ['Verder']);
   await sceneChange({ kind: 'other' });

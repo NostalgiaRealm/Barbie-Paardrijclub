@@ -1,6 +1,14 @@
-// Portable hold control adapted from RedCat Spookkasteel's CutsceneSkipHold.
-// Only the worker decides which original scene/video is eligible and how it ends.
+// The mouse hold for movies follows RedCat Spookkasteel. Dialogue clicks,
+// keyboard and gamepad presses fire on the first edge, as in Alex on the Farm.
+// Only the worker decides which line/movie is eligible and how it ends.
 export const SKIP_HOLD_MS = 2000;
+
+const messages = {
+  nl: { skip: 'Overslaan', line: 'Zin overslaan', tap: 'Tik op het scherm om over te slaan', tapLine: 'Tik om de zin over te slaan', hold: 'Houd de muisknop 2 s ingedrukt', progress: 'Voortgang overslaan' },
+  en: { skip: 'Skip', line: 'Skip line', tap: 'Tap the screen to skip', tapLine: 'Tap to skip this line', hold: 'Hold the mouse button for 2 s', progress: 'Skip progress' },
+  fr: { skip: 'Passer', line: 'Passer la réplique', tap: 'Touchez l’écran pour passer', tapLine: 'Touchez pour passer la réplique', hold: 'Maintenez le clic pendant 2 s', progress: 'Progression' },
+  es: { skip: 'Saltar', line: 'Saltar frase', tap: 'Toca la pantalla para saltar', tapLine: 'Toca para saltar la frase', hold: 'Mantén pulsado el ratón 2 s', progress: 'Progreso' },
+};
 
 export class CutsceneSkipHold {
   constructor() {
@@ -38,6 +46,11 @@ export class CutsceneSkipHold {
     // Do not let a held key/button carry through a pause or a new scene token.
     this.blocked = this.held.size > 0;
   }
+  press(source) {
+    if (!this.active || this.blocked || this.consumed || this.held.size !== 1 || !this.owned.has(source)) return null;
+    this.consumed = true;
+    return this.token;
+  }
   tick(now) {
     if (!this.active || !this.held.size || this.blocked || this.consumed || !Number.isFinite(now)) {
       this.last = null; return null;
@@ -57,24 +70,25 @@ export function isSkipTextTarget(target) {
   return !!target && (target.isContentEditable || !!target.closest?.('input, textarea, select, [contenteditable=""], [contenteditable="true"], [role="textbox"]'));
 }
 
-export function createCutsceneSkip({ canvas, onSkip, isEnabled = () => true, onConsume = () => {}, document: doc = globalThis.document }) {
+export function createCutsceneSkip({ canvas, onSkip, isEnabled = () => true, isEditingName = () => false, onConsume = () => {}, document: doc = globalThis.document }) {
   const win = doc.defaultView, hold = new CutsceneSkipHold();
   const listeners = [], pointers = new Map();
   let destroyed = false, scene = null, controller = false, previousVisible = false, renderedState = null;
   let touchMode = win.matchMedia('(pointer: coarse)').matches;
-  let tap = null, submitted = false;
+  let tap = null, submitted = false, consumedTouch = null;
+  const touchPointers = new Set();
   const make = (tag, className, text) => {
     const el = doc.createElement(tag); if (className) el.className = className;
     if (text) el.textContent = text; return el;
   };
   const element = make('div', 'cutscene-skip');
-  element.hidden = true; element.setAttribute('role', 'group'); element.setAttribute('aria-label', 'Filmpje overslaan');
+  element.hidden = true; element.setAttribute('role', 'group');
   const button = make('button', 'cutscene-skip-button'); button.type = 'button';
   const words = make('span', 'cutscene-skip-words');
-  const label = make('span', 'cutscene-skip-label', 'Overslaan · 2 s');
-  const hint = make('span', 'cutscene-skip-key', 'Houd E ingedrukt'); words.append(label, hint);
+  const label = make('span', 'cutscene-skip-label');
+  const hint = make('span', 'cutscene-skip-key'); words.append(label, hint);
   const progress = make('span', 'cutscene-skip-circle');
-  progress.setAttribute('role', 'progressbar'); progress.setAttribute('aria-label', 'Voortgang overslaan');
+  progress.setAttribute('role', 'progressbar');
   progress.setAttribute('aria-valuemin', '0'); progress.setAttribute('aria-valuemax', '100'); progress.setAttribute('aria-valuenow', '0');
   const svg = doc.createElementNS('http://www.w3.org/2000/svg', 'svg');
   svg.setAttribute('viewBox', '0 0 44 44'); svg.setAttribute('aria-hidden', 'true');
@@ -102,14 +116,18 @@ export function createCutsceneSkip({ canvas, onSkip, isEnabled = () => true, onC
     onSkip(token);
   }
   function render() {
-    const visible = hold.active, ratio = hold.progress, holding = hold.held.size > 0 && !hold.blocked;
+    const visible = hold.active, ratio = hold.progress, holding = hold.held.size > 0 && !hold.blocked && !hold.consumed;
     const showTap = touchMode && !controller && !holding;
     const sceneLabel = scene?.label || '';
+    const dialogue = scene?.kind === 'dialogue';
+    const copy = messages[doc.documentElement.lang.split('-')[0]] || messages.nl;
+    const editing = isEditingName();
     // Ordinary play has no skip UI. Do not rewrite hidden DOM on every frame.
     if (renderedState && renderedState.visible === visible && renderedState.ratio === ratio &&
         renderedState.holding === holding && renderedState.controller === controller &&
-        renderedState.showTap === showTap && renderedState.sceneLabel === sceneLabel) return;
-    renderedState = { visible, ratio, holding, controller, showTap, sceneLabel };
+        renderedState.showTap === showTap && renderedState.sceneLabel === sceneLabel &&
+        renderedState.dialogue === dialogue && renderedState.copy === copy && renderedState.editing === editing) return;
+    renderedState = { visible, ratio, holding, controller, showTap, sceneLabel, dialogue, copy, editing };
     if (element.hidden === visible) element.hidden = !visible;
     if (!visible && previousVisible && doc.activeElement === button) button.blur();
     previousVisible = visible;
@@ -118,17 +136,28 @@ export function createCutsceneSkip({ canvas, onSkip, isEnabled = () => true, onC
     progress.setAttribute('aria-valuenow', String(percent));
     button.dataset.holding = String(holding);
     element.dataset.tap = String(showTap);
-    label.textContent = showTap ? 'Tik op het scherm om over te slaan' : 'Overslaan · 2 s';
-    hint.textContent = controller ? 'Houd X / □ ingedrukt' : 'Houd E ingedrukt';
+    element.dataset.dialogue = String(dialogue);
+    label.textContent = dialogue ? (showTap ? copy.tapLine : copy.line) : (showTap ? copy.tap : copy.skip);
+    hint.textContent = dialogue ? '' : copy.hold;
     symbol.textContent = controller ? 'X / □' : 'E';
-    const help = showTap ? label.textContent : `Houd ${controller ? 'X of vierkant' : 'E'} of deze knop twee seconden ingedrukt om over te slaan`;
+    progress.hidden = dialogue && editing && !controller;
+    progress.setAttribute('aria-label', copy.progress);
+    element.setAttribute('aria-label', label.textContent);
+    const help = showTap || progress.hidden ? label.textContent : [label.textContent, symbol.textContent, hint.textContent].filter(Boolean).join(' · ');
     button.setAttribute('aria-label', help);
-    element.title = sceneLabel ? `${sceneLabel} — ${help}` : help;
+    element.title = sceneLabel && copy === messages.nl ? `${sceneLabel} — ${help}` : help;
   }
   function claim(source, down, options = {}) {
-    const alreadyOwned = hold.owned.has(source);
+    // Buttons already held when a line begins keep their original owner.
+    if (down && hold.held.has(source)) return hold.owned.has(source);
     const consumed = hold.setHeld(source, down, options);
-    if (down && consumed && !alreadyOwned) onConsume();
+    if (down && consumed) {
+      onConsume();
+      if (!source.startsWith('pointer:') || scene?.kind === 'dialogue') {
+        const token = hold.press(source);
+        if (token !== null) submitSkip(token);
+      }
+    }
     render(); return consumed;
   }
   function prevent(event) { event.preventDefault(); event.stopPropagation(); }
@@ -149,7 +178,7 @@ export function createCutsceneSkip({ canvas, onSkip, isEnabled = () => true, onC
     let consumed = false;
     if (event.type === 'keyup') consumed = claim('keyboard', false);
     else if (event.type === 'keydown') {
-      const eligible = hold.active && !event.ctrlKey && !event.metaKey && !event.altKey && !event.isComposing && !isSkipTextTarget(event.target);
+      const eligible = hold.active && !event.ctrlKey && !event.metaKey && !event.altKey && !event.isComposing && !isEditingName() && !isSkipTextTarget(event.target);
       // After blur an outside-window keyup may be lost. A new non-repeat press
       // proves the previous physical press ended; an autorepeat cannot rearm it.
       if (!event.repeat && hold.held.has('keyboard')) hold.setHeld('keyboard', false);
@@ -161,7 +190,7 @@ export function createCutsceneSkip({ canvas, onSkip, isEnabled = () => true, onC
         return consumed;
       }
       if (event.repeat && !hold.held.has('keyboard')) hold.setHeld('keyboard', true, { claim: false });
-      controller = false;
+      controller = false; touchMode = false;
       consumed = claim('keyboard', true, { now: win.performance.now() });
     }
     if (consumed) prevent(event);
@@ -175,6 +204,8 @@ export function createCutsceneSkip({ canvas, onSkip, isEnabled = () => true, onC
   // Capture before the canvas translates a touch into native mouse events.
   // Only release at the original location can skip, and only in the same scene.
   listen(win, 'pointerdown', event => {
+    consumedTouch = null;
+    touchPointers.delete(event.pointerId);
     touchMode = event.pointerType === 'touch';
     if (!touchMode) return;
     controller = false;
@@ -183,31 +214,43 @@ export function createCutsceneSkip({ canvas, onSkip, isEnabled = () => true, onC
     syncEnabled();
     if (!hold.active) return;
     prevent(event);
+    touchPointers.add(event.pointerId);
     if (!event.isPrimary || submitted || hold.held.size) return;
     tap = { id: event.pointerId, x: event.clientX, y: event.clientY };
     onConsume();
     render();
   }, { capture: true });
   function trackTap(event) {
-    if (event.pointerId !== tap?.id) return;
+    if (!touchPointers.has(event.pointerId)) return;
     prevent(event);
+    if (event.pointerId !== tap?.id) return;
     if (Math.hypot(event.clientX - tap.x, event.clientY - tap.y) > 14) tap = null;
   }
   listen(win, 'pointermove', trackTap, { capture: true });
   listen(win, 'pointerup', event => {
     trackTap(event);
+    if (!touchPointers.delete(event.pointerId)) return;
+    consumedTouch = { x: event.clientX, y: event.clientY, at: event.timeStamp };
     syncEnabled();
     if (event.pointerId !== tap?.id) return;
     tap = null;
     if (!hold.held.size) submitSkip(hold.token);
   }, { capture: true });
   for (const type of ['pointercancel', 'lostpointercapture']) listen(win, type, event => {
+    if (type === 'pointercancel') touchPointers.delete(event.pointerId);
     if (event.pointerId === tap?.id) tap = null;
+  }, { capture: true });
+  // Some browsers synthesize a click after pointerup even when pointerdown
+  // was prevented. A new physical press always clears this short-lived guard.
+  listen(win, 'click', event => {
+    if (!consumedTouch || !event.detail || event.timeStamp - consumedTouch.at > 750 ||
+        Math.hypot(event.clientX - consumedTouch.x, event.clientY - consumedTouch.y) > 14) return;
+    prevent(event);
   }, { capture: true });
   function pressPointer(event) {
     syncEnabled();
     if (!hold.active || event.button !== 0 || pointers.has(event.pointerId)) return false;
-    prevent(event); controller = false;
+    prevent(event); controller = false; touchMode = false;
     const source = `pointer:${event.pointerId}`; pointers.set(event.pointerId, source);
     if (!doc.pointerLockElement) {
       try { button.setPointerCapture(event.pointerId); } catch { /* global release remains available */ }
@@ -228,7 +271,7 @@ export function createCutsceneSkip({ canvas, onSkip, isEnabled = () => true, onC
   listen(win, 'pointercancel', (event) => releasePointer(event, true));
   listen(button, 'lostpointercapture', (event) => releasePointer(event, true));
   listen(button, 'contextmenu', prevent);
-  listen(button, 'click', prevent); // A click alone never bypasses the hold.
+  listen(button, 'click', prevent);
   for (const type of ['keydown', 'keyup']) listen(win, type, (event) => {
     const source = `button:${event.code}`;
     if (!hold.owned.has(source)) return;
@@ -242,7 +285,7 @@ export function createCutsceneSkip({ canvas, onSkip, isEnabled = () => true, onC
     syncEnabled(); const source = `button:${event.code}`;
     if (type === 'keyup') { if (claim(source, false)) prevent(event); return; }
     if (!hold.active || event.ctrlKey || event.metaKey || event.altKey || event.isComposing) return;
-    prevent(event); controller = false;
+    prevent(event); controller = false; touchMode = false;
     if (event.repeat && !hold.held.has(source)) hold.setHeld(source, true, { claim: false });
     claim(source, true, { now: win.performance.now() });
   });

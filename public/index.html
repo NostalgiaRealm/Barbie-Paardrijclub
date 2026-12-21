@@ -14,11 +14,21 @@
 <div id="app">
   <div id="stage">
     <canvas id="screen" width="640" height="480" tabindex="0" aria-label="Barbie Paardrijclub"></canvas>
+    <output id="fps" aria-live="off" hidden></output>
+    <span id="media-status" role="status" hidden></span>
     <div id="cursor-clip" aria-hidden="true"><div id="vcursor" hidden></div></div>
     <div id="start" class="overlay">
       <div class="card">
         <h1>Barbie Paardrijclub</h1>
-        <p class="sub">De oorspronkelijke Nederlandse cd-romgame</p>
+        <label class="edition">Taal
+          <select id="language" autocomplete="off">
+            <option lang="nl" value="nl">Nederlands</option>
+            <option lang="en" value="en">English</option>
+            <option lang="fr" value="fr">Français</option>
+            <option lang="es" value="es">Español</option>
+          </select>
+        </label>
+        <p class="sub">Elke taal heeft eigen opgeslagen spellen.</p>
         <button id="play" class="primary" disabled>Laden…</button>
         <p class="mouse-hint sub">De muis blijft in het spel. Druk op Esc om te pauzeren en de muis vrij te geven.</p>
         <p id="status" class="status"></p>
@@ -33,11 +43,15 @@
     </div>
     <div id="paused" class="overlay" hidden><div class="card"><h2>Gepauzeerd</h2><p id="mouse-status" class="sub" role="status"></p><button id="resume" class="primary">Verder spelen</button></div></div>
   </div>
+  <div id="download" class="overlay" hidden>
+    <div class="card"><p id="download-message" role="status"></p><button id="download-retry" class="primary" hidden>Opnieuw</button></div>
+  </div>
   <div id="bar" role="toolbar" aria-label="Browserbediening">
     <button id="b-text" title="Naam typen">⌨</button>
     <button id="b-hover" title="Aanwijzen zonder te klikken" aria-pressed="false">☝</button>
     <button id="b-mute" title="Geluid aan of uit" aria-pressed="false">🔊</button>
     <button id="b-full" title="Volledig scherm">⛶</button>
+    <button id="b-restore" hidden title="Instellingen">☰</button>
     <button id="b-settings" title="Instellingen">⚙</button>
     <span id="res" title="Werkelijke beeldafmetingen"></span>
   </div>
@@ -60,6 +74,7 @@
         <option value="smooth">Vloeiend</option>
       </select>
     </label>
+    <label class="check"><input id="s-fps" type="checkbox"> FPS-teller tonen</label>
     <label>Volume <output id="o-vol"></output>
       <input id="s-vol" type="range" min="0" max="100" step="5" value="100">
     </label>

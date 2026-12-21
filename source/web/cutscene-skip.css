@@ -6,7 +6,7 @@
   bottom: max(86px, 18vh, calc(env(safe-area-inset-bottom) + 86px));
   max-width: calc(100vw - 80px); pointer-events: none;
 }
-.cutscene-skip[hidden] { display: none; }
+.cutscene-skip[hidden], .cutscene-skip-circle[hidden] { display: none; }
 .mouse-captured .cutscene-skip {
   --skip-inset: min(calc(var(--scene-width) * .08), 58px);
   right: calc(100% - var(--scene-left) - var(--scene-width) + var(--skip-inset));
@@ -47,4 +47,24 @@
 @media (min-aspect-ratio: 2/1) and (min-width: 740px) {
   .cutscene-skip[data-tap="true"] { right: auto; left: max(10px, env(safe-area-inset-left)); width: calc(var(--scene-left, 164px) - 20px); }
   .cutscene-skip[data-tap="true"] .cutscene-skip-button { border-radius: 16px; padding: 10px; }
+}
+/* Ordinary dialogue can coincide with riding. Leave both sets of controls,
+   the original toolbar, the upper-left counter and the right edge clear. */
+.cutscene-skip[data-dialogue="true"] {
+  bottom: auto; top: max(8px, env(safe-area-inset-top));
+  left: 50%; right: auto; transform: translateX(-50%);
+  width: max-content; max-width: min(52vw, calc(var(--scene-width, 100vw) - 16px));
+}
+.mouse-captured .cutscene-skip[data-dialogue="true"] { top: calc(var(--scene-top) + 8px); }
+.cutscene-skip[data-dialogue="true"] .cutscene-skip-button {
+  padding: 5px 12px; min-height: 44px; max-width: 100%; gap: 7px;
+  font-size: 13px; border-radius: 22px;
+}
+.cutscene-skip[data-dialogue="true"] .cutscene-skip-circle {
+  width: 30px; height: 30px; flex-basis: 30px;
+}
+@media (any-pointer: coarse) and (max-width: 700px) {
+  #app:has(#bar[data-mode="float"]) .cutscene-skip[data-dialogue="true"] {
+    top: calc(60px + env(safe-area-inset-top));
+  }
 }

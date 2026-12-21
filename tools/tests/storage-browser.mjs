@@ -1,13 +1,19 @@
 // Binary photo/progress persistence, migration and transaction rollback in real Chromium.
 import fs from 'node:fs';
 import path from 'node:path';
-import { createRequire } from 'node:module';
+import { chromium } from 'playwright';
 const root=path.resolve(import.meta.dirname,'../..');
-const {chromium}=createRequire(path.join(root,'../A2 Racer 4/node_modules/package.json'))('playwright');
-const browser=await chromium.launch({executablePath:'/usr/bin/google-chrome',headless:true});
+const browser=await chromium.launch({executablePath:process.env.CHROME_BIN || '/usr/bin/google-chrome',headless:true});
 try {
  const page=await browser.newPage();
- await page.goto('http://localhost:8099/barbiepaardrijclub/');
+ // The released main bundle inlines storage.js. Serve its maintained source
+ // alone to exercise IndexedDB without starting a game or requiring a server.
+ await page.route('https://fixture.invalid/**', route => {
+   if (new URL(route.request().url()).pathname === '/src/web/storage.js')
+     return route.fulfill({ contentType:'text/javascript', path:path.join(root,'source/web/storage.js') });
+   return route.fulfill({ contentType:'text/html', body:'<!doctype html><title>Storage test</title>' });
+ });
+ await page.goto('https://fixture.invalid/');
  const result=await page.evaluate(async()=>{
   const {GameStorage}=await import('./src/web/storage.js');
   const storage=new GameStorage('barbie-storage-fixture');
@@ -39,7 +45,8 @@ try {
   return {bytes:bytes.length,sha256:await digest(bytes),reopen:true,legacyMigration:true,newerDataPreserved:true,failedReplacementAtomic:true,delete:true,replace:true};
  });
  const report={browser:browser.version(),...result};
- fs.mkdirSync(path.join(root,'evidence/browser'),{recursive:true});
- fs.writeFileSync(path.join(root,'evidence/browser/storage.json'),JSON.stringify(report,null,2)+'\n');
+ const out=process.env.STORAGE_OUT || path.join(root,'evidence/browser');
+ fs.mkdirSync(out,{recursive:true});
+ fs.writeFileSync(path.join(out,'storage.json'),JSON.stringify(report,null,2)+'\n');
  console.log(report);
 } finally {await browser.close();}

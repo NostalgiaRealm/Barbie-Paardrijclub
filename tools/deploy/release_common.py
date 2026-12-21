@@ -124,7 +124,12 @@ def verify_bindings(project, records):
 def validate_gates(gates, manifest_hash, *, project=None):
     require(gates.get('status') == 'complete', 'Final release gates are not complete')
     require(gates.get('releaseManifestSha256') == manifest_hash, 'Final gates bind a different release manifest')
-    for name in ('audio', 'performance'):
+    if gates.get('schema') == 2:
+        require(gates.get('frameRate') == 'waived-by-owner', 'Missing benchmark decision')
+        names = ('audio','gameplay','memory','loading','upgrade')
+    else:
+        names = ('audio','performance')
+    for name in names:
         check = gates.get('checks', {}).get(name, {})
         require(check.get('status') == 'complete', 'Incomplete final gate: ' + name)
         evidence = check.get('evidence')

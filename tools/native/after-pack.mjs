@@ -22,5 +22,5 @@ export default async function afterPack(context) {
   }
   const report = { ...result, platform, arch, signing };
   await writeFile(path.join(output, `integrity-${platform}-${arch}.json`), JSON.stringify(report, null, 2) + '\n');
-  console.log(`Verified ${platform}/${arch}: ${result.runtime.files} frozen game files, wrapper allowlist and version ${result.applicationVersion}.`);
+  console.log(`Verified ${platform}/${arch}: ${result.runtime.files} matching web export files, wrapper allowlist and version ${result.applicationVersion}.`);
 }

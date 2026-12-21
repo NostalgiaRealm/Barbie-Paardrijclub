@@ -3,10 +3,10 @@ import { readFile, readdir, stat, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { hash, project, verifyRuntime } from './verify-package.mjs';
-import { release, runtimeRoot, outputRoot, requirePinnedRelease } from './release-config.mjs';
+import { release, runtimeRoot, outputRoot } from './release-config.mjs';
 
 export async function writeReleaseManifest(runtime) {
-  requirePinnedRelease();
+  runtime ??= await verifyRuntime(runtimeRoot);
   const metadata = JSON.parse(await readFile(path.join(project, 'package.json'), 'utf8'));
   const output = outputRoot;
   assert.equal(metadata.version, release.version);
@@ -24,7 +24,7 @@ export async function writeReleaseManifest(runtime) {
       const report = JSON.parse(await readFile(file, 'utf8'));
       assert.equal(report.status, 'passed');
       assert.equal(report.applicationVersion, release.version);
-      assert.equal(report.runtime.manifestSha256, release.manifestSha256);
+      assert.deepEqual(report.runtime, runtime, `Unrelated package report: ${name}`);
       integrityReports.push(record);
       if (report.platform === 'darwin') {
         assert.equal(report.signing.status, 'passed');
@@ -42,11 +42,11 @@ export async function writeReleaseManifest(runtime) {
   await writeFile(path.join(output, 'release-manifest.json'), JSON.stringify({
     application: 'Barbie Paardrijclub', version: metadata.version,
     electronVersion: metadata.devDependencies.electron, electronBuilderVersion: metadata.devDependencies['electron-builder'],
-    runtime: runtime ?? await verifyRuntime(runtimeRoot),
+    runtime,
     releaseDescriptorSha256: await hash(path.join(project, 'desktop/release.json')),
     packageLockSha256: await hash(path.join(project, 'package-lock.json')),
     iconsManifestSha256: await hash(path.join(project, 'desktop/icons/manifest.json')),
-    packaging: 'Offline desktop applications embedding the frozen browser game and Electron runtime.',
+    packaging: 'Offline desktop applications embedding the verified browser export and Electron runtime.',
     signing: {
       windows: { kind: 'unsigned' },
       macOS: {

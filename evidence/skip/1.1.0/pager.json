@@ -1,0 +1,136 @@
+{
+  "edition": "nl",
+  "checks": [
+    "All three real startup logos accept their own immediate skip token and reach the original first menu",
+    "Original startup resolves the correct registry title BARBIE® PAARDRIJCLUB",
+    "Four preferences lines require four fresh presses, halt their actual Miles samples and preserve the menu",
+    "PagerDelay checks speaking and busy flags every 250 ms, then delivers ScriptEnded once"
+  ],
+  "native": [
+    {
+      "variant": "original",
+      "requestedMs": 7000,
+      "checks": [],
+      "endsMs": [
+        6756
+      ],
+      "before": 0,
+      "after": 0
+    },
+    {
+      "variant": "corrected",
+      "requestedMs": 7000,
+      "checks": [
+        {
+          "ms": 7006,
+          "talking": true,
+          "busy": true
+        },
+        {
+          "ms": 7257,
+          "talking": false,
+          "busy": true
+        },
+        {
+          "ms": 7507,
+          "talking": false,
+          "busy": false
+        }
+      ],
+      "endsMs": [
+        7507
+      ],
+      "before": 0,
+      "after": 128
+    }
+  ],
+  "scope": "Original PagerDelay script with a disposable trail owner. ScriptEnded is intercepted before choosing a pager destination.",
+  "input": "game-inputs/catalog.json",
+  "logos": [
+    {
+      "token": 1,
+      "kind": "cutscene",
+      "name": "Mattel",
+      "at": 1663.245999984743
+    },
+    {
+      "token": 2,
+      "kind": "cutscene",
+      "name": "Human Code",
+      "at": 2925.3850001503406
+    },
+    {
+      "token": 3,
+      "kind": "cutscene",
+      "name": "Barbie Software",
+      "at": 4187.246000403137
+    }
+  ],
+  "dialogue": [
+    {
+      "token": 4,
+      "cue": "db02048",
+      "sampleStopped": true
+    },
+    {
+      "token": 5,
+      "cue": "db02049",
+      "sampleStopped": true
+    },
+    {
+      "token": 6,
+      "cue": "db02045",
+      "sampleStopped": true
+    },
+    {
+      "token": 7,
+      "cue": "db02046",
+      "sampleStopped": true
+    }
+  ],
+  "status": "passed",
+  "timeMs": 22245.148000659,
+  "wasmSha256": "f54b7bc2fc87faf8df4a81574ed228bb7803a5f475b33f9837bb7c99f41241c8",
+  "sources": [
+    {
+      "file": "source/host/cutscene-skip.js",
+      "sha256": "b6db33edca9511d3a773d42819c0914398b34799416eba6590e4be7331e1516c"
+    },
+    {
+      "file": "source/host/game-scene.js",
+      "sha256": "9d05f97422b32128ae880c1debf81e6435430e4463c7a4af22f6f03351dd0e60"
+    },
+    {
+      "file": "tools/tests/native-cutscene-skip.mjs",
+      "sha256": "9699364f2cbd8f371b832c01dd955a4f99d476bdab0a1ea6ae70009803210408"
+    },
+    {
+      "file": "tools/audio/native-harness.mjs",
+      "sha256": "aca0074edd22e96c2433f9760683bac1d99e0d9e21968cc03367f142f933556b"
+    },
+    {
+      "file": "game-inputs/catalog.json",
+      "sha256": "c6bf14fc80a3c5ff398f880c4e385673bb8a42a8729bcc27a40717fd18c01327"
+    },
+    {
+      "file": "source/web/segments.js",
+      "sha256": "2d3c9e46b96efe370461ae8372ed9b4e19b877df60340fe78c7b10db7f7fdf79"
+    },
+    {
+      "file": "source/host/kernel32.js",
+      "sha256": "162af389f90029c521f49e2d5954cdd93f47e44655cf483a520dd4c1be33f2ab"
+    },
+    {
+      "file": "source/host/user32.js",
+      "sha256": "803bf715b3d2a2c355d2d9e8c6677cf407d3f9400bc12b333610ff95a9786b24"
+    },
+    {
+      "file": "source/host/pager-delay.js",
+      "sha256": "3156dc0409fb2db6f32d8449f5f198823bdd3758b29f705a22d9bd69c85459f6"
+    },
+    {
+      "file": "source/host/runtime.js",
+      "sha256": "ce2e673f809e80a3819fe6612d3b7ceac7eebcaec44c660879f00a30eacc39dd"
+    }
+  ]
+}

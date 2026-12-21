@@ -1,51 +1,40 @@
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
-import { createReadStream } from 'node:fs';
-import { readFile, readdir, stat } from 'node:fs/promises';
+import { readFile, readdir, lstat } from 'node:fs/promises';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { extractFile, listPackage } from '@electron/asar';
-import { project, release, manifestPath, runtimeRoot, requirePinnedRelease } from './release-config.mjs';
+import { assertGameRuntime } from '../../electron/game-protocol.mjs';
+import { project, release, manifestPath, runtimeRoot } from './release-config.mjs';
+import { files, hash } from './export-manifest.mjs';
 
-export { project };
+export { project, files, hash };
 
-export async function hash(file) {
-  const digest = createHash('sha256');
-  for await (const chunk of createReadStream(file)) digest.update(chunk);
-  return digest.digest('hex');
-}
-
-export async function files(root, prefix = '') {
-  const result = [];
-  for (const entry of await readdir(path.join(root, prefix), { withFileTypes: true })) {
-    const relative = prefix ? `${prefix}/${entry.name}` : entry.name;
-    if (entry.isDirectory()) result.push(...await files(root, relative));
-    else {
-      assert.ok(entry.isFile(), `Unexpected non-regular file: ${relative}`);
-      result.push(relative);
-    }
+export async function verifyRuntime(root, manifestFile = manifestPath) {
+  assert.ok((await lstat(root)).isDirectory() && (await lstat(manifestFile)).isFile(), 'Run npm run build first');
+  const body = await readFile(manifestFile);
+  const manifestSha256 = createHash('sha256').update(body).digest('hex');
+  if (process.env.BARBIE_EXPORT_SHA256) {
+    assert.equal(manifestSha256, process.env.BARBIE_EXPORT_SHA256, 'Web export changed during packaging');
   }
-  return result.sort();
-}
-
-export async function verifyRuntime(root) {
-  requirePinnedRelease();
-  assert.equal(await hash(manifestPath), release.manifestSha256, 'Frozen runtime manifest changed');
-  const manifest = JSON.parse(await readFile(manifestPath, 'utf8'));
-  const entries = [...manifest.runtimeFiles].sort((a, b) => a.path.localeCompare(b.path, 'en'));
-  assert.equal(entries.length, release.runtimeFiles, 'Frozen runtime file count changed');
-  assert.deepEqual(await files(root), entries.map(file => file.path).sort(), 'Runtime file list differs from the frozen release');
+  const manifest = JSON.parse(body);
+  assert.equal(manifest.schema, 2);
+  assert.equal(manifest.version, release.version, 'Rebuild the web export for this desktop release');
+  const entries = manifest.runtimeFiles;
+  assert.deepEqual(await files(root), entries.map(file => file.path), 'Runtime file list differs from the web export');
+  const hashes = new Map(entries.map(file => [file.path, file.sha256]));
+  await assertGameRuntime({ root, editions: release.editions, version: release.version, hashes });
   const tree = createHash('sha256');
   let bytes = 0;
   for (const entry of entries) {
     const filename = path.join(root, entry.path);
-    assert.equal((await stat(filename)).size, entry.size, `Runtime size differs: ${entry.path}`);
+    assert.equal((await lstat(filename)).size, entry.size, `Runtime size differs: ${entry.path}`);
     const digest = await hash(filename);
     assert.equal(digest, entry.sha256, `Runtime bytes differ: ${entry.path}`);
     tree.update(`${entry.path}\0${digest}\n`);
     bytes += entry.size;
   }
-  return { files: entries.length, bytes, treeSha256: tree.digest('hex'), releaseId: manifest.releaseId, manifestSha256: release.manifestSha256 };
+  return { files: entries.length, bytes, treeSha256: tree.digest('hex'), editions: release.editions, manifestSha256 };
 }
 
 export async function verifyDesktopPackage(resources) {

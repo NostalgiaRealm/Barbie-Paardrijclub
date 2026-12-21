@@ -1,5 +1,7 @@
 # Feature and content parity
 
+This inventory covers the original Dutch game. See the [1.1.0 changes](functional-parity.md), [regional inventory](editions.md) and [resolved PagerDelay issue](original-anomalies.md) for updated findings.
+
 This is the discovered original-content inventory and implementation ledger. All native gameplay functions and original authored archives are retained in the Wasm build, with shared browser host adapters implemented. Local Chrome has followed the normal options/sign-in/horse/pager route into race and returned to the tackroom and normal exit. Race was the only activity tested through completion. Version 1.0.1 also exercised cutscene skipping during navigation to the race. Its focused browser and native checks are recorded in the [skip report](../evidence/skip/completion.json). Performance and deployment status are tracked separately in [validation](validation.md) and [hosting](hosting.md).
 
 The exhaustive [machine content inventory](../original-game-decompiled/authored-content/content-inventory.json) preserves all 4,124 members in all 56 archives, all 734 animation objects, all 54 active scripts, source identities, and native name-reference candidates. The [readable inventory](../original-game-decompiled/authored-content/CONTENT_INVENTORY.md) lists every archive and active script. Unindexed old remnants are separately retained and are not counted as game features.

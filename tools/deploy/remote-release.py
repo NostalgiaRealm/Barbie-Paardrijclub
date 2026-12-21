@@ -63,6 +63,9 @@ def operation(action, identity, manifest_hash):
             else:
                 current = checked_link(base, 'current')
                 previous = checked_link(base, 'previous')
+                if manifest.get('previousReleaseId') and current != 'releases/' + identity:
+                    require(current == 'releases/' + release_id(manifest['previousReleaseId']),
+                            'The public release changed after staging')
                 if current:
                     checked_release(base, current)
                 if previous:

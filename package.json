@@ -1,9 +1,9 @@
 {
   "name": "barbiepaardrijclub",
-  "version": "1.0.4",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
-  "description": "Original Dutch Barbie Paardrijclub game statically recompiled for browsers.",
+  "description": "Barbie Riding Club and Barbie Paardrijclub for browsers and offline play.",
   "main": "electron/main.mjs",
   "author": "NostalgiaRealm",
   "license": "UNLICENSED",
@@ -12,7 +12,7 @@
     "node": "24.x"
   },
   "scripts": {
-    "recompile": "/home/rick/.local/share/reverse-engineering/python-analysis/bin/python tools/recomp/build.py --out public/game",
+    "recompile": "python3 tools/recomp/build.py --out public/game",
     "build": "node tools/build.mjs",
     "serve": "node tools/serve.mjs --port 8099",
     "headless": "node tools/run-headless.mjs",
@@ -20,8 +20,11 @@
     "native:build": "node tools/native/build.mjs"
   },
   "devDependencies": {
+    "@noble/hashes": "1.8.0",
     "electron": "45.3.2",
     "electron-builder": "26.18.0",
+    "esbuild": "0.28.2",
+    "fflate": "0.8.2",
     "playwright": "1.65.0"
   }
 }

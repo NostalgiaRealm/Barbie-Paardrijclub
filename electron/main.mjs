@@ -1,5 +1,7 @@
 // Offline desktop host. Original game code remains in the bundled Wasm/runtime.
-import { app, BrowserWindow, Menu, dialog, protocol, session } from 'electron';
+import { app, BrowserWindow, Menu, dialog, ipcMain, protocol, session } from 'electron';
+import { createPagePrinter } from './print.mjs';
+import { desktopText } from './labels.mjs';
 import { mkdirSync } from 'node:fs';
 import path from 'node:path';
 import { assertGameRuntime, createGameProtocolHandler } from './game-protocol.mjs';
@@ -19,6 +21,7 @@ try {
 } catch (error) { console.error(error); app.exit(1); }
 
 let mainWindow, manualWindow, runtimePaths, quitRequested = false;
+let labels = desktopText('nl');
 const startURL = launchURL(process.argv);
 const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
 const bounded = (operation, ms) => Promise.race([operation, new Promise((_, reject) => {
@@ -34,7 +37,7 @@ function guardContents(window, navigation) {
 
 function createManualWindow(paths) {
   if (manualWindow && !manualWindow.isDestroyed()) { manualWindow.show(); manualWindow.focus(); return; }
-  const window = new BrowserWindow({ title: 'Handleiding — ' + APP_NAME, icon: paths.icon,
+  const window = new BrowserWindow({ title: labels.manual + ' — ' + APP_NAME, icon: paths.icon,
     width: 900, height: 800, minWidth: 480, minHeight: 360, show: false,
     webPreferences: { ...RENDERER_PREFERENCES, plugins: true } });
   manualWindow = window;
@@ -43,7 +46,7 @@ function createManualWindow(paths) {
   guardContents(window, isManualNavigation);
   window.webContents.setWindowOpenHandler(() => ({ action: 'deny' }));
   window.loadURL(GAME_ORIGIN + MANUAL_PATH).catch(error => {
-    dialog.showErrorBox(APP_NAME, 'De handleiding kon niet worden geopend.\n' + error.message);
+    dialog.showErrorBox(APP_NAME, labels.manualError + '\n' + error.message);
     window.destroy();
   });
 }
@@ -87,9 +90,9 @@ function attachGracefulClose(window) {
       if (window.isDestroyed()) return;
       const result = await dialog.showMessageBox(window, {
         type: 'question', title: APP_NAME,
-        message: 'Het spel is nog niet afgesloten.',
-        detail: 'Ga terug om een vraag in het spel te beantwoorden of gebruik Stoppen in het spel. Bij direct afsluiten kunnen nog niet opgeslagen wijzigingen verloren gaan.',
-        buttons: ['Terug naar het spel', 'Direct afsluiten'], defaultId: 0, cancelId: 0, noLink: true,
+        message: labels.close,
+        detail: labels.detail,
+        buttons: [labels.back, labels.forceQuit], defaultId: 0, cancelId: 0, noLink: true,
       });
       if (result.response === 1) finish();
       else { closing = false; quitRequested = false; window.focus(); }
@@ -100,7 +103,7 @@ function attachGracefulClose(window) {
 function createWindow(paths) {
   const window = new BrowserWindow({ title: APP_NAME, icon: paths.icon,
     width: 1100, height: 780, minWidth: 640, minHeight: 480, backgroundColor: '#000000', show: false,
-    webPreferences: { ...RENDERER_PREFERENCES } });
+    webPreferences: { ...RENDERER_PREFERENCES, preload: path.join(import.meta.dirname, 'preload.cjs') } });
   mainWindow = window;
   window.once('ready-to-show', () => window.show());
   window.on('closed', () => {
@@ -130,20 +133,20 @@ function installMenu(paths) {
   const mac = process.platform === 'darwin';
   app.setAboutPanelOptions({ applicationName: APP_NAME, applicationVersion: app.getVersion(),
     version: app.getVersion(), iconPath: paths.icon });
-  const about = { label: 'Over ' + APP_NAME, click: () => app.showAboutPanel() };
-  const quit = { label: 'Afsluiten', accelerator: 'CommandOrControl+Q', click: requestQuit };
+  const about = { label: labels.about, click: () => app.showAboutPanel() };
+  const quit = { label: labels.quit, accelerator: 'CommandOrControl+Q', click: requestQuit };
   Menu.setApplicationMenu(Menu.buildFromTemplate([
-    mac ? { label: APP_NAME, submenu: [about, { type: 'separator' }, { role: 'services', label: 'Voorzieningen' },
-      { type: 'separator' }, { role: 'hide', label: 'Verberg ' + APP_NAME }, { role: 'hideOthers', label: 'Verberg andere' },
-      { role: 'unhide', label: 'Toon alles' }, { type: 'separator' }, quit] } :
-      { label: 'Spel', submenu: [about, { type: 'separator' }, quit] },
-    { label: 'Bewerken', submenu: [{ role: 'undo', label: 'Ongedaan maken' }, { role: 'redo', label: 'Opnieuw' },
-      { type: 'separator' }, { role: 'cut', label: 'Knippen' }, { role: 'copy', label: 'Kopiëren' },
-      { role: 'paste', label: 'Plakken' }, { role: 'selectAll', label: 'Alles selecteren' }] },
-    { label: 'Beeld', submenu: [{ label: 'Volledig scherm', accelerator: mac ? 'Control+Command+F' : 'F11',
+    mac ? { label: APP_NAME, submenu: [about, { type: 'separator' }, { role: 'services', label: labels.services },
+      { type: 'separator' }, { role: 'hide', label: labels.hide }, { role: 'hideOthers', label: labels.hideOthers },
+      { role: 'unhide', label: labels.showAll }, { type: 'separator' }, quit] } :
+      { label: labels.game, submenu: [about, { type: 'separator' }, quit] },
+    { label: labels.edit, submenu: [{ role: 'undo', label: labels.undo }, { role: 'redo', label: labels.redo },
+      { type: 'separator' }, { role: 'cut', label: labels.cut }, { role: 'copy', label: labels.copy },
+      { role: 'paste', label: labels.paste }, { role: 'selectAll', label: labels.selectAll }] },
+    { label: labels.view, submenu: [{ label: labels.fullscreen, accelerator: mac ? 'Control+Command+F' : 'F11',
       click: () => { if (mainWindow) mainWindow.setFullScreen(!mainWindow.isFullScreen()); } }] },
-    { label: 'Help', submenu: [{ label: 'Oorspronkelijke handleiding', click: () => createManualWindow(paths) }] },
-    ...(mac ? [{ role: 'windowMenu', label: 'Venster' }] : []),
+    { label: labels.help, submenu: [{ label: labels.manual, click: () => createManualWindow(paths) }] },
+    ...(mac ? [{ role: 'windowMenu', label: labels.window }] : []),
   ]));
 }
 
@@ -159,7 +162,7 @@ if (!app.requestSingleInstanceLock()) {
   app.on('before-quit', () => { quitRequested = true; });
   app.whenReady().then(async () => {
     const paths = gamePaths({ packaged: app.isPackaged, appPath: app.getAppPath(), resourcesPath: process.resourcesPath });
-    await assertGameRuntime(paths);
+    await assertGameRuntime({ ...paths, version: app.getVersion() });
     protocol.handle(GAME_SCHEME, await createGameProtocolHandler(paths));
     const allowGamePermission = (contents, permission, details) => {
       if (!isGameNavigation(contents?.getURL())) return false;
@@ -180,7 +183,25 @@ if (!app.requestSingleInstanceLock()) {
         event.preventDefault(); return;
       }
       const fileName = path.basename(item.getFilename()).replace(/[\\/\u0000-\u001f\u007f]/g, '_') || 'barbiepaardrijclub';
-      item.setSaveDialogOptions({ title: 'Bestand bewaren', defaultPath: path.join(app.getPath('downloads'), fileName) });
+      item.setSaveDialogOptions({ title: labels.save, defaultPath: path.join(app.getPath('downloads'), fileName) });
+    });
+    const isGameFrame = event => {
+      const sender = mainWindow?.webContents;
+      return sender && event.sender === sender && event.senderFrame === sender.mainFrame &&
+        isGameNavigation(event.senderFrame.url);
+    };
+    const printPage = createPagePrinter(BrowserWindow, preview => dialog.showSaveDialog(preview, {
+      title: labels.save, defaultPath: path.join(app.getPath('documents'), APP_NAME + '.pdf'),
+      filters: [{ name: 'PDF', extensions: ['pdf'] }],
+    }));
+    ipcMain.handle('barbie:print', (event, bytes) =>
+      isGameFrame(event) ? printPage(mainWindow, bytes) : 'failed');
+    ipcMain.on('barbie:language', (event, language) => {
+      if (!isGameFrame(event)) return;
+      const next = desktopText(language);
+      if (next === labels) return;
+      labels = next;
+      installMenu(paths);
     });
     runtimePaths = paths;
     installMenu(paths);

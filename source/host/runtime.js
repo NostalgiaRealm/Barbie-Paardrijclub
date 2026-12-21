@@ -13,6 +13,8 @@ import { installDirectDraw } from './directdraw.js';
 import { Vfs } from './vfs.js';
 import { installShell, installLegacyModuleLoading } from './shell.js';
 import { installCutsceneSkip } from './cutscene-skip.js';
+import { installPagerDelay } from './pager-delay.js';
+import { installSignIn } from './signin.js';
 import { installGameControls } from './game-scene.js';
 
 export { GameExit, GAME_DIR };
@@ -108,6 +110,8 @@ export async function createGame({ wasm, meta, codeMap, platform, files, options
   installDirectDraw(m, host);
   installEh(m, host);
   installCutsceneSkip(m, host);
+  installPagerDelay(m);
+  installSignIn(m);
   installGameControls(m, host);
 
   const unbound = Object.values(meta.thunks).filter((n) => !m.bound.has(n));

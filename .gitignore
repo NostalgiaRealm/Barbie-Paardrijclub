@@ -36,8 +36,9 @@ tools/analysis/legacy_native_lx_loader/
 # Scratch work
 temp_work/
 
-# Decompilation (original-game-decompiled/): only the text results are tracked — pseudocode, disassembly,
-# inventories, coverage, recovered scripts, tools and logs. Not tracked: the original game files (original/,
+# Decompilation working tree. Binary research lives in verified research-parts/ and game-inputs/.
+# Keep regular text results directly visible, including pseudocode, disassembly,
+# inventories, coverage, recovered scripts, tools and logs. Ignore loose original game files (original/,
 # native/), Ghidra databases (analysis-projects/, projects/), earlier export snapshots (analysis-history/),
 # and any binary or media file (raw resources, extracted images/audio/video, executables).
 /original-game-decompiled/**
@@ -92,3 +93,8 @@ docs/audio-cue-map.json
 /evidence/performance/race-baseline-complete/audio-events.json
 /evidence/performance/race-worker8-complete/audio-events.json
 /evidence/performance/race-worker8-final/audio-events.json
+
+# Local preparations, private checks, generated edition research (restored from verified parts)
+/parity-job
+/original-game-decompiled/editions/
+/release-1.1.0/

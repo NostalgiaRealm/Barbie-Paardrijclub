@@ -5,6 +5,7 @@ import { readFile, realpath, stat } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { Readable } from 'node:stream';
 import path from 'node:path';
+import { editionCodes } from './labels.mjs';
 import { GAME_SCHEME, GAME_BASE, isGameURL } from './runtime.mjs';
 
 const TYPES = {
@@ -38,11 +39,11 @@ export function gameContentSecurityPolicy(html) {
   const hashes = [...html.matchAll(/<script\b([^>]*)>([\s\S]*?)<\/script>/gi)]
     .filter(([, attributes]) => !/(?:^|\s)src\s*=/i.test(attributes))
     .map(([, , body]) => `'sha256-${createHash('sha256').update(body).digest('base64')}'`);
-  return ["default-src 'self'", `script-src 'self' 'wasm-unsafe-eval' ${hashes.join(' ')}`,
+  return ["default-src 'self'", `script-src 'self' blob: 'wasm-unsafe-eval' ${hashes.join(' ')}`,
     "style-src 'self' 'unsafe-inline'", "img-src 'self' data: blob:",
     "media-src 'self' blob:", "font-src 'self' data:", "connect-src 'self' blob: data:",
-    // Photo printing uses a same-origin srcdoc iframe with a blob image. The
-    // original PDF is opened separately in Electron's bundled PDF viewer.
+    // Bundled workers and the audio worklet load from verified blobs. The
+    // original PDF opens separately in Electron's bundled PDF viewer.
     "object-src 'self'", "frame-src 'self' blob: about:", "worker-src 'self' blob:",
     "base-uri 'none'", "form-action 'none'"].join('; ');
 }
@@ -99,25 +100,71 @@ export async function createGameProtocolHandler({ root }) {
   };
 }
 
-export async function assertGameRuntime({ root }) {
-  const required = ['index.html', 'favicon.ico', 'src/web/main.js', 'src/web/worker.js', 'src/web/directsound-worklet.js',
-    'src/host/audio-ring.js', 'src/web/storage.js', 'game/barbie.wasm', 'game/barbie.meta.json', 'game/barbie.codemap.bin',
-    'game/files.json', 'game/Handleiding.pdf'];
-  const missing = [];
-  for (const name of required) {
-    const file = path.join(root, name);
-    try { if (!(await stat(file)).isFile()) missing.push(name); } catch { missing.push(name); }
+// Startup checks file sizes and manifest structure. The packager also compares the game
+// manifests to the web build's hash list and verifies every packaged byte.
+export async function assertGameRuntime({ root, editions = editionCodes, hashes, version }) {
+  const required = ['index.html', 'favicon.ico', 'src/web/main.js', 'src/web/worker.js',
+    'src/web/directsound-worklet.js', 'src/web/style.css', 'src/web/ride-controls.css',
+    'src/web/cutscene-skip.css', 'game/Handleiding.pdf'];
+  const files = new Map(required.map(name => [name, null]));
+  const invalid = detail => { throw new Error('Ongeldige spelbestanden: ' + detail); };
+  const digest = value => typeof value === 'string' && /^[a-f0-9]{64}$/.test(value);
+  function add(row) {
+    if (!row?.url || !Number.isSafeInteger(row.size) || row.size < 0 ||
+        !digest(row.sha256)) invalid(row?.url);
+    const name = decodeURIComponent(row.url);
+    if (/[\\:\x00-\x1f]/.test(name) || name.split('/').some(part => !part || part.startsWith('.'))) invalid(name);
+    const saved = files.get(name);
+    if (saved && (saved.size !== row.size || saved.sha256 !== row.sha256)) invalid(name);
+    if (hashes && hashes.get(name) !== row.sha256) invalid(name);
+    files.set(name, row);
   }
-  if (missing.length) throw new Error('Spelbestanden ontbreken:\n' + missing.join('\n') + '\nMaak een nieuwe volledige installatie van het spel.');
-  const manifest = JSON.parse(await readFile(path.join(root, 'game/files.json'), 'utf8'));
-  if (manifest.basePath !== GAME_BASE || !Array.isArray(manifest.files)) throw new Error('De lijst met spelbestanden is ongeldig.');
-  for (const row of manifest.files) {
-    if (!row.url) continue;
-    const relative = decodeURIComponent(row.url);
-    const file = path.resolve(root, relative);
-    if (!within(path.resolve(root), file)) throw new Error('Ongeldig pad in de spelbestanden.');
-    try { const info = await stat(file); if (!info.isFile() || info.size !== row.size) missing.push(relative); }
-    catch { missing.push(relative); }
+  for (const edition of editions) {
+    const suffix = edition === 'nl' ? '' : '.' + edition;
+    files.set('game/help' + suffix + '.txt', null);
+    const name = 'game/files' + suffix + '.json';
+    const manifest = JSON.parse(await readFile(path.join(root, name), 'utf8'));
+    if (version && manifest.version !== version) invalid(name);
+    if (manifest.edition !== edition || !Array.isArray(manifest.files) || !manifest.files.length) invalid(name);
+    for (const key of ['wasm', 'meta', 'codeMap']) add(manifest.runtime?.[key]);
+    const packs = manifest.packs ?? [];
+    if (!Array.isArray(packs)) invalid(name);
+    for (const pack of packs) {
+      add(pack);
+      // Segment addresses refer to decoded game data. Byte-range requests
+      // and the on-disk export use the encoded stream and its offset table.
+      const { decoded, offsets } = pack;
+      if (decoded === undefined && offsets === undefined) continue;
+      if (!Number.isSafeInteger(decoded?.size) || decoded.size < 1 || decoded.size > 16 * 1024 * 1024 ||
+          !digest(decoded.sha256)) invalid(pack.url);
+      const blocks = Math.ceil(decoded.size / 262144);
+      for (const checksums of [pack.blocks, decoded.blocks]) {
+        if (!Array.isArray(checksums) || checksums.length !== blocks || !checksums.every(digest)) invalid(pack.url);
+      }
+      if (!Array.isArray(offsets) || offsets.length !== blocks + 1 || offsets[0] !== 0 ||
+          offsets[blocks] !== pack.size || offsets.some((n, i) => !Number.isSafeInteger(n) ||
+            (i > 0 && n <= offsets[i - 1]))) invalid(pack.url);
+    }
+    for (const row of manifest.files) {
+      if (row.mode === 'listed') continue;
+      if (row.url) { add(row); continue; }
+      if (!Array.isArray(row.segments)) invalid(row.path);
+      let total = 0;
+      for (const [index, start, length] of row.segments) {
+        if (![index, start, length].every(Number.isSafeInteger) || !packs[index] ||
+            start < 0 || length <= 0 ||
+            start + length > (packs[index].decoded?.size ?? packs[index].size)) invalid(row.path);
+        total += length;
+      }
+      if (total !== row.size) invalid(row.path);
+    }
+  }
+  const missing = [];
+  for (const [name, row] of files) {
+    try {
+      const info = await stat(path.join(root, name));
+      if (!info.isFile() || (row && info.size !== row.size)) missing.push(name);
+    } catch { missing.push(name); }
   }
   if (missing.length) throw new Error('Spelbestanden ontbreken of zijn onvolledig:\n' + missing.slice(0, 12).join('\n'));
 }

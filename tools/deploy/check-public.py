@@ -94,7 +94,7 @@ def check(package, output, preview_map=None):
     for suffix in ('__missing_release_check_' + manifest['releaseId'] + '.bin', '.private', 'manifest.json', 'SHA256SUMS'):
         code, _, _ = read(PUBLIC_BASE + suffix, redirect=False)
         require(code == 404, 'Private/missing path unexpectedly served: ' + suffix)
-    with ThreadPoolExecutor(max_workers=4) as executor:
+    with ThreadPoolExecutor(max_workers=2) as executor:
         records = list(executor.map(verify_file, rows))
     # A direct folder reload must return the same exact index bytes.
     status, headers, body = read(PUBLIC_BASE)
@@ -115,8 +115,13 @@ def check(package, output, preview_map=None):
         require(code == 206 and hdr.get('Content-Range') == f'bytes {start}-{end}/{row["size"]}' and content == expected,
                 'Range behavior/bytes differ: ' + name)
         require(not hdr.get('Content-Encoding'), 'Range media must not be compressed')
+        for validator in ('ETag','Last-Modified'):
+            if hdr.get(validator):
+                again, fields, data = read(url_for(name), {'Range': f'bytes={start}-{end}', 'If-Range':hdr[validator]})
+                require(again == 206 and data == expected and fields.get('Content-Range')==hdr.get('Content-Range'),
+                        'Unexpected conditional range for '+name)
         ranges.append({'path': name, 'status': code, 'contentRange': hdr.get('Content-Range'), 'bytesMatch': True})
-    wasm = next(x for x in manifest['runtimeFiles'] if x['path'].endswith('.wasm'))
+    wasm = next(x for x in manifest['runtimeFiles'] if x['path'].startswith(manifest.get('versionPath','')) and x['path'].endswith('.wasm'))
     code, hdr, compressed = read(url_for(wasm['path']), {'Accept-Encoding': 'gzip'})
     require(code == 200 and hdr.get('Content-Encoding') == 'gzip', 'Wasm gzip response missing')
     require(hashlib.sha256(gzip.decompress(compressed)).hexdigest() == wasm['sha256'], 'Compressed Wasm differs')

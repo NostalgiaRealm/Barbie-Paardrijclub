@@ -1,6 +1,8 @@
 // Page side of the port: presents the game thread's 640x480 indexed frame buffer, plays the PCM it
 // submits, and feeds pointer, keyboard, touch and controller input into the shared input ring.
 // No game logic runs here. See docs/LLM_GUIDE.md.
+import { createDownloads, mediaWait } from './downloads.js';
+import { edition, suffix, title, tr, localizePage } from './languages.js';
 import { createRideControls } from './ride-controls.js';
 import { GameStorage } from './storage.js';
 import { createCutsceneSkip } from './cutscene-skip.js';
@@ -14,13 +16,17 @@ const canvas = $('screen');
 const stage = $('stage');
 const bar = $('bar');
 const statusEl = $('status');
+const mediaStatus = $('media-status');
+mediaStatus.textContent = tr('Spelgegevens laden…');
+const waitingForMedia = mediaWait();
 const params = new URLSearchParams(location.search);
-const baseUrl = new URL('.', location.href).href;
+const baseUrl = new URL('../../', import.meta.url).href;
+document.documentElement.lang = edition;
 
 // --- settings -------------------------------------------------------------------------
-const DEFAULTS = { res: 'auto', scale: 100, smooth: 'pixel', volume: 100, mute: false, hover: false, pad: 100 };
-const LS = { ui: 'barbiepaardrijclub.ui', store: 'barbiepaardrijclub.store', file: 'barbiepaardrijclub.file:' };
-const storage = new GameStorage();
+const DEFAULTS = { fps: false, res: 'auto', scale: 100, smooth: 'pixel', volume: 100, mute: false, hover: false, pad: 100 };
+const LS = { ui: 'barbiepaardrijclub.ui', store: 'barbiepaardrijclub.store' + suffix, file: 'barbiepaardrijclub' + suffix + '.file:' };
+const storage = new GameStorage('barbiepaardrijclub.files.v1' + suffix);
 const loadJson = (k, d) => { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } };
 const saveJson = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* storage may be unavailable */ } };
 const ui = { ...DEFAULTS, ...loadJson(LS.ui, {}) };
@@ -43,6 +49,41 @@ function setControls(state) {
 }
 let lastSkipResult = null;
 const isolated = typeof SharedArrayBuffer !== 'undefined' && self.crossOriginIsolated;
+
+let downloads = isolated ? createDownloads({ctrl: new Int32Array(new SharedArrayBuffer(256)),notify:showDownload}) : null;
+let waiting = false, workerURL;
+function releaseWorkerURL() {
+  if (workerURL) URL.revokeObjectURL(workerURL);
+  workerURL = null;
+}
+function showDownload(state) {
+  if (state && params.has('debug')) console.warn('Download', JSON.stringify(state));
+  const box = $('download');
+  box.hidden = !state;
+  if (!state) {
+    if (waiting && !paused && !document.hidden) actx?.resume();
+    waiting = false;
+    return;
+  }
+  $('download-message').textContent = state.retry
+    ? tr('Laden mislukt. Probeer het opnieuw.') + ' ' + state.file + ' (HTTP ' + state.status + ')'
+    : tr('Even wachten op de server…') + ' ' + state.seconds + ' s';
+  $('download-retry').hidden = !state.retry;
+  if (!state.optional) {
+    waiting = true;
+    actx?.suspend();
+    if (running) cancelInput();
+  }
+  if (state.retry) {
+    releaseMouse();
+    $('download-retry').focus();
+  }
+}
+$('download-retry').addEventListener('click', () => {
+  $('download-retry').hidden = true;
+  downloads.retry();
+  if (mouseSession) requestMouse();
+});
 
 const pendingInputs = [];
 function enqueueInput(type, a = 0, b = 0, c = 0, d = 0) {
@@ -114,7 +155,7 @@ function layout() {
   const side = sceneCss.x, below = ch - (sceneCss.y + sceneCss.h);
   bar.dataset.mode = side >= 46 ? 'side' : below >= 46 ? 'bottom' : 'float';
   $('res').textContent = `${bw}×${bh} · spel ${w}×${h}`;
-  $('s-info').textContent = `Beeld ${bw}×${bh}, spel ${w}×${h} pixels. De oorspronkelijke vormgeving is 640×480. Schermdichtheid ${dpr}×, beeldschaal ${ui.scale}%.`;
+  $('s-info').textContent = edition === 'nl' ? `Beeld ${bw}×${bh}, spel ${w}×${h} pixels. De oorspronkelijke vormgeving is 640×480. Schermdichtheid ${dpr}×, beeldschaal ${ui.scale}%.` : `${bw}×${bh} · 640×480 → ${w}×${h} · DPR ${dpr}× · ${ui.scale}%`;
   needRedraw = true;
   cursorScaleChanged();
   placeVirtualCursor();
@@ -142,15 +183,40 @@ function draw() {
   return true;
 }
 
+let lastCount = 0, updates = 0, menuHeld = false;
+function updateCounter(t) {
+  const display = $('fps');
+  display.hidden = !ui.fps || !running || paused;
+  if (display.hidden) { lastCount = 0; return; }
+  if (!lastCount) { lastCount = t; updates = 0; display.textContent = '– FPS'; }
+  if (Atomics.load(ctrl, CTRL.FRAME) !== lastFrame) updates++;
+  if (t - lastCount >= 1000) {
+    display.textContent = Math.round(updates * 1000 / (t - lastCount)) + (edition === 'fr' ? ' IPS' : ' FPS');
+    updates = 0;
+    lastCount = t;
+  }
+}
 function tick(t) {
   requestAnimationFrame(tick);
+  updateCounter(t);
+  const active = running && !paused && !waiting && !document.hidden;
+  const loading = waitingForMedia(t, lastFrame, active ? ctrl : null);
+  if (mediaStatus.hidden === loading) mediaStatus.hidden = !loading;
   if (!running) return;
   flushInputs();
   const pads = navigator.getGamepads?.() || [];
+  const menu = Array.from(pads).some(p => p?.buttons[9]?.pressed);
+  if (menu && !menuHeld && !ride.textEntryOpen && $('dialog').hidden && $('download').hidden) toggleSettings();
+  menuHeld = menu;
   const skipPad = cutsceneSkip.pollGamepads(pads);
   cutsceneSkip.tick(t);
-  if (skipPad) ride.cancel();
-  else if (!ride.pollGamepads(pads)) pollGamepad(t, pads);
+  // X/□ also stops a horse on release. Suppress only the reserved button
+  // while a line is playing so direction, speed and jump remain responsive.
+  const gamePads = skipPad ? Array.from(pads, p => p && p.mapping === 'standard' ? {
+    connected: p.connected, index: p.index, id: p.id, mapping: p.mapping, axes: p.axes,
+    buttons: Array.from(p.buttons, (button, i) => i === 2 ? null : button),
+  } : p) : pads;
+  if (!ride.pollGamepads(gamePads)) pollGamepad(t, gamePads);
   draw();
   // presentation-loop timing (the game's own cadence is independent of this)
   if (perf.lastT) { const dt = t - perf.lastT; if (perf.recording) perf.samples.push(dt); }
@@ -171,7 +237,23 @@ let movieCursorTimer = 0;
 let mouseX = pointerPos.x, mouseY = pointerPos.y;
 const mouseLocked = () => document.pointerLockElement === canvas;
 const panelOpen = () => ride?.textEntryOpen || ['settings', 'help', 'dialog', 'notice'].some(id => !$(id).hidden);
-const usesMouse = e => e.pointerType ? e.pointerType === 'mouse' : !e.sourceCapabilities?.firesTouchEvents && matchMedia('(any-pointer: fine)').matches;
+// WebKit can deliver a touch as a MouseEvent without sourceCapabilities
+// even when a fine pointer is also present. Use the actual activating pointer.
+const activation = new WeakMap();
+for (const button of [$('play'), $('resume')]) {
+  button.addEventListener('pointerdown', e => {
+    if (e.isPrimary) activation.set(button, {type:e.pointerType, at:performance.now()});
+  });
+  button.addEventListener('pointercancel', () => activation.delete(button));
+  button.addEventListener('keydown', () => activation.delete(button));
+}
+function usesMouse(e) {
+  const pointer = activation.get(e.currentTarget);
+  activation.delete(e.currentTarget);
+  if (pointer && performance.now()-pointer.at < 3000) return pointer.type === 'mouse';
+  if (e.pointerType) return e.pointerType === 'mouse';
+  return !e.sourceCapabilities?.firesTouchEvents && matchMedia('(any-pointer: fine)').matches;
+}
 
 function releaseMouse() {
   lockRequested = false;
@@ -181,7 +263,7 @@ function pauseForMouse(message = 'Klik op Verder spelen om de muis weer vast te 
   lockRequested = false;
   if (!mouseSession) return;
   userPaused = true;
-  $('mouse-status').textContent = message;
+  $('mouse-status').textContent = tr(message);
   if (running) { setPaused(true); $('paused').hidden = false; }
 }
 function onMouseLockError() {
@@ -317,14 +399,15 @@ function cancelInput() {
   releaseGameInput();
   cutsceneSkip?.cancel('input-cancel');
 }
+const blockingScene = scene => !!scene && scene.kind !== 'dialogue';
 function setCutscene(scene) {
-  if (scene?.token !== nativeCutscene?.token) {
+  if (scene?.token !== nativeCutscene?.token && (blockingScene(scene) || blockingScene(nativeCutscene))) {
     clearTimeout(movieCursorTimer); movieCursorTimer = 0;
     releaseGameInput();
   }
   nativeCutscene = scene;
   cutsceneSkip.setScene(scene ? { ...scene, label: scene.label || scene.name } : null);
-  document.body.classList.toggle('cutscene-active', !!scene);
+  document.body.classList.toggle('cutscene-active', blockingScene(scene));
   placeVirtualCursor();
 }
 window.addEventListener('blur', cancelInput);
@@ -346,6 +429,14 @@ const charOf = (e) => {
 };
 const typing = (e) => e.target instanceof HTMLInputElement || e.target instanceof HTMLSelectElement || e.target instanceof HTMLTextAreaElement;
 window.addEventListener('keydown', (e) => {
+  if (e.code === 'F9') {
+    e.preventDefault();
+    if (!e.repeat) {
+      $('b-settings').hidden = !$('b-settings').hidden;
+      $('b-restore').hidden = !$('b-settings').hidden;
+    }
+    return;
+  }
   if (e.code === 'Escape' && mouseLocked()) { document.exitPointerLock(); return; }
   if (cutsceneSkip?.consumeKey(e)) return;
   if (!running || paused || typing(e) || ride.textEntryOpen || !$('settings').hidden || !$('help').hidden || !$('dialog').hidden) return;
@@ -355,6 +446,7 @@ window.addEventListener('keydown', (e) => {
   pushInput(4, vkOf(e), charOf(e));
 });
 window.addEventListener('keyup', (e) => {
+  if (e.code === 'F9') { e.preventDefault(); return; }
   if (cutsceneSkip?.consumeKey(e)) return;
   if (!running || paused || typing(e)) return;
   pushInput(5, vkOf(e));
@@ -397,7 +489,7 @@ function pollGamepad(t, pads = navigator.getGamepads?.() || []) {
   };
   edge(0, () => { ensureAudio(); if (!pad.active) { pad.active = true; pad.fx = pointerPos.x; pad.fy = pointerPos.y; placeVirtualCursor(); } pushInput(1, pointerPos.x, pointerPos.y); pushInput(2, pointerPos.x, pointerPos.y, 0); }, () => pushInput(3, pointerPos.x, pointerPos.y, 0));
   edge(1, () => pushInput(4, 0x1b, 27), () => pushInput(5, 0x1b));        // B: original Escape action
-  edge(9, () => toggleSettings(), () => {});
+
 }
 
 // --- cursor ---------------------------------------------------------------------------
@@ -482,14 +574,16 @@ function directSoundError(message) {
   }
   if (worker) { worker.terminate(); worker = null; }
   running = false; endMouseSession(); stopAudio();
-  statusEl.textContent = 'De geluidsuitvoer is gestopt. Herlaad de pagina om opnieuw te spelen.';
+  statusEl.textContent = tr('De geluidsuitvoer is gestopt. Herlaad de pagina om opnieuw te spelen.');
   $('start').hidden = false; $('play').disabled = true;
 }
 async function prepareDirectSound() {
   ensureAudio();
   if (!actx?.audioWorklet) throw new Error('Deze browser ondersteunt de geluidsuitvoer niet.');
   if (!directSoundReady) directSoundReady = (async () => {
-    await actx.audioWorklet.addModule(new URL('./directsound-worklet.js', import.meta.url));
+    const url = await downloads.script(new URL('./directsound-worklet.js', import.meta.url));
+    try { await actx.audioWorklet.addModule(url); }
+    finally { URL.revokeObjectURL(url); }
     directSoundNode = new AudioWorkletNode(actx, 'barbie-directsound', {
       numberOfInputs: 0, numberOfOutputs: 1, outputChannelCount: [2],
     });
@@ -656,7 +750,7 @@ function messageBox(msg) {
   row.textContent = '';
   for (const [label, id] of MB_BUTTONS[msg.type & 15] || MB_BUTTONS[0]) {
     const b = document.createElement('button');
-    b.textContent = label;
+    b.textContent = tr(label);
     b.addEventListener('click', () => { $('dialog').hidden = true; if (actx && !paused) actx.resume(); Atomics.store(ctrl, CTRL.ANSWER, id); Atomics.notify(ctrl, CTRL.ANSWER); });
     row.appendChild(b);
   }
@@ -683,23 +777,54 @@ function showGameDialog(msg) {
   }
   $('dialog').hidden = false;
 }
-function printPage(msg) {
-  // Original photo printing is presented through the browser's print dialog.
-  const cv = document.createElement('canvas');
-  cv.width = msg.w; cv.height = msg.h;
-  cv.getContext('2d').putImageData(new ImageData(new Uint8ClampedArray(msg.rgba.buffer, msg.rgba.byteOffset, msg.w * msg.h * 4), msg.w, msg.h), 0, 0);
-  cv.toBlob((blob) => {
-    const url = URL.createObjectURL(blob);
-    const frameEl = document.createElement('iframe');
+let printing = false;
+async function printPage(msg) {
+  if (printing) return;
+  printing = true;
+  const resume = running && !paused;
+  if (resume) setPaused(true);
+  releaseMouse();
+  let frameEl, url;
+  try {
+    const cv = document.createElement('canvas');
+    cv.width = msg.w; cv.height = msg.h;
+    const pixels = new Uint8ClampedArray(msg.rgba.buffer, msg.rgba.byteOffset, msg.w * msg.h * 4);
+    cv.getContext('2d').putImageData(new ImageData(pixels, msg.w, msg.h), 0, 0);
+    const blob = await new Promise(resolve => cv.toBlob(resolve, 'image/png'));
+    if (!blob) throw new Error('PNG');
+    if (window.barbieDesktop) {
+      const result = await window.barbieDesktop.printPage(new Uint8Array(await blob.arrayBuffer()));
+      if (!['printed','cancelled'].includes(result)) throw new Error(result);
+      return;
+    }
+    url = URL.createObjectURL(blob);
+    frameEl = document.createElement('iframe');
     frameEl.style.cssText = 'position:fixed;right:0;bottom:0;width:0;height:0;border:0';
-    frameEl.srcdoc = `<!doctype html><title>${msg.name}</title><style>@page{margin:10mm}html,body{margin:0}img{width:100%;height:auto}</style><img src="${url}">`;
-    frameEl.onload = () => {
-      const img = frameEl.contentDocument.querySelector('img');
-      const go = () => { try { frameEl.contentWindow.focus(); frameEl.contentWindow.print(); } catch (e) { const a = document.createElement('a'); a.href = url; a.download = 'barbie-foto.png'; a.click(); } setTimeout(() => { frameEl.remove(); URL.revokeObjectURL(url); }, 60000); };
-      if (img.complete) go(); else img.onload = go;
-    };
+    const ready = new Promise((resolve,reject) => { frameEl.onload = resolve; frameEl.onerror = reject; });
+    frameEl.srcdoc = '<!doctype html><title></title><style>@page{size:landscape;margin:10mm}html,body{margin:0}img{display:block;width:100%;height:auto;max-height:99vh;object-fit:contain}</style><img>';
     document.body.appendChild(frameEl);
-  }, 'image/png');
+    await ready;
+    const d = frameEl.contentDocument;
+    d.title = msg.name || title;
+    const img = d.querySelector('img');
+    img.src = url;
+    await img.decode();
+    await d.fonts.ready;
+    frameEl.contentWindow.focus();
+    frameEl.contentWindow.print();
+  } catch (error) {
+    console.warn('Print failed', error);
+    $('notice-text').textContent = tr('Afdrukken mislukt. Controleer je printer en probeer het opnieuw.');
+    $('notice').hidden = false;
+  } finally {
+    if (frameEl) setTimeout(() => { frameEl.remove(); URL.revokeObjectURL(url); }, 60000);
+    printing = false;
+    if (resume && running) {
+      canvas.focus({preventScroll:true});
+      if (mouseSession) pauseForMouse();
+      else if (!document.hidden && document.hasFocus()) setPaused(false);
+    }
+  }
 }
 const b64 = (bytes) => { let s = ''; for (let k = 0; k < bytes.length; k += 0x8000) s += String.fromCharCode.apply(null, bytes.subarray(k, k + 0x8000)); return btoa(s); };
 async function onWorkerMessage(e) {
@@ -719,12 +844,14 @@ async function onWorkerMessage(e) {
       currentCursor = msg;
       applyCursor();
       break;
-    case 'status': statusEl.textContent = msg.s; break;
+    case 'status': statusEl.textContent = tr(msg.s); break;
+    case 'download': showDownload(msg.state); break;
     case 'cutscene': setCutscene(msg.scene); break;
     case 'controls': setControls(msg.state); break;
     case 'skip-result': lastSkipResult = { token: msg.token, accepted: msg.accepted }; break;
     case 'log': if (params.has('log')) console.log('[game]', msg.s); gameLog.push(msg.s); if (gameLog.length > 400) gameLog.shift(); break;
     case 'running':
+      releaseWorkerURL();
       running = true; $('start').hidden = true; canvas.focus({ preventScroll: true }); layout();
       if (userPaused || document.hidden) setPaused(true);
       break;
@@ -733,7 +860,7 @@ async function onWorkerMessage(e) {
       const requestCtrl = ctrl;
       try { await storage.write(msg.path, msg.data); }
       catch (err) { console.warn('could not save', msg.path, err); Atomics.store(requestCtrl, CTRL.SAVE_ERROR, 1);
-        $('notice-text').textContent = 'Deze browser kon je voortgang niet bewaren. Maak ruimte vrij in de browseropslag voordat je verder speelt.'; $('notice').hidden = false; }
+        $('notice-text').textContent = tr('Deze browser kon je voortgang niet bewaren. Maak ruimte vrij in de browseropslag voordat je verder speelt.'); $('notice').hidden = false; }
       finally { Atomics.store(requestCtrl, CTRL.SAVED, msg.serial); Atomics.notify(requestCtrl, CTRL.SAVED); }
       break;
     }
@@ -749,9 +876,10 @@ async function onWorkerMessage(e) {
       running = false;
       endMouseSession();
       $('start').hidden = false;
-      $('play').disabled = false;
-      $('play').textContent = 'Opnieuw spelen';
-      statusEl.textContent = 'Het spel is afgesloten.';
+      $('play').disabled = $('language').disabled = false;
+      releaseWorkerURL();
+      $('play').textContent = tr('Opnieuw spelen');
+      statusEl.textContent = tr('Het spel is afgesloten.');
       worker.terminate(); worker = null;
       break;
     case 'crash':
@@ -761,9 +889,10 @@ async function onWorkerMessage(e) {
       endMouseSession();
       console.error('[game] crash', msg.message, msg.stack);
       $('start').hidden = false;
-      $('play').disabled = false;
-      $('play').textContent = 'Opnieuw starten';
-      statusEl.textContent = 'Het spel is gestopt: ' + msg.message;
+      $('play').disabled = $('language').disabled = false;
+      releaseWorkerURL();
+      $('play').textContent = tr('Opnieuw starten');
+      statusEl.textContent = tr('Het spel is gestopt.') + ' ' + msg.message;
       window.__crash = msg;
       if (worker) { worker.terminate(); worker = null; }
       break;
@@ -775,7 +904,7 @@ const gameLog = [];
 async function startGame(event) {
   setCutscene(null);
   lastSkipResult = null;
-  $('play').disabled = true;
+  $('play').disabled = $('language').disabled = true;
   stopAudio(); pendingInputs.length = 0; paused = userPaused = false;
   mouseSession = usesMouse(event);
   setControls(null);
@@ -784,22 +913,24 @@ async function startGame(event) {
   requestMouse(); // Play supplies the gesture before any asynchronous loading.
   audioStats.submits = audioStats.seconds = audioStats.resets = 0;
   ensureAudio();
-  await prepareDirectSound();
-  statusEl.textContent = 'Spel starten…';
   ctrl = new Int32Array(new SharedArrayBuffer(64 * 4));
+  downloads = createDownloads({ctrl,notify:showDownload});
+  await prepareDirectSound();
+  statusEl.textContent = tr('Spel starten…');
   syncRideMode();
   ring = new Int32Array(new SharedArrayBuffer(RING * REC * 4));
   pixels = new Uint8Array(new SharedArrayBuffer(SW * SH));
   palette = new Uint32Array(new SharedArrayBuffer(256 * 4));
   lastFrame = -1;
-  const response = await fetch(baseUrl + 'game/files.json');
-  if (!response.ok) throw new Error('Spelgegevens: HTTP ' + response.status);
-  const manifest = await response.json();
+  const manifest = await downloads.json(baseUrl + 'game/files' + suffix + '.json', {
+    validate: data => Array.isArray(data?.files) && (!data.edition || data.edition === edition),
+  });
   await storage.migrateLegacy(LS.file);
   const saved = await storage.files();
-  worker = new Worker(new URL('./worker.js', import.meta.url), { type: 'module' });
+  workerURL = await downloads.script(new URL('./worker.js', import.meta.url));
+  worker = new Worker(workerURL, { type: 'module' });
   worker.onmessage = onWorkerMessage;
-  worker.onerror = (e) => { running = false; endMouseSession(); statusEl.textContent = 'Starten mislukt: ' + (e.message || e); $('start').hidden = false; $('play').disabled = false; };
+  worker.onerror = (e) => { releaseWorkerURL(); $('language').disabled = false; running = false; endMouseSession(); statusEl.textContent = tr('Starten mislukt.') + ' ' + (e.message || e); $('start').hidden = false; $('play').disabled = false; };
   worker.postMessage({ t: 'start', ctrl: ctrl.buffer, ring: ring.buffer, pixels: pixels.buffer, palette: palette.buffer, baseUrl, manifest, settings: loadJson(LS.store, []), saved, debug: params.has('debug') });
 }
 
@@ -812,8 +943,11 @@ function toggleSettings(force) {
 async function showHelp() {
   cancelInput();
   $('settings').hidden = true;
-  if (!$('help-text').textContent) {
-    try { const response = await fetch(baseUrl + 'game/help.txt'); if (!response.ok) throw new Error(response.status); $('help-text').textContent = await response.text(); } catch (e) { $('help-text').textContent = 'Open hieronder de oorspronkelijke handleiding.'; }
+  if (!$('help-text').dataset.loaded) {
+    try {
+      $('help-text').textContent = await downloads.text(baseUrl + 'game/help' + suffix + '.txt', {optional:true});
+      $('help-text').dataset.loaded = '1';
+    } catch { $('help-text').textContent = tr('Laden mislukt. Probeer het opnieuw.'); }
   }
   $('help').hidden = false;
 }
@@ -821,6 +955,7 @@ function syncControls() {
   $('s-res').value = ui.res; $('s-scale').value = ui.scale; $('o-scale').textContent = ui.scale + '%';
   $('s-smooth').value = ui.smooth; $('s-vol').value = ui.volume; $('o-vol').textContent = ui.volume + '%';
   ride?.updateNameHint();
+  $('s-fps').checked = ui.fps;
   $('s-hover').checked = ui.hover; $('s-pad').value = ui.pad; $('o-pad').textContent = ui.pad + '%';
   $('b-hover').setAttribute('aria-pressed', String(ui.hover));
   applyVolume();
@@ -829,19 +964,25 @@ $('s-res').addEventListener('change', (e) => { ui.res = e.target.value; saveUi()
 $('s-scale').addEventListener('input', (e) => { ui.scale = Number(e.target.value); $('o-scale').textContent = ui.scale + '%'; saveUi(); layout(); });
 $('s-smooth').addEventListener('change', (e) => { ui.smooth = e.target.value; saveUi(); needRedraw = true; });
 $('s-vol').addEventListener('input', (e) => { ui.volume = Number(e.target.value); $('o-vol').textContent = ui.volume + '%'; ui.mute = false; saveUi(); applyVolume(); });
+$('s-fps').addEventListener('change', e => { ui.fps = e.target.checked; saveUi(); });
+$('b-restore').addEventListener('click', () => {
+  $('b-settings').hidden = false;
+  $('b-restore').hidden = true;
+  toggleSettings(true);
+});
 $('s-hover').addEventListener('change', (e) => { ui.hover = e.target.checked; saveUi(); syncControls(); });
 $('s-pad').addEventListener('input', (e) => { ui.pad = Number(e.target.value); $('o-pad').textContent = ui.pad + '%'; saveUi(); });
 $('s-close').addEventListener('click', () => toggleSettings(false));
 $('s-help').addEventListener('click', showHelp);
 $('help-close').addEventListener('click', () => { $('help').hidden = true; });
 $('s-reset').addEventListener('click', async () => {
-  if (!confirm('Alle opgeslagen voortgang van Barbie Paardrijclub in deze browser wissen? Download eerst een kopie als je die wilt bewaren.')) return;
+  if (!confirm(tr('Alle opgeslagen voortgang van Barbie Paardrijclub in deze browser wissen? Download eerst een kopie als je die wilt bewaren.'))) return;
   if (worker) worker.terminate(); running = false; stopAudio();
   try {
     await storage.replace([]);
     for (const key of Object.keys(localStorage)) if (key.startsWith(LS.file) || key === LS.store) localStorage.removeItem(key);
     location.reload();
-  } catch (error) { $('save-status').textContent = 'Wissen mislukt: ' + error.message; }
+  } catch (error) { $('save-status').textContent = tr('Wissen mislukt.') + ' ' + error.message; }
 });
 const download = (data, name) => {
   const url = URL.createObjectURL(new Blob([data], { type: 'application/json' }));
@@ -851,25 +992,25 @@ const download = (data, name) => {
 $('s-export').addEventListener('click', async () => {
   try {
     await storage.migrateLegacy(LS.file);
-    download(JSON.stringify({ game: 'barbiepaardrijclub', version: 1,
+    download(JSON.stringify({ game: 'barbiepaardrijclub', version: 1, edition,
       files: (await storage.files()).map(([name, bytes]) => [name, b64(bytes)]), settings: loadJson(LS.store, []), ui,
-    }), 'barbiepaardrijclub-voortgang.json');
-  } catch (error) { $('save-status').textContent = 'Downloaden mislukt: ' + error.message; }
+    }), 'barbiepaardrijclub-voortgang' + suffix + '.json');
+  } catch (error) { $('save-status').textContent = tr('Downloaden mislukt.') + ' ' + error.message; }
 });
 $('s-import').addEventListener('click', () => $('save-file').click());
 $('save-file').addEventListener('change', async (event) => {
   const file = event.target.files[0]; if (!file) return;
   try {
-    if (file.size > 256 * 1024 * 1024) throw new Error('Dit bestand is te groot.');
+    if (file.size > 256 * 1024 * 1024) throw new Error(tr('Dit bestand is te groot.'));
     const value = JSON.parse(await file.text());
-    if (value.game !== 'barbiepaardrijclub' || value.version !== 1 || !Array.isArray(value.files) || !Array.isArray(value.settings)) throw new Error('Geen geldig voortgangsbestand voor dit spel.');
+    if (value.game !== 'barbiepaardrijclub' || value.version !== 1 || (value.edition ?? 'nl') !== edition || !Array.isArray(value.files) || !Array.isArray(value.settings)) throw new Error(tr('Geen geldig voortgangsbestand voor dit spel.'));
     for (const pair of value.files) {
       if (!Array.isArray(pair) || pair.length !== 2 || typeof pair[0] !== 'string' || typeof pair[1] !== 'string' ||
-          !/^C:\\GAMES\\BARBIEPAARDRIJCLUB\\/i.test(pair[0]) || pair[0].includes('..')) throw new Error('Ongeldig opgeslagen bestand.');
+          !/^C:\\GAMES\\BARBIEPAARDRIJCLUB\\/i.test(pair[0]) || pair[0].includes('..')) throw new Error(tr('Ongeldig opgeslagen bestand.'));
       atob(pair[1]);
     }
-    if (!value.settings.every((pair) => Array.isArray(pair) && pair.length === 2 && pair.every((item) => typeof item === 'string'))) throw new Error('Ongeldige spelinstellingen.');
-    if (!confirm('De opgeslagen voortgang vervangen door deze kopie? De pagina wordt daarna herladen.')) return;
+    if (!value.settings.every((pair) => Array.isArray(pair) && pair.length === 2 && pair.every((item) => typeof item === 'string'))) throw new Error(tr('Ongeldige spelinstellingen.'));
+    if (!confirm(tr('De opgeslagen voortgang vervangen door deze kopie? De pagina wordt daarna herladen.'))) return;
     const imported = value.files.map(([name, data]) => [name, Uint8Array.from(atob(data), (ch) => ch.charCodeAt(0))]);
     const oldSettings = localStorage.getItem(LS.store);
     if (worker) worker.terminate(); running = false; stopAudio(); setCutscene(null);
@@ -883,7 +1024,7 @@ $('save-file').addEventListener('change', async (event) => {
       throw error;
     }
     location.reload();
-  } catch (error) { $('save-status').textContent = 'Terugzetten mislukt: ' + error.message; }
+  } catch (error) { $('save-status').textContent = tr('Terugzetten mislukt.') + ' ' + error.message; }
   event.target.value = '';
 });
 $('b-text').addEventListener('click', () => { toggleSettings(false); $('help').hidden = true; ride.openTextEntry(); });
@@ -899,7 +1040,8 @@ $('b-full').addEventListener('click', () => {
 });
 $('play').addEventListener('click', e => startGame(e).catch((error) => {
   endMouseSession();
-  $('play').disabled = false; statusEl.textContent = 'Starten mislukt: ' + error.message;
+  releaseWorkerURL(); $('language').disabled = false; directSoundReady = null;
+  $('play').disabled = false; statusEl.textContent = tr('Starten mislukt.') + ' ' + error.message;
 }));
 new ResizeObserver(layout).observe(stage);
 window.addEventListener('orientationchange', layout);
@@ -919,7 +1061,10 @@ window.__perf = {
 };
 window.__game = { pushInput, log: gameLog, requestClose() {
   userPaused = false; setPaused(false); cancelInput(); pushInput(7);
-}, state: () => ({ running, paused, controls, cutscene: cutsceneSkip?.state(), lastSkipResult, frame: ctrl ? Atomics.load(ctrl, CTRL.FRAME) : 0, audio: { ...audioStats, context: actx ? actx.state : 'none', time: actx ? actx.currentTime : 0,
+}, state: () => ({ running, paused, controls, edition,
+    memory: ctrl && params.has('debug') ? { free: Atomics.load(ctrl,24), peak: Atomics.load(ctrl,25),
+      capacity: Atomics.load(ctrl,26), cache: Atomics.load(ctrl,27) } : null,
+    cutscene: cutsceneSkip?.state(), lastSkipResult, frame: ctrl ? Atomics.load(ctrl, CTRL.FRAME) : 0, audio: { ...audioStats, context: actx ? actx.state : 'none', time: actx ? actx.currentTime : 0,
   devices: [...devices.entries()].map(([handle,device])=>({handle,sources:device.sources.size,queuedSeconds:Math.max(0,device.next-(actx?.currentTime||0))})),
   directSound: [...directSoundDevices.entries()].map(([handle,{control,format}])=>({handle,format,status:ringStatus(control),cursor:ringCursor(control),
     renderedFrames:Atomics.load(control,AUDIO_RING.RENDERED_FRAMES)>>>0,snapshotRetries:Atomics.load(control,AUDIO_RING.SNAPSHOT_RETRIES)>>>0,
@@ -952,16 +1097,18 @@ if (params.has('debug')) window.__audioCapture = {
 cutsceneSkip = createCutsceneSkip({
   canvas,
   onSkip: (token) => { lastSkipResult = null; pushInput(9, token); },
-  onConsume: releaseGameInput,
-  isEnabled: () => running && !paused && !document.hidden && !ride?.textEntryOpen &&
+  onConsume: () => { if (blockingScene(nativeCutscene)) releaseGameInput(); },
+  isEditingName: () => controls?.kind === 'signin' && controls.focused,
+  isEnabled: () => running && !paused && !waiting && !document.hidden && !ride?.textEntryOpen &&
     $('settings').hidden && $('help').hidden && $('dialog').hidden && $('notice').hidden,
 });
 ride = createRideControls({ pushInput, canvas, settings: ui, saveSettings: saveUi,
-  isRunning: () => running && !paused && !nativeCutscene && $('settings').hidden && $('help').hidden && $('dialog').hidden,
+  isRunning: () => running && !paused && !blockingScene(nativeCutscene) && $('settings').hidden && $('help').hidden && $('dialog').hidden,
   onModeChange: () => { cancelInput(); syncRideMode(); },
   onTextEntryChange: (open) => { if (open) { toggleSettings(false); $('help').hidden = true; } syncPanelCapture(); } });
 stage.append(ride.element);
 $('settings').insertBefore(ride.settingsElement, $('s-info'));
+localizePage();
 syncControls();
 layout();
 requestAnimationFrame(tick);
@@ -974,8 +1121,8 @@ if (params.has('audio-test')) window.__audioTest = { submit: onAudio, ensure: en
 };
 
 // The game's own server supplies isolation headers. No service worker controls other games.
-if (isolated) { $('play').disabled = false; $('play').textContent = 'Spelen'; }
+if (isolated) { $('play').disabled = false; $('play').textContent = tr('Spelen'); }
 else {
-  $('play').textContent = 'Kan niet starten';
-  statusEl.textContent = 'Deze browser kan de game hier niet starten. Open de beveiligde gamepagina opnieuw.';
+  $('play').textContent = tr('Kan niet starten');
+  statusEl.textContent = tr('Deze browser kan de game hier niet starten. Open de beveiligde gamepagina opnieuw.');
 }

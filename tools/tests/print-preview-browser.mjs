@@ -33,15 +33,15 @@ try {
     window.print = () => { window.top.preview = document.querySelector('img'); };
   });
   await page.route('**/game/files.json', route => route.fulfill({ json: { files: [] } }));
-  await page.route('**/src/host/runtime.js', route => route.fulfill({
-    contentType: 'text/javascript',
-    body: `import { createGame as original } from './runtime.js?native';
-      export async function createGame(init) {
-        const game = await original(init);
-        game.run = () => (${printChart})(game);
-        return game;
-      }`,
-  }));
+  // The downloaded worker is a standalone module. Keep its bundled runtime
+  // intact and substitute just the initial call in this disposable instance.
+  await page.route('**/src/web/worker.js', async route => {
+    const response = await route.fetch();
+    const source = await response.text();
+    const call = 'code = game.run();';
+    assert.equal(source.split(call).length, 2, 'Expected one native startup call');
+    await route.fulfill({ contentType: 'text/javascript', body: source.replace(call, () => `code = (${printChart})(game);`) });
+  });
   await page.goto(url);
   await page.click('#play');
   await page.waitForFunction(() => window.preview || window.__crash, null, { timeout: 20000 });

@@ -1,5 +1,7 @@
 # Validation ledger
 
+For 1.1.0 see the [current test record](functional-parity.md). The following results refer to the named historical versions. The game retains its original animation timing. The owner excluded frame-rate measurements from 1.1.0.
+
 General gameplay/performance verification is limited to **race**, including normal navigation in and out. Full-game audio-only checks and focused public deployment checks are the explicit exceptions.
 
 ## Original reference
@@ -18,7 +20,7 @@ Isolated graphics, shell, touch/gamepad and text-entry checks are in their subsy
 
 Binary persistence uses IndexedDB and acknowledges original file writes only after committed storage. `evidence/browser/storage.json` records exact8,388,625-byte save reopening, legacy migration without overwriting newer data, deletion/replacement and failed-transaction atomicity. The existing profile backup is retained in `evidence/browser/progress-before-idb-migration.json`; that migrated rider/options state resumed through the selected race and normal quit. This checks persistence boundaries and that route, not every progression branch or the complete photography workflow.
 
-## Required performance profile
+## Historical performance profile
 
 800×360 CSS pixels, DPR2, CPU throttle8×, Auto/native resolution, scale100%, full1600×720 drawing buffer. Aspect-correct original4:3 area is960×720 with320-pixel sidebars on each side. Target: sustained≥30FPS after warm-up, during active racing with meaningful animation and audio. Retain raw frame intervals, delivered native-frame counters and sustained low sections; rAF calls alone are not game performance proof.
 
