@@ -76,3 +76,7 @@ Open a clean browser profile. Confirm the settings button works and the introduc
 Keep a separate directory for each immutable build, for example `v/1.1.0/`. Put a copy of that version's index at the stable game URL and add `<base href="./v/1.1.0/">` immediately inside its head. Switch the stable index atomically. Retain the old version's files for running tabs and a rollback. When moving from an unversioned build, keep its non-HTML files at their old URLs. Keep validators on identical copies only after a byte comparison. Revalidate the index. Never reuse a version URL for new bytes.
 
 [Upgrade rehearsal](../tools/tests/upgrade/README.md) describes the two-profile switch and clean control. [Maintainer deployment](hosting.md) is specific to Nostalgia Realm. [Verification](functional-parity.md) distinguishes checks on independent servers from checks on the live game.
+
+## Verification for 1.1.0
+
+The [independent-origin test](functional-parity.md#source-archive-and-separate-origin) used the public GitLab tag. The GitHub tag produced the same output. After building, run `node tools/tests/standalone.mjs temp_work/new-origin 8116` from the project root with Google Chrome, Playwright and FFmpeg available. Choose an unused directory and port. The test copies only the exported files and checks every hash, a real gameplay action, audio output, quitting and reopening.

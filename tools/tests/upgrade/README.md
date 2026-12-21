@@ -86,3 +86,20 @@ The observer enables a larger Network buffer before the blob worker runs and req
 At Stoppen, the native program can finish and close its worker before Playwright retrieves its final cached archive slice. For a revalidated transfer, the observer requires a completed 206 of the exact range and length, a wire 304 with zero encoded body bytes, matching strong ETag and Last-Modified, and an exact prior copy or a verified prefix captured by this same observer. It hashes the previously received bytes, compares them with the expected range, and marks the result as alternate evidence. It never substitutes a file from the local tree for missing browser data. A changed validator cannot use this fallback.
 
 Chrome can report the HTTP status on a second inspector channel after loading has finished. The runner waits until the context closes before writing the joined records to `wire.jsonl`. Each disposable launch also records Chrome's default redacted network log under `private-profiles/` for investigating missing inspector events. Keep those logs local along with the browser profiles. The public extractor selects game responses and omits the private logs.
+
+### Repeat only a new-player control
+
+If the live switch has already completed and the closed and open profiles passed, a failure collecting evidence from the separate clean control can be retested without switching production back. Keep the original result. Use a new directory and label the second report as a separate clean control.
+
+```sh
+node tools/tests/upgrade/run.mjs --mode live --clean-control --out temp_work/live-control
+node tools/tests/upgrade/extract.mjs temp_work/live-control temp_work/control-summary.json
+```
+
+This runs the race, saves, closes Chrome and reopens that fresh profile. It cannot verify an old profile or a tab across an update. Compare the candidate hashes between the two reports.
+
+For the live clean control, Chrome can close the worker at Stoppen before either observer can read the last response body. [The range check](clean-range.mjs) accepts only one completed 206 of the exact range, matching strong validator, date and length. It reads the named pack in that test's fresh Chrome disk cache. It verifies the fragment offsets and CRCs and hashes their concatenated contents against the release. A missing fragment, overlap, altered byte or unsupported format fails the check. This fallback does not use a normal browser profile, make another request, or accept a digest inferred from the local game. The two early [exit captures](../../../evidence/release/1.1.0/exit-cache.json) were checked after the observers lost the last response.
+
+### Same-version correction
+
+Use `--revision r2` for the update from the first 1.1.0 site to the corrected controls. This selects the previous `release-1.1.0/runtime` and compares its `v/1.1.0/` documents with the new `v/1.1.0-r2/` export. Keep the public version in the switch marker at `1.1.0`. Run both local cases before starting the live one. Use the same flag with `--clean-control` if repeating only the control.

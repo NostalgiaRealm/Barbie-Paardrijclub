@@ -4,7 +4,7 @@ import { mkdir, mkdtemp, rm, symlink, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { partial } from './network.mjs';
-import { interval, prefix, releases, staging, version } from './server.mjs';
+import { interval, prefix, releases, routes, sha, staging, version } from './server.mjs';
 
 test('strict single ranges and partially read media coverage',()=>{
   assert.deepEqual(interval('bytes=10-19',20),{start:10,end:19,length:10});
@@ -49,4 +49,84 @@ test('loopback TLS, retained URLs, entry replacement and stable/rotated validato
       assert(srv.records.some(r=>r.status===304 && r.encodedBodyBytes===0));
     } finally {await srv.close();}
   }
+});
+
+test('r2 uses the packaged predecessor, retaining its URLs and testing its actual packs',async t=>{
+  const dir=await mkdtemp(join(tmpdir(),'barbie-r2-'));
+  t.after(()=>rm(dir,{recursive:true,force:true}));
+  const previous=join(dir,'old/runtime'),candidate=join(dir,'new');
+  const old=join(previous,prefix);
+  const index='<head></head>', entry='<head>\n<base href="./'+prefix+'"></head>';
+  const manifest={releaseId:'20261221T222221Z',versionPath:prefix,runtimeFiles:[]};
+  async function add(path,data) {
+    manifest.runtimeFiles.push({path,sha256:sha(data)});
+    await writeFile(join(previous,path),data);
+  }
+  for(const root of [old,candidate]) {
+    for(const folder of ['game','src/web','data']) await mkdir(join(root,folder),{recursive:true});
+    await writeFile(join(root,'index.html'),index);
+    for(const f of ['src/web/main.js','src/web/worker.js','game/barbie.wasm'])
+      if(root===old) await add(prefix+f,'first');
+      else await writeFile(join(root,f),'correction');
+  }
+  await add('index.html',entry);
+  await mkdir(join(previous,'src/web'),{recursive:true});
+  await add('src/web/main.js','legacy');
+  const packs=[],files=[];
+  for(const name of ['race.omt','common.omt','trlAnims.omt']) {
+    const bytes=Buffer.alloc(10240,packs.length),sha256=sha(bytes),url='data/'+sha256+'.bin';
+    await add(prefix+url,bytes);
+    files.push({path:'D:\\Resources\\'+name,segments:[[packs.length,0,bytes.length]]});
+    packs.push({sha256,url});
+  }
+  const catalog=JSON.stringify({version,files,packs});
+  await add(prefix+'game/files.json',catalog);
+  await writeFile(join(candidate,'game/files.json'),catalog);
+  const path=join(previous,'../manifest.json');
+  await writeFile(path,JSON.stringify(manifest));
+  const builds=await releases(previous,candidate,'r2');
+  const next=routes('r2').candidate;
+  assert.equal(next,'v/1.1.0-r2/');
+  assert.equal(builds.identities.previous['src/web/main.js'],sha('first'));
+  assert.equal(builds.identities.candidate['src/web/main.js'],sha('correction'));
+  assert.equal(await builds.asset(next+'src/web/main.js',false),null);
+  assert.equal(String(await (await builds.asset('',false)).read()),entry);
+  assert.equal(String(await (await builds.asset('',true)).read()),entry.replace(prefix,next));
+  assert.equal(String(await (await builds.asset('src/web/main.js',true)).read()),'legacy');
+  assert.equal(String(await (await builds.asset(prefix+'src/web/main.js',true)).read()),'first');
+  for(const stableMedia of [false,true]) {
+    const srv=await staging(dir,builds,()=>'fixture',{stableMedia});
+    try {
+      const results=await srv.switchOnce();
+      assert.equal(results[prefix+packs[0].url].ifRangeStatus,206);
+      assert.equal(results[prefix+packs[stableMedia?2:1].url].ifRangeStatus,200);
+    } finally {await srv.close();}
+  }
+  await writeFile(join(old,'src/web/main.js'),'different');
+  await assert.rejects(releases(previous,candidate,'r2'),/snapshot differs/);
+});
+
+test('fresh-control disk evidence needs the exact game URL, interval and checksum', async () => {
+  const {sparseRange}=await import('./clean-range.mjs');
+  const {crc32}=await import('node:zlib');
+  const url='https://localhost/pack.bin', key=Buffer.from('test '+url);
+  const header=Buffer.alloc(24);
+  header.writeBigUInt64LE(0xfcfb6d1ba7725c30n);
+  header.writeUInt32LE(key.length,12);
+  const part=(start,bytes)=>{
+    const row=Buffer.alloc(32);
+    row.writeBigUInt64LE(0xeb97bf016553676bn);
+    row.writeBigUInt64LE(BigInt(start),8);
+    row.writeBigUInt64LE(BigInt(bytes.length),16);
+    row.writeUInt32LE(crc32(bytes),24);
+    return Buffer.concat([row,bytes]);
+  };
+  const make=(offset=6)=>Buffer.concat([header,key,part(4,Buffer.from('ab')),part(offset,Buffer.from('cd'))]);
+  const span={start:4,end:7};
+  assert.equal(sparseRange(make(),url,span).toString(),'abcd');
+  assert.equal(sparseRange(make(),url+'x',span),undefined);
+  for (const n of [5,7]) assert.throws(()=>sparseRange(make(n),url,span));
+  const corrupted=make();corrupted[corrupted.length-1]^=1;
+  assert.throws(()=>sparseRange(corrupted,url,span));
+  assert.throws(()=>sparseRange(make().subarray(0,-1),url,span));
 });

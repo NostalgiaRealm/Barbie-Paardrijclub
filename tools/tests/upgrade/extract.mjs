@@ -5,12 +5,13 @@ import assert from 'node:assert/strict';
 import { readFile, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { partial } from './network.mjs';
-import { site, version, prefix } from './server.mjs';
+import { site, version, routes } from './server.mjs';
 
 const [dir,file]=process.argv.slice(2);
 assert(dir && file,'Usage: node tools/tests/upgrade/extract.mjs RESULT-DIRECTORY NEW-SUMMARY.json');
 const read=name=>readFile(join(dir,name),'utf8');
 const run=JSON.parse(await read('report.json'));
+const bases=routes(run.inputs?.revision);
 assert(run.site===site && run.version===version && ['live','stage'].includes(run.mode),'wrong website or release');
 assert(['passed','failed','running'].includes(run.status));
 const stage=run.mode==='stage',gaps=[];
@@ -31,20 +32,28 @@ const date=v=>v && Number.isFinite(Date.parse(v))?new Date(v).toISOString():null
 const etag=v=>clean(v,/^(?:W\/)?"[a-f0-9]{1,16}-[a-f0-9]{1,16}"$/i);
 const lastModified=v=>date(v)?new Date(v).toUTCString():null;
 const sum=(list,field)=>list.reduce((n,r)=>n+(integer(r[field])||0),0);
-const names=['returning-before','open-before','open-reloaded','open-continued','open-restart',
+const control=run.inputs?.['clean-control']===true;
+if(control) {
+  assert(!stage && !run.switched && !run.ready);
+  assert(Object.keys(run.phases).every(p=>['clean-after','clean-restart'].includes(p)));
+}
+const names=control?['clean-after','clean-restart']:['returning-before','open-before','open-reloaded','open-continued','open-restart',
   'returning-after','returning-restart','clean-after','clean-restart'];
 const phase=name=>names.includes(name)?name:null;
 const assets=['index.html','game/files.json','src/web/main.js','src/web/worker.js','game/barbie.wasm'];
 function publicPath(name) {
   if(typeof name!=='string') return null;
-  const path=name.startsWith(prefix)?name.slice(prefix.length):name;
+  const base=[bases.candidate,bases.previous].find(b=>name.startsWith(b));
+  if(!base && bases.previous && !['','index.html'].includes(name)) return null;
+  const path=base?name.slice(base.length):name;
   if(['','favicon.ico',...assets].includes(path) || /^data\/[a-f0-9]{64}\.bin$/.test(path) ||
     /^data\/(?:hd|cd\/Resources)\/(?:[A-Za-z0-9_-]+\.omt|SMK\/[A-Za-z0-9_-]+\.smk)$/i.test(path)) return name;
   return null;
 }
 const hashes=build=>Object.fromEntries(assets.map(k=>[k,sha(build?.[k])]));
 const report={
-  mode:run.mode,site,version,stableMedia:stage?!!run.inputs?.['stable-media']:true,status:run.status,
+  cleanControlOnly:control || undefined,
+  mode:run.mode,site,version,bases,stableMedia:stage?!!run.inputs?.['stable-media']:true,status:run.status,
   started:date(run.started),switched:date(run.switched),finished:date(run.finished),
   browser:clean(run.browser,/^\d+(?:\.\d+){1,3}$/),previousRelease:clean(run.hashes.previous.releaseId,/^\d{8}T\d{6}Z$/),
   previousManifest:sha(run.hashes.previous.manifestSha256),
@@ -80,7 +89,7 @@ for(const label of names) {
   const entry=report.phases[label]={
     build:step.latest?'candidate':'previous',workers:integer(step.network?.workers?.length),
     uninterrupted:step.uninterrupted===true||undefined,
-    verifiedWorker:label==='open-continued'?undefined:responses.some(r=>r.path===(step.latest?prefix:'')+'src/web/worker.js' && r.verified),
+    verifiedWorker:label==='open-continued'?undefined:responses.some(r=>r.path===(step.latest?bases.candidate:bases.previous)+'src/web/worker.js' && r.verified),
     visited:trace.filter(r=>markers.includes(r.event)).map(r=>r.event),
     audioActive:trace.some(r=>r.audio==='running' && r.soundFrames?.some(n=>n>0)),
     audioErrors:trace.some(r=>r.soundErrors>0),cacheOnDisk:integer(step.diskCache?.bytes),
@@ -135,10 +144,10 @@ function sample(name,list,predicate) {
   if(row) report.http[name]=example(row);
 }
 sample('oldEntry',browser,r=>r.path===''&&r.phase==='returning-before');
-sample('newEntry',browser,r=>r.path===''&&r.phase==='open-restart');
+sample('newEntry',browser,r=>r.path===''&&r.phase===(control?'clean-after':'open-restart'));
 sample('oldRange',earlier,r=>r.range && r.verified);
 sample('continuation',later,r=>r.range && r.verified && report.overlap.some(a=>a.path===r.path && a.firstNewRange===r.range));
-sample('candidateRange',browser,r=>r.range && r.verified && r.path.startsWith(prefix));
+sample('candidateRange',browser,r=>r.range && r.verified && r.path.startsWith(bases.candidate));
 const validations=stage?served:wire.map(r=>({phase:r.phase,path:r.path,status:r.wireStatus,...r.sent,...r.received}));
 sample('revalidation',validations,r=>r.status===304&&r.ifNoneMatch&&r.range);
 if(!report.http.revalidation) sample('revalidation',validations,r=>r.status===304&&r.ifNoneMatch);

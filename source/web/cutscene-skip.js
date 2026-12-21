@@ -70,7 +70,7 @@ export function isSkipTextTarget(target) {
   return !!target && (target.isContentEditable || !!target.closest?.('input, textarea, select, [contenteditable=""], [contenteditable="true"], [role="textbox"]'));
 }
 
-export function createCutsceneSkip({ canvas, onSkip, isEnabled = () => true, isEditingName = () => false, onConsume = () => {}, document: doc = globalThis.document }) {
+export function createCutsceneSkip({ canvas, onSkip, showButton = () => true, isEnabled = () => true, isEditingName = () => false, onConsume = () => {}, document: doc = globalThis.document }) {
   const win = doc.defaultView, hold = new CutsceneSkipHold();
   const listeners = [], pointers = new Map();
   let destroyed = false, scene = null, controller = false, previousVisible = false, renderedState = null;
@@ -116,7 +116,7 @@ export function createCutsceneSkip({ canvas, onSkip, isEnabled = () => true, isE
     onSkip(token);
   }
   function render() {
-    const visible = hold.active, ratio = hold.progress, holding = hold.held.size > 0 && !hold.blocked && !hold.consumed;
+    const visible = hold.active && showButton(), ratio = hold.progress, holding = hold.held.size > 0 && !hold.blocked && !hold.consumed;
     const showTap = touchMode && !controller && !holding;
     const sceneLabel = scene?.label || '';
     const dialogue = scene?.kind === 'dialogue';
@@ -307,7 +307,7 @@ export function createCutsceneSkip({ canvas, onSkip, isEnabled = () => true, isE
       syncEnabled(); const token = hold.tick(timestamp); render();
       if (token !== null) submitSkip(token);
     },
-    cancel, consumeKey, pressPointer,
+    cancel, consumeKey, pressPointer, refreshVisibility: render,
     pollGamepads(pads = win.navigator.getGamepads?.() || []) {
       syncEnabled(); const current = new Set(); let reserved = false;
       for (const pad of pads) {

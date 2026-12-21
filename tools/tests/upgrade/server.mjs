@@ -14,6 +14,13 @@ import { verifiedRange } from '../../../source/web/downloads.js';
 export const site = 'https://games.nostalgiarealm.com/barbiepaardrijclub/';
 export const version = '1.1.0';
 export const prefix = 'v/' + version + '/';
+// The UI correction ships under the same game version, with a distinct
+// immutable web directory. The old packaged build also retains older URLs.
+export function routes(revision) {
+  if(revision===undefined) return {previous:'',candidate:prefix};
+  assert.equal(revision,'r2','Unsupported web revision');
+  return {previous:prefix,candidate:'v/'+version+'-r2/'};
+}
 export const sha = bytes => createHash('sha256').update(bytes).digest('hex');
 const { hostname, pathname } = new URL(site);
 const compress = promisify(gzip);
@@ -23,7 +30,8 @@ const mime = {
   '.png':'image/png', '.pdf':'application/pdf',
 };
 
-export async function releases(previous, candidate) {
+export async function releases(previous, candidate, revision) {
+  const bases=routes(revision);
   // The standalone edition comparison needs only the new release.
   const roots = await Promise.all([previous||candidate,candidate].map(p=>realpath(p)));
   if(previous) assert.notEqual(roots[0],roots[1]);
@@ -31,15 +39,17 @@ export async function releases(previous, candidate) {
   async function asset(path, switched) {
     // All old paths remain available, including after the switch. Only the
     // entry page changes. /v/.../index.html must work without the base tag.
-    const packaged = path.startsWith(prefix);
+    const packaged = path.startsWith(bases.candidate);
     const entry = path === '' || path === 'index.html';
     if (packaged && !switched) return null;
     const updated = packaged || (entry && switched);
-    const original = (packaged ? path.slice(prefix.length) : path) || 'index.html';
-    if (original.split('/').some(s=>!s || s==='.' || s==='..' || s.includes('\\'))) return null;
+    const diskPath = (packaged ? path.slice(bases.candidate.length) : path) || 'index.html';
+    if (diskPath.split('/').some(s=>!s || s==='.' || s==='..' || s.includes('\\'))) return null;
+    const original = !updated && diskPath.startsWith(bases.previous)
+      ? diskPath.slice(bases.previous.length) : diskPath;
     const root = roots[Number(updated)];
-    const file = resolve(root,original);
-    const key = updated+'/'+(entry?'entry':original);
+    const file = resolve(root,diskPath);
+    const key = updated+'/'+(entry?'entry':diskPath);
     if (entries.has(key)) return entries.get(key);
     if (!file.startsWith(root+sep)) return null;
     const stat = await lstat(file).catch(()=>null);
@@ -49,7 +59,7 @@ export async function releases(previous, candidate) {
     if (entry && updated) {
       const raw = await readFile(file,'utf8');
       assert(raw.includes('<head>') && !raw.includes('<base '));
-      index = Buffer.from(raw.replace('<head>', '<head>\n<base href="./'+prefix+'">'));
+      index = Buffer.from(raw.replace('<head>', '<head>\n<base href="./'+bases.candidate+'">'));
       size = index.length;
     }
     const result = {
@@ -78,22 +88,29 @@ export async function releases(previous, candidate) {
   for (const [label,latest] of [['previous',false],['candidate',true]]) {
     if(!previous && !latest) continue;
     const paths = ['index.html','game/files.json','src/web/main.js','src/web/worker.js','game/barbie.wasm'];
+    const pathFor=file=>file==='index.html'?file:bases[label]+file;
     const hashes = {};
     for (const file of paths) {
-      const source = await asset((latest && file!=='index.html'?prefix:'')+file,latest);
+      const source = await asset(pathFor(file),latest);
       assert(source,'Missing '+label+' '+file);
       const bytes = await source.read();
-      if(latest && file==='game/files.json') assert.equal(JSON.parse(bytes).version,version);
+      if(bases[label] && file==='game/files.json') assert.equal(JSON.parse(bytes).version,version);
+      if(bases[label] && file==='index.html')
+        assert(bytes.includes('<base href="./'+bases[label]+'">'),'Incorrect '+label+' entry base');
       hashes[file] = sha(bytes);
     }
     if(!latest) {
       const release=await readFile(join(roots[0],'..','manifest.json')).catch(e=>{
-        if(e.code!=='ENOENT') throw e;
+        if(e.code!=='ENOENT'||revision) throw e;
       });
       if(release) {
         const info=JSON.parse(release);
+        if(revision) {
+          assert.equal(info.versionPath,bases.previous);
+          assert.equal(info.releaseId,'20261221T222221Z');
+        }
         for(const file of paths) {
-          const listed=info.runtimeFiles.find(item=>item.path===file);
+          const listed=info.runtimeFiles.find(item=>item.path===pathFor(file));
           assert.equal(listed?.sha256,hashes[file],'old snapshot differs from its manifest: '+file);
         }
         hashes.releaseId=info.releaseId;
@@ -103,7 +120,7 @@ export async function releases(previous, candidate) {
     identities[label] = hashes;
   }
   if(previous) assert.notEqual(identities.previous['index.html'],identities.candidate['index.html']);
-  return { asset, identities };
+  return { asset, identities, bases };
 }
 
 export function interval(range,size) {
@@ -130,12 +147,32 @@ async function ephemeralCertificate(out) {
   } finally { await rm(dir,{recursive:true}); }
 }
 
-const stable = 'data/cd/Resources/race.omt';
+async function validatorPaths(builds,stableMedia) {
+  const base=builds.bases.previous;
+  if(!base) return {
+    stable:'data/cd/Resources/race.omt',
+    changed:'data/cd/Resources/'+(stableMedia?'applesort.omt':'common.omt'),
+  };
+  // Select the actual packs from the *previous* Dutch edition. The first
+  // pack of common.omt is read before and after the switch. trlAnims.omt
+  // is outside the race and can rotate while the used packs stay stable.
+  const index=JSON.parse(await (await builds.asset(base+'game/files.json',false)).read());
+  const pathFor=name=>{
+    const file=index.files.find(f=>f.path==='D:\\Resources\\'+name);
+    const pack=index.packs[file?.segments?.[0]?.[0]];
+    assert(pack && /^[0-9a-f]{64}$/.test(pack.sha256) && pack.url==='data/'+pack.sha256+'.bin');
+    return base+pack.url;
+  };
+  const stable=pathFor('race.omt');
+  const changed=pathFor(stableMedia?'trlAnims.omt':'common.omt');
+  assert.notEqual(changed,stable);
+  return {changed,stable};
+}
 
 export async function staging(out, builds, currentPhase, {stableMedia=false}={}) {
   // A second rehearsal can keep the live route's validators stable while
   // still exercising stale If-Range on a disjoint, unvisited archive.
-  const changed = 'data/cd/Resources/' + (stableMedia?'applesort.omt':'common.omt');
+  const {changed,stable}=await validatorPaths(builds,stableMedia);
   const tls = await ephemeralCertificate(out);
   const records = [];
   let switched = !builds.identities.previous;
@@ -214,7 +251,10 @@ export async function staging(out, builds, currentPhase, {stableMedia=false}={})
     for(const path of paths) {
       const res = await request(path);
       assert.equal(res.status,200);
-      before.set(path,{etag:res.header('ETag'),modified:res.header('Last-Modified'),hash:sha(res.data),size:res.data.length});
+      const hash=sha(res.data);
+      if(builds.bases.previous && path!=='index.html')
+        assert.equal(path,builds.bases.previous+'data/'+hash+'.bin','Old media pack hash mismatch');
+      before.set(path,{etag:res.header('ETag'),modified:res.header('Last-Modified'),hash,size:res.data.length});
     }
     switched = true;
     for(const path of paths) {

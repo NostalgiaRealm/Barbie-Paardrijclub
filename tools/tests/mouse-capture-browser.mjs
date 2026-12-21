@@ -82,6 +82,8 @@ try {
   await waitLock(true);
   const gameCursor = page.locator('#vcursor');
   await page.waitForFunction(() => !document.getElementById('vcursor').hidden);
+  assert.equal(await page.locator('#screen').evaluate(e=>getComputedStyle(e).cursor),'none');
+  assert.equal(await gameCursor.evaluate(e=>getComputedStyle(e,'::after').borderLeftWidth),'0px');
   await worker.evaluate(() => self.postMessage({ t: 'cursor', none: true }));
   await page.waitForFunction(() => document.getElementById('vcursor').hidden);
   await worker.evaluate(() => self.postMessage({ t: 'cursor', css: 'default' }));
@@ -147,13 +149,39 @@ try {
 
   await worker.evaluate(() => {
     self.postMessage({ t: 'cursor', none: true });
+    self.postMessage({ t: 'cutscene', scene: { token: 16, kind: 'dialogue' } });
+  });
+  await page.locator('.cutscene-skip-button').waitFor();
+  await page.mouse.move(34, 20);
+  assert(await gameCursor.evaluate(e=>e.hidden), 'dialogue must respect the game hiding its pointer');
+  await page.keyboard.press('F9');
+  assert(await page.locator('#bar').isHidden());
+  assert(await page.locator('.cutscene-skip-button').isHidden());
+  await readInput();
+  await page.keyboard.press('e');
+  assert.deepEqual((await readInput()).filter(([type])=>type===9),[[9,16,0,0]]);
+  await page.keyboard.press('F9');
+  await worker.evaluate(() => {
+    self.postMessage({ t: 'cursor', none: true });
     self.postMessage({ t: 'cutscene', scene: { token: 17, label: 'Film' } });
   });
   const skip = page.locator('.cutscene-skip-button');
+  await page.waitForFunction(()=>window.__game.state().cutscene.scene?.token===17);
   await skip.waitFor();
-  assert.equal(await gameCursor.isHidden(), true, 'the movie keeps its cursor hidden until movement');
-  await page.mouse.move(10, 10);
-  await page.waitForFunction(() => !document.getElementById('vcursor').hidden);
+  assert.equal(await gameCursor.evaluate(e=>e.hidden), true, 'the movie keeps its cursor hidden until movement');
+  await waitLock(true);
+  await page.mouse.move(110, 110, {steps:3});
+  await page.waitForFunction(() => !document.getElementById('vcursor').hidden,null,{timeout:2000}).catch(async e=>{
+    console.error(await page.evaluate(()=>({state:window.__game.state().cutscene,
+      cursor:document.querySelector('#vcursor').className, focused:document.hasFocus(),
+      body:document.body.className, target:document.querySelector('.cutscene-skip').hidden})));
+    throw e;
+  });
+  await page.keyboard.press('F9');
+  await page.mouse.move(40,40);
+  assert(await gameCursor.evaluate(e=>e.hidden) && await skip.isHidden());
+  await page.keyboard.press('F9');
+  await skip.waitFor();
   const button = await skip.boundingBox();
   const scene = await page.locator('#cursor-clip').boundingBox();
   assert(button.x >= scene.x && button.y >= scene.y && button.x + button.width <= scene.x + scene.width &&

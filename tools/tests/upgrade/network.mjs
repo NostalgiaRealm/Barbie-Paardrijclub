@@ -3,7 +3,8 @@
 import assert from 'node:assert/strict';
 import { appendFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { interval, prefix, sha, site } from './server.mjs';
+import { interval, sha, site } from './server.mjs';
+import { cleanRead } from './clean-range.mjs';
 
 const relative = url => decodeURIComponent(url.slice(site.length));
 const selected = (headers, name) => Object.entries(headers).find(([key])=>key.toLowerCase()===name)?.[1] ?? null;
@@ -180,6 +181,7 @@ async function observeCDP(page, output, phase, errors, closing) {
 }
 
 export async function watch(page,{builds,out,phase,latest,stage}) {
+  const base=latest?builds.bases.candidate:builds.bases.previous;
   const ctx=page.context();
   const records = [],workers = [],errors = [],pending = new Set();
   // The last read at Stoppen can be a revalidation of a smaller slice of
@@ -210,6 +212,7 @@ export async function watch(page,{builds,out,phase,latest,stage}) {
     const headers=response.headers();
     const [req,peer] = await Promise.all([request.allHeaders(),response.serverAddr()]);
     const {path,status} = record;
+    assert(path==='' || path==='index.html' || path.startsWith(base),'unexpected asset base '+path);
     const file=await builds.asset(path,latest);
     assert(file && file.updated===latest,'mixed or unrecognized asset '+path);
     assert(!response.fromServiceWorker(),'unexpected service worker');
@@ -249,6 +252,13 @@ export async function watch(page,{builds,out,phase,latest,stage}) {
             if(capture?.length===span.length) {
               record.proof='completed CDP load and streamed browser SHA-256';
               return capture;
+            }
+            if(exiting && !stage && completed.wireStatus===206 && base) {
+              const retained=await cleanRead(out,record,wire,base);
+              if(retained) {
+                record.proof='completed CDP load and exact fresh Chrome disk range SHA-256';
+                return retained;
+              }
             }
             if(exiting && completed.wireStatus===304 && completed.encoded===0 &&
                record.etag && !record.etag.startsWith('W/') &&
@@ -331,7 +341,7 @@ export async function watch(page,{builds,out,phase,latest,stage}) {
     assert.deepEqual(errors,[]);
     const required = ['src/web/main.js','src/web/worker.js','game/files.json','game/barbie.wasm'];
     for(const name of required) {
-      const path=(latest?prefix:'')+name;
+      const path=base+name;
       assert(records.some(r=>r.path===path && r.verified),'missing response '+path);
     }
     assert(records.some(r=>r.range && r.verified),'no media ranges');

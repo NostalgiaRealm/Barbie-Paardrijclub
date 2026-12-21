@@ -13,6 +13,15 @@ const IID_MALLOC = '0200000000000000c000000000000046';
 const CLSID_SHELLLINK = '0114020000000000c000000000000046';
 export const VIRTUAL_DESKTOP = 'C:\\WINDOWS\\Desktop';
 
+// Both the browser and the offline app use this shell. The companion names
+// follow the disc's shortcut names (string 14) where the disc supplies one.
+const desktopHorseNotices = new Map([
+  ['nl', 'Het bureaubladpaard is een apart programma voor Windows. Deze versie kan het niet installeren of er een snelkoppeling voor maken. Je kunt het paardrijspel gewoon blijven spelen.'],
+  ['en', 'Desktop Horse is a separate Windows program. This version can’t install it or create a shortcut for it. You can still play Barbie Riding Club.'],
+  ['fr', 'Cheval Animé est un programme Windows à part. Cette version ne peut ni l’installer ni créer un raccourci sur le bureau. Tu peux toujours jouer à Barbie Aventures Équestres.'],
+  ['es', 'Caballo del escritorio es un programa independiente para Windows. Esta versión no puede instalarlo ni crear un acceso directo. Puedes seguir jugando a Barbie Aventuras a Caballo.'],
+]);
+
 export function installShell(m, host) {
   const { u8, u16, u32 } = m, heap = host.heap;
   const allocations = new Map(), apartments = new Map(), notices = new Set();
@@ -110,7 +119,7 @@ export function installShell(m, host) {
     if (!apartments.has(thread())) return NOTINITIALIZED;
     if (outer) return NOAGGREGATION;
     if (guid(clsid) === CLSID_SHELLLINK) notify('desktop-horse',
-      'Bureaubladpaard hoort bij het Windows-bureaublad. Deze browserversie kan geen programma of snelkoppeling op je bureaublad installeren. Het paardrijspel blijft beschikbaar.');
+      desktopHorseNotices.get(host.options?.edition) ?? desktopHorseNotices.get('nl'));
     // No Windows ShellLink server is registered in this browser host. Native
     // code checks this failure and skips IPersistFile; never create a fake .lnk.
     return CLASSNOTREG;

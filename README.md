@@ -17,7 +17,7 @@ The Windows x64 downloads are an installer and a portable ZIP. Linux x64 users c
 
 - English, French and Spanish join the Dutch edition. Original voices and artwork come from each CD. The included PDF manual is Dutch.
 - Skip a movie or spoken line with **E**, controller **X / □** or one tap. The mouse button still uses a deliberate hold for movies. The game waits for your choices.
-- **F9** hides or restores the settings gear. The optional counter has its own saved preference and counts updates from the game. The original 640 × 480 artwork keeps its proportions and animation timing.
+- **F9** hides or restores all extra gameplay controls, including Skip, volume, fullscreen, settings, riding buttons and the optional counter. Turn off **Show Skip button** in settings to hide just that control. E, X / □ and tapping still skip. The game remembers both the Skip button and counter preferences. The original 640 × 480 artwork keeps its proportions and animation timing.
 - A busy web server now triggers a visible wait and automatic retries. If necessary, retry the same read without restarting the game.
 - Repeated visits to the bulletin board release the old room’s palette. See the [memory tests](docs/memory-1.1.0.md).
 - Canceling the exit dialog on a touchscreen keeps the name you typed.
@@ -25,6 +25,8 @@ The Windows x64 downloads are an installer and a portable ZIP. Linux x64 users c
 - The [pager delay](docs/original-anomalies.md) waits for speech and other activity to finish. The [English tack room tour](docs/skip-native-evidence.md) avoids repeated voice cues.
 
 ## Mouse capture
+
+The original game draws the pink pointer. A separate pointer appears briefly over a movie only when the Skip button is available. The current resolution is shown in settings only.
 
 Click **Spelen** to capture the mouse in the browser or desktop app. The cursor stays inside the original 640×480 play area, including between clicks and during drags. Press **Esc** to pause and use the toolbar. Switching windows also pauses mouse play. Click **Verder spelen** to resume and capture the mouse again.
 

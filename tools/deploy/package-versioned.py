@@ -12,13 +12,17 @@ def record(root, name):
     file = safe_file(root, name)
     return dict(path=name, size=file.stat().st_size, sha256=sha256(file))
 
-def package(previous, dest, times, evidence):
+def package(previous, dest, times, evidence, revision=None):
     old = validate_package(previous)
     meta = json.loads(safe_file(ROOT / 'dist', 'desktop-runtime.json').read_text())
     version = meta['version']
     require(re.fullmatch(r'\d+\.\d+\.\d+',version), 'Unsupported version')
     require(version == json.loads((ROOT/'package.json').read_text())['version'], 'Stale export')
-    prefix = f'v/{version}/'
+    if revision is not None:
+        require(re.fullmatch(r'r[1-9][0-9]*', revision), 'Unsupported web revision')
+        require(old.get('version') == version and old.get('versionPath'),
+                'Web revisions require a versioned predecessor of the same version')
+    prefix = f'v/{version}{"-" + revision if revision else ""}/'
     export = ROOT/'dist/barbiepaardrijclub'
     verify_tree(export, meta['runtimeFiles'])
     rows = times.read_text().splitlines()
@@ -68,5 +72,6 @@ if __name__ == '__main__':
     parser.add_argument('--package',required=True,type=Path)
     parser.add_argument('--previous-times',required=True,type=Path)
     parser.add_argument('--evidence',required=True,nargs='+')
+    parser.add_argument('--revision', help='New immutable URL suffix for a same-version web update, e.g. r2')
     args=parser.parse_args()
-    package(args.previous,args.package,args.previous_times,args.evidence)
+    package(args.previous,args.package,args.previous_times,args.evidence,args.revision)

@@ -9,18 +9,22 @@ import { parseArgs } from 'node:util';
 import { chromium } from 'playwright';
 import { gameRoute, mobile, saveState } from './game.mjs';
 import { partial, summary, watch } from './network.mjs';
-import { prefix, releases, site, staging, version } from './server.mjs';
+import { releases, site, staging, version } from './server.mjs';
 
 const {values: options}=parseArgs({options:{
   mode:{type:'string',default:'stage'},manual:{type:'boolean'},out:{type:'string'},
   'stable-media':{type:'boolean'},
-  previous:{type:'string',default:'release-print-preview/runtime'},
+  'clean-control':{type:'boolean'},
+  revision:{type:'string'},previous:{type:'string'},
   candidate:{type:'string',default:'dist/barbiepaardrijclub'},
 }});
 const {mode} = options;
+options.previous ??= options.revision==='r2' ? 'release-1.1.0/runtime' : 'release-print-preview/runtime';
+assert(!options['clean-control'] || (mode==='live' && !options.manual),
+  'Only use --clean-control for a fresh control after the live switch');
 assert(mode==='stage'||!options['stable-media'],'--stable-media is only available in staging');
 assert(['stage','live'].includes(mode) && options.out,
-  'Usage: node tools/tests/upgrade/run.mjs --mode stage|live --out NEW-DIRECTORY [--manual]');
+  'Usage: node tools/tests/upgrade/run.mjs --mode stage|live --out NEW-DIRECTORY [--revision r2] [--manual]');
 const out=resolve(options.out);
 const profiles=join(out,'private-profiles');
 await mkdir(dirname(out),{recursive:true});
@@ -31,7 +35,7 @@ async function save(file,content) {
   await writeFile(name+'.tmp',JSON.stringify(content,null,2)+'\n');
   await rename(name+'.tmp',name);
 }
-const builds=await releases(options.previous,options.candidate);
+const builds=await releases(options.previous,options.candidate,options.revision);
 const report={mode,site,version,inputs:options,hashes:builds.identities,started:new Date().toISOString(),
   status:'running',browser:null,mobile,phases:{}};
 let current='prepare', active;
@@ -95,7 +99,7 @@ async function launch(profile,label,{latest,prior}) {
   await page.waitForFunction(()=>window.__game && !document.querySelector('#play').disabled,null,{timeout:20000});
   const identity=await page.evaluate(()=>({base:document.baseURI,timeOrigin:performance.timeOrigin,
     browser:navigator.userAgent,controller:navigator.serviceWorker.controller?.scriptURL||null}));
-  assert.equal(identity.base,latest?site+prefix:site);
+  assert.equal(identity.base,site+(latest?builds.bases.candidate:builds.bases.previous));
   assert(!identity.controller,'unexpected service worker control');
   step.identity=identity;
   report.browser=ctx.browser()?.version()||identity.browser;
@@ -148,7 +152,7 @@ async function waitForSwitch() {
   assert(!existsSync(marker),'stale switch signal');
   report.ready=new Date().toISOString();
   await checkpoint();
-  await save('ready.json',{mode,site,version,ready:report.ready,previous:builds.identities.previous,
+  await save('ready.json',{mode,site,version,bases:builds.bases,ready:report.ready,previous:builds.identities.previous,
     candidate:builds.identities.candidate});
   if(mode==='live'||options.manual) {
     console.log('Both old profiles ready. Waiting for '+marker+' with {"version":"'+version+'"}');
@@ -162,8 +166,7 @@ async function waitForSwitch() {
   if(stage) report.validators=await stage.switchOnce();
   report.switched=new Date().toISOString();
 }
-try {
-  assert(!existsSync(join(profiles,'clean')));
+async function upgradeExistingPlayers() {
   await launch('returning','returning-before',{latest:false});
   const saved=await finish('returning');
   // If the original game defers writing the horse until Stoppen, finish
@@ -207,6 +210,10 @@ try {
   await launch('returning','returning-after',{latest:true,prior:saved});
   const advanced=await finish('returning',{race:true,prior:saved});
   await reopen('returning',advanced);
+}
+try {
+  assert(!existsSync(join(profiles,'clean')));
+  if(!options['clean-control']) await upgradeExistingPlayers();
   assert(!existsSync(join(profiles,'clean')));
   await launch('clean','clean-after',{latest:true});
   const control=await finish('clean',{race:true});

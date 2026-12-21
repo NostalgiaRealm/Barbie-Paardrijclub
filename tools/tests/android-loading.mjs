@@ -62,7 +62,7 @@ const at=()=>Date.now();
 let session,game;
 async function targets(label) {
   const result=await p.evaluate(()=>{
-    const elements=[...document.querySelectorAll('.ride-button, #bar button, #b-restore')];
+    const elements=[...document.querySelectorAll('.ride-button, #bar button')];
     return elements.map(el=>{
       const r=el.getBoundingClientRect();
       if(!r.width||!r.height)return null;

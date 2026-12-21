@@ -46,6 +46,7 @@ assert.equal(call('OLE32.DLL!CoInitialize', 0), 0); assert.equal(call('OLE32.DLL
 assert.equal(call('OLE32.DLL!CoInitializeEx', 0, 0), 0x80010106 | 0);
 assert.equal(call('OLE32.DLL!CoCreateInstance', clsid, 0, 1, iid, out), 0x80040154 | 0); assert.equal(u32[out >>> 2], 0);
 assert.equal(notices.length, 1); assert.equal(notices[0][0], 'desktop-horse');
+assert.match(notices[0][1], /bureaubladpaard/i, 'legacy manifests default to Dutch');
 call('OLE32.DLL!CoCreateInstance', clsid, 0, 1, iid, out); assert.equal(notices.length, 1, 'exact unavailable desktop feature notice is shown once');
 host.threads.current.id = 2; assert.equal(call('OLE32.DLL!CoCreateInstance', clsid, 0, 1, iid, out), 0x800401f0 | 0);
 assert.equal(call('OLE32.DLL!CoInitialize', 0), 0); call('OLE32.DLL!CoUninitialize');
@@ -57,4 +58,25 @@ assert.equal(host.lastError, 2);
 host.vfs.add(normalizePath('DISPDIB.DLL', 'C:\\WINDOWS\\SYSTEM'), new Uint8Array([77,90]));
 assert.equal(call('KERNEL32.DLL!LoadModule', moduleName, 0), 11, 'present unsupported external executable is never claimed launched');
 assert.equal(host.vfs.files.size, 1, 'no fabricated shell shortcut written');
-console.log(JSON.stringify({ result: 'pass', scope: 'isolated shell services; no gameplay or OS desktop writes', sharedCOMThunks: thunks.size, tests: ['original ABI stack cleanup', 'allocation/reallocation/free', 'virtual desktop PIDL lifetime', 'per-native-thread COM init count', 'ShellLink real failure/null output/notice once', 'Smacker missing DisplayDib fallback'] }));
+const sharedCOMThunks = thunks.size;
+for (const [edition, name, shortcut] of [
+  ['nl', 'bureaubladpaard', 'snelkoppeling'],
+  ['en', 'Desktop Horse', 'shortcut'],
+  ['fr', 'Cheval Animé', 'raccourci'],
+  ['es', 'Caballo del escritorio', 'acceso directo'],
+]) {
+  const received = [];
+  installShell(m, { ...host, options: { edition }, notice: (...args) => received.push(args) });
+  assert.equal(call('OLE32.DLL!CoInitialize', 0), 0);
+  for (let i = 0; i < 2; i++) {
+    assert.equal(call('OLE32.DLL!CoCreateInstance', clsid, 0, 1, iid, out), 0x80040154 | 0);
+    assert.equal(u32[out >>> 2], 0);
+  }
+  call('OLE32.DLL!CoUninitialize');
+  assert.equal(received.length, 1);
+  const [[kind, message]] = received;
+  assert.equal(kind, 'desktop-horse');
+  assert(message.includes(name) && message.includes(shortcut), edition + ' desktop companion notice');
+  if (edition !== 'nl') assert.doesNotMatch(message, /bureaublad|paardrijspel/i);
+}
+console.log(JSON.stringify({ result: 'pass', scope: 'isolated shell services; no gameplay or OS desktop writes', sharedCOMThunks, tests: ['original ABI stack cleanup', 'allocation/reallocation/free', 'virtual desktop PIDL lifetime', 'per-native-thread COM init count', 'ShellLink real failure/null output/notice once', 'desktop horse notice in nl, en, fr and es', 'Smacker missing DisplayDib fallback'] }));

@@ -24,7 +24,7 @@ const baseUrl = new URL('../../', import.meta.url).href;
 document.documentElement.lang = edition;
 
 // --- settings -------------------------------------------------------------------------
-const DEFAULTS = { fps: false, res: 'auto', scale: 100, smooth: 'pixel', volume: 100, mute: false, hover: false, pad: 100 };
+const DEFAULTS = { showSkip: true, fps: false, res: 'auto', scale: 100, smooth: 'pixel', volume: 100, mute: false, hover: false, pad: 100 };
 const LS = { ui: 'barbiepaardrijclub.ui', store: 'barbiepaardrijclub.store' + suffix, file: 'barbiepaardrijclub' + suffix + '.file:' };
 const storage = new GameStorage('barbiepaardrijclub.files.v1' + suffix);
 const loadJson = (k, d) => { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } };
@@ -38,6 +38,8 @@ const saveUi = () => saveJson(LS.ui, ui);
 let ctrl = null, ring = null, pixels = null, palette = null, worker = null;
 let running = false, paused = false, userPaused = false, ride, cutsceneSkip;
 let nativeCutscene = null;
+let overlaysHidden = false;
+const showSkipButton = () => ui.showSkip && !overlaysHidden;
 let controls = null;
 function syncRideMode() {
   if (ctrl) Atomics.store(ctrl, CTRL.RIDING, Number(ride.useButtons));
@@ -154,7 +156,6 @@ function layout() {
   // the toolbar sits on the letterbox bars when there is room, else it floats small in a corner
   const side = sceneCss.x, below = ch - (sceneCss.y + sceneCss.h);
   bar.dataset.mode = side >= 46 ? 'side' : below >= 46 ? 'bottom' : 'float';
-  $('res').textContent = `${bw}×${bh} · spel ${w}×${h}`;
   $('s-info').textContent = edition === 'nl' ? `Beeld ${bw}×${bh}, spel ${w}×${h} pixels. De oorspronkelijke vormgeving is 640×480. Schermdichtheid ${dpr}×, beeldschaal ${ui.scale}%.` : `${bw}×${bh} · 640×480 → ${w}×${h} · DPR ${dpr}× · ${ui.scale}%`;
   needRedraw = true;
   cursorScaleChanged();
@@ -299,7 +300,7 @@ canvas.addEventListener('mousemove', e => {
   mouseY = Math.max(0, Math.min(SH - 1, mouseY + e.movementY * SH / sceneCss.h));
   pointerPos = { x: Math.floor(mouseX), y: Math.floor(mouseY) };
   // Reveal the pointer to aim at Overslaan, then let the movie hide it again.
-  if (nativeCutscene && currentCursor.none && (e.movementX || e.movementY)) {
+  if (canAimAtSkip() && currentCursor.none && (e.movementX || e.movementY)) {
     clearTimeout(movieCursorTimer);
     movieCursorTimer = setTimeout(() => { movieCursorTimer = 0; placeVirtualCursor(); }, 1500);
   }
@@ -432,8 +433,15 @@ window.addEventListener('keydown', (e) => {
   if (e.code === 'F9') {
     e.preventDefault();
     if (!e.repeat) {
-      $('b-settings').hidden = !$('b-settings').hidden;
-      $('b-restore').hidden = !$('b-settings').hidden;
+      // A temporary view toggle, independent of stored preferences.
+      overlaysHidden = !overlaysHidden;
+      if (overlaysHidden) {
+        toggleSettings(false);
+        $('help').hidden = true;
+        ride?.cancel();
+      }
+      document.body.classList.toggle('overlays-hidden', overlaysHidden);
+      syncSkipVisibility();
     }
     return;
   }
@@ -456,10 +464,21 @@ window.addEventListener('keyup', (e) => {
 const vcursor = $('vcursor');
 const pad = { active: false, buttons: [], lastT: 0, fx: SW / 2, fy: SH / 2 };
 const hideVirtualCursor = () => { if (pad.active) { pad.active = false; placeVirtualCursor(); } };
+function canAimAtSkip() {
+  return blockingScene(nativeCutscene) && showSkipButton() && !cutsceneSkip.element.hidden;
+}
+function syncSkipVisibility() {
+  if (!showSkipButton()) {
+    clearTimeout(movieCursorTimer);
+    movieCursorTimer = 0;
+  }
+  cutsceneSkip?.refreshVisibility();
+  placeVirtualCursor();
+}
 function placeVirtualCursor() {
   const locked = mouseLocked();
   vcursor.hidden = !running || paused || !(pad.active || locked) ||
-    (currentCursor.none && !(locked && movieCursorTimer));
+    (currentCursor.none && !(locked && movieCursorTimer && canAimAtSkip()));
   if (vcursor.hidden) return;
   vcursor.style.left = (pointerPos.x * sceneCss.w / SW) + 'px';
   vcursor.style.top = (pointerPos.y * sceneCss.h / SH) + 'px';
@@ -958,6 +977,7 @@ function syncControls() {
   $('s-smooth').value = ui.smooth; $('s-vol').value = ui.volume; $('o-vol').textContent = ui.volume + '%';
   ride?.updateNameHint();
   $('s-fps').checked = ui.fps;
+  $('s-show-skip').checked = ui.showSkip;
   $('s-hover').checked = ui.hover; $('s-pad').value = ui.pad; $('o-pad').textContent = ui.pad + '%';
   $('b-hover').setAttribute('aria-pressed', String(ui.hover));
   applyVolume();
@@ -967,10 +987,10 @@ $('s-scale').addEventListener('input', (e) => { ui.scale = Number(e.target.value
 $('s-smooth').addEventListener('change', (e) => { ui.smooth = e.target.value; saveUi(); needRedraw = true; });
 $('s-vol').addEventListener('input', (e) => { ui.volume = Number(e.target.value); $('o-vol').textContent = ui.volume + '%'; ui.mute = false; saveUi(); applyVolume(); });
 $('s-fps').addEventListener('change', e => { ui.fps = e.target.checked; saveUi(); });
-$('b-restore').addEventListener('click', () => {
-  $('b-settings').hidden = false;
-  $('b-restore').hidden = true;
-  toggleSettings(true);
+$('s-show-skip').addEventListener('change', e => {
+  ui.showSkip = e.target.checked;
+  saveUi();
+  syncSkipVisibility();
 });
 $('s-hover').addEventListener('change', (e) => { ui.hover = e.target.checked; saveUi(); syncControls(); });
 $('s-pad').addEventListener('input', (e) => { ui.pad = Number(e.target.value); $('o-pad').textContent = ui.pad + '%'; saveUi(); });
@@ -1098,7 +1118,7 @@ if (params.has('debug')) window.__audioCapture = {
 };
 
 cutsceneSkip = createCutsceneSkip({
-  canvas,
+  canvas, showButton: showSkipButton,
   onSkip: (token) => { lastSkipResult = null; pushInput(9, token); },
   onConsume: () => { if (blockingScene(nativeCutscene)) releaseGameInput(); },
   isEditingName: () => controls?.kind === 'signin' && controls.focused,

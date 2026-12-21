@@ -1,0 +1,117 @@
+{
+  "status": "passed",
+  "commit": "2d3f591ee3c27f414380bcc7d968beebdc285b06",
+  "hosts": {
+    "github": {
+      "tag": "v1.1.0",
+      "source": {
+        "status": "passed",
+        "ref": "v1.1.0",
+        "commit": "2d3f591ee3c27f414380bcc7d968beebdc285b06",
+        "utc": "2026-12-21T23:15:00.846771+00:00",
+        "archiveRoot": "Barbie-Paardrijclub-1.1.0",
+        "orderedInventorySha256": "43e5cd704deb420cffdc310f1393b3a10809278d73496d52df146575dc6ba1b7",
+        "files": 84013,
+        "bytes": 1912121416,
+        "original-game-decompiled": 83291,
+        "game-inputs": 57,
+        "research-parts": 7
+      },
+      "cleanBuildManifest": "515f8ecb8253ff5ca971ad454141a911618ed6ed570a85aee7ba1a339ee7125b",
+      "mountedFileCheck": "passed",
+      "research": {
+        "files": 111339,
+        "bytes": 5427229090,
+        "restored": 28048
+      }
+    },
+    "gitlab": {
+      "tag": "v1.1.0",
+      "source": {
+        "status": "passed",
+        "ref": "v1.1.0",
+        "commit": "2d3f591ee3c27f414380bcc7d968beebdc285b06",
+        "utc": "2026-12-21T23:16:28.521941+00:00",
+        "archiveRoot": "Barbie-Paardrijclub-v1.1.0",
+        "orderedInventorySha256": "43e5cd704deb420cffdc310f1393b3a10809278d73496d52df146575dc6ba1b7",
+        "files": 84013,
+        "bytes": 1912121416,
+        "original-game-decompiled": 83291,
+        "game-inputs": 57,
+        "research-parts": 7
+      },
+      "cleanBuildManifest": "515f8ecb8253ff5ca971ad454141a911618ed6ed570a85aee7ba1a339ee7125b",
+      "mountedFileCheck": "passed",
+      "research": {
+        "files": 111339,
+        "bytes": 5427229090,
+        "restored": 28048
+      }
+    }
+  },
+  "commands": [
+    "npm ci --no-fund --no-audit",
+    "npm run build",
+    "node tools/native/verify-package.mjs --source",
+    "node tools/tests/edition-content.mjs",
+    "python3 tools/editions/research.py restore"
+  ],
+  "standalone": {
+    "url": "http://127.0.0.1:8116/club/?debug",
+    "files": 74,
+    "manifest": "515f8ecb8253ff5ca971ad454141a911618ed6ed570a85aee7ba1a339ee7125b",
+    "status": "passed",
+    "requests": 148,
+    "ranges": 126,
+    "errors": [],
+    "visits": [
+      {
+        "fresh": true,
+        "rms": 0.15681564910999204,
+        "final": {
+          "horse": 1,
+          "horseName": 0,
+          "wins": 0,
+          "seconds": 0,
+          "volume": 70,
+          "firstTrail": 0
+        },
+        "milestones": [
+          "preferences",
+          "signin",
+          "rider",
+          "movie",
+          "stable",
+          "horse",
+          "tack",
+          "tack-save",
+          "confirm",
+          "closed"
+        ]
+      },
+      {
+        "fresh": false,
+        "rms": 0.05765849696371845,
+        "final": {
+          "horse": 1,
+          "horseName": 0,
+          "wins": 0,
+          "seconds": 0,
+          "volume": 70,
+          "firstTrail": 0
+        },
+        "milestones": [
+          "preferences",
+          "signin",
+          "rider",
+          "movie",
+          "tack",
+          "tack-save",
+          "confirm",
+          "closed"
+        ]
+      }
+    ],
+    "browser": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/159.0.0.0 Safari/537.36"
+  }
+}

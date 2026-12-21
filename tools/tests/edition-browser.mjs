@@ -37,9 +37,10 @@ async function tap(x,y) {
   const box=await p.locator('#cursor-clip').boundingBox();
   await p.touchscreen.tap(box.x+x*box.width/640,box.y+y*box.height/480);
 }
-async function skip() {
+async function skip(keyboard=false) {
   const token=await p.evaluate(()=>window.__game.state().cutscene.scene.token);
-  await tap(320,220);
+  if(keyboard) await p.keyboard.press('e');
+  else await tap(320,220);
   await p.waitForFunction(t=>{const r=window.__game.state().lastSkipResult;return r?.accepted&&r.token===t;},token,{timeout:10000});
   report.skips.push(token);
   await wait(340);
@@ -64,16 +65,22 @@ try {
   await shot('01-start');
   assert.equal(await p.evaluate(()=>crossOriginIsolated), true);
   await p.tap('#b-settings');
+  assert.equal(await p.locator('#res').count(),0);
+  assert(await p.isChecked('#s-show-skip'));
+  await p.uncheck('#s-show-skip');
   await p.check('#s-fps');
   await p.tap('#s-close');
   await p.keyboard.press('F9');
   assert(await p.locator('#b-settings').isHidden());
-  await p.tap('#b-restore');
+  assert(await p.locator('#bar').isHidden());
+  await p.keyboard.press('F9');
+  await p.tap('#b-settings');
   assert(await p.isChecked('#s-fps'));
   await p.tap('#s-close');
   await p.reload();
   await p.locator('#play:enabled').waitFor();
   assert(await p.isChecked('#s-fps'));
+  assert(!await p.isChecked('#s-show-skip'));
   assert.equal(await p.locator('html').getAttribute('lang'),lang);
   await p.tap('#b-settings');
   await p.uncheck('#s-fps');
@@ -82,7 +89,12 @@ try {
   for(let i=0;i<3;i++){
     await p.waitForFunction(()=>window.__game.state().cutscene?.scene?.token||window.__crash,null,{timeout:30000});
     assert.equal(await p.evaluate(()=>window.__crash?.message),undefined);
-    await skip();
+    if(i===0) {
+      await p.keyboard.press('F9');
+      await p.keyboard.press('F9');
+    }
+    assert(await p.locator('.cutscene-skip-button').isHidden());
+    await skip(i===0);
   }
   await wait(2600);
   await shot('02-preferences');

@@ -1,0 +1,608 @@
+{
+  "mode": "live",
+  "site": "https://games.nostalgiarealm.com/barbiepaardrijclub/",
+  "version": "1.1.0",
+  "stableMedia": true,
+  "status": "failed",
+  "started": "2026-12-21T23:07:40.611Z",
+  "switched": "2026-12-21T23:09:40.129Z",
+  "finished": "2026-12-21T23:15:56.910Z",
+  "browser": "159.0.8154.112",
+  "previousRelease": "20261214T002038Z",
+  "previousManifest": "668e76f5c5f09f6c527ec5853f5633b4886cf16f6ed7cba789e7f8ad245caa02",
+  "sha256": {
+    "previous": {
+      "index.html": "edd2e6f7d02e8f4e46d4f00c747137e66f8c9450fdfd343de04b65d00ec1d4fe",
+      "game/files.json": "fa7c384d1279a8d71449e530e982e705c719be3c8de1171fd980fa7b535beb72",
+      "src/web/main.js": "f1e4b9910e9db7b11169ccd0cf02e57194e426921b6a94ff50088522013041a0",
+      "src/web/worker.js": "139d22d5a723e62ec7d8e5231990e7b3e1059f7f9c1d56d1155b57bee830a61a",
+      "game/barbie.wasm": "f54b7bc2fc87faf8df4a81574ed228bb7803a5f475b33f9837bb7c99f41241c8"
+    },
+    "candidate": {
+      "index.html": "9546c0434ad68c80a5801bb762ec8d35393fecf6d6c6537d82c280bf9e64459c",
+      "game/files.json": "5889576e9907aa6b7e5bcf4f37cad58a923e449fa2324c4b0e9093fb859802d6",
+      "src/web/main.js": "7188a86800ae2e79b219694922a05e9b651c063fd5540544bb045e805330c3fa",
+      "src/web/worker.js": "e86980308c5a6af2e70bfdeef9dbd061d683f7269d4aaec6c458726459768f06",
+      "game/barbie.wasm": "f54b7bc2fc87faf8df4a81574ed228bb7803a5f475b33f9837bb7c99f41241c8"
+    }
+  },
+  "phases": {
+    "returning-before": {
+      "build": "previous",
+      "workers": 1,
+      "verifiedWorker": true,
+      "visited": [
+        "preferences",
+        "signin",
+        "rider",
+        "movie",
+        "stable",
+        "horse",
+        "tack",
+        "confirm",
+        "closed"
+      ],
+      "audioActive": true,
+      "audioErrors": false,
+      "cacheOnDisk": 57938981,
+      "beganWithoutRider": true,
+      "initial": null,
+      "exit": {
+        "riderPresent": true,
+        "horse": 1,
+        "nameIndex": 0,
+        "volume": 70,
+        "wins": 0,
+        "secondPlaces": 0
+      },
+      "network": {
+        "responses": 131,
+        "verified": 131,
+        "decodedBytes": 85830216,
+        "ranges": 101,
+        "declaredRangeBytes": 59312654,
+        "actualRangeBytes": 59312654,
+        "wireRecords": 133,
+        "transferIncludingHeaders": 57767552,
+        "cacheHits": 0,
+        "unknownWireStatus": 0,
+        "revalidated": 9,
+        "alternateProofs": 1,
+        "fullRangeResponses": 0
+      }
+    },
+    "open-before": {
+      "build": "previous",
+      "workers": 1,
+      "verifiedWorker": true,
+      "visited": [
+        "preferences",
+        "signin",
+        "rider",
+        "movie",
+        "stable",
+        "horse",
+        "tack",
+        "confirm",
+        "closed"
+      ],
+      "audioActive": true,
+      "audioErrors": false,
+      "cacheOnDisk": 57939717,
+      "beganWithoutRider": true,
+      "initial": null,
+      "exit": {
+        "riderPresent": true,
+        "horse": 1,
+        "nameIndex": 0,
+        "volume": 70,
+        "wins": 0,
+        "secondPlaces": 0
+      },
+      "network": {
+        "responses": 131,
+        "verified": 131,
+        "decodedBytes": 85830216,
+        "ranges": 101,
+        "declaredRangeBytes": 59312654,
+        "actualRangeBytes": 59312654,
+        "wireRecords": 133,
+        "transferIncludingHeaders": 57767552,
+        "cacheHits": 0,
+        "unknownWireStatus": 0,
+        "revalidated": 9,
+        "alternateProofs": 1,
+        "fullRangeResponses": 0
+      }
+    },
+    "open-reloaded": {
+      "build": "previous",
+      "workers": 1,
+      "verifiedWorker": true,
+      "visited": [
+        "preferences",
+        "signin",
+        "rider",
+        "movie",
+        "tack"
+      ],
+      "audioActive": true,
+      "audioErrors": false,
+      "cacheOnDisk": null,
+      "beganWithoutRider": false,
+      "initial": {
+        "riderPresent": true,
+        "horse": 1,
+        "nameIndex": 0,
+        "volume": 70,
+        "wins": 0,
+        "secondPlaces": 0
+      },
+      "exit": null,
+      "network": {
+        "responses": 71,
+        "verified": 71,
+        "decodedBytes": 54678375,
+        "ranges": 41,
+        "declaredRangeBytes": 28160813,
+        "actualRangeBytes": 28160813,
+        "wireRecords": 73,
+        "transferIncludingHeaders": 31897,
+        "cacheHits": 0,
+        "unknownWireStatus": 0,
+        "revalidated": 72,
+        "alternateProofs": 0,
+        "fullRangeResponses": 0
+      },
+      "restored": {
+        "sameRider": true,
+        "sameSaveBytes": true,
+        "samePreferences": true
+      }
+    },
+    "open-continued": {
+      "build": "previous",
+      "workers": 1,
+      "uninterrupted": true,
+      "visited": [
+        "pager",
+        "start-flag",
+        "race-start",
+        "riding",
+        "finish",
+        "after-race",
+        "confirm",
+        "closed"
+      ],
+      "audioActive": true,
+      "audioErrors": false,
+      "cacheOnDisk": 69681768,
+      "initial": null,
+      "exit": {
+        "riderPresent": true,
+        "horse": 1,
+        "nameIndex": 0,
+        "volume": 70,
+        "wins": 1,
+        "secondPlaces": 0
+      },
+      "network": {
+        "responses": 42,
+        "verified": 42,
+        "decodedBytes": 30371752,
+        "ranges": 42,
+        "declaredRangeBytes": 30371752,
+        "actualRangeBytes": 30371752,
+        "wireRecords": 41,
+        "transferIncludingHeaders": 11757848,
+        "cacheHits": 0,
+        "unknownWireStatus": 0,
+        "revalidated": 27,
+        "alternateProofs": 1,
+        "fullRangeResponses": 0
+      }
+    },
+    "open-restart": {
+      "build": "candidate",
+      "workers": 1,
+      "verifiedWorker": true,
+      "visited": [
+        "preferences",
+        "signin",
+        "rider",
+        "movie",
+        "tack",
+        "confirm",
+        "closed"
+      ],
+      "audioActive": true,
+      "audioErrors": false,
+      "cacheOnDisk": 99374049,
+      "beganWithoutRider": false,
+      "initial": {
+        "riderPresent": true,
+        "horse": 1,
+        "nameIndex": 0,
+        "volume": 70,
+        "wins": 1,
+        "secondPlaces": 0
+      },
+      "exit": {
+        "riderPresent": true,
+        "horse": 1,
+        "nameIndex": 0,
+        "volume": 70,
+        "wins": 1,
+        "secondPlaces": 0
+      },
+      "network": {
+        "responses": 54,
+        "verified": 54,
+        "decodedBytes": 54340036,
+        "ranges": 43,
+        "declaredRangeBytes": 27549209,
+        "actualRangeBytes": 27549209,
+        "wireRecords": 56,
+        "transferIncludingHeaders": 29651765,
+        "cacheHits": 0,
+        "unknownWireStatus": 0,
+        "revalidated": 5,
+        "alternateProofs": 1,
+        "fullRangeResponses": 0
+      },
+      "restored": {
+        "sameRider": true,
+        "sameSaveBytes": true,
+        "samePreferences": true
+      }
+    },
+    "returning-after": {
+      "build": "candidate",
+      "workers": 1,
+      "verifiedWorker": true,
+      "visited": [
+        "preferences",
+        "signin",
+        "rider",
+        "movie",
+        "tack",
+        "pager",
+        "start-flag",
+        "race-start",
+        "riding",
+        "finish",
+        "after-race",
+        "confirm",
+        "closed"
+      ],
+      "audioActive": true,
+      "audioErrors": false,
+      "cacheOnDisk": 97580810,
+      "beganWithoutRider": false,
+      "initial": {
+        "riderPresent": true,
+        "horse": 1,
+        "nameIndex": 0,
+        "volume": 70,
+        "wins": 0,
+        "secondPlaces": 0
+      },
+      "exit": {
+        "riderPresent": true,
+        "horse": 1,
+        "nameIndex": 0,
+        "volume": 70,
+        "wins": 1,
+        "secondPlaces": 0
+      },
+      "network": {
+        "responses": 88,
+        "verified": 88,
+        "decodedBytes": 79079108,
+        "ranges": 77,
+        "declaredRangeBytes": 52288281,
+        "actualRangeBytes": 52288281,
+        "wireRecords": 90,
+        "transferIncludingHeaders": 39619987,
+        "cacheHits": 0,
+        "unknownWireStatus": 0,
+        "revalidated": 26,
+        "alternateProofs": 1,
+        "fullRangeResponses": 0
+      },
+      "restored": {
+        "sameRider": true,
+        "sameSaveBytes": true,
+        "samePreferences": true
+      }
+    },
+    "returning-restart": {
+      "build": "candidate",
+      "workers": 1,
+      "verifiedWorker": true,
+      "visited": [
+        "preferences",
+        "signin",
+        "rider",
+        "movie",
+        "tack",
+        "confirm",
+        "closed"
+      ],
+      "audioActive": true,
+      "audioErrors": false,
+      "cacheOnDisk": 97580810,
+      "beganWithoutRider": false,
+      "initial": {
+        "riderPresent": true,
+        "horse": 1,
+        "nameIndex": 0,
+        "volume": 70,
+        "wins": 1,
+        "secondPlaces": 0
+      },
+      "exit": {
+        "riderPresent": true,
+        "horse": 1,
+        "nameIndex": 0,
+        "volume": 70,
+        "wins": 1,
+        "secondPlaces": 0
+      },
+      "network": {
+        "responses": 54,
+        "verified": 54,
+        "decodedBytes": 54340036,
+        "ranges": 43,
+        "declaredRangeBytes": 27549209,
+        "actualRangeBytes": 27549209,
+        "wireRecords": 55,
+        "transferIncludingHeaders": 24728,
+        "cacheHits": 0,
+        "unknownWireStatus": 0,
+        "revalidated": 54,
+        "alternateProofs": 1,
+        "fullRangeResponses": 0
+      },
+      "restored": {
+        "sameRider": true,
+        "sameSaveBytes": true,
+        "samePreferences": true
+      }
+    },
+    "clean-after": {
+      "build": "candidate",
+      "workers": 1,
+      "verifiedWorker": true,
+      "visited": [
+        "preferences",
+        "signin",
+        "rider",
+        "movie",
+        "stable",
+        "horse",
+        "tack",
+        "pager",
+        "start-flag",
+        "race-start",
+        "riding",
+        "finish",
+        "after-race",
+        "confirm",
+        "closed",
+        "failure"
+      ],
+      "audioActive": true,
+      "audioErrors": false,
+      "cacheOnDisk": null,
+      "beganWithoutRider": true,
+      "initial": null,
+      "exit": {
+        "riderPresent": true,
+        "horse": 1,
+        "nameIndex": 0,
+        "volume": 70,
+        "wins": 1,
+        "secondPlaces": 0
+      },
+      "network": {
+        "responses": 128,
+        "verified": 127,
+        "decodedBytes": 99023698,
+        "ranges": 117,
+        "declaredRangeBytes": 73180198,
+        "actualRangeBytes": 72232871,
+        "wireRecords": 130,
+        "transferIncludingHeaders": 56632232,
+        "cacheHits": 0,
+        "unknownWireStatus": 0,
+        "revalidated": 33,
+        "alternateProofs": 0,
+        "fullRangeResponses": 0
+      }
+    }
+  },
+  "overlap": [
+    {
+      "path": "data/cd/Resources/common.omt",
+      "size": 26091284,
+      "previouslyRead": 9838356,
+      "newBytes": 1048576,
+      "before": {
+        "etag": "\"6b1f3658-18e1f14\"",
+        "lastModified": "Mon, 14 Dec 2026 00:20:40 GMT"
+      },
+      "after": {
+        "etag": "\"6b1f3658-18e1f14\"",
+        "lastModified": "Mon, 14 Dec 2026 00:20:40 GMT"
+      },
+      "firstNewRange": "bytes=12058624-13107199"
+    },
+    {
+      "path": "data/hd/commonhd.omt",
+      "size": 6237747,
+      "previouslyRead": 4140595,
+      "newBytes": 524288,
+      "before": {
+        "etag": "\"6b1f3658-5f2e33\"",
+        "lastModified": "Mon, 14 Dec 2026 00:20:40 GMT"
+      },
+      "after": {
+        "etag": "\"6b1f3658-5f2e33\"",
+        "lastModified": "Mon, 14 Dec 2026 00:20:40 GMT"
+      },
+      "firstNewRange": "bytes=4980736-6029311"
+    }
+  ],
+  "validatorTests": [],
+  "http": {
+    "oldEntry": {
+      "phase": "returning-before",
+      "path": "",
+      "range": null,
+      "ifRange": null,
+      "ifNoneMatch": null,
+      "ifModifiedSince": null,
+      "status": 200,
+      "etag": null,
+      "lastModified": null,
+      "contentRange": null,
+      "requestedBytes": null,
+      "declaredLength": null,
+      "verified": true,
+      "decodedBytes": 5628,
+      "encodedBodyBytes": 2220,
+      "expectedSHA256": "edd2e6f7d02e8f4e46d4f00c747137e66f8c9450fdfd343de04b65d00ec1d4fe",
+      "actualSHA256": "6ac8ab6f0778e3a8284b2a11b0cb3442e3e1a5cab1aff2577421e2340dffaa38",
+      "encoding": "gzip",
+      "injectedMeta": 16
+    },
+    "newEntry": {
+      "phase": "open-restart",
+      "path": "",
+      "range": null,
+      "ifRange": null,
+      "ifNoneMatch": null,
+      "ifModifiedSince": null,
+      "status": 200,
+      "etag": null,
+      "lastModified": null,
+      "contentRange": null,
+      "requestedBytes": null,
+      "declaredLength": null,
+      "verified": true,
+      "decodedBytes": 6473,
+      "encodedBodyBytes": 2465,
+      "expectedSHA256": "9546c0434ad68c80a5801bb762ec8d35393fecf6d6c6537d82c280bf9e64459c",
+      "actualSHA256": "46af7714c24de3c5810e796a1cb64a2f79b89c120bf20a367630612494ed7c55",
+      "encoding": "gzip",
+      "injectedMeta": 16
+    },
+    "oldRange": {
+      "phase": "open-before",
+      "path": "data/hd/commonhd.omt",
+      "range": "bytes=0-1048575",
+      "ifRange": null,
+      "ifNoneMatch": null,
+      "ifModifiedSince": null,
+      "status": 206,
+      "etag": "\"6b1f3658-5f2e33\"",
+      "lastModified": "Mon, 14 Dec 2026 00:20:40 GMT",
+      "contentRange": "bytes 0-1048575/6237747",
+      "requestedBytes": 1048576,
+      "declaredLength": 1048576,
+      "verified": true,
+      "decodedBytes": 1048576,
+      "encodedBodyBytes": 1050197,
+      "expectedSHA256": "d68c757b42c98727c53fb11aa34228fb3cc970f49be2594fa54f511e3177b49b",
+      "actualSHA256": "d68c757b42c98727c53fb11aa34228fb3cc970f49be2594fa54f511e3177b49b",
+      "encoding": null
+    },
+    "continuation": {
+      "phase": "open-continued",
+      "path": "data/cd/Resources/common.omt",
+      "range": "bytes=12058624-13107199",
+      "ifRange": "\"6b1f3658-18e1f14\"",
+      "ifNoneMatch": null,
+      "ifModifiedSince": null,
+      "status": 206,
+      "etag": "\"6b1f3658-18e1f14\"",
+      "lastModified": "Mon, 14 Dec 2026 00:20:40 GMT",
+      "contentRange": "bytes 12058624-13107199/26091284",
+      "requestedBytes": 1048576,
+      "declaredLength": 1048576,
+      "verified": true,
+      "decodedBytes": 1048576,
+      "encodedBodyBytes": 1050203,
+      "expectedSHA256": "5ac73b31ec130f7fd3942c18fbe5aa7d30e7ada37f36f922c2bc227a012db732",
+      "actualSHA256": "5ac73b31ec130f7fd3942c18fbe5aa7d30e7ada37f36f922c2bc227a012db732",
+      "encoding": null
+    },
+    "candidateRange": {
+      "phase": "open-restart",
+      "path": "v/1.1.0/data/51e3eb3b6fd3661e294d46cec28dc38e3a7d5cea3689f483ee6fa87677dfdd9a.bin",
+      "range": "bytes=7298376-8099829",
+      "ifRange": null,
+      "ifNoneMatch": null,
+      "ifModifiedSince": null,
+      "status": 206,
+      "etag": "\"6b29a2f0-997913\"",
+      "lastModified": "Mon, 21 Dec 2026 22:06:40 GMT",
+      "contentRange": "bytes 7298376-8099829/10058003",
+      "requestedBytes": 801454,
+      "declaredLength": 801454,
+      "verified": true,
+      "decodedBytes": 801454,
+      "encodedBodyBytes": 802809,
+      "expectedSHA256": "c06de72363ec1f9682e007b984b4b7895752acfaa37102d407675bca6c2ae4ad",
+      "actualSHA256": "c06de72363ec1f9682e007b984b4b7895752acfaa37102d407675bca6c2ae4ad",
+      "encoding": null
+    },
+    "revalidation": {
+      "phase": "returning-before",
+      "path": "data/hd/commonhd.omt",
+      "range": "bytes=2359296-3407871",
+      "ifRange": null,
+      "ifNoneMatch": "\"6b1f3658-5f2e33\"",
+      "ifModifiedSince": "Mon, 14 Dec 2026 00:20:40 GMT",
+      "status": 304,
+      "etag": "\"6b1f3658-5f2e33\"",
+      "lastModified": "Mon, 14 Dec 2026 00:20:40 GMT",
+      "contentRange": null,
+      "requestedBytes": 1048576,
+      "declaredLength": null,
+      "decodedBytes": null,
+      "encodedBodyBytes": null,
+      "expectedSHA256": null,
+      "actualSHA256": null,
+      "encoding": null
+    },
+    "conditionalRange": {
+      "phase": "returning-before",
+      "path": "data/hd/commonhd.omt",
+      "range": "bytes=6029312-6237746",
+      "ifRange": "\"6b1f3658-5f2e33\"",
+      "ifNoneMatch": null,
+      "ifModifiedSince": null,
+      "status": 206,
+      "etag": "\"6b1f3658-5f2e33\"",
+      "lastModified": "Mon, 14 Dec 2026 00:20:40 GMT",
+      "contentRange": "bytes 6029312-6237746/6237747",
+      "requestedBytes": 208435,
+      "declaredLength": 208435,
+      "verified": true,
+      "decodedBytes": 208435,
+      "encodedBodyBytes": 209141,
+      "expectedSHA256": "0ee742ca047cccefcca3a156fd845268f99dcd51698bb5c3bbbb4224820528a7",
+      "actualSHA256": "0ee742ca047cccefcca3a156fd845268f99dcd51698bb5c3bbbb4224820528a7",
+      "encoding": null
+    }
+  },
+  "gaps": [
+    "Check failed in recorded phase",
+    "clean-after has unverified responses, errors or missing records",
+    "clean-after range length mismatch",
+    "No clean-restart phase"
+  ],
+  "stoppedAt": "clean-after"
+}

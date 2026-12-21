@@ -41,7 +41,7 @@ const translations = new Map([
   ['Geluid aan of uit',['Toggle sound','Activer ou couper le son','Activar o desactivar el sonido']],
   ['Volledig scherm',['Fullscreen','Plein écran','Pantalla completa']],
   ['Instellingen',['Settings','Paramètres','Ajustes']],
-  ['Werkelijke beeldafmetingen',['Actual image size','Dimensions réelles','Tamaño de imagen real']],
+  ['Knop Overslaan tonen',['Show Skip button','Afficher le bouton Passer','Mostrar el botón Saltar']],
   ['Browserinstellingen',['Game settings','Paramètres du jeu','Ajustes del juego']],
   ['Resolutie',['Resolution','Résolution','Resolución']],
   ['Auto (hele venster)',['Auto (full window)','Auto (fenêtre entière)','Automático (toda la ventana)']],
