@@ -68,6 +68,11 @@ the open tab's race result. It copies the disposable profile, tries both
 incomplete submissions, taps the saved name once and checks that the
 selected rider can continue to the tack room and exit.
 
+The [corrected browser replay](../evidence/release/1.1.0/saved-rider.json)
+passed both incomplete submissions and the single touch on the name
+itself. It reopened the original white horse and retained one race win
+and the volume setting after another normal exit.
+
 ## Original archive scan
 
 The [release catalog scan](../evidence/skip/1.1.0/anomalies.json) reads the

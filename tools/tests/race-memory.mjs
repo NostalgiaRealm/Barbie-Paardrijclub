@@ -128,7 +128,7 @@ async function revisitBoard(visit) {
   }
   await game.shot('board-'+visit);
   const board=await checkpoint('board-'+visit,'bulletinboard');
-  await game.until('tack',{press:[631,180],interval:3000});
+  await game.returnToTack();
   await game.settle(1700);
   await game.shot('return-'+visit);
   const back=await checkpoint('return-'+visit,'tackroom');

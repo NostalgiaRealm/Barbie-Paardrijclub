@@ -29,6 +29,18 @@ GAME_URL=http://localhost:8099/barbiepaardrijclub/ BARBIE_REPORT=temp_work/brows
 
 For the other editions use `en`, `fr` or `es`. For browser comparisons use `firefox nl` and `webkit nl`. Keep a working installation of the relevant Playwright browser. A real Windows or macOS test requires the corresponding OS.
 
+### Browsers and shared services
+
+The [six browser checks](../evidence/release/1.1.0/browsers.json) include language selection, the saved counter preference, F9 and touch recovery of settings, skipping, options, entering a name, introduction and yard. The public JSON contains measured values and scene observations. The underlying recordings remain in the local test folders.
+
+| Environment | Editions reaching the yard | Sound check |
+|---|---|---|
+| Playwright Chromium 159.0.8154.112 | Dutch, English, French and Spanish | Recorded and decoded non-silent output for all four |
+| Playwright Firefox 159.0 | Dutch | Recorded and decoded non-silent output |
+| Playwright WebKit 27.2 on Linux | Dutch | Active audio context, no recording measurement |
+
+In an early WebKit trial, touching Play requested mouse capture on a touch-capable browser, which could pause the game. The corrected activation path uses the type of the pointer that actually pressed Play. The yard test, mouse capture and simultaneous three-contact control tests passed after this change. Separate checks passed for all twelve controlled AudioWorklet cases and storage migration, reopening, newer save protection, deletion and failed import recovery. The 3,150×2,400 browser print target matched all seven sampled colors in Firefox and Chromium. These checks do not test physical printing.
+
 ### Android Chrome
 
 The [device record](../evidence/release/1.1.0/android.json) and [reproduction guide](downloads.md#android-loading-and-input-in-110) cover a cold launch, cached restart, logo and intro skips, typing a rider name, selecting the horse, entering the tack room, choosing the first ride and handling controls. The release tab stayed alive across an ADB interruption. Up changed speed 8 to 9 and Down returned it to 8. Stop and resume, portrait and landscape, rotation during play and fullscreen entry and exit worked. All eight visible buttons had reachable centers in the three sampled layouts. The device was an Android emulator with software graphics. A physical phone and iOS Safari remain unverified.

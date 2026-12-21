@@ -45,8 +45,7 @@ export async function trail(page, game) {
     await visit(node, node);
   }
   async function back(label) {
-    // Native 0041c860 dispatches the back action on a release near either edge.
-    await game.until('tack',{ press:[631,180], interval:3000 });
+    await game.returnToTack();
     await visit('after-' + label, 'tackroom');
   }
 

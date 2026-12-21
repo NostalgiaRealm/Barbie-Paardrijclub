@@ -308,6 +308,24 @@ export function gameRoute(page, { out, name='Mira', prefix='game' } = {}) {
     if(raceBaseline!==undefined) assert.equal(save.wins+save.seconds,raceBaseline+1,'race result not saved on exit');
     return save;
   }
+  // The left margin closes either activity. Another press there in the
+  // tack room takes the rider to the stable. Wait for the native callback
+  // even when the camera is still panning across the room.
+  async function returnToTack() {
+    const node=()=>page.evaluate(()=>window.__game.log.findLast(s=>/Node\s+"[^"]+"\s+created in/i.test(s))
+      ?.match(/Node\s+"([^"]+)"\s+created in/i)?.[1]?.toLowerCase());
+    const previous=await node();
+    assert(['grooming','bulletinboard'].includes(previous),'Unexpected scene '+previous);
+    for(let i=0;i<3 && (await node())===previous;i++){
+      await tap(7,180,250);
+      const box=await page.locator('#cursor-clip').boundingBox();
+      await page.mouse.move(box.x+box.width/2,box.y+box.height/2);
+      await wait(2600);
+      await settle(1800);
+    }
+    assert.equal(await node(),'tackroom');
+    await shot('back-from-'+previous);
+  }
   const combX = () => page.evaluate(onScreen,'comb');
-  return { start,toTackroom,race,exit,shot,tap,state,skip,settle,until,hold,trace,combX };
+  return { start,toTackroom,race,exit,shot,tap,state,skip,settle,until,hold,trace,combX,returnToTack };
 }
