@@ -49,26 +49,54 @@ def windows(folder, artifact, installer):
             sp.run(cmd, check=True, timeout=timeout, env=env, stdout=log, stderr=sp.STDOUT, cwd=folder)
         run('wineboot', '--init')
         if installer:
-            run('wine', str(artifact), '/S', '/currentuser', r'/D=C:\Barbie', timeout=240)
+            # Run from the same local drive as a downloaded installer, even
+            # when the checkout is nested under a long host path.
+            setup = prefix / 'drive_c' / 'Setup.exe'
+            shutil.copyfile(artifact, setup)
+            assert sha(setup) == sha(artifact)
+            run('wine', r'C:\Setup.exe', '/S', '/currentuser', r'/D=C:\Barbie', timeout=240)
         else:
             run('unzip', '-q', str(artifact), '-d', str(target))
         executable = target / 'barbiepaardrijclub.exe'
         assert executable.is_file(), 'Package did not install the application'
         assert sha(executable) == sha(OUTPUT / 'win-unpacked' / executable.name)
-        app = sp.Popen(['wine', str(executable), '--enable-logging=stderr'], env=env, cwd=target,
+        label = 'nsis' if installer else 'zip'
+        snapshots = Path(tempfile.mkdtemp(prefix=label+'-desktop-', dir=scratch))
+        captured = []
+        def snapshot():
+            path = snapshots / f'{len(captured):03d}.png'
+            run('import', '-window', 'root', str(path))
+            captured.append(dict(elapsedMs=round((time.monotonic()-start)*1000), sha256=sha(path)))
+            return path
+        start = time.monotonic()
+        snapshot()
+        start = time.monotonic()
+        captured[0]['elapsedMs'] = 0
+        app = sp.Popen(['wine', str(executable)], env=env, cwd=target,
                        stdout=log, stderr=sp.STDOUT)
         deadline = time.monotonic() + 55
         expected = ['Barbie', 'Nederlands', 'Spelen']
         while time.monotonic() < deadline:
-            time.sleep(2)
-            run('import', '-window', 'root', str(capture))
+            time.sleep(0.5 if len(captured) < 8 else 2)
+            shutil.copyfile(snapshot(), capture)
             raster = sp.check_output(['magick', str(capture), '-resize', '200%', 'png:-'], env=env)
             words = sp.check_output(['tesseract', 'stdin', 'stdout', '-l', 'eng', '--psm', '11'],
                                     input=raster, env=env, stderr=log).decode()
+            if 'Barbie' in words and 'Nederlands' in words and 'Spelen' not in words:
+                # The dark text on the pink Play button can get discarded
+                # by full-screen OCR. Read its interior at the fixed Xvfb size.
+                button = sp.check_output(['magick', str(capture), '-crop', '80x28+600+526', '+repage',
+                    '-resize', '400%', '-threshold', '42%', '-bordercolor', 'white', '-border', '15',
+                    'png:-'], env=env)
+                words += sp.check_output(['tesseract', 'stdin', 'stdout', '-l', 'eng', '--psm', '11'],
+                                         input=button, env=env, stderr=log).decode()
             if all(word in words for word in expected):
+                shutil.copyfile(capture, evidence / (label + '-launcher.png'))
                 return dict(wine=sp.check_output(['wine', '--version'], text=True, env=env).strip(),
                             scope='Displayed Dutch launcher only. Native Windows and gameplay under Wine unverified.',
                             freshPrefix=True, silentInstall=installer, visibleLabels=expected,
+                            display='Xvfb 1280x960x24', command='wine barbiepaardrijclub.exe',
+                            beforeLaunch=captured[0], passiveDesktopCaptures=captured[1:],
                             screenshotSha256=sha(capture), executableSha256=sha(executable),
                             gpuExits=len(re.findall(b'GPU process exited', (folder / 'wine.log').read_bytes())))
         raise RuntimeError('No verified Windows launch screen in private Wine session')

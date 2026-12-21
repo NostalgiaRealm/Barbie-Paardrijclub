@@ -76,6 +76,8 @@ For input changes, run `node tools/tests/riding-controls.mjs`, `node tools/tests
 
 For printing changes, run `node tools/tests/graphics-host.mjs`, rebuild and serve the site, then run `node tools/tests/print-preview-browser.mjs` with Playwright Firefox and repeat with `--chrome`. The [print preview test](docs/file-picker-print-evidence.md#print-preview-colors) checks the PNG at the browser print call without submitting a print job.
 
+Keep [the NSIS hook](desktop/installer.nsh) in the desktop build resources. Verify both Windows packages in fresh Wine prefixes with [the launch checks](docs/native-builds.md#verification).
+
 Update this guide when entry points, commands or file ownership change.
 
 ## Shared host and acquisition

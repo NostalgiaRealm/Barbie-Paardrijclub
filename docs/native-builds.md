@@ -100,3 +100,7 @@ python3 tools/native/check-launch.py appimage --print-save /path/to/disposable-d
 The [source print report](../evidence/desktop/1.1.0/source-print.json) covers the Linux PDF fallback, a generated color chart, the Dutch club book and a framed photo. Physical printing remains unverified.
 
 See the [version-specific record](functional-parity.md) for actual checks and remaining gaps. Historical evidence includes the [1.0.4 package checks](../evidence/native/1.0.4/packaging/final-verification-summary.json), [1.0.4 Linux touch check](../evidence/native/1.0.4/linux/summary.json), [1.0.3 mouse capture](../evidence/native/1.0.3/), [1.0.2 memory fix](../evidence/native/1.0.2/) and [initial builds](native-builds-1.0.0.md). Version 1.0.4 used the earlier touch-controls runtime. The later [website print-color correction](file-picker-print-evidence.md#print-preview-colors) is included in the 1.1.0 desktop source.
+
+### Installer on Wine
+
+The [Wine-specific NSIS check](../desktop/installer.nsh) is included automatically from the `desktop` build resources. Keep it with the installer configuration. It avoids a false “game is running” warning on a fresh prefix. On Windows the normal electron-builder check applies. The launch test records passive desktop captures under `temp_work/110-desktop/` and keeps the verified title screen and hashes under `evidence/desktop/1.1.0/`. See the [reproduction and fix](functional-parity.md#windows-installer-on-wine).

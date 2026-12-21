@@ -93,3 +93,9 @@ In a [single cached touch profile](../evidence/release/1.1.0/language-switch.jso
 ### Controller support
 
 The controller shortcut is an addition to the PC game. The [four-executable review](skip-native-evidence.md#controller-vibration) found no original vibration commands or patterns to reproduce.
+
+### Windows installer on Wine
+
+In a fresh Wine 11.23 Staging prefix, the initial 1.1.0 installer exited with code 2 during silent installation. In interactive mode it asked the player to close a game that had never been installed. The default installer tests a PowerShell command by its return code. Wine's stub reports success even when the game is absent. This prevented installation before the application could launch. The portable ZIP opened the launcher normally.
+
+The [installer hook](../desktop/installer.nsh) retains electron-builder's check on Windows. On Wine it asks nsProcess for the game's own executable. It proceeds only for a missing process, offering a retry otherwise. It leaves closing any running game to the player. The corrected test installation in a separate clean prefix displayed the Dutch title, language selector and Play button. The first ZIP check also exposed an OCR problem with dark text on a pink button. The check now reads the button area separately if full-screen OCR misses it. The [launch procedure](native-builds.md#verification) keeps passive screenshots before any input. A visible Wine launcher does not establish native Windows compatibility.
