@@ -1,0 +1,54 @@
+{
+  "scope": "Dutch Chrome touch tests, before scene palette cleanup. The separate six-visit trace used a private diagnostic bundle that recorded live allocation sizes and native stack words.",
+  "race": {
+    "tackRoomLiveBytes": [
+      13610944,
+      13689056,
+      13767168
+    ],
+    "changeFromFirstReturn": 156224,
+    "roseOnBothRepeats": true
+  },
+  "tackRoom": [
+    13532832,
+    13610944,
+    13689056,
+    13767168,
+    13845280,
+    13923392
+  ],
+  "bulletinBoard": [
+    6622144,
+    6700256,
+    6778368,
+    6856480,
+    6934592,
+    7012704
+  ],
+  "allocationDeltaFromLastReturn": [
+    [
+      38016,
+      1,
+      8,
+      "38000:47a219,46036d,4463b3,44d5cc"
+    ],
+    [
+      38016,
+      1,
+      7,
+      "38000:47a219,461e03,46036d,4463b3,44d5cc"
+    ],
+    [
+      2080,
+      2,
+      21,
+      "1024:477166,460070,49ce46,45eee9,46036d"
+    ]
+  ],
+  "traceColumns": [
+    "deltaBytesWithHeaders",
+    "deltaCount",
+    "currentCount",
+    "roundedSize:observedStackWordsInImageRange"
+  ]
+}

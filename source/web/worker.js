@@ -139,6 +139,7 @@ async function start(init) {
     Atomics.store(ctrl, 25, debugHeap.peakBytes);
     Atomics.store(ctrl, 26, debugHeap.limit - debugHeap.base);
     Atomics.store(ctrl, 27, rangeCache.bytes);
+    Atomics.store(ctrl, 28, game.host.scenePalettes?.released || 0);
   }
   let presented = 0;
   let saveSerial = 0;

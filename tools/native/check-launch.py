@@ -7,6 +7,7 @@ import os
 from pathlib import Path
 import re
 import subprocess as sp
+import shutil
 import tempfile
 import time
 from release_config import ROOT, OUTPUT, VERSION, RELEASE
@@ -105,7 +106,10 @@ def launch(kind, languages, save=None):
         (evidence / f'{tag}.json').write_text(json.dumps(summary, indent=2) + '\n')
         print(tag, 'passed', flush=True)
 
-    with tempfile.TemporaryDirectory(prefix=kind + '-', dir=scratch) as tmp:
+    # Unix socket names include the runtime directory. A checkout can
+    # already be longer than the system limit before Wine starts.
+    temp_root = None if kind in ('nsis', 'zip') else scratch
+    with tempfile.TemporaryDirectory(prefix=kind + '-', dir=temp_root) as tmp:
         folder = Path(tmp)
         if kind in ('nsis', 'zip'):
             try:
@@ -113,7 +117,7 @@ def launch(kind, languages, save=None):
             except Exception:
                 for file in ('wine.log', 'launch.png'):
                     if (folder / file).exists():
-                        (folder / file).replace(scratch / (kind + '-' + file))
+                        shutil.copyfile(folder / file, scratch / (kind + '-' + file))
                 raise
         else:
             executable = artifact

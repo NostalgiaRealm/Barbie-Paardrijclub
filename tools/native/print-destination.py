@@ -41,6 +41,26 @@ def capture_dialog(preview=False):
                 continue
             x, y, w, h = map(int, cols[6:10])
             words.setdefault(cols[11], []).append(((2*x + w)//6, (2*y + h)//6))
+        if preview and len(words.get('Destination', [])) == 1:
+            # Thin selector and button borders can confuse the full-window
+            # text detector. Read only their inset labels on our 1280x960
+            # private display, relative to the actual Destination heading.
+            x, y = words['Destination'][0]
+            zones = [(x-7,y+22,85,21,'Save to PDF'), (x+41,y+631,62,20,'Cancel'),
+                     (x+139,y+631,49,20,'Save')]
+            if all(px>0 and py>0 and px+w<1280 and py+h<960 for px,py,w,h,_ in zones):
+                matches=[]
+                for px,py,w,h,expected in zones:
+                    region = sp.check_output(['magick', str(picture), '-crop', f'{w}x{h}+{px}+{py}',
+                                              '+repage','-resize','400%', 'png:-'])
+                    line=sp.check_output(['tesseract','stdin','stdout','-l','eng','--psm','7'],
+                                         input=region,stderr=sp.DEVNULL).decode().strip()
+                    matches.append(line)
+                (out / f'{name}-labels.json').write_text(json.dumps(matches))
+                if matches == [z[-1] for z in zones]:
+                    (out / f'{name}-{stage}.json').write_text(json.dumps(words, indent=2))
+                    px,py,w,h,_=zones[1 if action=='cancel' else 2]
+                    return px+w//2,py+h//2
         (out / f'{name}-{stage}.json').write_text(json.dumps(words, indent=2))
         buttons = [(cancel, save) for cancel in words.get('Cancel', []) for save in words.get('Save', [])
                    if abs(cancel[1] - save[1]) < 20 and abs(cancel[0] - save[0]) < 240]

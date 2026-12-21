@@ -1,0 +1,168 @@
+{
+  "status": "passed",
+  "inputs": {
+    "nl": {
+      "manifest": "game/files.json",
+      "sha256": "5889576e9907aa6b7e5bcf4f37cad58a923e449fa2324c4b0e9093fb859802d6",
+      "bytes": 319651
+    },
+    "en": {
+      "manifest": "game/files.en.json",
+      "sha256": "d5fe629a619fbc9df0ac333aa9fe3ae7814a26b9f84e9c8870c13d331f81df24",
+      "bytes": 400772
+    },
+    "fr": {
+      "manifest": "game/files.fr.json",
+      "sha256": "be3027ebc505ee1a6f50fb745605bd943365d4ab4b378895f3239a10b2c3dfd4",
+      "bytes": 427302
+    },
+    "es": {
+      "manifest": "game/files.es.json",
+      "sha256": "3a485d8d05af080535f99e9ad8710b21a80ee691b83231ac131b799e3a370f82",
+      "bytes": 443442
+    }
+  },
+  "sharing": {
+    "scope": "Disc resources only, uncompressed. Each original path counted once per disc. Excludes aliases, listed-only executables, runtime and catalogues. Independent store estimate retains intra-edition deduplication.",
+    "order": [
+      "nl",
+      "en",
+      "fr",
+      "es"
+    ],
+    "discBytes": 2448915097,
+    "packs": 54,
+    "sharedBytes": 866662603,
+    "separateStoresEstimate": 2381782730,
+    "crossEditionSavings": 1515120127,
+    "crossEditionPercent": 63.613,
+    "wholeFileSavings": 1251022954,
+    "extraSegmentSavings": 331229540,
+    "totalSavings": 1582252494,
+    "totalPercent": 64.61,
+    "exportedBytes": 736236254,
+    "compressionSavings": 130426349,
+    "compressionPercent": 15.049,
+    "compressedBlocks": 1223,
+    "totalBlocks": 3325,
+    "largestPacks": [
+      {
+        "url": "data/7fed6b5ba5c40f5de31d37feec38fe1ad67a6729377d523353f095659075527e.bin",
+        "size": 16777216
+      },
+      {
+        "url": "data/97db38c778047afabfc8316ee75ea9a55a9a5aa76744a3663b227c1e46b79456.bin",
+        "size": 16777216
+      },
+      {
+        "url": "data/43e666f4c746cd51f613b6814bc6711375a670be656554cef34a33902b64720a.bin",
+        "size": 16777216
+      }
+    ]
+  },
+  "switches": {
+    "scope": "One clean persistent Chrome profile with normal caching, muted output and touch emulation. All transferred byte totals are server response bodies, after encoding and excluding headers. Includes chooser and page reloads. No connection or CPU throttle.",
+    "site": "https://games.nostalgiarealm.com/barbiepaardrijclub/",
+    "hashes": {
+      "index.html": "9546c0434ad68c80a5801bb762ec8d35393fecf6d6c6537d82c280bf9e64459c",
+      "game/files.json": "5889576e9907aa6b7e5bcf4f37cad58a923e449fa2324c4b0e9093fb859802d6",
+      "src/web/main.js": "7188a86800ae2e79b219694922a05e9b651c063fd5540544bb045e805330c3fa",
+      "src/web/worker.js": "e86980308c5a6af2e70bfdeef9dbd061d683f7269d4aaec6c458726459768f06",
+      "game/barbie.wasm": "f54b7bc2fc87faf8df4a81574ed228bb7803a5f475b33f9837bb7c99f41241c8"
+    },
+    "errors": [],
+    "visits": [
+      {
+        "phase": "0-nl",
+        "code": "nl",
+        "menuToSignInMs": 1835,
+        "playToInputMs": 16029,
+        "chooserAndNavigationMs": 232,
+        "exitCancelAndRetry": true,
+        "serverRequests": 34,
+        "transferredBytes": 15787003,
+        "revalidated": 1,
+        "rangeRequests": 21,
+        "requestedBytes": 11635412,
+        "distinctBytes": 11635412,
+        "repeatedFromEarlierVisits": 0,
+        "serverMediaRequests": 21,
+        "mediaBytes": 11635412,
+        "mediaBodyBytesAvoided": 0
+      },
+      {
+        "phase": "1-en",
+        "code": "en",
+        "menuToSignInMs": 1918,
+        "playToInputMs": 15494,
+        "chooserAndNavigationMs": 258,
+        "exitCancelAndRetry": true,
+        "serverRequests": 32,
+        "transferredBytes": 5000990,
+        "revalidated": 21,
+        "rangeRequests": 15,
+        "requestedBytes": 8548251,
+        "distinctBytes": 8548251,
+        "repeatedFromEarlierVisits": 3718917,
+        "serverMediaRequests": 15,
+        "mediaBytes": 4829334,
+        "mediaBodyBytesAvoided": 3718917
+      },
+      {
+        "phase": "2-fr",
+        "code": "fr",
+        "menuToSignInMs": 1967,
+        "playToInputMs": 15572,
+        "chooserAndNavigationMs": 259,
+        "exitCancelAndRetry": true,
+        "serverRequests": 42,
+        "transferredBytes": 5857222,
+        "revalidated": 27,
+        "rangeRequests": 25,
+        "requestedBytes": 12748033,
+        "distinctBytes": 12748033,
+        "repeatedFromEarlierVisits": 7077174,
+        "serverMediaRequests": 25,
+        "mediaBytes": 5670859,
+        "mediaBodyBytesAvoided": 7077174
+      },
+      {
+        "phase": "3-es",
+        "code": "es",
+        "menuToSignInMs": 2011,
+        "playToInputMs": 15626,
+        "chooserAndNavigationMs": 229,
+        "exitCancelAndRetry": true,
+        "serverRequests": 41,
+        "transferredBytes": 6820646,
+        "revalidated": 27,
+        "rangeRequests": 24,
+        "requestedBytes": 13701743,
+        "distinctBytes": 13701743,
+        "repeatedFromEarlierVisits": 7077174,
+        "serverMediaRequests": 24,
+        "mediaBytes": 6624569,
+        "mediaBodyBytesAvoided": 7077174
+      },
+      {
+        "phase": "4-nl",
+        "code": "nl",
+        "menuToSignInMs": 1837,
+        "playToInputMs": 14122,
+        "chooserAndNavigationMs": 228,
+        "exitCancelAndRetry": true,
+        "serverRequests": 38,
+        "transferredBytes": 1752,
+        "revalidated": 37,
+        "rangeRequests": 21,
+        "requestedBytes": 11635412,
+        "distinctBytes": 11635412,
+        "repeatedFromEarlierVisits": 11635412,
+        "serverMediaRequests": 21,
+        "mediaBytes": 0,
+        "mediaBodyBytesAvoided": 11635412
+      }
+    ],
+    "browser": "159.0.8154.112"
+  }
+}

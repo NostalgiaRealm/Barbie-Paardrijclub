@@ -132,7 +132,8 @@ async function revisitBoard(visit) {
   await game.settle(1700);
   await game.shot('return-'+visit);
   const back=await checkpoint('return-'+visit,'tackroom');
-  return {visit,boardLive:board.live,tackLive:back.live,cache:back.cache};
+  return {visit,boardLive:board.live,tackLive:back.live,cache:back.cache,
+    releasedPalettes:back.releasedPalettes};
 }
 try {
   await start(true);
@@ -144,10 +145,15 @@ try {
   report.race={peakThroughReturn:back.peak,headroomThroughReturn:back.headroom,
     observations:race.map(row=>({event:row.event,controls:row.kind,memory:row.memory}))};
   const visits=report.visits=[];
-  for(let i=1;i<=3;i++) visits.push(await revisitBoard(i));
+  for(let i=1;i<=6;i++) visits.push(await revisitBoard(i));
   const live=visits.map(v=>v.tackLive);
   report.comparison={tackRoomLiveBytes:live,changeFromFirstReturn:live.at(-1)-live[0],
-    roseOnBothRepeats:live[1]>live[0] && live[2]>live[1]};
+    releasedSinceFirstReturn:visits.at(-1).releasedPalettes-visits[0].releasedPalettes,
+    grewEveryTime:live.slice(1).every((n,i)=>n>live[i])};
+  await write();
+  assert.equal(report.comparison.releasedSinceFirstReturn,2*(visits.length-1),
+    'The game did not dispose of one palette per retired scene');
+  assert(!report.comparison.grewEveryTime,'Guest memory rose on every tack-room return');
   await finish();
   report.saved=session.saved;
   await write();

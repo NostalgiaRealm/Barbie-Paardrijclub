@@ -46,6 +46,16 @@ for (const [label,name] of [['noSelection',undefined],['emptyName','']]) {
   assert.deepEqual(submit(fixed), after, 'A second invalid request is harmless');
   report[label] = { original:before, corrected:after };
 }
+prepare('Mira');
+host.pollControls();
+assert.equal(controls.name, 'Mira');
+setShort(scene + 0x19c, 1);
+host.pollControls();
+assert.equal(controls.kind,'other','The name editor must not cover the exit choices');
+setShort(scene + 0x19c, 0);
+host.pollControls();
+assert.equal(controls.name,'Mira','Cancel must restore the editable name');
+report.exitOverlay = { nameEditorHidden:true, restoredAfterCancel:true };
 prepare('   ');
 assert.equal(submit(fixed).guard, 0);
 prepare('Lina', -1);

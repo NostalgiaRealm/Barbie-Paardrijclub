@@ -43,19 +43,26 @@ if (!process.env.BARBIE_PRINT_RUN) {
     XDG_CACHE_HOME: path.join(home, '.cache'), XDG_RUNTIME_DIR: runtime,
     XDG_DATA_HOME: path.join(home, '.local/share'), XDG_SESSION_TYPE: 'x11',
     BARBIE_PRINT_RUN: dir, BARBIE_USER_DATA: path.join(home, 'profile'),
-    GTK_PRINT_BACKENDS: 'file', GTK_USE_PORTAL: '0', GDK_BACKEND: 'x11',
+    GTK_PRINT_BACKENDS: 'file', GIO_USE_VFS: 'local', GTK_USE_PORTAL: '0', GDK_BACKEND: 'x11',
     CUPS_SERVER: path.join(dir, 'unconnected.sock'), GSETTINGS_BACKEND: 'memory',
     LANG: 'C.UTF-8', LC_ALL: 'C.UTF-8', LANGUAGE: 'en',
     OMP_THREAD_LIMIT: '1', MAGICK_THREAD_LIMIT: '1',
   };
-  if (web) env.BARBIE_FIREFOX_EXE = firefox.executablePath();
+  if (web) {
+    env.BARBIE_FIREFOX_EXE = firefox.executablePath();
+    // Firefox needs a real audio backend even with its output muted.
+    // The test's private runtime directory contains no sound server.
+    const pulse = path.join(process.env.XDG_RUNTIME_DIR || '/nonexistent', 'pulse/native');
+    if (fs.existsSync(pulse)) env.PULSE_SERVER = 'unix:' + pulse;
+  }
   for (const name of ['DBUS_SESSION_BUS_ADDRESS', 'WAYLAND_DISPLAY', 'LPDEST', 'PRINTER', 'ELECTRON_RUN_AS_NODE', 'NO_AT_BRIDGE'])
     delete env[name];
   fs.writeFileSync(path.join(dir, 'xauth'), '', { mode: 0o600 });
   const result = spawnSync('xvfb-run', ['-a', '-f', path.join(dir, 'xauth'), '-s',
     '-screen 0 1280x960x24 -nolisten tcp', 'dbus-run-session', '--', process.execPath,
-    import.meta.filename, ...process.argv.slice(2)], { cwd: process.cwd(), stdio: 'inherit', env });
-  fs.rmSync(runtime, { recursive: true, force: true });
+    import.meta.filename, ...(web ? [target,path.resolve(rider)] : process.argv.slice(2))],
+    { cwd: web ? path.join(home,'Documents') : process.cwd(), stdio: 'inherit', env });
+  fs.rmSync(runtime, { recursive: true, force: true, maxRetries: 8, retryDelay: 150 });
   if (result.error) throw result.error;
   process.exit(result.status ?? 1);
 }
@@ -116,6 +123,8 @@ async function dialog(name, cancel = false) {
     name, cancel ? 'cancel' : 'pdf', web ? 'firefox' : 'electron'], { timeout: 45000 });
   await page.waitForFunction(() => document.hasFocus() && !window.__game.state().paused &&
     window.printResult !== 'pending', null, { timeout: 10000 });
+  if (rider) await page.waitForFunction(() => __game.state().audio.context === 'running', null,
+    { timeout: 8000 });
   const state = await page.evaluate(() => {
     const { audio, running } = __game.state();
     return { running, context: audio.context, failed: window.__crash?.message, result: window.printResult };
@@ -227,6 +236,7 @@ async function inGame() {
   await tap(210, 449); await settle(2900); await tap(157, 268); await settle(2900);
   await tap(562, 144); await settle(2900);
   picture('book-screen');
+  result.beforePrint = await page.evaluate(() => __game.state().audio.context);
   for (const cancel of [true, false]) {
     await tap(409, 373); await settle(1000); await tap(250, 260);
     await dialog(cancel ? 'cancel' : 'book', cancel);

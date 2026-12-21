@@ -120,7 +120,6 @@ async function observeCDP(page, output, phase, errors, closing) {
         r.transferBytes=event.encodedDataLength;
         if(r.path!==undefined) {
           finished.push(r);
-          appendFileSync(output,JSON.stringify(r)+'\n');
           if(streams.has(r)) {
             const {buffered,chunks}=streams.get(r);
             streams.delete(r);
@@ -171,18 +170,24 @@ async function observeCDP(page, output, phase, errors, closing) {
   await cdp.send('Network.enable',networkOptions);
   await cdp.send('Target.setAutoAttach',{autoAttach:true,waitForDebuggerOnStart:true,
     flatten:false,filter:[{type:'worker'},{exclude:true}]});
-  return finished;
+  // ExtraInfo can arrive on the page session after loadingFinished on the
+  // worker. Wait until the context closes before serializing these records.
+  function flush() {
+    for (const {streamed,wasmBody,...row} of finished)
+      appendFileSync(output,JSON.stringify(row)+'\n');
+  }
+  return {finished,flush};
 }
 
 export async function watch(page,{builds,out,phase,latest,stage}) {
   const ctx=page.context();
   const records = [],workers = [],errors = [],pending = new Set();
   // The last read at Stoppen can be a revalidation of a smaller slice of
-  // a range we already checked. Retain the actual startup headers, scoped
+  // a range we already checked. Retain the first 256 KiB of each verified range, scoped
   // to this page and worker, never across profiles or reloads.
   const cachedPrefixes = new WeakMap();
   let exiting=false;
-  const wire = await observeCDP(page,join(out,'wire.jsonl'),phase,errors,()=>exiting);
+  const {finished:wire,flush} = await observeCDP(page,join(out,'wire.jsonl'),phase,errors,()=>exiting);
   const recordError = e=>errors.push(e.message||String(e));
   page.on('pageerror',recordError);
   page.on('crash',()=>recordError('Renderer crash'));
@@ -300,7 +305,7 @@ export async function watch(page,{builds,out,phase,latest,stage}) {
       assert.equal(record.sha256,record.expectedSHA256,'wrong body '+path+' '+range);
     }
     record.verified=true;
-    if(range && span.start===0 && Buffer.isBuffer(body))
+    if(range && Buffer.isBuffer(body))
       cachedPrefixes.set(record,Buffer.from(body.subarray(0,262144)));
   }
   ctx.on('response',response=>{
@@ -333,7 +338,7 @@ export async function watch(page,{builds,out,phase,latest,stage}) {
     assert.equal(workers.length,1,'unexpected worker restart');
     assert(wire.some(r=>r.path.endsWith('.js')),'CDP browser transfer log unavailable');
   }
-  return {records,wire,workers,errors,drain,beginExit:()=>{exiting=true;}};
+  return {records,wire,workers,errors,drain,flush,beginExit:()=>{exiting=true;}};
 }
 
 // Count each byte at most once even when the game requests the same block again.

@@ -54,3 +54,7 @@ Use Python with pefile 2024.8.26. Keep all original disc images read-only. Work 
 The [packer](../tools/editions/prepare.py) writes to a new folder. It compares all 54 scripts and both DLLs, then shares identical files and large unchanged spans of changed archives. It preserves directory data, unused gaps and exact original offsets. Run `python3 tools/editions/prepare.py /tmp/barbie-parts` and compare the output with `game-inputs/`. Copy the Dutch manual separately. The [regional exporter](../tools/editions/export-native.py) takes an edition code and empty working folder. It uses Ghidra 12.1.4 and the analysis scripts in the tree. Set `BARBIE_GHIDRA_HEADLESS` to the executable if needed.
 
 [Build and serve](self-hosting.md) · [Storage and transfer checks](downloads.md) · [Test record](functional-parity.md)
+
+## Maintainer’s tool archive
+
+The separate Tools archive for the Dutch disc was assembled and checked against its 19 recorded files. The restored tools recovered 65,536 bytes from a 32-sector French sample, matching the corresponding ISO bytes. They found 56 OMT archives on each disc and compressed the first 16,762,707-byte input part to 9,511,294 bytes. These checks cover the archived tools. Public builds use the versioned tools in this repository and the dependencies in the lockfile.

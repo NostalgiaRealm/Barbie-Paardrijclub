@@ -19,6 +19,8 @@ The Windows x64 downloads are an installer and a portable ZIP. Linux x64 users c
 - Skip a movie or spoken line with **E**, controller **X / □** or one tap. The mouse button still uses a deliberate hold for movies. The game waits for your choices.
 - **F9** hides or restores the settings gear. The optional counter has its own saved preference and counts updates from the game. The original 640 × 480 artwork keeps its proportions and animation timing.
 - A busy web server now triggers a visible wait and automatic retries. If necessary, retry the same read without restarting the game.
+- Repeated visits to the bulletin board release the old room’s palette. See the [memory tests](docs/memory-1.1.0.md).
+- Canceling the exit dialog on a touchscreen keeps the name you typed.
 - Desktop printing includes the browser color correction, cancellation and retry. A system without an available printer can save a PDF where supported.
 - The [pager delay](docs/original-anomalies.md) waits for speech and other activity to finish. The [English tack room tour](docs/skip-native-evidence.md) avoids repeated voice cues.
 

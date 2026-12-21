@@ -78,7 +78,8 @@ async function launch(profile,label,{latest,prior}) {
   const ctx=await chromium.launchPersistentContext(join(profiles,profile),{
     executablePath:process.env.CHROME_BIN || '/usr/bin/google-chrome',
     ...mobile,headless:true,chromiumSandbox:true,locale:'nl-NL',
-    args:['--mute-audio',...(stage?.args||[])],
+    args:['--mute-audio',...(stage?.args||[]),
+      '--log-net-log='+join(profiles,label+'-network.json')],
   });
   const page=ctx.pages()[0]||await ctx.newPage();
   const game=gameRoute(page,{out,name:names[profile],prefix:label});
@@ -132,6 +133,7 @@ async function finish(profile,{race=false,prior}={}) {
   await net.drain();
   await checkpoint();
   await ctx.close();
+  net.flush();
   active=null;
   step.diskCache=await cacheStats(profile);
   await checkpoint();
@@ -228,5 +230,6 @@ try {
   report.finished=new Date().toISOString();
   await checkpoint().catch(console.error);
   await active?.ctx.close().catch(console.error);
+  active?.net.flush();
   await stage?.close();
 }

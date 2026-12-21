@@ -7,8 +7,9 @@
 - Choose Dutch, English, French or Spanish before pressing Play. Each edition uses its own original pictures, voices, movies, text and save files. Existing Dutch riders stay in the Dutch edition. The manual is in Dutch.
 - During a movie or a spoken line, press E, press the controller's X or Square button, or tap once on the play area. A second press skips the next line. Choices wait for you. The mouse button retains the hold gesture for movies.
 - Press F9 to hide or restore the gear. Touch users can reopen settings with the menu button. The optional update counter is off by default. Animation timing is unchanged.
-- Click a saved rider's name or card to resume. Trying to enter the stable without a rider or with an empty name leaves sign-in usable.
-- Club book photographs use the corrected colors in the desktop edition too. Printing uses the system dialog. The browser continues to use its own print dialog.
+- Click a saved rider's name or card to resume. Trying to enter the stable without a rider or with an empty name leaves sign-in usable. The mobile name field also stays out of the way of the exit choices.
+- Club book photographs use the corrected colors in the desktop edition too. Printing uses the system dialog. In Firefox the entire book or photo now fits on one landscape page.
+- Leaving a room releases its old color palette once the replacement is active. Repeated bulletin-board visits no longer consume more memory on each return.
 - If the host asks the game to wait, downloads pause together. The game validates the requested bytes before using them. On slow connections an on-screen message explains prolonged waits for new scenes.
 
 ## Get the game
@@ -21,8 +22,8 @@ With Node 24, use `npm ci` and `npm run build`. Run `node tools/tests/edition-co
 
 ## Verification
 
-The [test record](functional-parity.md) covers the selected activity, regressions, save compatibility and web upgrade. The release keeps the original fixed 4:3 presentation. No frame-rate benchmark was requested for this edition. The [known differences](original-anomalies.md) include six unresolved original sound names. The supplied discs have no matching clips. No replacement recordings have been guessed.
+The [test record](functional-parity.md) covers the selected activity, regressions, save compatibility and web upgrade. The release keeps the original fixed 4:3 presentation. The original animation timing was retained. No frame-rate benchmark was run for this edition. The [known differences](original-anomalies.md) include six unresolved original sound names. The supplied discs have no matching clips. No replacement recordings have been guessed.
 
 The previous web release is `20261214T002038Z`. Keep it as the [rollback target](hosting.md) and preserve its non-index URLs for returning players. Desktop version 1.0.4 predates the website's print correction.
 
-Publication and package checks will be recorded against the immutable tag and the deployed manifest.
+Both [staged upgrades](functional-parity.md#website-upgrade) passed. See the [post-tag test record](https://github.com/NostalgiaRealm/Barbie-Paardrijclub/blob/main/docs/functional-parity.md) for the public checkouts, package checks and live deployment.

@@ -93,7 +93,10 @@ export function installGameControls(m, host) {
     if (race) return report('race', scene, short(scene + 0x24c), 300);
     if (ready) return report(short(scene + 0x330) ? 'trail' : 'stopped', scene,
       word(horse + 0x104), word(horse + 0x108));
-    if (table === 0x7f37c4 && !short(loaded(0x80a0c4)) && !word(scene + 0x250)) {
+    // 0041e010 draws the exit dialog over the card without removing
+    // its underlying name field. Let Yes, No and Credits receive taps.
+    if (table === 0x7f37c4 && !short(loaded(0x80a0c4)) &&
+        !short(scene + 0x19c) && !word(scene + 0x250)) {
       const widget = word(scene + 0x1c8);
       if (short(scene + 0x1c0) === 1 && word(scene + 0x1d8) === 0xffffffff && valid(widget, 0x122)) {
         const p = word(widget + 0x11c), length = short(widget + 0x120);

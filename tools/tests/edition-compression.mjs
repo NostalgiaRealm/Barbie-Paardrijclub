@@ -220,7 +220,11 @@ async function browser() {
     // response. Finish that transfer before navigating to the next edition.
     const active=new Set();
     let lastNetwork=Date.now();
-    ctx.on('request',r=>{if(r.url().startsWith(site)) active.add(r);});
+    ctx.on('request',r=>{
+      if(!r.url().startsWith(site)) return;
+      lastNetwork=Date.now();
+      active.add(r);
+    });
     for (const event of ['requestfinished','requestfailed']) ctx.on(event,r=>{
       if(active.delete(r)) lastNetwork=Date.now();
     });
@@ -265,6 +269,10 @@ async function browser() {
       for(const name of ['Mattel','Human Code','Barbie Software']) await game.skip(name);
       await page.waitForTimeout(2400);
       await game.settle();
+      // Decline the Windows-only desktop companion, which otherwise
+      // starts a second prompt during a normal exit.
+      await game.tap(183,432,480);
+      await game.settle();
       const menu=Date.now();
       await game.tap(530,370);
       await page.waitForFunction(()=>window.__game.state().controls?.kind==='signin',null,{timeout:25000});
@@ -278,13 +286,29 @@ async function browser() {
       visit.playToInputMs=Date.now()-play;
       visit.chooserAndNavigationMs=play-began;
       await game.settle(1600);
-      const deadline=Date.now()+15000;
-      while(active.size || Date.now()-lastNetwork<900) {
-        assert(Date.now()<deadline,'media did not settle before language change');
-        await page.waitForTimeout(100);
-      }
       const state=await game.shot('input');
       assert(state.audio==='running' && state.soundFrames.some(n=>n>0));
+      // Stop streaming through the normal exit control before switching
+      // editions. A forced navigation can cut off a pending audio read.
+      try {
+        await game.until('confirm',{press:[583,450],interval:1800});
+        assert.equal((await game.state()).kind,'other');
+        await game.tap(413,261,750);
+        await page.waitForFunction(()=>window.__game.state().controls?.name==='Mira',
+          null,{timeout:6000});
+        assert.equal(await page.locator('.ride-text-panel:visible').count(),0);
+        await game.settle();
+        await game.exit();
+        visit.exitCancelAndRetry=true;
+      } catch (error) {
+        await game.shot('exit-failed');
+        throw error;
+      }
+      const deadline=Date.now()+15000;
+      while(active.size || Date.now()-lastNetwork<2100) {
+        assert(Date.now()<deadline,'media did not settle before language change '+[...active.keys()].map(r=>r.url()+' '+r.headers().range));
+        await page.waitForTimeout(100);
+      }
       assert.deepEqual(errors,[]);
       const rows=logical.filter(r=>r.phase===phase);
       assert.deepEqual(rows.filter(r=>/^game\/files/.test(r.url)).map(r=>r.url),[url(code)]);

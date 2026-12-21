@@ -98,8 +98,10 @@ function onScreen(screen) {
         if(patch[i]>135 && patch[i]>patch[i+1]+55 && patch[i+2]>patch[i+1]+32) pink++;
       return pink>380 && near(558,380,224,220,201,60);
     }
+    // The question extends further right in English. Match the top margin
+    // and the flowers, which are common to all four editions.
     case 'confirm': return near(273,260,248,243,227) && near(213,263,104,192,94,74) &&
-      near(413,261,211,97,90,74) && near(442,165,242,235,227);
+      near(413,261,211,97,90,74) && near(455,135,242,235,227);
     default: throw new Error('Unknown screen ' + screen);
   }
 }
@@ -317,8 +319,14 @@ export function gameRoute(page, { out, name='Mira', prefix='game' } = {}) {
     const previous=await node();
     assert(['grooming','bulletinboard'].includes(previous),'Unexpected scene '+previous);
     for(let i=0;i<3 && (await node())===previous;i++){
-      await tap(7,180,250);
       const box=await page.locator('#cursor-clip').boundingBox();
+      if (previous==='grooming') {
+        // 004143f0 puts away the held brush as the pointer reaches the
+        // right edge. Allow the game to restore its normal exit cursor.
+        await page.mouse.move(box.x+631*box.width/640,box.y+180*box.height/480);
+        await wait(550);
+      }
+      if (await node()===previous) await tap(previous==='grooming'?631:7,180,250);
       await page.mouse.move(box.x+box.width/2,box.y+box.height/2);
       await wait(2600);
       await settle(1800);

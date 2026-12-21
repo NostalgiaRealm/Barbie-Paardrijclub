@@ -52,14 +52,15 @@ export async function trail(page, game) {
   // 0042c610 / 0042d600 register the board and comb as independent hotspots.
   await enter('bulletinboard', -78,232);
   await back('bulletinboard');
-  await enter('grooming', 0,207);
+  // The blue oval comb is on the post to the right of the horse.
+  await enter('grooming', 332,211);
   // A miss must leave the tool available. 00413f30 announces the brush with
   // DB02053. Retry on the brush itself and stroke the horse using one finger.
   await game.tap(54,73,650);
   assert.notEqual((await game.state()).scene?.cue?.toLowerCase(), 'db02053');
   await game.shot('grooming-miss');
   let picked = false;
-  for (const [x,y] of [[550,255],[540,245],[531,259]]) {
+  for (const [x,y] of [[550,262],[540,245],[531,259]]) {
     await game.tap(x,y,170);
     if (await page.waitForFunction(() => window.__game.state().cutscene?.scene?.cue?.toLowerCase() === 'db02053',
       null,{timeout:1600}).catch(e => { if(e.name !== 'TimeoutError') throw e; return false; })) {

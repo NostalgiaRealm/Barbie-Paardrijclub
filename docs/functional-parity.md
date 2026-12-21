@@ -53,6 +53,43 @@ Both available reference saves precede the forced introductory ride. Later missi
 
 The [HTTPS procedure](../tools/tests/upgrade/README.md) creates two separate old profiles. One exits normally before the update. The other keeps its original document and worker alive in the tack room. The harness plays into the race after the switch, reopens both saves, and repeats with a fresh control. It checks the original save and settings, new byte ranges on partially read files, response bodies, validators and worker continuity. Host refusal tests run on loopback only.
 
+Both local HTTPS rehearsals passed all nine phases using the 1.1.0 export. Each used the public address mapped to an isolated loopback server. The closed profile, open worker and clean control each completed a race and reopened the same rider, horse and updated progress. The old tab read 1,048,576 new bytes of `common.omt` and 524,288 of `commonhd.omt` across each switch.
+
+| Staging case | Observed result during the open tab’s race |
+| --- | --- |
+| [Changed validator on the same common archive](../evidence/release/1.1.0/stage.json) | 42 verified ranges, 18,018,173 bytes sent in response bodies |
+| [Retained validators on active media](../evidence/release/1.1.0/stable-media.json) | 43 verified ranges, 11,726,717 bytes sent in response bodies |
+
+The probe that supplied an obsolete If-Range validator received a full 200. A matching validator returned a partial 206. Gameplay used ranges in both cases. The figures come from the staging server, including its revalidation responses. The playback requests varied slightly between runs. On the website, prior media files retain their original modification times after hash comparison.
+
 An early rehearsal completed the old tab's race and then exposed the sign-in problems above. The first mobile test attempted the options button during a black transition. The test now waits for the actual options view. During the tack-room camera pan, the comb's horizontal position changed depending on when the player skipped the narration. Detection now covers the observed positions. An early bulletin-board test also tapped the handbook on the right, so the return test uses the clear left margin. These were test-route corrections.
 
 The test now waits for the native tack-room callback after one Back press. Repeated presses had sent the rider through the tack room into the stable before the test recognized the artwork. The [network observer](../tools/tests/upgrade/README.md#when-the-inspector-drops-a-response) also distinguishes Chrome inspector eviction and a last cached read at worker exit from a failed game download. Both require positive network evidence for a passing result.
+
+### Firefox page layout and recovery
+
+In Firefox on Linux, open the club handbook, choose the code of conduct, press its printer and accept the in-game prompt. In the first rehearsal, Firefox’s Save to PDF preview placed the bottom of the sheet on a second page. The earlier color test at the browser print call had checked the PNG and could not detect pagination. The intended output is a single landscape sheet including the complete spread. The browser now fits the image inside the printable page while preserving proportions.
+
+The [Firefox 159 PDF check](../evidence/release/1.1.0/firefox-print.json) used a disposable saved Dutch rider and a private display with physical printing disabled. It canceled the first job, retried it, printed the rider’s photo and returned to the game. Both saved documents contained one page. Rendering at 1,100 × 779 pixels found 11,961 matches near the handbook’s pink reference color and 5,390 near the photo’s blue reference. The game and audio context remained active after each action. The Firefox and Chromium seven-color PNG checks passed again. An early isolated Firefox test lacked a connection to the audio server. Connecting the disposable profile to the muted audio backend restored playback before and after the dialog.
+
+With the export running locally on Linux, reproduce the PDF check in a private X display using the [print harness](../tools/native/check-linux-print.mjs).
+
+```sh
+GAME_URL=http://localhost:8099/barbiepaardrijclub/ node tools/native/check-linux-print.mjs --firefox evidence/hosting/browser-race/local-profile-export.json
+```
+
+### Race, grooming and the first trail
+
+The [race check](../evidence/release/1.1.0/memory.json) used a fresh Dutch profile and touchscreen input in Chrome. It entered a rider, chose the white horse Angel, opened the pager invitation, accelerated in Teresa’s race and returned with a win. Six visits to the bulletin board followed in the same worker. The game quit normally through Stoppen. Relaunch preserved the rider, horse, native settings, volume and result. The [memory record](memory-1.1.0.md) covers a leak inherited from the original scene cleanup, its reproduction and the before and after results. Both scene palettes are now released on each round trip.
+
+A [separate new rider](../evidence/release/1.1.0/trail.json) opened the board, entered grooming using the blue comb, missed the brush, selected it on retry and brushed the horse with a finger drag. The game acknowledged the tool with DB02053. The map then led to the introductory ride (`rabbite`). The rider accelerated, slowed to 2, tried slowing below that minimum, accelerated again, jumped, stopped, resized into portrait, resumed and returned to the tack room. The test canceled Stoppen once before quitting normally and verified that the first-ride flag changed from 0 to 1 and survived a browser restart. This route did not finish a later mission.
+
+### A name field over the exit choices
+
+In a fresh profile on a touchscreen, type a new name, confirm it and choose Stoppen while still at sign-in. In an early 1.1.0 test, tapping Yes reopened the mobile name editor. The original shows the exit choices on top of the name card. The touch layer kept intercepting the entire card underneath. Native routine `0041e010` sets the dialog flag at scene offset `+0x19c`. [The control detector](../source/host/game-scene.js) now defers to the dialog while that flag is set. The [isolated check](../evidence/skip/1.1.0/signin.json) verifies that canceling restores the entered name.
+
+In a [single cached touch profile](../evidence/release/1.1.0/language-switch.json), the sequence Dutch, English, French, Spanish and Dutch passed through name entry, canceling the exit dialog, resuming with the same name and quitting normally on each visit. The English question extends over a pixel used by an earlier Dutch-only screen check. The test now checks the flowers and the margin. The last Dutch visit reused all 11,635,412 requested media bytes. These measurements used the local HTTPS server.
+
+### Controller support
+
+The controller shortcut is an addition to the PC game. The [four-executable review](skip-native-evidence.md#controller-vibration) found no original vibration commands or patterns to reproduce.

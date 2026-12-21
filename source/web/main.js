@@ -801,7 +801,9 @@ async function printPage(msg) {
     frameEl = document.createElement('iframe');
     frameEl.style.cssText = 'position:fixed;right:0;bottom:0;width:0;height:0;border:0';
     const ready = new Promise((resolve,reject) => { frameEl.onload = resolve; frameEl.onerror = reject; });
-    frameEl.srcdoc = '<!doctype html><title></title><style>@page{size:landscape;margin:10mm}html,body{margin:0}img{display:block;width:100%;height:auto;max-height:99vh;object-fit:contain}</style><img>';
+    // Anchor to the printable page. Firefox resolves vh against the sheet,
+    // so using 99vh can spill the bottom of the image onto a second page.
+    frameEl.srcdoc = '<!doctype html><title></title><style>@page{size:landscape;margin:10mm}html,body{margin:0;height:100%}img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain}</style><img>';
     document.body.appendChild(frameEl);
     await ready;
     const d = frameEl.contentDocument;
@@ -1063,7 +1065,8 @@ window.__game = { pushInput, log: gameLog, requestClose() {
   userPaused = false; setPaused(false); cancelInput(); pushInput(7);
 }, state: () => ({ running, paused, controls, edition,
     memory: ctrl && params.has('debug') ? { free: Atomics.load(ctrl,24), peak: Atomics.load(ctrl,25),
-      capacity: Atomics.load(ctrl,26), cache: Atomics.load(ctrl,27) } : null,
+      capacity: Atomics.load(ctrl,26), cache: Atomics.load(ctrl,27),
+      releasedPalettes: Atomics.load(ctrl,28) } : null,
     cutscene: cutsceneSkip?.state(), lastSkipResult, frame: ctrl ? Atomics.load(ctrl, CTRL.FRAME) : 0, audio: { ...audioStats, context: actx ? actx.state : 'none', time: actx ? actx.currentTime : 0,
   devices: [...devices.entries()].map(([handle,device])=>({handle,sources:device.sources.size,queuedSeconds:Math.max(0,device.next-(actx?.currentTime||0))})),
   directSound: [...directSoundDevices.entries()].map(([handle,{control,format}])=>({handle,format,status:ringStatus(control),cursor:ringCursor(control),
