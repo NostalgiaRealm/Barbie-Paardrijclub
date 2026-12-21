@@ -1,0 +1,151 @@
+[
+  {
+    "plan": "old",
+    "browser": "159.0.8154.112",
+    "simulated": true,
+    "scope": "Dutch startup, preferences, help, name, intro and save",
+    "limit": null,
+    "result": "pass",
+    "summary": {
+      "start": {
+        "count": 56,
+        "bytes": 40714189,
+        "refused": 0,
+        "ranges": 22
+      },
+      "help": {
+        "count": 1,
+        "bytes": 2772,
+        "refused": 0,
+        "ranges": 0
+      },
+      "create": {
+        "count": 0,
+        "bytes": 0,
+        "refused": 0,
+        "ranges": 0
+      },
+      "scene": {
+        "count": 15,
+        "bytes": 10106042,
+        "refused": 0,
+        "ranges": 15
+      }
+    }
+  },
+  {
+    "plan": "old-limit",
+    "browser": "159.0.8154.112",
+    "simulated": true,
+    "scope": "Dutch startup, preferences, help, name, intro and save",
+    "limit": {
+      "threshold": 6,
+      "windowMs": 900,
+      "scope": "dynamic startup"
+    },
+    "result": "reproduced",
+    "summary": {
+      "start": {
+        "count": 40,
+        "bytes": 30234893,
+        "refused": 1,
+        "ranges": 6
+      },
+      "help": {
+        "count": 0,
+        "bytes": 0,
+        "refused": 0,
+        "ranges": 0
+      },
+      "create": {
+        "count": 0,
+        "bytes": 0,
+        "refused": 0,
+        "ranges": 0
+      },
+      "scene": {
+        "count": 0,
+        "bytes": 0,
+        "refused": 0,
+        "ranges": 0
+      }
+    }
+  },
+  {
+    "plan": "clean",
+    "browser": "159.0.8154.112",
+    "simulated": true,
+    "scope": "Dutch startup, preferences, help, name, intro and save",
+    "limit": null,
+    "result": "pass",
+    "summary": {
+      "start": {
+        "count": 33,
+        "bytes": 38223571,
+        "refused": 0,
+        "ranges": 20
+      },
+      "help": {
+        "count": 1,
+        "bytes": 3062,
+        "refused": 0,
+        "ranges": 0
+      },
+      "create": {
+        "count": 0,
+        "bytes": 0,
+        "refused": 0,
+        "ranges": 0
+      },
+      "scene": {
+        "count": 13,
+        "bytes": 7994702,
+        "refused": 0,
+        "ranges": 13
+      }
+    }
+  },
+  {
+    "plan": "limit",
+    "browser": "159.0.8154.112",
+    "simulated": true,
+    "scope": "Dutch startup, preferences, help, name, intro and save",
+    "limit": {
+      "threshold": 6,
+      "windowMs": 900,
+      "scope": "dynamic startup"
+    },
+    "retry": {
+      "message": "Laden mislukt. Probeer het opnieuw. 6adbf61a7d66240314ad5a08a85554a66def98d5d0879bda11284e4e5d3f536a.bin (HTTP 503)Opnieuw",
+      "file": "data/6adbf61a7d66240314ad5a08a85554a66def98d5d0879bda11284e4e5d3f536a.bin",
+      "refused": 7
+    },
+    "result": "pass",
+    "summary": {
+      "start": {
+        "count": 34,
+        "bytes": 38223611,
+        "refused": 1,
+        "ranges": 20
+      },
+      "help": {
+        "count": 2,
+        "bytes": 3102,
+        "refused": 1,
+        "ranges": 0
+      },
+      "create": {
+        "count": 0,
+        "bytes": 0,
+        "refused": 0,
+        "ranges": 0
+      },
+      "scene": {
+        "count": 21,
+        "bytes": 8812612,
+        "refused": 7,
+        "ranges": 14
+      }
+    }
+  }
+]

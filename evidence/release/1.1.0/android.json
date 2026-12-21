@@ -1,0 +1,854 @@
+{
+  "limits": {
+    "virtualCpus": 2,
+    "emulatorCpuQuotaPercent": 150,
+    "ramMiB": 2560,
+    "bps": 2000000,
+    "latencyMs": 90,
+    "network": "adb reverse to shared loopback throttle including worker ranges, compressed Wasm and code, no cache bypass"
+  },
+  "runs": {
+    "raw-02": {
+      "build": "google/sdk_gphone64_x86_64/emu64xa:15/AE3A.240806.036/12592187:user/release-keys",
+      "screen": "Physical size: 720x1600",
+      "density": "Physical density: 320",
+      "chrome": "124.0.6367.219",
+      "status": "failed",
+      "errors": [],
+      "error": "page.evaluate: Target page, context or browser has been closed",
+      "cold": {
+        "menuMs": 34667,
+        "afterSkipMs": 11372,
+        "signinMs": 41731,
+        "nameConfirmedMs": 47233,
+        "throughName": {
+          "requests": 32,
+          "bytes": 22861843,
+          "ranges": 20,
+          "responses": {
+            "200": 12,
+            "206": 20
+          }
+        },
+        "sampledCpuSeconds": 67.58,
+        "sampleSpanSeconds": 45.1,
+        "quotaThrottles": 450,
+        "maxSampledEmulatorBytes": 6231695360,
+        "actions": [
+          {
+            "event": "preferences",
+            "kind": "other",
+            "memory": {
+              "free": 169198336,
+              "peak": 7127024,
+              "capacity": 176160768,
+              "cache": 14019919
+            },
+            "paused": false,
+            "soundErrors": 0,
+            "ms": 33501
+          },
+          {
+            "event": "signin",
+            "kind": "signin",
+            "memory": {
+              "free": 169400944,
+              "peak": 7650576,
+              "capacity": 176160768,
+              "cache": 16739379
+            },
+            "paused": false,
+            "soundErrors": 0,
+            "ms": 42903
+          },
+          {
+            "event": "name",
+            "kind": "signin",
+            "memory": {
+              "free": 169400944,
+              "peak": 7650576,
+              "capacity": 176160768,
+              "cache": 16739379
+            },
+            "paused": false,
+            "soundErrors": 0,
+            "ms": 46886
+          }
+        ]
+      },
+      "warm": {
+        "menuMs": 28077,
+        "afterSkipMs": 8489,
+        "signinMs": 34694,
+        "nameConfirmedMs": 41212,
+        "throughName": {
+          "requests": 31,
+          "bytes": 18738511,
+          "ranges": 20,
+          "responses": {
+            "304": 11,
+            "206": 20
+          }
+        },
+        "sampledCpuSeconds": 60.05,
+        "sampleSpanSeconds": 40.08,
+        "quotaThrottles": 401,
+        "maxSampledEmulatorBytes": 5112279040,
+        "actions": [
+          {
+            "event": "preferences",
+            "kind": "other",
+            "memory": {
+              "free": 170050768,
+              "peak": 7113952,
+              "capacity": 176160768,
+              "cache": 14019919
+            },
+            "paused": false,
+            "soundErrors": 0,
+            "ms": 27084
+          },
+          {
+            "event": "signin",
+            "kind": "signin",
+            "memory": {
+              "free": 169400944,
+              "peak": 7650576,
+              "capacity": 176160768,
+              "cache": 16739379
+            },
+            "paused": false,
+            "soundErrors": 0,
+            "ms": 36282
+          },
+          {
+            "event": "name",
+            "kind": "signin",
+            "memory": {
+              "free": 169400944,
+              "peak": 7650576,
+              "capacity": 176160768,
+              "cache": 16739379
+            },
+            "paused": false,
+            "soundErrors": 0,
+            "ms": 40984
+          },
+          {
+            "event": "movie",
+            "kind": "other",
+            "memory": {
+              "free": 169604192,
+              "peak": 7796592,
+              "capacity": 176160768,
+              "cache": 16641359
+            },
+            "paused": false,
+            "soundErrors": 0,
+            "ms": 57158
+          }
+        ]
+      },
+      "screenChecks": [
+        {
+          "name": "rotation",
+          "w": 980,
+          "h": 1895,
+          "dpr": 2
+        },
+        {
+          "name": "rotation",
+          "w": 800,
+          "h": 256,
+          "dpr": 2
+        }
+      ]
+    },
+    "packed-01": {
+      "build": "google/sdk_gphone64_x86_64/emu64xa:15/AE3A.240806.036/12592187:user/release-keys",
+      "screen": "Physical size: 720x1600",
+      "density": "Physical density: 320",
+      "chrome": "124.0.6367.219",
+      "status": "failed",
+      "errors": [],
+      "error": "Error: Expected tack screen",
+      "cold": {
+        "menuMs": 34983,
+        "afterSkipMs": 12484,
+        "signinMs": 41442,
+        "nameConfirmedMs": 46947,
+        "throughName": {
+          "requests": 32,
+          "bytes": 15577473,
+          "ranges": 20,
+          "responses": {
+            "200": 12,
+            "206": 20
+          }
+        },
+        "sampledCpuSeconds": 58.8,
+        "sampleSpanSeconds": 40.09,
+        "quotaThrottles": 379,
+        "maxSampledEmulatorBytes": 6141071360,
+        "actions": [
+          {
+            "event": "preferences",
+            "kind": "other",
+            "memory": {
+              "free": 169198336,
+              "peak": 7127024,
+              "capacity": 176160768,
+              "cache": 14019919
+            },
+            "paused": false,
+            "soundErrors": 0,
+            "ms": 34159
+          },
+          {
+            "event": "signin",
+            "kind": "signin",
+            "memory": {
+              "free": 169400944,
+              "peak": 7650576,
+              "capacity": 176160768,
+              "cache": 16739379
+            },
+            "paused": false,
+            "soundErrors": 0,
+            "ms": 43249
+          },
+          {
+            "event": "name",
+            "kind": "signin",
+            "memory": {
+              "free": 169400944,
+              "peak": 7650576,
+              "capacity": 176160768,
+              "cache": 16739379
+            },
+            "paused": false,
+            "soundErrors": 0,
+            "ms": 46950
+          }
+        ]
+      },
+      "warm": {
+        "menuMs": 26827,
+        "afterSkipMs": 9791,
+        "signinMs": 34927,
+        "nameConfirmedMs": 41523,
+        "throughName": {
+          "requests": 31,
+          "bytes": 11427014,
+          "ranges": 20,
+          "responses": {
+            "304": 11,
+            "206": 20
+          }
+        },
+        "sampledCpuSeconds": 59.54,
+        "sampleSpanSeconds": 40.08,
+        "quotaThrottles": 391,
+        "maxSampledEmulatorBytes": 6193774592,
+        "actions": [
+          {
+            "event": "preferences",
+            "kind": "other",
+            "memory": {
+              "free": 170050768,
+              "peak": 7113952,
+              "capacity": 176160768,
+              "cache": 14019919
+            },
+            "paused": false,
+            "soundErrors": 0,
+            "ms": 26341
+          },
+          {
+            "event": "signin",
+            "kind": "signin",
+            "memory": {
+              "free": 169400944,
+              "peak": 7650576,
+              "capacity": 176160768,
+              "cache": 16739379
+            },
+            "paused": false,
+            "soundErrors": 0,
+            "ms": 37122
+          },
+          {
+            "event": "name",
+            "kind": "signin",
+            "memory": {
+              "free": 169400944,
+              "peak": 7650576,
+              "capacity": 176160768,
+              "cache": 16739379
+            },
+            "paused": false,
+            "soundErrors": 0,
+            "ms": 41883
+          },
+          {
+            "event": "movie",
+            "kind": "other",
+            "memory": {
+              "free": 169313056,
+              "peak": 7796592,
+              "capacity": 176160768,
+              "cache": 16641359
+            },
+            "paused": false,
+            "soundErrors": 0,
+            "ms": 60125
+          },
+          {
+            "event": "failure",
+            "kind": "other",
+            "memory": {
+              "free": 162718352,
+              "peak": 14652000,
+              "capacity": 176160768,
+              "cache": 16777216
+            },
+            "paused": false,
+            "soundErrors": 0,
+            "ms": 185417
+          }
+        ]
+      },
+      "screenChecks": [
+        {
+          "name": "rotation",
+          "w": 980,
+          "h": 1895,
+          "dpr": 2
+        },
+        {
+          "name": "rotation",
+          "w": 800,
+          "h": 256,
+          "dpr": 2
+        }
+      ]
+    },
+    "final-01": {
+      "build": "google/sdk_gphone64_x86_64/emu64xa:15/AE3A.240806.036/12592187:user/release-keys",
+      "screen": "Physical size: 720x1600",
+      "density": "Physical density: 320",
+      "chrome": "124.0.6367.219",
+      "status": "passed",
+      "errors": [],
+      "cold": {
+        "menuMs": 31359,
+        "afterSkipMs": 11862,
+        "signinMs": 38211,
+        "nameConfirmedMs": 43133,
+        "throughName": {
+          "requests": 32,
+          "bytes": 15577985,
+          "ranges": 20,
+          "responses": {
+            "200": 12,
+            "206": 20
+          }
+        },
+        "sampledCpuSeconds": 56.75,
+        "sampleSpanSeconds": 40.22,
+        "quotaThrottles": 366,
+        "maxSampledEmulatorBytes": 4083544064,
+        "actions": [
+          {
+            "event": "preferences",
+            "kind": "other",
+            "memory": {
+              "free": 169198336,
+              "peak": 7127024,
+              "capacity": 176160768,
+              "cache": 14019919
+            },
+            "paused": false,
+            "soundErrors": 0,
+            "ms": 30510
+          },
+          {
+            "event": "signin",
+            "kind": "signin",
+            "memory": {
+              "free": 169400944,
+              "peak": 7650576,
+              "capacity": 176160768,
+              "cache": 16739379
+            },
+            "paused": false,
+            "soundErrors": 0,
+            "ms": 39831
+          },
+          {
+            "event": "name",
+            "kind": "signin",
+            "memory": {
+              "free": 169400944,
+              "peak": 7650576,
+              "capacity": 176160768,
+              "cache": 16739379
+            },
+            "paused": false,
+            "soundErrors": 0,
+            "ms": 43044
+          }
+        ]
+      },
+      "warm": {
+        "menuMs": 25527,
+        "afterSkipMs": 7575,
+        "signinMs": 31956,
+        "nameConfirmedMs": 37849,
+        "throughName": {
+          "requests": 31,
+          "bytes": 11427014,
+          "ranges": 20,
+          "responses": {
+            "304": 11,
+            "206": 20
+          }
+        },
+        "tackAfterMovieSkipMs": 62070,
+        "firstAccelerationFromMapMs": 55071,
+        "mapToTrailMs": 51365,
+        "fromMapToAcceleration": {
+          "requests": 69,
+          "bytes": 44201164,
+          "ranges": 69,
+          "responses": {
+            "206": 69
+          }
+        },
+        "sampledCpuSeconds": 52.07,
+        "sampleSpanSeconds": 35.2,
+        "quotaThrottles": 341,
+        "maxSampledEmulatorBytes": 3845562368,
+        "actions": [
+          {
+            "event": "preferences",
+            "kind": "other",
+            "memory": {
+              "free": 170050768,
+              "peak": 7113952,
+              "capacity": 176160768,
+              "cache": 14019919
+            },
+            "paused": false,
+            "soundErrors": 0,
+            "ms": 24903
+          },
+          {
+            "event": "signin",
+            "kind": "signin",
+            "memory": {
+              "free": 169400944,
+              "peak": 7650576,
+              "capacity": 176160768,
+              "cache": 16739379
+            },
+            "paused": false,
+            "soundErrors": 0,
+            "ms": 33866
+          },
+          {
+            "event": "name",
+            "kind": "signin",
+            "memory": {
+              "free": 169400944,
+              "peak": 7650576,
+              "capacity": 176160768,
+              "cache": 16739379
+            },
+            "paused": false,
+            "soundErrors": 0,
+            "ms": 38017
+          },
+          {
+            "event": "movie",
+            "kind": "other",
+            "memory": {
+              "free": 169604192,
+              "peak": 7796592,
+              "capacity": 176160768,
+              "cache": 16641359
+            },
+            "paused": false,
+            "soundErrors": 0,
+            "ms": 53126
+          },
+          {
+            "event": "tackroom",
+            "kind": "other",
+            "memory": {
+              "free": 162718352,
+              "peak": 14652000,
+              "capacity": 176160768,
+              "cache": 16777216
+            },
+            "paused": false,
+            "soundErrors": 0,
+            "ms": 116694
+          },
+          {
+            "event": "tackroom",
+            "kind": "other",
+            "memory": {
+              "free": 162718352,
+              "peak": 14652000,
+              "capacity": 176160768,
+              "cache": 16777216
+            },
+            "paused": false,
+            "soundErrors": 0,
+            "ms": 1441
+          },
+          {
+            "event": "map",
+            "kind": "other",
+            "memory": {
+              "free": 161701872,
+              "peak": 14652000,
+              "capacity": 176160768,
+              "cache": 16777216
+            },
+            "paused": false,
+            "soundErrors": 0,
+            "ms": 5796
+          },
+          {
+            "event": "trail",
+            "kind": "trail",
+            "speed": 8,
+            "memory": {
+              "free": 150844320,
+              "peak": 25359648,
+              "capacity": 176160768,
+              "cache": 16104370
+            },
+            "paused": false,
+            "soundErrors": 0,
+            "ms": 53916
+          },
+          {
+            "event": "faster",
+            "kind": "trail",
+            "speed": 9,
+            "memory": {
+              "free": 151632832,
+              "peak": 25359648,
+              "capacity": 176160768,
+              "cache": 15940246
+            },
+            "paused": false,
+            "soundErrors": 0,
+            "ms": 56900
+          },
+          {
+            "event": "slower",
+            "kind": "trail",
+            "speed": 8,
+            "memory": {
+              "free": 151776368,
+              "peak": 25359648,
+              "capacity": 176160768,
+              "cache": 16726678
+            },
+            "paused": false,
+            "soundErrors": 0,
+            "ms": 61015
+          },
+          {
+            "event": "stopped",
+            "kind": "stopped",
+            "speed": 8,
+            "memory": {
+              "free": 151136528,
+              "peak": 25359648,
+              "capacity": 176160768,
+              "cache": 16738513
+            },
+            "paused": false,
+            "soundErrors": 0,
+            "ms": 65743
+          },
+          {
+            "event": "full",
+            "kind": "trail",
+            "speed": 4,
+            "memory": {
+              "free": 151181200,
+              "peak": 25524560,
+              "capacity": 176160768,
+              "cache": 16515072
+            },
+            "paused": false,
+            "soundErrors": 0,
+            "ms": 80220
+          },
+          {
+            "event": "resized",
+            "kind": "trail",
+            "speed": 4,
+            "memory": {
+              "free": 151332400,
+              "peak": 25524560,
+              "capacity": 176160768,
+              "cache": 16515072
+            },
+            "paused": false,
+            "soundErrors": 0,
+            "ms": 84764
+          }
+        ]
+      },
+      "interruption": "CDP disconnected after tack. Reattached to the same live tab. Action clocks restart there. Times exclude this gap.",
+      "screenChecks": [
+        {
+          "name": "rotation",
+          "w": 980,
+          "h": 1895,
+          "dpr": 2
+        },
+        {
+          "name": "rotation",
+          "w": 800,
+          "h": 256,
+          "dpr": 2
+        },
+        {
+          "name": "reattached",
+          "reason": "page.screenshot: Target page, context or browser has been closed"
+        },
+        {
+          "name": "landscape",
+          "result": [
+            {
+              "id": "ride-button ride-faster",
+              "text": "↑ Sneller",
+              "w": 120,
+              "h": 44,
+              "inside": true,
+              "unobstructed": true
+            },
+            {
+              "id": "ride-button ride-slower",
+              "text": "↓ Langzamer",
+              "w": 120,
+              "h": 44,
+              "inside": true,
+              "unobstructed": true
+            },
+            {
+              "id": "ride-button ride-stop",
+              "text": "Stop",
+              "w": 120,
+              "h": 44,
+              "inside": true,
+              "unobstructed": true
+            },
+            {
+              "id": "ride-button ride-jump",
+              "text": "Spring",
+              "w": 120,
+              "h": 44,
+              "inside": true,
+              "unobstructed": true
+            },
+            {
+              "id": "ride-button ride-left",
+              "text": "←",
+              "w": 56.5,
+              "h": 44,
+              "inside": true,
+              "unobstructed": true
+            },
+            {
+              "id": "ride-button ride-right",
+              "text": "→",
+              "w": 56.5,
+              "h": 44,
+              "inside": true,
+              "unobstructed": true
+            },
+            {
+              "id": "b-full",
+              "text": "⛶",
+              "w": 44,
+              "h": 44,
+              "inside": true,
+              "unobstructed": true
+            },
+            {
+              "id": "b-settings",
+              "text": "⚙",
+              "w": 44,
+              "h": 44,
+              "inside": true,
+              "unobstructed": true
+            }
+          ]
+        },
+        {
+          "name": "rotation",
+          "w": 360,
+          "h": 696,
+          "dpr": 2
+        },
+        {
+          "name": "portrait",
+          "result": [
+            {
+              "id": "ride-button ride-faster",
+              "text": "↑ Sneller",
+              "w": 110,
+              "h": 48.875,
+              "inside": true,
+              "unobstructed": true
+            },
+            {
+              "id": "ride-button ride-slower",
+              "text": "↓ Langzamer",
+              "w": 110,
+              "h": 48.875,
+              "inside": true,
+              "unobstructed": true
+            },
+            {
+              "id": "ride-button ride-stop",
+              "text": "Stop",
+              "w": 110,
+              "h": 48.875,
+              "inside": true,
+              "unobstructed": true
+            },
+            {
+              "id": "ride-button ride-jump",
+              "text": "Spring",
+              "w": 110,
+              "h": 48.875,
+              "inside": true,
+              "unobstructed": true
+            },
+            {
+              "id": "ride-button ride-left",
+              "text": "←",
+              "w": 51.5,
+              "h": 48.875,
+              "inside": true,
+              "unobstructed": true
+            },
+            {
+              "id": "ride-button ride-right",
+              "text": "→",
+              "w": 51.5,
+              "h": 48.875,
+              "inside": true,
+              "unobstructed": true
+            },
+            {
+              "id": "b-full",
+              "text": "⛶",
+              "w": 44,
+              "h": 44,
+              "inside": true,
+              "unobstructed": true
+            },
+            {
+              "id": "b-settings",
+              "text": "⚙",
+              "w": 44,
+              "h": 44,
+              "inside": true,
+              "unobstructed": true
+            }
+          ]
+        },
+        {
+          "name": "rotation",
+          "w": 800,
+          "h": 256,
+          "dpr": 2
+        },
+        {
+          "name": "fullscreen",
+          "active": true
+        },
+        {
+          "name": "full",
+          "result": [
+            {
+              "id": "ride-button ride-faster",
+              "text": "↑ Sneller",
+              "w": 120,
+              "h": 46.796875,
+              "inside": true,
+              "unobstructed": true
+            },
+            {
+              "id": "ride-button ride-slower",
+              "text": "↓ Langzamer",
+              "w": 120,
+              "h": 46.796875,
+              "inside": true,
+              "unobstructed": true
+            },
+            {
+              "id": "ride-button ride-stop",
+              "text": "Stop",
+              "w": 120,
+              "h": 46.796875,
+              "inside": true,
+              "unobstructed": true
+            },
+            {
+              "id": "ride-button ride-jump",
+              "text": "Spring",
+              "w": 120,
+              "h": 46.796875,
+              "inside": true,
+              "unobstructed": true
+            },
+            {
+              "id": "ride-button ride-left",
+              "text": "←",
+              "w": 56.5,
+              "h": 46.796875,
+              "inside": true,
+              "unobstructed": true
+            },
+            {
+              "id": "ride-button ride-right",
+              "text": "→",
+              "w": 56.5,
+              "h": 46.796875,
+              "inside": true,
+              "unobstructed": true
+            },
+            {
+              "id": "b-full",
+              "text": "⛶",
+              "w": 44,
+              "h": 44,
+              "inside": true,
+              "unobstructed": true
+            },
+            {
+              "id": "b-settings",
+              "text": "⚙",
+              "w": 44,
+              "h": 44,
+              "inside": true,
+              "unobstructed": true
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -40,3 +40,44 @@ node tools/tests/limited-host-browser.mjs --root dist/barbiepaardrijclub --previ
 The previous directory is the preserved web export from 20261214T002038Z. To test only the current export use `--case clean` and `--case limit` separately. The comparison also runs `--case old` and `--case old-limit`. A public source build does not depend on these historical files.
 
 The simulator binds only to an ephemeral loopback port and accepts local directories. Never direct refusal tests at public servers. Each case uses a fresh browser profile. The server logs requests, returned intervals, response sizes and source-byte digests by phase in a JSON report. Limited runs exercise an HTTP 429 startup budget, HTTP 503 with a date during help, and a complete refusal with a numeric Retry-After at the transition out of sign-in. The test checks the retry UI and native save in IndexedDB. This focused test is separate from the HTTPS upgrade rehearsal for returning players and open tabs.
+
+## Android loading and input in 1.1.0
+
+The [Android runs](../evidence/release/1.1.0/android.json) used Dutch Chrome 124.0.6367.219 on a disposable Android 15 x86-64 emulator with a 720×1600 screen, 320 dpi and 2,560 MiB RAM. Two virtual CPUs shared a 150 ms execution budget in each 100 ms of host time. The quota covered the entire emulator, including Chrome workers. For example, the cold release measurement used 56.75 CPU seconds over 40.22 sampled seconds with 366 throttled intervals. The loopback server admitted 2,000,000 bytes per second across all responses, with 90 ms added per request. Worker requests used this server too.
+
+A fresh origin started each pair. The second launch kept Chrome's cache and profile. Times start at navigation and include all three logo skips and test input waits. The menu observation requires the rendered options screen and a settled transition. The name result requires the game to acknowledge a real touch on the name confirmation. Transfer counts include compressed responses and exclude HTTP headers.
+
+| Build and cache | Options | Last skip to options | Name accepted | Body bytes to name | Requests |
+|---|---:|---:|---:|---:|---:|
+| Uncompressed, cold | 34.67 s | 11.37 s | 47.23 s | 22,861,843 | 32 |
+| Uncompressed, warm | 28.08 s | 8.49 s | 41.21 s | 18,738,511 | 31 |
+| Compressed, cold | 34.98 s | 12.48 s | 46.95 s | 15,577,473 | 32 |
+| Compressed, warm | 26.83 s | 9.79 s | 41.52 s | 11,427,014 | 31 |
+| Release, cold | 31.36 s | 11.86 s | 43.13 s | 15,577,985 | 32 |
+| Release, warm | 25.53 s | 7.58 s | 37.85 s | 11,427,014 | 31 |
+
+The first two pairs use the same code and differ in pack encoding. Both reached the comparison endpoint. Later, the guest terminated the earlier uncompressed Chrome process with signal 9 for an undetermined reason. The first compressed attempt reached the tack room but its test missed the comb after the camera panned left. Both failures are retained. The final run includes the rider-label and slow-loading fixes. The driver now checks the entire observed comb area and waits for the menu to become visible. An ADB disconnect in the tack room required reattaching to the running release tab. The map timing starts after reconnection.
+
+The change saves about 7.3 MB through sign-in on both cold and warm starts. The paired elapsed times differ by less than a third of a second at name confirmation. With this workload and shared host, the measurements do not establish an elapsed-time speedup. Chrome revalidated eleven files with HTTP 304 but still read twenty ranges on the second launch. The final warm run took 62.07 seconds from the introduction skip through choosing the horse and reaching the tack room. Opening the map, choosing the first ride and confirming an increase in speed took 55.07 seconds, including 69 media reads and 44,201,164 transferred bytes. Those are still substantial waits on a slow phone. The interface displays a localized message during prolonged reads on an unchanged screen.
+
+The [compression comparison](../evidence/release/1.1.0/compression.json) includes raw copies, DEFLATE, gzip and Brotli on seven large representative parts. Decoding the complete part containing Dutch common.omt cost about 111 ms of local Node CPU for DEFLATE level 5. The game decodes independent blocks on demand. The part containing RabbitE.smk stayed uncompressed. The Android table measures end-to-end waits. Node timings and sampled emulator memory cannot isolate mobile decoder CPU or Chrome's private memory. The [allocator evidence](memory-1.1.0.md) covers the separate game heap.
+
+### Repeating the comparison
+
+Use an isolated emulator, its own ADB serial and a fresh port for each pair. The example uses a Chrome tab with first-run setup complete. Apply the CPU quota to the emulator process and its descendants. Use separate shells for the server and driver. For a baseline build use `BARBIE_RAW_PACKS=1 npm run build` and preserve that output before rebuilding with the default settings.
+
+```sh
+node tools/tests/slow-host.mjs dist/barbiepaardrijclub 8117 >requests.jsonl
+```
+
+```sh
+adb -s emulator-5588 reverse tcp:8117 tcp:8117
+adb -s emulator-5588 forward tcp:9311 localabstract:chrome_devtools_remote
+node tools/tests/android-loading.mjs emulator-5588 8117 temp_work/phone-run
+```
+
+Each request record contains the completion time and served bytes. Count requests ending between the recorded start and response timestamps in device.json. Compare load phases using the same profile conditions, language and route. Chrome needs access only to the loopback server.
+
+## Local request limit
+
+[Four browser cases](../evidence/release/1.1.0/limits.json) compare the previous website with this export on the loopback host. Each case used a separate profile. On the old build, ordinary startup took 56 requests. The limited case failed at the 40th request. The new build started in 33 requests and used 13 more for the next scene. In the limited case, temporary refusals affected startup, Help and later media. The localized retry control resumed the pending operation without discarding the rider or restarting the game. The test only imposed limits on the local server.

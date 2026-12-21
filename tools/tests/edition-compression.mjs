@@ -216,6 +216,14 @@ async function browser() {
     data.browser=ctx.browser()?.version() || await page.evaluate(()=>navigator.userAgent);
     page.on('pageerror',e=>errors.push(e.message));
     page.on('crash',()=>errors.push('Renderer crashed'));
+    // The name is acknowledged before the worker has fetched the spoken
+    // response. Finish that transfer before navigating to the next edition.
+    const active=new Set();
+    let lastNetwork=Date.now();
+    ctx.on('request',r=>{if(r.url().startsWith(site)) active.add(r);});
+    for (const event of ['requestfinished','requestfailed']) ctx.on(event,r=>{
+      if(active.delete(r)) lastNetwork=Date.now();
+    });
     ctx.on('requestfailed',r=>{if(r.url().startsWith(site)) errors.push(r.url()+' '+r.failure()?.errorText);});
     ctx.on('response',r=>{
       if(!/^https?:/.test(r.url())) return;
@@ -269,6 +277,12 @@ async function browser() {
       await page.waitForFunction(()=>window.__game.state().controls?.name==='Mira',null,{timeout:7500});
       visit.playToInputMs=Date.now()-play;
       visit.chooserAndNavigationMs=play-began;
+      await game.settle(1600);
+      const deadline=Date.now()+15000;
+      while(active.size || Date.now()-lastNetwork<900) {
+        assert(Date.now()<deadline,'media did not settle before language change');
+        await page.waitForTimeout(100);
+      }
       const state=await game.shot('input');
       assert(state.audio==='running' && state.soundFrames.some(n=>n>0));
       assert.deepEqual(errors,[]);

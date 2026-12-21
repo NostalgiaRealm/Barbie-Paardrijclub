@@ -14,7 +14,11 @@ await fs.mkdir(folder,{recursive:true});
 const url='http://localhost:'+port+'/barbiepaardrijclub/?debug';
 const browser=await chromium.connectOverCDP(endpoint);
 const context=browser.contexts()[0];
-const p=await context.newPage();
+// A host ADB restart can disconnect CDP without closing the browser tab.
+// Reattach only to the same disposable session, leaving game state untouched.
+const resume=process.env.BARBIE_ADB_RECONNECT==='1';
+const p=resume?context.pages().find(tab=>tab.url()===url):await context.newPage();
+assert(p,'No open game at the recorded URL');
 const cdp=await context.newCDPSession(p);
 const cmd=(...args)=>execFileSync('adb',['-s',serial,'shell',...args],{encoding:'utf8'}).trim();
 const original=cmd('settings','get','system','user_rotation');
@@ -75,56 +79,74 @@ async function targets(label) {
 try {
   p.setDefaultTimeout(45000);
   cmd('settings','put','system','accelerometer_rotation','0');
-  await turn(0);
-  for(const name of ['cold','warm']){
-    session={name,begin:at()};report.sessions.push(session);
-    await p.goto(url,{waitUntil:'load',timeout:60000});
-    assert(await p.evaluate(()=>crossOriginIsolated));
-    game=gameRoute(page,{out:folder,name:'Luna',prefix:name});
-    session.trace=game.trace;
-    session.play=at();
-    await hit('#play');
-    for(const n of ['Mattel','Human Code','Barbie Software']){
-      await game.skip(n);
-      mark('skipped '+n);
+  if(resume){
+    const interrupted=JSON.parse(await fs.readFile(path.join(folder,'device.json'),'utf8'));
+    assert(interrupted.url===url&&interrupted.sessions.at(-1)?.tack&&interrupted.status==='failed');
+    assert.equal(interrupted.chrome,report.chrome);
+    report.sessions=interrupted.sessions;
+    report.events=interrupted.events;
+    report.exceptions=interrupted.exceptions;
+    mark('reattached',{reason:interrupted.error.split('\n')[0]});
+    session=report.sessions.at(-1);
+    game=gameRoute(page,{out:folder,name:'Luna',prefix:'reconnected'});
+    session.continuation=game.trace;
+    await game.until('tack',{limit:10000});
+    await game.shot('tackroom');
+  } else {
+    await turn(0);
+    for(const name of ['cold','warm']){
+      session={name,begin:at()};report.sessions.push(session);
+      await p.goto(url,{waitUntil:'load',timeout:60000});
+      assert(await p.evaluate(()=>crossOriginIsolated));
+      game=gameRoute(page,{out:folder,name:'Luna',prefix:name});
+      session.trace=game.trace;
+      session.play=at();
+      await hit('#play');
+      for(const n of ['Mattel','Human Code','Barbie Software']){
+        await game.skip(n);
+        mark('skipped '+n);
+      }
+      session.lastSkip=at();
+      await game.until('preferences',{limit:80000});
+      session.preferences=at();
+      await game.shot('preferences');
+      for(let i=0;i<5;i++){
+        await game.tap(530,370);
+        if(await p.waitForFunction(()=>window.__game.state().controls?.kind==='signin',null,{timeout:8500}).catch(e=>{
+          if(e.name!=='TimeoutError')throw e;
+        }))break;
+      }
+      assert.equal((await game.state()).kind,'signin');
+      session.signin=at();
+      await wait(1100);await game.settle();
+      await game.shot('signin');
+      await game.tap(300,215);
+      const input=p.locator('.ride-text-panel input');
+      await input.waitFor({timeout:15000});
+      await input.fill('Luna');
+      await hit('.ride-text-confirm');
+      await p.waitForFunction(()=>window.__game.state().controls?.name==='Luna');
+      session.responded=at();
+      await game.settle();
+      await game.shot('name');
+      await save();
+      if(name==='cold')continue;
+      await turn(1);
+      await game.tap(440,450);
+      await p.waitForFunction(()=>window.__game.state().cutscene.scene?.name==='Introductie',null,{timeout:60000});
+      await game.shot('movie');
+      await game.skip('Introductie');session.movieSkip=at();
+      await game.until('stable',{limit:90000});session.stable=at();
+      await wait(1900);
+      await game.until('list',{press:[218,237],interval:4500});session.horse=at();
+      await game.tap(120,113,800);await game.settle();await game.tap(140,315);
+      await game.until('tack',{limit:90000});await wait(1500);await game.settle();
+      session.tack=at();await game.shot('tackroom');
     }
-    session.lastSkip=at();
-    await game.until('preferences',{limit:80000});
-    session.preferences=at();
-    await game.shot('preferences');
-    for(let i=0;i<5;i++){
-      await game.tap(530,370);
-      if(await p.waitForFunction(()=>window.__game.state().controls?.kind==='signin',null,{timeout:8500}).catch(e=>{
-        if(e.name!=='TimeoutError')throw e;
-      }))break;
-    }
-    assert.equal((await game.state()).kind,'signin');
-    session.signin=at();
-    await wait(1100);await game.settle();
-    await game.shot('signin');
-    await game.tap(300,215);
-    const input=p.locator('.ride-text-panel input');
-    await input.waitFor({timeout:15000});
-    await input.fill('Luna');
-    await hit('.ride-text-confirm');
-    await p.waitForFunction(()=>window.__game.state().controls?.name==='Luna');
-    session.responded=at();
-    await game.settle();
-    await game.shot('name');
-    await save();
-    if(name==='cold')continue;
-    await turn(1);
-    await game.tap(440,450);
-    await p.waitForFunction(()=>window.__game.state().cutscene.scene?.name==='Introductie',null,{timeout:60000});
-    await game.shot('movie');
-    await game.skip('Introductie');session.movieSkip=at();
-    await game.until('stable',{limit:90000});session.stable=at();
-    await wait(1900);
-    await game.until('list',{press:[218,237],interval:4500});session.horse=at();
-    await game.tap(120,113,800);await game.settle();await game.tap(140,315);
-    await game.until('tack',{limit:90000});await wait(1500);await game.settle();
-    session.tack=at();await game.shot('tackroom');
-    await game.tap(402,449,2000);await game.settle();
+  }
+  {
+    session.map=at();
+    await game.tap(402,449,2000);await game.settle();await game.shot('map');
     await game.tap(442,299,2600);await game.settle();
     if((await game.state()).kind!=='trail')await game.tap(631,179);
     await p.waitForFunction(()=>window.__game.state().controls?.kind==='trail',null,{timeout:65000});
@@ -158,7 +180,9 @@ try {
   process.exitCode=1;
 } finally {
   await save();
-  cmd('settings','put','system','user_rotation',original);
-  cmd('settings','put','system','accelerometer_rotation',sensor);
+  try {
+    cmd('settings','put','system','user_rotation',original);
+    cmd('settings','put','system','accelerometer_rotation',sensor);
+  } catch(e) {console.error(e.message);process.exitCode=1;}
   await p.close();await browser.close();
 }

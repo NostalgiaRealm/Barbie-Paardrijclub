@@ -87,11 +87,20 @@ async function observeCDP(page, output, phase, errors, closing) {
       case 'Network.requestWillBeSentExtraInfo': r.sent=conditional(event.headers);break;
       case 'Network.requestServedFromCache': r.cached=true;break;
       case 'Network.responseReceived':
+        // A blob worker can make its first request before a second CDP
+        // session sees requestWillBeSent. Preserve the actual response URL
+        // so the larger inspector buffer can still read the complete Wasm.
+        if (r.path===undefined && event.response.url.startsWith(site)) {
+          r.source=session?'worker':'page';
+          r.path=relative(event.response.url);
+          r.request=r.sent||conditional(event.response.requestHeaders||{});
+          r.lateRequestObserver=true;
+        }
         r.disk=event.response.fromDiskCache??false;
         r.status=event.response.status;
         r.response=validator(event.response.headers);
         r.protocol=event.response.protocol;
-        if(session && closing() && r.status===206) {
+        if(session && ((closing() && r.status===206) || r.path?.endsWith('.wasm'))) {
           // Read the already-delivered part and stream subsequent chunks.
           // This second passive observer survives the race between the last
           // XHR and termination of the game's worker. Keep only the digest.
@@ -139,7 +148,10 @@ async function observeCDP(page, output, phase, errors, closing) {
   for(const name of events) cdp.on('Network.'+name,e=>consume('','Network.'+name,e));
   cdp.on('Target.attachedToTarget',({sessionId,targetInfo})=>{
     if(targetInfo.type!=='worker') return;
-    workerCommand(sessionId,'Network.enable',networkOptions).catch(e=>errors.push('Worker network observer: '+e.message));
+    workerCommand(sessionId,'Network.enable',networkOptions)
+      .catch(e=>errors.push('Worker network observer: '+e.message))
+      .finally(()=>workerCommand(sessionId,'Runtime.runIfWaitingForDebugger')
+        .catch(e=>errors.push('Could not resume observed worker: '+e.message)));
   });
   cdp.on('Target.detachedFromTarget',({sessionId})=>{
     for (const [id,command] of pending) if(command.sessionId===sessionId) {
@@ -157,7 +169,7 @@ async function observeCDP(page, output, phase, errors, closing) {
     } else if (method.startsWith('Network.') && params.requestId) consume(sessionId,method,params);
   });
   await cdp.send('Network.enable',networkOptions);
-  await cdp.send('Target.setAutoAttach',{autoAttach:true,waitForDebuggerOnStart:false,
+  await cdp.send('Target.setAutoAttach',{autoAttach:true,waitForDebuggerOnStart:true,
     flatten:false,filter:[{type:'worker'},{exclude:true}]});
   return finished;
 }
@@ -245,7 +257,15 @@ export async function watch(page,{builds,out,phase,latest,stage}) {
         if(!path.endsWith('.wasm')) throw e;
         // Worker and page observers can see the final event in either order.
         await new Promise(resolve=>setTimeout(resolve,300));
-        const other = await wire.find(r=>r.path===path)?.wasmBody;
+        const row = wire.find(r=>r.path===path);
+        const other = await row?.wasmBody;
+        if(!other?.length && row?.decoded===span.length) {
+          const capture=await row.streamed;
+          if(capture?.length===span.length) {
+            record.proof='completed CDP load and streamed browser SHA-256';
+            return capture;
+          }
+        }
         if(!other?.length) throw e;
         return other;
       }),request.sizes(),file.read(span.start,span.length)]);

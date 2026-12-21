@@ -1,0 +1,569 @@
+{
+  "mode": "sizes",
+  "node": "v24.13.1",
+  "platform": "linux",
+  "status": "passed",
+  "inputs": {
+    "nl": {
+      "manifest": "game/files.json",
+      "sha256": "5889576e9907aa6b7e5bcf4f37cad58a923e449fa2324c4b0e9093fb859802d6",
+      "bytes": 319651
+    },
+    "en": {
+      "manifest": "game/files.en.json",
+      "sha256": "d5fe629a619fbc9df0ac333aa9fe3ae7814a26b9f84e9c8870c13d331f81df24",
+      "bytes": 400772
+    },
+    "fr": {
+      "manifest": "game/files.fr.json",
+      "sha256": "be3027ebc505ee1a6f50fb745605bd943365d4ab4b378895f3239a10b2c3dfd4",
+      "bytes": 427302
+    },
+    "es": {
+      "manifest": "game/files.es.json",
+      "sha256": "3a485d8d05af080535f99e9ad8710b21a80ee691b83231ac131b799e3a370f82",
+      "bytes": 443442
+    }
+  },
+  "editions": {
+    "nl": {
+      "discBytes": 606607796,
+      "independentBytes": 589620570,
+      "additionalBytes": 589620570,
+      "reusedBytes": 0,
+      "wholeDuplicates": 0,
+      "files": 381
+    },
+    "en": {
+      "discBytes": 625533579,
+      "independentBytes": 608615091,
+      "additionalBytes": 102926603,
+      "reusedBytes": 505688488,
+      "wholeDuplicates": 417213170,
+      "files": 412
+    },
+    "fr": {
+      "discBytes": 603585547,
+      "independentBytes": 587221196,
+      "additionalBytes": 81443679,
+      "reusedBytes": 505777517,
+      "wholeDuplicates": 416904892,
+      "files": 381
+    },
+    "es": {
+      "discBytes": 613188175,
+      "independentBytes": 596325873,
+      "additionalBytes": 92671751,
+      "reusedBytes": 503654122,
+      "wholeDuplicates": 416904892,
+      "files": 381
+    }
+  },
+  "sharing": {
+    "scope": "Disc resources only, uncompressed. Each original path counted once per disc. Excludes aliases, listed-only executables, runtime and catalogues. Independent store estimate retains intra-edition deduplication.",
+    "order": [
+      "nl",
+      "en",
+      "fr",
+      "es"
+    ],
+    "discBytes": 2448915097,
+    "packs": 54,
+    "sharedBytes": 866662603,
+    "separateStoresEstimate": 2381782730,
+    "crossEditionSavings": 1515120127,
+    "crossEditionPercent": 63.613,
+    "wholeFileSavings": 1251022954,
+    "extraSegmentSavings": 331229540,
+    "totalSavings": 1582252494,
+    "totalPercent": 64.61,
+    "exportedBytes": 736236254,
+    "compressionSavings": 130426349,
+    "compressionPercent": 15.049,
+    "compressedBlocks": 1223,
+    "totalBlocks": 3325,
+    "largestPacks": [
+      {
+        "url": "data/7fed6b5ba5c40f5de31d37feec38fe1ad67a6729377d523353f095659075527e.bin",
+        "size": 16777216
+      },
+      {
+        "url": "data/97db38c778047afabfc8316ee75ea9a55a9a5aa76744a3663b227c1e46b79456.bin",
+        "size": 16777216
+      },
+      {
+        "url": "data/43e666f4c746cd51f613b6814bc6711375a670be656554cef34a33902b64720a.bin",
+        "size": 16777216
+      }
+    ]
+  },
+  "compression": {
+    "block": 262144,
+    "all": false,
+    "cpu": "AMD Ryzen 9 5950X 16-Core Processor",
+    "scope": "Whole physical packs containing each named file’s largest span. Independent 256 KiB blocks. Raw decode is a copy. Timings are local Node CPU and elapsed milliseconds. No archive index, network, browser or installer costs.",
+    "packs": [
+      {
+        "url": "data/51e3eb3b6fd3661e294d46cec28dc38e3a7d5cea3689f483ee6fa87677dfdd9a.bin",
+        "source": "nl/common.omt",
+        "bytes": 16739379,
+        "exportedBytes": 10058003,
+        "blocks": 64,
+        "formats": {
+          "deflate5": {
+            "bytes": 10058003,
+            "encodeMs": 946.113996,
+            "encodeCPU": 942.638,
+            "decodeMs": 108.26634899999794,
+            "decodeCPU": 110.624,
+            "maxDecodeMs": 2.8231989999999314,
+            "largestBlock": 230089,
+            "percentSaved": 39.914
+          },
+          "raw": {
+            "bytes": 16739379,
+            "encodeMs": 0.2681089999989581,
+            "encodeCPU": 0.39600000000000013,
+            "decodeMs": 4.389912000000095,
+            "decodeCPU": 12.711999999999996,
+            "maxDecodeMs": 0.2143790000000081,
+            "largestBlock": 262144,
+            "percentSaved": 0
+          },
+          "gzip1": {
+            "bytes": 10370719,
+            "encodeMs": 220.70398899999964,
+            "encodeCPU": 221.85699999999994,
+            "decodeMs": 40.44900600000119,
+            "decodeCPU": 43.821,
+            "maxDecodeMs": 1.994220999999925,
+            "largestBlock": 229254,
+            "percentSaved": 38.046
+          },
+          "gzip5": {
+            "bytes": 10000783,
+            "encodeMs": 356.7667090000009,
+            "encodeCPU": 356.844,
+            "decodeMs": 44.33003699999995,
+            "decodeCPU": 44.06100000000001,
+            "maxDecodeMs": 4.487281000000166,
+            "largestBlock": 228550,
+            "percentSaved": 40.256
+          },
+          "brotli4": {
+            "bytes": 9876631,
+            "encodeMs": 203.0082250000014,
+            "encodeCPU": 201.15699999999995,
+            "decodeMs": 50.28067200000214,
+            "decodeCPU": 56.502,
+            "maxDecodeMs": 1.419014000000061,
+            "largestBlock": 227146,
+            "percentSaved": 40.998
+          }
+        }
+      },
+      {
+        "url": "data/299e2bf15197ebde58b3b6a9a80a8fe4780a231c56e39298c4921c05a5c48853.bin",
+        "source": "nl/preferences.omt",
+        "bytes": 16755391,
+        "exportedBytes": 12026025,
+        "blocks": 64,
+        "formats": {
+          "deflate5": {
+            "bytes": 12026025,
+            "encodeMs": 693.4812019999999,
+            "encodeCPU": 688.659,
+            "decodeMs": 76.55461699999887,
+            "decodeCPU": 86.93600000000002,
+            "maxDecodeMs": 2.417109999999866,
+            "largestBlock": 262144,
+            "percentSaved": 28.226
+          },
+          "raw": {
+            "bytes": 16755391,
+            "encodeMs": 0.011219999999866559,
+            "encodeCPU": 0.05400000000000004,
+            "decodeMs": 1.5552440000005845,
+            "decodeCPU": 1.595,
+            "maxDecodeMs": 0.036160000000108994,
+            "largestBlock": 262144,
+            "percentSaved": 0
+          },
+          "gzip1": {
+            "bytes": 12088235,
+            "encodeMs": 231.06372299999975,
+            "encodeCPU": 249.764,
+            "decodeMs": 37.26953300000014,
+            "decodeCPU": 40.842999999999996,
+            "maxDecodeMs": 0.9332760000002054,
+            "largestBlock": 262242,
+            "percentSaved": 27.855
+          },
+          "gzip5": {
+            "bytes": 11870439,
+            "encodeMs": 348.8430139999982,
+            "encodeCPU": 344.22999999999996,
+            "decodeMs": 37.81729799999994,
+            "decodeCPU": 37.946,
+            "maxDecodeMs": 1.1214649999997164,
+            "largestBlock": 262242,
+            "percentSaved": 29.155
+          },
+          "brotli4": {
+            "bytes": 11744180,
+            "encodeMs": 190.25704099999894,
+            "encodeCPU": 195.858,
+            "decodeMs": 42.418964999998934,
+            "decodeCPU": 44.28400000000001,
+            "maxDecodeMs": 1.2573849999998856,
+            "largestBlock": 262149,
+            "percentSaved": 29.908
+          }
+        }
+      },
+      {
+        "url": "data/62e4a7bd968843fe7f639c416dccd8f5451cb52d2cece80ce89899140bf842b0.bin",
+        "source": "nl/signin.omt",
+        "bytes": 15840957,
+        "exportedBytes": 11417737,
+        "blocks": 61,
+        "formats": {
+          "deflate5": {
+            "bytes": 11417737,
+            "encodeMs": 605.8021689999996,
+            "encodeCPU": 591.527,
+            "decodeMs": 54.449985000002926,
+            "decodeCPU": 63.72000000000002,
+            "maxDecodeMs": 2.2413409999999203,
+            "largestBlock": 262144,
+            "percentSaved": 27.923
+          },
+          "raw": {
+            "bytes": 15840957,
+            "encodeMs": 0.7928969999993569,
+            "encodeCPU": 0.9940000000000001,
+            "decodeMs": 1.4717639999980747,
+            "decodeCPU": 3.3229999999999986,
+            "maxDecodeMs": 0.03600000000005821,
+            "largestBlock": 262144,
+            "percentSaved": 0
+          },
+          "gzip1": {
+            "bytes": 11570228,
+            "encodeMs": 216.60773799999697,
+            "encodeCPU": 205.68699999999998,
+            "decodeMs": 28.307464999996228,
+            "decodeCPU": 28.297999999999995,
+            "maxDecodeMs": 0.8456169999999474,
+            "largestBlock": 262242,
+            "percentSaved": 26.96
+          },
+          "gzip5": {
+            "bytes": 11341335,
+            "encodeMs": 262.5457640000004,
+            "encodeCPU": 269.7699999999999,
+            "decodeMs": 27.94209199999659,
+            "decodeCPU": 29.721999999999998,
+            "maxDecodeMs": 0.9093360000006214,
+            "largestBlock": 262242,
+            "percentSaved": 28.405
+          },
+          "brotli4": {
+            "bytes": 11190978,
+            "encodeMs": 122.55207999999766,
+            "encodeCPU": 123.41300000000001,
+            "decodeMs": 32.855508999998165,
+            "decodeCPU": 32.97899999999999,
+            "maxDecodeMs": 0.9589069999992716,
+            "largestBlock": 262149,
+            "percentSaved": 29.354
+          }
+        }
+      },
+      {
+        "url": "data/97db38c778047afabfc8316ee75ea9a55a9a5aa76744a3663b227c1e46b79456.bin",
+        "source": "nl/RabbitE.smk",
+        "bytes": 16777216,
+        "exportedBytes": 16777216,
+        "blocks": 64,
+        "formats": {
+          "deflate5": {
+            "bytes": 16777216,
+            "encodeMs": 488.55292199999985,
+            "encodeCPU": 470.756,
+            "decodeMs": 2.024522999999135,
+            "decodeCPU": 2.0779999999999985,
+            "maxDecodeMs": 0.11185999999997875,
+            "largestBlock": 262144,
+            "percentSaved": 0
+          },
+          "raw": {
+            "bytes": 16777216,
+            "encodeMs": 0.010230000006231421,
+            "encodeCPU": 0.05400000000000004,
+            "decodeMs": 1.6973030000026483,
+            "decodeCPU": 1.732,
+            "maxDecodeMs": 0.037729000000581436,
+            "largestBlock": 262144,
+            "percentSaved": 0
+          },
+          "gzip1": {
+            "bytes": 16783488,
+            "encodeMs": 259.53955399999813,
+            "encodeCPU": 267.72799999999995,
+            "decodeMs": 8.509233000001586,
+            "decodeCPU": 8.696999999999997,
+            "maxDecodeMs": 0.631706999999551,
+            "largestBlock": 262242,
+            "percentSaved": -0.037
+          },
+          "gzip5": {
+            "bytes": 16783488,
+            "encodeMs": 257.02751100000387,
+            "encodeCPU": 266.91799999999995,
+            "decodeMs": 6.3492989999977,
+            "decodeCPU": 6.383000000000001,
+            "maxDecodeMs": 0.19525900000007823,
+            "largestBlock": 262242,
+            "percentSaved": -0.037
+          },
+          "brotli4": {
+            "bytes": 16777536,
+            "encodeMs": 23.144601000002694,
+            "encodeCPU": 33.72999999999999,
+            "decodeMs": 2.856000999999196,
+            "decodeCPU": 3.1149999999999998,
+            "maxDecodeMs": 0.1602389999998195,
+            "largestBlock": 262149,
+            "percentSaved": -0.002
+          }
+        }
+      },
+      {
+        "url": "data/acfb1a56e39c6e018619381428d810304d77865ead6ab469c469c23ff7d88683.bin",
+        "source": "en/Intro.smk",
+        "bytes": 16759055,
+        "exportedBytes": 16527324,
+        "blocks": 64,
+        "formats": {
+          "deflate5": {
+            "bytes": 16527324,
+            "encodeMs": 512.0049849999996,
+            "encodeCPU": 493.503,
+            "decodeMs": 3.824144999993223,
+            "decodeCPU": 11.562999999999999,
+            "maxDecodeMs": 1.3334749999994528,
+            "largestBlock": 262144,
+            "percentSaved": 1.383
+          },
+          "raw": {
+            "bytes": 16759055,
+            "encodeMs": 0.013350000004720641,
+            "encodeCPU": 1.127999999999999,
+            "decodeMs": 1.444404999998369,
+            "decodeCPU": 3.4340000000000006,
+            "maxDecodeMs": 0.03773000000001048,
+            "largestBlock": 262144,
+            "percentSaved": 0
+          },
+          "gzip1": {
+            "bytes": 16472170,
+            "encodeMs": 268.6509449999967,
+            "encodeCPU": 271.3699999999999,
+            "decodeMs": 24.92116399999486,
+            "decodeCPU": 25.144999999999992,
+            "maxDecodeMs": 0.7677279999998063,
+            "largestBlock": 262242,
+            "percentSaved": 1.712
+          },
+          "gzip5": {
+            "bytes": 16452143,
+            "encodeMs": 279.0828150000016,
+            "encodeCPU": 288.24499999999995,
+            "decodeMs": 24.711754999999357,
+            "decodeCPU": 24.712,
+            "maxDecodeMs": 0.6975670000001628,
+            "largestBlock": 262242,
+            "percentSaved": 1.831
+          },
+          "brotli4": {
+            "bytes": 16510506,
+            "encodeMs": 57.28409500000089,
+            "encodeCPU": 47.038,
+            "decodeMs": 5.876055000002452,
+            "decodeCPU": 6.064000000000003,
+            "maxDecodeMs": 0.7658970000002228,
+            "largestBlock": 262149,
+            "percentSaved": 1.483
+          }
+        }
+      },
+      {
+        "url": "data/2eb57d93e9f94c6037d661ade8eab0998812c1499df3e809c28523564b54612d.bin",
+        "source": "fr/signin.omt",
+        "bytes": 16744378,
+        "exportedBytes": 8809749,
+        "blocks": 64,
+        "formats": {
+          "deflate5": {
+            "bytes": 8809749,
+            "encodeMs": 706.2873639999998,
+            "encodeCPU": 708.149,
+            "decodeMs": 101.65609899999436,
+            "decodeCPU": 100.50000000000007,
+            "maxDecodeMs": 2.8845799999999144,
+            "largestBlock": 225456,
+            "percentSaved": 47.387
+          },
+          "raw": {
+            "bytes": 16744378,
+            "encodeMs": 0.0160500000056345,
+            "encodeCPU": 0.08100000000000006,
+            "decodeMs": 1.9224640000011277,
+            "decodeCPU": 2.242999999999999,
+            "maxDecodeMs": 0.23380899999938265,
+            "largestBlock": 262144,
+            "percentSaved": 0
+          },
+          "gzip1": {
+            "bytes": 9251199,
+            "encodeMs": 188.82215299999734,
+            "encodeCPU": 182.91999999999993,
+            "decodeMs": 34.59484099999827,
+            "decodeCPU": 35.196999999999996,
+            "maxDecodeMs": 1.3573649999998452,
+            "largestBlock": 224993,
+            "percentSaved": 44.75
+          },
+          "gzip5": {
+            "bytes": 8776626,
+            "encodeMs": 329.4310000000023,
+            "encodeCPU": 327.90999999999997,
+            "decodeMs": 34.232424000007086,
+            "decodeCPU": 34.663000000000004,
+            "maxDecodeMs": 0.7496069999997417,
+            "largestBlock": 223489,
+            "percentSaved": 47.585
+          },
+          "brotli4": {
+            "bytes": 8398566,
+            "encodeMs": 176.17764899998838,
+            "encodeCPU": 185.09699999999998,
+            "decodeMs": 47.17656100000022,
+            "decodeCPU": 52.41199999999999,
+            "maxDecodeMs": 1.557754000001296,
+            "largestBlock": 210569,
+            "percentSaved": 49.842
+          }
+        }
+      },
+      {
+        "url": "data/44b92ed92621a4b026f748e516fe7f9eeb2172b9e8499457bd9bfbd34ed48b1d.bin",
+        "source": "es/common.omt",
+        "bytes": 16733627,
+        "exportedBytes": 9452164,
+        "blocks": 64,
+        "formats": {
+          "deflate5": {
+            "bytes": 9452164,
+            "encodeMs": 723.2499799999987,
+            "encodeCPU": 723.158,
+            "decodeMs": 106.74778800000422,
+            "decodeCPU": 113.85299999999998,
+            "maxDecodeMs": 3.063888999999108,
+            "largestBlock": 235303,
+            "percentSaved": 43.514
+          },
+          "raw": {
+            "bytes": 16733627,
+            "encodeMs": 0.030090000003838213,
+            "encodeCPU": 0.07300000000000004,
+            "decodeMs": 1.388396999993347,
+            "decodeCPU": 1.4419999999999997,
+            "maxDecodeMs": 0.027019999999538413,
+            "largestBlock": 262144,
+            "percentSaved": 0
+          },
+          "gzip1": {
+            "bytes": 9874787,
+            "encodeMs": 223.31269499999325,
+            "encodeCPU": 209.152,
+            "decodeMs": 40.10828400000901,
+            "decodeCPU": 46.043000000000006,
+            "maxDecodeMs": 2.0232519999990473,
+            "largestBlock": 236599,
+            "percentSaved": 40.988
+          },
+          "gzip5": {
+            "bytes": 9414497,
+            "encodeMs": 329.359304000016,
+            "encodeCPU": 328.39099999999996,
+            "decodeMs": 36.335792000003494,
+            "decodeCPU": 37.622,
+            "maxDecodeMs": 1.457314999999653,
+            "largestBlock": 235638,
+            "percentSaved": 43.739
+          },
+          "brotli4": {
+            "bytes": 9116974,
+            "encodeMs": 185.7542420000009,
+            "encodeCPU": 189.42000000000004,
+            "decodeMs": 47.68782800000008,
+            "decodeCPU": 53.55199999999999,
+            "maxDecodeMs": 0.9149760000000242,
+            "largestBlock": 235094,
+            "percentSaved": 45.517
+          }
+        }
+      }
+    ],
+    "totals": {
+      "deflate5": {
+        "bytes": 85068218,
+        "percentSaved": 26.886,
+        "encodeMs": 4675.4926179999975,
+        "encodeCPU": 4618.39,
+        "decodeMs": 453.5235059999907,
+        "decodeCPU": 489.274,
+        "maxDecodeMs": 3.063888999999108
+      },
+      "raw": {
+        "bytes": 116350003,
+        "percentSaved": 0,
+        "encodeMs": 1.1419460000186064,
+        "encodeCPU": 2.7799999999999994,
+        "decodeMs": 13.869488999994246,
+        "decodeCPU": 26.480999999999995,
+        "maxDecodeMs": 0.23380899999938265
+      },
+      "gzip1": {
+        "bytes": 86410826,
+        "percentSaved": 25.732,
+        "encodeMs": 1608.7007969999818,
+        "encodeCPU": 1608.4779999999998,
+        "decodeMs": 214.15952600000128,
+        "decodeCPU": 228.04399999999998,
+        "maxDecodeMs": 2.0232519999990473
+      },
+      "gzip5": {
+        "bytes": 84639311,
+        "percentSaved": 27.255,
+        "encodeMs": 2163.0561170000233,
+        "encodeCPU": 2182.3079999999995,
+        "decodeMs": 211.7186970000041,
+        "decodeCPU": 215.10899999999998,
+        "maxDecodeMs": 4.487281000000166
+      },
+      "brotli4": {
+        "bytes": 83615371,
+        "percentSaved": 28.135,
+        "encodeMs": 958.1779329999908,
+        "encodeCPU": 975.7130000000001,
+        "decodeMs": 229.1515910000012,
+        "decodeCPU": 248.908,
+        "maxDecodeMs": 1.557754000001296
+      }
+    },
+    "processPeakRSSKiB": 279508
+  }
+}
