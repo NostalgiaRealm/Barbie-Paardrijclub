@@ -585,7 +585,6 @@ function ensureAudio() {
 }
 function applyVolume() {
   if (master) master.gain.value = ui.mute ? 0 : ui.volume / 100;
-  $('b-mute').textContent = ui.mute ? '🔇' : '🔊';
   $('b-mute').setAttribute('aria-pressed', String(ui.mute));
 }
 function directSoundError(message) {

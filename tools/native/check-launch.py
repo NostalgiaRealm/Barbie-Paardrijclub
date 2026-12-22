@@ -35,6 +35,19 @@ def visible_launcher(capture, env, log):
         return None
 
     expected = ['Barbie', 'Nederlands', 'English', 'Spelen']
+    # A pass for the 1280x960 Xvfb desktop at the default window size.
+    # Restrict line recognition to the title, two plates and Play so the
+    # stable beams don't get read as characters next to the button labels.
+    boxes = ['186x80+394+176', '192x38+157+554', '172x38+397+555', '210x48+534+726']
+    for label, box in zip(expected, boxes):
+        text = sp.check_output(['tesseract', 'stdin', 'stdout', '-l', 'eng', '--psm', '7'],
+                               input=raster('-crop', box, '+repage', '-colorspace', 'Gray', '-resize', '180%', 'png:-'),
+                               env=env, stderr=log)
+        log.write(text)
+        if label.casefold() not in text.decode().casefold():
+            break
+    else:
+        return dict(visibleLabels=expected, sampledColors=colors, lastOCRPass='individual lines')
     # On a textured background the sparse-text pass can miss a label.
     # Separate dark and light lettering on the *same* captured frame.
     # Never combine evidence from different phases of the launch.

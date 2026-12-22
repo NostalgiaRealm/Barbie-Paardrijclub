@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "version": "1.1.0",
+  "arch": "x64",
+  "installer": "Barbie-Paardrijclub-1.1.0-win-x64.exe",
+  "installerSha256": "bc4382e2190da9843331fc43e7b72d2b74c2ebd1e6c1d19fe67fb4798158a089",
+  "nsisCrc32": "6214405a",
+  "installer7zTest": "passed",
+  "embeddedPath": "$PLUGINSDIR/app-64.7z",
+  "embeddedSha256": "37ea7337a812ef733cf112336a0467170609bde6be5e3e4d35167f109b61281c",
+  "embeddedExtraction": "passed",
+  "portable": "Barbie-Paardrijclub-1.1.0-win-x64.zip",
+  "portableSha256": "8002c3cc9f1b115f2882658c1362a0720fab97f96363b85acf1835dc9efd1934",
+  "identicalPayloadFiles": 149,
+  "installerOnly": {
+    "path": "resources/elevate.exe",
+    "sha256": "9b1fbf0c11c520ae714af8aa9af12cfd48503eedecd7398d8992ee94d1b4dc37",
+    "matchesBuilderHelper": true
+  },
+  "executableSha256": "b95ace61b5203f6b21b8d7c2345a0e7bc0341b20d6b2b91b0f7f010789ff265e",
+  "defaultIconsMatch": true,
+  "runtime": {
+    "files": 76,
+    "bytes": 765908810,
+    "treeSha256": "89464498fe2bb6e38380b262673b5c5a620d9419de76f675988eab697007437b",
+    "editions": [
+      "nl",
+      "en",
+      "fr",
+      "es"
+    ],
+    "manifestSha256": "da82a315676bcef91291e048d181a672c1d8c8328bd4f60f7b78c3e4d16840f0"
+  },
+  "asarSha256": "2ca60953ac58681d07b048f435e88f6f98f33c74e8d83d4231e687b769fa62f8",
+  "scope": "Static checks of both packages, versions and original icon resources."
+}

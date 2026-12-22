@@ -20,12 +20,7 @@ Steps 1–7 record the completed original browser/icon releases and desktop vers
 
 ## Version 1.1.0
 
-The active goal covers the four supplied languages, public source builds, self-hosting, controls, print, download recovery, save continuity, package verification and publication on both repositories and the website. Use [the test and difference record](docs/functional-parity.md). The user waived the FPS benchmark for this game. Preserve original timing.
-
-1. Prepare and compare the four disc inventories, native programs, OMT scripts and media. Verify shared parts against every source file.
-2. Build from public inputs. Check the browser and desktop changes, gameplay, audio, saves, memory and loading.
-3. Rehearse the HTTPS switch and limited server. Check off-platform build limitations explicitly.
-4. Commit, verify clean source and personal packaging on both hosts, publish 1.1.0 and verify all downloads and the website switch.
+**Complete.** [The website and both public releases](evidence/release/1.1.0/r3/publication.json) use the stable language chooser from `v1.1.0` at `18a0cfbd`. The two independent public source builds, separate hosting check and all sixteen signed-out download checks passed. The [test record](docs/functional-parity.md) describes the tested gameplay, limitations and the Wine speaker icon correction on main. The owner waived the FPS benchmark. Preserve original timing.
 
 ## Current findings
 
@@ -64,4 +59,4 @@ The completed browser DirectSound reader runs in an AudioWorklet, using a shared
 
 The four editions reached the yard on Chromium. The first Dutch race, trail, grooming and bulletin-board routes passed through save and relaunch. Both Firefox print jobs fit one sheet and passed color and recovery checks. A repeated visit exposed a scene-palette leak. The [memory guide](docs/memory-1.1.0.md) describes the fix and the six returns with unchanged heap use.
 
-The [verification record](docs/functional-parity.md) includes both HTTPS cases, language switching, touch exit and limited-host checks. The release manifest is bound to the [tested export](evidence/release/1.1.0/checks.json). Post-tag evidence belongs on main so that the original source tag remains immutable.
+The [verification record](docs/functional-parity.md) includes both HTTPS cases, language switching, touch exit and limited-host checks. The [final deployment checks](evidence/release/1.1.0/r3/final-gates.json) identify the exact tested export. Rebuild that export from the published tag. Main includes the subsequent test evidence and the font-independent speaker icon.

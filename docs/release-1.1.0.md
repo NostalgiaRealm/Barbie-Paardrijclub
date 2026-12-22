@@ -28,3 +28,11 @@ The [test record](functional-parity.md) covers the selected activity, regression
 The first 1.1.0 web deployment was `20261221T222221Z`. The controls update `20261221T235025Z` is the [rollback target](hosting.md) for the stable language chooser. The new website retains the earlier URLs for players with the game open. Desktop version 1.0.4 predates the website's print correction.
 
 Both [staged upgrades](functional-parity.md#website-upgrade) passed. See the [post-tag test record](https://github.com/NostalgiaRealm/Barbie-Paardrijclub/blob/main/docs/functional-parity.md) for the public checkouts, package checks and live deployment.
+
+### Published build and checks
+
+The [public website](https://games.nostalgiarealm.com/barbiepaardrijclub/) serves the stable chooser at `20261222T004735Z`. The [live upgrade](../evidence/release/1.1.0/r3/live.json) retained settings and progress, including the player left in the tack room. The [desktop record](functional-parity.md#desktop-checks-on-the-final-110-tag) covers Linux startup with speech in every language, Linux printing to PDF, fresh Wine launches of the Windows installer and portable ZIP and both macOS archive checks. Wine recovered from graphics process restarts. Windows and macOS hardware runs, physical phones and physical printers remain untested.
+
+The prepared tag moved before publication to include the installer fix, interface corrections and stable chooser. The published `v1.1.0` source commit is `18a0cfbdcf2eb0ba2fd5547efcc4f59a15b70ad7`. Check the commit if you downloaded an early source snapshot. The [public source check](../evidence/release/1.1.0/r3/public-source.json) compares both clones, both source archives and the separately hosted game.
+
+Each host served six packages, `SHA256SUMS.txt` and `release-manifest.json`. All eight signed-out downloads on each host matched the local hashes. The [download record](../evidence/release/1.1.0/r3/publication.json) lists the exact URLs, byte counts and SHA-256 values. On Wine systems without an emoji font, 1.1.0 can show a box for the speaker. Main includes a [tested source correction](functional-parity.md#speaker-icon-on-main-after-the-110-tag) for subsequent builds.

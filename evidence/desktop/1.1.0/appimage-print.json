@@ -1,0 +1,103 @@
+{
+  "artifact": "Barbie-Paardrijclub-1.1.0-linux-x86_64.AppImage",
+  "artifactSha256": "30524c12d25fe37e523f40342302a70699e4c5585f13fb219cbdd9b8afe78032",
+  "version": "1.1.0",
+  "status": "passed",
+  "executable": "Barbie-Paardrijclub-1.1.0-linux-x86_64.AppImage",
+  "sha256": "30524c12d25fe37e523f40342302a70699e4c5585f13fb219cbdd9b8afe78032",
+  "source": false,
+  "started": "2026-12-22T00:59:33.902Z",
+  "printing": "System Save PDF only, isolated profile and private display, CUPS disabled",
+  "mode": "Dutch game, imported disposable rider, touch emulation",
+  "printResults": [
+    {
+      "name": "cancel",
+      "cancel": true,
+      "state": {
+        "running": true,
+        "context": "running"
+      },
+      "action": "cancel",
+      "destination": "Save PDF"
+    },
+    {
+      "name": "book",
+      "cancel": false,
+      "state": {
+        "running": true,
+        "context": "running"
+      },
+      "action": "pdf",
+      "destination": "Save PDF",
+      "bytes": 406389,
+      "sha256": "67fc600deed1639077cde74f88c686ac391788b27f1a2617b6e218322e00534b",
+      "raster": [
+        1100,
+        778
+      ],
+      "target": [
+        202,
+        14,
+        116
+      ],
+      "matchedPixels": 11888
+    },
+    {
+      "name": "photo",
+      "cancel": false,
+      "state": {
+        "running": true,
+        "context": "running"
+      },
+      "action": "pdf",
+      "destination": "Save PDF",
+      "bytes": 305744,
+      "sha256": "0746a01c6555710b68c29779f0342d8c903fcaaa0d83bc7a2d2f4dcaba5db53a",
+      "raster": [
+        1100,
+        778
+      ],
+      "target": [
+        17,
+        0,
+        255
+      ],
+      "matchedPixels": 5414
+    }
+  ],
+  "errors": [],
+  "desktop": {
+    "version": "1.1.0",
+    "packaged": true,
+    "sandbox": true,
+    "node": false
+  },
+  "chooser": {
+    "route": [
+      "en",
+      "nl"
+    ],
+    "labels": [
+      "Nederlands",
+      "English",
+      "Fran\u00e7ais",
+      "Espa\u00f1ol"
+    ],
+    "artwork": {
+      "file": "stable.png",
+      "width": 640,
+      "height": 480
+    },
+    "selectionSound": {
+      "file": "pickname.wav",
+      "seconds": 0.24381
+    },
+    "screenshotSha256": "6ae0b2208e5c888e7a4b61b3e15522a8c650d78198d86697873a5194a22ffeec"
+  },
+  "language": "nl",
+  "menu": "Spel",
+  "play": "Spelen",
+  "title": "Barbie Paardrijclub",
+  "beforePrint": "running",
+  "finished": "2026-12-22T01:00:45.711Z"
+}

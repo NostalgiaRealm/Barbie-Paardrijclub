@@ -2,15 +2,21 @@
 
 Public address: **https://games.nostalgiarealm.com/barbiepaardrijclub**. Canonical runtime base: `/barbiepaardrijclub/`.
 
-## 1.1.0 interface correction
+## Stable language chooser in 1.1.0
 
-This release uses `release-1.1.0-r2/`, ID `20261221T235025Z` and the public base `./v/1.1.0-r2/`. Its manifest SHA-256 is `9067ba0f27bd9ab201468db32d019eeb04be15c519cca488b5961167584467d5`. The previous release `20261221T222221Z` remains the rollback target. The version number stays 1.1.0. The independent export remains self-contained.
+Website package `release-1.1.0-r3/` has ID `20261222T004735Z`, base `./v/1.1.0-r3/` and manifest SHA-256 `63bb7efe362ebf92095ce85e827880859b767d291f51ca88b19fc36e5697375e`. Keep `20261221T235025Z` as its rollback target. Existing tabs can keep using the earlier non-index URLs. Reopen or reload the public address for the new language chooser.
+
+For this transition the packaging flags were `--revision r3 --previous release-1.1.0-r2 --package release-1.1.0-r3`. Obtain the previous release timestamps as below, run both [upgrade rehearsals](../tools/tests/upgrade/README.md#same-version-updates) and bind the new [checks](../evidence/release/1.1.0/r3/checks.json). The [final gates](../evidence/release/1.1.0/r3/final-gates.json) match this exact package. The [self-hosted export](self-hosting.md) requires only the new files.
+
+## Previous 1.1.0 interface correction
+
+This earlier release used `release-1.1.0-r2/`, ID `20261221T235025Z` and the public base `./v/1.1.0-r2/`. Its manifest SHA-256 is `9067ba0f27bd9ab201468db32d019eeb04be15c519cca488b5961167584467d5`. The previous release `20261221T222221Z` was its rollback target. The version number stays 1.1.0. The independent export remains self-contained.
 
 Use the timestamp command below against the preceding live release. To reproduce the package, select `--revision r2 --previous release-1.1.0 --package release-1.1.0-r2` and the [updated evidence](../evidence/release/1.1.0/r2/checks.json). Select [the matching gates](../evidence/release/1.1.0/r2/final-gates.json) when validating the exact original manifest. A newly generated manifest has its own identity and needs fresh gates.
 
 ## First 1.1.0 browser export
 
-The [production upgrade and delivery checks](functional-parity.md#first-110-website-update-and-public-builds) cover release `20261221T222221Z`. The rollback target is `20261214T002038Z`. The on-disk manifest SHA-256 is `eeb6920751059fe90bea0fe5308d1ba2b1f37bb8c2afe16b167cc54c2b1d2eea`.
+The [production upgrade and delivery checks](functional-parity.md#first-110-website-update-and-public-builds) cover release `20261221T222221Z`. Its rollback target was `20261214T002038Z`. The on-disk manifest SHA-256 is `eeb6920751059fe90bea0fe5308d1ba2b1f37bb8c2afe16b167cc54c2b1d2eea`.
 
 [Build and host a complete copy on a separate website](self-hosting.md). [Verification and known differences](functional-parity.md) covers the independent host, browser caches, the 1.1.0 switch and limited-server results. [Request and integrity controls](downloads.md) explain the reader. These steps use the existing Barbie-only SSH publisher. No new Nginx route or administrator setup is needed for the game.
 

@@ -15,7 +15,16 @@ const server=http.createServer((req,res)=>{const url=new URL(req.url,'http://fix
 await new Promise(r=>server.listen(0,'127.0.0.1',r));const browser=await chromium.launch({executablePath:process.env.CHROME_BIN || '/usr/bin/google-chrome',headless:true});const cases=[];let errors=[];
 try{
  const context=await browser.newContext({viewport:{width:800,height:360},deviceScaleFactor:2}),page=await context.newPage();page.on('pageerror',e=>errors.push(String(e)));
- await page.goto(`http://127.0.0.1:${server.address().port}/?debug&audio-test`);await page.waitForFunction(()=>window.__audioTest&&window.__audioCapture);await page.evaluate(()=>document.querySelector('#start').hidden=true);await page.locator('#b-mute').click();await page.locator('#b-mute').click();
+ await page.goto(`http://127.0.0.1:${server.address().port}/?debug&audio-test`);
+ await page.waitForFunction(()=>window.__audioTest&&window.__audioCapture);
+ await page.evaluate(()=>document.querySelector('#start').hidden=true);
+ const mute=page.locator('#b-mute');
+ for (const [step,muted] of [false,true,false].entries()) {
+   if(step) await mute.click();
+   assert.equal(await mute.getAttribute('aria-pressed'),String(muted));
+   assert.equal(await mute.locator('.sound-waves').isVisible(),!muted);
+   assert.equal(await mute.locator('.sound-off').isVisible(),muted);
+ }
  await page.evaluate(async()=>{
   await __audioTest.prepareDirectSound();window.protocol=await import('/src/host/audio-ring.js');
   window.fixture={id:100,make(spec){const frames=Math.round(spec.rate*spec.seconds),format={rate:spec.rate,bits:spec.bits,channels:spec.channels,align:spec.bits*spec.channels/8},bytes=new Uint8Array(frames*format.align),dv=new DataView(bytes.buffer);for(let i=0;i<frames;i++)for(let c=0;c<spec.channels;c++){const freq=spec.split&&i>=frames/2?spec.split[c]:spec.frequencies[c],v=.25*Math.sin(2*Math.PI*freq*i/spec.rate);if(spec.bits===8)bytes[i*format.align+c]=Math.round(128+128*v);else dv.setInt16(i*format.align+c*2,Math.round(32768*v),true);}return {format,bytes};},start(spec){const {createRingStorage,commitRingStorage,createRingControl}=protocol,{format,bytes}=this.make(spec);this.id++;this.s=createRingStorage(bytes.length,this.id);commitRingStorage(this.s,bytes);const c=createRingControl(format);this.c=c.control;this.format=format;this.playSerial=0;this.seekSerial=0;__audioTest.directSoundMessage({op:'register',id:this.id,storageId:this.s.id,pcm:this.s.buffer,control:c.buffer,format});},command(values){protocol.ringCommand(this.c,values.map(([key,value])=>[protocol.RING[key],value]));},play(loop=true){this.command([['FLAGS',loop?3:1],['PLAY_SERIAL',++this.playSerial]]);},stop(){this.command([['FLAGS',0]]);},seek(frame){this.command([['SEEK_FRAME',frame],['SEEK_SERIAL',++this.seekSerial]]);},state(){return Object.fromEntries(Object.entries(protocol.RING).map(([k,v])=>[k,Atomics.load(this.c,v)]));},remove(){__audioTest.directSoundMessage({op:'remove',id:this.id});}};

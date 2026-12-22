@@ -1,0 +1,61 @@
+{
+  "artifact": "Barbie-Paardrijclub-1.1.0-win-x64.exe",
+  "artifactSha256": "bc4382e2190da9843331fc43e7b72d2b74c2ebd1e6c1d19fe67fb4798158a089",
+  "version": "1.1.0",
+  "wine": "wine-11.23 (Staging)",
+  "scope": "Displayed Dutch launcher only. Native Windows and gameplay under Wine unverified.",
+  "freshPrefix": true,
+  "silentInstall": true,
+  "visibleLabels": [
+    "Barbie",
+    "Nederlands",
+    "English",
+    "Spelen"
+  ],
+  "sampledColors": 316,
+  "lastOCRPass": "individual lines",
+  "display": "Xvfb 1280x960x24",
+  "command": "wine barbiepaardrijclub.exe",
+  "beforeLaunch": {
+    "elapsedMs": 0,
+    "sha256": "042e51922e72e14f93c1397a143e228d79f0e241db808c1cb7fe6bd569ad67ac"
+  },
+  "passiveDesktopCaptures": [
+    {
+      "elapsedMs": 648,
+      "sha256": "042e51922e72e14f93c1397a143e228d79f0e241db808c1cb7fe6bd569ad67ac"
+    },
+    {
+      "elapsedMs": 1395,
+      "sha256": "042e51922e72e14f93c1397a143e228d79f0e241db808c1cb7fe6bd569ad67ac"
+    },
+    {
+      "elapsedMs": 2138,
+      "sha256": "042e51922e72e14f93c1397a143e228d79f0e241db808c1cb7fe6bd569ad67ac"
+    },
+    {
+      "elapsedMs": 2817,
+      "sha256": "042e51922e72e14f93c1397a143e228d79f0e241db808c1cb7fe6bd569ad67ac"
+    },
+    {
+      "elapsedMs": 3506,
+      "sha256": "725488c629e53c538eb39d11fd395522f0cb22b6d3ac5a7c732f54497d13be7f"
+    },
+    {
+      "elapsedMs": 4133,
+      "sha256": "1fcfcec7dabe9e1b26b0cdee52c9bbfe4351fffe446e0f3a2b28cc0c1f7eea71"
+    },
+    {
+      "elapsedMs": 4743,
+      "sha256": "1fcfcec7dabe9e1b26b0cdee52c9bbfe4351fffe446e0f3a2b28cc0c1f7eea71"
+    },
+    {
+      "elapsedMs": 7008,
+      "sha256": "a619691e7a46b933d47951a56755d64751af793ee9c50632f4da63559349a8c8"
+    }
+  ],
+  "screenshotSha256": "a619691e7a46b933d47951a56755d64751af793ee9c50632f4da63559349a8c8",
+  "executableSha256": "b95ace61b5203f6b21b8d7c2345a0e7bc0341b20d6b2b91b0f7f010789ff265e",
+  "gpuExits": 3,
+  "status": "passed"
+}

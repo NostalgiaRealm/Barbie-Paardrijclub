@@ -15,6 +15,8 @@ The browser and all six offline packages include the game files, music and movie
 
 The Windows x64 downloads are an installer and a portable ZIP. Linux x64 users can choose an AppImage or tar.gz archive. The macOS ZIPs are separate for Apple silicon and Intel. Windows builds are unsigned. The macOS applications are ad-hoc signed and unnotarized. See [installation and personal builds](docs/native-builds.md) for platform requirements, save locations and troubleshooting.
 
+[Verified download hashes and source revision](evidence/release/1.1.0/r3/publication.json) · [Speaker icon fix on main after the tag](docs/functional-parity.md#speaker-icon-on-main-after-the-110-tag)
+
 ## What's in 1.1.0
 
 - English, French and Spanish join the Dutch edition. Original voices and artwork come from each CD. The included PDF manual is Dutch.

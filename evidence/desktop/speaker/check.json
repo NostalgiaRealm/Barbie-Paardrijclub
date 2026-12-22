@@ -1,0 +1,94 @@
+{
+  "scope": "Post-tag main only. Development ZIP of a Windows directory build. No change to 1.1.0 packages.",
+  "status": "passed",
+  "source": {
+    "public/index.html": "6266e7cf9f7a91e6f496fb0c31e5eb1e82375d81d3c2532f4018ca9b13518bda",
+    "source/web/main.js": "0531aa1a70c820915ce546bc7357bd34f80b31c67070e8a082743a4614c4c3ff",
+    "source/web/style.css": "1686f8f7db6d249fdacdd2d08d0b9a698b71c016d3f80f640d36a44ed89c6731",
+    "tools/tests/directsound-worklet-browser.mjs": "90a3c33fe51858bcb87d45d91d25f027c625be87169d8fade866be095ad0fc02"
+  },
+  "wine": {
+    "artifact": "Barbie-Paardrijclub-1.1.0-win-x64.zip",
+    "artifactSha256": "6353fb1b58a99876fb6355cf16d0d6dcc73e96e02f8df5d2c4fe3433de743d7d",
+    "version": "1.1.0",
+    "wine": "wine-11.23 (Staging)",
+    "scope": "Displayed Dutch launcher only. Native Windows and gameplay under Wine unverified.",
+    "freshPrefix": true,
+    "silentInstall": false,
+    "visibleLabels": [
+      "Barbie",
+      "Nederlands",
+      "English",
+      "Spelen"
+    ],
+    "sampledColors": 330,
+    "lastOCRPass": "individual lines",
+    "display": "Xvfb 1280x960x24",
+    "command": "wine barbiepaardrijclub.exe",
+    "beforeLaunch": {
+      "elapsedMs": 0,
+      "sha256": "042e51922e72e14f93c1397a143e228d79f0e241db808c1cb7fe6bd569ad67ac"
+    },
+    "passiveDesktopCaptures": [
+      {
+        "elapsedMs": 576,
+        "sha256": "042e51922e72e14f93c1397a143e228d79f0e241db808c1cb7fe6bd569ad67ac"
+      },
+      {
+        "elapsedMs": 1199,
+        "sha256": "042e51922e72e14f93c1397a143e228d79f0e241db808c1cb7fe6bd569ad67ac"
+      },
+      {
+        "elapsedMs": 1803,
+        "sha256": "042e51922e72e14f93c1397a143e228d79f0e241db808c1cb7fe6bd569ad67ac"
+      },
+      {
+        "elapsedMs": 2399,
+        "sha256": "042e51922e72e14f93c1397a143e228d79f0e241db808c1cb7fe6bd569ad67ac"
+      },
+      {
+        "elapsedMs": 3054,
+        "sha256": "042e51922e72e14f93c1397a143e228d79f0e241db808c1cb7fe6bd569ad67ac"
+      },
+      {
+        "elapsedMs": 3710,
+        "sha256": "042e51922e72e14f93c1397a143e228d79f0e241db808c1cb7fe6bd569ad67ac"
+      },
+      {
+        "elapsedMs": 4375,
+        "sha256": "042e51922e72e14f93c1397a143e228d79f0e241db808c1cb7fe6bd569ad67ac"
+      },
+      {
+        "elapsedMs": 6492,
+        "sha256": "042e51922e72e14f93c1397a143e228d79f0e241db808c1cb7fe6bd569ad67ac"
+      },
+      {
+        "elapsedMs": 8639,
+        "sha256": "042e51922e72e14f93c1397a143e228d79f0e241db808c1cb7fe6bd569ad67ac"
+      },
+      {
+        "elapsedMs": 10800,
+        "sha256": "042e51922e72e14f93c1397a143e228d79f0e241db808c1cb7fe6bd569ad67ac"
+      },
+      {
+        "elapsedMs": 12986,
+        "sha256": "042e51922e72e14f93c1397a143e228d79f0e241db808c1cb7fe6bd569ad67ac"
+      },
+      {
+        "elapsedMs": 15304,
+        "sha256": "fa6e31ff07311337fee34e6937877ff7a203ed382cf177175fd3b66a99c0d196"
+      }
+    ],
+    "screenshotSha256": "fa6e31ff07311337fee34e6937877ff7a203ed382cf177175fd3b66a99c0d196",
+    "executableSha256": "b95ace61b5203f6b21b8d7c2345a0e7bc0341b20d6b2b91b0f7f010789ff265e",
+    "gpuExits": 3,
+    "status": "passed"
+  },
+  "audio": {
+    "pass": true,
+    "cases": 12,
+    "browser": "159.0.8154.112"
+  },
+  "mouseCapture": "passed",
+  "mainRuntimeSha256": "86ab1a6ce981b2a944741e3f83fb38888cdada5d6254bb1b901ba9fb4419c9a1"
+}

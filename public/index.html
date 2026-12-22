@@ -54,7 +54,13 @@
   <div id="bar" role="toolbar" aria-label="Browserbediening">
     <button id="b-text" title="Naam typen">⌨</button>
     <button id="b-hover" title="Aanwijzen zonder te klikken" aria-pressed="false">☝</button>
-    <button id="b-mute" title="Geluid aan of uit" aria-pressed="false">🔊</button>
+    <button id="b-mute" title="Geluid aan of uit" aria-label="Geluid aan of uit" aria-pressed="false">
+      <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+        <path fill="currentColor" stroke="none" d="M2 8h4l6-5v18l-6-5H2z"/>
+        <path class="sound-waves" d="M15 8q4 4 0 8m3-11q7 7 0 14"/>
+        <path class="sound-off" d="M16 9l6 6m0-6-6 6"/>
+      </svg>
+    </button>
     <button id="b-full" title="Volledig scherm">⛶</button>
     <button id="b-settings" title="Instellingen">⚙</button>
   </div>

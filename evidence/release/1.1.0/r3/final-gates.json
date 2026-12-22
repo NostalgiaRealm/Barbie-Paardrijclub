@@ -1,0 +1,167 @@
+{
+  "schema": 2,
+  "status": "complete",
+  "frameRate": "waived-by-owner",
+  "version": "1.1.0",
+  "desktopRuntime": {
+    "path": "dist/desktop-runtime.json",
+    "sha256": "da82a315676bcef91291e048d181a672c1d8c8328bd4f60f7b78c3e4d16840f0"
+  },
+  "checks": {
+    "audio": {
+      "status": "complete",
+      "evidence": [
+        {
+          "path": "evidence/release/1.1.0/r3/browsers.json",
+          "sha256": "2ccdfeca60c123e7eb6b1149e2dd8fa4a2610b54885a168b77be6a244743a4f3"
+        },
+        {
+          "path": "evidence/skip/1.1.0/anomalies.json",
+          "sha256": "9015cb8838e32a6008847a285b8ba32d429787740fe1d83257dbb181f126c6d5"
+        },
+        {
+          "path": "evidence/skip/1.1.0/english-tour.json",
+          "sha256": "b372b738cf2a9ea1ef68b115a487437d163015ac7f599c2c091ce8ddef596af9"
+        },
+        {
+          "path": "evidence/skip/1.1.0/native-nl.json",
+          "sha256": "f0708fc48577b2994ef897fda3f7f315e0ec92d5eff6094764500e1a3e31f942"
+        },
+        {
+          "path": "evidence/skip/1.1.0/native-en.json",
+          "sha256": "17fd505aad071006efa3c2725bf043c5aef185ba127ca00211a0984ae9d4a0fa"
+        },
+        {
+          "path": "evidence/skip/1.1.0/native-fr.json",
+          "sha256": "17052db3eda76c6a775d3169485f51f1c9193bbc351eda51eeeada9212a7771d"
+        },
+        {
+          "path": "evidence/skip/1.1.0/native-es.json",
+          "sha256": "fcf29efceea543e17a8686b852c57eb9a28c88ecb3e8db84df81f93996fb4db6"
+        }
+      ]
+    },
+    "gameplay": {
+      "status": "complete",
+      "evidence": [
+        {
+          "path": "evidence/release/1.1.0/r3/browsers.json",
+          "sha256": "2ccdfeca60c123e7eb6b1149e2dd8fa4a2610b54885a168b77be6a244743a4f3"
+        },
+        {
+          "path": "evidence/release/1.1.0/firefox-print.json",
+          "sha256": "ea47dff8135b8a9c54f7f16a63872816022c7df0a36ad0afaf1a80cb162dcd72"
+        },
+        {
+          "path": "evidence/release/1.1.0/trail.json",
+          "sha256": "58b0f9ff88dc5e46dff7aa105bc26c56fc0f4603099319c80a7579a7bb9b26b9"
+        },
+        {
+          "path": "evidence/release/1.1.0/saved-rider.json",
+          "sha256": "b919c283658e5278f0b1f608992189d2f82177735a312402e37a38e834aa62ac"
+        },
+        {
+          "path": "evidence/skip/1.1.0/pager.json",
+          "sha256": "1b9f43c485ed90b5056fff60d3fe7a992f17b081431b36a6a273ff681f0386d2"
+        },
+        {
+          "path": "evidence/skip/1.1.0/signin.json",
+          "sha256": "20c44863ab85ae1e2397af32c4d6408e4c06d5773dce5fc8fddd4bb75a5a401e"
+        },
+        {
+          "path": "evidence/skip/1.1.0/ui.json",
+          "sha256": "42e1ed60cb6d92e9fdac56f7022530d7cda3c1ba9870d80dbcf80ef0db381ea1"
+        },
+        {
+          "path": "evidence/skip/1.1.0/mouse.json",
+          "sha256": "b2bb09c8ebde7b5bbe55eb653735a1f62f11bb30d2dc2173bc4431377c11cca4"
+        },
+        {
+          "path": "evidence/release/1.1.0/r3/exit-notices.json",
+          "sha256": "d226715e2bcd085e931c95afc6a82d87d84c4b216dc317bfc13458592bf30ceb"
+        },
+        {
+          "path": "evidence/release/1.1.0/r3/cursor.json",
+          "sha256": "eb62b00c72e56984fa5575fcf2228430521f85cd10475b6ae715b37b6f70e656"
+        },
+        {
+          "path": "evidence/release/1.1.0/r2/shell.json",
+          "sha256": "403d676b555dc18bf8171e06e36755546598fd35d4d97b65e92e8ccb988687fe"
+        },
+        {
+          "path": "evidence/release/1.1.0/r3/chooser.json",
+          "sha256": "4eda7b83f247e72aa2f39cdb26356f5279d7a520967b4e78b6c9ec9dbf1ea031"
+        },
+        {
+          "path": "evidence/release/1.1.0/r3/phone.json",
+          "sha256": "4fe0dd138f38c5407337e48e2d90fbd45bc45bd7a6a3670b3e726cdabdb45e75"
+        }
+      ]
+    },
+    "memory": {
+      "status": "complete",
+      "evidence": [
+        {
+          "path": "evidence/release/1.1.0/memory.json",
+          "sha256": "103239deac1dba665d010ff62fa40234754e2bbff0e1df1171364c7c63d130ec"
+        },
+        {
+          "path": "evidence/release/1.1.0/allocator.json",
+          "sha256": "bbedaf3bec4996a6ea67b62bf80bec28669dc5a0e9505bb3f0d965e445148cc8"
+        },
+        {
+          "path": "evidence/release/1.1.0/palette-before.json",
+          "sha256": "fc8cffa9c436e454b9d42cca28b3149d3bb0e9f08cfaf81895e91462a4ce5a21"
+        },
+        {
+          "path": "evidence/release/1.1.0/native-palettes.json",
+          "sha256": "15a020d746c887bb96e9b70a0b603136adc1b07d9abf30655221753f30651333"
+        }
+      ]
+    },
+    "loading": {
+      "status": "complete",
+      "evidence": [
+        {
+          "path": "evidence/release/1.1.0/compression.json",
+          "sha256": "0bc576da8c4601d551e9c999684a782cfdccee7acb6d32588a67418346748e20"
+        },
+        {
+          "path": "evidence/release/1.1.0/r3/limits.json",
+          "sha256": "426e1b85fd3ee5a72faad08f97f0d2a34cb0cfe50bd2dbb8c6b39a8cb61dd959"
+        },
+        {
+          "path": "evidence/release/1.1.0/android.json",
+          "sha256": "94442d6caeea8f3a95801a432b58c38843c0906733c754afb8fc5d1992e6dced"
+        },
+        {
+          "path": "evidence/release/1.1.0/editions.json",
+          "sha256": "c192dc0f5f0e3b809ca9957c28fe8fda66ddda3ec22cc8da74e1635b3477176a"
+        },
+        {
+          "path": "evidence/release/1.1.0/language-switch.json",
+          "sha256": "6a08bfe68c4f34dd9173b7b8f082c99720f0babf27fbc6c773059cc48a652d8c"
+        }
+      ]
+    },
+    "upgrade": {
+      "status": "complete",
+      "evidence": [
+        {
+          "path": "evidence/release/1.1.0/r3/stage.json",
+          "sha256": "5e96736d01ac91c23cea6d9af095a8987b462262a1853dc47e97e64eb1b0ac2b"
+        },
+        {
+          "path": "evidence/release/1.1.0/r3/stable-media.json",
+          "sha256": "cd9e1977cf220e66b3427523d58937bf03d9307fbbea0318eeb48b0d5d3d8933"
+        },
+        {
+          "path": "evidence/release/1.1.0/release-transactions.json",
+          "sha256": "00c62871391b2714e2ed7f488d4c1e6073e0dbe51c86aa35d5533533dfc1f2bf"
+        }
+      ]
+    }
+  },
+  "revision": "r3",
+  "releaseManifestSha256": "63bb7efe362ebf92095ce85e827880859b767d291f51ca88b19fc36e5697375e"
+}
