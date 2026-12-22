@@ -81,3 +81,13 @@ Each request record contains the completion time and served bytes. Count request
 ## Local request limit
 
 [Four browser cases](../evidence/release/1.1.0/limits.json) compare the previous website with this export on the loopback host. Each case used a separate profile. On the old build, ordinary startup took 56 requests. The limited case failed at the 40th request. The new build started in 33 requests and used 13 more for the next scene. In the limited case, temporary refusals affected startup, Help and later media. The localized retry control resumed the pending operation without discarding the rider or restarting the game. The test only imposed limits on the local server.
+
+### Language selection on Android
+
+Use the disposable Android Chrome setup above. With the game server and ADB forwarding active, run the following in a fresh output directory.
+
+```sh
+BARBIE_CHOOSER_ONLY=1 node tools/tests/android-loading.mjs emulator-5588 8117 temp_work/chooser-phone
+```
+
+This functional check selects French, Spanish, English and Dutch using touch. It rotates the device between choices, checks that the language controls and Play stay reachable, checks for early game downloads and starts the Dutch game through the three logos to the options screen with sound. The test restores the emulator's rotation settings on exit.

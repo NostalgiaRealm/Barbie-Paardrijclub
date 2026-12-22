@@ -67,22 +67,145 @@ button:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
   #app:has(.ride-pads:not([hidden])) #b-hover, #app:has(.ride-pads:not([hidden])) #b-mute { display: none; }
 }
 
-.edition { display: flex; justify-content: center; align-items: center; gap: .75rem; margin: 12px auto 6px; }
-.edition select { background: #2a3440; color: var(--ink); border: 1px solid #576473; font: inherit; border-radius: 7px; padding: 8px; }
-#start { overflow: auto; box-sizing: border-box; padding: max(10px,env(safe-area-inset-top)) 12px max(14px,env(safe-area-inset-bottom)); }
-#start .card { margin: auto; }
-#start .mouse-hint { margin: 10px auto 0; }
-#start .status:empty { display: none; }
 #fps { position: absolute; top: max(6px, env(safe-area-inset-top)); left: max(6px, env(safe-area-inset-left)); color: #fff; background: #101418d9; padding: 3px 7px; font: 12px/1.3 monospace; border-radius: 4px; pointer-events: none; z-index: 3; }
 #download { z-index: 40; }
 #download-message { overflow-wrap: anywhere; }
 #download .card { max-width: min(82vw,410px); }
 #bar button[hidden] { display: none; }
-@media (max-height: 340px) {
-  #start .card { padding: 9px 14px; }
-  #start .card h1 { font-size: 19px; }
-  .edition { margin: 4px auto; }
-}
 /* Keep settings reachable before play, including when restoring progress. */
 #app:has(#start:not([hidden])) #bar { z-index: 6; }
 #app:has(#start:not([hidden])) #bar :is(#b-text,#b-hover) { display:none; }
+
+/* The stable is a native 640×480 frame. Keep the four nameplates at their
+   original positions along y=264. The player's cursor is below the crop. */
+#start {
+  --berry: #970c50; --gold: #ffda7e; --cream: #fff8da;
+  background: #210f16; padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+  overflow: auto; text-align: center; color: var(--cream);
+}
+#start::before {
+  content: ""; position: fixed; inset: -25px; pointer-events: none;
+  background: center / cover url(stable.png); filter: blur(20px) brightness(.42);
+}
+.club {
+  position: relative; flex: none; margin: auto; width: min(100%, 144dvh); aspect-ratio: 640/444;
+  overflow: hidden; box-shadow: 0 0 40px #180709c0; container-type: inline-size;
+  background: #30141e; isolation: isolate;
+}
+.stable { position: absolute; inset: 0; width: 100%; height: auto; z-index: -2; pointer-events: none; }
+.club::before {
+  content: ""; position: absolute; inset: 0; z-index: -1;
+  background: linear-gradient(#1b061ba6, #26072050 30%, transparent 38% 77%, #271019ad 86%, #180c14 100%);
+}
+.club header, .club footer { position: absolute; width: 100%; }
+.club header { top: 3%; }
+.club h1 {
+  margin: 0; display: inline-block; font: bold italic 6.35cqw/1.26 Georgia, 'Times New Roman', serif;
+  color: #fff9f7; letter-spacing: -.03em; text-shadow: 0 .065em #9b1358, 0 .09em .13em #410321;
+  padding: .08em 1.05em .13em; background: linear-gradient(#ed58a0, #cd1a72 51%, #a70651);
+  border-block: .07em solid var(--gold); clip-path: polygon(0 0,100% 0,96% 50%,100% 100%,0 100%,4% 50%);
+}
+.club:lang(es) h1, .club:lang(fr) h1 { font-size: 5.2cqw; white-space: nowrap; }
+#choose {
+  width: fit-content; margin: 1cqw auto 0; color: #fffae4; padding: .1em 1em .2em;
+  font: bold 3.2cqw/1.2 Georgia, serif; text-shadow: 0 2px 3px #210e0b;
+  background: radial-gradient(ellipse closest-side, #30141ef0 74%, transparent 100%);
+}
+#language {
+  border: 0; padding: 0; margin: 0; min-width: 0;
+  display: grid; grid-template-columns: repeat(4,1fr); position: absolute;
+  left: 2%; width: 87%; top: 39.4%; height: 37.5%;
+}
+.club button { appearance: none; border: 0; padding: 0; cursor: pointer; touch-action: manipulation; }
+#language button {
+  position: relative; display: grid; place-items: center; background: transparent;
+  color: #3b1b09; font: bold 2.85cqw/1.22 Georgia, 'Times New Roman', serif; outline: none;
+}
+#language span {
+  position: absolute; top: 54%; transform: translateY(-50%); width: 96%;
+  padding: .25em 0; border: .09em solid #794921; border-radius: .24em;
+  box-shadow: inset 0 0 0 .08em #ffecad, inset 0 -.16em .18em #ad6918, 0 .16em .2em #200710ab;
+  background: linear-gradient(160deg,#d89827, #ffe791 29%, #fff4bf 48%, #f8c451 78%, #c37e19);
+  text-shadow: 0 1px #fff3cc; transition: transform 120ms, filter 120ms;
+}
+#language [aria-pressed=true] span, #play {
+  background: linear-gradient(#f75dae,#c41068 52%,#950749);
+  border-color: #810e49; color: white; text-shadow: 0 .09em .11em #6b0336;
+  box-shadow: inset 0 0 0 .1em #ffe292, 0 .16em .28em #27051a94;
+}
+/* A prize rosette under the selected brass plate. */
+#language [aria-pressed=true] span::before, #language [aria-pressed=true] span::after {
+  content: ""; position: absolute; top: 98%; left: 50%; transform: translateX(-50%);
+}
+#language [aria-pressed=true] span::before {
+  background: linear-gradient(90deg,#9c0345,#ff55a7,#b70a58); width: 1.55em; height: 1.62em;
+  clip-path: polygon(19% 0,81% 0,100% 100%,55% 78%,50% 48%,45% 78%,0 100%);
+}
+#language [aria-pressed=true] span::after {
+  content: "★"; color: #ffe49a; line-height: 1.12em; width: 1.15em; height: 1.15em;
+  background: var(--berry); border: .08em solid #ffe7a4; border-radius: 50%; box-shadow: 0 1px 3px #310220;
+}
+@media (hover: hover) {
+  #language button:hover span, #play:hover { filter: brightness(1.18); }
+  #language button:hover span { transform: translateY(-60%) scale(1.04); }
+}
+#language button:focus-visible span, #language button.pad-focus span, #play:focus-visible {
+  outline: .16em solid white; outline-offset: .1em; box-shadow: 0 0 0 .36em #570a40;
+}
+#language button:active span { transform: translateY(-45%) scale(.97); }
+.club footer { top: 79.6%; }
+#play {
+  min-height: 44px; min-width: 26%; padding: .27em 1.2em .33em; border: .08em solid #8a0645;
+  border-radius: 2em; font: bold 3.6cqw/1.15 Georgia, serif;
+}
+#play:active { transform: translateY(.08em); }
+#play:disabled { cursor: default; }
+.club p { margin: .25em 0 0; font-size: clamp(12px,1.9cqw,20px); line-height: 1.2; text-shadow: 0 1px 3px #000; }
+#status:empty { display: none; }
+#status { font-weight: bold; color: #fff; overflow-wrap: anywhere; }
+#status:not(:empty) ~ p { display: none; }
+.club .mouse-hint { font-size: clamp(11px,1.55cqw,18px); }
+@media (max-height: 510px) and (orientation: landscape) {
+  .club .mouse-hint { display: none; }
+  .club footer { top: 78%; }
+  #play { padding-block: .1em; }
+}
+/* Fold the same four bays into two rows. Only the stall is a hit target,
+   and each row shows the native lintel, horse, name rail and door. */
+@media (max-aspect-ratio: 1/1) {
+  .club { width: min(100%, 65dvh); aspect-ratio: 320/490; }
+  .club header { top: 2.2%; }
+  .club h1 { font-size: 6.9cqw; }
+  .club:lang(es) h1, .club:lang(fr) h1 { font-size: 5.7cqw; }
+  #choose { font-size: 5.2cqw; }
+  #language { left: 0; width: 100%; top: 16%; height: 62%; grid-template-columns: repeat(2,1fr); grid-template-rows: 1fr 1fr; }
+  #language button {
+    background: url(stable.png) 2.5% 47.5% / 460% auto no-repeat; font-size: 6cqw;
+  }
+  #language [data-lang=en] { background-position-x: 30.3%; }
+  #language [data-lang=fr] { background-position-x: 58.1%; }
+  #language [data-lang=es] { background-position-x: 82.8%; }
+  #language span { top: 67%; width: 92%; }
+  #language [aria-pressed=true] span::before { height: 1.35em; }
+  #language button:focus-visible span, #language button.pad-focus span { outline-offset: 0; }
+  .club footer { top: 81%; }
+  #play { font-size: 6.7cqw; min-width: 52%; }
+  .club p { font-size: clamp(12px,3.8cqw,20px); margin: .5em 3% 0; }
+  .club .mouse-hint { display: none; }
+}
+/* Short, nearly square touch windows float the toolbar. Give the club
+   ribbon the entire top edge and keep the controls beside the footer. */
+@media (any-pointer: coarse) {
+  #app:has(#start:not([hidden])) #bar[data-mode="float"] {
+    top: auto; bottom: env(safe-area-inset-bottom); flex-direction: column;
+  }
+}
+/* A phone's browser chrome can leave just 256 CSS pixels for the game.
+   Anchor the whole footer to the floor while retaining a 44px Play target. */
+@media (orientation: landscape) and (max-height: 319px) {
+  .club footer { top: auto; bottom: 1.5%; }
+  #separate { margin-top: 1px; }
+}
+@media (orientation: landscape) and (max-height: 230px) {
+  #separate { display: none; }
+}

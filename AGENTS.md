@@ -10,6 +10,12 @@ Use Node 24, `npm ci`, `npm run build` and `npm run serve` to play from source. 
 
 Use the tested game tool archive at `/mnt/Storage/Cloud/YouTube/Games/Barbie Paardrijclub (1999, PC)/Tools/`. Preserve the CD images. Check existing tools first, retain runnable game-specific sources and examples there, and store shared programs once in `/mnt/Storage/Cloud/Programs/`. Follow the [archive rule](</home/rick/Documents/Work/Ports/preferences/archiving-tools.md>).
 
+## Choosing a language
+
+Keep the [language chooser](</home/rick/Documents/Work/Ports/preferences/game-languages.md#make-the-language-chooser-part-of-the-game>) part of the game in prompts, handoffs, builds and tests. The four directly selectable stalls use the original stable and name selection sound. See [asset origins](docs/editions.md#the-stable-on-the-opening-screen). Edit `public/index.html`, `source/web/stable-chooser.js`, `source/web/style.css` and `source/web/languages.js`. Only shared menu resources may load before Play.
+
+Serve the build and run `node tools/tests/language-chooser.mjs OUTPUT chromium`. Repeat in new output directories with `firefox` and `webkit`. Check the captures beside an original game screen, including long labels, focus, touch targets, rotation, both desktop and phone orientations, selection with every input method, switching back and retaining saves. Run `tools/tests/edition-browser.mjs` for voices and game text, the [Android check](docs/downloads.md) for rotated touch input and [offline launch checks](docs/native-builds.md) for packaged artwork and language controls.
+
 ## Public source builds and independent hosting
 
 For each release, verify a fresh clone of the public GitHub tag can build a playable browser export and personal Windows, Linux and macOS packages using its documented public inputs. Keep the GitLab mirror equivalent. Include the required runtime assets, dependency locks, packaging configuration and restoration steps. Check large inputs by hash. Document any missing public inputs or unverified platforms. Keep personal packaging independent of maintainer credentials, signing and upload steps.

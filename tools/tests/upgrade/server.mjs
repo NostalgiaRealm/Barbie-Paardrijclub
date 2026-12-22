@@ -7,19 +7,30 @@ import { appendFileSync } from 'node:fs';
 import { lstat, mkdtemp, open, readFile, realpath, rm } from 'node:fs/promises';
 import https from 'node:https';
 import { extname, join, resolve, sep } from 'node:path';
-import { gzip } from 'node:zlib';
+import { gzip, gunzipSync } from 'node:zlib';
 import { promisify } from 'node:util';
 import { verifiedRange } from '../../../source/web/downloads.js';
 
 export const site = 'https://games.nostalgiarealm.com/barbiepaardrijclub/';
 export const version = '1.1.0';
 export const prefix = 'v/' + version + '/';
-// The UI correction ships under the same game version, with a distinct
-// immutable web directory. The old packaged build also retains older URLs.
+// Each same-version update has an immutable base. Check the immediately
+// preceding package even when it also contains files from older versions.
+const revisions = new Map([
+  ['r2',{previous:version,releaseId:'20261221T222221Z'}],
+  ['r3',{previous:version+'-r2',releaseId:'20261221T235025Z'}],
+]);
+function predecessor(revision) {
+  assert(revisions.has(revision),'Unsupported web revision');
+  return revisions.get(revision);
+}
+export function previousRuntime(revision) {
+  return revision===undefined ? 'release-print-preview/runtime'
+    : 'release-'+predecessor(revision).previous+'/runtime';
+}
 export function routes(revision) {
   if(revision===undefined) return {previous:'',candidate:prefix};
-  assert.equal(revision,'r2','Unsupported web revision');
-  return {previous:prefix,candidate:'v/'+version+'-r2/'};
+  return {previous:'v/'+predecessor(revision).previous+'/',candidate:'v/'+version+'-'+revision+'/'};
 }
 export const sha = bytes => createHash('sha256').update(bytes).digest('hex');
 const { hostname, pathname } = new URL(site);
@@ -27,7 +38,7 @@ const compress = promisify(gzip);
 const mime = {
   '.html':'text/html; charset=utf-8', '.js':'application/javascript', '.css':'text/css',
   '.json':'application/json','.wasm':'application/wasm','.ico':'image/x-icon','.txt':'text/plain',
-  '.png':'image/png', '.pdf':'application/pdf',
+  '.wav':'audio/wav', '.png':'image/png', '.pdf':'application/pdf',
 };
 
 export async function releases(previous, candidate, revision) {
@@ -107,7 +118,7 @@ export async function releases(previous, candidate, revision) {
         const info=JSON.parse(release);
         if(revision) {
           assert.equal(info.versionPath,bases.previous);
-          assert.equal(info.releaseId,'20261221T222221Z');
+          assert.equal(info.releaseId,predecessor(revision).releaseId,'Unexpected previous release');
         }
         for(const file of paths) {
           const listed=info.runtimeFiles.find(item=>item.path===pathFor(file));
@@ -218,6 +229,8 @@ export async function staging(out, builds, currentPhase, {stableMedia=false}={})
     const record = {phase:currentPhase(),at:Date.now(),path,method:req.method,
       probe:req.headers['user-agent']==='local-validator-probe',range,ifRange,ifNoneMatch,ifModifiedSince,
       status,contentRange,etag,lastModified,encodedBodyBytes:body?.length||0,encoding:headers['Content-Encoding']||null,
+      // Hash the actual compressed reply after decoding it independently.
+      wasmSHA256:body && type==='application/wasm' && status===200 ? sha(gzipOK?gunzipSync(body):body) : undefined,
       encodedSHA256:body?sha(body):null};
     res.once('finish',()=>{
       records.push(record);
@@ -286,5 +299,5 @@ export async function staging(out, builds, currentPhase, {stableMedia=false}={})
   }
   const args = ['--no-proxy-server','--disable-quic','--ignore-certificate-errors-spki-list='+tls.spki,
     '--host-resolver-rules=MAP '+hostname+':443 127.0.0.1:'+port+', MAP * ~NOTFOUND'];
-  return { args, records, switchOnce, close:()=>new Promise(ok=>{server.close(ok);server.closeAllConnections();}) };
+  return { args, records, request, switchOnce, close:()=>new Promise(ok=>{server.close(ok);server.closeAllConnections();}) };
 }

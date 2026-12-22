@@ -3,6 +3,7 @@
 // No game logic runs here. See docs/LLM_GUIDE.md.
 import { createDownloads, mediaWait } from './downloads.js';
 import { edition, suffix, title, tr, localizePage } from './languages.js';
+import { stableChooser } from './stable-chooser.js';
 import { createRideControls } from './ride-controls.js';
 import { GameStorage } from './storage.js';
 import { createCutsceneSkip } from './cutscene-skip.js';
@@ -203,7 +204,10 @@ function tick(t) {
   const active = running && !paused && !waiting && !document.hidden;
   const loading = waitingForMedia(t, lastFrame, active ? ctrl : null);
   if (mediaStatus.hidden === loading) mediaStatus.hidden = !loading;
-  if (!running) return;
+  if (!running) {
+    if (!$('start').hidden) chooser.poll(!panelOpen() && $('download').hidden && !document.hidden);
+    return;
+  }
   flushInputs();
   const pads = navigator.getGamepads?.() || [];
   const menu = Array.from(pads).some(p => p?.buttons[9]?.pressed);
@@ -927,7 +931,7 @@ async function startGame(event) {
   lastSkipResult = null;
   $('play').disabled = $('language').disabled = true;
   stopAudio(); pendingInputs.length = 0; paused = userPaused = false;
-  mouseSession = usesMouse(event);
+  mouseSession = event.isTrusted && usesMouse(event);
   setControls(null);
   ride.setTouch(!mouseSession);
   pointerPos = { x: SW >> 1, y: SH >> 1 };
@@ -1132,6 +1136,7 @@ ride = createRideControls({ pushInput, canvas, settings: ui, saveSettings: saveU
 stage.append(ride.element);
 $('settings').insertBefore(ride.settingsElement, $('s-info'));
 localizePage();
+const chooser = stableChooser($('language'), $('play'), $('pick'), ui);
 syncControls();
 layout();
 requestAnimationFrame(tick);

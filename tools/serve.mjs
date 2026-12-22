@@ -12,7 +12,7 @@ const opt = (n, d) => { const k = args.indexOf('--' + n); return k >= 0 ? args[k
 const port = Number(opt('port', 8099));
 const root = path.resolve(ROOT, opt('root', 'dist'));
 const coi = !args.includes('--no-coi');
-const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.mjs': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json', '.wasm': 'application/wasm', '.txt': 'text/plain; charset=utf-8', '.png': 'image/png', '.ico': 'image/x-icon', '.pdf': 'application/pdf' };
+const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.mjs': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.json': 'application/json', '.wasm': 'application/wasm', '.txt': 'text/plain; charset=utf-8', '.wav':'audio/wav', '.png': 'image/png', '.ico': 'image/x-icon', '.pdf': 'application/pdf' };
 
 http.createServer((req, res) => {
   let p;

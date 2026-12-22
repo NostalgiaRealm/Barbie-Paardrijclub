@@ -153,23 +153,81 @@ async function chart() {
   });
 }
 
+async function chooseLanguage() {
+  // Use only the controls from the installed game. Switch away and back
+  // when checking Dutch so the saved-rider path tests that transition too.
+  const labels = { nl: 'Nederlands', en: 'English', fr: 'Français', es: 'Español' };
+  const route = language === 'nl' ? ['en', 'nl'] : [language];
+  const buttons = page.locator('#language button[data-lang]');
+  assert.equal(await buttons.count(), release.editions.length);
+  const chooser = result.chooser = { route, labels: [], artwork: [] };
+  for (const code of release.editions) {
+    const option = page.locator(`#language button[data-lang="${code}"]`);
+    assert.ok(await option.isVisible() && await option.isEnabled(), code);
+    assert.ok((await option.textContent()).includes(labels[code]), code);
+    chooser.labels.push(labels[code]);
+  }
+  for (const code of route) {
+    await page.locator(`#language button[data-lang="${code}"]`).click();
+    await page.waitForFunction(lang => document.documentElement.lang === lang &&
+      window.__game?.state().edition === lang && !document.querySelector('#play').disabled, code);
+    const active = page.locator('#language button[aria-pressed="true"]');
+    assert.equal(await active.getAttribute('data-lang'), code);
+  }
+  chooser.artwork = await page.locator('#start img.stable:visible').evaluate(async image => {
+    await image.decode();
+    return { file: new URL(image.currentSrc).pathname.split('/').pop(),
+      width: image.naturalWidth, height: image.naturalHeight };
+  });
+  assert.equal(chooser.artwork.file, 'stable.png');
+  assert.ok(chooser.artwork.width && chooser.artwork.height, 'Stable artwork did not decode');
+  await page.waitForFunction(() => document.getElementById('pick').readyState >= 2, null, { timeout: 5000 });
+  chooser.selectionSound = await page.locator('#pick').evaluate(sound => ({
+    file: new URL(sound.currentSrc).pathname.split('/').pop(), seconds: sound.duration,
+  }));
+  assert.equal(chooser.selectionSound.file, 'pickname.wav');
+  assert.ok(chooser.selectionSound.seconds > 0 && Number.isFinite(chooser.selectionSound.seconds));
+  await page.evaluate(async () => { await document.fonts.ready; });
+  await wait(450);
+  result.language = language;
+  result.menu = await app.evaluate(({ Menu }) => Menu.getApplicationMenu().items[0].label);
+  assert.equal(result.menu, desktopText(language).game);
+  result.play = (await page.locator('#play').textContent()).trim();
+  assert.equal(result.play, { nl: 'Spelen', en: 'Play', fr: 'Jouer', es: 'Jugar' }[language]);
+  result.title = await page.title();
+  picture('launcher');
+  chooser.screenshotSha256 = await hash(file('launcher.png'));
+}
+
+async function checkDialogue() {
+  // Observe the actual master mix when the native voice queue starts.
+  // The host output is muted. This does not test a physical speaker.
+  const voice = await page.waitForFunction(() => {
+    const scene = __game.state().cutscene?.scene;
+    return scene?.kind === 'dialogue' && scene.cue;
+  }, null, { timeout: 20000 });
+  const cue = await voice.jsonValue();
+  await page.evaluate(() => __audioCapture.start());
+  await wait(2000);
+  const recording = await page.evaluate(() => __audioCapture.stop());
+  const data = Buffer.from(recording.base64, 'base64');
+  fs.writeFileSync(file('dialogue.webm'), data);
+  const pcm = execFileSync('ffmpeg', ['-v', 'error', '-threads', '1', '-i', 'pipe:0',
+    '-ac', '2', '-ar', '24000', '-f', 'f32le', 'pipe:1'], { input: data });
+  const samples = new Float32Array(pcm.buffer, pcm.byteOffset, pcm.byteLength / 4);
+  const rms = Math.sqrt(samples.reduce((sum, value) => sum + value * value, 0) / samples.length);
+  result.dialogue = { cue, seconds: samples.length / 48000, rms, sha256: await hash(file('dialogue.webm')) };
+  assert.ok(result.dialogue.seconds >= 1 && rms > 1e-5, 'Short or silent dialogue recording');
+}
+
 async function inGame() {
+  if (!web) await chooseLanguage();
   if (rider) {
     const { files } = JSON.parse(fs.readFileSync(rider));
     await page.evaluate(rows => {
       for (const [name, data] of rows) localStorage.setItem('barbiepaardrijclub.file:' + name, data);
     }, files);
   } else {
-    if (language !== 'nl') await page.selectOption('#language', language);
-    await page.waitForFunction(lang => document.documentElement.lang === lang &&
-      window.__game?.state().edition === lang && !document.querySelector('#play').disabled, language);
-    await wait(450);
-    result.language = language;
-    result.menu = await app.evaluate(({ Menu }) => Menu.getApplicationMenu().items[0].label);
-    assert.equal(result.menu, desktopText(language).game);
-    result.play = await page.locator('#play').textContent();
-    result.title = await page.title();
-    picture('launcher');
     await app.evaluate(({ BrowserWindow }) => BrowserWindow.getAllWindows()[0].setSize(900, 690));
     await page.waitForFunction(() => innerWidth === 900);
     result.resized = await page.evaluate(() => [innerWidth, innerHeight]);
@@ -217,6 +275,7 @@ async function inGame() {
   const play = await page.locator('#play').boundingBox();
   await touch(play.x + play.width / 2, play.y + play.height / 2);
   for (const name of ['Mattel', 'Human Code', 'Barbie Software']) await skip(name);
+  if (startup) await checkDialogue();
   await settle(2600); await tap(530, 370);
   await page.waitForFunction(() => __game.state().controls?.kind === 'signin', null, { timeout: 30000 });
   if (startup) {

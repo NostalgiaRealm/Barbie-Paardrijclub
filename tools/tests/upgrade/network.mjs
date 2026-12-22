@@ -293,13 +293,25 @@ export async function watch(page,{builds,out,phase,latest,stage}) {
         if(!path.endsWith('.wasm')) throw e;
         // Worker and page observers can see the final event in either order.
         await new Promise(resolve=>setTimeout(resolve,300));
-        const row = wire.find(r=>r.path===path);
+        const row = wire.findLast(r=>r.path===path && r.phase===record.phase);
         const other = await row?.wasmBody;
         if(!other?.length && row?.decoded===span.length) {
           const capture=await row.streamed;
           if(capture?.length===span.length) {
             record.proof='completed CDP load and streamed browser SHA-256';
             return capture;
+          }
+        }
+        if(!other?.length && stage && row?.decoded===span.length && row.wireStatus===200 &&
+           row.status===200 && !range && !row.disk && /evicted from inspector cache/i.test(e.message)) {
+          // A worker attached after the request began can lose the inspector
+          // buffer. Require a completed browser transfer and the digest of
+          // the exact gzip response decoded by the independent staging host.
+          const sent=stage.records.filter(r=>!r.probe && r.phase===record.phase && r.path===path && r.status===200);
+          if(sent.length===1 && sent[0].wasmSHA256 && sent[0].etag===row.received.etag &&
+             sent[0].lastModified===row.received.lastModified && sent[0].encodedBodyBytes===Number(row.received.contentLength)) {
+            record.proof='completed CDP load and SHA-256 of decoded staging Wasm response';
+            return {length:row.decoded,hash:sent[0].wasmSHA256};
           }
         }
         if(!other?.length) throw e;

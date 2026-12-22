@@ -104,6 +104,14 @@ for(const label of names) {
       alternateProofs:responses.filter(r=>r.verified&&r.proof).length,
       fullRangeResponses:(stage?network:responses).filter(r=>r.range&&r.status===200).length}
   };
+  if (run.inputs?.revision==='r3' && step.latest) {
+    const path=bases.candidate+'src/web/stable.png';
+    const art=responses.find(r=>r.path===path && r.verified);
+    const digest=sha(step.chooser?.sha256);
+    if (!digest || digest!==art?.sha256 || step.chooser?.languages?.join(',')!=='nl,en,fr,es')
+      gaps.push(label+' missing language or stable artwork verification');
+    else entry.chooser={languages:['nl','en','fr','es'],path,sha256:digest};
+  }
   if(before && step.initial) {
     entry.restored={sameRider:before.rider===step.initial.rider,sameSaveBytes:!!sha(before.hash)&&before.hash===step.initial.hash,
       samePreferences:JSON.stringify(step.initial.prefs)===JSON.stringify(before.prefs) && step.initial.volume===before.volume};

@@ -47,7 +47,7 @@ def verify_file(row):
     suffix = Path(row['path']).suffix
     expected = {'.wasm': {'application/wasm'}, '.js': {'application/javascript', 'text/javascript'},
                 '.css': {'text/css'}, '.json': {'application/json'}, '.html': {'text/html'}, '.pdf': {'application/pdf'},
-                '.ico': {'image/x-icon', 'image/vnd.microsoft.icon'}}
+                '.png': {'image/png'}, '.ico': {'image/x-icon', 'image/vnd.microsoft.icon'}}
     if suffix in expected:
         require(mime in expected[suffix], 'Incorrect MIME: ' + row['path'] + ': ' + mime)
     elif suffix not in ('.txt',):

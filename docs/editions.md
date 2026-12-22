@@ -58,3 +58,11 @@ The [packer](../tools/editions/prepare.py) writes to a new folder. It compares a
 ## Maintainer’s tool archive
 
 The separate Tools archive for the Dutch disc was assembled and checked against its 19 recorded files. The restored tools recovered 65,536 bytes from a 32-sector French sample, matching the corresponding ISO bytes. They found 56 OMT archives on each disc and compressed the first 16,762,707-byte input part to 9,511,294 bytes. These checks cover the archived tools. Public builds use the versioned tools in this repository and the dependencies in the lockfile.
+
+## The stable on the opening screen
+
+Each disc originally launched one language. The combined edition uses the four stalls for a new language menu. The brass plates, prize rosette and pink ribbon heading are browser controls inspired by the game's horse names and membership card. They leave the later horse choice unchanged. The translated headings use the game titles from the four editions.
+
+- [Stable frame](../source/web/stable.png) is a 640 × 480 canvas capture from the supplied Dutch game. After creating a new rider, enter the club, skip the introduction, let the camera settle and capture the canvas while Barbie gestures toward the horses. The capture excludes the browser overlays. The layout crops the bottom of the frame below the floor and reuses the same stall regions in portrait. It draws on the original `stable.omt` background (`Canv` 0), `BarbieAmbient` (`HCAn` 6) and the four head animations (`HCAn` 0–3). An independent [original Windows screen](../evidence/release/1.1.0/r3/original-stable.png) shows this room before horse selection.
+- [Selection sound](../source/web/pickname.wav) is the original `pickname` cue, `stable.omt` WAVE 50, copied from `archives/stable/members/WAVE_00000032.wav` under the recovered authored content. The chooser observes the volume and mute controls. A blocked sound cannot prevent switching.
+- Both shared files are included in source, the browser export and the desktop runtime. The [chooser check](../evidence/release/1.1.0/r3/chooser.json) records their SHA-256 digests and which resources were requested before Play. Selecting a different stall opens the corresponding language in the same page. Its specific game data loads when Play is pressed.

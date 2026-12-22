@@ -58,10 +58,12 @@ async function settle(limit=12000) {
 try {
   await p.goto(url.href);
   await p.locator('#play:enabled').waitFor({timeout:15000});
+  await p.tap(`#language button[data-lang="${lang}"]`);
   if(lang!=='nl'){
-    await p.selectOption('#language',lang);
     await p.waitForFunction(l=>document.documentElement.lang===l&&window.__game?.state().edition===l,lang);
   }
+  assert.equal(await p.getAttribute('#language [aria-pressed=true]', 'data-lang'),lang);
+  await p.locator('#start img').evaluate(image=>image.decode());
   await shot('01-start');
   assert.equal(await p.evaluate(()=>crossOriginIsolated), true);
   await p.tap('#b-settings');

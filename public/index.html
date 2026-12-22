@@ -18,20 +18,25 @@
     <span id="media-status" role="status" hidden></span>
     <div id="cursor-clip" aria-hidden="true"><div id="vcursor" hidden></div></div>
     <div id="start" class="overlay">
-      <div class="card">
-        <h1>Barbie Paardrijclub</h1>
-        <label class="edition">Taal
-          <select id="language" autocomplete="off">
-            <option lang="nl" value="nl">Nederlands</option>
-            <option lang="en" value="en">English</option>
-            <option lang="fr" value="fr">Français</option>
-            <option lang="es" value="es">Español</option>
-          </select>
-        </label>
-        <p class="sub">Elke taal heeft eigen opgeslagen spellen.</p>
-        <button id="play" class="primary" disabled>Laden…</button>
-        <p class="mouse-hint sub">De muis blijft in het spel. Druk op Esc om te pauzeren en de muis vrij te geven.</p>
-        <p id="status" class="status"></p>
+      <div class="club">
+        <img class="stable" src="src/web/stable.png" alt="" width="640" height="480" draggable="false">
+        <header>
+          <h1>Barbie Paardrijclub</h1>
+          <p id="choose">Kies je taal</p>
+        </header>
+        <fieldset id="language" aria-labelledby="choose" aria-describedby="separate" disabled>
+          <button type="button" lang="nl" data-lang="nl"><span>Nederlands</span></button>
+          <button type="button" lang="en" data-lang="en"><span>English</span></button>
+          <button type="button" lang="fr" data-lang="fr"><span>Français</span></button>
+          <button type="button" lang="es" data-lang="es"><span>Español</span></button>
+        </fieldset>
+        <footer>
+          <button id="play" disabled>Laden…</button>
+          <p id="status" role="status"></p>
+          <p id="separate">Elke taal heeft eigen opgeslagen spellen.</p>
+          <p class="mouse-hint">De muis blijft in het spel. Druk op Esc om te pauzeren en de muis vrij te geven.</p>
+        </footer>
+        <audio id="pick" src="src/web/pickname.wav" preload="auto"></audio>
       </div>
     </div>
     <div id="dialog" class="overlay" hidden>

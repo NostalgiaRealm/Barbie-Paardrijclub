@@ -21,7 +21,7 @@ await mkdir(values.out, { recursive: true });
 const sha = data => createHash('sha256').update(data).digest('hex');
 const base = '/barbiepaardrijclub/';
 const types = { '.js':'text/javascript', '.css':'text/css', '.html':'text/html', '.json':'application/json',
-  '.txt':'text/plain', '.ico':'image/x-icon', '.wasm':'application/wasm', '.png':'image/png' };
+  '.txt':'text/plain', '.ico':'image/x-icon', '.wasm':'application/wasm', '.wav':'audio/wav', '.png':'image/png' };
 const options = { viewport: { width: 844, height: 390 }, isMobile: true, hasTouch: true, deviceScaleFactor: 2 };
 const plans = ['old', 'old-limit', 'clean', 'limit'];
 assert(!values.case || plans.includes(values.case));
@@ -44,7 +44,7 @@ async function run(browser, plan) {
     if (rejectAll) return [503, '1'];
     if (phase === 'help' && /help[^/]*\.txt$/.test(file) && !helpRefusals++)
       return [503, new Date(Date.now() + 1800).toUTCString()];
-    if (phase !== 'start' || (!file.includes('game/') && !range && !/\/(worker|directsound-worklet)\.js$/.test(file))) return;
+    if (phase !== 'start' || file.endsWith('.wav') || (!file.includes('game/') && !range && !/\/(worker|directsound-worklet)\.js$/.test(file))) return;
     const time = Date.now();
     while (recent.length && recent[0] <= time - windowMs) recent.shift();
     recent.push(time);
@@ -74,9 +74,10 @@ async function run(browser, plan) {
       const source = await readFile(file);
       let body = source;
       if (range) {
-        const match = /^bytes=(\d+)-(\d+)$/.exec(range);
+        // A browser may preload the short selection cue with bytes=0-.
+        const match = /^bytes=(\d+)-(\d*)$/.exec(range);
         assert(match);
-        const start = Number(match[1]), end = Number(match[2]);
+        const start = Number(match[1]), end = match[2] ? Number(match[2]) : source.length - 1;
         assert(start <= end && end < source.length);
         body = source.subarray(start, end + 1);
         headers['Content-Range'] = record.contentRange = `bytes ${start}-${end}/${source.length}`;

@@ -46,7 +46,7 @@ try {
   copy('assets/icons/barbiepaardrijclub.ico','favicon.ico');
   copy('game-inputs/Handleiding.pdf','game/Handleiding.pdf',
     '8473eb14cc2427a4b6ee02da7a2ee9e977eca2a1199ee37797db98f07b38adbc');
-  for (const file of ['style.css', 'ride-controls.css', 'cutscene-skip.css'])
+  for (const file of ['style.css', 'ride-controls.css', 'cutscene-skip.css', 'stable.png', 'pickname.wav'])
     copy('source/web/' + file, 'src/web/' + file);
   for (const file of fs.readdirSync(path.join(ROOT,'source/web')).filter(n => /^help(?:\.[a-z]{2})?\.txt$/.test(n)))
     copy('source/web/' + file,'game/' + file);

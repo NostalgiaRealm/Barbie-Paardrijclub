@@ -4,7 +4,7 @@
 
 ## What changes for players
 
-- Choose Dutch, English, French or Spanish before pressing Play. Each edition uses its own original pictures, voices, movies, text and save files. Existing Dutch riders stay in the Dutch edition. The manual is in Dutch.
+- Pick Dutch, English, French or Spanish on the horses’ nameplates in the stable. The rosette shows which language will start when you press Play. Your choice of horse comes later. Each edition uses its own original pictures, voices, movies, text and save files. Existing Dutch riders stay in the Dutch edition. The manual is in Dutch.
 - During a movie or a spoken line, press E, press the controller's X or Square button, or tap once on the play area. A second press skips the next line. Choices wait for you. The mouse button retains the hold gesture for movies.
 - Press F9 to hide all extra controls and indicators during play, including Skip. Press it again to restore them. The **Show Skip button** setting also lets you hide just that button. E, X / Square and touch still skip. The optional update counter is off by default. Animation timing is unchanged.
 - The pink game cursor stays visible on its own during dialogue. The resolution readout is confined to settings. The Desktop Horse message when quitting uses the selected language.
@@ -25,6 +25,6 @@ With Node 24, use `npm ci` and `npm run build`. Run `node tools/tests/edition-co
 
 The [test record](functional-parity.md) covers the selected activity, regressions, save compatibility and web upgrade. The release keeps the original fixed 4:3 presentation. The original animation timing was retained. No frame-rate benchmark was run for this edition. The [known differences](original-anomalies.md) include six unresolved original sound names. The supplied discs have no matching clips. No replacement recordings have been guessed.
 
-The first 1.1.0 web deployment was `20261221T222221Z`. The final controls update uses `20261221T235025Z`. Keep the first 1.1.0 deployment as the [rollback target](hosting.md) and preserve its non-index URLs for returning players. Desktop version 1.0.4 predates the website's print correction.
+The first 1.1.0 web deployment was `20261221T222221Z`. The controls update `20261221T235025Z` is the [rollback target](hosting.md) for the stable language chooser. The new website retains the earlier URLs for players with the game open. Desktop version 1.0.4 predates the website's print correction.
 
 Both [staged upgrades](functional-parity.md#website-upgrade) passed. See the [post-tag test record](https://github.com/NostalgiaRealm/Barbie-Paardrijclub/blob/main/docs/functional-parity.md) for the public checkouts, package checks and live deployment.

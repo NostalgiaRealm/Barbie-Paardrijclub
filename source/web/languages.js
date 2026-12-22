@@ -26,7 +26,7 @@ const translations = new Map([
   ["Ongeldig opgeslagen bestand.", ["Invalid saved file.", "Fichier de sauvegarde incorrect.", "Archivo de partida no válido."]],
   ["Ongeldige spelinstellingen.", ["Invalid game settings.", "Réglages du jeu incorrects.", "Ajustes de juego no válidos."]],
   ['Barbie Paardrijclub', titles.slice(1)],
-  ['Taal', ['Language','Langue','Idioma']],
+  ['Kies je taal', ['Choose your language','Choisis ta langue','Elige tu idioma']],
   ['Elke taal heeft eigen opgeslagen spellen.', ['Each language has its own saved games.', 'Chaque langue possède ses propres sauvegardes.', 'Cada idioma tiene sus propias partidas guardadas.']],
   ['De muis blijft in het spel. Druk op Esc om te pauzeren en de muis vrij te geven.', ['The game captures the mouse. Press Esc to pause and release it.', 'Le pointeur reste dans le jeu. Appuie sur Échap pour faire une pause et le libérer.', 'El cursor se mantiene dentro del juego. Pulsa Esc para pausar y liberarlo.']],
   ['Spelen',['Play','Jouer','Jugar']],
@@ -119,18 +119,20 @@ export function tr(value) {
   return index ? translations.get(value)?.[index-1] ?? value : value;
 }
 
+// Reload only the launcher. Each edition has its own game configuration,
+// help, storage handles and (in Electron) application menus.
+export function chooseLanguage(code) {
+  if (!editions.includes(code)) return;
+  try { localStorage.setItem(key, code); } catch { /* The URL works without storage. */ }
+  if (code === edition) return;
+  const target = new URL(location.href);
+  target.searchParams.set('lang', code);
+  location.replace(target);
+}
+
 export function localizePage() {
   document.documentElement.lang = edition;
   document.title = title;
-  const chooser = document.getElementById('language');
-  chooser.value = edition;
-  chooser.addEventListener('change', () => {
-    if (!editions.includes(chooser.value)) return;
-    try { localStorage.setItem(key, chooser.value); } catch { /* Query still selects this edition. */ }
-    const target = new URL(location.href);
-    target.searchParams.set('lang', chooser.value);
-    location.replace(target);
-  });
   document.querySelector('#help h2').textContent = title + ' · ' + tr('Spelhulp');
   if (!index) return;
   for (const el of document.querySelectorAll('#app, #app *')) {

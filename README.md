@@ -2,7 +2,9 @@
 
 [Play online](https://games.nostalgiarealm.com/barbiepaardrijclub/) · [Get 1.1.0 on GitHub](https://github.com/NostalgiaRealm/Barbie-Paardrijclub/releases/tag/v1.1.0) · [Get 1.1.0 on GitLab](https://gitlab.com/Nostalgia_Realm/Barbie-Paardrijclub/-/releases/v1.1.0)
 
-Choose an edition on the opening screen. The browser and all six offline packages include the game files, music and movies. The launcher remembers the last language. Each edition has its own riders, photos and in-game preferences. Browser display and volume controls are shared. Existing Dutch saves stay in their original store.
+Choose a language by clicking or tapping a horse’s nameplate, then press Play. A pink rosette marks the current language. Use the arrow keys and Enter, or the controller’s directional pad and A / ✕. The controller’s Start button starts the selected edition. You’ll choose your horse separately after signing in.
+
+The browser and all six offline packages include the game files, music and movies. After exiting the game, you can [switch languages in the stable](docs/functional-parity.md#choosing-a-language-in-the-stable). The launcher remembers the last language. Each edition has its own riders, photos and in-game preferences. Browser display and volume controls are shared. Existing Dutch saves stay in their original store.
 
 | Language | Original edition |
 |---|---|

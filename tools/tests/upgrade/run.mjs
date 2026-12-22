@@ -9,7 +9,7 @@ import { parseArgs } from 'node:util';
 import { chromium } from 'playwright';
 import { gameRoute, mobile, saveState } from './game.mjs';
 import { partial, summary, watch } from './network.mjs';
-import { releases, site, staging, version } from './server.mjs';
+import { previousRuntime, releases, site, staging, version } from './server.mjs';
 
 const {values: options}=parseArgs({options:{
   mode:{type:'string',default:'stage'},manual:{type:'boolean'},out:{type:'string'},
@@ -19,12 +19,12 @@ const {values: options}=parseArgs({options:{
   candidate:{type:'string',default:'dist/barbiepaardrijclub'},
 }});
 const {mode} = options;
-options.previous ??= options.revision==='r2' ? 'release-1.1.0/runtime' : 'release-print-preview/runtime';
+options.previous ??= previousRuntime(options.revision);
 assert(!options['clean-control'] || (mode==='live' && !options.manual),
   'Only use --clean-control for a fresh control after the live switch');
 assert(mode==='stage'||!options['stable-media'],'--stable-media is only available in staging');
 assert(['stage','live'].includes(mode) && options.out,
-  'Usage: node tools/tests/upgrade/run.mjs --mode stage|live --out NEW-DIRECTORY [--revision r2] [--manual]');
+  'Usage: node tools/tests/upgrade/run.mjs --mode stage|live --out NEW-DIRECTORY [--revision r2|r3] [--manual]');
 const out=resolve(options.out);
 const profiles=join(out,'private-profiles');
 await mkdir(dirname(out),{recursive:true});
@@ -102,6 +102,19 @@ async function launch(profile,label,{latest,prior}) {
   assert.equal(identity.base,site+(latest?builds.bases.candidate:builds.bases.previous));
   assert(!identity.controller,'unexpected service worker control');
   step.identity=identity;
+  if(latest && options.revision==='r3') {
+    // Keep the Dutch rider's existing profile. Observe the actual menu on
+    // this navigation, with no synthetic request or extra language switch.
+    const buttons=page.locator('#language button[data-lang]');
+    const languages=await buttons.evaluateAll(list=>list.map(b=>b.dataset.lang));
+    assert.deepEqual(languages,['nl','en','fr','es']);
+    assert.equal(await buttons.and(page.locator('[aria-pressed="true"]')).getAttribute('data-lang'),'nl');
+    const path=builds.bases.candidate+'src/web/stable.png';
+    const loaded=await page.locator('#start img').evaluateAll((imgs,url)=>imgs.some(img=>
+      img.currentSrc===url && img.complete && img.naturalWidth && img.naturalHeight && img.getClientRects().length),site+path);
+    assert(loaded,'Missing or undecodable stable artwork at '+path);
+    step.chooser={languages,path};
+  }
   report.browser=ctx.browser()?.version()||identity.browser;
   step.initial=await saveState(page);
   if(prior) {
@@ -113,6 +126,11 @@ async function launch(profile,label,{latest,prior}) {
   step.tack=await game.toTackroom({fresh:!prior});
   if(prior) compare(step.tack,prior,profile);
   await net.drain();
+  if(step.chooser) {
+    const art=net.records.find(r=>r.path===step.chooser.path && r.verified);
+    assert(art,'No verified response for the stable artwork');
+    step.chooser.sha256=art.sha256;
+  }
   step.partial=partial(net.records);
   assert(step.partial.length,'no partially read archive at the tack room');
   assert.equal(page.workers().length,1,'game worker missing');

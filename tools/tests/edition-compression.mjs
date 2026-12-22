@@ -257,11 +257,11 @@ async function browser() {
       const response=await page.goto(site,{timeout:60000});
       assert.equal((await response.serverAddr())?.ipAddress,'127.0.0.1');
       await page.locator('#play:enabled').waitFor();
-      if(await page.inputValue('#language')!==code) {
-        await page.selectOption('#language',code);
+      if(await page.getAttribute('#language [aria-pressed=true]', 'data-lang')!==code) {
+        await page.tap(`#language button[data-lang="${code}"]`);
         await page.waitForFunction(c=>window.__game?.state().edition===c && document.documentElement.lang===c,code);
       }
-      assert.equal(await page.inputValue('#language'),code);
+      assert.equal(await page.getAttribute('#language [aria-pressed=true]', 'data-lang'),code);
       assert.equal(await page.evaluate(()=>document.baseURI),site+prefix);
       const game=gameRoute(page,{out,prefix:phase});
       const play=Date.now();

@@ -22,6 +22,37 @@ def sha(file):
         return hashlib.file_digest(stream, 'sha256').hexdigest()
 
 
+def visible_launcher(capture, env, log):
+    """Read a single passive desktop capture without sending any input."""
+    def raster(*args):
+        return sp.check_output(['magick', str(capture), *args], env=env)
+
+    # Sample the game area, avoiding the title and native menu bars. Even
+    # with only four bits per channel, the stable has a varied palette.
+    area = ['-crop', '1092x717+94+145', '+repage']
+    colors = int(raster(*area, '-resize', '64x48!', '-depth', '4', '-format', '%k', 'info:'))
+    if colors < 80:
+        return None
+
+    expected = ['Barbie', 'Nederlands', 'English', 'Spelen']
+    # On a textured background the sparse-text pass can miss a label.
+    # Separate dark and light lettering on the *same* captured frame.
+    # Never combine evidence from different phases of the launch.
+    words = ''
+    for mode, args in [
+        ('full', ['-resize', '200%']),
+        ('dark', [*area, '-colorspace', 'Gray', '-resize', '200%', '-threshold', '42%']),
+        ('light', [*area, '-colorspace', 'Gray', '-resize', '200%', '-threshold', '75%', '-negate']),
+    ]:
+        text = sp.check_output(['tesseract', 'stdin', 'stdout', '-l', 'eng', '--psm', '11'],
+                               input=raster(*args, 'png:-'), env=env, stderr=log)
+        log.write(text)
+        words += '\n' + text.decode().casefold()
+        if all(label.casefold() in words for label in expected):
+            return dict(visibleLabels=expected, sampledColors=colors, lastOCRPass=mode)
+    return None
+
+
 def windows(folder, artifact, installer):
     # This directory and the X display are unique to one package launch.
     home = folder / 'home'
@@ -75,26 +106,15 @@ def windows(folder, artifact, installer):
         app = sp.Popen(['wine', str(executable)], env=env, cwd=target,
                        stdout=log, stderr=sp.STDOUT)
         deadline = time.monotonic() + 55
-        expected = ['Barbie', 'Nederlands', 'Spelen']
         while time.monotonic() < deadline:
             time.sleep(0.5 if len(captured) < 8 else 2)
             shutil.copyfile(snapshot(), capture)
-            raster = sp.check_output(['magick', str(capture), '-resize', '200%', 'png:-'], env=env)
-            words = sp.check_output(['tesseract', 'stdin', 'stdout', '-l', 'eng', '--psm', '11'],
-                                    input=raster, env=env, stderr=log).decode()
-            if 'Barbie' in words and 'Nederlands' in words and 'Spelen' not in words:
-                # The dark text on the pink Play button can get discarded
-                # by full-screen OCR. Read its interior at the fixed Xvfb size.
-                button = sp.check_output(['magick', str(capture), '-crop', '80x28+600+526', '+repage',
-                    '-resize', '400%', '-threshold', '42%', '-bordercolor', 'white', '-border', '15',
-                    'png:-'], env=env)
-                words += sp.check_output(['tesseract', 'stdin', 'stdout', '-l', 'eng', '--psm', '11'],
-                                         input=button, env=env, stderr=log).decode()
-            if all(word in words for word in expected):
+            observed = visible_launcher(capture, env, log)
+            if observed:
                 shutil.copyfile(capture, evidence / (label + '-launcher.png'))
                 return dict(wine=sp.check_output(['wine', '--version'], text=True, env=env).strip(),
                             scope='Displayed Dutch launcher only. Native Windows and gameplay under Wine unverified.',
-                            freshPrefix=True, silentInstall=installer, visibleLabels=expected,
+                            freshPrefix=True, silentInstall=installer, **observed,
                             display='Xvfb 1280x960x24', command='wine barbiepaardrijclub.exe',
                             beforeLaunch=captured[0], passiveDesktopCaptures=captured[1:],
                             screenshotSha256=sha(capture), executableSha256=sha(executable),

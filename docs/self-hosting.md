@@ -41,6 +41,8 @@ location /club/ {
         text/plain txt;
         application/pdf pdf;
         image/x-icon ico;
+        image/png png;
+        audio/wav wav;
         application/octet-stream bin;
     }
     default_type application/octet-stream;

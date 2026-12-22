@@ -76,9 +76,49 @@ async function targets(label) {
   await save();
   assert(result.length && result.every(r=>r.inside&&r.unobstructed),JSON.stringify(result));
 }
-try {
-  p.setDefaultTimeout(45000);
-  cmd('settings','put','system','accelerometer_rotation','0');
+async function checkChooser() {
+  const resources = new Set();
+  const record = r => resources.add(new URL(r.url()).pathname);
+  p.on('request', record);
+  await turn(0);
+  await p.goto(url, {timeout:60000});
+  for (const [lang,play,rotation] of [['fr','Jouer',0], ['es','Jugar',1], ['en','Play',0], ['nl','Spelen',1]]) {
+    await turn(rotation);
+    await hit('#language [data-lang="'+lang+'"]');
+    await p.waitForFunction(code => window.__game?.state().edition===code &&
+      document.querySelector('#language [aria-pressed=true]')?.dataset.lang===code,lang);
+    await p.locator('#start img').evaluate(art => art.decode());
+    assert.equal(await p.innerText('#play'),play);
+    const sizes=await p.locator('#language button, #play').evaluateAll(nodes=>nodes.map(b=>{
+      const r=b.getBoundingClientRect();
+      return {id:b.dataset.lang||b.id,w:r.width,h:r.height,
+        visible:r.left>=0 && r.right<=innerWidth+1 && r.top>=0 && r.bottom<=innerHeight+1,
+        hit:b.contains(document.elementFromPoint(r.x+r.width/2,r.y+r.height/2))};
+    }));
+    assert.equal(sizes.length,5);
+    assert(sizes.every(b=>b.w>=43.5 && b.h>=43.5 && b.visible && b.hit),JSON.stringify(sizes));
+    const hintFits=await p.locator('#separate').evaluate(el=>{
+      const r=el.getBoundingClientRect(), club=el.closest('.club').getBoundingClientRect();
+      return r.height>0 && r.bottom<=Math.min(club.bottom,innerHeight)+1;
+    });
+    assert(hintFits,'Clipped save hint');
+    mark('selected',{lang,play,rotation,sizes,hintFits});
+    await p.screenshot({path:path.join(folder,'stable-'+lang+'.png'),scale:'css'});
+    await save();
+  }
+  p.off('request',record);
+  report.launcherResources=[...resources].sort();
+  assert(!report.launcherResources.some(u=>/\/(data\/|game\/|worker\.js$)/.test(u)));
+  game=gameRoute(page,{out:folder,prefix:'chooser'});
+  await hit('#play');
+  for(const name of ['Mattel','Human Code','Barbie Software'])await game.skip(name);
+  await game.until('preferences',{limit:80000});
+  const state=await game.shot('preferences');
+  assert.equal(state.audio,'running');
+  report.chooser={selectedEdition:'nl',preferences:true,audio:state.audio,skips:3};
+}
+
+async function loadingAndRiding() {
   if(resume){
     const interrupted=JSON.parse(await fs.readFile(path.join(folder,'device.json'),'utf8'));
     assert(interrupted.url===url&&interrupted.sessions.at(-1)?.tack&&interrupted.status==='failed');
@@ -172,6 +212,13 @@ try {
     await game.shot('resized');
     assert.equal((await game.state()).kind,'trail');
   }
+}
+
+try {
+  p.setDefaultTimeout(45000);
+  cmd('settings','put','system','accelerometer_rotation','0');
+  if (process.env.BARBIE_CHOOSER_ONLY === '1') await checkChooser();
+  else await loadingAndRiding();
   assert.deepEqual(report.exceptions,[]);
   report.status='passed';
 } catch(e){

@@ -100,6 +100,20 @@ This runs the race, saves, closes Chrome and reopens that fresh profile. It cann
 
 For the live clean control, Chrome can close the worker at Stoppen before either observer can read the last response body. [The range check](clean-range.mjs) accepts only one completed 206 of the exact range, matching strong validator, date and length. It reads the named pack in that test's fresh Chrome disk cache. It verifies the fragment offsets and CRCs and hashes their concatenated contents against the release. A missing fragment, overlap, altered byte or unsupported format fails the check. This fallback does not use a normal browser profile, make another request, or accept a digest inferred from the local game. The two early [exit captures](../../../evidence/release/1.1.0/exit-cache.json) were checked after the observers lost the last response.
 
-### Same-version correction
+### Same-version updates
 
-Use `--revision r2` for the update from the first 1.1.0 site to the corrected controls. This selects the previous `release-1.1.0/runtime` and compares its `v/1.1.0/` documents with the new `v/1.1.0-r2/` export. Keep the public version in the switch marker at `1.1.0`. Run both local cases before starting the live one. Use the same flag with `--clean-control` if repeating only the control.
+Select the transition for the deployed predecessor. Keep the public version in the switch marker at `1.1.0`. Use the same flag for both staging runs, the authorized live switch and any subsequent `--clean-control` run.
+
+| Change | Flag | Previous runtime | Previous base | Candidate base |
+| --- | --- | --- | --- | --- |
+| Control fixes | `--revision r2` | `release-1.1.0/runtime` | `v/1.1.0/` | `v/1.1.0-r2/` |
+| Stable language chooser | `--revision r3` | `release-1.1.0-r2/runtime` | `v/1.1.0-r2/` | `v/1.1.0-r3/` |
+
+For the language chooser, run both local cases first.
+
+```sh
+node tools/tests/upgrade/run.mjs --mode stage --revision r3 --out temp_work/110/r3-stage
+node tools/tests/upgrade/run.mjs --mode stage --revision r3 --stable-media --out temp_work/110/r3-stable
+```
+
+The runner checks the predecessor release ID and manifest. Each new launch in r3 must load the four language buttons with Dutch selected and display the decoded stable artwork from the new version directory. The private report records the verified PNG digest under each new phase’s `chooser` field. [The chooser checks](../language-chooser.mjs) exercise language changes separately so the race profiles keep their original Dutch saves throughout the upgrade.

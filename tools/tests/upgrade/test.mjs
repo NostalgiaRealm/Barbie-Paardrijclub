@@ -4,7 +4,7 @@ import { mkdir, mkdtemp, rm, symlink, writeFile } from 'node:fs/promises';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { partial } from './network.mjs';
-import { interval, prefix, releases, routes, sha, staging, version } from './server.mjs';
+import { interval, prefix, previousRuntime, releases, routes, sha, staging, version } from './server.mjs';
 
 test('strict single ranges and partially read media coverage',()=>{
   assert.deepEqual(interval('bytes=10-19',20),{start:10,end:19,length:10});
@@ -51,13 +51,23 @@ test('loopback TLS, retained URLs, entry replacement and stable/rotated validato
   }
 });
 
-test('r2 uses the packaged predecessor, retaining its URLs and testing its actual packs',async t=>{
-  const dir=await mkdtemp(join(tmpdir(),'barbie-r2-'));
+test('only known web revisions can select a previous build',()=>{
+  assert.equal(previousRuntime(),'release-print-preview/runtime');
+  assert.equal(previousRuntime('r2'),'release-1.1.0/runtime');
+  assert.equal(previousRuntime('r3'),'release-1.1.0-r2/runtime');
+  assert.throws(()=>routes('r4'),/Unsupported web revision/);
+});
+
+for(const [revision,base,releaseId,next] of [
+  ['r2','v/1.1.0/','20261221T222221Z','v/1.1.0-r2/'],
+  ['r3','v/1.1.0-r2/','20261221T235025Z','v/1.1.0-r3/'],
+]) test(revision+' retains the packaged predecessor URLs and checks its actual packs',async t=>{
+  const dir=await mkdtemp(join(tmpdir(),'barbie-'+revision+'-'));
   t.after(()=>rm(dir,{recursive:true,force:true}));
   const previous=join(dir,'old/runtime'),candidate=join(dir,'new');
-  const old=join(previous,prefix);
-  const index='<head></head>', entry='<head>\n<base href="./'+prefix+'"></head>';
-  const manifest={releaseId:'20261221T222221Z',versionPath:prefix,runtimeFiles:[]};
+  const old=join(previous,base);
+  const index='<head></head>', entry='<head>\n<base href="./'+base+'"></head>';
+  const manifest={releaseId,versionPath:base,runtimeFiles:[]};
   async function add(path,data) {
     manifest.runtimeFiles.push({path,sha256:sha(data)});
     await writeFile(join(previous,path),data);
@@ -66,44 +76,63 @@ test('r2 uses the packaged predecessor, retaining its URLs and testing its actua
     for(const folder of ['game','src/web','data']) await mkdir(join(root,folder),{recursive:true});
     await writeFile(join(root,'index.html'),index);
     for(const f of ['src/web/main.js','src/web/worker.js','game/barbie.wasm'])
-      if(root===old) await add(prefix+f,'first');
+      if(root===old) await add(base+f,'first');
       else await writeFile(join(root,f),'correction');
   }
   await add('index.html',entry);
   await mkdir(join(previous,'src/web'),{recursive:true});
   await add('src/web/main.js','legacy');
+  const png=Buffer.from('89504e470d0a1a0a','hex');
+  if(revision==='r3') {
+    await mkdir(join(previous,prefix,'src/web'),{recursive:true});
+    await add(prefix+'src/web/main.js','original');
+    await writeFile(join(candidate,'src/web/stable.png'),png);
+  }
   const packs=[],files=[];
   for(const name of ['race.omt','common.omt','trlAnims.omt']) {
     const bytes=Buffer.alloc(10240,packs.length),sha256=sha(bytes),url='data/'+sha256+'.bin';
-    await add(prefix+url,bytes);
+    await add(base+url,bytes);
     files.push({path:'D:\\Resources\\'+name,segments:[[packs.length,0,bytes.length]]});
     packs.push({sha256,url});
   }
   const catalog=JSON.stringify({version,files,packs});
-  await add(prefix+'game/files.json',catalog);
+  await add(base+'game/files.json',catalog);
   await writeFile(join(candidate,'game/files.json'),catalog);
   const path=join(previous,'../manifest.json');
   await writeFile(path,JSON.stringify(manifest));
-  const builds=await releases(previous,candidate,'r2');
-  const next=routes('r2').candidate;
-  assert.equal(next,'v/1.1.0-r2/');
+  const builds=await releases(previous,candidate,revision);
+  assert.deepEqual(builds.bases,{previous:base,candidate:next});
+  assert.equal(builds.identities.previous.releaseId,releaseId);
   assert.equal(builds.identities.previous['src/web/main.js'],sha('first'));
   assert.equal(builds.identities.candidate['src/web/main.js'],sha('correction'));
   assert.equal(await builds.asset(next+'src/web/main.js',false),null);
   assert.equal(String(await (await builds.asset('',false)).read()),entry);
-  assert.equal(String(await (await builds.asset('',true)).read()),entry.replace(prefix,next));
+  assert.equal(String(await (await builds.asset('',true)).read()),entry.replace(base,next));
   assert.equal(String(await (await builds.asset('src/web/main.js',true)).read()),'legacy');
-  assert.equal(String(await (await builds.asset(prefix+'src/web/main.js',true)).read()),'first');
+  assert.equal(String(await (await builds.asset(base+'src/web/main.js',true)).read()),'first');
+  if(revision==='r3') assert.equal(String(await (await builds.asset(prefix+'src/web/main.js',true)).read()),'original');
   for(const stableMedia of [false,true]) {
     const srv=await staging(dir,builds,()=>'fixture',{stableMedia});
     try {
+      const art=next+'src/web/stable.png';
+      if(revision==='r3') assert.equal((await srv.request(art)).status,404);
       const results=await srv.switchOnce();
-      assert.equal(results[prefix+packs[0].url].ifRangeStatus,206);
-      assert.equal(results[prefix+packs[stableMedia?2:1].url].ifRangeStatus,200);
+      assert.equal(results[base+packs[0].url].ifRangeStatus,206);
+      assert.equal(results[base+packs[stableMedia?2:1].url].ifRangeStatus,200);
+      if(revision==='r3') {
+        const result=await srv.request(art);
+        assert.equal(result.status,200);
+        assert.equal(result.header('Content-Type'),'image/png');
+        assert.deepEqual(result.data,png);
+        assert.equal((await srv.request(base+'src/web/stable.png')).status,404);
+      }
     } finally {await srv.close();}
   }
+  await writeFile(path,JSON.stringify({...manifest,releaseId:'wrong'}));
+  await assert.rejects(releases(previous,candidate,revision),/Unexpected previous release/);
+  await writeFile(path,JSON.stringify(manifest));
   await writeFile(join(old,'src/web/main.js'),'different');
-  await assert.rejects(releases(previous,candidate,'r2'),/snapshot differs/);
+  await assert.rejects(releases(previous,candidate,revision),/snapshot differs/);
 });
 
 test('fresh-control disk evidence needs the exact game URL, interval and checksum', async () => {
