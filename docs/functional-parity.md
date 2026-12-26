@@ -187,3 +187,11 @@ The [local simulated host](../tools/tests/limited-host-browser.mjs) ran in Playw
 | `clean` | Pass, unchanged |
 
 The [loader tests](../tools/tests/downloads.mjs) include a regression case that fails on 66839e50. Not repeated: the other editions, Firefox, WebKit, Android, desktop packages and the website upgrade.
+
+## Downloads that end early (26 December 2026)
+
+- Symptom: A synchronous read that ended early was asked for again, but at the same address. WebKit and Firefox may answer that from their cache with the short body they kept, so every attempt could fail. Servers that limit requests cause this: Chromium joins a cached piece with a refused one and reports no error.
+- Correction: A repeated synchronous read adds `retry=...` to the address, so no browser can answer it from its cache.
+- Check: `node tools/check-short-answers.mjs [chromium|firefox|webkit]` runs the port's own download functions against a local server that cuts the first one or three answers. Passed in Playwright Chromium, Firefox and WebKit.
+- In the game: `tools/tests/limited-host-browser.mjs --case short` passed with 7 range answers cut in half (local server, Chromium).
+- Not released yet.

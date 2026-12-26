@@ -62,6 +62,12 @@ export function storageRange(file, off, len) {
 // and Content-Range and simply ends early. That is a refusal, not bad data.
 class ShortAnswer extends Error {}
 
+/**
+ * The address for asking again after a short answer: a synchronous request cannot pass the cache in every browser
+ * (WebKit and Firefox may hand back the short body they kept), another address does. Servers ignore the addition.
+ */
+const askAgain = (url) => `${url}${String(url).includes('?') ? '&' : '?'}retry=${Date.now().toString(36)}`;
+
 export function verifiedRange({ status, header, data }, file, off, len, digest, inflate) {
   const {start,length} = storageRange(file,off,len);
   const full = status === 200;
@@ -193,10 +199,9 @@ export function createDownloads({ ctrl, notify = () => {}, digest }) {
       for (;;) {
         const xhr = new XMLHttpRequest();
         try {
-          xhr.open('GET', url, false);
+          xhr.open('GET', waiting ? askAgain(url) : url, false);
           xhr.responseType = 'arraybuffer';
           xhr.setRequestHeader('Range', `bytes=${start}-${start + length - 1}`);
-          if (waiting) xhr.setRequestHeader('Cache-Control', 'no-cache');
           xhr.send();
           return verifiedRange({
             status: xhr.status, header: key => xhr.getResponseHeader(key), data: new Uint8Array(xhr.response),
