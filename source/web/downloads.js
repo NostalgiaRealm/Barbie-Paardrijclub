@@ -120,6 +120,8 @@ async function verifyWhole(response, options) {
   const type = headers.get('Content-Type') || '';
   check(!invalidType.test(type), 'Expected a game file');
   const data = new Uint8Array(await response.arrayBuffer());
+  const announced = headers.has('Content-Encoding') ? 0 : Number(headers.get('Content-Length'));
+  if (data.length < (options.size ?? announced)) throw new ShortAnswer(`Incomplete file (${data.length} bytes)`);
   if (options.size !== undefined) check(data.length === options.size, 'Unexpected file length');
   if (!headers.has('Content-Encoding') && headers.has('Content-Length'))
     check(data.length === Number(headers.get('Content-Length')), 'Incomplete file');
@@ -153,7 +155,7 @@ export function createDownloads({ ctrl, notify = () => {}, digest }) {
     let failures = 0;
     return {
       failed(status, hint, error) {
-        const busy = status === 429 || status === 503 || status === 0 || error instanceof ShortAnswer;
+        const busy = status === 429 || status === 503 || status === 0 || error instanceof ShortAnswer || error instanceof TypeError;
         const max = optional ? 1 : WAIT_MS.length;
         const ms = busy && failures < max ? retryDelay(hint, failures) : 0;
         if (!ms && optional) throw new Error(`${file}: HTTP ${status} (${error.message})`);
@@ -224,7 +226,8 @@ export function createDownloads({ ctrl, notify = () => {}, digest }) {
     bytes: (url, options = {}) => get(url, options, bytes => bytes),
     text: (url, options = {}) => get(url, options, bytes => new TextDecoder().decode(bytes)),
     json: (url, options = {}) => get(url, options, bytes => {
-      const value = JSON.parse(new TextDecoder().decode(bytes));
+      let value;
+      try { value = JSON.parse(new TextDecoder().decode(bytes)); } catch { throw new ShortAnswer('Incomplete list'); }
       check(!options.validate || options.validate(value), 'Invalid game data');
       return value;
     }),
