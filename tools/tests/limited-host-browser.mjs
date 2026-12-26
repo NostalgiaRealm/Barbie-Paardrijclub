@@ -1,7 +1,10 @@
 // Local-only browser test. No proxy, request interception or remote target.
 // node tools/tests/limited-host-browser.mjs [--root dist/barbiepaardrijclub]
-//   [--previous release-print-preview/runtime] [--case old|old-limit|clean|limit]
+//   [--previous release-print-preview/runtime] [--case old|old-limit|clean|limit|old-short|short]
 //   [--out temp_work/limited-host]
+// The short cases cut every fifth range answer in half behind its correct
+// Content-Range, as when Chromium joins a cached piece with a refused one.
+// They run only when named. old-short expects a build that asks the player.
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { mkdir, readFile, realpath, writeFile } from 'node:fs/promises';
@@ -24,11 +27,13 @@ const types = { '.js':'text/javascript', '.css':'text/css', '.html':'text/html',
   '.txt':'text/plain', '.ico':'image/x-icon', '.wasm':'application/wasm', '.wav':'audio/wav', '.png':'image/png' };
 const options = { viewport: { width: 844, height: 390 }, isMobile: true, hasTouch: true, deviceScaleFactor: 2 };
 const plans = ['old', 'old-limit', 'clean', 'limit'];
-assert(!values.case || plans.includes(values.case));
+assert(!values.case || [...plans, 'old-short', 'short'].includes(values.case));
 
 async function run(browser, plan) {
   const prior = plan.startsWith('old');
   const limited = plan.endsWith('limit');
+  const cut = plan.endsWith('short');
+  let ranges = 0;
   const root = await realpath(prior ? values.previous : values.root);
   const started = Date.now(), records = [], errors = [];
   const report = { plan, browser: browser.version(), simulated: true, scope: 'Dutch startup, preferences, help, name, intro and save', records, errors };
@@ -83,6 +88,14 @@ async function run(browser, plan) {
         headers['Content-Range'] = record.contentRange = `bytes ${start}-${end}/${source.length}`;
       }
       const status = range ? 206 : 200;
+      if (cut && range && !file.endsWith('.wav') && ++ranges % 5 === 0) {
+        // No Content-Length: the chunked body ends without a network error.
+        body = body.subarray(0, body.length >> 1);
+        Object.assign(record, { status, bytes: body.length, short: true });
+        res.writeHead(status, { ...headers, 'Content-Type': 'application/octet-stream' });
+        res.write(body);
+        return res.end();
+      }
       Object.assign(record, { status, bytes: body.length, sha256: sha(body) });
       res.writeHead(status, { ...headers, 'Content-Length': body.length,
         'Content-Type': types[path.extname(file)] || 'application/octet-stream' }).end(body);
@@ -95,6 +108,15 @@ async function run(browser, plan) {
   const url = `http://127.0.0.1:${server.address().port}${base}?debug`;
   const page = await browser.newPage(options);
   const game = gameRoute(page);
+  if (cut) await page.addInitScript(() => {
+    window.downloadNotices = [];
+    new MutationObserver(() => {
+      const box = document.querySelector('#download');
+      if (!box || box.hidden) return;
+      const notice = { text: box.querySelector('#download-message').textContent, retry: !box.querySelector('#download-retry').hidden };
+      if (JSON.stringify(window.downloadNotices.at(-1)) !== JSON.stringify(notice)) window.downloadNotices.push(notice);
+    }).observe(document, { subtree: true, childList: true, attributes: true, attributeFilter: ['hidden'] });
+  });
   page.setDefaultTimeout(20000);
   page.on('pageerror', err => errors.push(err.message));
   const tap = async (x,y) => {
@@ -123,6 +145,13 @@ async function run(browser, plan) {
       assert(startupRefusals > 0);
       report.crash = await page.evaluate(() => window.__crash?.message || document.querySelector('#status').textContent);
       assert.match(report.crash, /429/);
+      report.result = 'reproduced';
+      return report;
+    }
+    if (plan === 'old-short') {
+      await page.locator('#download-retry').waitFor();
+      report.retry = await page.locator('#download-message').textContent();
+      assert.match(report.retry, /206/);
       report.result = 'reproduced';
       return report;
     }
@@ -199,10 +228,23 @@ async function run(browser, plan) {
     report.save = true;
     assert(await page.evaluate(() => window.__game.state().running && !window.__crash));
     assert.deepEqual(errors, []);
+    // The save can appear while the last read is still waiting to try again.
+    for (let i = 0; cut && i < 50; i++) {
+      const last = records.findLastIndex(r => r.short);
+      if (records.slice(last+1).some(r => r.file === records[last].file && r.range === records[last].range)) break;
+      await page.waitForTimeout(200);
+    }
     // Each refusal must be followed by the same request succeeding.
     for (const [i, record] of records.entries()) {
-      if (record.status >= 400) assert(records.slice(i+1).some(r => r.file === record.file && r.range === record.range &&
-        (r.status === 200 || r.status === 206)), 'unrecovered ' + record.file);
+      if (record.status >= 400 || record.short) assert(records.slice(i+1).some(r => r.file === record.file && r.range === record.range &&
+        (r.status === 200 || r.status === 206) && !r.short), 'unrecovered ' + record.file);
+    }
+    if (cut) {
+      report.short = records.filter(r => r.short).length;
+      report.notices = await page.evaluate(() => window.downloadNotices);
+      assert(report.short > 0, 'no range answer ended early');
+      assert(report.notices.length > 0, 'the page did not tell the player it waits');
+      assert(report.notices.every(n => !n.retry), 'the player had to press retry');
     }
     report.result = 'pass';
     return report;
@@ -219,7 +261,7 @@ async function run(browser, plan) {
     await new Promise(resolve => server.close(resolve));
     report.summary = Object.fromEntries(['start','help','create','scene'].map(p => [p, summary(p)]));
     await write();
-    console.log(JSON.stringify({ plan, result: report.result, summary: report.summary, state: report.state }));
+    console.log(JSON.stringify({ plan, result: report.result, retry: report.retry, short: report.short, notices: report.notices, summary: report.summary, state: report.state }));
   }
 }
 

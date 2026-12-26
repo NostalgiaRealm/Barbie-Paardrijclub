@@ -57,6 +57,11 @@ export function storageRange(file, off, len) {
   return {start,length:offsets[Math.ceil((off + len)/BLOCK)] - start};
 }
 
+// Chromium can join a cached piece of a file with a network piece into one 206.
+// When the host refuses the second piece, the joined answer keeps its status
+// and Content-Range and simply ends early. That is a refusal, not bad data.
+class ShortAnswer extends Error {}
+
 export function verifiedRange({ status, header, data }, file, off, len, digest, inflate) {
   const {start,length} = storageRange(file,off,len);
   const full = status === 200;
@@ -65,6 +70,8 @@ export function verifiedRange({ status, header, data }, file, off, len, digest, 
   check(full ? range === null : range === `bytes ${start}-${start + length - 1}/${file.size}`, 'Bad Content-Range');
   const type = header('Content-Type') || '';
   check(!invalidType.test(type) && !/^application\/json\b/i.test(type), 'Bad media type');
+  if (!full && data.byteLength < length)
+    throw new ShortAnswer(`Unexpected media length (${data.byteLength} of ${length} bytes)`);
   check(data.byteLength === (full ? file.size : length), 'Unexpected media length');
   const whole = full || (start === 0 && length === file.size);
   if (whole) check(file.sha256 && digest(data) === file.sha256, 'File checksum mismatch');
@@ -140,7 +147,7 @@ export function createDownloads({ ctrl, notify = () => {}, digest }) {
     let failures = 0;
     return {
       failed(status, hint, error) {
-        const busy = status === 429 || status === 503 || status === 0;
+        const busy = status === 429 || status === 503 || status === 0 || error instanceof ShortAnswer;
         const max = optional ? 1 : WAIT_MS.length;
         const ms = busy && failures < max ? retryDelay(hint, failures) : 0;
         if (!ms && optional) throw new Error(`${file}: HTTP ${status} (${error.message})`);

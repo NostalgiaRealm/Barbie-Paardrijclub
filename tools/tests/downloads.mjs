@@ -145,6 +145,28 @@ test('Win32 read retries through the same gate without losing the native stack',
   assert.equal(attempts, 2);
 });
 
+test('a range answer that ends early waits and retries without the player', t => {
+  const before = globalThis.XMLHttpRequest;
+  t.after(() => { globalThis.XMLHttpRequest = before; });
+  const lengths = [B / 2, 0, B];
+  globalThis.XMLHttpRequest = class {
+    open() {}
+    setRequestHeader() {}
+    getResponseHeader(key) { return key === 'Content-Range' ? `bytes ${B}-${2*B-1}/${file.size}` : null; }
+    send() { this.status = 206; this.response = data.slice(B, B + lengths.shift()).buffer; }
+  };
+  const notices = [];
+  const gate = createDownloads({ ctrl: ctrl(), digest, notify: state => {
+    notices.push(state && [state.status, state.seconds, state.retry]);
+    // End the test instead of blocking on a player who has to press retry.
+    if (state?.retry) throw new Error('asked the player');
+  } });
+  const started = performance.now();
+  assert.deepEqual(gate.range('archive', file, B, B), data.slice(B,2*B));
+  assert.deepEqual(notices, [[206,1,false],[206,2,false],null]);
+  assert(performance.now() - started >= 2990);
+});
+
 test('each localized logo reassembles from its verified physical ranges', () => {
   const root = new URL('../../game-inputs/', import.meta.url);
   const { editions, packs } = JSON.parse(readFileSync(new URL('catalog.json', root)));

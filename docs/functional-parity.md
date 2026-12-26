@@ -172,3 +172,18 @@ The [six packaged payloads](../evidence/native/1.1.0/packaging/final-verificatio
 ### Speaker icon on main after the 1.1.0 tag
 
 The original Windows game has no port toolbar. On the released build a fresh Wine prefix without an emoji font draws a box in place of the speaker. This affects recognition of the mute control. The title still identifies the action. The correction on main uses an inline speaker with sound waves or a cross. Its accessible name follows the selected language. A [separate Windows directory build](../evidence/desktop/speaker/check.json) was zipped and launched in another fresh Wine profile. The [passive screen](../evidence/desktop/speaker/launcher.png) shows the speaker before input. The [worklet test](../tools/tests/directsound-worklet-browser.mjs) toggled both states, verified the visible symbol and pressed state and passed its twelve audio cases. The mouse capture test also passed. This source follow-up is separate from the published website and packages.
+
+## Range answers that end early
+
+Corrected on 26 December 2026 on main, after the 1.1.0 release and not released. Symptom: when a 206 kept its Content-Range but ended early, 1.1.0 stopped at once with "Laden mislukt" (HTTP 206) and the player had to press retry. Chromium can produce such an answer when it joins a cached piece of a pack with a piece the host refuses. The game now waits 1 to 30 seconds and tries again by itself, as for HTTP 429 and 503, and asks the player only after seven failed attempts. Wrong or changed data still goes straight to manual retry.
+
+The [local simulated host](../tools/tests/limited-host-browser.mjs) ran in Playwright Chromium 158 against fresh builds of commit 66839e50 and the correction. Each corrected run went from startup through help and name entry to the yard and the native save, in Dutch.
+
+| Case | Result |
+|---|---|
+| `old-short`, 66839e50 | Failure reproduced on the first cut answer |
+| `short` | Pass, 8 range answers cut, all retried after one second, the player never had to press retry |
+| `limit` (429, 503 with a date, full refusal) | Pass, unchanged |
+| `clean` | Pass, unchanged |
+
+The [loader tests](../tools/tests/downloads.mjs) include a regression case that fails on 66839e50. Not repeated: the other editions, Firefox, WebKit, Android, desktop packages and the website upgrade.
