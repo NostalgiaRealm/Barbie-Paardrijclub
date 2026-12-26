@@ -1,25 +1,25 @@
-# Barbie Paardrijclub 1.1.0 desktop builds
+# Barbie Paardrijclub 1.1.1 desktop builds
 
-Choose [GitHub](https://github.com/NostalgiaRealm/Barbie-Paardrijclub/releases/tag/v1.1.0) or [GitLab](https://gitlab.com/Nostalgia_Realm/Barbie-Paardrijclub/-/releases/v1.1.0). Both hosts offer the same six files. Each download includes the offline game, the Dutch, English, French and Spanish editions, music, videos, the original icon and Dutch manual. Download one file for your system. The application stores each player's progress locally.
+Choose [GitHub](https://github.com/NostalgiaRealm/Barbie-Paardrijclub/releases/tag/v1.1.1) or [GitLab](https://gitlab.com/Nostalgia_Realm/Barbie-Paardrijclub/-/releases/v1.1.1). Both hosts offer the same six files. Each download includes the offline game, the Dutch, English, French and Spanish editions, music, videos, the original icon and Dutch manual. Download one file for your system. The application stores each player's progress locally.
 
-In a Wine profile without an emoji font, the 1.1.0 speaker button can appear as a square. Hover for its translated sound label. The [source follow-up](functional-parity.md#speaker-icon-on-main-after-the-110-tag) supplies a font-independent icon.
+The speaker button no longer needs an emoji font. In 1.1.0 it could appear as a square under Wine. The launch checks below were run on 1.1.0 and were not repeated for 1.1.1.
 
 ## Downloads and installation
 
 | System | Download | Launch |
 |---|---|---|
-| Windows x64 | `Barbie-Paardrijclub-1.1.0-win-x64.exe` | Run the installer and choose a destination. Start from the optional Start menu or desktop shortcut. |
-| Windows x64 | `Barbie-Paardrijclub-1.1.0-win-x64.zip` | Extract the whole ZIP and start `barbiepaardrijclub.exe`. |
-| Linux x64 | `Barbie-Paardrijclub-1.1.0-linux-x86_64.AppImage` | Make the AppImage executable and launch it as a normal user. |
-| Linux x64 | `Barbie-Paardrijclub-1.1.0-linux-x64.tar.gz` | Extract the entire folder and start `barbiepaardrijclub`. |
-| macOS Intel | `Barbie-Paardrijclub-1.1.0-mac-x64.zip` | Extract and move `Barbie Paardrijclub.app` into Applications. |
-| macOS Apple silicon | `Barbie-Paardrijclub-1.1.0-mac-arm64.zip` | Extract and move `Barbie Paardrijclub.app` into Applications. |
+| Windows x64 | `Barbie-Paardrijclub-1.1.1-win-x64.exe` | Run the installer and choose a destination. Start from the optional Start menu or desktop shortcut. |
+| Windows x64 | `Barbie-Paardrijclub-1.1.1-win-x64.zip` | Extract the whole ZIP and start `barbiepaardrijclub.exe`. |
+| Linux x64 | `Barbie-Paardrijclub-1.1.1-linux-x86_64.AppImage` | Make the AppImage executable and launch it as a normal user. |
+| Linux x64 | `Barbie-Paardrijclub-1.1.1-linux-x64.tar.gz` | Extract the entire folder and start `barbiepaardrijclub`. |
+| macOS Intel | `Barbie-Paardrijclub-1.1.1-mac-x64.zip` | Extract and move `Barbie Paardrijclub.app` into Applications. |
+| macOS Apple silicon | `Barbie-Paardrijclub-1.1.1-mac-arm64.zip` | Extract and move `Barbie Paardrijclub.app` into Applications. |
 
 For Linux without FUSE, use the AppImage's extraction mode.
 
 ```sh
-chmod +x Barbie-Paardrijclub-1.1.0-linux-x86_64.AppImage
-./Barbie-Paardrijclub-1.1.0-linux-x86_64.AppImage --appimage-extract-and-run
+chmod +x Barbie-Paardrijclub-1.1.1-linux-x86_64.AppImage
+./Barbie-Paardrijclub-1.1.1-linux-x86_64.AppImage --appimage-extract-and-run
 ```
 
 Keep the supporting files with the executable when using an archive. The Linux launcher keeps the Electron sandbox enabled. Windows builds are unsigned. The macOS applications have ad-hoc signatures without a Developer ID or notarization. Windows or macOS security checks may prevent launch. See [platform checks](functional-parity.md) for what ran on each system.
@@ -45,7 +45,7 @@ Closing the application requests a normal game exit and waits for pending saves 
 The cross-build setup uses an x86-64 Linux host with Node.js 24 and npm, Python 3.11 or newer, Git, Wine with 32-bit and 64-bit support, and a working graphical session for Wine. An isolated Xvfb session also works. Have tar, gzip, xz, 7-Zip, curl and standard Linux build tools available. Dependency and tool downloads require network access during the build. The finished applications work offline.
 
 ```sh
-git clone --branch v1.1.0 --depth 1 https://github.com/NostalgiaRealm/Barbie-Paardrijclub.git
+git clone --branch v1.1.1 --depth 1 https://github.com/NostalgiaRealm/Barbie-Paardrijclub.git
 cd Barbie-Paardrijclub
 npm ci
 npm run build
@@ -53,7 +53,7 @@ node tools/native/verify-package.mjs --source
 ELECTRON_BUILDER_COMPRESSION_LEVEL=6 npm run native:build
 ```
 
-For GitLab, use `https://gitlab.com/Nostalgia_Realm/Barbie-Paardrijclub.git` in the same clone command. The first build produces the [complete browser export](hosting.md) in `dist/barbiepaardrijclub/`. Run `npm run desktop` for a development launch. The final command creates all six packages, `SHA256SUMS.txt` and `release-manifest.json` in `native-builds/1.1.0/`. To build a subset, replace the final command with one of these.
+For GitLab, use `https://gitlab.com/Nostalgia_Realm/Barbie-Paardrijclub.git` in the same clone command. The first build produces the [complete browser export](hosting.md) in `dist/barbiepaardrijclub/`. Run `npm run desktop` for a development launch. The final command creates all six packages, `SHA256SUMS.txt` and `release-manifest.json` in `native-builds/1.1.1/`. To build a subset, replace the final command with one of these.
 
 ```sh
 npm run native:build -- --linux
@@ -77,7 +77,7 @@ Run the following checks after a complete build on Linux.
 ```sh
 node --test tools/tests/desktop-runtime.mjs
 python3 tools/native/verify-release.py
-(cd native-builds/1.1.0 && sha256sum --check SHA256SUMS.txt)
+(cd native-builds/1.1.1 && sha256sum --check SHA256SUMS.txt)
 ```
 
 The Node suite uses a small synthetic export. It checks localized menus, the save origin, reproducible hashes, changed files, missing editions, range boundaries, offline protocol responses and the printer callback contract. The release checker requires Python’s `pefile` package, 7-Zip and unzip. It reads all six packages, compares the embedded Windows installer payload with the portable application, checks icons and the AppImage launcher, and rechecks the Mac signatures after extraction. Run individual steps with `python3 tools/native/verify-release.py linux windows mac archives final`, keeping the combined summary step last. Compare published downloads with the publisher's SHA-256 list. Local packaging tools can generate different archive timestamps.
@@ -95,7 +95,7 @@ For the Linux PDF fallback test, install Xvfb, xauth, D-Bus, xte, Python Pillow,
 
 ```sh
 node tools/native/check-linux-print.mjs --source
-node tools/native/check-linux-print.mjs native-builds/1.1.0/Barbie-Paardrijclub-1.1.0-linux-x86_64.AppImage
+node tools/native/check-linux-print.mjs native-builds/1.1.1/Barbie-Paardrijclub-1.1.1-linux-x86_64.AppImage
 python3 tools/native/check-launch.py appimage --print-save /path/to/disposable-dutch-save.json
 ```
 

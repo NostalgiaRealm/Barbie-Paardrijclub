@@ -2,6 +2,10 @@
 
 Public address: **https://games.nostalgiarealm.com/barbiepaardrijclub**. Canonical runtime base: `/barbiepaardrijclub/`.
 
+## Download fix in 1.1.1
+
+Website package `release-1.1.1/` uses the base `./v/1.1.1/`. Its rollback target is `20261222T004735Z` in `release-1.1.0-r3/`. The packaging flags were `--previous release-1.1.0-r3 --package release-1.1.1`. This is a small fix that was already checked, so the upgrade rehearsal and the full gameplay checks were not repeated. The [gates](../evidence/release/1.1.1/final-gates.json) name the new download results and the 1.1.0 results they reuse.
+
 ## Stable language chooser in 1.1.0
 
 Website package `release-1.1.0-r3/` has ID `20261222T004735Z`, base `./v/1.1.0-r3/` and manifest SHA-256 `63bb7efe362ebf92095ce85e827880859b767d291f51ca88b19fc36e5697375e`. Keep `20261221T235025Z` as its rollback target. Existing tabs can keep using the earlier non-index URLs. Reopen or reload the public address for the new language chooser.
