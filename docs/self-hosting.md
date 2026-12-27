@@ -1,11 +1,11 @@
-# Building and hosting Barbie Riding Club 1.1.1
+# Building and hosting Barbie Riding Club 1.1.2
 
 ## Build a playable copy
 
-Use the tagged source from [GitHub](https://github.com/NostalgiaRealm/Barbie-Paardrijclub/tree/v1.1.1) or [GitLab](https://gitlab.com/Nostalgia_Realm/Barbie-Paardrijclub/-/tree/v1.1.1) with Node.js 24 and npm. Download the entire tree. A filtered checkout that omits large parts cannot build the game.
+Use the tagged source from [GitHub](https://github.com/NostalgiaRealm/Barbie-Paardrijclub/tree/v1.1.2) or [GitLab](https://gitlab.com/Nostalgia_Realm/Barbie-Paardrijclub/-/tree/v1.1.2) with Node.js 24 and npm. Download the entire tree. A filtered checkout that omits large parts cannot build the game.
 
 ```sh
-git clone --branch v1.1.1 --depth 1 https://github.com/NostalgiaRealm/Barbie-Paardrijclub.git
+git clone --branch v1.1.2 --depth 1 https://github.com/NostalgiaRealm/Barbie-Paardrijclub.git
 cd Barbie-Paardrijclub
 npm ci
 npm run build

@@ -2,6 +2,10 @@
 
 Public address: **https://games.nostalgiarealm.com/barbiepaardrijclub**. Canonical runtime base: `/barbiepaardrijclub/`.
 
+## Download fix in 1.1.2
+
+Website package `release-1.1.2/` uses the base `./v/1.1.2/`. Its rollback target is `20261226T191605Z` in `release-1.1.1/`. The packaging flags were `--previous release-1.1.1 --package release-1.1.2`. This is a small fix that was already checked, so the upgrade rehearsal and the full gameplay checks were not repeated. The [gates](../evidence/release/1.1.2/final-gates.json) name the new download results and the earlier results they reuse.
+
 ## Download fix in 1.1.1
 
 Website package `release-1.1.1/` uses the base `./v/1.1.1/`. Its rollback target is `20261222T004735Z` in `release-1.1.0-r3/`. The packaging flags were `--previous release-1.1.0-r3 --package release-1.1.1`. This is a small fix that was already checked, so the upgrade rehearsal and the full gameplay checks were not repeated. The [gates](../evidence/release/1.1.1/final-gates.json) name the new download results and the 1.1.0 results they reuse.

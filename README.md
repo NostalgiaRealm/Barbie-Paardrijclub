@@ -1,6 +1,6 @@
 # Barbie Paardrijclub · Barbie Riding Club
 
-[Play online](https://games.nostalgiarealm.com/barbiepaardrijclub/) · [Get 1.1.1 on GitHub](https://github.com/NostalgiaRealm/Barbie-Paardrijclub/releases/tag/v1.1.1) · [Get 1.1.1 on GitLab](https://gitlab.com/Nostalgia_Realm/Barbie-Paardrijclub/-/releases/v1.1.1)
+[Play online](https://games.nostalgiarealm.com/barbiepaardrijclub/) · [Get 1.1.2 on GitHub](https://github.com/NostalgiaRealm/Barbie-Paardrijclub/releases/tag/v1.1.2) · [Get 1.1.2 on GitLab](https://gitlab.com/Nostalgia_Realm/Barbie-Paardrijclub/-/releases/v1.1.2)
 
 Choose a language by clicking or tapping a horse’s nameplate, then press Play. A pink rosette marks the current language. Use the arrow keys and Enter, or the controller’s directional pad and A / ✕. The controller’s Start button starts the selected edition. You’ll choose your horse separately after signing in.
 
@@ -15,7 +15,11 @@ The browser and all six offline packages include the game files, music and movie
 
 The Windows x64 downloads are an installer and a portable ZIP. Linux x64 users can choose an AppImage or tar.gz archive. The macOS ZIPs are separate for Apple silicon and Intel. Windows builds are unsigned. The macOS applications are ad-hoc signed and unnotarized. See [installation and personal builds](docs/native-builds.md) for platform requirements, save locations and troubleshooting.
 
-[Release notes](docs/release-1.1.1.md) · [Download hashes and source revision](evidence/release/1.1.1/publication.json)
+[Release notes](docs/release-1.1.2.md) · [1.1.1 download hashes and source revision](evidence/release/1.1.1/publication.json)
+
+## What's new in 1.1.2
+
+- When a start-up file ends early or the connection breaks, the game waits and asks again by itself. In 1.1.1 loading could stop or ask you to try again.
 
 ## What's new in 1.1.1
 
