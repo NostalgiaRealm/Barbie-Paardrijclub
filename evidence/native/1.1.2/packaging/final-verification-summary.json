@@ -1,0 +1,137 @@
+{
+  "status": "passed",
+  "scope": "Static payload and package integrity",
+  "version": "1.1.2",
+  "artifacts": [
+    {
+      "file": "Barbie-Paardrijclub-1.1.2-linux-x64.tar.gz",
+      "bytes": 858803334,
+      "sha256": "31f9a4d5bb534b4d4033af905ecaef23df303e16810a1dded1c0ad16409bde4d"
+    },
+    {
+      "file": "Barbie-Paardrijclub-1.1.2-linux-x86_64.AppImage",
+      "bytes": 864589808,
+      "sha256": "eb469275d7bb0f6e59e2b581ec71a038545fe647c3fc58f50e04dc6d0a9fe290"
+    },
+    {
+      "file": "Barbie-Paardrijclub-1.1.2-mac-arm64.zip",
+      "bytes": 855692191,
+      "sha256": "140415e6ef246184acc6b82bf6ab2c486c9f49edeabe4be98ae01cc53a2e7168"
+    },
+    {
+      "file": "Barbie-Paardrijclub-1.1.2-mac-x64.zip",
+      "bytes": 861628524,
+      "sha256": "f652d6dc5ec19897a054e47514c48efd60f9efd6064e84d37cab50384b808f46"
+    },
+    {
+      "file": "Barbie-Paardrijclub-1.1.2-win-x64.exe",
+      "bytes": 840507981,
+      "sha256": "8a3c7bbf7441385632848dc39afa56ec17168fc3f54478d3f621cc2b5ab0a49a"
+    },
+    {
+      "file": "Barbie-Paardrijclub-1.1.2-win-x64.zip",
+      "bytes": 892059505,
+      "sha256": "be55ad75f5f2d9a6135ce2ba0d237968bd65b6986fc5b961a428571eae2bf196"
+    }
+  ],
+  "runtime": {
+    "files": 76,
+    "bytes": 765910585,
+    "treeSha256": "1bfc7b8645ef86bf73b0f1f3f4f94da3cf61571127c50fe2088b747254eca297",
+    "editions": [
+      "nl",
+      "en",
+      "fr",
+      "es"
+    ],
+    "manifestSha256": "0616654b9284139c50302e786092be0539b18b7436a795735a83b2773f81dbdc"
+  },
+  "macOS": [
+    {
+      "arch": "arm64",
+      "status": "passed",
+      "codePages": 55538,
+      "specialSlots": 42,
+      "nestedCodeLinks": 10,
+      "sealedResourceHashes": 315,
+      "signedBinaries": 14
+    },
+    {
+      "arch": "x64",
+      "status": "passed",
+      "codePages": 56968,
+      "specialSlots": 42,
+      "nestedCodeLinks": 10,
+      "sealedResourceHashes": 315,
+      "signedBinaries": 14
+    }
+  ],
+  "archiveChecks": [
+    {
+      "file": "Barbie-Paardrijclub-1.1.2-linux-x64.tar.gz",
+      "platform": "linux",
+      "arch": "x64",
+      "filesChecked": 149,
+      "runtimeFiles": 76,
+      "symlinksChecked": 0,
+      "sha256": "31f9a4d5bb534b4d4033af905ecaef23df303e16810a1dded1c0ad16409bde4d",
+      "asarSha256": "5368b5ec83caf92db788904c287b51a5af528593a21ae65dd5d6b6cc5551c4ac",
+      "status": "passed",
+      "signedBinariesChecked": 0
+    },
+    {
+      "file": "Barbie-Paardrijclub-1.1.2-mac-arm64.zip",
+      "platform": "darwin",
+      "arch": "arm64",
+      "filesChecked": 345,
+      "runtimeFiles": 76,
+      "symlinksChecked": 14,
+      "sha256": "140415e6ef246184acc6b82bf6ab2c486c9f49edeabe4be98ae01cc53a2e7168",
+      "asarSha256": "5368b5ec83caf92db788904c287b51a5af528593a21ae65dd5d6b6cc5551c4ac",
+      "originalIconVerified": true,
+      "status": "passed",
+      "signedBinariesChecked": 14,
+      "macMetadata": {
+        "CFBundleIdentifier": "com.nostalgiarealm.barbiepaardrijclub",
+        "CFBundleShortVersionString": "1.1.2",
+        "CFBundleVersion": "1.1.2",
+        "LSMinimumSystemVersion": "13.0",
+        "CFBundleIconFile": "icon.icns"
+      }
+    },
+    {
+      "file": "Barbie-Paardrijclub-1.1.2-mac-x64.zip",
+      "platform": "darwin",
+      "arch": "x64",
+      "filesChecked": 345,
+      "runtimeFiles": 76,
+      "symlinksChecked": 14,
+      "sha256": "f652d6dc5ec19897a054e47514c48efd60f9efd6064e84d37cab50384b808f46",
+      "asarSha256": "5368b5ec83caf92db788904c287b51a5af528593a21ae65dd5d6b6cc5551c4ac",
+      "originalIconVerified": true,
+      "status": "passed",
+      "signedBinariesChecked": 14,
+      "macMetadata": {
+        "CFBundleIdentifier": "com.nostalgiarealm.barbiepaardrijclub",
+        "CFBundleShortVersionString": "1.1.2",
+        "CFBundleVersion": "1.1.2",
+        "LSMinimumSystemVersion": "13.0",
+        "CFBundleIconFile": "icon.icns"
+      }
+    },
+    {
+      "file": "Barbie-Paardrijclub-1.1.2-win-x64.zip",
+      "platform": "win32",
+      "arch": "x64",
+      "filesChecked": 149,
+      "runtimeFiles": 76,
+      "symlinksChecked": 0,
+      "sha256": "be55ad75f5f2d9a6135ce2ba0d237968bd65b6986fc5b961a428571eae2bf196",
+      "asarSha256": "5368b5ec83caf92db788904c287b51a5af528593a21ae65dd5d6b6cc5551c4ac",
+      "status": "passed",
+      "signedBinariesChecked": 0
+    }
+  ],
+  "releaseManifestSha256": "4a5f40a7df88a9acc7b6026af31c1dc2e0ac529b886e3e4623627c700a1f6dec",
+  "checksumsSha256": "4392596ecb3b81506038b172c8399e237ff6d458a34959fd7448f308e2e62b9c"
+}

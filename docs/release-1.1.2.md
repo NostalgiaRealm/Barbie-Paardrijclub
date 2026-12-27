@@ -23,6 +23,6 @@ Compare your download with `SHA256SUMS.txt`. Windows packages are unsigned. The 
 ## What was tested
 
 - **For 1.1.2:** the first download of every whole start-up data file was cut in half, broken off or refused by a local server. The game asked for each again by itself and started. Cut downloads were tested in Chromium, Firefox and WebKit, broken connections in Chromium and Firefox, refusals (429 and 503) in Chromium.
-- **Start of the desktop packages and the website update:** results are added to the [test record](https://github.com/NostalgiaRealm/Barbie-Paardrijclub/blob/main/docs/functional-parity.md#downloads-that-end-early-26-december-2026) after the release.
+- **Start of the desktop packages and the website update:** results are in the [test record](https://github.com/NostalgiaRealm/Barbie-Paardrijclub/blob/main/docs/functional-parity.md#downloads-that-end-early-26-december-2026).
 - **Not repeated:** play-throughs, the other languages and Android. The 1.1.0 results for those are in the same record.
 - **Not tested:** native Windows, the macOS packages, a real phone or tablet.

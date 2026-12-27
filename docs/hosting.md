@@ -4,7 +4,7 @@ Public address: **https://games.nostalgiarealm.com/barbiepaardrijclub**. Canonic
 
 ## Download fix in 1.1.2
 
-Website package `release-1.1.2/` uses the base `./v/1.1.2/`. Its rollback target is `20261226T191605Z` in `release-1.1.1/`. The packaging flags were `--previous release-1.1.1 --package release-1.1.2`. This is a small fix that was already checked, so the upgrade rehearsal and the full gameplay checks were not repeated. The [gates](../evidence/release/1.1.2/final-gates.json) name the new download results and the earlier results they reuse.
+Website package `release-1.1.2/` uses the base `./v/1.1.2/`. Its rollback target is `20261226T191605Z` in `release-1.1.1/`. The packaging flags were `--previous release-1.1.1 --package release-1.1.2`. This is a small fix that was already checked, so the full upgrade rehearsal and gameplay checks were not repeated. The [gates](../evidence/release/1.1.2/final-gates.json) name the new download results and the earlier results they reuse. A shorter local update rehearsal passed afterwards. Live since 27 December 2026 as `20261227T045815Z`. Results: [test record](functional-parity.md#downloads-that-end-early-26-december-2026).
 
 ## Download fix in 1.1.1
 

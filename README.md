@@ -15,7 +15,7 @@ The browser and all six offline packages include the game files, music and movie
 
 The Windows x64 downloads are an installer and a portable ZIP. Linux x64 users can choose an AppImage or tar.gz archive. The macOS ZIPs are separate for Apple silicon and Intel. Windows builds are unsigned. The macOS applications are ad-hoc signed and unnotarized. See [installation and personal builds](docs/native-builds.md) for platform requirements, save locations and troubleshooting.
 
-[Release notes](docs/release-1.1.2.md) · [1.1.1 download hashes and source revision](evidence/release/1.1.1/publication.json)
+[Release notes](docs/release-1.1.2.md) · [Download hashes and source revision](evidence/release/1.1.2/publication.json)
 
 ## What's new in 1.1.2
 

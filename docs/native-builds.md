@@ -2,7 +2,7 @@
 
 Choose [GitHub](https://github.com/NostalgiaRealm/Barbie-Paardrijclub/releases/tag/v1.1.2) or [GitLab](https://gitlab.com/Nostalgia_Realm/Barbie-Paardrijclub/-/releases/v1.1.2). Both hosts offer the same six files. Each download includes the offline game, the Dutch, English, French and Spanish editions, music, videos, the original icon and Dutch manual. Download one file for your system. The application stores each player's progress locally.
 
-Since 1.1.1 the speaker button no longer needs an emoji font. In 1.1.0 it could appear as a square under Wine. The launch checks below were run on 1.1.0. Results of starting the 1.1.2 packages are added to the [test record](functional-parity.md#downloads-that-end-early-26-december-2026) after the release.
+Since 1.1.1 the speaker button no longer needs an emoji font. In 1.1.0 it could appear as a square under Wine. The launch checks below were run on 1.1.0. Results of starting the 1.1.2 packages are in the [test record](functional-parity.md#downloads-that-end-early-26-december-2026).
 
 ## Downloads and installation
 
